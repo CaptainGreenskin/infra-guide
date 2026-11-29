@@ -1,0 +1,85 @@
+{
+  "reviewed_on": "2026-11-29",
+  "base_source_commit": "1e4f62c4ebf40d6784f1251265d53c7caba04733",
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_BEGINNER_HUBS_2026-11-29.json": "6797595ec88923178907e540ef27caacd4e656a7e1d83c078b299dd68c07cbc3"
+  },
+  "source_revisions": {
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "ae3ef605302196add23a48c98a51fba69b2cbf9239879402a388b462a6d3ef37",
+      "reviewed_sha256": "e05812df934c1c689e3c466deeb4a4d2c8f9d00ef018a53adba002417efee498",
+      "scope": "Updated in Wave 3 editorial & visual upgrade."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "b5ff27b20aac34da0d08bb143916fc89f0740a1917264143bc6a681e00944770",
+      "reviewed_sha256": "2763a5531b9d0d07d3e241315cd1e98cbf05e403312a6fd56501622e949f3959",
+      "scope": "Updated in Wave 3 editorial & visual upgrade."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "b1537caac8f274916131d931ed04e9191d8327eaf8589c40b7d0a69a38d0a6c6",
+      "reviewed_sha256": "c4ed9512c092fa204420f08ddc9239894849a8a472d7f7f2d5b8611f834b7c4e",
+      "scope": "Updated in Wave 3 editorial & visual upgrade."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "17f1ab756230dc2f383230744845663add7262d593bec123664a32271556cc3e",
+      "reviewed_sha256": "19e2a95836cf762003a9b726c65ad632bbd580b2557ece21c19479de4c9698e1",
+      "scope": "Updated in Wave 3 editorial & visual upgrade."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "a088043cfab3d0ff5d7b778ab2095942f4e66cb80f4c2df63c2f0ef5f9bc5208",
+      "reviewed_sha256": "763838091448910d26bc951eab616fa88a5bd5ce27737aee534cfd782b00ef44",
+      "scope": "Updated in Wave 3 editorial & visual upgrade."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "03cd60898b77184450356908c41f3446f79dccc2c29f034065781ce9f0f83b08",
+      "reviewed_sha256": "a56fdb4d825efa55f3c363c435f79b3fc4a3ccb5fb115b9f80139b33f6d019a7",
+      "scope": "Updated in Wave 3 editorial & visual upgrade."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "03c9491be70eb8bf26588ebf5abbc90d64e3dbfb7764aba7c101542b30b11921",
+      "reviewed_sha256": "c3316c23e7b7b1e8f303e095250bb1b28ff4f300dbf1e97d526ca1eac3d1e6ff",
+      "scope": "Updated in Wave 3 editorial & visual upgrade."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "006645a214b6014ec3fcd560e544487cbb79e35604063d128d01b6af2ae15c3f",
+      "reviewed_sha256": "35d2c6e8c359ae221aa0f64380fdf9608d189c310e54e99beb3384161e4f8bcc",
+      "scope": "Regenerate lightweight article reader runtime and search shards."
+    },
+    "dist/reading-comfort.css": {
+      "previous_sha256": "4e72afb3df1b42c6eb541a27c0e9dbe2bef4015f1e3ed8ab5a0aac8625b45a06",
+      "reviewed_sha256": "fc139c4528782da2bcd64a5e96835c7d1fd875d6c275acac960280ccc27e232f",
+      "scope": "Publication-grade visual upgrade (glassmorphic chrome, gradient progress bar, macOS window code blocks, blue inline code pills, H2 dividers, framed figures, lecture primer/analogy/table/insight callouts, and floating back-to-top button)."
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "436ec027d7d3c51399eea5e1c88eb5ebbd31df700a0b2bf41655ec604bc6cfa9",
+      "reviewed_sha256": "f1ddab7ddce8ed9d874b8d8ff69062cb9ea85e52a64a63820d0fb232c07ce6f3",
+      "scope": "Add 18-chapter engineering lecture primers, everyday analogies, industrial mapping tables, section-level optimization callouts, compact-by-default chapter compass, and floating back-to-top button."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "008239f5c348118c3ff548ee2d357711f4f5171ca3ce80aeabcdfeb8006fbac6",
+      "reviewed_sha256": "275cb0e985792b223dc9d7ebb6eb1c74dd14b307b1106b4facad37d0144e4122",
+      "scope": "Regenerate complete runtime bundle manifest."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "6922a3e66f3f6376f69c27e8a2223c6dea1b7b15802929ea9d3744ee53e7232b",
+      "reviewed_sha256": "e33a06be87db785d30d7890de246fd3220f44bfec808ee983813a58d8eda97b9",
+      "scope": "Regenerated after reviewed lecture primer and visual typography upgrades."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "e9605ed453422ffe9bd860447b283ccfb6fe7d667f8d610f70b94df87aee401e",
+      "reviewed_sha256": "6c7b40af18198e9a6653508486471dbc8b553bd365b514c23051289d66250f6a",
+      "scope": "Regenerate static reading publication fingerprint after Wave 3 editorial & visual upgrades."
+    },
+    "scripts/verify-reader-comfort.py": {
+      "previous_sha256": "6184ed2c2594093ed2ec085d101c69271f78cae62f24deb600321b6331402015",
+      "reviewed_sha256": "d1122bb78a75734a0ef545cd3afb7dde5b528f6366e380e812db5d33e72e6434",
+      "scope": "Extend Chrome and WebKit browser checks to assert lecture primers, analogies, industrial mapping tables, optimization notes, and back-to-top scroll visibility."
+    }
+  },
+  "review_scope": {
+    "feature": "Wave 3 publication-grade visual typography & 18-chapter engineering lecture primers, everyday analogies, industrial scale mapping tables, inline optimization notes, and back-to-top navigation",
+    "unchanged_articles": 78,
+    "unchanged_article_objects": true
+  }
+}

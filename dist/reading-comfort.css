@@ -523,3 +523,122 @@
  .starter-shelf-grid,.triage-steps{grid-template-columns:1fr}
  .module-compass-grid{grid-template-columns:1fr}
 }
+
+/* Wave 3: Publication-grade visual polish (glassmorphic chrome, macOS code blocks,
+   blue pill inline code, H2 section dividers, framed figures, floating back-to-top,
+   and Lecture Primers / Industrial Mapping Tables / Engineering Optimization Callouts). */
+:root{
+ --blue:#2563eb;
+ --blue-soft:#eff6ff;
+ --shadow:0 1px 3px rgba(15,23,42,.04),0 10px 28px rgba(15,23,42,.05)
+}
+:root.dark{
+ --blue:#60a5fa;
+ --blue-soft:#1e3150;
+ --shadow:0 2px 6px rgba(0,0,0,.28),0 14px 34px rgba(0,0,0,.35)
+}
+
+/* Frosted glassmorphic top navbar & sticky reading toolbar */
+.header{background:rgba(255,255,255,.82);backdrop-filter:saturate(180%) blur(16px);-webkit-backdrop-filter:saturate(180%) blur(16px)}
+:root.dark .header{background:rgba(16,23,34,.82)}
+.reading-toolbar{background:rgba(251,252,254,.88);backdrop-filter:saturate(180%) blur(14px);-webkit-backdrop-filter:saturate(180%) blur(14px)}
+:root.dark .reading-toolbar{background:rgba(16,23,34,.88)}
+.reading-progress{height:2.5px;background:linear-gradient(90deg,#2563eb 0%,#4f46e5 55%,#0d9488 100%)}
+:root.dark .reading-progress{background:linear-gradient(90deg,#60a5fa 0%,#818cf8 55%,#34d399 100%)}
+
+/* Subtle architectural grid texture on homepage hero & refined card rounding */
+.home-reading .infra-hero{position:relative}
+.home-reading .infra-hero::before{content:"";position:absolute;inset:0;background-image:radial-gradient(color-mix(in srgb,var(--blue) 16%,transparent) 1px,transparent 1px);background-size:22px 22px;mask-image:linear-gradient(180deg,rgba(0,0,0,.55),transparent 88%);-webkit-mask-image:linear-gradient(180deg,rgba(0,0,0,.55),transparent 88%);pointer-events:none;z-index:0}
+.home-reading .infra-hero>*{position:relative;z-index:1}
+.track-card,.start-card,.interview-card,.route-block{border-radius:12px;box-shadow:var(--shadow)}
+
+/* Article typography, H2 hairline divider, and numbered badge */
+.doc-layout .article h1{font-size:34px;line-height:1.34;letter-spacing:-.022em;margin-bottom:14px}
+.doc-layout .article>.intro{font-size:16px;line-height:1.88;color:var(--muted);margin:14px 0 18px}
+.doc-layout .article .article-section{margin-top:42px}
+.doc-layout .article .article-section>h2{display:flex;align-items:center;gap:10px;font-size:23px;line-height:1.45;letter-spacing:-.015em;margin:0 0 18px;padding-bottom:11px;border-bottom:1px solid var(--line)}
+.doc-layout .article .article-section>h2 .section-index{display:inline-flex;align-items:center;justify-content:center;min-width:30px;padding:2px 8px;margin-right:0;border-radius:6px;background:var(--blue-soft);color:var(--blue);font:700 12px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;flex:none}
+.doc-layout .article h3{font-size:18.5px;font-weight:650;letter-spacing:-.01em;margin:30px 0 12px}
+
+/* Crisp Apple/Tailwind-inspired tinted blue pills for inline code */
+.doc-layout .article :is(p,li,td,dd,blockquote) code,.collection :is(p,li,td,dd) code{
+ font:500 .86em/1.5 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace;
+ color:#1d4ed8;
+ background:#eff6ff;
+ border:1px solid #dbeafe;
+ padding:1.5px 6px;
+ border-radius:5px
+}
+:root.dark .doc-layout .article :is(p,li,td,dd,blockquote) code,:root.dark .collection :is(p,li,td,dd) code{
+ color:#93c5fd;
+ background:rgba(59,130,246,.15);
+ border-color:rgba(96,165,250,.26)
+}
+
+/* macOS window-chrome code blocks */
+.code-block{margin:22px 0;border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:0 4px 18px rgba(15,23,42,.06)}
+:root.dark .code-block{border-color:#263549;box-shadow:0 6px 22px rgba(0,0,0,.32)}
+.code-toolbar{position:relative;padding:9px 14px 9px 66px;background:#f8fafc;border-bottom:1px solid var(--line);font-size:11.5px;font-weight:500;color:var(--muted)}
+:root.dark .code-toolbar{background:#162032;border-bottom-color:#263549}
+.code-toolbar::before{content:"";position:absolute;left:15px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:50%;background:#ff5f56;box-shadow:16px 0 0 #ffbd2e,32px 0 0 #27c93f;opacity:.88}
+.code-toolbar small{margin-left:6px;padding:1px 6px;border-radius:4px;background:var(--blue-soft);color:var(--blue);font:600 10px/1.4 ui-monospace,monospace}
+.code-toolbar button{border-radius:6px;padding:4px 10px;font-size:11px;font-weight:600;transition:border-color .15s,color .15s,background .15s}
+.code-block pre{background:#0f172a;color:#e2e8f0;padding:18px 20px;font:13px/1.82 ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace}
+:root.dark .code-block pre{background:#0b1120}
+.code-block pre code{background:transparent!important;border:0!important;padding:0!important;color:inherit!important;font:inherit!important}
+
+/* Framed figures, softer callouts & hoverable tables */
+.training-figure{margin:26px 0;padding:14px 16px 12px;border:1px solid var(--line);border-radius:12px;background:var(--surface);box-shadow:0 2px 12px rgba(15,23,42,.03)}
+.training-figure img{border-radius:8px;border-color:color-mix(in srgb,var(--line) 70%,transparent)}
+.callout{border-radius:10px;border:1px solid color-mix(in srgb,var(--blue) 22%,var(--line));border-left:4px solid var(--blue);padding:16px 20px}
+.table-wrap{border-radius:10px;box-shadow:0 1px 6px rgba(15,23,42,.03)}
+.table-wrap th{background:color-mix(in srgb,var(--soft) 85%,var(--surface));font-size:12.5px;letter-spacing:.01em}
+.table-wrap tbody tr:hover td{background:color-mix(in srgb,var(--blue-soft) 42%,transparent)}
+
+/* Sidebar & Right TOC subtle pill polish */
+.side-links a{border-radius:6px;transition:background .12s,color .12s}
+.toc-title{display:flex;align-items:center;gap:7px;font-size:11px;letter-spacing:.08em;color:var(--text)}
+.toc-title::before{content:"";width:3px;height:13px;border-radius:2px;background:var(--blue)}
+.toc a{border-radius:0 5px 5px 0;transition:background .12s,color .12s}
+
+/* Lecture Lead-in (Why + Analogy), Industrial Mapping Table & Inline Engineering Callout */
+.lecture-primer{margin:16px 0 24px;padding:18px 20px;border:1px solid var(--line);border-radius:12px;background:linear-gradient(180deg,color-mix(in srgb,var(--blue-soft) 52%,var(--surface)) 0%,var(--surface) 100%);box-shadow:var(--shadow)}
+.lecture-primer-head{display:flex;align-items:flex-start;gap:8px;margin-bottom:8px;font-size:12.5px;line-height:1.55;font-weight:700;color:var(--blue)}
+.lecture-primer-badge{padding:2px 8px;border-radius:999px;background:var(--blue);color:#fff;font-size:11px;line-height:1.45;font-weight:700;white-space:nowrap;flex:none}
+:root.dark .lecture-primer-badge{color:#0f172a}
+.lecture-primer p{margin:8px 0!important;font-size:15px!important;line-height:1.9!important;color:var(--text)!important}
+.lecture-analogy{margin-top:11px;padding:11px 14px;border-left:3px solid #d97706;border-radius:0 8px 8px 0;background:color-mix(in srgb,#fef3c7 45%,var(--surface));font-size:14px;line-height:1.82;color:var(--text)}
+:root.dark .lecture-analogy{border-left-color:#fbbf24;background:rgba(245,158,11,.10)}
+.lecture-analogy b{color:#b45309;margin-right:4px}
+:root.dark .lecture-analogy b{color:#fbbf24}
+.lecture-map-details{margin-top:13px;padding-top:11px;border-top:1px dashed var(--line)}
+.lecture-map-details>summary{cursor:pointer;font-size:13.5px;font-weight:650;color:var(--blue);list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px}
+.lecture-map-details>summary::-webkit-details-marker{display:none}
+.lecture-map-details>summary::after{content:"收起对照表 ▴";font-size:11.5px;font-weight:500;color:var(--muted)}
+.lecture-map-details:not([open])>summary::after{content:"展开对照表 ▾"}
+.lecture-map-details .table-wrap{margin:11px 0 2px}
+.lecture-map-details td,.lecture-map-details th{padding:10px 12px;font-size:13px!important;line-height:1.7!important;min-width:95px}
+.lecture-map-details td:first-child{font-weight:650;color:var(--text);white-space:nowrap}
+.lecture-map-details td:last-child{color:var(--blue);font-weight:500}
+
+.infra-insight-note{margin:16px 0 20px;padding:11px 15px;border:1px solid color-mix(in srgb,var(--green) 30%,var(--line));border-left:3.5px solid var(--green);border-radius:8px;background:color-mix(in srgb,var(--green) 7%,var(--surface));font-size:13.5px;line-height:1.8;color:var(--text)}
+.infra-insight-note strong{color:var(--green);margin-right:6px;font-weight:700}
+
+/* Floating Back-to-Top button */
+.back-to-top-btn{position:fixed;right:26px;bottom:26px;z-index:45;width:42px;height:42px;border-radius:50%;border:1px solid var(--line);background:var(--blue);color:#fff;box-shadow:0 6px 20px rgba(37,99,235,.32);display:grid;place-items:center;font-size:18px;font-weight:700;opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .2s,transform .2s,filter .15s}
+:root.dark .back-to-top-btn{color:#0f172a;box-shadow:0 6px 20px rgba(0,0,0,.5)}
+.back-to-top-btn.is-visible{opacity:1;transform:translateY(0);pointer-events:auto}
+.back-to-top-btn:hover{filter:brightness(.94);transform:translateY(-2px)}
+
+@media(max-width:650px){
+ .doc-layout .article h1{font-size:27px}
+ .doc-layout .article .article-section>h2{font-size:20px;gap:8px}
+ .reading-toolbar button{white-space:nowrap}
+ .reading-display button{padding-inline:6px;font-size:12.5px}
+ .reading-remaining{font-size:11px;margin-right:2px}
+ .code-toolbar{padding-left:58px}
+ .code-toolbar::before{left:12px}
+ .lecture-primer{padding:14px 15px}
+ .lecture-map-details td:first-child{white-space:normal}
+ .back-to-top-btn{right:16px;bottom:18px;width:38px;height:38px;font-size:16px}
+}
