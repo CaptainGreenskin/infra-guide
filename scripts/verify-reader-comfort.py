@@ -104,6 +104,10 @@ def check(page, base: str, article: str, label: str) -> None:
     assert page.locator('.tk-scale-row').count() >= 8, (label, article, 'toolkit scale rows')
     page.click('[data-toolkit-close]')
     assert page.locator('dialog.toolkit-dialog[open]').count() == 0, (label, article, 'toolkit dialog closed')
+    if article in ('transformer-model', 'k8s-workloads'):
+        assert page.locator('.micro-sim-card').is_visible(), (label, article, 'micro-sim visible')
+        page.click('[data-msim-step="1"]')
+        assert page.locator('[data-msim-step="1"].active').count() == 1, (label, article, 'micro-sim step switch')
     page.evaluate('window.scrollTo(0, 700)')
     page.wait_for_timeout(120)
     assert page.evaluate("document.querySelector('.back-to-top-btn')?.classList.contains('is-visible')"), (label, article, 'back-to-top visible')
@@ -175,6 +179,12 @@ def check_workbench(page, base: str, label: str) -> None:
     page.fill('#search-input', 'KV Cache')
     assert page.locator('#search-glossary-hit').is_visible(), (label, 'search glossary hit')
     page.click('#search-close')
+    # Check Interview practice workshop coach bar & 15-min timer controls
+    page.goto(base + '/interview/design/', wait_until='networkidle')
+    assert page.locator('.workshop-coach-bar').is_visible(), (label, 'workshop coach bar')
+    page.locator('[data-wc-step]').first.click()
+    assert page.locator('[data-wc-step].is-done').count() == 1, (label, 'workshop rubric toggle')
+    assert not page.evaluate('document.documentElement.scrollWidth > innerWidth'), (label, '/interview/design/ overflow')
 
 
 def main() -> None:

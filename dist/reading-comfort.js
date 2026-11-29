@@ -300,7 +300,7 @@ function showGlossaryPopover(anchorEl,entry){
 }
 
 function initInlineGlossary(article,signal){
- const skipSelector='pre,code,a,button,summary,figure,table,h1,h2,h3,h4,h5,h6,.glossary-term,.first-concept-term,.interactive,.position-lab,.callout>strong,.lecture-primer,.infra-insight-note,.chapter-mastery-card';
+ const skipSelector='pre,code,a,button,summary,figure,table,h1,h2,h3,h4,h5,h6,.glossary-term,.first-concept-term,.interactive,.position-lab,.callout>strong,.lecture-primer,.infra-insight-note,.chapter-mastery-card,.micro-sim-card';
  const seen=new Set();
  const blocks=article.querySelectorAll('.article-section > p, .article-section > ul > li, .article-section > ol > li, .knowledge-point > p, .knowledge-point > ul > li');
  for(const block of blocks){
@@ -386,7 +386,7 @@ function initReadingProgress(article,toolbar,signal){
  const remaining=document.createElement('span');remaining.className='reading-remaining';
  toolbar.appendChild(bar);toolbar.querySelector('.reading-display')?.prepend(remaining);
  // Count prose a reader actually meets: skip code listings and folded optional material.
- const prose=[...article.querySelectorAll('h1,h2,h3,h4,p,li,th,td,figcaption,blockquote')].filter(el=>!el.closest('pre,details:not([open]),.reading-toolbar,.chapter-compass,.lecture-primer,.infra-insight-note,.chapter-mastery-card,li li,blockquote p,td p')).map(el=>el.textContent).join(' ');
+ const prose=[...article.querySelectorAll('h1,h2,h3,h4,p,li,th,td,figcaption,blockquote')].filter(el=>!el.closest('pre,details:not([open]),.reading-toolbar,.chapter-compass,.lecture-primer,.infra-insight-note,.chapter-mastery-card,.micro-sim-card,li li,blockquote p,td p')).map(el=>el.textContent).join(' ');
  const total=Math.max(1,Math.round(readingMinutes(prose)));
  const key=location.pathname,chapterId=canonicalChapterFromPath(documentPathname());
  let shown='',markedDone=Boolean(readingResumeStore()[key]?.done);
@@ -1016,6 +1016,60 @@ function initInterviewEnhancements(signal){
  extra.querySelector('[data-open-glossary]')?.addEventListener('click',()=>openGlossaryDialog(''),{signal});
 }
 
+function initWorkshopCoachBar(signal){
+ const nav=document.querySelector('.workshop-nav');
+ if(!nav||typeof nav.after!=='function')return;
+ const bar=document.createElement('section');
+ bar.className='workshop-coach-bar';
+ bar.setAttribute('aria-label','模拟面试限时计时与四步表达框架');
+ bar.innerHTML='<div class="wc-top">'+
+  '<div class="wc-timer-wrap"><span class="wc-badge">模拟面试台</span><strong class="wc-clock" data-wc-clock>15:00</strong>'+
+  '<button type="button" class="wc-btn primary" data-wc-toggle>▶ 开始 15 分钟限时作答</button>'+
+  '<button type="button" class="wc-btn" data-wc-reset>↺ 重置</button></div>'+
+  '<div class="wc-tools"><button type="button" class="wc-btn" data-wc-expand>展开全部参考推导</button>'+
+  '<button type="button" class="wc-btn" data-wc-toolkit>🧮 速算尺</button>'+
+  '<button type="button" class="wc-btn" data-wc-glossary>术语词典</button></div></div>'+
+  '<div class="wc-rubric"><span>开口作答自检四步法：</span>'+
+  '<button type="button" data-wc-step aria-pressed="false">① 先给定量结论</button>'+
+  '<button type="button" data-wc-step aria-pressed="false">② 拆数据面/控制面机制</button>'+
+  '<button type="button" data-wc-step aria-pressed="false">③ 手算一组边界数字</button>'+
+  '<button type="button" data-wc-step aria-pressed="false">④ 点明故障退化与兜底</button></div>';
+ nav.after(bar);
+
+ let secs=900,timerId=null,allOpen=false;
+ const clockEl=bar.querySelector('[data-wc-clock]'),toggleBtn=bar.querySelector('[data-wc-toggle]'),expBtn=bar.querySelector('[data-wc-expand]');
+ const renderClock=()=>{
+  const m=String(Math.floor(secs/60)).padStart(2,'0'),s=String(secs%60).padStart(2,'0');
+  clockEl.textContent=m+':'+s;
+  clockEl.classList.toggle('is-urgent',secs>0&&secs<=120);
+ };
+ const stopTimer=()=>{if(timerId){clearInterval(timerId);timerId=null;}toggleBtn.textContent=secs===0?'⏰ 时间到':(secs<900?'▶ 继续计时':'▶ 开始 15 分钟限时作答');};
+ toggleBtn.addEventListener('click',()=>{
+  if(timerId){stopTimer();return;}
+  if(secs===0)secs=900;
+  toggleBtn.textContent='⏸ 暂停计时';
+  timerId=setInterval(()=>{
+   secs=Math.max(0,secs-1);
+   renderClock();
+   if(secs===0)stopTimer();
+  },1000);
+ },{signal});
+ bar.querySelector('[data-wc-reset]').addEventListener('click',()=>{stopTimer();secs=900;renderClock();toggleBtn.textContent='▶ 开始 15 分钟限时作答';},{signal});
+ bar.querySelectorAll('[data-wc-step]').forEach(btn=>btn.addEventListener('click',()=>{
+  const next=!btn.classList.contains('is-done');
+  btn.classList.toggle('is-done',next);
+  btn.setAttribute('aria-pressed',String(next));
+ },{signal}));
+ expBtn.addEventListener('click',()=>{
+  allOpen=!allOpen;
+  document.querySelectorAll('main details').forEach(d=>{d.open=allOpen;});
+  expBtn.textContent=allOpen?'收起全部参考推导':'展开全部参考推导';
+ },{signal});
+ bar.querySelector('[data-wc-toolkit]').addEventListener('click',()=>openInfraToolkitDialog('cloud'),{signal});
+ bar.querySelector('[data-wc-glossary]').addEventListener('click',()=>openGlossaryDialog(''),{signal});
+ signal.addEventListener('abort',()=>{if(timerId)clearInterval(timerId);bar.remove();},{once:true});
+}
+
 function initSearchGlossaryHook(){
  const input=document.getElementById('search-input'),status=document.getElementById('search-status'),dialog=document.getElementById('search-dialog');
  if(!input||!status||input.dataset.glossaryBound||typeof status.after!=='function')return;
@@ -1046,15 +1100,17 @@ function initCollectionWorkbench(){
  collectionAbort?.abort();
  collectionAbort=new AbortController();
  const signal=collectionAbort.signal;
- document.querySelectorAll('.learning-workbench,.chapter-meta-badges,.outline-module-progress,.outline-controls,.stage-jump-rail,.labs-starter-shelf,.problem-triage-guide,.problem-meta-row,.interview-flashcard-tools,.decision-tree-hub').forEach(el=>el.remove());
+ document.querySelectorAll('.learning-workbench,.chapter-meta-badges,.outline-module-progress,.outline-controls,.stage-jump-rail,.labs-starter-shelf,.problem-triage-guide,.problem-meta-row,.interview-flashcard-tools,.decision-tree-hub,.workshop-coach-bar').forEach(el=>el.remove());
  const path=documentPathname();
  const isHome=path==='/',isOutline=path==='/outline/',isRoadmap=path.startsWith('/roadmap/');
  const isLabs=path==='/labs/',isProblems=path==='/problems/',isInterview=path==='/interview/';
+ const isWorkshop=path.startsWith('/interview/')&&!isInterview;
  if(isHome)initHomeInteractive(signal);
  const {done,inProgress,latest}=collectChapterStatus();
  if(isLabs)initLabsHub(done,inProgress,signal);
  if(isProblems){initProblemsHub(done,inProgress,signal);initDecisionTreeWidget(document.querySelector('.problem-triage-guide'),signal);}
  if(isInterview)initInterviewEnhancements(signal);
+ if(isWorkshop)initWorkshopCoachBar(signal);
  if(!isHome&&!isOutline&&!isRoadmap)return;
  const courseRaw=readStore('infraguide-course-progress',null);
  const courseDone=courseRaw?.done&&typeof courseRaw.done==='object'?Object.keys(courseRaw.done).filter(k=>courseRaw.done[k]).length:0;
@@ -2721,8 +2777,290 @@ function initLectureEnhancements(article,signal){
    injected.push(note);
   }
  }
+ initChapterMicroSim(article,chapterId,injected,signal);
  initChapterMasteryCard(article,chapterId,injected,signal);
  signal?.addEventListener?.('abort',()=>injected.forEach(el=>el.remove()),{once:true});
+}
+
+const microSimDefinitions={
+ 'prefill-decode':{
+  title:'交互沙盘：Prefill 并行整读 vs Decode 逐词读取 KV Cache',
+  steps:[
+   {
+    tab:'① Prefill 预填充（4词并行）',
+    badge:'算力密集 · Compute-Bound',badgeTone:'blue',
+    summary:'提示词 ["请","汇","总","订"] 4 个词元一次性拼成 [4, d] 矩阵并行送入 GPU，做大矩阵-矩阵乘法（GEMM），一次性填满前 4 格 KV 缓存块。',
+    metrics:[['本步输入 Query 形状','[4, d]（全句并行）'],['读取模型权重次数','1 次（4 词分摊）'],['已驻留 KV 缓存槽位','4 格（槽 0~3 刚写入）'],['GPU 核心状态','Tensor Core 满载高吞吐']],
+    slots:[['0:请','new'],['1:汇','new'],['2:总','new'],['3:订','new'],['4:空','empty'],['5:空','empty']]
+   },
+   {
+    tab:'② Decode 第 1 步（吐第 5 词）',
+    badge:'带宽密集 · Memory-Bound',badgeTone:'amber',
+    summary:'根据末位预测吐出新词 ["单"]。下一步只需把这 1 个新词（[1, d] 窄向量）送进网络，但必须把槽 0~3 的历史 K、V 全从显存搬出来算相关性！',
+    metrics:[['本步输入 Query 形状','[1, d]（仅单行向量！）'],['读取模型权重次数','仍需完整读 1 遍全部权重'],['已驻留 KV 缓存槽位','5 格（复读 0~3 + 新写 4）'],['GPU 核心状态','九成时间在等 HBM 搬字节']],
+    slots:[['0:请','read'],['1:汇','read'],['2:总','read'],['3:订','read'],['4:单','new'],['5:空','empty']]
+   },
+   {
+    tab:'③ Decode 第 2 步（吐第 6 词）',
+    badge:'缓存线性增长 · 拼批提效',badgeTone:'amber',
+    summary:'继续自回归吐出 ["表"]：历史槽 0~4 免重算直接复用，只需追加写入槽 5。若此时把 32 个用户的 Decode 拼成一批（连续批处理），读一次权重就能同时吐 32 个词！',
+    metrics:[['本步输入 Query 形状','单请求 [1, d] → 拼批 [32, d]'],['权重读取复用率','提升 32 倍！'],['已驻留 KV 缓存槽位','6 格（随生成长度持续上涨）'],['核心工程武器','Continuous Batching + PagedAttention']],
+    slots:[['0:请','read'],['1:汇','read'],['2:总','read'],['3:订','read'],['4:单','read'],['5:表','new']]
+   },
+   {
+    tab:'④ 前缀缓存共享（Prefix Caching）',
+    badge:'零拷贝秒出首字 · 省算力省显存',badgeTone:'green',
+    summary:'第二个请求带着相同的系统前缀 ["请","汇","总"] 到达时，直接指向内存中现成的物理块 0~2，跳过重复 Prefill 计算，TTFT 首字延迟瞬间砍半！',
+    metrics:[['前缀命中跳过重算','3 / 4 提示词免算'],['物理 KV 块拷贝数','0 次（引用计数共享）'],['首字延迟（TTFT）','大幅下降 60%~80%'],['核心工程武器','PagedAttention 块表 / RadixTree']],
+    slots:[['0:请','shared'],['1:汇','shared'],['2:总','shared'],['3:账','new'],['4:空','empty'],['5:空','empty']]
+   }
+  ]
+ },
+ 'online-softmax':{
+  title:'交互沙盘：FlashAttention 在线 Softmax 分块递推（零落盘无损重定标）',
+  steps:[
+   {
+    tab:'① 传统三遍读写 HBM（反例）',
+    badge:'O(T²) 显存爆炸 · 慢速往返',badgeTone:'red',
+    summary:'对整行分数 [1.0, 2.0, 4.0, 1.0] 求 Softmax：传统做法必须把整张 T×T 分数表写回慢速 HBM，扫第 1 遍找全局最大值 4.0，扫第 2 遍求和，扫第 3 遍除分母。',
+    metrics:[['全局输入分数行','[1.0,  2.0,  4.0,  1.0]'],['当前最大值 m','全行扫完才知 m = 4.0'],['指数累加和 l','e⁻³ + e⁻² + e⁰ + e⁻³ = 1.2349'],['HBM 大矩阵读写','反复全量落盘读写（长文必爆 OOM）']],
+    slots:[['s0=1.0','read'],['s1=2.0','read'],['s2=4.0','read'],['s3=1.0','read']]
+   },
+   {
+    tab:'② 片上读入第 1 块 [1.0, 2.0]',
+    badge:'驻留高速 SRAM · 不看后半行',badgeTone:'blue',
+    summary:'FlashAttention 在片上小课桌（SRAM）先只拿前两项 [1.0, 2.0]：当场记下局部最高分 m₁ = 2.0，算出局部指数和 l₁ = e^(1-2) + e^(2-2) = 0.3679 + 1.0 = 1.3679。',
+    metrics:[['当前片上分块','Tile 1 = [1.0, 2.0]'],['局部最大值 m₁','2.0（暂定比例尺）'],['局部指数和 l₁','1.3679'],['HBM 中间分数落盘','0 字节！全在寄存器/SRAM']],
+    slots:[['Tile1: 1.0','new'],['Tile1: 2.0','new'],['Tile2: 待读','empty'],['Tile2: 待读','empty']]
+   },
+   {
+    tab:'③ 读第 2 块 [4.0, 1.0] 在线修正',
+    badge:'核心魔法 · 乘 e^(m旧-m新) 折算',badgeTone:'amber',
+    summary:'读入后两项 [4.0, 1.0]，发现更高分 m₂ = 4.0！绝不回头重读第 1 块，只需给旧账 l₁ 乘上缩放因子 e^(2.0 - 4.0) = 0.1353，再加上本块 (e⁰ + e⁻³) = 1.0498！',
+    metrics:[['更新全局最大值 m','max(2.0, 4.0) = 4.0'],['旧账重定标修正','1.3679 × e⁻² = 0.1851'],['合并新总和 l_new','0.1851 + 1.0498 = 1.2349'],['误差核对','与传统全行总和 1.2349 分毫不差！']],
+    slots:[['旧块已折算','shared'],['旧块已折算','shared'],['Tile2: 4.0','new'],['Tile2: 1.0','new']]
+   },
+   {
+    tab:'④ 一步写出最终输出 O',
+    badge:'线性显存 O(T) · 提速 2~4 倍',badgeTone:'green',
+    summary:'输出累加器同样乘上同一缩放因子同步修正，整行扫完一遍直接在片上除以 1.2349 写出最终注意力结果 [0.040, 0.110, 0.810, 0.040]，全程零 T×T 矩阵落盘！',
+    metrics:[['最终归一化概率','[0.040, 0.110, 0.810, 0.040]'],['额外显存复杂度','从 O(T²) 压回线性 O(T)'],['反向传播仅存','每行 1 个 LogSumExp 标量'],['工程收益','解锁 32K~128K 长上下文训练与推理']],
+    slots:[['p0=0.04','shared'],['p1=0.11','shared'],['p2=0.81','shared'],['p3=0.04','shared']]
+   }
+  ]
+ },
+ 'zero-sharding':{
+  title:'交互沙盘：7B 模型（112GB 稳态账本）在 4 张 80G 显卡上的切分演进',
+  steps:[
+   {
+    tab:'① 标准 DDP（全量复制）',
+    badge:'112 GB / 卡 · 直接报 OOM ❌',badgeTone:'red',
+    summary:'每张卡都完整存放 BF16 权重（14G）+ BF16 梯度（14G）+ FP32 主权重与 Adam 动量方差（84G）= 112 GB，远超单卡 80GB 物理上限，尚未算前向激活就当场崩溃！',
+    metrics:[['单卡权重占用','14.0 GB（完整副本）'],['单卡梯度占用','14.0 GB（完整副本）'],['单卡优化器状态','84.0 GB（最大头！）'],['单卡稳态总计','112.0 GB > 80G（爆显存 ❌）']],
+    slots:[['GPU0: 112G ❌','err'],['GPU1: 112G ❌','err'],['GPU2: 112G ❌','err'],['GPU3: 112G ❌','err']]
+   },
+   {
+    tab:'② ZeRO-1（仅切优化器状态）',
+    badge:'49 GB / 卡 · 零额外通信 ✅',badgeTone:'green',
+    summary:'擒贼先擒王：把占 84GB 的 AdamW 优化器状态按 4 张卡均分（每卡仅留 21G），权重和梯度仍保留完整。单卡稳态骤降至 14+14+21 = 49 GB，且通信量与 DDP 一样同为 2Ψ！',
+    metrics:[['单卡权重占用','14.0 GB'],['单卡梯度占用','14.0 GB'],['单卡优化器分片','84 ÷ 4 = 21.0 GB'],['单卡稳态总计','49.0 GB（立省 56% 显存 ✅）']],
+    slots:[['GPU0: 49G ✅','shared'],['GPU1: 49G ✅','shared'],['GPU2: 49G ✅','shared'],['GPU3: 49G ✅','shared']]
+   },
+   {
+    tab:'③ ZeRO-2（切优化器 + 梯度）',
+    badge:'38.5 GB / 卡 · 边反向边释放 ✅',badgeTone:'blue',
+    summary:'反向传播算完一层梯度立刻做 ReduceScatter 归约到负责它的那张卡并释放其余 3 份，梯度也从 14G 降为 3.5G，单卡稳态进一步压到 38.5 GB，通信总量仍保持 2Ψ！',
+    metrics:[['单卡权重占用','14.0 GB'],['单卡梯度分片','14 ÷ 4 = 3.5 GB'],['单卡优化器分片','21.0 GB'],['单卡稳态总计','38.5 GB（留足 41G 给长文激活）']],
+    slots:[['GPU0: 38.5G','new'],['GPU1: 38.5G','new'],['GPU2: 38.5G','new'],['GPU3: 38.5G','new']]
+   },
+   {
+    tab:'④ ZeRO-3 / FSDP（三者全切分）',
+    badge:'28 GB / 卡 · 约 1.5 倍通信换极限容量',badgeTone:'amber',
+    summary:'连 14G 模型权重也切成 4 份（每卡仅存 3.5G）！前反向算到哪一层临时 AllGather 拼齐该层权重、算完即刻丢弃。稳态仅需 28 GB/卡，多机可轻松塞下 70B 大模型！',
+    metrics:[['单卡权重分片','14 ÷ 4 = 3.5 GB'],['单卡梯度 + 优化器','3.5 + 21.0 = 24.5 GB'],['单卡稳态总计','28.0 GB（仅为 DDP 的 1/4！）'],['集合通信代价','约 3Ψ（需开启异步 Prefetch 隐藏延迟）']],
+    slots:[['GPU0: 28G ★','shared'],['GPU1: 28G ★','shared'],['GPU2: 28G ★','shared'],['GPU3: 28G ★','shared']]
+   }
+  ]
+ },
+ 'k8s-drain':{
+  title:'交互沙盘：滚动发布为什么偶发 502？双异步链路竞态对比',
+  steps:[
+   {
+    tab:'① ❌ 裸退反模式（爆发 502）',
+    badge:'摘流慢于关门 · 在途请求撞死门',badgeTone:'red',
+    summary:'执行滚动缩容那一刻，API Server 同时通知两条互不等待的异步链路：容器在 50ms 内收到 SIGTERM 秒关监听端口，但网关/kube-proxy 过了 800ms 才收到 EndpointSlice 剔除通知！',
+    metrics:[['T+50ms 容器动作','收到 SIGTERM 立即 close(80) 关门'],['T+50~800ms 网关状态','转发池仍保留旧 Pod IP 继续派单！'],['客户端观测结果','大批报错 502 Bad Gateway / Connection Refused'],['根因诊断','把两条并发异步通知误当成了先后串行']],
+    slots:[['API: Terminating','new'],['容器: 0.05s 秒关 ❌','err'],['网关: 0.8s 才摘流','err'],['用户: 撞门 502 ❌','err']]
+   },
+   {
+    tab:'② ✅ 优雅排空第 1 步（preStop 缓冲）',
+    badge:'先摘牌停派新单 · 大门暂不关',badgeTone:'blue',
+    summary:'配置 preStop 钩子（如 sleep 5）：Pod 一标为 Terminating 立刻从 EndpointSlice 摘除；而在这 5 秒缓冲期内业务进程照常监听处理迟到的零星在途请求，绝不拒客！',
+    metrics:[['T+0ms 控制面动作','EndpointSlice 广播剔除旧 Pod IP'],['T+0~5000ms 容器状态','preStop 等待中，80 端口照常响应在途单'],['T+1000ms 网关状态','全集群节点与 Ingress 已 100% 摘除旧 IP'],['新进流量去向','100% 路由至已通过 Readiness 的新副本']],
+    slots:[['API: 广播摘流','new'],['网关: 1s 摘除完毕 ✅','shared'],['容器: 留门接尾单','read'],['新请求: 0 报错','shared']]
+   },
+   {
+    tab:'③ ✅ 优雅排空第 2 步（SIGTERM 收尾）',
+    badge:'零 502 无感切换 · 生产满分标准',badgeTone:'green',
+    summary:'5 秒缓冲结束，kubelet 发送 SIGTERM（注意 Dockerfile 必须用 Exec 数组形式让业务进程直任 PID 1 接信号！），进程停止接收新连接、把手头最后几笔慢查询跑完返回后体面退出。',
+    metrics:[['PID 1 信号处理','捕获 SIGTERM 进入 Drain 排空态'],['存量长连接处理','跑完在途 SQL/RPC 返回 200 后关闭'],['兜底宽限上限','terminationGracePeriodSeconds (如 30s)'],['发布期间全站可用性','100.00%（零 502、零半截断连）']],
+    slots:[['新 Pod: Ready 接流','shared'],['网关: 零旧 IP','shared'],['旧 Pod: 排空退出 ✅','shared'],['全站 SLI: 100% ✅','shared']]
+   }
+  ]
+ },
+ 'mvcc-locks':{
+  title:'交互沙盘：MVCC 非阻塞快照读 vs 事务内慢调用行锁雪崩',
+  steps:[
+   {
+    tab:'① 读写并发（MVCC 互不阻塞）',
+    badge:'Undo 版本链 · 读不挡写、写不挡读',badgeTone:'green',
+    summary:'会话 A 开启事务把商品库存从 10 改为 9（尚未 COMMIT，持有 id=1 排他行锁）；此时会话 B 发起普通 SELECT 查询，InnoDB 直接顺着 Undo 版本链返回历史快照值 10，零等待毫秒返回！',
+    metrics:[['会话 A（写者）','UPDATE stock=9 WHERE id=1（未提交持锁）'],['会话 B（普通读者）','走 ReadView 读 Undo 快照 → 秒回 10'],['锁等待耗时','0 ms（MVCC 快照读无需等写锁）'],['当前系统健康度','读写丝滑并发']],
+    slots:[['行 id=1: 写锁(A)','new'],['Undo链: 旧值 10','shared'],['读者 B: 0ms 秒回 ✅','shared'],['连接池: 空闲充裕','shared']]
+   },
+   {
+    tab:'② ❌ 事务内夹杂 200ms 外部 HTTP',
+    badge:'大忌反模式 · 单行吞吐封死 5 TPS！',badgeTone:'red',
+    summary:'开发在会话 A 的 BEGIN...COMMIT 事务块里顺手调了一次耗时 200ms 的外部风控/发券 HTTP 接口！行锁直到 COMMIT 才释放，导致后面排队扣同一热点行的会话 C、D、E 全部挂起死等！',
+    metrics:[['单次持锁时长 W','从 1 ms 暴涨 200 倍至 200 ms！'],['单热点行最高吞吐','1000ms ÷ 200ms = 封顶仅 5 TPS ❌'],['并发 100 QPS 后果','数据库连接池在 2 秒内被挂起线程彻底占满'],['故障现象','整机 CPU < 10%，但全站接口雪崩超时']],
+    slots:[['会话 A: 调慢HTTP 200ms','err'],['会话 C: 挂起等锁 ❌','err'],['会话 D: 挂起等锁 ❌','err'],['连接池: 100% 耗尽 💥','err']]
+   },
+   {
+    tab:'③ ✅ 移出外部调用 + 热点更新后置',
+    badge:'持锁缩回 1ms · 吞吐飙升 200 倍',badgeTone:'blue',
+    summary:'重构铁律：先把外部 HTTP 校验放在事务开启之前完成；进事务后把无冲突的明细插入放前面，把争抢最激烈的 UPDATE 热点行放在紧贴 COMMIT 的最后一步，持锁时间压回 1ms！',
+    metrics:[['重构后持锁时长','~1 ms（纯本地内存页+WAL 顺序刷盘）'],['单热点行理论吞吐','跃升至 ~1,000 TPS（暴涨 200 倍 ✅）'],['连接池水位','回落至个位数活跃连接'],['核心避坑口诀','事务块内严禁任何跨网络 RPC / HTTP']],
+    slots:[['前置: 外部校验完','read'],['进事务: 写明细','new'],['末步: 1ms 扣库存+提交','shared'],['吞吐: 1000 TPS ✅','shared']]
+   }
+  ]
+ },
+ 'agent-idempotency':{
+  title:'交互沙盘：工具已扣款但回包断网——裸重试双扣 vs 持久 op_id 恢复',
+  steps:[
+   {
+    tab:'① 工具已落库，回包途中崩溃 ⚡',
+    badge:'最凶险窗口 · 结果未知（Unknown）',badgeTone:'amber',
+    summary:'Agent 调用退费/扣款工具：下游账务库其实已经成功扣掉 100 元并提交事务，但就在 HTTP 200 回执穿过网线返回的一瞬间，Agent 容器因节点驱逐重启了！',
+    metrics:[['下游真实世界状态','已实际扣款 -100 元（事实已发生！）'],['Agent 内存感知','连接中断，未收到回执（状态 Unknown）'],['核心两难拷问','恢复进程该不该重发这一步？'],['裸跑系统风险','不发则任务永久卡死；乱发则扣两次钱！']],
+    slots:[['1. 发出调用','read'],['2. 银行已扣 -100','new'],['3. 回包断网 ⚡','err'],['4. 容器重启待恢复','amber']]
+   },
+   {
+    tab:'② ❌ 无幂等生成新请求重试（资损）',
+    badge:'严重线上事故 · 双倍扣款 -200 元 ❌',badgeTone:'red',
+    summary:'没有预写持久意图的玩具级 Agent 重启后重跑模型，生成了一笔全新调用请求再次打给账务接口；下游当成第二笔合法新交易又扣了 100 元，酿成真实资金损失！',
+    metrics:[['重启后请求标识','重新生成了新流水号 req_#002'],['下游账务库动作','未命中去重，二次执行扣款 -100 元'],['累计实际副作用','共扣款 -200 元（双倍资损 ❌）'],['根因剖析','丢失原操作身份 + 缺乏同事务去重账本']],
+    slots:[['重启生新号 #002','err'],['银行当新单再扣 ❌','err'],['客户被扣 -200 元 💥','err'],['账实彻底撕裂','err']]
+   },
+   {
+    tab:'③ ✅ 预写意图 + 同事务 op_id 回执',
+    badge:'金融级精确一次 · Effectively-Once ✅',badgeTone:'green',
+    summary:'生产级协议：发请求前先在本地持久账本落盘 op_id=#001；下游在扣款同一数据库事务内写入 (op_id=#001, receipt)。恢复器拿着原号 #001 重放，下游秒查去重表直接原样退回首次回执，一分钱不多扣！',
+    metrics:[['恢复重放携带身份','原持久意图号 op_id = #001（不变！）'],['下游原子去重动作','命中同事务回执表，跳过扣款直接返原回执'],['累计实际副作用','严格精确扣款 1 次（-100 元 ✅）'],['任务终态流转','拿到权威回执核验通过 → 安全标 Succeeded']],
+    slots:[['读预写意图 #001','read'],['携原号 #001 重放','new'],['命中去重返原回执 ✅','shared'],['精确一次 -100 元 🎉','shared']]
+   }
+  ]
+ }
+};
+
+const chapterMicroSimMap={
+ 'model-serving':'prefill-decode',
+ 'transformer-model':'prefill-decode',
+ 'flash-attention-io':'online-softmax',
+ 'attention-mechanics':'online-softmax',
+ 'distributed-training':'zero-sharding',
+ 'gpu-memory':'zero-sharding',
+ 'kubernetes-basics':'k8s-drain',
+ 'k8s-workloads':'k8s-drain',
+ 'vpc-network':'k8s-drain',
+ 'database-index-locks':'mvcc-locks',
+ 'mysql-recovery':'mvcc-locks',
+ 'agent-recovery':'agent-idempotency',
+ 'durable-workflows':'agent-idempotency'
+};
+
+function initChapterMicroSim(article,chapterId,injected,signal){
+ const simKey=chapterId&&chapterMicroSimMap[chapterId];
+ const sim=simKey&&microSimDefinitions[simKey];
+ const sec2=article.querySelector('#section-2');
+ if(!sim||!sec2||typeof sec2.appendChild!=='function')return;
+ article.querySelectorAll('.micro-sim-card').forEach(el=>el.remove());
+
+ const box=document.createElement('section');
+ box.className='micro-sim-card';
+ box.setAttribute('aria-label',sim.title);
+ let idx=0;
+
+ box.innerHTML='<div class="msim-head"><div><span class="msim-eyebrow">INTERACTIVE MECHANISM SANDBOX</span><strong>🎛️ '+escapeHTML(sim.title)+'</strong></div><span class="msim-pill" data-msim-badge></span></div>'+
+  '<div class="msim-tabs" role="tablist">'+sim.steps.map((s,i)=>'<button type="button" role="tab" class="'+(i===0?'active':'')+'" data-msim-step="'+i+'">'+escapeHTML(s.tab)+'</button>').join('')+'</div>'+
+  '<div class="msim-body" data-msim-body></div>';
+
+ const badgeEl=box.querySelector('[data-msim-badge]'),bodyEl=box.querySelector('[data-msim-body]');
+ function render(){
+  const st=sim.steps[idx];
+  badgeEl.className='msim-pill tone-'+(st.badgeTone||'blue');
+  badgeEl.textContent=st.badge;
+  box.querySelectorAll('[data-msim-step]').forEach((b,i)=>{
+   const on=i===idx;
+   b.classList.toggle('active',on);
+   b.setAttribute('aria-selected',String(on));
+  });
+  bodyEl.innerHTML='<p class="msim-summary">'+escapeHTML(st.summary)+'</p>'+
+   '<div class="msim-slots">'+st.slots.map(([label,tone])=>'<span class="msim-slot slot-'+escapeHTML(tone)+'">'+escapeHTML(label)+'</span>').join('')+'</div>'+
+   '<div class="msim-metrics">'+st.metrics.map(([k,v])=>'<div class="msim-metric"><span>'+escapeHTML(k)+'</span><b>'+escapeHTML(v)+'</b></div>').join('')+'</div>';
+ }
+ box.addEventListener('click',e=>{
+  const btn=e.target.closest('[data-msim-step]');
+  if(btn){idx=Number(btn.dataset.msimStep);render();}
+ },{signal});
+ render();
+ sec2.appendChild(box);
+ injected.push(box);
+}
+
+function syncSidebarProgress(sidebar){
+ if(!sidebar||typeof sidebar.querySelectorAll!=='function')return;
+ const {done,inProgress}=collectChapterStatus();
+ const links=[...sidebar.querySelectorAll('details a[href*="/article/"]')];
+ const trackIds=new Set();
+ let readInTrack=0;
+ for(const a of links){
+  const id=new URL(a.href,location.href).pathname.match(/\/article\/([a-z0-9-]+)\/?$/)?.[1];
+  if(!id)continue;
+  const inSummary=Boolean(a.closest('summary'));
+  if(!inSummary){
+   trackIds.add(id);
+   a.classList.toggle('is-read-chapter',done.has(id));
+   a.classList.toggle('is-reading-chapter',!done.has(id)&&inProgress.has(id));
+  }
+ }
+ for(const id of trackIds)if(done.has(id))readInTrack++;
+ const progBox=sidebar.querySelector('.side-progress');
+ if(progBox&&trackIds.size>0){
+  const b=progBox.querySelector('b'),barSpan=progBox.querySelector('.progress-bar span');
+  if(b)b.textContent=readInTrack+' / '+trackIds.size;
+  if(barSpan)barSpan.style.width=Math.min(100,Math.round(readInTrack/trackIds.size*100))+'%';
+ }
+}
+
+function initReaderKeyboardShortcuts(article,signal){
+ if(!article||typeof document.addEventListener!=='function')return;
+ document.addEventListener('keydown',e=>{
+  if(e.defaultPrevented||e.metaKey||e.ctrlKey||e.altKey)return;
+  const tag=(e.target?.tagName||'').toLowerCase();
+  if(tag==='input'||tag==='textarea'||tag==='select'||e.target?.isContentEditable)return;
+  if(document.querySelector('dialog[open]'))return;
+  if(e.key==='['){
+   const prev=article.querySelector('.article-nav a[data-reading-direction="prev"]');
+   if(prev){e.preventDefault();prev.click();}
+  }else if(e.key===']'){
+   const next=article.querySelector('.article-nav a[data-reading-direction="next"]');
+   if(next){e.preventDefault();next.click();}
+  }else if(e.key==='c'){
+   e.preventDefault();openInfraToolkitDialog('ai');
+  }else if(e.key==='g'){
+   e.preventDefault();openGlossaryDialog('');
+  }
+ },{signal});
 }
 
 function initChapterMasteryCard(article,chapterId,injected,signal){
@@ -2913,6 +3251,7 @@ function initReadingComfort(){
  const sidebar=document.querySelector('.sidebar');
  let chapters;
  if(sidebar){
+  syncSidebarProgress(sidebar);
   const overview=sidebar.querySelector('[data-track-overview]')?.cloneNode(true);
   if(overview){
    overview.classList.remove('side-home');
@@ -2966,6 +3305,7 @@ function initReadingComfort(){
  initLectureEnhancements(article,signal);
  initCodeBlockPolish(article);
  initInlineGlossary(article,signal);
+ initReaderKeyboardShortcuts(article,signal);
  const directoryLinks=[...directoryNav.querySelectorAll('[data-reader-target]')];
  let queued=false,lastActive='';
  function updateCurrent(){

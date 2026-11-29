@@ -759,3 +759,60 @@
  .decision-tree-hub,.chapter-mastery-card{padding:14px 15px}
  .mastery-head{flex-direction:column;gap:7px}
 }
+
+/* Wave 6: Interactive In-Chapter Mechanism Micro-Simulators, Interview Mock Coach Bar & Sidebar Read Checkmarks */
+.side-links a.is-read-chapter,.directory-group-items a.is-read-chapter{position:relative;padding-right:22px}
+.side-links a.is-read-chapter::after,.directory-group-items a.is-read-chapter::after{content:"✓";position:absolute;right:7px;top:50%;transform:translateY(-50%);color:var(--green);font-size:11px;font-weight:800}
+.side-links a.is-reading-chapter::after,.directory-group-items a.is-reading-chapter::after{content:"•";position:absolute;right:8px;top:50%;transform:translateY(-50%);color:var(--blue);font-size:14px;font-weight:800}
+
+.micro-sim-card{margin:24px 0 22px;padding:18px 20px;border:1px solid color-mix(in srgb,var(--blue) 28%,var(--line));border-radius:12px;background:linear-gradient(180deg,color-mix(in srgb,var(--blue-soft) 38%,var(--surface)) 0%,var(--surface) 100%);box-shadow:var(--shadow)}
+.msim-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.msim-eyebrow{display:block;font:700 10px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.08em;color:var(--blue);margin-bottom:2px}
+.msim-head strong{font-size:15.5px;color:var(--text)}
+.msim-pill{padding:3px 10px;border-radius:999px;font-size:11.5px;font-weight:700;white-space:nowrap}
+.msim-pill.tone-blue{background:var(--blue-soft);color:var(--blue)}
+.msim-pill.tone-green{background:color-mix(in srgb,var(--green) 16%,var(--surface));color:var(--green)}
+.msim-pill.tone-amber{background:color-mix(in srgb,#fef3c7 70%,var(--surface));color:#b45309}
+:root.dark .msim-pill.tone-amber{background:rgba(245,158,11,.16);color:#fbbf24}
+.msim-pill.tone-red{background:rgba(239,68,68,.12);color:#dc2626}
+:root.dark .msim-pill.tone-red{background:rgba(239,68,68,.2);color:#f87171}
+.msim-tabs{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:13px;padding-bottom:11px;border-bottom:1px solid var(--line)}
+.msim-tabs button{padding:6px 11px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--muted);font-size:12.5px;font-weight:600;cursor:pointer;transition:all .15s}
+.msim-tabs button:hover{border-color:var(--blue);color:var(--text)}
+.msim-tabs button.active{background:var(--blue);border-color:var(--blue);color:#fff}
+:root.dark .msim-tabs button.active{color:#0f172a}
+.msim-summary{margin:0 0 12px!important;font-size:14px!important;line-height:1.82!important;color:var(--text)!important}
+.msim-slots{display:grid;grid-template-columns:repeat(auto-fit,minmax(98px,1fr));gap:7px;margin-bottom:12px}
+.msim-slot{padding:8px 9px;border-radius:7px;border:1px solid var(--line);font:600 12px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;text-align:center;transition:all .18s}
+.msim-slot.slot-new{background:var(--blue-soft);border-color:var(--blue);color:var(--blue)}
+.msim-slot.slot-read{background:color-mix(in srgb,#fef3c7 55%,var(--surface));border-color:#d97706;color:#b45309}
+:root.dark .msim-slot.slot-read{background:rgba(245,158,11,.14);border-color:#fbbf24;color:#fbbf24}
+.msim-slot.slot-shared{background:color-mix(in srgb,var(--green) 13%,var(--surface));border-color:var(--green);color:var(--green)}
+.msim-slot.slot-err{background:rgba(239,68,68,.11);border-color:#dc2626;color:#dc2626}
+:root.dark .msim-slot.slot-err{background:rgba(239,68,68,.18);border-color:#f87171;color:#f87171}
+.msim-slot.slot-amber{background:rgba(245,158,11,.14);border-color:#d97706;color:#b45309}
+.msim-slot.slot-empty{background:var(--soft);border-style:dashed;color:var(--muted);opacity:.72}
+.msim-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.msim-metric{padding:9px 11px;border-radius:8px;border:1px solid var(--line);background:var(--bg);display:grid;gap:2px}
+.msim-metric span{font-size:11px;color:var(--muted)}
+.msim-metric b{font-size:12.5px;color:var(--text);line-height:1.5}
+
+/* Interview Workshop Mock Timer & 4-Step Rubric Bar */
+.workshop-coach-bar{margin:16px 0 24px;padding:15px 18px;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:11px;background:var(--surface);box-shadow:var(--shadow);display:grid;gap:11px}
+.wc-top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.wc-timer-wrap,.wc-tools,.wc-rubric{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.wc-badge{padding:2px 8px;border-radius:999px;background:var(--blue-soft);color:var(--blue);font-size:11px;font-weight:700}
+.wc-clock{font:700 18px/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--text);padding:0 4px;font-variant-numeric:tabular-nums}
+.wc-clock.is-urgent{color:#dc2626}
+.wc-btn{padding:5px 11px;border:1px solid var(--line);border-radius:7px;background:var(--bg);color:var(--text);font-size:12px;font-weight:600;cursor:pointer}
+.wc-btn.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+:root.dark .wc-btn.primary{color:#0f172a}
+.wc-btn:hover{border-color:var(--blue)}
+.wc-rubric{padding-top:9px;border-top:1px dashed var(--line);font-size:12px;color:var(--muted)}
+.wc-rubric button{padding:4px 10px;border:1px solid var(--line);border-radius:999px;background:var(--bg);color:var(--muted);font-size:12px;font-weight:600;cursor:pointer}
+.wc-rubric button.is-done{border-color:var(--green);background:color-mix(in srgb,var(--green) 13%,var(--surface));color:var(--green)}
+
+@media(max-width:650px){
+ .micro-sim-card,.workshop-coach-bar{padding:14px}
+ .msim-metrics{grid-template-columns:1fr}
+}
