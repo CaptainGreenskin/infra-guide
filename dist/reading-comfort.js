@@ -61,7 +61,7 @@ function initReadingGateReturn(toolbar){
 }
 // Reading pace for the remaining-time hint: technical Chinese ~350 characters/min, Latin words ~180/min.
 const chapterReadingMinutes={'linux-resource':8,'virtual-memory-oom':10,'concurrency-pools':11,'distributed-systems':11,'cloud-overview':7,'cloud-compute':17,'vpc-network':26,'network-diagnosis':20,'tcp-event-loop':13,'training-storage':12,'database-index-locks':18,'cache-consistency':15,'storage-recovery':15,'mysql-recovery':12,'mysql-replication':16,'container-runtime':13,'kubernetes-basics':13,'k8s-workloads':13,'scheduling-resources':11,'k8s-networking':14,'k8s-storage':15,'config-secrets':12,'k8s-autoscaling':13,'control-plane-consensus':14,'serverless-execution':24,'message-delivery':11,'delivery':20,'terraform-state':12,'gitops-reconciliation':13,'iam-security':22,'elasticity':23,'slo':20,'observability':15,'incident':12,'resilience':21,'transformer-model':12,'tokenization-embedding':16,'attention-mechanics':21,'transformer-block':18,'position-encoding':18,'autograd-training':18,'gpu-execution':14,'roofline-model':11,'flash-attention-io':20,'tensor-parallel-math':18,'operator-profiling':27,'gpu-cluster':12,'distributed-training':19,'gpu-memory':24,'ddp-code':14,'training-communication':20,'data-pipeline':22,'multinode-lab':21,'checkpoint-recovery':23,'training-performance':14,'training-platform':12,'gpu-scheduling':16,'kubernetes-training':15,'model-serving':33,'quantization-serving':13,'inference-performance':28,'ai-lifecycle':16,'moe-routing':15,'speculative-decoding':16,'agent-runtime':14,'mcp-protocol':18,'agent-security':13,'agent-sandbox':25,'agent-memory':13,'agent-recovery':18,'agent-evaluation':22,'durable-workflows':20,'agent-retrieval':21,'agent-observability':25,'kairo-practice':20,'training-lab':9,'cloud-service-lab':7,'production-readiness':15};
-const chapterAnimatedScenes={'cloud-overview':'C01','linux-resource':'C02','vpc-network':'C03','database-index-locks':'C04','delivery':'C05','elasticity':'C06','tcp-event-loop':'C07','k8s-workloads':'C08','mysql-replication':'C09','slo':'C10','transformer-model':'A01','attention-mechanics':'A02','autograd-training':'A03','gpu-memory':'A04','distributed-training':'A05','inference-performance':'A06','gpu-execution':'A07','flash-attention-io':'A08','model-serving':'A09','tensor-parallel-math':'A10','quantization-serving':'A10','ai-lifecycle':'S03','roofline-model':'S16','agent-runtime':'G01','agent-security':'G02','agent-recovery':'G03','durable-workflows':'G04','agent-memory':'G05','mcp-protocol':'G07','agent-sandbox':'G08','agent-retrieval':'G09','agent-observability':'G10','agent-evaluation':'G11','position-encoding':'A11','checkpoint-recovery':'A12','virtual-memory-oom':'C11','control-plane-consensus':'C12','kairo-practice':'G12','production-readiness':'S29'};
+const chapterAnimatedScenes={'cloud-overview':'C01','linux-resource':'C02','vpc-network':'C03','database-index-locks':'C04','delivery':'C05','elasticity':'C06','tcp-event-loop':'C07','k8s-workloads':'C08','mysql-replication':'C09','slo':'C10','transformer-model':'A01','attention-mechanics':'A02','autograd-training':'A03','gpu-memory':'A04','distributed-training':'A05','inference-performance':'A06','gpu-execution':'A07','flash-attention-io':'A08','model-serving':'A09','tensor-parallel-math':'A10','quantization-serving':'A10','ai-lifecycle':'S03','roofline-model':'S16','agent-runtime':'G01','agent-security':'G02','agent-recovery':'G03','durable-workflows':'G04','agent-memory':'G05','mcp-protocol':'G07','agent-sandbox':'G08','agent-retrieval':'G09','agent-observability':'G10','agent-evaluation':'G11','position-encoding':'A11','checkpoint-recovery':'A12','virtual-memory-oom':'C11','control-plane-consensus':'C12','kairo-practice':'G12','moe-routing':'A13','speculative-decoding':'A14','mysql-recovery':'C13','cache-consistency':'C14','training-lab':'G13','cloud-service-lab':'G14','production-readiness':'S29'};
 const foundationChapterSet=new Set(['cloud-overview','linux-resource','distributed-systems','vpc-network','network-diagnosis','transformer-model','tokenization-embedding','attention-mechanics','autograd-training','virtual-memory-oom','concurrency-pools','database-index-locks','cache-consistency']);
 const deepChapterSet=new Set(['operator-profiling','multinode-lab','training-performance','kubernetes-training','quantization-serving','moe-routing','speculative-decoding','kairo-practice','training-lab','cloud-service-lab','production-readiness','tcp-event-loop','mysql-recovery','mysql-replication','control-plane-consensus','terraform-state','gitops-reconciliation','serverless-execution']);
 function defaultChapterPriorityLabel(id){
@@ -4532,6 +4532,445 @@ def benchmark_bandwidth_gbs(fn, x: torch.Tensor, rw_bytes: int, warmup: int = 25
    ['🍎 为什么比 PyTorch FP32 误差还小不算 Bug？','验证 BF16 融合核函数时，千万要以 FP64 为真值标尺：因为融合核在片上保持了 FP32 累加，往往比未融合分步落地 BF16 的原生算子更接近 FP64 真值！'],
    ['🍎 CUDA Graphs 消灭小 Batch 发射税','Decode 单步计算本身只要 30 微秒，若 Python 逐层发射几百个小算子光 CPU 派单就花掉 80 微秒；用 CUDA Graphs 录成一张静态图一次发射立降延迟！'],
    ['❌ 漏检非连续张量陷阱 vs ✅ stride 安全','上游 transpose() 传进来的张量内存并不连续（is_contiguous()==False），核函数必须显式传入各维 stride 计算偏移，或入口强制 .contiguous()！']
+  ]
+ },
+ 'moe-routing':{
+  title:'端到端工业级实景拆解：DeepSeek / Mixtral 稀疏混合专家（MoE）门控路由与 All-to-All 通信',
+  lead:'怎样拥有千亿大模型的渊博知识库，单次吐字却只付百亿小模型的算力账单？稀疏混合专家（MoE）把肥胖的单块 FFN 拆成几十位专精专家，每个词元经门控打分只唤醒 Top-K 位专家——但随之而来的“专家负载坍缩掉块”与跨卡 All-to-All 重排延迟，正是 AI Infra 的主战场。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="MoE 门控 Top-K 路由、容量因子截断与跨卡 All-to-All 专家并行架构图">
+   <rect x="14" y="20" width="256" height="190" rx="12" class="da-box da-blue"/>
+   <text x="142" y="48" text-anchor="middle" class="da-title">① Router 门控打分与 Top-K</text>
+   <rect x="30" y="66" width="224" height="56" rx="8" class="da-chip"/>
+   <text x="142" y="90" text-anchor="middle" class="da-mono-b">G(x) = TopK(Softmax(x · W_g))</text>
+   <text x="142" y="110" text-anchor="middle" class="da-sub">如总参数 47B 设 8 专家选 Top-2，仅激活 13B！</text>
+   <rect x="30" y="132" width="224" height="60" rx="8" class="da-chip-hi"/>
+   <text x="142" y="156" text-anchor="middle" class="da-mono-b">共享常驻专家 + 细粒度路由专家</text>
+   <text x="142" y="176" text-anchor="middle" class="da-sub">通用语法归常驻专家，长尾专知归细分专家</text>
+   <path d="M274 115 L302 115" class="da-arrow"/>
+   <rect x="306" y="20" width="292" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="452" y="48" text-anchor="middle" class="da-title">② 专家并行（EP）双趟 All-to-All</text>
+   <rect x="322" y="66" width="260" height="56" rx="8" class="da-chip-hi"/>
+   <text x="452" y="90" text-anchor="middle" class="da-mono-b">Dispatch 分发 → Grouped GEMM → Combine</text>
+   <text x="452" y="110" text-anchor="middle" class="da-sub">按目标专家所在的 GPU 重排发包，算完原路接回</text>
+   <rect x="322" y="132" width="260" height="60" rx="8" class="da-chip"/>
+   <text x="452" y="156" text-anchor="middle" class="da-mono-b">⚠️ 热门专家木桶效应（Straggler）</text>
+   <text x="452" y="176" text-anchor="middle" class="da-sub">80% 词元挤爆 GPU0，其余 7 张卡干等通信屏障</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 负载均衡与容量守卫</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">容量上限 CF × (Tokens · K / E)</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">超额溢出词元走残差旁路防动态 OOM</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">辅助均衡损失 / 动态无损偏置</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">自动压低过热专家门控偏置促均匀分流 ✅</text>
+  </svg>`,
+  codeTitle:'MoE 门控路由与专家容量上限（Capacity Factor）核心算式核验',
+  code:`import torch, torch.nn.functional as F
+
+def moe_top2_dispatch(x: torch.Tensor, w_gate: torch.Tensor, num_experts: int = 8, cap_factor: float = 1.25):
+    # x: [T, d] (T 个词元), w_gate: [d, E]
+    probs = F.softmax(x @ w_gate, dim=-1)                           # [T, E]
+    top_w, top_idx = torch.topk(probs, k=2, dim=-1)                 # 每个词元挑得分最高的 2 位专家
+    top_w = top_w / top_w.sum(dim=-1, keepdim=True)                 # 重归一化路由权重
+    # 每个专家本批最多接纳词元槽位数（静态形状对齐以喂入 Grouped GEMM）：
+    expert_capacity = int(cap_factor * (x.size(0) * 2) / num_experts)
+    # 均衡辅助损失 L_aux = E * sum(f_i * P_i)，当理想均分 f_i = P_i = 1/E 时取得极小值 1.0
+    return top_w, top_idx, expert_capacity`,
+  pillars:[
+   ['🍎 MoE 省算力但“一点都不省总显存”！','单次前向虽然只激活 Top-2 专家（FLOPs 大降），但全部 E 个专家的权重都必须常驻显存随时待命——因此 MoE 在单并发解码时对显存容量需求极高！'],
+   ['🍎 为什么高并发拼批才是 MoE 推理的主场？','单请求 1 个词激活 2 个专家要搬 2 份权重；当并发冲到 128 个词时几乎所有专家都被命中，128 个词共同分摊专家权重搬运，算术强度飙升！'],
+   ['🍎 跨节点 EP 通信重度依赖 RDMA 点对点延迟','与可大桶重叠的 Ring AllReduce 不同，MoE 每层两次同步 All-to-All 直接卡在关键路径上，现代训练框架通过双微批计算-通信交错隐藏延迟。'],
+   ['❌ 盲目调大辅助损失系数 vs ✅ 无辅助损失偏置','辅助损失权重过大虽强行均分了流量，却会干扰主语言建模目标损害精度；新一代架构改用不进梯度的动态专家偏置项调节冷热均衡。']
+  ]
+ },
+ 'gpu-cluster':{
+  title:'端到端工业级实景拆解：百卡 GPU 训练集群的三大物理网络平面与拓扑感知启动',
+  lead:'为什么单机 8 卡跑得飞快，一扩到 16 机 128 卡吞吐却直接掉到理论值的 30% 甚至卡死在初始化？因为现代 AI 算力集群由三条物理隔离的网络平面（机内 NVLink、机间计算 RDMA 胖树网、存储与管控网）精密咬合而成，选错一张网卡就会引发灾难。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="AI 训练集群机内 NVLink、机间轨道优化 RDMA 胖树网与并行存储三平面架构图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 机内超高速计算域（Scale-Up）</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip-hi"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">8× GPU 全互联 NVSwitch (900GB/s)</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">任意两卡一跳直达 · 承载高频张量并行 TP</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">NUMA 亲和绑定 CPU 与本地 NVMe</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">避免跨 CPU 插槽绕行 QPI/UPI 总线降速</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="286" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="465" y="48" text-anchor="middle" class="da-title">② 机间无损计算专网（Scale-Out）</text>
+   <rect x="338" y="66" width="254" height="56" rx="8" class="da-chip-hi"/>
+   <text x="465" y="90" text-anchor="middle" class="da-mono-b">8× 400Gbps IB / RoCEv2 轨道直连</text>
+   <text x="465" y="110" text-anchor="middle" class="da-sub">GPUDirect RDMA 显存直通网卡免经主机内存！</text>
+   <rect x="338" y="132" width="254" height="60" rx="8" class="da-chip"/>
+   <text x="465" y="156" text-anchor="middle" class="da-mono-b">无阻塞胖树（Fat-Tree）叶脊拓扑</text>
+   <text x="465" y="176" text-anchor="middle" class="da-sub">同叶交换机优先放置同一训练作业减少跨脊跳数</text>
+   <path d="M612 115 L640 115" class="da-arrow"/>
+   <rect x="644" y="20" width="222" height="190" rx="12" class="da-box da-green"/>
+   <text x="755" y="48" text-anchor="middle" class="da-title">③ 独立存储网与管控平面</text>
+   <rect x="660" y="66" width="190" height="56" rx="8" class="da-chip"/>
+   <text x="755" y="90" text-anchor="middle" class="da-mono-b">并行文件系统 + 对象存储</text>
+   <text x="755" y="110" text-anchor="middle" class="da-sub">写百 GB 检查点绝不抢占梯度 RDMA 网！</text>
+   <rect x="660" y="132" width="190" height="60" rx="8" class="da-chip"/>
+   <text x="755" y="156" text-anchor="middle" class="da-mono-b">c10d Rendezvous + Gang 准入</text>
+   <text x="755" y="176" text-anchor="middle" class="da-sub">全员就绪握手分配全局 Rank 0..N-1</text>
+  </svg>`,
+  codeTitle:'多机集群开训前必跑的 10 秒钟硬件拓扑与 RDMA 通道健康预检清单',
+  code:`# 1. 查看机内 GPU-NIC-NVSwitch 物理亲和拓扑树（确认每张 GPU 配有同 PCIe Switch 专属 RDMA 网卡）
+nvidia-smi topo -m
+
+# 2. 显式锁定 NCCL 走高速计算网卡并开启调试首屏拓扑日志（严防误退化走千兆管理网 eth0！）
+export NCCL_DEBUG=INFO
+export NCCL_IB_DISABLE=0
+export NCCL_SOCKET_IFNAME=bond0
+torchrun --nnodes=16 --nproc_per_node=8 --rdzv_id=job42 --rdzv_backend=c10d --rdzv_endpoint=$MASTER:29500 train.py`,
+  pillars:[
+   ['🍎 为什么计算网与存储网必须物理分离？','RoCE 无损网络对突发拥塞极其敏感：一旦后台异步刷写几百 GB 检查点流窜进梯度通信网触发 PFC 暂停帧风暴，全团集合通信吞吐会瞬间雪崩！'],
+   ['🍎 GPUDirect RDMA 省掉了哪两次冤枉拷贝？','传统 TCP 跨机传张量要走“GPU 显存 → 主机内存 → 内核协议栈 → 网卡”；开启 GDR + PCIe ACS 调优后，RDMA 网卡直接 DMA 读写 GPU 显存！'],
+   ['🍎 识别静默退化走 Socket 慢网的铁证','开训日志首屏必搜“NCCL INFO Channel 00 : ... [send] via NET/IB/0”——若看到“via NET/Socket”，说明驱动或容器特权漏挂，带宽直接暴跌 40 倍！'],
+   ['❌ 容器挂载遗漏陷阱 vs ✅ IPC 共享内存','K8s 训练 Pod 若漏配 /dev/shm 大容量内存盘（默认仅 64MB！）与 IPC Namespace，机内 NCCL 共享内存与多进程 DataLoader 会当场报 Bus Error 崩溃！']
+  ]
+ },
+ 'distributed-training':{
+  title:'端到端工业级实景拆解：DP / ZeRO / FSDP / TP / PP / CP 六维并行全景选型矩阵',
+  lead:'面对百亿到万亿参数大模型、从 4K 到 128K 上下文窗口，六种并行范式并不是互斥单选题，而是像拼乐高一样按“切样本、切状态、切层内矩阵、切层间阶段、切长序列、切稀疏专家”层层正交叠加的系统工程。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="大模型分布式训练六维并行切分对象与硬件层级对应图">
+   <rect x="14" y="20" width="276" height="190" rx="12" class="da-box da-blue"/>
+   <text x="152" y="48" text-anchor="middle" class="da-title">① 数据与状态切分（DP / ZeRO）</text>
+   <rect x="30" y="66" width="244" height="56" rx="8" class="da-chip"/>
+   <text x="152" y="90" text-anchor="middle" class="da-mono-b">DDP: 切 Batch，全量复制 16Ψ 状态</text>
+   <text x="152" y="110" text-anchor="middle" class="da-sub">反向单次 AllReduce(2Ψ) · 仅适单卡放得下小模型</text>
+   <rect x="30" y="132" width="244" height="60" rx="8" class="da-chip-hi"/>
+   <text x="152" y="156" text-anchor="middle" class="da-mono-b">ZeRO-1/2/3 (FSDP): 消除冗余副本</text>
+   <text x="152" y="176" text-anchor="middle" class="da-sub">依次切分优化器(12Ψ) → 梯度(2Ψ) → 参数(2Ψ)</text>
+   <path d="M294 115 L322 115" class="da-arrow"/>
+   <rect x="326" y="20" width="276" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="464" y="48" text-anchor="middle" class="da-title">② 模型结构切分（TP + PP）</text>
+   <rect x="342" y="66" width="244" height="56" rx="8" class="da-chip-hi"/>
+   <text x="464" y="90" text-anchor="middle" class="da-mono-b">TP 张量并行（锁死机内 NVLink）</text>
+   <text x="464" y="110" text-anchor="middle" class="da-sub">切单层大矩阵与激活，TP≤8 压低单流延迟与峰值</text>
+   <rect x="342" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="464" y="156" text-anchor="middle" class="da-mono-b">PP 流水线并行（跨机低带宽友好）</text>
+   <text x="464" y="176" text-anchor="middle" class="da-sub">按层分段跨节点接力，点对点仅传边界激活</text>
+   <path d="M606 115 L634 115" class="da-arrow"/>
+   <rect x="638" y="20" width="228" height="190" rx="12" class="da-box da-green"/>
+   <text x="752" y="48" text-anchor="middle" class="da-title">③ 序列与专家切分（CP + EP）</text>
+   <rect x="654" y="66" width="196" height="56" rx="8" class="da-chip"/>
+   <text x="752" y="90" text-anchor="middle" class="da-mono-b">CP / Ring Attention (长文)</text>
+   <text x="752" y="110" text-anchor="middle" class="da-sub">128K 序列切到多卡环形流转 KV 块</text>
+   <rect x="654" y="132" width="196" height="60" rx="8" class="da-chip"/>
+   <text x="752" y="156" text-anchor="middle" class="da-mono-b">EP 专家并行 (MoE 专属)</text>
+   <text x="752" y="176" text-anchor="middle" class="da-sub">不同卡驻留不同专家，All-to-All 路由</text>
+  </svg>`,
+  codeTitle:'千卡集群 3D/4D 并行全局进程网格（DeviceMesh）正交切分公式',
+  code:`# 假设总卡数 World_Size = 128 张 H100 (16 台 8 卡节点)，训练 70B 长上下文模型：
+tp_size = 8     # 机内 8 卡 NVLink 跑 Tensor Parallel (切层内权重与激活)
+pp_size = 4     # 跨 4 台机器组成 1 条 Pipeline (每台负责 80 // 4 = 20 层)
+cp_size = 2     # 序列维 2 卡 Context Parallel 切分 64K 长文本激活
+dp_size = 128 // (tp_size * pp_size * cp_size)  # = 2 组数据并行副本 (外层套 ZeRO-1 切优化器！)
+
+# 全局有效批大小 Global_Batch_Tokens = dp_size * micro_batch_size * grad_accum_steps * seq_len`,
+  pillars:[
+   ['🍎 ZeRO-1/2 与 ZeRO-3 通信量差多少？','标准 DDP 反向通信 2Ψ；ZeRO-1/2 借 ReduceScatter + AllGather 总通信量依然是 2Ψ（零额外通信白赚显存！）；ZeRO-3 因前反向都要临时拉取权重升至 3Ψ。'],
+   ['🍎 为什么 70B 训练不干脆全开 128 卡 ZeRO-3？','跨十几台机器在每一层前向都做全团 AllGather 拉权重会被慢速跨机网络拖慢；工业界优先“机内 TP=8 + 跨机 PP=4 + 组间 ZeRO-1”各司其职！'],
+   ['🍎 Context Parallel 负载均衡技巧（ZigZag 切分）','因果掩码下序列前半段计算少、后半段要看全文计算重！不能傻傻对半劈，必须把首尾块配对（如卡0拿块[0,3]，卡1拿块[1,2]）让每张卡算力严格相等！'],
+   ['❌ 改并行度忘锁全局批大小 vs ✅ 收敛等价','扩卡翻倍 DP 时若不相应调小 grad_accum_steps，全局有效 Batch 翻倍会改变随机梯度噪声尺度导致同样步数收敛变差！']
+  ]
+ },
+ 'ddp-code':{
+  title:'端到端工业级实景拆解：生产级 PyTorch DDP 训练循环四大隐蔽陷阱与位级对账',
+  lead:'写分布式训练代码最怕的不是直接报错退出，而是静默训出残次品：漏绑 LOCAL_RANK 把 8 份进程挤爆 0 号卡、漏调 set_epoch 让模型连背十轮同一顺序、梯度累积配错分母与 no_sync，或是变长有效词元跨卡平均失真。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="生产级 DDP 单步训练数据切分、no_sync 梯度累积与跨卡同步更新闭环图">
+   <rect x="14" y="20" width="268" height="190" rx="12" class="da-box da-blue"/>
+   <text x="148" y="48" text-anchor="middle" class="da-title">① 数据采样与设备隔离</text>
+   <rect x="30" y="66" width="236" height="56" rx="8" class="da-chip"/>
+   <text x="148" y="90" text-anchor="middle" class="da-mono-b">cuda.set_device(LOCAL_RANK)</text>
+   <text x="148" y="110" text-anchor="middle" class="da-sub">建通信组与建模型前必先锁死专属物理显卡</text>
+   <rect x="30" y="132" width="236" height="60" rx="8" class="da-chip-hi"/>
+   <text x="148" y="156" text-anchor="middle" class="da-mono-b">sampler.set_epoch(epoch)</text>
+   <text x="148" y="176" text-anchor="middle" class="da-sub">以 epoch 为随机种子重洗牌，各卡互不重叠切分</text>
+   <path d="M286 115 L314 115" class="da-arrow"/>
+   <rect x="318" y="20" width="286" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="461" y="48" text-anchor="middle" class="da-title">② K 步梯度累积与通信抑制</text>
+   <rect x="334" y="66" width="254" height="56" rx="8" class="da-chip"/>
+   <text x="461" y="90" text-anchor="middle" class="da-mono-b">第 1..K-1 微批套 model.no_sync()</text>
+   <text x="461" y="110" text-anchor="middle" class="da-sub">仅在本地累加 .grad，跳过无谓跨卡 AllReduce</text>
+   <rect x="334" y="132" width="254" height="60" rx="8" class="da-chip-hi"/>
+   <text x="461" y="156" text-anchor="middle" class="da-mono-b">第 K 微批退出上下文触发同步</text>
+   <text x="461" y="176" text-anchor="middle" class="da-sub">反向边算边异步归约梯度桶，省去 K-1 次通信！</text>
+   <path d="M608 115 L636 115" class="da-arrow"/>
+   <rect x="640" y="20" width="226" height="190" rx="12" class="da-box da-green"/>
+   <text x="753" y="48" text-anchor="middle" class="da-title">③ 裁剪、溢出检查与一致更新</text>
+   <rect x="656" y="66" width="194" height="56" rx="8" class="da-chip"/>
+   <text x="753" y="90" text-anchor="middle" class="da-mono-b">unscale_ → clip_grad_norm_</text>
+   <text x="753" y="110" text-anchor="middle" class="da-sub">裁剪前必先还原梯度缩放因子防误裁</text>
+   <rect x="656" y="132" width="194" height="60" rx="8" class="da-chip-hi"/>
+   <text x="753" y="156" text-anchor="middle" class="da-mono-b">全员位级一致 step() 更新</text>
+   <text x="753" y="176" text-anchor="middle" class="da-sub">保证下一步开始前各卡权重 100% 相同 ✅</text>
+  </svg>`,
+  codeTitle:'教科书级零漏洞 DDP + 混合精度 + 梯度累积标准训练循环骨架',
+  code:`for step, batch in enumerate(loader):
+    is_sync_step = ((step + 1) % grad_accum == 0)
+    ctx = contextlib.nullcontext() if is_sync_step else model.no_sync()
+    with ctx:
+        with torch.amp.autocast("cuda", dtype=torch.bfloat16):
+            # ⚠️ 按全局真实有效词元数归约，而非单卡均值再简单平均（防长短句权重失衡！）
+            loss = compute_sum_loss(model(batch)) / (local_valid_tokens * grad_accum)
+        scaler.scale(loss).backward()
+
+    if is_sync_step:
+        scaler.unscale_(optimizer)                               # 裁剪前先反缩放还原真实梯度量纲！
+        torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
+        scaler.step(optimizer); scaler.update()
+        optimizer.zero_grad(set_to_none=True)`,
+  pillars:[
+   ['🍎 BF16 训练为什么通常不再需要 GradScaler？','FP16 指数位仅 5 位（上限 65504 且易下溢归零），必须靠动态 Loss Scaling；而 BF16 拥有与 FP32 完全相同的 8 位指数动态范围，直接免去缩放器开销！'],
+   ['🍎 变长 Padding 批次的“跨卡分母不等”陷阱','若卡 0 有效词 100 个、卡 1 有效词 400 个，各自算 mean() 再跨卡除以 2 会让卡 0 每个词的梯度权重虚高 4 倍！严谨预训练先 all_reduce 总有效词元数做统一分母。'],
+   ['🍎 为什么模型条件分支会触发 DDP 挂起报错？','DDP 期望所有卡每一层参数都收到梯度才能填满通信桶；若某分支参数未参与本步前向，必须消灭死参数或谨慎评估 find_unused_parameters 开销。'],
+   ['❌ Rank 0 独自做重活反模式 vs ✅ 屏障保护','若让 rank==0 独自跑 15 分钟验证集评估而其余卡直接冲进下一轮训练集合点，其余卡会在 NCCL 超时（默认 10 分钟）后集体崩溃退出！']
+  ]
+ },
+ 'training-communication':{
+  title:'端到端工业级实景拆解：NCCL Ring/Tree AllReduce 带宽换算、梯度分桶重叠与超时破案',
+  lead:'千卡训练排障现场十单有八单报错写着“NCCL Watchdog Timeout”，但去查交换机却一根网线都没断！搞清环形两阶段载荷算式、反向梯度桶计算-通信重叠窗口，以及如何从全团堆栈里一秒揪出那个“没走到集合点”的慢卡真凶。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="NCCL 反向梯度桶异步重叠流水线与慢卡超时定位原理图">
+   <rect x="14" y="20" width="280" height="190" rx="12" class="da-box da-blue"/>
+   <text x="154" y="48" text-anchor="middle" class="da-title">① Ring vs Tree 双模自适应</text>
+   <rect x="30" y="66" width="248" height="56" rx="8" class="da-chip"/>
+   <text x="154" y="90" text-anchor="middle" class="da-mono-b">大张量走 Ring：带宽最优 (~2M)</text>
+   <text x="154" y="110" text-anchor="middle" class="da-sub">步数 2(N-1)，单卡总发送 2(N-1)/N × M 字节</text>
+   <rect x="30" y="132" width="248" height="60" rx="8" class="da-chip-hi"/>
+   <text x="154" y="156" text-anchor="middle" class="da-mono-b">多节点小消息走双二叉树 Tree</text>
+   <text x="154" y="176" text-anchor="middle" class="da-sub">延迟从 O(N) 压至 O(log N)，百机规模不退化</text>
+   <path d="M298 115 L326 115" class="da-arrow"/>
+   <rect x="330" y="20" width="276" height="190" rx="12" class="da-box da-green"/>
+   <text x="468" y="48" text-anchor="middle" class="da-title">② 反向梯度桶异步重叠流水</text>
+   <rect x="346" y="66" width="244" height="56" rx="8" class="da-chip-hi"/>
+   <text x="468" y="90" text-anchor="middle" class="da-mono-b">Compute Stream: L32 → L31 ... → L1</text>
+   <text x="468" y="110" text-anchor="middle" class="da-sub">深层先算完反向梯度，凑满 25MB 桶立即封箱</text>
+   <rect x="346" y="132" width="244" height="60" rx="8" class="da-chip-hi"/>
+   <text x="468" y="156" text-anchor="middle" class="da-mono-b">NCCL Stream: 异步并发归约深层桶</text>
+   <text x="468" y="176" text-anchor="middle" class="da-sub">仅第 1 层最后 1 桶暴露在计算之外 ✅</text>
+   <path d="M610 115 L638 115" class="da-arrow"/>
+   <rect x="642" y="20" width="224" height="190" rx="12" class="da-box da-amber"/>
+   <text x="754" y="48" text-anchor="middle" class="da-title">③ Watchdog 超时破案铁律</text>
+   <rect x="658" y="66" width="192" height="56" rx="8" class="da-chip"/>
+   <text x="754" y="90" text-anchor="middle" class="da-mono-b">报错的全是无辜早到的快卡！</text>
+   <text x="754" y="110" text-anchor="middle" class="da-sub">快卡在集合点干等 600s 触发自杀报警</text>
+   <rect x="658" y="132" width="192" height="60" rx="8" class="da-chip"/>
+   <text x="754" y="156" text-anchor="middle" class="da-mono-b">FlightRecorder 查缺席 Rank</text>
+   <text x="754" y="176" text-anchor="middle" class="da-sub">唯一序号落后的卡才是卡死真凶 🎯</text>
+  </svg>`,
+  codeTitle:'nccl-tests 压测必考：算法带宽（algbw）与物理总线带宽（busbw）精确折算',
+  code:`# 假设 8 卡单机跑 all_reduce_perf 归约 M = 1 GB (1e9 Bytes) 梯度耗时 t = 0.0025 秒 (2.5 ms)：
+def calc_nccl_bandwidth(tensor_gb: float = 1.0, elapsed_s: float = 0.0025, n_ranks: int = 8):
+    algbw = tensor_gb / elapsed_s                             # 算法表观带宽 = 400.0 GB/s
+    # Ring AllReduce 实际每卡须搬运 2*(N-1)/N 倍张量数据才能完成全局求和与分发：
+    busbw = algbw * (2 * (n_ranks - 1) / n_ranks)             # 真实物理总线带宽 = 400 × 14/8 = 700.0 GB/s!
+    return algbw, busbw  # 对照 H100 NVLink 单向理论极限 450GB/s (双向 900GB/s) 评估硬件健康度`,
+  pillars:[
+   ['🍎 为什么不能把数千个小参数逐个发 AllReduce？','每次跨机 RDMA 集合启动都有数微秒固定握手延迟；碎发 1000 次光空头开销就吃掉十几毫秒，DDP 靠 bucket_cap_mb=25 聚合成大包吃满线速！'],
+   ['🍎 NCCL 集合通信也会抢 GPU 计算核心（SM）！','NCCL 内核本身要征用 4~16 个 GPU SM 做协议打包与浮点归约加法！若通信并发流开太多抢占过多 SM，反而会让前台矩阵乘计算变慢。'],
+   ['🍎 开启 FlightRecorder 秒抓集合死锁','生产集群配置 TORCH_NCCL_TRACE_BUFFER_SIZE=2000：一旦挂起自动转储每个 Rank 最近执行的集合操作序号与形状，谁少走一步一目了然。'],
+   ['❌ 盲目把超时调成 3 小时 vs ✅ 慢节点自动驱逐','调大 timeout 只会让千张卡陪着坏节点白烧三小时电费；正确做法是保持分钟级超时配合节点健康巡检自动踢出 ECC 报错/降频慢机器重拉！']
+  ]
+ },
+ 'data-pipeline':{
+  title:'端到端工业级实景拆解：零饥饿多级训练数据供给管道与样本级确定性断点续读',
+  lead:'买了百万美元的 H100 集群，监控里 GPU 利用率却每隔 5 秒掉回 0% 画心电图——九成是因为远程对象存储小文件随机读、Python GIL 解压分词争抢或漏开锁页内存异步传输卡了脖子！',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="大规模预训练离线二进制分片、多进程预取、锁页内存 DMA 与有状态游标全链路图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 离线预处理与大块连续分片</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip-hi"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">消灭千万级碎 JSON / 小图片随机读</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">预分词压成连续二进制 Shard (.bin/.idx, mmap)</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">本地 NVMe SSD 预热缓存池</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">顺序大块拉取对象存储，打满 GB/s 磁盘吞吐</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="286" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="465" y="48" text-anchor="middle" class="da-title">② CPU Worker 预取与 DMA 重叠</text>
+   <rect x="338" y="66" width="254" height="56" rx="8" class="da-chip"/>
+   <text x="465" y="90" text-anchor="middle" class="da-mono-b">num_workers + persistent_workers</text>
+   <text x="465" y="110" text-anchor="middle" class="da-sub">绕开 GIL 提前拼好下 2~4 批样本且跨轮免重建进程</text>
+   <rect x="338" y="132" width="254" height="60" rx="8" class="da-chip-hi"/>
+   <text x="465" y="156" text-anchor="middle" class="da-mono-b">pin_memory=True + non_blocking=True</text>
+   <text x="465" y="176" text-anchor="middle" class="da-sub">锁住物理页供 PCIe DMA 引擎后台静默直拷显存</text>
+   <path d="M612 115 L640 115" class="da-arrow"/>
+   <rect x="644" y="20" width="222" height="190" rx="12" class="da-box da-green"/>
+   <text x="755" y="48" text-anchor="middle" class="da-title">③ 样本级有状态游标续读</text>
+   <rect x="660" y="66" width="190" height="56" rx="8" class="da-chip"/>
+   <text x="755" y="90" text-anchor="middle" class="da-mono-b">StatefulDataLoader 存游标</text>
+   <text x="755" y="110" text-anchor="middle" class="da-sub">记录精确到当前 step 的样本偏移号</text>
+   <rect x="660" y="132" width="190" height="60" rx="8" class="da-chip-hi"/>
+   <text x="755" y="156" text-anchor="middle" class="da-mono-b">重启 O(1) 跳回断点下一条 ✅</text>
+   <text x="755" y="176" text-anchor="middle" class="da-sub">零重复背旧题 · 零空跑十万步追进度</text>
+  </svg>`,
+  codeTitle:'生产级零等待 DataLoader 配置与每步数据饥饿耗时（data_time）监控埋点',
+  code:`loader = DataLoader(
+    dataset, batch_size=micro_batch, sampler=dist_sampler,
+    num_workers=4,                 # 每张 GPU 配 4 个 CPU 预取子进程（忌设过大撑爆主机内存！）
+    pin_memory=True,               # 分配锁页主机内存，解锁异步 DMA H2D 拷贝
+    persistent_workers=True,       # Epoch 切换时保留子进程与文件句柄，消灭首步百秒卡顿
+    prefetch_factor=2
+)
+t_end = time.perf_counter()
+for batch in loader:
+    data_wait_ms = (time.perf_counter() - t_end) * 1000         # 若 > 2ms 说明数据管道已拖慢 GPU！
+    x = batch["input_ids"].to(device, non_blocking=True)        # 异步拷贝与前一步收尾并行`,
+  pillars:[
+   ['🍎 为什么预训练绝不在训练时才调 Python 分词？','几万亿词元在线调正则分词会把昂贵的 GPU 节点变成慢速 CPU 文本服务器；离线一次性转成 uint16/uint32 内存映射数组（mmap），读取开销趋近于零！'],
+   ['🍎 多进程 Worker 的“Python 写时复制内存膨胀”巨坑','若 Dataset 里存了一个千万元素的原生 Python list，多进程读取修改引用计数会触发 Linux 页表 Copy-on-Write 把主机内存复制 N 份撑爆！必改用 NumPy/Torch Tensor 共享内存。'],
+   ['🍎 流式数据集各 Rank 步数必须严格对齐','按文件分片流式读取时，若 Rank 3 分到的文件略短提前触发 StopIteration 退出循环，其余 7 张卡进下一轮 AllReduce 就会当场死锁超时！'],
+   ['❌ 断点恢复空转追赶 vs ✅ 确定性随机索引','切忌重启后靠“空循环 next(iter) 十万次”追进度；用全局种子置换索引表 dataset[perm[global_step * B : (global_step+1) * B]] 可在 1 毫秒内直达任意步！']
+  ]
+ },
+ 'multinode-lab':{
+  title:'端到端工业级实景拆解：从单机跑通到多机联训的五道必验环境关卡与冒烟探针',
+  lead:'单机脚本能跑通只证明了数学逻辑没语法错；跨上多台物理机器后，会合发现、网卡选路、共享文件系统一致性、软件栈微版本对齐与僵尸进程清理只要漏掉一环，就会陷入长达数小时的无日志静默挂起。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="多机分布式训练启动握手、网卡绑定与统一存储预检五步流程图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 弹性会合协议（c10d Rendezvous）</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">各节点 torchrun 连向唯一 rdzv_endpoint</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">容忍节点先后启动时差，凑齐 nnodes 后统一发号</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip-hi"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">自动注入 RANK / LOCAL_RANK / WORLD_SIZE</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">严禁手写固定 node_rank 脚本以防弹性替换冲突</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② 5 秒钟冒烟探针先行验穿</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip-hi"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">加载百 GB 权重前先跑 1KB AllReduce</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">5 秒验明防火墙端口、RDMA GID 与网卡双向连通</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">打印全节点 CUDA / NCCL / 镜像指纹</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">杜绝某台机器驱动差一个小版本引发精度分叉</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 存储与日志分角色治理</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">共享并行盘 vs 本地盘严格区分</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">勿把分片检查点误写进容器临时层丢失</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">逐 Rank 独立标准错误日志文件</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">百进程报错不混刷覆盖，一眼定位首发异常 ✅</text>
+  </svg>`,
+  codeTitle:'正式拉起千亿大模型前必挂的 12 行多机通信与存储冒烟自检探针（Preflight Check）',
+  code:`import os, socket, torch, torch.distributed as dist
+
+def multinode_preflight(ckpt_dir: str):
+    local_rank = int(os.environ["LOCAL_RANK"])
+    torch.cuda.set_device(local_rank)
+    dist.init_process_group(backend="nccl")
+    # 1. 验证全集群 GPU 集合通信双向打通且数学求和精确等于 world_size * (world_size + 1) / 2
+    probe = torch.tensor([dist.get_rank() + 1.0], device="cuda")
+    dist.all_reduce(probe, op=dist.ReduceOp.SUM)
+    expected = dist.get_world_size() * (dist.get_world_size() + 1) / 2
+    assert abs(probe.item() - expected) < 1e-4, f"NCCL 集合对账异常: {probe.item()}"
+    # 2. 验证检查点目标挂载路径所有节点均可写且剩余配额充足
+    assert os.access(ckpt_dir, os.W_OK), f"{socket.gethostname()} 无法写入检查点目录 {ckpt_dir}"`,
+  pillars:[
+   ['🍎 LOCAL_RANK 与全局 RANK 千万不能混用！','Node 1 上的第 0 张卡全局 RANK=8，但机内物理显卡编号 LOCAL_RANK=0！若误写 set_device(rank)，第 2 台机器一启动就会报 Invalid device ordinal 崩溃。'],
+   ['🍎 上一轮残留僵尸进程占住显存与端口','训练异常中断后偶有孤儿 python/pt_data_worker 残留霸占 29500 端口或数 GB 显存；容器化按单作业生命周期销毁重建 Pod 是最干净的根治手段。'],
+   ['🍎 下载分词器/小配置防“百机并发冲垮源站”','机内由 local_rank==0 先下载解压，其余 7 个进程 dist.barrier() 等待直接读本地缓存，避免 1000 个进程同一毫秒去挤爆仓库或元数据锁！'],
+   ['❌ 只收 Rank 0 日志盲区 vs ✅ 全节点日志归集','很多时候 Rank 0 只打印了一句笼统的“Peer closed connection”，真正报段错误或 OOM 的堆栈全写在 Node 7 的 Rank 59 日志里！']
+  ]
+ },
+ 'checkpoint-recovery':{
+  title:'端到端工业级实景拆解：PyTorch DCP 分片异步存档、两阶段原子提交与扩缩卡弹性重分片',
+  lead:'千卡集群平均每隔一两天就会遇到光模块闪断或单卡 ECC 不可纠正错误。一套达到工业生产水准的检查点系统必须同时做到三件事：主循环停顿压进 1 秒内、任意时刻断电绝不写坏老存档、以及从 64 卡缩容到 48 卡时仍能自动重分片无缝加载！',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="PyTorch DCP 异步两阶段检查点落盘与跨拓扑弹性重分片恢复架构图">
+   <rect x="14" y="20" width="276" height="190" rx="12" class="da-box da-blue"/>
+   <text x="152" y="48" text-anchor="middle" class="da-title">① 阶段一：显存秒级快照 (&lt;1s)</text>
+   <rect x="30" y="66" width="244" height="56" rx="8" class="da-chip-hi"/>
+   <text x="152" y="90" text-anchor="middle" class="da-mono-b">GPU Shard → Host Pinned Memory</text>
+   <text x="152" y="110" text-anchor="middle" class="da-sub">利用 PCIe 高带宽瞬间冻结本步五位一体状态</text>
+   <rect x="30" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="152" y="156" text-anchor="middle" class="da-mono-b">主训练流立即解锁跑 step + 1</text>
+   <text x="152" y="176" text-anchor="middle" class="da-sub">GPU 算力利用率保持 >98% 零长时阻塞</text>
+   <path d="M294 115 L322 115" class="da-arrow"/>
+   <rect x="326" y="20" width="276" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="464" y="48" text-anchor="middle" class="da-title">② 阶段二：后台并行写 + 原子提交</text>
+   <rect x="342" y="66" width="244" height="56" rx="8" class="da-chip"/>
+   <text x="464" y="90" text-anchor="middle" class="da-mono-b">各 Rank 独立写 __0_0.distcp 分片</text>
+   <text x="464" y="110" text-anchor="middle" class="da-sub">打满多节点聚合存储带宽，无 Rank0 内存瓶颈</text>
+   <rect x="342" y="132" width="244" height="60" rx="8" class="da-chip-hi"/>
+   <text x="464" y="156" text-anchor="middle" class="da-mono-b">全员 fsync 屏障 → 原子 rename 指针</text>
+   <text x="464" y="176" text-anchor="middle" class="da-sub">写完 .metadata 后才替换 latest_step 标记 ✅</text>
+   <path d="M606 115 L634 115" class="da-arrow"/>
+   <rect x="638" y="20" width="228" height="190" rx="12" class="da-box da-green"/>
+   <text x="752" y="48" text-anchor="middle" class="da-title">③ 弹性变卡自动重分片（Reshard）</text>
+   <rect x="654" y="66" width="196" height="56" rx="8" class="da-chip-hi"/>
+   <text x="752" y="90" text-anchor="middle" class="da-mono-b">记录逻辑全局张量坐标偏移</text>
+   <text x="752" y="110" text-anchor="middle" class="da-sub">解耦保存时卡数与加载时卡数绑定</text>
+   <rect x="654" y="132" width="196" height="60" rx="8" class="da-chip"/>
+   <text x="752" y="156" text-anchor="middle" class="da-mono-b">64 卡存 → 48 卡读直接拼齐</text>
+   <text x="752" y="176" text-anchor="middle" class="da-sub">故障踢掉坏机器无需凑齐原卡数即刻续训 🎉</text>
+  </svg>`,
+  codeTitle:'PyTorch Distributed Checkpoint (DCP) 异步非阻塞落盘与原子指针切换范式',
+  code:`import os, torch.distributed as dist, torch.distributed.checkpoint as dcp
+from torch.distributed.checkpoint.state_dict import get_state_dict
+
+ckpt_future = None
+def trigger_async_checkpoint(model, optimizer, loader, step: int, root: str):
+    global ckpt_future
+    if ckpt_future is not None:
+        ckpt_future.result()                                    # 确保上一轮后台写盘已彻底落袋为安
+    model_sd, optim_sd = get_state_dict(model, optimizer)
+    state = {"model": model_sd, "optim": optim_sd, "step": step, "loader": loader.state_dict()}
+    tmp_dir, final_dir = f"{root}/step_{step}.tmp", f"{root}/step_{step}"
+    ckpt_future = dcp.async_save(state, checkpoint_id=tmp_dir)  # D2H 拷完秒返，后台线程异步写盘！`,
+  pillars:[
+   ['🍎 最优存档频率公式（Young-Daly 公式）','假设单次存档开销 C=2 秒、集群平均无故障间隔 MTBF=12 小时（43200 秒），理论最优保存间隔 T* ≈ √(2 · C · MTBF) ≈ 415 秒（约每 7 分钟存一次最省总卡时！）。'],
+   ['🍎 为什么普通 torch.save(FSDP_local_shard) 救不了急？','普通分片死绑当时的 World Size：一旦坏了 1 台机器只剩 7 台好机器，旧分片数量对不上根本没法加载，唯有带全局逻辑偏移元数据的 DCP 支持任意拓扑重切！'],
+   ['🍎 上次异步写盘未完前严禁覆盖主机缓冲','发起新一轮 async_save 前必须等待上一轮 future.result() 完成，否则两轮快照并发争抢同一片锁页内存池会把存档数据写花。'],
+   ['❌ 只测保存不测恢复反模式 vs ✅ 混沌恢复门禁','生产上线前必跑“第 50 步存档 → 强杀重拉跑至第 100 步”对比“连续跑满 100 步”的 Loss 差值，误差必须小于 1e-6 才算真正打通容错闭环！']
+  ]
+ },
+ 'training-performance':{
+  title:'端到端工业级实景拆解：MFU 模型算力利用率精算、Nsight 时间轴拆解与慢卡猎杀',
+  lead:'老板问“我们 128 张 H100 训 70B 模型到底跑出了硬件几成功力？”——千万别拿虚高的 nvidia-smi GPU-Util 100% 交差（死循环空等通信也是 100%！）。唯有用 MFU（模型算力利用率）与慢节点到达时间差做定量归因，才能把集群性能榨到极致。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="大模型训练 MFU 算力利用率核算与单步计算-通信-气泡拆解图">
+   <rect x="14" y="20" width="276" height="190" rx="12" class="da-box da-blue"/>
+   <text x="152" y="48" text-anchor="middle" class="da-title">① 黄金标尺：MFU 模型算力利用率</text>
+   <rect x="30" y="66" width="244" height="56" rx="8" class="da-chip-hi"/>
+   <text x="152" y="90" text-anchor="middle" class="da-mono-b">单卡每词有效训练算力 ≈ 6 · N_params</text>
+   <text x="152" y="110" text-anchor="middle" class="da-sub">前向 2N + 反向求激活梯度 2N + 求权重梯度 2N</text>
+   <rect x="30" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="152" y="156" text-anchor="middle" class="da-mono-b">MFU = 实测有效 TFLOPS / 硬件标称峰值</text>
+   <text x="152" y="176" text-anchor="middle" class="da-sub">千卡集群达到 42%~55% MFU 即属业界顶尖水准！</text>
+   <path d="M294 115 L322 115" class="da-arrow"/>
+   <rect x="326" y="20" width="276" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="464" y="48" text-anchor="middle" class="da-title">② 单步迭代耗时三大损耗拆解</text>
+   <rect x="342" y="66" width="244" height="56" rx="8" class="da-chip"/>
+   <text x="464" y="90" text-anchor="middle" class="da-mono-b">暴露通信 + 流水气泡 + 重计算税</text>
+   <text x="464" y="110" text-anchor="middle" class="da-sub">Profiler 看未重叠 NCCL 尾巴与 CPU 发射间隙</text>
+   <rect x="342" y="132" width="244" height="60" rx="8" class="da-chip-hi"/>
+   <text x="464" y="156" text-anchor="middle" class="da-mono-b">变长样本负载倾斜（Token Imbalance）</text>
+   <text x="464" y="176" text-anchor="middle" class="da-sub">按序列总算力动态配平各 DP 卡微批长度</text>
+   <path d="M606 115 L634 115" class="da-arrow"/>
+   <rect x="638" y="20" width="228" height="190" rx="12" class="da-box da-amber"/>
+   <text x="752" y="48" text-anchor="middle" class="da-title">③ 揪出拖慢全团的唯一慢卡</text>
+   <rect x="654" y="66" width="196" height="56" rx="8" class="da-chip"/>
+   <text x="752" y="90" text-anchor="middle" class="da-mono-b">63 卡通信等 80ms vs 1 卡等 2ms</text>
+   <text x="752" y="110" text-anchor="middle" class="da-sub">等通信最短的那张卡反而是计算最慢真凶！</text>
+   <rect x="654" y="132" width="196" height="60" rx="8" class="da-chip"/>
+   <text x="752" y="156" text-anchor="middle" class="da-mono-b">查散热降频 / PCIe 降速 / 慢盘</text>
+   <text x="752" y="176" text-anchor="middle" class="da-sub">替换单台灰故障节点，全团吞吐立涨 25% ✅</text>
+  </svg>`,
+  codeTitle:'架构师必背：5 行代码实时打印集群真实 MFU（模型浮点算力利用率）',
+  code:`def compute_mfu(params_count: float, tokens_per_sec_per_gpu: float, seq_len: int,
+                n_layers: int, d_model: int, gpu_peak_tflops: float = 989.0):
+    # 精确计入自注意力平方项: 每词每步有效算力 = 6*N + 12*L*d*S (不计入重计算冗余开销！)
+    flops_per_token = 6 * params_count + 12 * n_layers * d_model * seq_len
+    achieved_tflops = (flops_per_token * tokens_per_sec_per_gpu) / 1e12
+    return round(achieved_tflops / gpu_peak_tflops * 100, 2)     # 返回 MFU 百分比 (如 48.6%)`,
+  pillars:[
+   ['🍎 分清 MFU（有效模型算力）与 HFU（硬件实跑算力）','开启激活重计算多跑了一遍前向会使硬件实跑算力 HFU 看着很高，但那属于节省显存付出的额外代价，衡量端到端训练效率一律以不含重计算的 MFU 为准！'],
+   ['🍎 为什么 nvidia-smi 显示 GPU-Util 100% 毫无参考价值？','只要 GPU 上有哪怕 1 个线程束（比如 NCCL 轮询自旋等待远端网卡包）在跑，GPU-Util 就是 100%！必须看 SM Active、Tensor Core Pipe Busy 与实测 tok/s。'],
+   ['🍎 灰故障慢节点（Gray Failure）自动猎杀法','采集每步各 Rank 抵达集合通信前的纯计算耗时 P99：一旦某台机器温度超 83°C 触发降频或 PCIe 掉到 Gen3×4，立即摘除热备替换。'],
+   ['❌ 把前 5 步算进吞吐均值 vs ✅ 稳态窗口','首步包含 Triton/CUDA 内核编译、分配器建池与 NCCL 建环，耗时往往是稳态的 20 倍；性能基准必须跳过前 10~20 步预热再取百步中位数！']
   ]
  }
 };
