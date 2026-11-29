@@ -300,7 +300,7 @@ function showGlossaryPopover(anchorEl,entry){
 }
 
 function initInlineGlossary(article,signal){
- const skipSelector='pre,code,a,button,summary,figure,table,h1,h2,h3,h4,h5,h6,.glossary-term,.first-concept-term,.interactive,.position-lab,.callout>strong,.lecture-primer,.infra-insight-note';
+ const skipSelector='pre,code,a,button,summary,figure,table,h1,h2,h3,h4,h5,h6,.glossary-term,.first-concept-term,.interactive,.position-lab,.callout>strong,.lecture-primer,.infra-insight-note,.chapter-mastery-card';
  const seen=new Set();
  const blocks=article.querySelectorAll('.article-section > p, .article-section > ul > li, .article-section > ol > li, .knowledge-point > p, .knowledge-point > ul > li');
  for(const block of blocks){
@@ -386,7 +386,7 @@ function initReadingProgress(article,toolbar,signal){
  const remaining=document.createElement('span');remaining.className='reading-remaining';
  toolbar.appendChild(bar);toolbar.querySelector('.reading-display')?.prepend(remaining);
  // Count prose a reader actually meets: skip code listings and folded optional material.
- const prose=[...article.querySelectorAll('h1,h2,h3,h4,p,li,th,td,figcaption,blockquote')].filter(el=>!el.closest('pre,details:not([open]),.reading-toolbar,.chapter-compass,.lecture-primer,.infra-insight-note,li li,blockquote p,td p')).map(el=>el.textContent).join(' ');
+ const prose=[...article.querySelectorAll('h1,h2,h3,h4,p,li,th,td,figcaption,blockquote')].filter(el=>!el.closest('pre,details:not([open]),.reading-toolbar,.chapter-compass,.lecture-primer,.infra-insight-note,.chapter-mastery-card,li li,blockquote p,td p')).map(el=>el.textContent).join(' ');
  const total=Math.max(1,Math.round(readingMinutes(prose)));
  const key=location.pathname,chapterId=canonicalChapterFromPath(documentPathname());
  let shown='',markedDone=Boolean(readingResumeStore()[key]?.done);
@@ -536,14 +536,21 @@ function initChapterCompanionTools(article,toolbar,signal){
  const display=toolbar?.querySelector('.reading-display');
  if(!display)return;
  const added=[];
+ const calcBtn=document.createElement('button');
+ calcBtn.type='button';
+ calcBtn.className='reader-calc-btn';
+ calcBtn.dataset.openToolkit='1';
+ calcBtn.title='打开显存、并发容量速算器与硬件延迟比例尺';
+ calcBtn.textContent='速算';
+ calcBtn.addEventListener('click',()=>openInfraToolkitDialog('ai'),{signal});
  const glossaryBtn=document.createElement('button');
  glossaryBtn.type='button';
  glossaryBtn.dataset.openGlossary='1';
  glossaryBtn.title='打开基础设施白话术语词典';
  glossaryBtn.textContent='术语';
  glossaryBtn.addEventListener('click',()=>openGlossaryDialog(''),{signal});
- display.querySelector('[data-reader-large]')?.before(glossaryBtn);
- added.push(glossaryBtn);
+ display.querySelector('[data-reader-large]')?.before(calcBtn,glossaryBtn);
+ added.push(calcBtn,glossaryBtn);
  signal.addEventListener('abort',()=>added.forEach(p=>p.remove()),{once:true});
  if(!chapterId)return;
  const left=ensureToolbarLeftGroup(toolbar);
@@ -675,7 +682,7 @@ function initOutlineControls(signal){
   '<button type="button" data-outline-filter="basic">新手必读 · 基础必修 ('+basicCount+')</button>'+
   '<button type="button" data-outline-filter="spine">核心主干 ('+spineCount+')</button>'+
   '<button type="button" data-outline-filter="deep">专题深入 ('+deepCount+')</button></div>'+
-  '<div class="outline-tools-right"><input type="search" class="outline-search" placeholder="搜章节或编号（如 KV Cache）…" aria-label="按关键词筛选大纲章节"><button type="button" data-outline-expand>展开全部模块</button><button type="button" data-open-glossary>术语词典 ('+beginnerGlossary.length+')</button></div>'+
+  '<div class="outline-tools-right"><input type="search" class="outline-search" placeholder="搜章节或编号（如 KV Cache）…" aria-label="按关键词筛选大纲章节"><button type="button" data-outline-expand>展开全部模块</button><button type="button" data-open-toolkit>显存·容量速算尺</button><button type="button" data-open-glossary>术语词典 ('+beginnerGlossary.length+')</button></div>'+
   '<p class="outline-filter-status" aria-live="polite" hidden></p>';
  firstTree.before(bar);
 
@@ -732,6 +739,7 @@ function initOutlineControls(signal){
   detailsList.forEach(d=>{if(!d.hidden)d.open=allExpanded;});
   expandBtn.textContent=allExpanded?'收起全部模块':'展开全部模块';
  },{signal});
+ bar.querySelector('[data-open-toolkit]')?.addEventListener('click',()=>openInfraToolkitDialog('ai'),{signal});
  bar.querySelector('[data-open-glossary]')?.addEventListener('click',()=>openGlossaryDialog(''),{signal});
 }
 
@@ -876,6 +884,7 @@ function initLabsHub(done,inProgress,signal){
   applyLabFilter();
  },{signal});
  searchInput.addEventListener('input',applyLabFilter,{signal});
+ bar.querySelector('[data-open-toolkit]')?.addEventListener('click',()=>openInfraToolkitDialog('ai'),{signal});
  bar.querySelector('[data-open-glossary]')?.addEventListener('click',()=>openGlossaryDialog(''),{signal});
 }
 
@@ -964,6 +973,7 @@ function initProblemsHub(done,inProgress,signal){
   applyProblemFilter();
  },{signal});
  searchInput.addEventListener('input',applyProblemFilter,{signal});
+ bar.querySelector('[data-open-toolkit]')?.addEventListener('click',()=>openInfraToolkitDialog('ai'),{signal});
  bar.querySelector('[data-open-glossary]')?.addEventListener('click',()=>openGlossaryDialog(''),{signal});
 }
 
@@ -1036,14 +1046,14 @@ function initCollectionWorkbench(){
  collectionAbort?.abort();
  collectionAbort=new AbortController();
  const signal=collectionAbort.signal;
- document.querySelectorAll('.learning-workbench,.chapter-meta-badges,.outline-module-progress,.outline-controls,.stage-jump-rail,.labs-starter-shelf,.problem-triage-guide,.problem-meta-row,.interview-flashcard-tools').forEach(el=>el.remove());
+ document.querySelectorAll('.learning-workbench,.chapter-meta-badges,.outline-module-progress,.outline-controls,.stage-jump-rail,.labs-starter-shelf,.problem-triage-guide,.problem-meta-row,.interview-flashcard-tools,.decision-tree-hub').forEach(el=>el.remove());
  const path=documentPathname();
  const isHome=path==='/',isOutline=path==='/outline/',isRoadmap=path.startsWith('/roadmap/');
  const isLabs=path==='/labs/',isProblems=path==='/problems/',isInterview=path==='/interview/';
  if(isHome)initHomeInteractive(signal);
  const {done,inProgress,latest}=collectChapterStatus();
  if(isLabs)initLabsHub(done,inProgress,signal);
- if(isProblems)initProblemsHub(done,inProgress,signal);
+ if(isProblems){initProblemsHub(done,inProgress,signal);initDecisionTreeWidget(document.querySelector('.problem-triage-guide'),signal);}
  if(isInterview)initInterviewEnhancements(signal);
  if(!isHome&&!isOutline&&!isRoadmap)return;
  const courseRaw=readStore('infraguide-course-progress',null);
@@ -1072,7 +1082,10 @@ function initCollectionWorkbench(){
   }else if(!latest){
    resumeActions.push('<a class="workbench-resume-btn primary" href="'+escapeHTML(hostedPath('/courses/?deck=overview'))+'">先看 30 幕全景动画课 ↗</a>');
    resumeActions.push('<a class="workbench-resume-btn" href="'+escapeHTML(hostedPath('/track/cloud/'))+'">读第一课 C1.1 →</a>');
+   resumeActions.push('<button type="button" class="workbench-resume-btn" data-bench-toolkit>速算与延迟尺</button>');
    resumeActions.push('<button type="button" class="workbench-resume-btn" data-bench-glossary>白话术语词典</button>');
+  }else{
+   resumeActions.push('<button type="button" class="workbench-resume-btn" data-bench-toolkit>速算与延迟尺</button>');
   }
   const readPct=Math.min(100,Math.round(done.size/totalChapters*100));
   const coursePct=Math.min(100,Math.round(courseDone/60*100));
@@ -1087,6 +1100,7 @@ function initCollectionWorkbench(){
    '</div>';
   const anchor=isHome?document.querySelector('.infra-hero'):document.querySelector('.collection > .description');
   anchor?.after(bench);
+  bench.querySelector('[data-bench-toolkit]')?.addEventListener('click',()=>openInfraToolkitDialog('ai'),{signal});
   bench.querySelector('[data-bench-glossary]')?.addEventListener('click',()=>openGlossaryDialog(''),{signal});
  }
  if(!isOutline&&!isRoadmap)return;
@@ -1126,7 +1140,283 @@ function initCollectionWorkbench(){
   }
   initOutlineControls(signal);
  }
- if(isRoadmap)initRoadmapJumpRail(done,signal);
+ if(isRoadmap){
+  initRoadmapJumpRail(done,signal);
+  const myth=document.querySelector('.roadmap-mythbuster')||document.querySelector('.learning-workbench');
+  if(myth&&path==='/roadmap/')initDecisionTreeWidget(myth,signal);
+ }
+}
+
+const infraLatencyScaleRows=[
+ ['CPU 寄存器 / L1 缓存读取','0.5 ~ 1 ns','1 秒（伸手拿桌上的水杯）',8,'算子融合把逐元素操作留在寄存器里，省掉一切远程搬运'],
+ ['GPU 片上共享内存（SRAM）','~20 ~ 30 ns','30 秒（走到客厅冰箱）',18,'FlashAttention 与矩阵分块 Tiling 死守的超高速复用舞台'],
+ ['主机 DRAM / GPU HBM 显存单次寻址','~80 ~ 100 ns','1.5 分钟（下楼去小区快递柜）',28,'算得快不如搬得少：频繁落盘 HBM 会让 Tensor Core 九成时间饿肚子'],
+ ['机内 NVLink 跨卡同步往返','~1 ~ 2 µs','25 分钟（骑车去邻街超市）',42,'带宽达 900 GB/s，是高频层内张量并行（TP）唯一允许待的舒适圈'],
+ ['机间 RDMA / RoCE 高速网络往返','~2 ~ 5 µs','1 小时（跨区地铁通勤）',50,'带宽约 50 GB/s（比 NVLink 慢 18 倍），适合流水线 PP 与梯度归约'],
+ ['本机 NVMe SSD 随机读 4KB','~70 ~ 100 µs','1.1 天（坐跨省高铁出差）',64,'比内存慢上千倍！数据库必须靠内存缓冲池与联合覆盖索引少回表'],
+ ['同可用区（Same-AZ）VPC 网络 RTT','~250 ~ 400 µs','4 天（国内双飞短途旅行）',74,'微服务切忌在循环里串行发几十次 RPC，合并批量请求立省百毫秒'],
+ ['8B 模型在 80G 卡吐出 1 个词（TPOT）','~6 ~ 15 ms','3 ~ 6 个月（种一季庄稼等秋收）',86,'受限于把十几 GB 权重从 HBM 完整搬一遍，靠 INT4 量化与拼批分摊'],
+ ['跨地域 / 跨洋光缆网络往返（RTT）','~80 ~ 150 ms','3 ~ 5 年（完成一次本科学业！）',100,'物理光速铁律不可逾越：严禁把同步事务锁或 TP 通信横跨异地机房']
+];
+
+let activeToolkitDialog=null;
+function openInfraToolkitDialog(initialTab='ai'){
+ closeGlossaryPopover();
+ if(!activeToolkitDialog){
+  const dlg=document.createElement('dialog');
+  dlg.className='reader-dialog toolkit-dialog';
+  dlg.setAttribute('aria-labelledby','toolkit-dialog-title');
+  dlg.innerHTML='<div class="reader-dialog-head"><h2 id="toolkit-dialog-title">基础设施心算沙盘与延迟比例尺</h2><button type="button" data-toolkit-close aria-label="关闭速算工具">关闭 ×</button></div>'+
+   '<div class="toolkit-tabs" role="tablist" aria-label="心算工具切换">'+
+   '<button type="button" role="tab" class="active" data-tk-tab="ai" aria-selected="true">🧮 AI 显存与吞吐速算</button>'+
+   '<button type="button" role="tab" data-tk-tab="cloud" aria-selected="false">⚡ 云并发与错误预算</button>'+
+   '<button type="button" role="tab" data-tk-tab="scale" aria-selected="false">⏱️ 硬件延迟人类比例尺</button></div>'+
+   '<div class="toolkit-body">'+
+   '<section data-tk-panel="ai" class="toolkit-panel">'+
+   '<p class="toolkit-lead">点选模型规格与并发参数，即时核算在线推理显存、单流极限吐字速度与混合精度训练稳态账本：</p>'+
+   '<div class="tk-controls-grid">'+
+   '<label><span>模型参数量 Ψ</span><select data-ai-params><option value="1.5">1.5B（端侧轻量）</option><option value="8" selected>7B / 8B（主力单卡级）</option><option value="14">14B（中等均衡级）</option><option value="32">32B（高阶推理级）</option><option value="72">70B / 72B（旗舰多卡级）</option></select></label>'+
+   '<label><span>部署精度 / 量化</span><select data-ai-prec><option value="2" selected>BF16 / FP16（2 Bytes/参）</option><option value="1">FP8 / INT8（1 Byte/参）</option><option value="0.55">INT4 W4A16（含比例尺 ≈0.55 B/参）</option></select></label>'+
+   '<label><span>上下文长度 T</span><select data-ai-ctx><option value="4096">4K（常规对话）</option><option value="8192" selected>8K（标准长文）</option><option value="32768">32K（长文档/代码库）</option><option value="131072">128K（超长上下文）</option></select></label>'+
+   '<label><span>并发请求数 B</span><select data-ai-batch><option value="1">1（单用户极速流）</option><option value="8" selected>8（中小团队并发）</option><option value="32">32（线上高吞吐批）</option><option value="64">64（满载大并发）</option></select></label>'+
+   '<label class="tk-span-2"><span>目标单卡硬件规格（显存容量 · HBM 带宽）</span><select data-ai-gpu><option value="24,1000">24 GB · 1.0 TB/s（消费级旗舰卡）</option><option value="80,2039">80 GB · 2.0 TB/s（主流云训练/推理卡）</option><option value="80,3350" selected>80 GB · 3.35 TB/s（新一代 HBM3 旗舰卡）</option><option value="141,4800">141 GB · 4.8 TB/s（超大显存 HBM3e 卡）</option></select></label>'+
+   '</div>'+
+   '<div class="tk-results" data-ai-output></div>'+
+   '</section>'+
+   '<section data-tk-panel="cloud" class="toolkit-panel" hidden>'+
+   '<p class="toolkit-lead">基于 Little 定律（L = λ × W）与 Google SRE 多窗口错误预算模型，核算连接池下限与告警红线：</p>'+
+   '<div class="tk-controls-grid">'+
+   '<label><span>目标峰值请求率（QPS）</span><select data-cl-qps><option value="100">100 QPS</option><option value="500" selected>500 QPS</option><option value="2000">2,000 QPS</option><option value="10000">10,000 QPS</option></select></label>'+
+   '<label><span>单请求平均耗时（RT）</span><select data-cl-rt><option value="10">10 ms（纯内存/缓存命中）</option><option value="50" selected>50 ms（常规查库与RPC）</option><option value="250">250 ms（跨服务慢查询）</option><option value="1500">1,500 ms（外部慢接口/AI调用）</option></select></label>'+
+   '<label class="tk-span-2"><span>承诺月度可用性目标（30 天 SLO）</span><select data-cl-slo><option value="0.99">99.0%（两个 9 · 内部工具级）</option><option value="0.999" selected>99.9%（三个 9 · 标准核心在线服务）</option><option value="0.9995">99.95%（三个半 9 · 高可靠交易网关）</option><option value="0.9999">99.99%（四个 9 · 金融/核心底座级）</option></select></label>'+
+   '</div>'+
+   '<div class="tk-results" data-cl-output></div>'+
+   '</section>'+
+   '<section data-tk-panel="scale" class="toolkit-panel" hidden>'+
+   '<p class="toolkit-lead">人脑对“纳秒”和“微秒”毫无体感——把 <b>1 纳秒等比放大为人类 1 秒</b>，所有系统架构取舍瞬间一目了然：</p>'+
+   '<div class="tk-scale-list">'+infraLatencyScaleRows.map(([name,real,human,pct,law])=>
+    '<div class="tk-scale-row"><div class="tk-scale-top"><strong>'+escapeHTML(name)+'</strong><span><b>'+escapeHTML(real)+'</b><em>≈ '+escapeHTML(human)+'</em></span></div>'+
+    '<div class="tk-scale-bar"><i style="width:'+pct+'%"></i></div><small>'+escapeHTML(law)+'</small></div>').join('')+'</div>'+
+   '</section></div>';
+
+  const close=()=>{dlg.close();if(!document.querySelector('dialog.reader-dialog[open]'))document.body.classList.remove('reader-modal-open');};
+  dlg.querySelector('[data-toolkit-close]').addEventListener('click',close);
+  dlg.addEventListener('close',()=>{if(!document.querySelector('dialog.reader-dialog[open]'))document.body.classList.remove('reader-modal-open');});
+  dlg.addEventListener('click',e=>{if(e.target===dlg){const b=dlg.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)close();}});
+
+  const renderAI=()=>{
+   const psi=Number(dlg.querySelector('[data-ai-params]').value);
+   const bytesPerParam=Number(dlg.querySelector('[data-ai-prec]').value);
+   const ctx=Number(dlg.querySelector('[data-ai-ctx]').value);
+   const batch=Number(dlg.querySelector('[data-ai-batch]').value);
+   const [gpuMem,gpuBw]=dlg.querySelector('[data-ai-gpu]').value.split(',').map(Number);
+   const weightGB=psi*bytesPerParam;
+   // GQA-aware KV cache approximation (~16 KB/token per 1B params in BF16, scaled if FP8 selected)
+   const kvBytesPerTokPerB=bytesPerParam<=1?9200:16384;
+   const kvGB=(psi*kvBytesPerTokPerB*ctx*batch)/1e9;
+   const overheadGB=Math.max(1.2,(weightGB+kvGB)*0.12);
+   const inferTotalGB=weightGB+kvGB+overheadGB;
+   const inferCards=Math.max(1,Math.ceil(inferTotalGB/(gpuMem*0.9)));
+   const singleDecodeTokPerSec=Math.round((gpuBw/(weightGB/inferCards))*0.78);
+   const trainSteadyGB=psi*16;
+   const trainMinCards=Math.max(1,Math.ceil((trainSteadyGB*1.25)/(gpuMem*0.88)));
+   const wPct=Math.min(88,Math.max(8,Math.round(weightGB/inferTotalGB*100)));
+   const kvPct=Math.min(88,Math.max(6,Math.round(kvGB/inferTotalGB*100)));
+   dlg.querySelector('[data-ai-output]').innerHTML=
+    '<div class="tk-kpi-grid">'+
+    '<div class="tk-kpi"><span>在线推理总显存预算</span><strong>'+inferTotalGB.toFixed(1)+' GB</strong><small>权重 '+weightGB.toFixed(1)+'G + KV 缓存 '+kvGB.toFixed(1)+'G + 运行余量 '+overheadGB.toFixed(1)+'G</small></div>'+
+    '<div class="tk-kpi"><span>推荐最少推理卡数</span><strong>'+inferCards+' 张 × '+gpuMem+'G</strong><small>'+(inferCards===1?'单卡可装下，优先开 PagedAttention 提并发':'单卡装不下，需开 TP='+inferCards+' 张量并行切分')+'</small></div>'+
+    '<div class="tk-kpi"><span>单流 Decode 估算速度</span><strong>~'+singleDecodeTokPerSec+' tok/s</strong><small>受限于 HBM 带宽（理论上限 = 带宽 ÷ 权重字节）</small></div>'+
+    '<div class="tk-kpi"><span>若做 BF16 全参训练稳态</span><strong>'+trainSteadyGB.toFixed(0)+' GB（16Ψ）</strong><small>含激活至少需 <b>'+trainMinCards+' 张</b> '+gpuMem+'G 卡开 FSDP/ZeRO</small></div>'+
+    '</div>'+
+    '<div class="tk-stack-bar" aria-label="推理显存构成比例"><i class="seg-w" style="width:'+wPct+'%" title="模型权重"></i><i class="seg-kv" style="width:'+kvPct+'%" title="KV Cache"></i><i class="seg-oh" style="flex:1" title="激活与框架余量"></i></div>'+
+    '<div class="tk-legend"><span><b class="dot-w"></b>模型权重（'+wPct+'%）</span><span><b class="dot-kv"></b>KV Cache（'+kvPct+'%）</span><span><b class="dot-oh"></b>工作区余量</span><a href="'+escapeHTML(hostedPath('/article/gpu-memory/'))+'">原理：A2.3 显存预算 →</a><a href="'+escapeHTML(hostedPath('/article/model-serving/'))+'">A3.4 推理缓存 →</a></div>';
+  };
+
+  const renderCloud=()=>{
+   const qps=Number(dlg.querySelector('[data-cl-qps]').value);
+   const rtMs=Number(dlg.querySelector('[data-cl-rt]').value);
+   const slo=Number(dlg.querySelector('[data-cl-slo]').value);
+   const inFlight=qps*(rtMs/1000);
+   const safePool=Math.max(4,Math.ceil(inFlight*1.6));
+   const errRate=1-slo;
+   const monthMins=30*24*60*errRate;
+   const fastBurnErrPct=(errRate*14.4*100);
+   const badPerMillion=Math.round(1e6*errRate);
+   dlg.querySelector('[data-cl-output]').innerHTML=
+    '<div class="tk-kpi-grid">'+
+    '<div class="tk-kpi"><span>稳态同时在途请求数（L=λW）</span><strong>'+inFlight.toFixed(1)+' 个</strong><small>并发槽位若低于 '+Math.ceil(inFlight)+'，请求必定开始排队积压</small></div>'+
+    '<div class="tk-kpi"><span>建议最小线程/连接池总容量</span><strong>'+safePool+' 槽位</strong><small>已预留 60% 波峰缓冲；注意若 RT 恶化 5 倍需同步限流！</small></div>'+
+    '<div class="tk-kpi"><span>30 天允许累计故障预算</span><strong>'+(monthMins>=1?monthMins.toFixed(1)+' 分钟':(monthMins*60).toFixed(0)+' 秒')+'</strong><small>每 100 万笔有效请求最多允许失败 '+badPerMillion.toLocaleString()+' 笔</small></div>'+
+    '<div class="tk-kpi"><span>14.4× 紧急呼叫错误率红线</span><strong>'+fastBurnErrPct.toFixed(2)+'%</strong><small>1h 与 5m 双窗口错误率同超此值应在 2 小时内烧穿月预算前报警</small></div>'+
+    '</div>'+
+    '<div class="tk-legend"><span>架构警示：切勿让单事务包含慢外部调用拉长 RT</span><a href="'+escapeHTML(hostedPath('/article/concurrency-pools/'))+'">原理：P0.3 并发与连接池 →</a><a href="'+escapeHTML(hostedPath('/article/slo/'))+'">C9.1 错误预算与燃烧率 →</a></div>';
+  };
+
+  dlg.querySelectorAll('[data-ai-params],[data-ai-prec],[data-ai-ctx],[data-ai-batch],[data-ai-gpu]').forEach(el=>el.addEventListener('change',renderAI));
+  dlg.querySelectorAll('[data-cl-qps],[data-cl-rt],[data-cl-slo]').forEach(el=>el.addEventListener('change',renderCloud));
+  dlg._selectTab=tabId=>{
+   dlg.querySelectorAll('[data-tk-tab]').forEach(b=>{
+    const on=b.dataset.tkTab===tabId;
+    b.classList.toggle('active',on);
+    b.setAttribute('aria-selected',String(on));
+   });
+   dlg.querySelectorAll('[data-tk-panel]').forEach(p=>{p.hidden=p.dataset.tkPanel!==tabId;});
+  };
+  dlg.querySelector('.toolkit-tabs').addEventListener('click',e=>{
+   const b=e.target.closest('[data-tk-tab]');
+   if(b)dlg._selectTab(b.dataset.tkTab);
+  });
+  dlg.querySelector('.toolkit-body').addEventListener('click',e=>{
+   if(e.target.closest('a[href]'))close();
+  });
+  renderAI();
+  renderCloud();
+  document.body.appendChild(dlg);
+  activeToolkitDialog=dlg;
+ }
+ activeToolkitDialog._selectTab(initialTab||'ai');
+ document.body.classList.add('reader-modal-open');
+ if(!activeToolkitDialog.open)activeToolkitDialog.showModal();
+}
+
+const decisionTreesData=[
+ {
+  id:'ai-train',label:'大模型训练并行选型',
+  start:'q1',
+  nodes:{
+   q1:{q:'单张 GPU 装得下“参数量 × 16 字节”的混合精度稳态训练状态吗？（例如 7B 需约 112GB）',opts:[
+    ['装得下（小模型或 LoRA 微调）','q2_fit'],
+    ['装不下（7B~70B+ 全参预训练/微调）','q2_big']
+   ]},
+   q2_fit:{q:'训练时主要遇到的是吞吐不够快，还是长文本序列把激活值撑爆了？',opts:[
+    ['吞吐慢，想用多卡线性加速','res_ddp'],
+    ['长序列（8K~32K+）前向激活报 OOM','res_ckpt']
+   ]},
+   q2_big:{q:'你的算力集群属于单机多卡（NVLink 互联），还是跨多机百卡规模？',opts:[
+    ['单机 8 卡或少量节点（≤32B 模型）','res_fsdp'],
+    ['多机大规模集群（70B+ 旗舰模型）','res_3d']
+   ]},
+   res_ddp:{done:true,title:'推荐方案：标准 DDP 数据并行 + 梯度桶重叠',detail:'每卡保留完整状态，反向传播边算边桶化 AllReduce 梯度，配置最简、通信损耗最低；注意设好 sampler.set_epoch 与 LOCAL_RANK 绑卡。',ch:'ddp-code',chTitle:'A2.4 写对一份 DDP 训练程序'},
+   res_ckpt:{done:true,title:'推荐方案：FlashAttention + 激活重计算（Checkpointing）+ 融合交叉熵',detail:'用片上在线 Softmax 消除 O(T²) 注意力矩阵，前向只存块入口激活（省 70% 激活显存），输出头用融合线性交叉熵削平 Logits 峰值。',ch:'flash-attention-io',chTitle:'A1.9 FlashAttention 与分块'},
+   res_fsdp:{done:true,title:'推荐方案：FSDP / ZeRO-2 或 ZeRO-3 分片数据并行',detail:'将 12Ψ 优化器状态、梯度乃至权重均分到 8 张卡（7B 单卡稳态骤降至 ~14GB），配合异步 AllGather 预取隐藏通信延迟，免去侵入改模型层代码。',ch:'distributed-training',chTitle:'A2.2 并行策略：DDP、FSDP、TP 与 PP'},
+   res_3d:{done:true,title:'推荐方案：机内 TP + 机间 1F1B PP + 外层 FSDP/ZeRO-1（3D 并行）',detail:'高频同步的张量并行（TP≤8）严格锁在机内 900GB/s NVLink 域；跨机慢速网卡走微批流水线（PP）只传薄激活；最外层套数据并行扩全局吞吐。',ch:'tensor-parallel-math',chTitle:'A1.10 张量与流水线并行推导'}
+  }
+ },
+ {
+  id:'ai-serve',label:'在线推理延迟与显存调优',
+  start:'q1',
+  nodes:{
+   q1:{q:'当前线上模型服务最刺痛用户的核心瓶颈是哪一项？',opts:[
+    ['首字太慢（TTFT 动辄几秒）','q2_ttft'],
+    ['吐字卡顿（TPOT 慢于阅读速度）','q2_tpot'],
+    ['并发稍微一高就爆显存（OOM）','res_kv']
+   ]},
+   q2_ttft:{q:'输入提示词是“多轮共享长系统提示/文档”，还是“每次全新的超长输入”？',opts:[
+    ['大量重复系统提示词、工具定义或多轮前缀','res_prefix'],
+    ['全新长文涌入且阻塞了同卡正在生成的请求','res_prefill']
+   ]},
+   q2_tpot:{q:'观察监控，当前单卡并发批大小（Batch）处于低水位还是满载水位？',opts:[
+    ['并发很低（B=1~4），GPU 算力空转卡在读权重带宽','res_spec'],
+    ['并发极高（B>64），算力与带宽双双过载排队','res_goodput']
+   ]},
+   res_prefix:{done:true,title:'推荐方案：开启前缀缓存复用（Prefix Caching / RadixAttention）',detail:'直接零拷贝复用相同系统提示词与多轮历史的物理 KV 块，省掉成千上万词元的重复 Prefill 矩阵乘，首字延迟立降数倍。',ch:'model-serving',chTitle:'A3.4 Prefill、Decode 与 KV Cache'},
+   res_prefill:{done:true,title:'推荐方案：Chunked Prefill（分块预填充）+ FP8 算力量化 / PD 分离',detail:'将超长提示词切块交错调度防卡死在途 Decode；大吞吐计算受限区启用硬件原生 W8A8（FP8）翻倍 Tensor Core 算力，高负载下拆分为独立 Prefill 与 Decode 池。',ch:'inference-performance',chTitle:'A3.6 推理性能口径与调度'},
+   res_spec:{done:true,title:'推荐方案：W4A16 权重量化省带宽 + 无损推测解码（Speculative Decoding）',detail:'4-bit 打包权重直接砍掉 ~70% HBM 搬运字节；再配小草稿模型连猜多词交大模型单步并行验真，数学分布 100% 无损且单流提速约 2 倍。',ch:'speculative-decoding',chTitle:'A3.9 推测解码与无损验证'},
+   res_goodput:{done:true,title:'推荐方案：收紧单实例 max_num_seqs 并发上限 + 网关准入限流',detail:'越过延迟拐点（Knee Point）盲目攒大 Batch 只会让全员违约；按 P99 TPOT 红线锁定单卡最佳并发水位并扩容副本数。',ch:'inference-performance',chTitle:'A3.6 统一 TTFT、TPOT 与 Goodput'},
+   res_kv:{done:true,title:'推荐方案：PagedAttention 分页块管理 + GQA 模型 + KV Cache FP8 量化',detail:'消除连续预分配的 60%+ 显存碎片，利用 GQA 省掉 75% 键值头，再将历史 KV 压至 8 位存储，单卡最大并发连接数可翻 3~5 倍。',ch:'attention-mechanics',chTitle:'A1.3 Attention 深入推导与 GQA'}
+  }
+ },
+ {
+  id:'cloud-debug',label:'云服务慢与网络报错定位',
+  start:'q1',
+  nodes:{
+   q1:{q:'线上告警发生时，客户端看到的是明确连接/状态码报错，还是请求极慢？',opts:[
+    ['明确报错（Timeout / Refused / 502）','q2_err'],
+    ['请求巨慢，但登机看整机 CPU 却很闲（<15%）','q2_slow']
+   ]},
+   q2_err:{q:'报错的具体形态与出现时机是什么？',opts:[
+    ['毫秒级秒回 Connection refused','res_refused'],
+    ['卡住几秒后报 Connection timed out','res_timeout'],
+    ['仅在滚动发版或缩容期间偶发 502 / Reset','res_drain']
+   ]},
+   q2_slow:{q:'慢请求是单容器呈现规律性百毫秒毛刺，还是并发一高全员挂起等待？',opts:[
+    ['宿主机空闲，唯独容器内接口周期性卡顿','res_throttle'],
+    ['QPS 卡在固定上限，线程全停在等待栈上','res_lock']
+   ]},
+   res_refused:{done:true,title:'定位结论：四层网络与安全组全通！问题出在目标监听端口',detail:'对端内核亲自回了 RST 包，说明路由和防火墙没拦；立刻在目标容器跑 ss -lntp 核查进程是否存活、端口是否写错或误绑在了 127.0.0.1。',ch:'vpc-network',chTitle:'C2.1 云网络路由、安全组与回包'},
+   res_timeout:{done:true,title:'定位结论：数据包在去程或回程被静默丢弃（Drop）',detail:'重点核查子网路由表最长前缀匹配、目标安全组入站白名单、无状态网络 ACL 是否漏放回程临时高端口，或跨节点 CNI 隧道 MTU 分片黑洞。',ch:'vpc-network',chTitle:'C2.1 云网络全链路排查'},
+   res_drain:{done:true,title:'定位结论：EndpointSlice 摘流与容器 SIGTERM 退出异步竞态',detail:'老容器收到停止信号秒关监听，但网关/kube-proxy 转发列表尚未同步剔除该 IP。务必配齐 Readiness 探针 + preStop 延迟等待 + 进程内优雅连接排空。',ch:'kubernetes-basics',chTitle:'C4.2 Kubernetes 调谐与优雅终止'},
+   res_throttle:{done:true,title:'定位结论：容器 cgroup CPU Quota 耗尽触发内核周期性冻结',detail:'多线程服务配了过低的 resources.limits.cpu，几毫秒烧光 100ms 周期额度后全进程被内核硬暂停；核查 cpu.stat 中 nr_throttled 指标并放宽/移除低 CPU Limit。',ch:'linux-resource',chTitle:'P0.1 为什么机器空闲程序仍很慢'},
+   res_lock:{done:true,title:'定位结论：数据库连接池耗尽、热点行锁排队或下游同步阻塞',detail:'对比墙钟时间远大于进程 CPU 时间：严查事务块内是否夹杂了外部慢 RPC 拉长行锁持有时间，或联合索引失效触发全表扫描拖死连接池。',ch:'database-index-locks',chTitle:'C3.2 数据库索引、事务与锁等待'}
+  }
+ },
+ {
+  id:'agent-arch',label:'Agent 权限与幂等恢复设计',
+  start:'q1',
+  nodes:{
+   q1:{q:'你的 Agent 工具调用会执行哪一类外部动作？',opts:[
+    ['运行模型动态生成的 Python / Shell 代码','res_sandbox'],
+    ['修改业务状态（扣款、改库、发工单、删资源）','q2_write'],
+    ['纯只读检索内部知识库与业务报表','res_rag']
+   ]},
+   q2_write:{q:'执行过程中最担心遇到越权诱导，还是超时重启引发重复执行/半途卡死？',opts:[
+    ['外部邮件/网页间接提示词注入诱导越权改数据','res_auth'],
+    ['工具已生效但回包断连/容器重启，怕扣两次钱或丢进度','res_recover']
+   ]},
+   res_sandbox:{done:true,title:'架构处方：微虚拟机强隔离沙箱 + 封禁云元数据 IP + 进程树硬限额',detail:'绝不在宿主进程裸跑生成代码；放入独立内核沙箱（MicroVM / gVisor），只读挂载根文件系统，设死 memory.max 与 pids.max，并默认拦截 169.254.169.254 与外网出口。',ch:'agent-sandbox',chTitle:'G3 Agent 沙箱隔离与生命周期'},
+   res_auth:{done:true,title:'架构处方：服务端确定性策略拦截 + 最小作用域令牌 + 参数意图绑定审批',detail:'永不把提示词当安全边界！按单任务签发限时最小权限凭证，高危写操作的人工审批票据必须密码学绑定具体目标 ID 与金额摘要，提交前二次验签防篡改。',ch:'agent-security',chTitle:'G2 Agent 权限边界与意图绑定'},
+   res_recover:{done:true,title:'架构处方：预写持久意图 + 全局透传 op_id 同事务回执 + 确定性重放工作流',detail:'发请求前先落盘唯一 op_id，接收方将“改业务表 + 写去重回执”包入同一本地原子事务；崩溃恢复时先对账权威回执并按确定性事件历史续跑，最后独立核验真实产物结案。',ch:'agent-recovery',chTitle:'G4 持久化、幂等与崩溃恢复'},
+   res_rag:{done:true,title:'架构处方：BM25 + 向量混合召回 + 交付前源库 ACL 二次验权与引用溯源',detail:'用稀疏+稠密双路 RRF 融合兼顾专有词与语义；将片段塞进提示词前必须核验当前提问者文档读权限与最新生效版本号，强制输出可核查段落引用。',ch:'agent-retrieval',chTitle:'G8 检索增强、权限复检与证据交付'}
+  }
+ }
+];
+
+function initDecisionTreeWidget(anchor,signal){
+ if(!anchor||typeof anchor.after!=='function')return;
+ const box=document.createElement('section');
+ box.className='decision-tree-hub';
+ box.setAttribute('aria-label','交互式架构选型与排障决策树');
+ let treeIdx=0,history=[];
+ box.innerHTML='<div class="dt-head"><div><span class="dt-badge">交互决策树</span><strong>遇到具体架构选型或线上异常？点选 2 步直达工程处方</strong></div>'+
+  '<div class="dt-tabs" role="tablist">'+decisionTreesData.map((t,i)=>
+   '<button type="button" role="tab" class="'+(i===0?'active':'')+'" data-dt-tree="'+i+'">'+escapeHTML(t.label)+'</button>').join('')+'</div></div>'+
+  '<div class="dt-stage" data-dt-stage></div>';
+
+ const stage=box.querySelector('[data-dt-stage]');
+ function renderStep(){
+  const tree=decisionTreesData[treeIdx];
+  const curId=history.length?history[history.length-1].next:tree.start;
+  const node=tree.nodes[curId];
+  const trailHTML=history.length
+   ?'<div class="dt-trail"><span>已选条件：'+history.map(h=>'<b>'+escapeHTML(h.choice)+'</b>').join(' → ')+'</span><button type="button" data-dt-reset>↺ 重新选择</button></div>'
+   :'';
+  if(node.done){
+   stage.innerHTML=trailHTML+
+    '<div class="dt-result"><strong>✅ '+escapeHTML(node.title)+'</strong><p>'+escapeHTML(node.detail)+'</p>'+
+    '<div class="dt-result-actions"><a class="btn" href="'+escapeHTML(hostedPath('/article/'+node.ch+'/'))+'">深入阅读：'+escapeHTML(node.chTitle)+' →</a>'+
+    '<button type="button" class="btn secondary" data-dt-back>← 返回上一步</button></div></div>';
+  }else{
+   stage.innerHTML=trailHTML+
+    '<div class="dt-question"><p>Q'+(history.length+1)+'. '+escapeHTML(node.q)+'</p><div class="dt-options">'+
+    node.opts.map(([label,next])=>'<button type="button" class="dt-opt-btn" data-dt-next="'+escapeHTML(next)+'" data-dt-label="'+escapeHTML(label)+'"><span>'+escapeHTML(label)+'</span><b>→</b></button>').join('')+
+    '</div></div>';
+  }
+ }
+ box.addEventListener('click',e=>{
+  const tBtn=e.target.closest('[data-dt-tree]');
+  if(tBtn){
+   treeIdx=Number(tBtn.dataset.dtTree);history=[];
+   box.querySelectorAll('[data-dt-tree]').forEach((b,i)=>b.classList.toggle('active',i===treeIdx));
+   renderStep();return;
+  }
+  const opt=e.target.closest('[data-dt-next]');
+  if(opt){history.push({choice:opt.dataset.dtLabel,next:opt.dataset.dtNext});renderStep();return;}
+  if(e.target.closest('[data-dt-reset]')){history=[];renderStep();return;}
+  if(e.target.closest('[data-dt-back]')){history.pop();renderStep();}
+ },{signal});
+ renderStep();
+ anchor.after(box);
 }
 
 const chapterLecturePrimers={
@@ -2431,7 +2721,86 @@ function initLectureEnhancements(article,signal){
    injected.push(note);
   }
  }
+ initChapterMasteryCard(article,chapterId,injected,signal);
  signal?.addEventListener?.('abort',()=>injected.forEach(el=>el.remove()),{once:true});
+}
+
+function initChapterMasteryCard(article,chapterId,injected,signal){
+ const anchor=article.querySelector(':scope > .chapter-connection');
+ const checkLabels=[...article.querySelectorAll('#self-check .checklist label')];
+ if(!anchor||!checkLabels.length||typeof anchor.before!=='function')return;
+ article.querySelectorAll('.chapter-mastery-card').forEach(el=>el.remove());
+
+ const items=checkLabels.map(lbl=>{
+  const inp=lbl.querySelector('input[data-check]');
+  return inp?{inp,text:lbl.textContent.trim()}:null;
+ }).filter(Boolean);
+ if(!items.length)return;
+
+ const hasExercise=Boolean(article.querySelector('#transfer-practice'));
+ const hasReview=Boolean(article.querySelector('.guided-review, #concept-path'));
+ const card=document.createElement('section');
+ card.className='chapter-mastery-card';
+ card.setAttribute('aria-label','本章核心通关自检与实战练习');
+
+ function syncCard(){
+  const doneCount=items.filter(x=>x.inp.checked).length;
+  const allCleared=doneCount===items.length;
+  card.classList.toggle('is-cleared',allCleared);
+  const badge=card.querySelector('[data-mastery-status]');
+  if(badge)badge.textContent=allCleared?'🎉 已通关本章 ('+doneCount+'/'+items.length+')':'已掌握 '+doneCount+' / '+items.length;
+  card.querySelectorAll('[data-mastery-idx]').forEach((btn,idx)=>{
+   const on=Boolean(items[idx]?.inp.checked);
+   btn.classList.toggle('is-checked',on);
+   btn.setAttribute('aria-pressed',String(on));
+  });
+ }
+
+ card.innerHTML='<div class="mastery-head"><div><span class="mastery-eyebrow">CHAPTER CHECKPOINT</span><h2>读完自测：不看正文，你能讲清这 '+items.length+' 件事吗？</h2></div><span class="mastery-status-pill" data-mastery-status></span></div>'+
+  '<div class="mastery-list">'+items.map((item,i)=>
+   '<button type="button" class="mastery-item" data-mastery-idx="'+i+'" aria-pressed="'+Boolean(item.inp.checked)+'"><span class="mastery-box" aria-hidden="true">✓</span><span class="mastery-text">'+escapeHTML(item.text)+'</span></button>'
+  ).join('')+'</div>'+
+  '<div class="mastery-foot"><span>点击条目即可打卡保存 · 趁热打铁巩固吸收：</span><div class="mastery-actions">'+
+  (hasExercise?'<button type="button" data-mastery-open="exercise">✍️ 做一道迁移演算题 ↓</button>':'')+
+  (hasReview?'<button type="button" data-mastery-open="review">🎯 面试追问与概念复盘 ↓</button>':'')+
+  '<button type="button" data-mastery-open="toolkit">🧮 显存·容量速算尺</button></div></div>';
+
+ anchor.before(card);
+ injected.push(card);
+ syncCard();
+
+ card.addEventListener('click',e=>{
+  const itemBtn=e.target.closest('[data-mastery-idx]');
+  if(itemBtn){
+   const target=items[Number(itemBtn.dataset.masteryIdx)]?.inp;
+   if(target){
+    target.checked=!target.checked;
+    target.dispatchEvent(new Event('change',{bubbles:true}));
+    syncCard();
+   }
+   return;
+  }
+  const act=e.target.closest('[data-mastery-open]')?.dataset.masteryOpen;
+  if(!act)return;
+  if(act==='toolkit'){
+   const isCloud=/^(cloud|linux|virtual|concurrency|distributed-systems|vpc|network|tcp|training-storage|database|cache|storage|mysql|container|k8s|kubernetes-basics|scheduling|config|control-plane|serverless|message|delivery|terraform|gitops|iam|elasticity|slo|observability|incident|resilience)/.test(chapterId||'');
+   openInfraToolkitDialog(isCloud?'cloud':'ai');
+   return;
+  }
+  const practice=article.querySelector('#chapter-practice');
+  if(practice)practice.open=true;
+  if(act==='exercise'){
+   article.querySelector('#transfer-practice')?.scrollIntoView({behavior:'smooth',block:'center'});
+  }else if(act==='review'){
+   const cr=article.querySelector('.concept-review');
+   if(cr)cr.open=true;
+   (article.querySelector('.guided-review')||cr||practice)?.scrollIntoView({behavior:'smooth',block:'center'});
+  }
+ },{signal});
+
+ document.addEventListener('change',e=>{
+  if(e.target?.matches?.('#self-check input[data-check]'))syncCard();
+ },{signal});
 }
 
 let sharedBackToTopBtn=null;
