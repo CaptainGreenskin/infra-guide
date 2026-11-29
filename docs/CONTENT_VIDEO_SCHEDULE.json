@@ -1,6 +1,6 @@
 {
   "program": "InfraGuide Continuous Text Content Maturity & Narrated Video Course Construction",
-  "updated_at": "2026-11-29T20:54:00+08:00",
+  "updated_at": "2026-11-29T21:16:00+08:00",
   "cadence_cron": "*/30 * * * *",
   "principles": [
     "100% native original InfraGuide content and visuals — never link or associate external third-party open-source repositories.",
@@ -43,24 +43,18 @@
       "quantization-serving",
       "speculative-decoding",
       "ai-lifecycle",
-      "training-lab"
+      "training-lab",
+      "linux-resource",
+      "virtual-memory-oom",
+      "concurrency-pools",
+      "distributed-systems",
+      "cloud-compute",
+      "vpc-network",
+      "network-diagnosis",
+      "tcp-event-loop",
+      "training-storage"
     ],
     "pending_batches": [
-      {
-        "batch_id": "text-batch-5",
-        "title": "系统前置基础、计算与云网络（P0 + C1 + C2 共 9 章）",
-        "chapters": [
-          "linux-resource",
-          "virtual-memory-oom",
-          "concurrency-pools",
-          "distributed-systems",
-          "cloud-compute",
-          "vpc-network",
-          "network-diagnosis",
-          "tcp-event-loop",
-          "training-storage"
-        ]
-      },
       {
         "batch_id": "text-batch-6",
         "title": "数据库、缓存与存储高可用（C3 全部 5 章 + C4 前 4 章）",

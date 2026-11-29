@@ -5311,7 +5311,7 @@ def speculative_verify_step(draft_tokens, q_probs, p_probs):
     return blockers`,
   pillars:[
    ['🍎 分词器与 Chat Template 错配是线上隐形头号事故','模型权重升到了 v2，推理网关却还套着 v1 的特殊结束符 `<|eot_id|>` 模板——模型永远识别不到停止符一路狂吐胡话直到撞满 max_tokens！'],
-   ['🍎 LoRA 多适配器热加载省卡大招','20 个垂直业务部门各有微调需求时，无需起 20 套昂贵的基座大模型副本；共享同一份只读基座权重，按请求动态切换几십 MB 的 LoRA 矩阵即可！'],
+   ['🍎 LoRA 多适配器热加载省卡大招','20 个垂直业务部门各有微调需求时，无需起 20 套昂贵的基座大模型副本；共享同一份只读基座权重，按请求动态切换几十 MB 的 LoRA 矩阵即可！'],
    ['🍎 警惕系统提示词里的“动态时间戳”毁掉前缀缓存','在万字系统提示词第一行塞进精确到秒的当前时间，会让每个请求的 Prefix Hash 全部失配，KV 缓存命中率瞬间从 95% 跌到 0%！动态字段一律放末尾。'],
    ['❌ 评测集刷榜自欺欺人 vs ✅ 盲测防泄漏','训练语料若不小心混入了评测题原题，离线跑分 99 分一上线立刻露怯；平台必须在入库阶段跑 MinHash / N-gram 去重剔除测试集重叠样本！']
   ]
@@ -5371,6 +5371,509 @@ def speculative_verify_step(draft_tokens, q_probs, p_probs):
    ['🍎 全链路可观测性四张必看大盘','① 实测稳态 MFU 与每步耗时分解；② 全局梯度范数（Grad Norm，暴涨预警稳定性崩塌！）；③ 数据等待耗时与存储带宽；④ 网卡重传/PFC 与 GPU 温度。'],
    ['🍎 软硬件协同设计的威力','把词表大小、隐藏维、头数全部对齐到 128/256 整数倍，配合 FlashAttention 与 BF16，光靠架构规整就能白赚 25% 以上的集群有效算力！'],
    ['❌ 人工救火式运维 vs ✅ 声明式平台闭环','真正成熟的 AI Infra 团队让常见掉卡、慢盘、抢占续训全部在 3 分钟内无人值守自动恢复，工程师把精力聚焦在压榨算力上限与新架构探索上。']
+  ]
+ } ,
+ 'linux-resource':{
+  title:'端到端工业级实景拆解：宿主机整机 CPU 仅 15%，为什么容器内接口延迟仍飙到 800ms？',
+  lead:'监控大盘看整机平均 CPU 往往会掩盖致命的局部饥饿：容器被 cgroups v2 的 CFS 100ms 周期配额强行节流（Throttling）、单核热点打满、或是线程卡在不可中断磁盘等待（D 态 iowait）。顺着内核调度器与 PSI 压力账本排障才能一针见血。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="Linux CFS 周期配额节流、不可中断等待与 PSI 压力指标定位全链路图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 整机假空闲 vs 容器配额墙</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">cpu.max = 200000 100000 (2核)</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">16 个工作线程 12.5ms 就烧光 200ms 配额！</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip-hi"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">剩余 87.5ms 全员被冻结等待</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">宿主机 64 核均值仅 15%，容器 P99 却炸裂</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-amber"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② 线程三态阻塞与隐形杀手</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">R 态排队 (Runqueue) vs D 态卡盘</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">D 态不耗 CPU 却计入 Load Average 飙高</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">高频上下文切换 (cswch &gt; 5万/s)</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">冲刷 L1/L2 缓存与 TLB，有效算力腰斩</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ PSI 压力账本秒级定界</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip-hi"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">/sys/fs/cgroup/cpu.stat</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">核查 nr_throttled 与 throttled_usec</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">cpu / memory / io.pressure ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">直接读出因缺资源停顿的时间占比</text>
+  </svg>`,
+  codeTitle:'生产容器“机器空闲但接口巨慢”60 秒标准化取证命令组（cgroups v2 + PSI）',
+  code:`# 1. 查容器是否被 CFS CPU Limit 强行冻结节流（nr_throttled 持续暴涨即元凶！）
+cat /sys/fs/cgroup/cpu.stat
+# nr_periods 14200 | nr_throttled 5890 (高达 41.4% 周期被掐断！) | throttled_usec 392800000
+
+# 2. 读内核 PSI (Pressure Stall Information) 三维停顿百分比，1 秒分清卡在 CPU、内存回收还是磁盘 IO
+head -n 2 /sys/fs/cgroup/{cpu,memory,io}.pressure
+# ==> cpu.pressure <==    some avg10=38.42 avg60=35.10  (近4成时间线程想跑却拿不到时间片)
+# ==> io.pressure  <==    full avg10=0.05  avg60=0.02   (排除磁盘慢盘与远端挂载卡死)
+
+# 3. 精确到线程级观察自愿切换(等锁/等IO) vs 非自愿切换(时间片被抢夺)
+pidstat -wt -p $(pgrep -f app-server | head -n1) 1 3`,
+  pillars:[
+   ['🍎 运行时线程数必须读取容器配额而非宿主机核数','旧版运行时在 64 核宿主机、Limit=2 核的容器里默认拉起 64 个 GC/工作线程，瞬间在 1.5ms 内抢光 100ms 配额集体冻结！务必开启容器感知（如 GOMAXPROCS 自动对齐 cgroup）。'],
+   ['🍎 Load Average 高 ≠ CPU 忙','Linux 的 Load 同时统计可运行态（R）与不可中断睡眠态（D，常见于 NFS 断连或云盘打满 IOPS）；遇到 Load 飙到 50 而 CPU 利用率仅 3%，立刻用 ps -eo state,pid,wchan,cmd 抓 D 态调用栈。'],
+   ['🍎 延迟敏感型在线服务慎设苛刻的 CPU Limit','给网关或核心 RPC 设过低的 CPU Limit 会人工制造毛刺；工程最佳实践是用准确的 CPU Request 保障保底算力，放宽或按突发窗口配置 Limit。'],
+   ['❌ 只看整机 1 分钟均值 vs ✅ 盯紧单核软中断与 nr_throttled','网卡队列未开 RPS/多队列绑定时，0 号核 ksoftirqd 跑到 100% 丢包，64 核平均才 1.5%！排障永远先按核展开（mpstat -P ALL 1）。']
+  ]
+ },
+ 'virtual-memory-oom':{
+  title:'端到端工业级实景拆解：一次百万行报表导出是如何一步步触发 cgroup OOM Killer（Exit 137）的？',
+  lead:'程序员常误以为“机器还剩 40GB 物理内存就不会 OOM”——但在容器环境里，只要进程匿名堆（RSS）加上未及时回收的内核页缓存撞上 cgroup memory.max 硬红线，内核 OOM Killer 就会直接发不可捕获的 SIGKILL 瞬杀进程！',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="虚拟地址按需缺页映射、cgroup 内存账本构成与流式游标防 OOM 对比图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 虚拟内存假象 vs 物理缺页</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">malloc/mmap 仅分配虚拟地址 (VSZ)</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">首次写入字节才触发缺页中断扣物理页！</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">全量 FetchAll 拼装 500MB CSV</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">ORM 对象树 + 字符串双倍拷贝暴涨至 3.4GB</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-amber"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② cgroup 内存账本触顶瞬杀</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip-hi"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">anon (匿名堆) + file (页缓存) + slab</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">Page Cache 可回收，但匿名堆无 Swap 退路</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">撞穿 memory.max = 4GiB 红线</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">内核触发 SIGKILL (128+9=137)，遗言全无！</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 有界流式管道彻底根治</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip-hi"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">游标分批读取 (Chunk = 2000行)</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">边查边写响应流 / 分片直传对象存储</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">峰值常驻内存恒定 &lt; 64MB ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">内存复杂度从 O(N) 降维至严格 O(1)</text>
+  </svg>`,
+  codeTitle:'把 O(N) 爆内存全量导出改造为 O(1) 恒定内存的游标流式分块传输（附内核死因核验）',
+  code:`# 事后铁证：应用日志静默消失时，从宿主机内核环缓冲与 cgroup 事件表锁定 OOM 凶手
+# dmesg -T | grep -iE 'killed process|oom-kill'
+# cat /sys/fs/cgroup/memory.events   # -> oom_kill 1
+
+def stream_orders_csv(db_conn, tenant_id: str, chunk_size: int = 2000):
+    """基于主键游标 Keyset Pagination 流式生成 CSV，导出一亿行内存也恒定 < 32MB"""
+    last_id = 0
+    yield "order_id,created_at,amount_cents,status\n".encode("utf-8")
+    while True:
+        rows = db_conn.execute(
+            "SELECT id, created_at, amount_cents, status FROM orders "
+            "WHERE tenant_id = %s AND id > %s ORDER BY id ASC LIMIT %s",
+            (tenant_id, last_id, chunk_size),
+        ).fetchall()
+        if not rows:
+            break
+        buf = "".join(f"{r[0]},{r[1]},{r[2]},{r[3]}\n" for r in rows)
+        last_id = rows[-1][0]
+        yield buf.encode("utf-8")  # 刷入下游 Socket/S3 分片后当前块立即被回收`,
+  pillars:[
+   ['🍎 语言托管堆上限必须为堆外内存留足 20%~25% 余量','JVM 的 -Xmx 或 Go 的 GOMEMLIMIT 若设成等于容器 4GiB 上限，一旦加上线程栈、DirectByteBuffer 网络缓冲与 glibc Arena 碎片，100% 必遭内核 OOM 强杀！'],
+   ['🍎 分清匿名内存（anon）与文件页缓存（file）','往本地盘写大文件会让容器内存监控冲到 95%，但那是内核借空闲内存做的 Page Cache，遇到内存吃紧会自动释放；真正会害死进程的是无法回收的 anon 堆膨胀。'],
+   ['🍎 用 memory.high 软水位提前限速，别等 memory.max 硬断头台','cgroups v2 的 memory.high 会在逼近阈值时让分配内存的慢请求主动降速触发回收与告警，留出采集 Heap Profile 火焰图的黄金窗口。'],
+   ['❌ OFFSET 1000000 深分页拖垮数据库 vs ✅ 主键游标推进','全量导出若写成 OFFSET 翻页，不仅越翻越慢还会锁住大量历史快照；一律采用 WHERE id > last_id ORDER BY id LIMIT 2000 游标推进。']
+  ]
+ },
+ 'concurrency-pools':{
+  title:'端到端工业级实景拆解：为什么把线程池调大到 2000，系统吞吐没涨反而全站雪崩？',
+  lead:'并发数不是水龙头越拧越大越好：根据利特尔法则（L = λW）与排队论拐点定律，当下游数据库连接或锁竞争饱和时，盲目放大工作线程只会把排队从网卡搬进内存锁队列，引发上下文切换风暴与全链路级联阻塞！',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="排队论利用率拐点、无界队列雪崩与舱壁隔离有界线程池架构对比图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-amber"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 排队论 80% 利用率悬崖</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">等待耗时 ∝ ρ / (1 - ρ)</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">ρ=50% 排 1倍；ρ=90% 排 9倍；ρ=99% 排 99倍！</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">无界队列 + 2000 线程反模式 ❌</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">调用方早已超时断开，池内还在白算废请求</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-blue"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② 利特尔法则精算池容量</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip-hi"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">在途并发 L = 吞吐 λ × 耗时 W</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">1000 QPS × 0.05s = 稳态仅需 50 个并发槽位</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">有界队列 + 排队驻留超时丢弃</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">入队即盖时间戳，等超预算立刻跳过免白算</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 舱壁隔离（Bulkhead）护主</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip-hi"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">核心下单池 (64) ∥ 导出慢池 (8)</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">慢报表打满自身 8 槽返回 429，绝不波及下单</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">细粒度分段锁 / 无锁原子计数 ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">严禁持互斥锁发跨网 RPC 或查库！</text>
+  </svg>`,
+  codeTitle:'带排队截止时间检查（Queueing Deadline）与舱壁快速失败的有界执行器模型',
+  code:`import time, queue
+from concurrent.futures import ThreadPoolExecutor
+
+class BoundedDeadlinePool:
+    def __init__(self, workers: int = 32, max_queue: int = 128, max_queue_wait_s: float = 0.15):
+        self.sem = queue.Queue(maxsize=workers + max_queue)
+        self.pool = ThreadPoolExecutor(max_workers=workers)
+        self.max_wait = max_queue_wait_s
+
+    def submit_or_shed(self, fn, *args):
+        try:
+            self.sem.put_nowait(1)  # 队列满立即快速失败 (429 Too Many Requests)，绝不无限堆积！
+        except queue.Full:
+            raise RuntimeError("SHED_LOAD: bulkhead capacity full")
+        enqueued_at = time.monotonic()
+        def _wrapped():
+            try:
+                if time.monotonic() - enqueued_at > self.max_wait:
+                    raise TimeoutError("SKIP_STALE_TASK: spent too long in queue")
+                return fn(*args)
+            finally:
+                self.sem.get_nowait()
+        return self.pool.submit(_wrapped)`,
+  pillars:[
+   ['🍎 计算密集池与阻塞 IO 池严禁混用','CPU 计算池线程数应严格贴近可用核数（N_cores）；一旦往里面塞入一个 2 秒慢 HTTP 调用，几个并发就把整池卡死，连健康检查探针都回不了包！'],
+   ['🍎 数据库连接池更是典型的“越小越快”','PostgreSQL / MySQL 单实例活跃执行核心有限，连接池配 50 往往比配 1000 吞吐高出一倍以上——因为消除了数据库内部的自旋锁与缓冲池争用。'],
+   ['🍎 协程（Goroutine / Asyncio）虽轻，但无界 go func() 照样打穿下游','百万协程能瞬间向同一个 Redis/DB 轰出百万并发请求并耗尽内存；异步世界同样必须套 Semaphore 有界信号量！'],
+   ['❌ 持锁调外部接口 vs ✅ 锁内仅改内存状态','把第三方支付 HTTP 请求包在 Mutex 临界区里，只要对方抖动 3 秒，所有等待同一把锁的线程呈多米诺骨牌式全军覆没。']
+  ]
+ },
+ 'distributed-systems':{
+  title:'端到端工业级实景拆解：超时 ≠ 失败！如何攻克分布式系统最凶险的“结果未知”三态难题？',
+  lead:'单机函数调用非成即败，但跨网络调用永远存在第三种幽灵状态——“请求已落地扣款成功，仅回包在半路丢了”！若上游盲目无脑重试且下游无幂等账本，就会酿成重复扣款或全链路指数级重试风暴（Retry Storm）。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="网络调用结果未知三态、重试风暴指数放大与幂等状态机闭环架构图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-amber"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 致命的第三态：Timeout 未知</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">去程丢包（未执行）vs 回程丢包（已执行）</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">客户端看到的都是 Socket Read Timeout！</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">多层串联重试放大：3 × 3 × 3 = 27倍 ❌</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">网关、BFF、领域服务层层重试瞬间压垮故障库</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-blue"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② 客户端安全重试三铁律</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip-hi"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">携带全局唯一 Idempotency-Key</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">首次生成后在全重试周期内原样复用不改写</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">指数退避 + 全随机抖动 + 重试预算</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">仅在单跳重试；全站重试率超 10% 自动熔断停重</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 服务端原子幂等收据表</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip-hi"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">唯一键抢占 + 业务同事务提交</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">INSERT ... ON CONFLICT 锁住并发重入</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">原样重放首次成功收据 ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">重发 10 次也只产生 1 笔副作用且返回一致结果</text>
+  </svg>`,
+  codeTitle:'金融级服务端同事务幂等状态机（防并发双花 + 请求参数指纹防篡改校验）',
+  code:`-- 幂等收据表与订单扣款在同一个本地数据库 ACID 事务中原子落盘：
+BEGIN;
+INSERT INTO idempotency_records (idem_key, payload_sha256, status, created_at)
+VALUES ('pay_9f82a1', 'e3b0c442...', 'IN_PROGRESS', NOW())
+ON CONFLICT (idem_key) DO NOTHING;
+
+-- 若插入影响行数为 0，说明是重试或并发重入请求：
+-- 1) 核验 payload_sha256 是否与首次一致（防客户端拿同一个 Key 串改金额 -> 422 Unprocessable）
+-- 2) 若 status = 'COMPLETED'，直接读取 response_json 原样返回上次成功收据！
+-- 3) 若 status = 'IN_PROGRESS'，返回 409 Conflict 提示稍后退避重查
+
+UPDATE accounts SET balance_cents = balance_cents - 5000
+ WHERE user_id = 42 AND balance_cents >= 5000;
+UPDATE idempotency_records
+   SET status = 'COMPLETED', response_json = '{"tx_id":"T10086","ok":true}'
+ WHERE idem_key = 'pay_9f82a1';
+COMMIT;`,
+  pillars:[
+   ['🍎 先查后插（SELECT 再 INSERT）在并发下必破防','两个重试请求同时到达、同时查到“不存在”、同时向下执行就会双倍扣款！幂等门禁必须依赖数据库唯一索引原子抢占或 CAS 条件更新。'],
+   ['🍎 同步传递剩余截止时间（Deadline Propagation）','上游网关总超时 500ms，经过 A 耗掉 450ms 后调 B 时，必须通过 gRPC grpc-timeout / HTTP 头把剩余 50ms 传给 B，防止上游已放弃而下游还在空耗资源。'],
+   ['🍎 必须加全抖动（Full Jitter）打散同步重试洪峰','机房瞬断恢复那一秒，若一万个客户端齐刷刷按固定 1s、2s、4s 重试，会像齐步走踩塌大桥一样再次打挂刚重启的服务。'],
+   ['❌ 多层中间件叠加重试 vs ✅ 单层收敛 + 10% 重试预算','调用链只允许紧贴下游的一层做幂等重试，并维护滑动窗口 Retry Ratio <= 10%；若整片下游真挂了，预算耗尽立即快速失败保全局。']
+  ]
+ },
+ 'cloud-compute':{
+  title:'端到端工业级实景拆解：从硬件卸载虚拟化（DPU/Nitro）、NUMA 亲和到三层弹性成本组合模型',
+  lead:'云主机选型绝不是只看“几核几 G”：超线程 vCPU 的物理核心共享边界、突发积分实例耗尽后的算力断崖、跨 NUMA 插槽访问远端内存的 1.8 倍延迟惩罚，以及预留/按需/抢占式（Spot）实例配比，直接决定性能上限与账单生死。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="现代云主机 Nitro 硬件卸载架构、NUMA 亲和拓扑与三层实例容量成本模型图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① DPU/Nitro 零损耗虚拟化底座</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">1 vCPU = 1 物理核超线程 (SMT Sibling)</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">共享同一物理核 ALU/L1/L2，满载算力非 2.0 倍</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip-hi"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">VPC 网络与 NVMe 存储卸载至专用卡</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">宿主机 CPU 几乎 100% 交付租户业务进程</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② 实例族画像与 NUMA 拓扑墙</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">计算型 (1:2) · 通用型 (1:4) · 内存型 (1:8)</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">严禁拿积分突发实例（T 系列）跑生产核心库！</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">大规格跨 NUMA Node 访存惩罚</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">本地内存 ~75ns vs 跨插槽 UPI 远端 ~135ns</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ FinOps 三层容量金字塔</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip-hi"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">70% 预留/节省计划 扛全天基线</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">锁定 40%~60% 折扣且保障可用区产能</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">20% 按需抗峰 + 10% Spot 跑批 ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">跨 3 AZ 满足 N-1 断电仍留 25% 安全水位</text>
+  </svg>`,
+  codeTitle:'跨可用区 N-1 容灾容量预算与预留/按需/Spot 混合车队成本精算器',
+  code:`import math
+
+def size_multi_az_fleet(peak_qps: float, single_vm_safe_qps: float, az_count: int = 3):
+    """计算在任意 1 个可用区整体失联（N-1）时，剩余可用区仍不超载的最小实例规模"""
+    min_surviving_vms = math.ceil(peak_qps / single_vm_safe_qps)
+    # 若 1 个 AZ 故障损失 1/az_count 机器，剩余 (az_count-1)/az_count 必须 >= min_surviving_vms
+    per_az_vms = math.ceil(min_surviving_vms / (az_count - 1))
+    total_vms = per_az_vms * az_count
+    return {
+        "per_az_vms": per_az_vms,
+        "total_fleet_vms": total_vms,
+        "steady_utilization_pct": round(100 * peak_qps / (total_vms * single_vm_safe_qps), 1),
+    }
+# 示例：峰值 12,000 QPS，单机安全水位 600 QPS，3 可用区部署
+# -> 存活需 20 台 -> 每 AZ 部署 10 台（共 30 台，日常峰值水位 66.7%，任一 AZ 全挂秒级无损承接！）`,
+  pillars:[
+   ['🍎 ARM64（Graviton / 倚天）是无状态微服务降本利器','同代自研 ARM 云实例没有超线程争抢（1 vCPU = 1 独立物理核），跑 Go/Java/Python/Nginx 性价比普遍比同规格 x86 高 25%~35%。'],
+   ['🍎 Spot 抢占式实例必须实现“2 分钟回收通知优雅摘流”','云厂商回收 Spot 前会通过元数据端点下发中断信号；节点代理监听到后立即摘除负载均衡流量、排空在途请求并混搭多种实例规格池防同时被收。'],
+   ['🍎 警惕虚拟机的“网络 PPS 与云盘带宽上限”跟实例大小挂钩','很多时候数据库或网关卡死不是 CPU 不够，而是选了小规格实例撞上了单机 2Gbps 基准带宽或 10 万收发包（PPS）限速墙！'],
+   ['❌ 单一大巨型机（Scale Up）vs ✅ 适度规格水平多副本（Scale Out）','1 台 128 核机器挂掉等于业务 100% 中断且爆炸半径极大；拆成 16 台 8 核分布在 3 个可用区，单机重启对全局影响不到 7%。']
+  ]
+ },
+ 'vpc-network':{
+  title:'端到端工业级实景拆解：报文在云 VPC 里的完整奇幻漂流——为什么去程通了回程却被静默丢弃？',
+  lead:'云网络最经典的半夜排障鬼故事是“安全组明明放行了 8080 端口，tcpdump 也看到请求进了网卡，客户端却一直超时”！原因往往藏在路由表最长前缀匹配、无状态子网 NACL 未放行临时回程端口，或跨网关不对称路由引发的状态防火墙丢包。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="云 VPC 私有 DNS 解析、最长前缀路由、无状态 NACL 与有状态安全组往返路径全图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 私有 DNS 与最长前缀路由</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">Private Zone 解析 → 10.20.4.18</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">查子网路由表按掩码长度（/24 优于 /16 优于 /0）</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">私网子网出公网走 NAT Gateway</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">同云访问 S3/镜像库走 VPC Endpoint 免流量费！</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-amber"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② 两道门卫：NACL vs 安全组</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">子网 NACL = 无状态（Stateless）⚠️</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">出站必须显式放行客户端临时端口 1024-65535！</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip-hi"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">网卡安全组 SG = 有状态（Conntrack）</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">入站命中自动登记五元组，原路回包自动放行</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 对称返回路径与网段治理</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">严防跨 TransitGW 不对称回程</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">去走专线、回走 VPN 会被中间防火墙判非法丢包</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">VPC Flow Logs 秒查 REJECT ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">全局 CIDR 提前规划绝不重叠，避免 Peering 撞车</text>
+  </svg>`,
+  codeTitle:'云网络四步双向可达性自检脚本（同时验证去程路由、回程路由、conntrack 与 MTU 分片黑洞）',
+  code:`# 1. 核对本机去往目标私网 IP 的精确出口网卡与下一跳（防多网卡默认路由抢道）
+ip route get 10.20.4.18
+# -> 10.20.4.18 via 10.10.0.1 dev eth0 src 10.10.1.25 uid 0
+
+# 2. 探测跨 VPC 隧道（VXLAN/Geneve/IPsec 封装占 50~80B）是否存在大包 MTU 黑洞！
+# 小包 ping 秒通、一传大 JSON/TLS 证书就卡死，99% 是路径 MTU 黑洞：
+ping -M do -s 1422 -c 3 10.20.4.18   # 1422 + 28(IP+ICMP) = 1450B 禁止分片探测
+
+# 3. 在目标机抓包一眼定乾坤：看到 SYN 无 SYN-ACK 查本机监听/rp_filter；发出 SYN-ACK 对端没收到查回程路由/NACL！
+tcpdump -nn -i eth0 'host 10.10.1.25 and tcp port 8080' -c 10`,
+  pillars:[
+   ['🍎 建云第一天必须统一分配不重叠的 VPC CIDR 地址簿','随手全用默认 172.31.0.0/16 或 10.0.0.0/16，等半年后两个业务 VPC 要打通对等连接（Peering）或连集团专线时，IP 冲突只能推倒重迁！'],
+   ['🍎 访问对象存储与镜像仓库务必开通 VPC Endpoint（私网终端节点）','否则拉取几百 GB 模型权重和容器镜像全绕道 NAT Gateway 按 GB 收昂贵的网关处理费，还会挤爆 NAT 的 SNAT 并发端口池！'],
+   ['🍎 小包通、大包卡死 = 立刻查 Overlay 隧道 MTU 与 TCP MSS Clamping','公有云底层隧道封装或 IPsec VPN 会吃掉包头字节；开启 tcp_mtu_probing=1 或在边界网关配 MSS Clamping 可彻底消除大包静默黑洞。'],
+   ['❌ 靠 0.0.0.0/0 偷懒放行内网库 vs ✅ 安全组互相引用 ID（SG-to-SG）','数据库安全组入站只允许“来自 app-tier-sg 安全组 ID 的 3306 流量”，应用弹性扩缩容换任何 IP 都自动生效且零网段暴露面。']
+  ]
+ },
+ 'network-diagnosis':{
+  title:'端到端工业级实景拆解：接口偶发慢 3 秒是谁的锅？五段式时序瀑布拆解与微秒级取证',
+  lead:'遇到上游抱怨“你们接口慢”，切忌盲猜改业务代码！一次 HTTPS 请求横跨 DNS 解析、TCP 三次握手、TLS 密钥协商、服务端业务处理（TTFB）与响应体回传五段物理时序——花 5 秒打出时序瀑布，就能精确锁死卡在哪一段。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="HTTP 请求从 DNS 解析、TCP 握手、TLS 协商到首字节 TTFB 五段延迟拆解瀑布图">
+   <rect x="14" y="20" width="202" height="190" rx="12" class="da-box da-amber"/>
+   <text x="115" y="48" text-anchor="middle" class="da-title">① DNS 与建连尖刺</text>
+   <rect x="28" y="66" width="174" height="56" rx="8" class="da-chip"/>
+   <text x="115" y="90" text-anchor="middle" class="da-mono-b">DNS Lookup (ndots:5 陷阱)</text>
+   <text x="115" y="110" text-anchor="middle" class="da-sub">4次无效后缀查询 + UDP 丢包等 5s</text>
+   <rect x="28" y="132" width="174" height="60" rx="8" class="da-chip"/>
+   <text x="115" y="156" text-anchor="middle" class="da-mono-b">SYN 丢包重传 = 1000ms 起步</text>
+   <text x="115" y="176" text-anchor="middle" class="da-sub">半连接/全连接队列溢出静默丢 SYN</text>
+   <path d="M220 115 L242 115" class="da-arrow"/>
+   <rect x="246" y="20" width="204" height="190" rx="12" class="da-box da-blue"/>
+   <text x="348" y="48" text-anchor="middle" class="da-title">② TLS 握手与连接复用</text>
+   <rect x="260" y="66" width="176" height="56" rx="8" class="da-chip-hi"/>
+   <text x="348" y="90" text-anchor="middle" class="da-mono-b">TLS 1.3 (1-RTT) + 会话票据</text>
+   <text x="348" y="110" text-anchor="middle" class="da-sub">避免每次新建短连接耗费 3~4 个 RTT</text>
+   <rect x="260" y="132" width="176" height="60" rx="8" class="da-chip"/>
+   <text x="348" y="156" text-anchor="middle" class="da-mono-b">Keep-Alive 闲置超时错配 ⚠️</text>
+   <text x="348" y="176" text-anchor="middle" class="da-sub">服务端先关连接，客户端复用撞上 RST</text>
+   <path d="M454 115 L476 115" class="da-arrow"/>
+   <rect x="480" y="20" width="184" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="572" y="48" text-anchor="middle" class="da-title">③ 首字节 TTFB 等待</text>
+   <rect x="494" y="66" width="156" height="56" rx="8" class="da-chip"/>
+   <text x="572" y="90" text-anchor="middle" class="da-mono-b">starttransfer - appconnect</text>
+   <text x="572" y="110" text-anchor="middle" class="da-sub">纯服务端排队 + 查库 + 算力耗时</text>
+   <rect x="494" y="132" width="156" height="60" rx="8" class="da-chip"/>
+   <text x="572" y="156" text-anchor="middle" class="da-mono-b">网关 Upstream Header 时间</text>
+   <text x="572" y="176" text-anchor="middle" class="da-sub">一秒对账是网络抖还是业务真慢</text>
+   <path d="M668 115 L690 115" class="da-arrow"/>
+   <rect x="694" y="20" width="172" height="190" rx="12" class="da-box da-green"/>
+   <text x="780" y="48" text-anchor="middle" class="da-title">④ 传输窗与丢包诊断</text>
+   <rect x="708" y="66" width="144" height="56" rx="8" class="da-chip-hi"/>
+   <text x="780" y="90" text-anchor="middle" class="da-mono-b">ss -ti 查 cwnd 与 retrans</text>
+   <text x="780" y="110" text-anchor="middle" class="da-sub">慢启动受限 vs 链路丢包降窗</text>
+   <rect x="708" y="132" width="144" height="60" rx="8" class="da-chip-hi"/>
+   <text x="780" y="156" text-anchor="middle" class="da-mono-b">全链路分阶段监控 ✅</text>
+   <text x="780" y="176" text-anchor="middle" class="da-sub">精准定责零扯皮</text>
+  </svg>`,
+  codeTitle:'一线 SRE 必备：单条命令打印五段延迟瀑布 + 内核连接队列溢出与重传计数器核验',
+  code:`# 1. 打出微秒级五段时序瀑布（一秒分辨卡在 DNS、建连、TLS、服务端计算还是大包传输）
+curl -o /dev/null -sS -w \
+  "dns=%{time_namelookup}s | tcp=%{time_connect}s | tls=%{time_appconnect}s | ttfb=%{time_starttransfer}s | total=%{time_total}s\n" \
+  https://api.internal.example/v1/orders
+
+# 2. 检查服务端是否存在全连接队列溢出（ListenOverflows 增长意味着应用 accept 太慢丢连接！）
+nstat -az TcpExtListenOverflows TcpExtListenDrops TcpRetransSegs
+
+# 3. 实时透视活跃 TCP 连接的内核 RTT、拥塞窗口 cwnd 与重传记账
+ss -ti state established '( dport = :443 or sport = :443 )' | head -n 10`,
+  pillars:[
+   ['🍎 K8s 集群里偶发 5 秒毛刺头号元凶：DNS ndots:5 + Conntrack 竞态','Pod 访问外部域名默认拼 4 次搜索域发 8 个 A/AAAA UDP 包，一旦撞上内核源端口并发冲突丢包就会死等 5s 超时；上 NodeLocal DNSCache 并调低 ndots 立竿见影！'],
+   ['🍎 客户端连接池空闲超时必须小于服务端/LB 空闲超时','若客户端池设 60s、Nginx/ALB 设 60s，双方在 60.000s 同时一边发新请求一边发 FIN 挥手，必然引发偶发 Connection Reset By Peer（502）！'],
+   ['🍎 双栈环境警惕 IPv6 黑洞拖慢建连','当域名返回 AAAA 记录但容器未通 IPv6 路由时，未实现 Happy Eyeballs 快速回退的客户端会白等数秒才退回 IPv4。'],
+   ['❌ 只记总耗时 rt vs ✅ 网关分列记录 request_time 与 upstream_response_time','若 upstream 仅 8ms 而 request_time 高达 2.5s，铁证说明是客户端弱网上传/下载慢，后端服务清清白白！']
+  ]
+ },
+ 'tcp-event-loop':{
+  title:'端到端工业级实景拆解：从 TCP 字节流粘包拆包、内核收发缓冲到 epoll 单线程百万连接事件循环',
+  lead:'TCP 没有“消息边界”只有无尽的字节流，且单线程事件循环（Redis / Nginx / Envoy / Node.js）之所以能用极少线程扛十万连接，全靠内核 epoll O(1) 就绪通知与非阻塞 I/O；一旦不懂字节分帧或阻塞了主循环，整个实例瞬间假死。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="TCP 字节流长度前缀分帧、内核收发缓冲区与 epoll 非阻塞事件循环背压全图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 字节流分帧（Framing）契约</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">TCP 随时合批（Nagle）或按 MSS 切碎</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">1 次 write() 绝不等于对端 1 次 read()！</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip-hi"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">[4B Magic/Len] + [Payload Bytes]</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">状态机攒够声明长度才投递完整业务帧</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② epoll 红黑树 + 就绪双向链表</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip-hi"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">网卡软中断回调唤醒 rdllist O(1)</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">无需像 select/poll 每轮线性扫描 10 万空闲连接</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">边缘触发 EPOLLET 必须循环读至 EAGAIN</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">否则残留字节躺在 Recv-Q 永远不再触发唤醒！</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 慢消费者背压与优雅半关闭</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">对端慢 → ZeroWindow → Send-Q 满</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">应用层须设高水位上限，超限断连防撑爆内存</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">严禁阻塞 Event Loop 主线程 ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">重 CPU 压缩/加解密一律卸载至独立工作池</text>
+  </svg>`,
+  codeTitle:'生产级非阻塞 TCP 长度前缀分帧解码器 + 发送高水位背压保护核心实现',
+  code:`import struct
+
+MAX_FRAME_BYTES = 4 * 1024 * 1024  # 4MB 硬上限：防恶意超长包头一把耗尽服务端内存！
+
+class LengthPrefixedDecoder:
+    def __init__(self):
+        self.buf = bytearray()
+
+    def feed(self, chunk: bytes) -> list[bytes]:
+        self.buf.extend(chunk)
+        frames = []
+        while len(self.buf) >= 4:
+            (body_len,) = struct.unpack("!I", self.buf[:4])
+            if body_len > MAX_FRAME_BYTES:
+                raise ValueError(f"Frame size {body_len} exceeds 4MB limit")
+            if len(self.buf) < 4 + body_len:
+                break  # 半包：等待下次 epoll EPOLLIN 继续拼齐
+            frames.append(bytes(self.buf[4 : 4 + body_len]))
+            del self.buf[: 4 + body_len]  # 粘包：循环继续切分紧随其后的下一帧
+        return frames`,
+  pillars:[
+   ['🍎 ss -nt 一眼看穿 Recv-Q 与 Send-Q 积压真相','ESTAB 状态下 Recv-Q 持续大说明“我们自己的进程卡住了没来得及 read()”；Send-Q 持续大说明“网络丢包重传或对端接收太慢通告了小窗口”。'],
+   ['🍎 收到 read() 返回 0 字节代表对端发来 FIN（EOF），必须调 close()','若应用层忽略 EOF 不调 close()，连接就会永远卡在 CLOSE_WAIT 泄漏文件描述符，直到撞满 ulimit -n 全站拒绝新连接！'],
+   ['🍎 交互式小包 RPC 务必开启 TCP_NODELAY','默认的 Nagle 算法攒包遇到对端 Delayed ACK 延迟确认，会凭空制造出诡异的 40ms 固定延迟毛刺！'],
+   ['❌ 在事件循环里写超大正则或同步磁盘读 vs ✅ 观测 Event Loop Lag','单线程事件循环里哪怕卡 200ms，该核上挂着的 5 万条连接就同时停摆 200ms；上线必须常驻监控事件循环滞后指标。']
+  ]
+ },
+ 'training-storage':{
+  title:'端到端工业级实景拆解：块存储、共享文件系统与对象存储——选错底座如何让千万级集群算力空转？',
+  lead:'云上三类存储不是新旧替代关系，而是严格的物理分工：块存储（EBS）拼亚毫秒随机 IOPS 与 fsync 事务持久性，共享文件系统（POSIX/Lustre）扛多节点目录协同，对象存储（S3/OSS）以无限水平扩展吞吐与 11 个 9 持久度统领冷热数据湖与模型检查点。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="云块存储、并行文件系统与对象存储在延迟、元数据锁与吞吐维度的工程分工图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 块存储 Block (EBS / 云盘)</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip-hi"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">0.2~1ms 低延迟 · 原地覆写 4KB 块</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">数据库 WAL 日志、etcd 与启动盘唯一正解</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">单机挂载绑定 · 受限于卷 IOPS/带宽</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">跨可用区无法直接挂载，靠快照异步容灾</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② 文件存储 File (NFS / Lustre)</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">多节点共享目录树 · POSIX 文件锁</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">适合代码共享与多机高速并行暂存区</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">千万级零碎小文件 = MDS 元数据灾难 ❌</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">海量 open/stat 打爆元数据服，带宽跌至几 MB/s</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 对象存储 Object + 本地缓存</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip-hi"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">HTTP PUT/GET 整对象不可变覆写</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">多并发 Multipart 轻松拉满数十 GB/s 吞吐</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">打包大块 Shard + NVMe 预热 ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">合并小文件 + If-Match 条件写原子发布</text>
+  </svg>`,
+  codeTitle:'对象存储高吞吐并发分片上传 + 先写临时前缀再写原子清单（Manifest）防脏读模式',
+  code:`# 为什么严禁在对象存储上模拟“逐行追加写日志”或存一千万张 4KB 小图？
+# 1) 对象存储无原地追加，每次改 1 字节都要重写整个对象且按 API 请求次数计费；
+# 2) 正确做法：把小样本合并打包为 128MB~512MB 的连续分片（Parquet / TAR / Safetensors）！
+
+def publish_immutable_dataset_version(s3_client, bucket: str, version: str, shard_files: list[str]):
+    uploaded = []
+    for idx, local_path in enumerate(shard_files):
+        key = f"datasets/v_{version}/shards/part-{idx:05d}.parquet"
+        # 并发分片直传数据文件；未写完最终 _SUCCESS 清单前对下游消费者完全不可见！
+        s3_client.upload_file(local_path, bucket, key)
+        uploaded.append(key)
+    # 最后一步单次原子 PUT 写入不可变版本清单（携带 If-None-Match: "*" 防并发覆盖已有版本）
+    s3_client.put_object(
+        Bucket=bucket,
+        Key=f"datasets/v_{version}/manifest.json",
+        Body=json.dumps({"version": version, "shards": uploaded}).encode(),
+        IfNoneMatch="*",
+    )`,
+  pillars:[
+   ['🍎 用 fio 测云盘性能前看清队列深度（iodepth）与块大小（bs）','4KB 随机写（iodepth=1, fsync=1）测的是单线程事务提交延迟上限；1MB 顺序读（iodepth=32）测的是吞吐带宽上限——拿大块跑分去评估数据库必翻车！'],
+   ['🍎 绝不在对象存储 FUSE 挂载目录上跑 SQLite / Git / 高频随机改写','s3fs 等用户态挂载把一次文件重命名翻译成整对象服务端拷贝再删除，不仅慢百倍还会在异常中断时留下残缺状态。'],
+   ['🍎 热冷分层（NVMe 本地盘缓存 + S3 持久底座）是高性价比黄金架构','计算节点本地 NVMe SSD 极快但断电即丢；拿它做只读分片缓存或异步检查点落盘跳板，持久化真值永远沉在多可用区对象存储里。'],
+   ['❌ 一亿个零散小文件打瘫存储 vs ✅ 聚合成 256MB 顺序分片 + 字节偏移索引','需要随机抽读某条样本时，查内存偏移表直接发 HTTP Range: bytes=offset-end 精准拉取对应切片，兼顾对象存储低成本与毫秒级点查！']
   ]
  }
 };
