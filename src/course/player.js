@@ -4,6 +4,7 @@
 
   const lessonsData = globalThis.InfraCourseData;
   const season2Data = globalThis.InfraSeason2CourseData;
+  const season3Data = globalThis.InfraSeason3CourseData;
   const overviewData = globalThis.InfraOverviewCourseData;
   const $ = id => document.getElementById(id);
 
@@ -43,6 +44,12 @@
     A08: ['序列切分与远端 KV 读取', '/labs/?track=ai#lab-ai-context-parallel', '/labs/context-parallel.zip'],
     A09: ['vLLM 块池分配与驱逐', '/labs/?track=ai#lab-ai-vllm-block-lifecycle', '/labs/vllm-block-lifecycle.zip'],
     A10: ['张量并行前反向梯度对账', '/labs/?track=ai#lab-ai-tp-gradients', '/labs/storage-parallel-acceptance.zip'],
+    A11: ['RoPE 旋转相对偏移核验', '/labs/?track=ai#lab-ai-rope-offset', '/labs/textbook-examples.zip'],
+    A12: ['PyTorch 分布式检查点恢复', '/labs/?track=ai#lab-ai-torch-checkpoint', '/labs/torch-checkpoint.zip'],
+    C11: ['容器内存账本与限额对照', '/labs/?track=cloud#lab-cloud-foundations', '/labs/textbook-examples.zip'],
+    C12: ['etcd 三成员分区与恢复', '/labs/?track=cloud#lab-cloud-etcd-consensus', '/labs/etcd-consensus.zip'],
+    G11: ['智能体四维评分器验收', '/labs/?track=agent#lab-agent-oracle', '/labs/ai-agent-systems.zip'],
+    G12: ['长任务失联重连与接管', '/labs/?track=agent#lab-agent-task-reconnect', '/labs/agent-task-reconnect.zip'],
     C07: ['Linux epoll 通知与读取预算', '/labs/?track=cloud#lab-cloud-native-epoll', '/labs/transport-recovery.zip'],
     C08: ['PDB 驱逐保护与滚动发布', '/labs/?track=cloud#lab-cloud-kubernetes-pdb-rollout', '/labs/kubernetes-pdb-rollout.zip'],
     C09: ['InnoDB 扫描行数与死锁', '/labs/?track=cloud#lab-cloud-innodb', '/labs/innodb.zip'],
@@ -177,6 +184,23 @@
         }))
       })));
     }
+    if (deckName === 'season3' && season3Data?.tracks?.length) {
+      return season3Data.tracks.flatMap((track, tIdx) => track.scenes.map((scene, sIdx) => ({
+        ...scene,
+        deck: 'season3',
+        groupId: track.id,
+        groupLabel: track.label,
+        groupDesc: track.description,
+        groupIndex: tIdx,
+        groupCount: track.scenes.length,
+        inGroupIndex: sIdx,
+        steps: scene.steps.map((st, idx) => ({
+          ...st,
+          index: idx,
+          clauses: splitClauses(st.narration, 26)
+        }))
+      })));
+    }
     if (deckName === 'season2' && season2Data?.tracks?.length) {
       return season2Data.tracks.flatMap((track, tIdx) => track.scenes.map((scene, sIdx) => ({
         ...scene,
@@ -215,6 +239,7 @@
   const decks = {
     lessons: normalizeScenes('lessons'),
     season2: normalizeScenes('season2'),
+    season3: normalizeScenes('season3'),
     overview: normalizeScenes('overview')
   };
 
@@ -982,9 +1007,62 @@
       body += svgTxt(520, 476, labs ? '配合 18 节专题算例、本地实验源码与 78 章原文验证理解' : '点击顶部「第一季 · 18 节」或页面下方「阅读原文」立即继续', { size: 18, fill: C.muted, anchor: 'middle' });
     } else if (key.startsWith('s2-')) {
       body += renderSeason2SVG(key, clauseIdx, p);
+    } else if (key.startsWith('s3-')) {
+      body += renderSeason3SVG(key, clauseIdx, p);
     }
 
     return `<div class="svg-stage-wrap"><svg viewBox="0 0 1040 540" aria-hidden="true">${body}</svg></div>`;
+  }
+
+
+  function renderSeason3SVG(key, clauseIdx, p) {
+    let b = '';
+    const hi = (idx, mod = 3) => (clauseIdx % mod) === idx;
+    const foot = text => svgBox(54, 466, 932, 48, { fill: '#151816', stroke: C.border, r: 10 }) + svgTxt(520, 490, text, { size: 16, fill: C.sage, anchor: 'middle' });
+    const stages = {
+      's3-rope-rotate': ['RoPE 二维子空间绝对位置旋转（模长恒定）', [['位置 m Query 向量', '旋转角 m·θ_i', 'R(mθ)·q_m', C.sky], ['位置 n Key 向量', '旋转角 n·θ_i', 'R(nθ)·k_n', C.terracotta], ['位置 n Value 向量', '不施加位置旋转', '保持原特征 v_n', C.sage]], '只旋转 Q 与 K 决定注意力打分，向量模长与能量完全守恒'],
+      's3-rope-relative': ['内积化简恒等式：⟨R(mθ)q, R(nθ)k⟩ = g(q, k, m − n)', [['旋转后 Query (m)', '携带相位 e^{imθ}', '前向单步算完', C.sky], ['共轭点积相乘', '相位相减 (m − n)θ', '绝对起点抵消', C.terracotta], ['相对距离注意力分', '天然平移不变性', '兼容前缀缓存复用', C.sage]], '无论整体右移多少位，词元间相对距离差 (m − n) 恒定不变'],
+      's3-rope-freqs': ['多频几何表盘：θ_i = base^{−2i/d} 协同刻画局部与全局', [['前段高频维度 (i 小)', '旋转快 · 周期短', '精准分辨相邻词序', C.terracotta], ['中段中频维度', '中等波长过渡', '捕捉句内短语结构', C.sky], ['后段低频维度 (i 大)', '旋转极慢 · 波长万字', '承载跨段长程语义', C.sage]], '预计算 cos/sin 查找表常驻显存，前向仅需一次逐元素乘加'],
+      's3-rope-scale': ['长上下文外推：调高基频 θ_base（1万 → 50万+）与分频缩放', [['直接超长外推 ❌', '超出训练最大旋转角', '注意力打分震荡失真', C.danger], ['提高基频 ABF / YaRN', '放缓低频指针转速', '保持高频局部锐度', C.sage], ['增量解码零重算 ✅', '历史 Key 已带旋转角', '新词仅旋 [1, d] 即用', C.sky]], '现代 128K 长窗口大模型标配高基频 RoPE + 分频平滑插值'],
+      's3-ckpt-bottleneck': ['传统单节点汇集写盘：Rank 0 内存峰值爆炸与全局空转', [['8 卡状态全聚 Rank 0', '百 GB 涌入单机内存', '极易触发主机 OOM ❌', C.danger], ['同步串行写慢速存储', '全体 GPU 停工干等', '损失数十分钟算力', C.terracotta], ['写盘中途节点断电', '留下半截残损文件', '重启加载彻底失败 ❌', C.danger]], '规模越大，单节点同步存档越成为吞吐黑洞与单点故障源'],
+      's3-ckpt-states': ['确定性无损恢复必存的“五位一体”完整训练账本', [['模型权重 + FP32 主权重', '参数本体与高精度底本', '占稳态 6Ψ 字节', C.sky], ['Adam 一阶 m + 二阶 v', '历史梯度动量与自适应步长', '占稳态 8Ψ 字节', C.terracotta], ['LR 步数 + RNG + 数据游标', '防重喂旧样本与退火错位', '曲线零尖刺无缝续训', C.sage]], '五类状态严格停在同一优化器提交步边界，保证位级可复现'],
+      's3-ckpt-async': ['PyTorch DCP 分片异步快照：秒级 D2H 拷贝 + 后台并行写盘', [['第 1 阶段 (<1s)', '各卡拷本卡分片至锁页内存', '主循环即刻继续跑第 k+1 步', C.sky], ['第 2 阶段 (后台异步)', '各节点独立并行直写存储', '训练计算与磁盘 I/O 完全重叠', C.sage], ['无单点聚合瓶颈', '每卡只写 1/N 分片数据', '吞吐随节点数水平扩展', C.terracotta]], '将数分钟同步写盘停顿压缩至亚秒级内存快照'],
+      's3-ckpt-atomic': ['两阶段分布式屏障与 latest 指针原子切换', [['写入临时版本目录', 'ckpt-step-5000.tmp/', '绝不直接覆盖旧好存档', C.sky], ['全员 fsync 屏障对账', '确认所有 Rank 分片完整无损', '缺一不可防残缺提交', C.terracotta], ['1ms 原子替换指针 ✅', '更新 latest 元数据清单', '任意时刻掉电均可安全回退', C.sage]], '先写全部分片并校验，最后一步原子切指针守住容错底线'],
+      's3-oom-anatomy': ['容器内存账本双面剖析：匿名工作集 vs 可回收页缓存', [['Anon 匿名堆内存', '进程对象 / 张量 / 栈空间', '无后备文件 · 不可丢弃', C.terracotta], ['Page Cache 干净文件页', '内核借空闲区缓存磁盘块', '内存吃紧时随时可释放', C.sage], ['监控判读准则', '重点看 working_set_bytes', '勿被高缓存占用吓到误扩', C.sky]], '内存利用率 95% 未必危险，关键看不可回收工作集水位'],
+      's3-oom-reclaim': ['业务内存增长时：内核自动回收干净 Page Cache 平滑让路', [['应用发起新内存分配', '剩余空闲页低于水位线', '触发内核页框回收机制', C.sky], ['释放干净磁盘缓存页', '零数据丢失腾出物理页', '应用无感知平稳拿到内存', C.sage], ['真实危险信号', '频繁直接回收伴随抖动', '匿名页逼近 memory.max', C.terracotta]], 'Page Cache 是弹性海绵垫，Working Set 才是硬水位红线'],
+      's3-oom-kill': ['撞破 memory.max 硬上限：OOM Killer 发送 SIGKILL (Exit 137)', [['不可回收内存超限 💥', '页缓存已榨干无路可退', '触发 cgroup OOM Killer', C.danger], ['内核直发 SIGKILL (9)', '不可捕获 · 不可忽略', '应用日志零遗言瞬间暴毙', C.danger], ['容器退出码 128+9=137', 'Pod 状态标记 OOMKilled', '必须查宿主内核 dmesg', C.terracotta]], '应用日志突然断流且报 137，铁定是内核级强制内存处决'],
+      's3-oom-guard': ['生产防 OOM 黄金配比与双证据源取证闭环', [['取证 1: kubectl describe', '核实 Last State: OOMKilled', '确认非业务代码主动 exit', C.sky], ['取证 2: 宿主机 dmesg', '读取击杀瞬间 anon/rss 账单', '定位泄漏进程与真实峰值', C.terracotta], ['堆上限留 25% 安全垫 ✅', 'JVM/Python 堆 ≤ 75% Limit', '给堆外缓冲与线程栈留余地', C.sage]], '核心服务设 Requests = Limits (Guaranteed)，严控堆外安全垫'],
+      's3-raft-quorum': ['三节点 etcd / Raft 多数派提交：凑齐 2/3 落盘即确认', [['Client 发起写请求', '唯一 Leader 接收并追加日志', '分配单调递增索引与任期', C.sky], ['并行复制至 Followers', '至少 1 名跟随者 fsync 确认', '连同主节点凑够 2/3 多数票', C.sage], ['推进 Commit 水位回复', '容忍任意 1 台节点宕机慢卡', '集群读写毫秒级持续可用', C.terracotta]], '法定多数派 Quorum = floor(N/2) + 1（三节点需 2 票，五节点需 3 票）'],
+      's3-raft-split': ['机房网络分区（1 vs 2）：天然免疫双主脑裂（Split-Brain）', [['少数派侧：旧主 N1 (1/3)', '凑不足 2 票法定人数', '一切新写请求 100% 拒止 🔒', C.danger], ['多数派侧：N2 + N3 (2/3)', '选举超时递增 Term 选出新主', '握有完整已提交历史继续服务', C.sage], ['交集数学保证', '任意两多数集必重叠 ≥1 节点', '绝不可能两边同时写成功 ✅', C.sky]], '宁可在少数派侧拒绝写入，也绝不产生分叉脏账本'],
+      's3-raft-heal': ['网络恢复愈合：高任期压制旧主自动退位并对齐日志', [['网络光纤恢复连通', '旧主 N1 收到新主高 Term 心跳', '立即无条件退回 Follower', C.sky], ['裁掉隔离期未提交脏项', '回滚 N1 本地悬空旧日志', '按新主索引补齐最新状态', C.terracotta], ['为什么不用偶数 4 节点？', '4 节点多数派要 3 票仅容忍挂 1 台', '比 3 节点白白多花成本与延迟', C.sage]], '奇数节点（3 或 5 成员）是共识集群性价比与可用性最优解'],
+      's3-raft-cas': ['resourceVersion 修订版本号：无锁乐观并发控制（CAS）', [['控制器 A 与 B 同读 v=41', '各自基于 v41 计算修改方案', '并发向 API Server 发更新', C.sky], ['A 先抵达：校验 v41 通过', '成功落盘推进版本至 v=42 ✅', '原子递增全局单调修订号', C.sage], ['B 后抵达：仍持旧 v41', '409 Conflict 当场拦截防覆盖 🛡️', 'B 重读 v42 最新态再调谐', C.terracotta]], '靠版本前提比较交换（CAS），零分布式悲观锁杜绝并发丢更新'],
+      's3-eval-suite': ['告别主观肉眼抽查：构建可复现黄金评测集与确定性桩环境', [['收集线上真实故障工单', '覆盖常规、缺参、越权与注入', '沉淀百道结构化考题集', C.sky], ['冻结外部依赖为可控桩', '固定数据库快照与工具回包', '消除外部网络抖动干扰', C.sage], ['每次改 Prompt 自动回归', '量化对比新旧版本得分差异', '防止修好东墙塌了西墙', C.terracotta]], '没有自动化回归基准，每一次模型或提示词升级都是在盲飞'],
+      's3-eval-trajectory': ['过程轨迹断言：不仅核对最终结果，更严查中间工具路径', [['检查必经前置核验步骤', '退款前是否先调了订单核实？', '跳步蒙对同样判为不合格', C.sky], ['拦截高危越界与死循环', '触碰未授权接口一票否决 ❌', '重复无效调用超 3 次扣分', C.danger], ['核对目标状态库终态', '直接查询桩数据库真实记录', '跳过模型表面客套话验真', C.sage]], '结果正确 + 路径合规 + 零冗余乱调 = 合格智能体执行轨迹'],
+      's3-eval-citation': ['检索问答零幻觉门禁：逐句反向核验引用锚点与权威源段落', [['提取回答内 [doc#sec] 锚点', '检查所标文档切片是否真实存在', '当场揪出凭空捏造假编号 ❌', C.terracotta], ['核对源库当前生效版本', '拦截引用已废止旧版制度切片', '确认当前用户具备阅读权限', C.sky], ['语义蕴含与诚实拒答', '核实原文确实支撑该数字结论', '证据缺失时诚实说明得满分 ✅', C.sage]], '用独立校验程序逐句对拍原文，把幻觉挡在交付用户之前'],
+      's3-eval-pareto': ['上线前四维帕累托门禁：准确率 · 安全 · 延迟 · 词元成本', [['任务成功率 & 引用精度', '核心回归集不得低于基线版本', '安全越权回归必须 100% 拦截', C.sage], ['P95 端到端完成延迟', '监控多轮规划与工具串行耗时', '超预算自动阻断合并请求', C.sky], ['单任务平均 Token 账单', '核查前缀缓存命中与输出膨胀', '守住生产规模化毛利底线 💰', C.terracotta]], '四项硬指标全绿过关，新版本智能体才获准放行生产流量'],
+      's3-kairo-lease': ['长任务工作节点失联：短期心跳租约（Lease）超时感知', [['Worker-1 领单获 15s 租约', '正常执行每 5s 发送续租心跳', '完成第 1、2 步落盘持久检查点', C.sky], ['宿主机断网或卡死失联 ⚡', '连续错过心跳导致租约到期', '控制面收回任务执行所有权', C.terracotta], ['潜在并发脑裂隐患', 'Worker-1 可能只是网络暂停未死', '必须配代际围栏防苏醒乱写！', C.danger]], '租约负责解决“谁来接班”，围栏负责解决“旧人诈尸怎么拦”'],
+      's3-kairo-handoff': ['递增代际号（Epoch 1 → 2）派单新节点沿检查点无缝续跑', [['控制面原子递增 epoch=2', '将新代际令牌签发给 Worker-2', '全局权威账本记录当前代际=2', C.sky], ['读取第 2 步持久检查点', '复用已落盘工具幂等回执', '已扣款/已发信步骤绝不重跑', C.sage], ['从第 3 步精准接力推进 ✅', '用户侧仅感知短暂平滑恢复', '长流程任务零前功尽弃', C.terracotta]], '持久检查点 + 工具幂等回执 + 新代际号实现无损跨机漂移'],
+      's3-kairo-fencing': ['存储与工具网关强验代际围栏（Fencing Token）秒拒旧节点', [['旧 Worker-1 网络恢复苏醒', '携带过期令牌 epoch=1 发写请求', '企图覆盖任务状态或调工具', C.danger], ['服务端比对 1 < 当前 epoch 2', '当场返回 StaleEpoch 拒绝执行 🛡️', '旧节点收到拒绝后立即自毁退出', C.sage], ['业务账本严格单次生效 ✅', '零双扣资损 · 零状态回退错乱', '分布式接管数学级安全闭合', C.sky]], '任何外部状态修改都必须校验 epoch >= max_seen_epoch'],
+      's3-kairo-gate': ['全栈基础设施终极合龙：生产适航四维联检签字放行', [['Cloud 底座韧性验证', '节点驱逐、网络分区与容量冗余', '底层故障不击穿上层服务 ✅', C.sky], ['AI 推理服务弹性验证', '连续批处理、KV 块池与尾延迟', '高并发吐字稳守 SLO 红线 ✅', C.terracotta], ['Agent 安全幂等验证', '委托权限、参数绑定与围栏接管', '全链路可审计适航上线 🎉', C.sage]], '从底层硅片算力、云原生编排到受控智能体闭环融会贯通']
+    };
+    const spec = stages[key];
+    if (!spec) return foot('第三季核心生产机制动态推演');
+    const [heading, cols, summary] = spec;
+    b += svgTxt(520, 48, heading, { size: 21, fill: C.ink, anchor: 'middle' });
+    cols.forEach(([title, l1, l2, col], i) => {
+      const x = 54 + i * 316;
+      const active = hi(i, 3);
+      b += svgBox(x, 92, 300, 336, { fill: active ? 'rgba(124,179,255,0.09)' : C.card, stroke: col, r: 14, sw: active ? 2.6 : 1.6 });
+      b += svgBox(x + 18, 114, 264, 48, { fill: '#141816', stroke: col, r: 9 });
+      b += svgTxt(x + 150, 143, title, { size: 17, fill: col, anchor: 'middle' });
+      b += svgBox(x + 18, 188, 264, 96, { fill: '#121514', stroke: C.border, r: 10 });
+      b += svgTxt(x + 150, 238, l1, { size: 16, fill: C.ink, anchor: 'middle' });
+      b += svgBox(x + 18, 304, 264, 96, { fill: active ? 'rgba(190,214,174,0.12)' : '#141816', stroke: active ? C.sage : C.border, r: 10 });
+      b += svgTxt(x + 150, 354, l2, { size: 16, fill: active ? C.sage : C.muted, anchor: 'middle' });
+      if (i < 2) b += svgArrow(x + 302, 260, x + 314, 260, C.terracotta, 2.2);
+    });
+    b += foot(summary);
+    return b;
   }
 
   function renderSeason2SVG(key, clauseIdx, p) {
@@ -2123,8 +2201,9 @@
     const cur = current();
     if ($('deck-lessons')) $('deck-lessons').setAttribute('aria-pressed', String(activeDeck === 'lessons'));
     if ($('deck-season2')) $('deck-season2').setAttribute('aria-pressed', String(activeDeck === 'season2'));
+    if ($('deck-season3')) $('deck-season3').setAttribute('aria-pressed', String(activeDeck === 'season3'));
     if ($('deck-overview')) $('deck-overview').setAttribute('aria-pressed', String(activeDeck === 'overview'));
-    if ($('deck-badge')) $('deck-badge').textContent = activeDeck === 'overview' ? '全景 30 幕' : activeDeck === 'season2' ? '第二季进阶' : '第一季图解';
+    if ($('deck-badge')) $('deck-badge').textContent = activeDeck === 'overview' ? '全景 30 幕' : activeDeck === 'season3' ? '第三季精讲' : activeDeck === 'season2' ? '第二季进阶' : '第一季图解';
 
     const groups = [];
     const seen = new Set();
@@ -2151,6 +2230,15 @@
       s2El.innerHTML = season2Data.tracks.map(tr =>
         `<section class="directory-track"><h3>${esc(tr.label)}</h3><p>${esc(tr.description)}</p><div class="directory-scenes">${
           tr.scenes.map(sc => `<button type="button" data-season2-scene="${esc(sc.id)}"><span>${esc(sc.id)}</span> ${esc(sc.title)}</button>`).join('')
+        }</div></section>`
+      ).join('');
+    }
+    const s3El = $('directory-groups-season3');
+    if (s3El && season3Data?.tracks?.length && !s3El.dataset.populated) {
+      s3El.dataset.populated = '1';
+      s3El.innerHTML = season3Data.tracks.map(tr =>
+        `<section class="directory-track"><h3>${esc(tr.label)}</h3><p>${esc(tr.description)}</p><div class="directory-scenes">${
+          tr.scenes.map(sc => `<button type="button" data-season3-scene="${esc(sc.id)}"><span>${esc(sc.id)}</span> ${esc(sc.title)}</button>`).join('')
         }</div></section>`
       ).join('');
     }
@@ -2265,8 +2353,8 @@
     const doneDeckBeats = list.slice(0, sceneIndex).reduce((a, sc) => a + sc.steps.reduce((b, st) => b + st.clauses.length, 0), 0) + currentBeatFlat + 1;
     $('player-progress-fill').style.width = `${(doneDeckBeats / totalDeckBeats * 100).toFixed(2)}%`;
 
-    document.querySelectorAll('#directory-groups-lessons [data-scene], #directory-groups-season2 [data-season2-scene], #directory-groups-overview [data-overview-scene]').forEach(btn => {
-      const id = btn.dataset.scene || btn.dataset.season2Scene || btn.dataset.overviewScene;
+    document.querySelectorAll('#directory-groups-lessons [data-scene], #directory-groups-season2 [data-season2-scene], #directory-groups-season3 [data-season3-scene], #directory-groups-overview [data-overview-scene]').forEach(btn => {
+      const id = btn.dataset.scene || btn.dataset.season2Scene || btn.dataset.season3Scene || btn.dataset.overviewScene;
       if (id === scene.id) btn.setAttribute('aria-current', 'page');
       else btn.removeAttribute('aria-current');
       if (progress.done[id]) btn.dataset.done = 'true';
@@ -2341,7 +2429,7 @@
     const url = new URL(location.href);
     if (location.hash || url.searchParams.get('scene') || url.searchParams.get('deck') || url.searchParams.get('mode')) return null;
     const last = progress.last;
-    if (!last || !/^(?:[ACG](?:0[1-9]|10)|S\d{2})$/.test(last.id)) return null;
+    if (!last || !/^(?:[ACG](?:0[1-9]|1\d)|S\d{2})$/.test(last.id)) return null;
     return last;
   }
 
@@ -2694,9 +2782,11 @@
   function switchDirTab(tabName) {
     $('dir-tab-lessons')?.setAttribute('aria-selected', String(tabName === 'lessons'));
     $('dir-tab-season2')?.setAttribute('aria-selected', String(tabName === 'season2'));
+    $('dir-tab-season3')?.setAttribute('aria-selected', String(tabName === 'season3'));
     $('dir-tab-overview')?.setAttribute('aria-selected', String(tabName === 'overview'));
     $('directory-groups-lessons').hidden = tabName !== 'lessons';
     $('directory-groups-season2').hidden = tabName !== 'season2';
+    if ($('directory-groups-season3')) $('directory-groups-season3').hidden = tabName !== 'season3';
     $('directory-groups-overview').hidden = tabName !== 'overview';
   }
 
@@ -2704,21 +2794,23 @@
     const countDone = list => list.filter(s => progress.done[s.id]).length;
     const d1 = countDone(decks.lessons);
     const d2 = countDone(decks.season2);
+    const ds3 = countDone(decks.season3);
     const d3 = countDone(decks.overview);
-    const total = decks.lessons.length + decks.season2.length + decks.overview.length;
-    const doneTotal = d1 + d2 + d3;
+    const total = decks.lessons.length + decks.season2.length + decks.season3.length + decks.overview.length;
+    const doneTotal = d1 + d2 + ds3 + d3;
     if ($('dir-tab-lessons')) $('dir-tab-lessons').textContent = `第一季 · ${d1}/${decks.lessons.length}`;
     if ($('dir-tab-season2')) $('dir-tab-season2').textContent = `第二季 · ${d2}/${decks.season2.length}`;
+    if ($('dir-tab-season3')) $('dir-tab-season3').textContent = `第三季 · ${ds3}/${decks.season3.length}`;
     if ($('dir-tab-overview')) $('dir-tab-overview').textContent = `全景 · ${d3}/${decks.overview.length}`;
     const bar = $('directory-progress');
     if (!bar) return;
     const pct = total ? Math.round((doneTotal / total) * 100) : 0;
-    const allScenes = [...decks.lessons, ...decks.season2, ...decks.overview];
+    const allScenes = [...decks.lessons, ...decks.season2, ...decks.season3, ...decks.overview];
     const lastSc = progress.last?.id ? allScenes.find(s => s.id === progress.last.id) : null;
     const resumeBtn = lastSc
       ? `<button type="button" class="directory-resume-btn" data-resume-scene="${esc(lastSc.id)}" data-resume-step="${Number(progress.last.step) || 0}">继续上次：${esc(lastSc.id)} · ${esc(lastSc.title)} →</button>`
       : '';
-    bar.innerHTML = `<div class="directory-progress-meta"><strong>已完成 ${doneTotal} / ${total} 幕（${pct}%）</strong><span>第一季 ${d1}/18 · 第二季 ${d2}/12 · 全景 ${d3}/30 · 自动保存在本浏览器</span></div>${resumeBtn}<div class="directory-progress-track" aria-hidden="true"><span style="width:${pct}%"></span></div>`;
+    bar.innerHTML = `<div class="directory-progress-meta"><strong>已完成 ${doneTotal} / ${total} 幕（${pct}%）</strong><span>第一季 ${d1}/18 · 第二季 ${d2}/12 · 第三季 ${ds3}/${decks.season3.length} · 全景 ${d3}/30 · 自动保存在本浏览器</span></div>${resumeBtn}<div class="directory-progress-track" aria-hidden="true"><span style="width:${pct}%"></span></div>`;
   }
 
   function openDirectory() {
@@ -2738,12 +2830,17 @@
     if (modeParam === 'instructor') setInstructor(true);
     if (modeParam === 'record') setRecording(true);
     const mOv = location.hash.match(/^#(S\d{2})(?:\/(\d+))?$/) || (/^S\d{2}$/.test(sceneParam) ? [null, sceneParam, String(stepParam)] : null);
+    const mS3 = location.hash.match(/^#([ACG]1[1-9])(?:\/(\d+))?$/) || (/^[ACG]1[1-9]$/.test(sceneParam) ? [null, sceneParam, String(stepParam)] : null);
     const mS2 = location.hash.match(/^#([ACG](?:0[7-9]|10))(?:\/(\d+))?$/) || (/^[ACG](?:0[7-9]|10)$/.test(sceneParam) ? [null, sceneParam, String(stepParam)] : null);
     const mLes = location.hash.match(/^#([ACG]0[1-6])(?:\/(\d+))?$/) || location.hash.match(/^#reading-([ACG]0[1-6])$/) || (/^[ACG]0[1-6]$/.test(sceneParam) ? [null, sceneParam, String(stepParam)] : null);
-    if (mOv || (deckParam === 'overview' && !mLes && !mS2)) {
+    if (mOv || (deckParam === 'overview' && !mLes && !mS2 && !mS3)) {
       activeDeck = 'overview';
       const idx = mOv ? decks.overview.findIndex(s => s.id === mOv[1]) : 0;
       go(Math.max(0, idx), mOv?.[2] ? Number(mOv[2]) : 0, 0);
+    } else if (mS3 || (deckParam === 'season3' && !mLes && !mS2)) {
+      activeDeck = 'season3';
+      const idx = mS3 ? decks.season3.findIndex(s => s.id === mS3[1]) : 0;
+      go(Math.max(0, idx), mS3?.[2] ? Number(mS3[2]) : 0, 0);
     } else if (mS2 || (deckParam === 'season2' && !mLes)) {
       activeDeck = 'season2';
       const idx = mS2 ? decks.season2.findIndex(s => s.id === mS2[1]) : 0;
@@ -2787,6 +2884,7 @@
     setDeck: (d, id) => setDeck(d, id),
     selectScene: (id) => {
       if (/^S\d{2}$/.test(id)) setDeck('overview', id);
+      else if (/^[ACG]1[1-9]$/.test(id)) setDeck('season3', id);
       else if (/^[ACG](?:0[7-9]|10)$/.test(id)) setDeck('season2', id);
       else setDeck('lessons', id);
     },
@@ -2813,6 +2911,7 @@
   // ---- Event Wiring ----
   $('deck-lessons')?.addEventListener('click', () => setDeck('lessons'));
   $('deck-season2')?.addEventListener('click', () => setDeck('season2'));
+  $('deck-season3')?.addEventListener('click', () => setDeck('season3'));
   $('deck-overview')?.addEventListener('click', () => setDeck('overview'));
   $('track-nav')?.addEventListener('click', e => {
     const btn = e.target.closest('[data-group]');
@@ -2847,6 +2946,7 @@
   $('directory-close')?.addEventListener('click', () => dialog.close());
   $('dir-tab-lessons')?.addEventListener('click', () => switchDirTab('lessons'));
   $('dir-tab-season2')?.addEventListener('click', () => switchDirTab('season2'));
+  $('dir-tab-season3')?.addEventListener('click', () => switchDirTab('season3'));
   $('dir-tab-overview')?.addEventListener('click', () => switchDirTab('overview'));
   dialog?.addEventListener('click', e => {
     const resumeBtn = e.target.closest('[data-resume-scene]');
@@ -2854,7 +2954,7 @@
       dialog.close();
       const id = resumeBtn.dataset.resumeScene;
       const step = Number(resumeBtn.dataset.resumeStep || 0) || 0;
-      const deckName = /^S\d{2}$/.test(id) ? 'overview' : /^[ACG](?:0[7-9]|10)$/.test(id) ? 'season2' : 'lessons';
+      const deckName = /^S\d{2}$/.test(id) ? 'overview' : /^[ACG]1[1-9]$/.test(id) ? 'season3' : /^[ACG](?:0[7-9]|10)$/.test(id) ? 'season2' : 'lessons';
       activeDeck = deckName;
       const idx = Math.max(0, scenes().findIndex(s => s.id === id));
       go(idx, step, 0);
@@ -2862,9 +2962,11 @@
     }
     const btnL = e.target.closest('[data-scene]');
     const btnS2 = e.target.closest('[data-season2-scene]');
+    const btnS3 = e.target.closest('[data-season3-scene]');
     const btnO = e.target.closest('[data-overview-scene]');
     if (btnL) { dialog.close(); setDeck('lessons', btnL.dataset.scene); }
     else if (btnS2) { dialog.close(); setDeck('season2', btnS2.dataset.season2Scene); }
+    else if (btnS3) { dialog.close(); setDeck('season3', btnS3.dataset.season3Scene); }
     else if (btnO) { dialog.close(); setDeck('overview', btnO.dataset.overviewScene); }
   });
   $('previous-scene')?.addEventListener('click', () => go(sceneIndex - 1, 0, 0));
@@ -2893,7 +2995,7 @@
     if (playing && !speaking) schedule();
   });
   $('pilots')?.addEventListener('click', () => {
-    const ids = activeDeck === 'overview' ? ['S01', 'S15', 'S22'] : activeDeck === 'season2' ? ['A08', 'C08', 'G08'] : ['C01', 'A04', 'G01'];
+    const ids = activeDeck === 'overview' ? ['S01', 'S15', 'S22'] : activeDeck === 'season3' ? ['A11', 'C12', 'G12'] : activeDeck === 'season2' ? ['A08', 'C08', 'G08'] : ['C01', 'A04', 'G01'];
     const id = ids[pilotIdx++ % ids.length];
     const idx = scenes().findIndex(s => s.id === id);
     if (idx >= 0) go(idx, 0, 0);

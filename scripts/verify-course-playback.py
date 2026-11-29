@@ -64,7 +64,7 @@ def wait_for(page, predicate: str, timeout: float = 8.0, arg=None):
 def check_timelines(page, base: str) -> int:
     page.goto(base + '/courses/', wait_until='networkidle')
     for key, meta in AUDIO.items():
-        deck = 'overview' if key.startswith('overview') else ('lessons' if int(key[1:]) <= 6 else 'season2')
+        deck = 'overview' if key.startswith('overview') else ('lessons' if int(key[1:]) <= 6 else ('season2' if int(key[1:]) <= 10 else 'season3'))
         live = page.evaluate("""([deck, key]) => { InfraStage.setDeck(deck);
             return InfraStage.getTimeline(key.startsWith('overview') ? null : key).frames
               .map(f => [f.sceneId, f.stepIndex, f.clauseIndex]); }""", [deck, key])
@@ -122,7 +122,7 @@ def check_playback(browser_type, base: str, device: dict | None, label: str) -> 
         zipHref: document.getElementById('lab-zip-link')?.getAttribute('href') || ''
     })""")
     assert course_links['done'] == 'true', (label, 'A01 marked complete after its last step', course_links)
-    assert '已完成 1 / 60 幕' in course_links['dirProgress'] and '1/18' in course_links['dirTab'], (label, 'directory progress dashboard', course_links)
+    assert '已完成 1 / ' in course_links['dirProgress'] and '第三季' in course_links['dirProgress'] and '1/18' in course_links['dirTab'], (label, 'directory progress dashboard', course_links)
     assert course_links['labText'].startswith('动手实验：') and '#lab-ai-encoder-decoder' in course_links['labHref'] and course_links['zipHref'].endswith('/labs/encoder-decoder.zip'), (label, 'course lab loop', course_links)
 
     page.goto(base + '/courses/?deck=overview#S04/0', wait_until='networkidle')

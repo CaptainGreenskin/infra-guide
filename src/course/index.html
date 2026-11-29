@@ -28,6 +28,7 @@
     <div class="deck-switcher" role="group" aria-label="切换课程形态">
       <button type="button" id="deck-lessons" data-deck="lessons" aria-pressed="true">第一季 · 18 节</button>
       <button type="button" id="deck-season2" data-deck="season2" aria-pressed="false">第二季 · 12 节进阶</button>
+      <button type="button" id="deck-season3" data-deck="season3" aria-pressed="false">第三季 · 核心精讲</button>
       <button type="button" id="deck-overview" data-deck="overview" aria-pressed="false">全景 · 30 幕</button>
     </div>
     <nav id="track-nav" class="track-nav" aria-label="选择学习方向"></nav>
@@ -201,6 +202,7 @@
       <div class="directory-tabs" role="tablist" aria-label="目录模式">
         <button type="button" id="dir-tab-lessons" role="tab" aria-selected="true">第一季 · 18 节</button>
         <button type="button" id="dir-tab-season2" role="tab" aria-selected="false">第二季 · 12 节进阶</button>
+        <button type="button" id="dir-tab-season3" role="tab" aria-selected="false">第三季 · 核心精讲</button>
         <button type="button" id="dir-tab-overview" role="tab" aria-selected="false">全景 · 30 幕</button>
       </div>
       <button type="button" id="directory-close" aria-label="关闭课程目录">关闭 ×</button>
@@ -208,6 +210,7 @@
     <div id="directory-progress" class="directory-progress" aria-label="本浏览器课程学习进度"></div>
     <div id="directory-groups-lessons" class="directory-groups"><!-- COURSE_DIRECTORY --></div>
     <div id="directory-groups-season2" class="directory-groups" hidden></div>
+    <div id="directory-groups-season3" class="directory-groups" hidden></div>
     <div id="directory-groups-overview" class="directory-groups overview-groups" hidden></div>
   </dialog>
 

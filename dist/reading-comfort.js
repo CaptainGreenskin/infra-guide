@@ -61,7 +61,7 @@ function initReadingGateReturn(toolbar){
 }
 // Reading pace for the remaining-time hint: technical Chinese ~350 characters/min, Latin words ~180/min.
 const chapterReadingMinutes={'linux-resource':8,'virtual-memory-oom':10,'concurrency-pools':11,'distributed-systems':11,'cloud-overview':7,'cloud-compute':17,'vpc-network':26,'network-diagnosis':20,'tcp-event-loop':13,'training-storage':12,'database-index-locks':18,'cache-consistency':15,'storage-recovery':15,'mysql-recovery':12,'mysql-replication':16,'container-runtime':13,'kubernetes-basics':13,'k8s-workloads':13,'scheduling-resources':11,'k8s-networking':14,'k8s-storage':15,'config-secrets':12,'k8s-autoscaling':13,'control-plane-consensus':14,'serverless-execution':24,'message-delivery':11,'delivery':20,'terraform-state':12,'gitops-reconciliation':13,'iam-security':22,'elasticity':23,'slo':20,'observability':15,'incident':12,'resilience':21,'transformer-model':12,'tokenization-embedding':16,'attention-mechanics':21,'transformer-block':18,'position-encoding':18,'autograd-training':18,'gpu-execution':14,'roofline-model':11,'flash-attention-io':20,'tensor-parallel-math':18,'operator-profiling':27,'gpu-cluster':12,'distributed-training':19,'gpu-memory':24,'ddp-code':14,'training-communication':20,'data-pipeline':22,'multinode-lab':21,'checkpoint-recovery':23,'training-performance':14,'training-platform':12,'gpu-scheduling':16,'kubernetes-training':15,'model-serving':33,'quantization-serving':13,'inference-performance':28,'ai-lifecycle':16,'moe-routing':15,'speculative-decoding':16,'agent-runtime':14,'mcp-protocol':18,'agent-security':13,'agent-sandbox':25,'agent-memory':13,'agent-recovery':18,'agent-evaluation':22,'durable-workflows':20,'agent-retrieval':21,'agent-observability':25,'kairo-practice':20,'training-lab':9,'cloud-service-lab':7,'production-readiness':15};
-const chapterAnimatedScenes={'cloud-overview':'C01','linux-resource':'C02','vpc-network':'C03','database-index-locks':'C04','delivery':'C05','elasticity':'C06','tcp-event-loop':'C07','k8s-workloads':'C08','mysql-replication':'C09','slo':'C10','transformer-model':'A01','attention-mechanics':'A02','autograd-training':'A03','gpu-memory':'A04','distributed-training':'A05','inference-performance':'A06','gpu-execution':'A07','flash-attention-io':'A08','model-serving':'A09','tensor-parallel-math':'A10','quantization-serving':'A10','ai-lifecycle':'S03','roofline-model':'S16','agent-runtime':'G01','agent-security':'G02','agent-recovery':'G03','durable-workflows':'G04','agent-memory':'G05','mcp-protocol':'G07','agent-sandbox':'G08','agent-retrieval':'G09','agent-observability':'G10','agent-evaluation':'G10','production-readiness':'S29'};
+const chapterAnimatedScenes={'cloud-overview':'C01','linux-resource':'C02','vpc-network':'C03','database-index-locks':'C04','delivery':'C05','elasticity':'C06','tcp-event-loop':'C07','k8s-workloads':'C08','mysql-replication':'C09','slo':'C10','transformer-model':'A01','attention-mechanics':'A02','autograd-training':'A03','gpu-memory':'A04','distributed-training':'A05','inference-performance':'A06','gpu-execution':'A07','flash-attention-io':'A08','model-serving':'A09','tensor-parallel-math':'A10','quantization-serving':'A10','ai-lifecycle':'S03','roofline-model':'S16','agent-runtime':'G01','agent-security':'G02','agent-recovery':'G03','durable-workflows':'G04','agent-memory':'G05','mcp-protocol':'G07','agent-sandbox':'G08','agent-retrieval':'G09','agent-observability':'G10','agent-evaluation':'G11','position-encoding':'A11','checkpoint-recovery':'A12','virtual-memory-oom':'C11','control-plane-consensus':'C12','kairo-practice':'G12','production-readiness':'S29'};
 const foundationChapterSet=new Set(['cloud-overview','linux-resource','distributed-systems','vpc-network','network-diagnosis','transformer-model','tokenization-embedding','attention-mechanics','autograd-training','virtual-memory-oom','concurrency-pools','database-index-locks','cache-consistency']);
 const deepChapterSet=new Set(['operator-profiling','multinode-lab','training-performance','kubernetes-training','quantization-serving','moe-routing','speculative-decoding','kairo-practice','training-lab','cloud-service-lab','production-readiness','tcp-event-loop','mysql-recovery','mysql-replication','control-plane-consensus','terraform-state','gitops-reconciliation','serverless-execution']);
 function defaultChapterPriorityLabel(id){
@@ -4046,6 +4046,493 @@ kubectl describe pod <pod-name> | grep -A 8 "Events:"
    ['🍎 流式工具参数必须收齐再验','SSE 流式输出函数参数时，半截未闭合 JSON 绝对禁止边收边触发真实写操作，必须等块结束校验完整 Schema 后再放行。'],
    ['❌ 致命反模式 vs ✅ 工业红线','反模式：把数据库超级账号配给 Agent 靠系统提示词写“请只查当前用户数据”；红线：按当次用户会话签发最小只读/行级作用域短期令牌！']
   ]
+ },
+ 'tokenization-embedding':{
+  title:'端到端工业级实景拆解：128K 大词表 BPE 压缩率、头尾权重共享与 Varlen 零空泡拼包',
+  lead:'在 Llama-3 / Qwen2.5 等现代大模型中，分词器绝不只是“字符串转整数”的前处理脚本：中文压缩率（Fertility）直接决定推理吞吐翻倍还是腰斩，12.8 万词表独吞超 2GB 显存，而变长序列不用 Padding 改用 Sequence Packing 更能立省 40% 无效算力。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="BPE 分词、词嵌入查表与变长序列零空泡拼包全链路图">
+   <rect x="14" y="20" width="200" height="190" rx="12" class="da-box da-blue"/>
+   <text x="114" y="48" text-anchor="middle" class="da-title">① UTF-8 字节级 BPE</text>
+   <rect x="28" y="66" width="172" height="56" rx="8" class="da-chip"/>
+   <text x="114" y="90" text-anchor="middle" class="da-mono-b">高频子词迭代合并</text>
+   <text x="114" y="110" text-anchor="middle" class="da-sub">零 UNK 未知词 · 词表 V=128,256</text>
+   <rect x="28" y="132" width="172" height="60" rx="8" class="da-chip-hi"/>
+   <text x="114" y="156" text-anchor="middle" class="da-mono-b">压缩率决定序列长 L</text>
+   <text x="114" y="176" text-anchor="middle" class="da-sub">L 减半 → 注意力算力省 75%！</text>
+   <path d="M218 115 L246 115" class="da-arrow"/>
+   <rect x="250" y="20" width="286" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="393" y="48" text-anchor="middle" class="da-title">② Padding 浪费 vs Varlen 紧凑拼包</text>
+   <rect x="266" y="66" width="254" height="56" rx="8" class="da-chip"/>
+   <text x="393" y="90" text-anchor="middle" class="da-mono-b">❌ 传统右补齐：[S1, pad, pad]</text>
+   <text x="393" y="110" text-anchor="middle" class="da-sub">短句被迫陪长句空算大量无效 0 矩阵</text>
+   <rect x="266" y="132" width="254" height="60" rx="8" class="da-chip-hi"/>
+   <text x="393" y="156" text-anchor="middle" class="da-mono-b">✅ Sequence Packing + cu_seqlens</text>
+   <text x="393" y="176" text-anchor="middle" class="da-sub">多条样本首尾紧贴成一维长带 + 块对角掩码</text>
+   <path d="M540 115 L568 115" class="da-arrow"/>
+   <rect x="572" y="20" width="294" height="190" rx="12" class="da-box da-green"/>
+   <text x="719" y="48" text-anchor="middle" class="da-title">③ Embedding 与 LM Head 显存账</text>
+   <rect x="588" y="66" width="262" height="56" rx="8" class="da-chip"/>
+   <text x="719" y="90" text-anchor="middle" class="da-mono-b">W_embed [128256, 4096] ≈ 1.05 GB</text>
+   <text x="719" y="110" text-anchor="middle" class="da-sub">前向实质是 O(1) 行索引切片拷贝，免做矩阵乘</text>
+   <rect x="588" y="132" width="262" height="60" rx="8" class="da-chip"/>
+   <text x="719" y="156" text-anchor="middle" class="da-mono-b">Vocab Parallel 跨卡按词表维切分</text>
+   <text x="719" y="176" text-anchor="middle" class="da-sub">TP 并行时每卡只存 V/N 行，一次归约得交叉熵</text>
+  </svg>`,
+  codeTitle:'生产预训练标配：使用 cu_seqlens 构建零 Padding 浪费的紧凑拼包输入',
+  code:`import torch
+# 三条真实变长样本（长度分别为 3, 5, 2），直接首尾拼接为一维紧凑词元流 [Total_Tokens = 10]
+packed_ids = torch.tensor([101, 2054, 102,  101, 302, 419, 88, 102,  101, 999], device="cuda")
+position_ids = torch.tensor([0, 1, 2,       0, 1, 2, 3, 4,           0, 1], device="cuda")
+
+# cu_seqlens 记录每条样本起止偏移，供 flash_attn_varlen_func 严格隔离跨样本注意力（防串味污染！）
+cu_seqlens = torch.tensor([0, 3, 8, 10], dtype=torch.int32, device="cuda")
+max_seqlen = 5  # Tensor Core 100% 算在真实有效词元上，零 Padding 空泡！`,
+  pillars:[
+   ['🍎 词表大小的双刃剑权衡','词表扩到 12 万+ 能把中英文序列压短 25%~35%（大幅降低解码步数），但会让末层 LM Head 打分矩阵 [B·S, V] 变宽，小模型常开启 Tie Embeddings 共享首尾权重省显存。'],
+   ['🍎 推理服务分词器必须左补齐（Left-Padding）','批量自回归续写只能取每行最后一个位置去预测下一词——若误用训练常见的右补齐，短句末尾全是无意义 pad 位，吐出来的全是乱码！'],
+   ['🍎 拼包训练严防跨文档注意力泄漏','把多篇短文档拼进同一 8K 上下文窗口时，必须传入 cu_seqlens 或文档级因果掩码，绝不能让后一篇文档偷看前一篇不相关文档的 Key/Value。'],
+   ['❌ CPU 瓶颈盲区 vs ✅ 异步分词流水线','高并发推理网关若在主事件循环里同步跑正则切词会卡死协程，生产引擎均将 Tokenizer 下沉至 Rust 多线程工作池异步流水化。']
+  ]
+ },
+ 'attention-mechanics':{
+  title:'端到端工业级实景拆解：从 MHA 到 GQA / MQA——现代大模型如何砍掉 75% KV 缓存？',
+  lead:'自注意力机制算得准靠多头子空间投影，但跑得慢却栽在推理期滚雪球膨胀的 KV Cache 上。对比标准多头（MHA）、多查询（MQA）与分组查询注意力（GQA），一眼看懂 Llama-3 / Qwen2.5 兼顾表达力与高并发吞吐的核心武器。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="MHA、GQA 与 MQA 注意力头分组及 KV 显存对比图">
+   <rect x="14" y="20" width="268" height="190" rx="12" class="da-box da-amber"/>
+   <text x="148" y="48" text-anchor="middle" class="da-title">① 传统 MHA（32Q : 32KV）</text>
+   <rect x="30" y="66" width="236" height="56" rx="8" class="da-chip"/>
+   <text x="148" y="90" text-anchor="middle" class="da-mono-b">每个 Query 头独占一对 K, V</text>
+   <text x="148" y="110" text-anchor="middle" class="da-sub">表达力饱满，但解码期每步搬运量极大</text>
+   <rect x="30" y="132" width="236" height="60" rx="8" class="da-chip"/>
+   <text x="148" y="156" text-anchor="middle" class="da-mono-b">32 层单 Token KV = 512 KB</text>
+   <text x="148" y="176" text-anchor="middle" class="da-sub">32K 上下文单并发即吞掉 16 GB 显存！</text>
+   <path d="M286 115 L314 115" class="da-arrow"/>
+   <rect x="318" y="20" width="286" height="190" rx="12" class="da-box da-green"/>
+   <text x="461" y="48" text-anchor="middle" class="da-title">② 工业主流 GQA（32Q : 8KV）★</text>
+   <rect x="334" y="66" width="254" height="56" rx="8" class="da-chip-hi"/>
+   <text x="461" y="90" text-anchor="middle" class="da-mono-b">每 4 个 Query 头共享 1 组 K, V</text>
+   <text x="461" y="110" text-anchor="middle" class="da-sub">精度逼近 MHA · 完美契合 8 卡张量并行切分</text>
+   <rect x="334" y="132" width="254" height="60" rx="8" class="da-chip-hi"/>
+   <text x="461" y="156" text-anchor="middle" class="da-mono-b">KV 体积与带宽消耗立减 75%！</text>
+   <text x="461" y="176" text-anchor="middle" class="da-sub">单卡可承载并发路数直接翻 4 倍 ✅</text>
+   <path d="M608 115 L636 115" class="da-arrow"/>
+   <rect x="640" y="20" width="226" height="190" rx="12" class="da-box da-blue"/>
+   <text x="753" y="48" text-anchor="middle" class="da-title">③ 极致压缩 MQA / MLA</text>
+   <rect x="656" y="66" width="194" height="56" rx="8" class="da-chip"/>
+   <text x="753" y="90" text-anchor="middle" class="da-mono-b">MQA: 全员共读唯一 1 组 KV</text>
+   <text x="753" y="110" text-anchor="middle" class="da-sub">多卡 TP 时需跨卡复制该单头 KV</text>
+   <rect x="656" y="132" width="194" height="60" rx="8" class="da-chip"/>
+   <text x="753" y="156" text-anchor="middle" class="da-mono-b">MLA 低秩联合压缩潜向量</text>
+   <text x="753" y="176" text-anchor="middle" class="da-sub">仅缓存压缩态 c_KV，极致省显存</text>
+  </svg>`,
+  codeTitle:'PyTorch 2.x 原生 GQA 注意力形状对齐与融合内核调用范式',
+  code:`import torch, torch.nn.functional as F
+# B=2, S=128, n_heads=32, n_kv_heads=8, head_dim=128 (每组 G = 32 // 8 = 4 个 Q 头共享 1 个 KV 头)
+q = torch.randn(2, 32, 128, 128, device="cuda", dtype=torch.bfloat16)
+k = torch.randn(2,  8, 128, 128, device="cuda", dtype=torch.bfloat16)
+v = torch.randn(2,  8, 128, 128, device="cuda", dtype=torch.bfloat16)
+
+# ❌ 切忌用 repeat_interleave 把 k,v 物理拷贝成 32 头占满显存！
+# ✅ 直接开启 enable_gqa=True，底层融合内核在寄存器级广播共享 KV，零冗余显存拷贝：
+out = F.scaled_dot_product_attention(q, k, v, is_causal=True, enable_gqa=True)  # -> [2, 32, 128, 128]`,
+  pillars:[
+   ['🍎 为什么要除以 √d_k（如 √128 ≈ 11.3）？','当 head_dim=128 时，零均值单位方差向量的点积方差会放大到 128，不缩放会让 Softmax 瞬间饱和成非 0 即 1 的脉冲，反向梯度全部归零死锁！'],
+   ['🍎 GQA 头数必须对齐张量并行度（TP）','生产模型设 n_kv_heads=8 绝非巧合：在单机 8 卡 TP 推理时，刚好每张 GPU 分到 4 个 Q 头 + 1 个完整 KV 头，无需跨卡重复驻留 KV。'],
+   ['🍎 因果掩码必须填 -inf 而非填 0','Softmax(0) = e⁰ / ∑ = 正权重！掩蔽未来词必须在 Softmax 之前把上三角加性偏置设为 -inf，使其指数严格归零。'],
+   ['❌ 手写实现大忌 vs ✅ 工业算子','手写 torch.matmul(q, k.transpose(-2,-1)) 会在 HBM 里具象化 [B, H, S, S] 巨型矩阵，S=32K 时光这一项就占几十 GB，生产必调融合 SDPA / FlashAttention！']
+  ]
+ },
+ 'transformer-block':{
+  title:'端到端工业级实景拆解：Pre-RMSNorm + SwiGLU + 残差主干如何撑起千层梯度？',
+  lead:'对比 2017 原版 Transformer（Post-LayerNorm + ReLU），当今主流大模型（Llama / Qwen / DeepSeek）无一例外改成了“Pre-RMSNorm 前置均方根归一化 + SwiGLU 门控前馈网络 + 纯净残差直通车”。这三处改动各自解决了什么致命工程痛点？',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="现代 Pre-RMSNorm 与 SwiGLU 解码器块内部结构图">
+   <rect x="14" y="20" width="260" height="190" rx="12" class="da-box da-blue"/>
+   <text x="144" y="48" text-anchor="middle" class="da-title">① 残差主干高速公路</text>
+   <rect x="30" y="66" width="228" height="56" rx="8" class="da-chip-hi"/>
+   <text x="144" y="90" text-anchor="middle" class="da-mono-b">Pre-Norm: X_{l+1} = X_l + F(Norm(X_l))</text>
+   <text x="144" y="110" text-anchor="middle" class="da-sub">反向梯度 ∂L/∂X_0 含恒等项 1，百层不消失</text>
+   <rect x="30" y="132" width="228" height="60" rx="8" class="da-chip"/>
+   <text x="144" y="156" text-anchor="middle" class="da-mono-b">Post-Norm 旧架构痛点</text>
+   <text x="144" y="176" text-anchor="middle" class="da-sub">主干被 Norm 截断，深层极易梯度爆炸训崩</text>
+   <path d="M278 115 L306 115" class="da-arrow"/>
+   <rect x="310" y="20" width="256" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="438" y="48" text-anchor="middle" class="da-title">② RMSNorm 精简访存提速</text>
+   <rect x="326" y="66" width="224" height="56" rx="8" class="da-chip"/>
+   <text x="438" y="90" text-anchor="middle" class="da-mono-b">砍掉均值中心化 (x - μ)</text>
+   <text x="438" y="110" text-anchor="middle" class="da-sub">仅算均方根 rsqrt(mean(x²) + ε) · γ</text>
+   <rect x="326" y="132" width="224" height="60" rx="8" class="da-chip-hi"/>
+   <text x="438" y="156" text-anchor="middle" class="da-mono-b">Fused Add + RMSNorm 内核</text>
+   <text x="438" y="176" text-anchor="middle" class="da-sub">残差相加与下一层归一化合成 1 次 HBM 读写</text>
+   <path d="M570 115 L598 115" class="da-arrow"/>
+   <rect x="602" y="20" width="264" height="190" rx="12" class="da-box da-green"/>
+   <text x="734" y="48" text-anchor="middle" class="da-title">③ SwiGLU 三矩阵门控 FFN</text>
+   <rect x="618" y="66" width="232" height="56" rx="8" class="da-chip"/>
+   <text x="734" y="90" text-anchor="middle" class="da-mono-b">(SiLU(xW_gate) ⊙ xW_up) W_down</text>
+   <text x="734" y="110" text-anchor="middle" class="da-sub">中间维取 ≈ 8/3 d 且向上对齐 256 倍数</text>
+   <rect x="618" y="132" width="232" height="60" rx="8" class="da-chip-hi"/>
+   <text x="734" y="156" text-anchor="middle" class="da-mono-b">Gate+Up 横向拼成单次大 GEMM</text>
+   <text x="734" y="176" text-anchor="middle" class="da-sub">一次乘出 [B,S,2·d_ff] 喂满 Tensor Core</text>
+  </svg>`,
+  codeTitle:'工业界参数量与单层 FLOPs 黄金速算：为什么 SwiGLU 中间维是 8/3 d？',
+  code:`def decoder_layer_params(d: int = 4096, n_heads: int = 32, n_kv: int = 8, d_ff: int = 14336):
+    head_dim = d // n_heads
+    # 1. GQA 注意力四矩阵: W_q[d,d] + W_k[d,kv] + W_v[d,kv] + W_o[d,d]
+    attn_params = d * d + 2 * d * (n_kv * head_dim) + d * d      # 4096 维下 = 41.94M 参数
+    # 2. SwiGLU 三矩阵: W_gate[d,d_ff] + W_up[d,d_ff] + W_down[d_ff,d] = 3 * d * d_ff
+    # 为与旧双矩阵 4d² 参数相当，取 d_ff ≈ (8/3)d 并对齐 256 硬件块 (Llama-3 取 14336)
+    ffn_params  = 3 * d * d_ff                                   # 4096 维下 = 176.16M (占整层 80.8%!)
+    return attn_params + ffn_params                              # 单层合计 ≈ 218.1M 参数`,
+  pillars:[
+   ['🍎 FFN 才是参数与权重的绝对大头','在 GQA 架构下，单层 SwiGLU 的三块大矩阵占了整层超 80% 的权重体积！这也是 MoE（混合专家）专门拿 FFN 开刀做稀疏化的根本原因。'],
+   ['🍎 维度对齐 128 / 256 倍数的硬件铁律','为什么 d_ff 不直接取精确的 round(8/3×4096)=10923，而是对齐到 11008 或 14336？因为 Tensor Core 在不能整除 128/256 的奇偶尾块上吞吐会暴跌 30%！'],
+   ['🍎 RMSNorm 内部累加必须升采样到 FP32','哪怕全网跑 BF16，计算 x.pow(2).mean() 时也必须先转 float32 求和开方再转回 BF16，否则激活幅值稍大平方即刻溢出 Inf！'],
+   ['❌ 算子拆分反模式 vs ✅ Gate-Up 拼接','把 W_gate 和 W_up 分两次调线性层会白白重读一遍输入激活 x；生产引擎在加载权重时直接把它们拼成 [d, 2·d_ff] 单次矩阵乘算完！']
+  ]
+ },
+ 'position-encoding':{
+  title:'端到端工业级实景拆解：RoPE 复数旋转位置编码与 128K 长文基频外推机制',
+  lead:'自注意力本身是个“词袋子”，打乱词序输出照旧。RoPE（旋转位置编码）巧妙地对每个位置的绝对向量施加旋转，使得两个位置做点积时只剩下相对距离 (m - n)，既天然兼容增量 KV 缓存，又支撑从 8K 平滑外推到 128K 超长上下文！',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="RoPE 二维旋转相对距离恒等式与多频长文外推图">
+   <rect x="14" y="20" width="276" height="190" rx="12" class="da-box da-blue"/>
+   <text x="152" y="48" text-anchor="middle" class="da-title">① 二维子空间复数旋转</text>
+   <rect x="30" y="66" width="244" height="56" rx="8" class="da-chip"/>
+   <text x="152" y="90" text-anchor="middle" class="da-mono-b">位置 m 旋转 m·θ_i，位置 n 旋转 n·θ_i</text>
+   <text x="152" y="110" text-anchor="middle" class="da-sub">只改方向不改模长，仅作用于 Q 与 K（不动 V）</text>
+   <rect x="30" y="132" width="244" height="60" rx="8" class="da-chip-hi"/>
+   <text x="152" y="156" text-anchor="middle" class="da-mono-b">q_mᵀ k_n = Re(q · k* · e^{i(m-n)θ})</text>
+   <text x="152" y="176" text-anchor="middle" class="da-sub">绝对旋转在内积中完美相消为相对距离 m-n！</text>
+   <path d="M294 115 L322 115" class="da-arrow"/>
+   <rect x="326" y="20" width="264" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="458" y="48" text-anchor="middle" class="da-title">② 高低多频时钟表盘设计</text>
+   <rect x="342" y="66" width="232" height="56" rx="8" class="da-chip"/>
+   <text x="458" y="90" text-anchor="middle" class="da-mono-b">θ_i = base^{-2i / d}（秒针+时针）</text>
+   <text x="458" y="110" text-anchor="middle" class="da-sub">前几维高频转得快（辨邻词），后几维极慢（看全局）</text>
+   <rect x="342" y="132" width="232" height="60" rx="8" class="da-chip"/>
+   <text x="458" y="156" text-anchor="middle" class="da-mono-b">预计算 cos/sin 缓存表驻留显存</text>
+   <text x="458" y="176" text-anchor="middle" class="da-sub">前向直接查表做逐元素乘加，开销极低</text>
+   <path d="M594 115 L622 115" class="da-arrow"/>
+   <rect x="626" y="20" width="240" height="190" rx="12" class="da-box da-green"/>
+   <text x="746" y="48" text-anchor="middle" class="da-title">③ 8K → 128K 长上下文扩展</text>
+   <rect x="642" y="66" width="208" height="56" rx="8" class="da-chip-hi"/>
+   <text x="746" y="90" text-anchor="middle" class="da-mono-b">调大基频 base: 1万 → 50万+</text>
+   <text x="746" y="110" text-anchor="middle" class="da-sub">放缓低频分量转速，防超出预训练相位角崩塌</text>
+   <rect x="642" y="132" width="208" height="60" rx="8" class="da-chip"/>
+   <text x="746" y="156" text-anchor="middle" class="da-mono-b">NTK-aware / YaRN 分频缩放</text>
+   <text x="746" y="176" text-anchor="middle" class="da-sub">保留高频局部锐度 + 插值低频长程视野 ✅</text>
+  </svg>`,
+  codeTitle:'Llama 系列极简高效的 RoPE 旋转实现与 KV 缓存增量对齐要点',
+  code:`import torch
+def apply_rotary_emb(xq: torch.Tensor, xk: torch.Tensor, freqs_cis: torch.Tensor):
+    # xq, xk: [B, S, n_heads, head_dim] -> 拆成实虚二维对 [B, S, n_heads, head_dim//2]
+    xq_c = torch.view_as_complex(xq.float().reshape(*xq.shape[:-1], -1, 2))
+    xk_c = torch.view_as_complex(xk.float().reshape(*xk.shape[:-1], -1, 2))
+    # 复数乘法 (a+bi)(cosθ+isinθ) 一步完成二维平面旋转！
+    xq_out = torch.view_as_real(xq_c * freqs_cis).flatten(3).type_as(xq)
+    xk_out = torch.view_as_real(xk_c * freqs_cis).flatten(3).type_as(xk)
+    return xq_out, xk_out  # Decode 第 t 步只需传入 freqs_cis[t:t+1]，历史已缓存 Key 无需重旋！`,
+  pillars:[
+   ['🍎 为什么 KV Cache 必须存“旋转之后”的 Key？','因为每个历史词元的绝对位置 n 是固定不变的，旋转完再存入 KV Cache 后，未来第 m 步的新 Query 旋转 mθ 与它点积直接就是 (m-n)θ，零历史重算！'],
+   ['🍎 Prefix Caching 跨请求复用时的位置注意','当请求命中相同系统提示词前缀时，前缀词元位置下标 0..P-1 完全一致，旋转后的 KV 物理块可直接零拷贝复用。'],
+   ['🍎 为什么直接超长外推会乱码（PPL 爆炸）？','模型训练时从未见过超过 8192×θ_low 的旋转相位区间，一旦测试长度突破边界，点积出现训练外负值震荡，必须靠 ABF 提基频或 YaRN 缩放。'],
+   ['❌ 权重转换经典踩坑 vs ✅ 交错配对核验','HuggingFace LLaMA 把前后半段配对 (x_i, x_{i+d/2})，而 Meta 原版权重把相邻偶数奇数配对 (x_{2i}, x_{2i+1})——转模型权重漏做 permute 会直接训崩！']
+  ]
+ },
+ 'autograd-training':{
+  title:'端到端工业级实景拆解：反向计算图激活驻留机制与选择性梯度检查点（Checkpointing）',
+  lead:'很多同学算清了 7B 模型稳态 112GB，却在把序列长度从 2K 调到 16K 时再次遭遇突发 OOM——罪魁祸首正是前向传播为了服务反向求导而偷偷扣留在显存里的百 GB 中间激活（Saved Tensors）！看清计算图的存与放，才能把长文训练驯服。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="PyTorch 反向求导激活生命周期与选择性重计算架构图">
+   <rect x="14" y="20" width="276" height="190" rx="12" class="da-box da-amber"/>
+   <text x="152" y="48" text-anchor="middle" class="da-title">① 为什么前向算完不能释放激活？</text>
+   <rect x="30" y="66" width="244" height="56" rx="8" class="da-chip"/>
+   <text x="152" y="90" text-anchor="middle" class="da-mono-b">前向 Y = X · W  ↔  反向 dW = Xᵀ · dY</text>
+   <text x="152" y="110" text-anchor="middle" class="da-sub">第 1 层算完要等第 32 层反向传回才能用 X_1！</text>
+   <rect x="30" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="152" y="156" text-anchor="middle" class="da-mono-b">峰值出现在 Loss 刚算完那一刻</text>
+   <text x="152" y="176" text-anchor="middle" class="da-sub">32 层全部激活齐聚显存，反向逐层消费逐层释放</text>
+   <path d="M294 115 L322 115" class="da-arrow"/>
+   <rect x="326" y="20" width="272" height="190" rx="12" class="da-box da-green"/>
+   <text x="462" y="48" text-anchor="middle" class="da-title">② 梯度检查点（时间换空间）</text>
+   <rect x="342" y="66" width="240" height="56" rx="8" class="da-chip-hi"/>
+   <text x="462" y="90" text-anchor="middle" class="da-mono-b">仅存每层入口 X_l，丢弃层内激活</text>
+   <text x="462" y="110" text-anchor="middle" class="da-sub">反向回退到第 l 层时，由 X_l 临时重算层内前向</text>
+   <rect x="342" y="132" width="240" height="60" rx="8" class="da-chip-hi"/>
+   <text x="462" y="156" text-anchor="middle" class="da-mono-b">Selective Checkpointing 精算</text>
+   <text x="462" y="176" text-anchor="middle" class="da-sub">存重算昂贵的 GEMM 输出，只重算轻量逐元素激活</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-blue"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 推理与优化器关键细节</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">torch.inference_mode()</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">彻底关闭计算图录制，激活算完即刻释放</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">zero_grad(set_to_none=True)</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">直接解绑梯度张量省显存且免清零写带宽</text>
+  </svg>`,
+  codeTitle:'一眼测出任意 PyTorch 模块究竟偷偷扣留了多少字节前向激活的探针工具',
+  code:`import torch
+from torch.autograd.graph import saved_tensors_hooks
+
+def measure_saved_activations(fn, *args):
+    saved_bytes = 0
+    def pack(t):
+        nonlocal saved_bytes
+        saved_bytes += t.numel() * t.element_size()
+        return t
+    with saved_tensors_hooks(pack, lambda t: t):
+        out = fn(*args)
+    print(f"前向计算图扣留激活总量: {saved_bytes / 1024**2:.2f} MB")
+    return out`,
+  pillars:[
+   ['🍎 为什么评估代码漏加 no_grad 会瞬间 OOM？','验证集循环若忘套 torch.inference_mode()，PyTorch 会默认把整个验证集前向计算图死死挂在显存里等待根本不存在的 backward()！'],
+   ['🍎 梯度累积（Gradient Accumulation）的真实作用','把全局大 Batch 拆成 K 个小 Micro-batch 顺序前反向累加梯度：它不能减少 16Ψ 模型稳态显存，但能把动态激活峰值直接缩小 K 倍！'],
+   ['🍎 重计算遇上 Dropout 的随机数陷阱','反向重跑本层前向时必须复原与第一遍前向完全相同的 RNG 随机种子（use_reentrant=False 自动托管），否则两次掩码不同梯度直接算错。'],
+   ['❌ 隐蔽内存泄漏 vs ✅ 张量脱钩','在训练循环里写 total_loss += loss（未取 loss.item() 或 detach()）会把成百上千步的历史计算图串成永不释放的巨蟒直接撑爆显存！']
+  ]
+ },
+ 'gpu-execution':{
+  title:'端到端工业级实景拆解：NVIDIA H100 SM 内部架构、Warp 零开销切流与合并访存',
+  lead:'CPU 像几位博学教授串行攻克复杂分支，而一张 H100 GPU 拥有 132 座流式多处理器（SM）、上万个并发计算通道与四级严苛的存储金字塔。只有顺着“32 线程一束（Warp）锁步执行 + 片上 SRAM 驻留复用 + 128B 连续合并访存”顺势而为，核函数才能跑满硬件极限。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="GPU SM 流式多处理器内部执行单元与四级存储带宽图">
+   <rect x="14" y="20" width="286" height="190" rx="12" class="da-box da-blue"/>
+   <text x="157" y="48" text-anchor="middle" class="da-title">① 单座 SM 内部计算引擎（×132 座）</text>
+   <rect x="30" y="66" width="254" height="56" rx="8" class="da-chip"/>
+   <text x="157" y="90" text-anchor="middle" class="da-mono-b">4 组 Warp 调度器 + 64KB 寄存器堆</text>
+   <text x="157" y="110" text-anchor="middle" class="da-sub">Warp A 等显存那一拍，零开销秒切就绪 Warp B！</text>
+   <rect x="30" y="132" width="254" height="60" rx="8" class="da-chip-hi"/>
+   <text x="157" y="156" text-anchor="middle" class="da-mono-b">第 4 代 Tensor Core（矩阵主力）</text>
+   <text x="157" y="176" text-anchor="middle" class="da-sub">单指令吞吐 FP16/BF16/FP8 分块矩阵乘累加</text>
+   <path d="M304 115 L332 115" class="da-arrow"/>
+   <rect x="336" y="20" width="276" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="474" y="48" text-anchor="middle" class="da-title">② 片上超高速可控存储 vs 片外显存</text>
+   <rect x="352" y="66" width="244" height="56" rx="8" class="da-chip-hi"/>
+   <text x="474" y="90" text-anchor="middle" class="da-mono-b">Shared Memory / SRAM (228 KB/SM)</text>
+   <text x="474" y="110" text-anchor="middle" class="da-sub">总聚合带宽 > 30 TB/s · 块内线程协同复用舞台</text>
+   <rect x="352" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="474" y="156" text-anchor="middle" class="da-mono-b">L2 Cache (50MB) → HBM3 (80GB)</text>
+   <text x="474" y="176" text-anchor="middle" class="da-sub">HBM3 带宽 3.35 TB/s（比片上慢近 10 倍！）</text>
+   <path d="M616 115 L644 115" class="da-arrow"/>
+   <rect x="648" y="20" width="218" height="190" rx="12" class="da-box da-amber"/>
+   <text x="757" y="48" text-anchor="middle" class="da-title">③ Warp 三大性能杀手</text>
+   <rect x="664" y="66" width="186" height="56" rx="8" class="da-chip"/>
+   <text x="757" y="90" text-anchor="middle" class="da-mono-b">非合并跨步访存 (Strided)</text>
+   <text x="757" y="110" text-anchor="middle" class="da-sub">32 线程散读变 32 次废事务浪费带宽</text>
+   <rect x="664" y="132" width="186" height="60" rx="8" class="da-chip"/>
+   <text x="757" y="156" text-anchor="middle" class="da-mono-b">Warp 分支发散 + 寄存器溢出</text>
+   <text x="757" y="176" text-anchor="middle" class="da-sub">单线程耗过多寄存器会压垮驻留率</text>
+  </svg>`,
+  codeTitle:'核函数驻留率（Occupancy）与合并访存边界自检计算示例',
+  code:`# H100 单座 SM 资源硬上限：最多 65536 个 32-bit 寄存器，最多驻留 2048 个活跃线程（64 Warps）
+def check_sm_occupancy(threads_per_block: int = 256, regs_per_thread: int = 64, smem_kb: float = 64.0):
+    max_blocks_by_regs = 65536 // (threads_per_block * regs_per_thread)   # 65536 // 16384 = 4 blocks
+    max_blocks_by_smem = int(228.0 // smem_kb)                            # 228 // 64 = 3 blocks (受限于共享内存!)
+    active_threads     = min(max_blocks_by_regs, max_blocks_by_smem) * threads_per_block
+    return f"活跃线程 {active_threads}/2048 -> 驻留率 Occupancy = {active_threads / 2048:.1%}"
+# 注意：若单线程寄存器超 64 个触发 Register Spilling 溢出到本地显存，算子延迟会瞬间劣化数倍！`,
+  pillars:[
+   ['🍎 GPU 靠“高驻留切流”而非大缓存藏延迟','CPU 靠大乱序执行和三级缓存等内存；GPU 寄存器上下文原本就全驻留在 SM 里，一旦某 Warp 等 HBM 数据，硬件 1 拍切去跑别的就绪 Warp。'],
+   ['🍎 Wave Quantization（波次尾块效应）','H100 有 132 个 SM：如果 Grid 只发射了 133 个线程块，前 132 个块瞬间并行跑完第 1 波，剩下第 133 个孤零零的块却要独占整张卡跑满第 2 波时间！'],
+   ['🍎 32 线程连续地址合并访存（Coalescing）','同一 Warp 内 threadIdx 0..31 必须访问连续相邻元素（如 row_ptr + tid），硬件才能把 32 次请求合并成 1~2 笔 128B 缓存行事务。'],
+   ['❌ Occupancy 唯高论误区 vs ✅ 平衡准则','并非 Occupancy 100% 就最快（像分块 GEMM 利用大寄存器分片在 35%~50% 驻留率反而峰值最高），但压得太低无法掩盖显存延迟必慢无疑。']
+  ]
+ },
+ 'roofline-model':{
+  title:'端到端工业级实景拆解：一张 H100 Roofline 屋顶图定死所有大模型算子的生死瓶颈',
+  lead:'面对慢算子到底该加机器、换精度、做算子融合还是拼大 Batch？Roofline 模型只用一个极简比值——“每从显存搬 1 字节能顺手干多少次浮点运算（算术强度 I = FLOPs / Bytes）”——就把天下所有算子一刀切成“撞带宽斜坡”和“撞算力平顶”两大阵营！',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="H100 SXM Roofline 算术强度拐点与 Prefill/Decode 落点图">
+   <rect x="14" y="20" width="852" height="190" rx="12" class="da-box da-indigo"/>
+   <line x1="90" y1="180" x2="810" y2="180" stroke="var(--line)" stroke-width="1.5"/>
+   <line x1="90" y1="180" x2="90" y2="38" stroke="var(--line)" stroke-width="1.5"/>
+   <path d="M90 176 L410 64 L800 64" stroke="#3b82f6" stroke-width="3" fill="none"/>
+   <line x1="410" y1="64" x2="410" y2="180" class="da-arrow"/>
+   <circle cx="175" cy="146" r="7" fill="#f59e0b"/>
+   <text x="175" y="132" text-anchor="middle" class="da-badge-amber">● Decode 单流 (I≈2) · 锁死斜坡区</text>
+   <circle cx="265" cy="115" r="7" fill="#f59e0b"/>
+   <text x="265" y="100" text-anchor="middle" class="da-sub">● RMSNorm/RoPE 逐元素 (I&lt;5)</text>
+   <circle cx="620" cy="64" r="7" fill="#10b981"/>
+   <text x="620" y="50" text-anchor="middle" class="da-badge-blue">● Prefill / 训练大 GEMM (I&gt;512) · 吃满算力屋顶</text>
+   <text x="410" y="198" text-anchor="middle" class="da-mono-b">H100 BF16 屋脊拐点 I_ridge = 989 TFLOPS ÷ 3.35 TB/s ≈ 295 FLOP/Byte</text>
+   <text x="230" y="168" text-anchor="middle" class="da-sub">左侧带宽受限区：优化靠算子融合、权重量化、增大 Batch</text>
+   <text x="635" y="120" text-anchor="middle" class="da-sub">右侧算力受限区：优化靠 FP8 Tensor Core、裁剪无效计算</text>
+  </svg>`,
+  codeTitle:'定量推演：为什么单请求 Decode 永远喂不饱 H100，必须凑够 ~295 并发？',
+  code:`# 考虑线性层 Y = X @ W，输入 X 形状 [M, K]，权重 W 形状 [K, N] (BF16 = 2 Bytes/元素)
+# 总浮点乘加次数 FLOPs = 2 * M * K * N
+# 总显存搬运字节 Bytes ≈ 2 * (M*K + K*N + M*N)  (当 M 远小于 K,N 时，几乎全在搬权重 2*K*N！)
+def gemm_arithmetic_intensity(M: int, K: int = 4096, N: int = 14336):
+    flops = 2 * M * K * N
+    bytes_io = 2 * (M * K + K * N + M * N)
+    return round(flops / bytes_io, 1)
+
+# M = 1   (单并发逐词 Decode): I ≈ 1.0 FLOP/Byte   << 295 (算力利用率不到 0.4%，全卡在等带宽！)
+# M = 64  (中等并发 Continuous Batch): I ≈ 62.6 FLOP/Byte (吞吐随 Batch 接近线性狂飙！)
+# M = 512 (Prefill 长句或高并发拼批):  I ≈ 439.8 FLOP/Byte > 295 (成功冲上 Tensor Core 算力平顶！)`,
+  pillars:[
+   ['🍎 越强的现代显卡“屋脊拐点”越往右移','从 V100（拐点 ~139）到 A100（~156）再到 H100（~295 FLOP/B），硬件算力暴涨速度远快于显存带宽！这意味着算子融合与拼批的重要性一年比一年高。'],
+   ['🍎 带宽受限区的三大特效药','落在左斜坡（I < I_ridge）时加 Tensor Core 毫无用处，必须：① 算子融合少落盘 HBM；② W4A16 权重量化少搬 4 倍权重；③ 拼大 Batch M 分摊权重读取。'],
+   ['🍎 算力受限区的三大特效药','落在右平顶（I > I_ridge）时再拼更大 Batch 只会徒增排队延迟，必须：① 切 FP8 低精度 Tensor Core 翻倍屋顶；② 稀疏化 MoE / 剪枝；③ 加卡做并行。'],
+   ['❌ 调优盲人摸象 vs ✅ Nsight 一眼定性','打开 Nsight Compute 同时看 SM Compute Throughput% 与 Memory Bandwidth%：哪边冲过 75% 哪边就是当前真瓶颈；若两边都低于 40%，查启动延迟或同步气泡！']
+  ]
+ },
+ 'flash-attention-io':{
+  title:'端到端工业级实景拆解：FlashAttention 是怎样不存 N×N 大矩阵算准精确注意力的？',
+  lead:'标准注意力算 S = QKᵀ 要把 [B, H, N, N] 完整写回慢速 HBM 再读出来做 Softmax，32K 长文直接炸显存且 80% 时间耗在搬运上。FlashAttention 把 Q、K、V 切成小瓦片请进超快片上 SRAM，边扫边用“在线 Softmax 重定标公式”动态修正分母，实现零近似数学等价且显存降为 O(N)！',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="标准注意力 HBM 往返与 FlashAttention 片上 SRAM 分块归约对比图">
+   <rect x="14" y="20" width="268" height="190" rx="12" class="da-box da-amber"/>
+   <text x="148" y="48" text-anchor="middle" class="da-title">① 标准注意力：HBM 灾难 ❌</text>
+   <rect x="30" y="66" width="236" height="56" rx="8" class="da-chip"/>
+   <text x="148" y="90" text-anchor="middle" class="da-mono-b">写回 S[N,N] → 读 S 写 P[N,N] → 读 P</text>
+   <text x="148" y="110" text-anchor="middle" class="da-sub">三次全尺寸矩阵落盘慢速 HBM 显存</text>
+   <rect x="30" y="132" width="236" height="60" rx="8" class="da-chip"/>
+   <text x="148" y="156" text-anchor="middle" class="da-mono-b">HBM 访存复杂度 Θ(N² + N·d)</text>
+   <text x="148" y="176" text-anchor="middle" class="da-sub">N=32768 时单头中间矩阵即重达 2 GB！</text>
+   <path d="M286 115 L314 115" class="da-arrow"/>
+   <rect x="318" y="20" width="292" height="190" rx="12" class="da-box da-green"/>
+   <text x="464" y="48" text-anchor="middle" class="da-title">② FlashAttention 片上 Tiling ✅</text>
+   <rect x="334" y="66" width="260" height="56" rx="8" class="da-chip-hi"/>
+   <text x="464" y="90" text-anchor="middle" class="da-mono-b">Q_i [B_r, d] 常驻片上 SRAM 寄存器</text>
+   <text x="464" y="110" text-anchor="middle" class="da-sub">流式滑过 K_j, V_j 瓦片，局部小块算完即弃</text>
+   <rect x="334" y="132" width="260" height="60" rx="8" class="da-chip-hi"/>
+   <text x="464" y="156" text-anchor="middle" class="da-mono-b">Online Softmax 递推重定标</text>
+   <text x="464" y="176" text-anchor="middle" class="da-sub">遇更大新极值 m_new，旧累加器乘 e^{m_old - m_new}</text>
+   <path d="M614 115 L642 115" class="da-arrow"/>
+   <rect x="646" y="20" width="220" height="190" rx="12" class="da-box da-blue"/>
+   <text x="756" y="48" text-anchor="middle" class="da-title">③ FA-2 / FA-3 进阶压榨</text>
+   <rect x="662" y="66" width="188" height="56" rx="8" class="da-chip"/>
+   <text x="756" y="90" text-anchor="middle" class="da-mono-b">因果掩码整块跳过上三角</text>
+   <text x="756" y="110" text-anchor="middle" class="da-sub">直接省去 ~50% 无效矩阵乘计算量</text>
+   <rect x="662" y="132" width="188" height="60" rx="8" class="da-chip"/>
+   <text x="756" y="156" text-anchor="middle" class="da-mono-b">反向仅靠 logsumexp 重算 P</text>
+   <text x="756" y="176" text-anchor="middle" class="da-sub">免存 O(N²) 概率图，反向反而更快！</text>
+  </svg>`,
+  codeTitle:'20 行纯数学核验：证明两块流式 Online Softmax 与全序列标准公式 100% 零误差',
+  code:`import math
+# 给定注意力打分 s = [1.0, 2.0, 4.0, 1.0] 与对应值 v = [10.0, 20.0, 30.0, 40.0]
+# 分两块流式扫过（每块只看 2 个数，绝不回看前一块原始分数！）：
+m, l, out = -float("inf"), 0.0, 0.0
+for s_tile, v_tile in [([1.0, 2.0], [10.0, 20.0]), ([4.0, 1.0], [30.0, 40.0])]:
+    m_new = max(m, max(s_tile))
+    alpha = math.exp(m - m_new) if m > -float("inf") else 0.0
+    p_tilde = [math.exp(x - m_new) for x in s_tile]
+    l = l * alpha + sum(p_tilde)                                  # 在线修正归一化分母
+    out = out * alpha + sum(p * val for p, val in zip(p_tilde, v_tile))
+    m = m_new
+final_out = out / l  # = 28.0547... 与全行一次性 Softmax 精确到小数点后 15 位完全相等！`,
+  pillars:[
+   ['🍎 FlashAttention 不是近似注意力！','面试最高频澄清：它不是稀疏近似或低秩近似，它的前反向输出在浮点精度内与标准精确注意力完全一致，靠的是 I/O 感知分块减少 HBM 读写。'],
+   ['🍎 计算复杂度仍是 O(N²)，省的是显存与带宽','它把显存空间从 O(N²) 降为 O(N)，让 HBM 搬运大幅下降提速 2~4 倍；但当 N 涨到 128K 时算力仍按平方增长，需进一步配合 Ring Attention 跨卡切序列。'],
+   ['🍎 FA-2 为什么把外层循环改成切 Query？','FA-1 外层切 K,V 导致多个线程块反复往 HBM 原子累加同一块输出 O；FA-2 改为外层切 Q，每个线程块独占写出自己的 O_i，彻底消灭跨块同步写！'],
+   ['❌ 退回慢路径陷阱 vs ✅ 算子调度','向 SDPA 传入任意形状的稠密浮点 attn_mask 有时会令框架回退到慢速 Math 实现；标准因果场景应直接传 is_causal=True 走最快硬件融合核。']
+  ]
+ },
+ 'tensor-parallel-math':{
+  title:'端到端工业级实景拆解：Megatron-LM 列切+行切无损配对与 1F1B 流水线微批排程',
+  lead:'单层参数大到单卡放不下或单流推理 TPOT 压不进红线时，必须动刀切模型层内矩阵（TP）与层间阶段（PP）。吃透“第一层竖切免通信 → 逐元素激活 → 第二层横切单次 AllReduce 闭环”的共轭求导设计，3D 并行就彻底通透了。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="Megatron-LM 列并行与行并行配对及 1F1B 流水线时序图">
+   <rect x="14" y="20" width="286" height="190" rx="12" class="da-box da-blue"/>
+   <text x="157" y="48" text-anchor="middle" class="da-title">① ColumnParallel（按列竖切 W₁）</text>
+   <rect x="30" y="66" width="254" height="56" rx="8" class="da-chip"/>
+   <text x="157" y="90" text-anchor="middle" class="da-mono-b">X [B,S,d] × [W₁_0 | W₁_1] → [Y_0 | Y_1]</text>
+   <text x="157" y="110" text-anchor="middle" class="da-sub">前向 f 算子：恒等直传零通信！反向 f*：AllReduce dX</text>
+   <rect x="30" y="132" width="254" height="60" rx="8" class="da-chip-hi"/>
+   <text x="157" y="156" text-anchor="middle" class="da-mono-b">中间直接过 GeLU / SwiGLU 激活</text>
+   <text x="157" y="176" text-anchor="middle" class="da-sub">逐元素函数满足 σ([Y_0,Y_1])=[σ(Y_0),σ(Y_1)] 免拼齐！</text>
+   <path d="M304 115 L332 115" class="da-arrow"/>
+   <rect x="336" y="20" width="280" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="476" y="48" text-anchor="middle" class="da-title">② RowParallel（按行横切 W₂）</text>
+   <rect x="352" y="66" width="248" height="56" rx="8" class="da-chip-hi"/>
+   <text x="476" y="90" text-anchor="middle" class="da-mono-b">Z = Z_0 + Z_1 = Y_0 W₂_0 + Y_1 W₂_1</text>
+   <text x="476" y="110" text-anchor="middle" class="da-sub">前向 g 算子：做 1 次 AllReduce 求和还原完整残差</text>
+   <rect x="352" y="132" width="248" height="60" rx="8" class="da-chip"/>
+   <text x="476" y="156" text-anchor="middle" class="da-mono-b">⚠️ 偏置 b 必须在 AllReduce 后再加</text>
+   <text x="476" y="176" text-anchor="middle" class="da-sub">反向 g* 算子：恒等直传分片梯度，省去多余通信</text>
+   <path d="M620 115 L648 115" class="da-arrow"/>
+   <rect x="652" y="20" width="214" height="190" rx="12" class="da-box da-green"/>
+   <text x="759" y="48" text-anchor="middle" class="da-title">③ 跨机 PP 流水线 1F1B</text>
+   <rect x="668" y="66" width="182" height="56" rx="8" class="da-chip"/>
+   <text x="759" y="90" text-anchor="middle" class="da-mono-b">气泡比 ≈ (P - 1) / M</text>
+   <text x="759" y="110" text-anchor="middle" class="da-sub">微批数 M ≥ 4P 压低首尾起停空泡</text>
+   <rect x="668" y="132" width="182" height="60" rx="8" class="da-chip-hi"/>
+   <text x="759" y="156" text-anchor="middle" class="da-mono-b">1F1B 峰值仅驻留 P 份激活</text>
+   <text x="759" y="176" text-anchor="middle" class="da-sub">点对点只传层间激活，适配机间 RDMA</text>
+  </svg>`,
+  codeTitle:'Megatron-LM 前反向共轭通信算子（f 与 g）15 行 PyTorch Autograd 核心实现',
+  code:`import torch, torch.distributed as dist
+
+class _CopyToModelParallelRegion(torch.autograd.Function):      # 算子 f: 前向恒等，反向 AllReduce
+    @staticmethod
+    def forward(ctx, x): return x
+    @staticmethod
+    def backward(ctx, grad_out):
+        dist.all_reduce(grad_out)                               # 汇总多卡分片支路回传的 dX 梯度
+        return grad_out
+
+class _ReduceFromModelParallelRegion(torch.autograd.Function):  # 算子 g: 前向 AllReduce，反向恒等
+    @staticmethod
+    def forward(ctx, x):
+        dist.all_reduce(x)                                      # 汇总各卡部分和 Z_0 + Z_1
+        return x
+    @staticmethod
+    def backward(ctx, grad_out): return grad_out`,
+  pillars:[
+   ['🍎 3D 并行黄金硬件映射铁律','TP 每层前反向都要做 2 次全阻塞 AllReduce，必须锁死在单机 8 卡 NVLink（900GB/s）内；跨机器走 RDMA（50GB/s）优先摆 PP 流水线与 DP/ZeRO！'],
+   ['🍎 Sequence Parallelism（SP）顺手白捡的红利','TP 层前后的 LayerNorm 与 Dropout 原本在 8 张卡上重复存算一模一样的激活；把它们按序列维切成 S/8，改用 ReduceScatter + AllGather 通信量完全不变却省掉剩余激活！'],
+   ['🍎 流水线首尾卡显存不均衡现象','在 1F1B 流水线中，Stage 0 最早算前向、最晚收反向，需要同时攒满 P 个微批激活（末卡只需 1 份），大词表模型还需配平 Embedding 与 LM Head 负载。'],
+   ['❌ 随机数种子疏忽 vs ✅ 并行确定性','TP 组内各卡在 Attention 分支的 Dropout 必须用独立种子，而在非切分共享路径上的 Dropout 必须用相同种子，搞混会导致跨卡数值悄悄漂移！']
+  ]
+ },
+ 'operator-profiling':{
+  title:'端到端工业级实景拆解：融合算子数值验收、CUDA Event 真计时与有效带宽审计',
+  lead:'手写 CUDA 或 Triton 融合核函数上线前必须闯过两道生死关：第一关是极端分布输入下相对 FP64 参考实现绝不溢出变 NaN；第二关是避开异步发射假计时与冷缓存干扰，算清真实消耗的显存有效带宽占硬件峰值的百分比！',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="CPU 异步发射假计时陷阱与 GPU CUDA Event 精确计时及数值对拍流程">
+   <rect x="14" y="20" width="276" height="190" rx="12" class="da-box da-amber"/>
+   <text x="152" y="48" text-anchor="middle" class="da-title">① 新手计时陷阱：测到了假极速 ❌</text>
+   <rect x="30" y="66" width="244" height="56" rx="8" class="da-chip"/>
+   <text x="152" y="90" text-anchor="middle" class="da-mono-b">t0 = time.time(); kernel(x); t1 = ...</text>
+   <text x="152" y="110" text-anchor="middle" class="da-sub">CPU 往命令队列塞完指针 5 微秒即返回！</text>
+   <rect x="30" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="152" y="156" text-anchor="middle" class="da-mono-b">漏掉 Warmup 预热 + L2 热缓存作弊</text>
+   <text x="152" y="176" text-anchor="middle" class="da-sub">首轮含 JIT 编译；小张量常驻 50MB L2 虚高带宽</text>
+   <path d="M294 115 L322 115" class="da-arrow"/>
+   <rect x="326" y="20" width="276" height="190" rx="12" class="da-box da-green"/>
+   <text x="464" y="48" text-anchor="middle" class="da-title">② 工业标准微基准测试协议 ✅</text>
+   <rect x="342" y="66" width="244" height="56" rx="8" class="da-chip-hi"/>
+   <text x="464" y="90" text-anchor="middle" class="da-mono-b">预热 25 次 + 清刷 L2 + CUDA Events</text>
+   <text x="464" y="110" text-anchor="middle" class="da-sub">硬件流内打起止时间戳 + synchronize() 取中位数</text>
+   <rect x="342" y="132" width="244" height="60" rx="8" class="da-chip-hi"/>
+   <text x="464" y="156" text-anchor="middle" class="da-mono-b">换算有效带宽 GB/s 与硬件峰值比</text>
+   <text x="464" y="176" text-anchor="middle" class="da-sub">融合 RMSNorm 实测达 ~2.8 TB/s（占 H100 84%！）</text>
+   <path d="M606 115 L634 115" class="da-arrow"/>
+   <rect x="638" y="20" width="228" height="190" rx="12" class="da-box da-blue"/>
+   <text x="752" y="48" text-anchor="middle" class="da-title">③ 多工况数值正确性门禁</text>
+   <rect x="654" y="66" width="196" height="56" rx="8" class="da-chip"/>
+   <text x="752" y="90" text-anchor="middle" class="da-mono-b">奇偶非对齐尾块形状必测</text>
+   <text x="752" y="110" text-anchor="middle" class="da-sub">如 N=4099 检验 mask / idx&lt;N 越界守卫</text>
+   <rect x="654" y="132" width="196" height="60" rx="8" class="da-chip"/>
+   <text x="752" y="156" text-anchor="middle" class="da-mono-b">大离群值 + FP64 黄金基准对拍</text>
+   <text x="752" y="176" text-anchor="middle" class="da-sub">核验 BF16 容差与反向梯度双通过</text>
+  </svg>`,
+  codeTitle:'生产级 GPU 算子验收模板：CUDA Event 精确计时与 HBM 有效带宽核算',
+  code:`import torch
+
+def benchmark_bandwidth_gbs(fn, x: torch.Tensor, rw_bytes: int, warmup: int = 25, rep: int = 100):
+    for _ in range(warmup): fn(x)                            # 1. 充分预热编译与分配器
+    l2_flush = torch.empty(64 * 1024 * 1024, dtype=torch.int8, device="cuda")
+    times_ms = []
+    for _ in range(rep):
+        l2_flush.zero_()                                     # 2. 刷掉 50MB L2 缓存测真实 HBM 带宽
+        start_ev = torch.cuda.Event(enable_timing=True)
+        end_ev   = torch.cuda.Event(enable_timing=True)
+        start_ev.record(); fn(x); end_ev.record()
+        torch.cuda.synchronize()                             # 3. 硬件事件同步拿真实 GPU 耗时
+        times_ms.append(start_ev.elapsed_time(end_ev))
+    med_s = sorted(times_ms)[rep // 2] / 1e3
+    return round((rw_bytes / 1e9) / med_s, 1)                # 返回实测有效带宽 (GB/s)`,
+  pillars:[
+   ['🍎 小形状测 L2/发射开销，大形状测真带宽','测试 [128, 4096] 只有 1MB 数据全躺在 50MB L2 缓存里，算出来的“6 TB/s 超越物理极限”全是假象！测 HBM 带宽必须清刷 L2 或使用百 MB 级真实批次。'],
+   ['🍎 为什么比 PyTorch FP32 误差还小不算 Bug？','验证 BF16 融合核函数时，千万要以 FP64 为真值标尺：因为融合核在片上保持了 FP32 累加，往往比未融合分步落地 BF16 的原生算子更接近 FP64 真值！'],
+   ['🍎 CUDA Graphs 消灭小 Batch 发射税','Decode 单步计算本身只要 30 微秒，若 Python 逐层发射几百个小算子光 CPU 派单就花掉 80 微秒；用 CUDA Graphs 录成一张静态图一次发射立降延迟！'],
+   ['❌ 漏检非连续张量陷阱 vs ✅ stride 安全','上游 transpose() 传进来的张量内存并不连续（is_contiguous()==False），核函数必须显式传入各维 stride 计算偏移，或入口强制 .contiguous()！']
+  ]
  }
 };
 
@@ -4055,8 +4542,8 @@ function initChapterVideoTheater(article,chapterId,injected,signal){
  if(!sceneId||!sec1||typeof sec1.appendChild!=='function')return;
  article.querySelectorAll('.chapter-video-card').forEach(el=>el.remove());
 
- const isS2=/^[ACG](0[7-9]|10)$/.test(sceneId);
- const seasonLabel=isS2?'第二季进阶图解课':'第一季核心图解课';
+ const isS3=/^[ACG]1[1-9]$/.test(sceneId),isS2=/^[ACG](0[7-9]|10)$/.test(sceneId);
+ const seasonLabel=isS3?'第三季生产精讲课':isS2?'第二季进阶图解课':'第一季核心图解课';
  const fullUrl=hostedPath('/courses/#'+sceneId+'/0');
  const embedUrl=hostedPath('/courses/?embed=1&autostart=1#'+sceneId+'/0');
  const h1Text=(article.querySelector('h1')?.textContent||'本章核心机制').trim();

@@ -1,0 +1,100 @@
+{
+  "reviewed_on": "2026-11-29",
+  "base_source_commit": "5caf00f76b3b5ecb3812700f7980154e67bf0324",
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_PROSE_UNFOLD_INLINE_VIDEO_DEEP_DIVE_2026-11-29.json": "2aff916913ea74c2bc72d60cad0268a8b87766fb649fe4ebdba25a5f8b56ae6c"
+  },
+  "source_revisions": {
+    "dist/reading-comfort.js": {
+      "previous_sha256": "dc7a323d3a3efccf2f95882b3374c228463c2188cbadc86c6f2ce5bac0dad3db",
+      "reviewed_sha256": "bbcc18d1edb8cdc5a66fee702edce33beb2446114a53f8fcab8bddbd52eeee64",
+      "scope": "Add 10 industrial SVG deep walkthroughs across all remaining A1 chapters (16/78 total) and wire Season 3 inline 16:9 chapter video scenes (A11, A12, C11, C12, G11, G12)."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "eb20c7eed81642dde45f8564bd11b3ab906015cced544a1f49095cfd5b44bc15",
+      "reviewed_sha256": "f0703c7b1b5643106b63489f33405da96e90b78b7ba87d5a1cd214a97910527a",
+      "scope": "Regenerated in Scheduled Wave 1 (text-batch-2 + video-batch-1)."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "d62b3a001f9a8b0ea9c2213b809180157ac59b57b82a0b14548de392618a2803",
+      "reviewed_sha256": "0a8a4b67b8c13150e0a1258703aba197875a18e4731b47991568dfc2e8400292",
+      "scope": "Regenerated in Scheduled Wave 1 (text-batch-2 + video-batch-1)."
+    },
+    "scripts/check-courses.cjs": {
+      "previous_sha256": "96db83acaf37c23ffe61499709e42a5c675fbcc52ac23662a4a71c0d48c18f22",
+      "reviewed_sha256": "63dcbe0cdfdf1df1badd783287193c4fa6b4e5a74458f7576ecd0e8bf31c2622",
+      "scope": "Launch Season 3 production video deck (A11, A12, C11, C12, G11, G12 = 6 lessons / 24 steps / 24 custom SVG stages / 6 -16 LUFS .m4a voiceover tracks)."
+    },
+    "src/course/index.html": {
+      "previous_sha256": "26e80df462ec1f0bfe510ec338786ea70f8a7c37a71cd68a77f74d4b89df1d9a",
+      "reviewed_sha256": "31ad1d8862b80ccbdb32c2595e79d786d96b45a01e4ef9191510aa0aa74ce167",
+      "scope": "Launch Season 3 production video deck (A11, A12, C11, C12, G11, G12 = 6 lessons / 24 steps / 24 custom SVG stages / 6 -16 LUFS .m4a voiceover tracks)."
+    },
+    "src/course/course-data.js": {
+      "previous_sha256": "da8091a75af399987353f83246ba0d504b4ecf0a14908319e1f7487a588fe3ad",
+      "reviewed_sha256": "9fc2848ba438276bd5a284cd047a517e164933724176f9eccb9388a1836d6947",
+      "scope": "Launch Season 3 production video deck (A11, A12, C11, C12, G11, G12 = 6 lessons / 24 steps / 24 custom SVG stages / 6 -16 LUFS .m4a voiceover tracks)."
+    },
+    "src/course/player.js": {
+      "previous_sha256": "434447db01264611a9525635a5367cbda491eade63bdb8f1a65ab3a0b585e161",
+      "reviewed_sha256": "ad4d19e83d4bc7884f903ba40be13e67ad43a645d38a1dd8a324060a4536d1bb",
+      "scope": "Launch Season 3 production video deck (A11, A12, C11, C12, G11, G12 = 6 lessons / 24 steps / 24 custom SVG stages / 6 -16 LUFS .m4a voiceover tracks)."
+    },
+    "scripts/verify-course-playback.py": {
+      "previous_sha256": "baa7a7fd75860ae33e79178f7c4351bd5bee91ef25af2a74249c2443a002d4b0",
+      "reviewed_sha256": "e5ab8eb6b6ed7459628fc19de82611ed704161797aff99985d20f46c110ff529",
+      "scope": "Launch Season 3 production video deck (A11, A12, C11, C12, G11, G12 = 6 lessons / 24 steps / 24 custom SVG stages / 6 -16 LUFS .m4a voiceover tracks)."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "4db8aea0b686f747daaabfe10b93b268bb60ef8439ae8aaaf352bd30de7f5b75",
+      "reviewed_sha256": "df87fd3d63f4708df4ff894f9af5d6935d0ba77eed563bc9e0579fed8dfa5bfe",
+      "scope": "Regenerated in Scheduled Wave 1 (text-batch-2 + video-batch-1)."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "4d07801df2457e91d1a660a0ca0530057c399e4da52a7dc7ee0af60d922e5cad",
+      "reviewed_sha256": "5ac85efaeb68a7c21846c5f810c56a308172407843e7a050519d93b5661093c2",
+      "scope": "Regenerated in Scheduled Wave 1 (text-batch-2 + video-batch-1)."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "ce3c1f75117795adfa2c5c6df9afa449e76be641c3681668021c8e6740544bef",
+      "reviewed_sha256": "27c0babd6ac07320d72543444344242d20bf450690ac2fa9bdb43c99c3781ac3",
+      "scope": "Regenerated in Scheduled Wave 1 (text-batch-2 + video-batch-1)."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "628ff94c730393fc09facc8baeef68a15186f0c5830177e98464941a21531912",
+      "reviewed_sha256": "a7f8b9e6363f0f79d34a4172e7ad9a69c845717f5fd2dc7ea565feab010ba205",
+      "scope": "Regenerated in Scheduled Wave 1 (text-batch-2 + video-batch-1)."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "04ce357212d5eeccbf3cff01a71e605667f082f87a797595dda6e6a6cb5a73f8",
+      "reviewed_sha256": "c51b183275e329ce672930a29afb251ae149a9b85584330a1c7e5d29df362c26",
+      "scope": "Regenerated in Scheduled Wave 1 (text-batch-2 + video-batch-1)."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "e3a245b4505e516969b66a05eea8e045f632f02eb3c4c529bd106b6e8f4d74ae",
+      "reviewed_sha256": "1e4fe2335bfec86dd131f366d3c6d8dab2f58769d094f4e35eea3a465cac8f0a",
+      "scope": "Regenerated in Scheduled Wave 1 (text-batch-2 + video-batch-1)."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "8a1c8de4cbd4b122b2836a691a06b85b5055f7445f1b62dbfd36a22e54af107c",
+      "reviewed_sha256": "859fea336efaa7ae747ff42151a1e98c50252d270139ec0adf94a5942b799033",
+      "scope": "Regenerated in Scheduled Wave 1 (text-batch-2 + video-batch-1)."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "659daa49066058855f598f6aedf0dd75bf4192f775bae9b2d8335ee9b52146a4",
+      "reviewed_sha256": "d884acb53960f8626cb353da1af97ef73c995fbc7fa363d58f7f8849d8c48d9c",
+      "scope": "Regenerated in Scheduled Wave 1 (text-batch-2 + video-batch-1)."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "39a3e9fd8149011d5b913db3969e3a5412e0073ae080afe4db547c0c9dd25d20",
+      "reviewed_sha256": "5823c1d0691bd584bca54e9f64df58e4b7753f8c3640a0ddf49ff4116bda1a18",
+      "scope": "Regenerated in Scheduled Wave 1 (text-batch-2 + video-batch-1)."
+    }
+  },
+  "review_scope": {
+    "feature": "Scheduled Wave 1: complete A1 module 10-chapter industrial SVG deep walkthroughs (16/78 total) and launch Season 3 Batch 1 narrated 16:9 video lessons (66 total scenes / 42 .m4a tracks)",
+    "unchanged_articles": 78,
+    "unchanged_article_objects": true
+  }
+}
