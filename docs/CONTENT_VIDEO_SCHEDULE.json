@@ -1,6 +1,6 @@
 {
   "program": "InfraGuide Continuous Text Content Maturity & Narrated Video Course Construction",
-  "updated_at": "2026-11-29T21:16:00+08:00",
+  "updated_at": "2026-11-29T21:46:00+08:00",
   "cadence_cron": "*/30 * * * *",
   "principles": [
     "100% native original InfraGuide content and visuals — never link or associate external third-party open-source repositories.",
@@ -52,24 +52,18 @@
       "vpc-network",
       "network-diagnosis",
       "tcp-event-loop",
-      "training-storage"
+      "training-storage",
+      "cache-consistency",
+      "database-index-locks",
+      "storage-recovery",
+      "mysql-recovery",
+      "mysql-replication",
+      "container-runtime",
+      "k8s-workloads",
+      "scheduling-resources",
+      "k8s-networking"
     ],
     "pending_batches": [
-      {
-        "batch_id": "text-batch-6",
-        "title": "数据库、缓存与存储高可用（C3 全部 5 章 + C4 前 4 章）",
-        "chapters": [
-          "cache-consistency",
-          "database-index-locks",
-          "storage-recovery",
-          "mysql-recovery",
-          "mysql-replication",
-          "container-runtime",
-          "k8s-workloads",
-          "scheduling-resources",
-          "k8s-networking"
-        ]
-      },
       {
         "batch_id": "text-batch-7",
         "title": "Kubernetes 进阶、Serverless 与平台工程（C4 后 4 章 + C5 + C6 + C7）",

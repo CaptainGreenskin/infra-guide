@@ -5875,6 +5875,475 @@ def publish_immutable_dataset_version(s3_client, bucket: str, version: str, shar
    ['🍎 热冷分层（NVMe 本地盘缓存 + S3 持久底座）是高性价比黄金架构','计算节点本地 NVMe SSD 极快但断电即丢；拿它做只读分片缓存或异步检查点落盘跳板，持久化真值永远沉在多可用区对象存储里。'],
    ['❌ 一亿个零散小文件打瘫存储 vs ✅ 聚合成 256MB 顺序分片 + 字节偏移索引','需要随机抽读某条样本时，查内存偏移表直接发 HTTP Range: bytes=offset-end 精准拉取对应切片，兼顾对象存储低成本与毫秒级点查！']
   ]
+ } ,
+ 'cache-consistency':{
+  title:'端到端工业级实景拆解：明明已执行“先改库再删缓存”，为什么缓存里还是幽灵般回填了旧脏值？',
+  lead:'旁路缓存（Cache-Aside）最隐蔽的并发竞态不是“删缓存失败”，而是慢读线程拿着旧快照穿过写事务删除动作后，反手把过期的 v1 脏数据重新塞回 Redis 永驻！配合热点 Key 瞬时过期引发的万级查库击穿，唯有靠版本号门禁与 Singleflight 合并回源才能根治。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="旁路缓存读写并发脏回填时序、租约版本号拦截与 Singleflight 防击穿架构图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-amber"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 幽灵旧值复现竞态时序</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">读线程 A 缓存未命中 → 查出旧值 v1</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">此时 A 发生 GC 停顿 30ms 尚未写回缓存</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">写线程 B 改库 v2 + DEL 缓存完毕</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">A 苏醒执行 SET v1 ❌ 脏数据覆盖最新状态！</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-blue"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② 租约令牌 / 单调版本号门禁</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip-hi"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">Lua 比较 new_ver &gt; cached_ver</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">拒绝低版本慢读覆盖高版本或墓碑标记</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">Binlog CDC 异步兜底补偿删缓存</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">解耦业务代码，确保最终一致收敛窗口 &lt; 1s</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 防击穿/雪崩/穿透三盾牌</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip-hi"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">Singleflight 单飞合并回源</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">1万并发抢同1热点 Key 只放 1 个线程查库</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">TTL 随机抖动 + 空值短缓存 ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">错峰过期防雪崩，拦截恶意不存在 ID 穿透</text>
+  </svg>`,
+  codeTitle:'Redis Lua 单调版本号原子回填脚本（彻底封堵慢读线程用过期 v1 覆盖新值 v2）',
+  code:`-- KEYS[1]: 缓存键 (如 item:10086) | ARGV[1]: 数据单调版本号 (updated_epoch_ms / version)
+-- ARGV[2]: 序列化 JSON 载荷     | ARGV[3]: 带随机抖动的 TTL 秒数 (如 300 + rand(0..60))
+local cur_ver = redis.call('HGET', KEYS[1], 'ver')
+if (not cur_ver) or (tonumber(ARGV[1]) > tonumber(cur_ver)) then
+    redis.call('HSET', KEYS[1], 'ver', ARGV[1], 'payload', ARGV[2])
+    redis.call('EXPIRE', KEYS[1], tonumber(ARGV[3]))
+    return 1  -- 新版本安全写入
+end
+return 0      -- 拦截过期旧快照回填！`,
+  pillars:[
+   ['🍎 为什么“先删缓存、再改数据库”更容易大面积脏读？','一删缓存立刻进来的并发读 100% 读到尚未提交的数据库旧值并回填缓存；标准基线永远是“先提交数据库事务，再使缓存失效/带版本更新”。'],
+   ['🍎 逻辑过期（Logical Expire）彻底消灭秒杀大促热点毛刺','顶流商品物理上永不过期，只在 JSON 里存 expire_at 字段；读线程发现逻辑过期后先毫秒级返回旧值，同时异步抢互斥锁后台静默刷新！'],
+   ['🍎 缓存绝不能当成强一致主账本','扣减库存或账户余额一旦以未持久化的缓存为准，主从异步切换丢几毫秒数据就会造成真实资损；缓存只做加速投影或预扣漏斗。'],
+   ['❌ 全表预热统设 TTL=3600s vs ✅ 基准 TTL + 15% 均匀抖动','整批 50 万商品在同一秒集体到期会让数据库瞬时承受百倍洪峰直接宕机。']
+  ]
+ },
+ 'database-index-locks':{
+  title:'端到端工业级实景拆解：B+ 树联合索引最左前缀、MVCC 快照读与临键锁（Next-Key Lock）死锁破局',
+  lead:'线上慢 SQL 与高并发死锁往往同根同源：一条没命中联合索引的 UPDATE 语句不仅触发全表扫描回表，在可重复读（RR）隔离级别下还会把扫描过的每一条记录与间隙全部锁死（近似锁全表）！看懂 B+ 树叶子页与间隙锁边界是后端基本功。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="InnoDB B+ 树覆盖索引免回表、MVCC ReadView 版本链与临键锁范围封锁全图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 二级索引 vs 聚簇索引回表</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip-hi"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">联合索引 (tenant_id, status, id)</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">遵循最左连续匹配；覆盖查询列直接免回表！</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">对索引列套函数 / 隐式类型转换 ❌</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">DATE(created_at) 或字符串列传整数必全表扫</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② MVCC 无锁快照读 vs 当前读</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip-hi"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">普通 SELECT 读 ReadView + Undo 链</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">读写互不阻塞，长事务会拖住 Undo 无法清理</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">UPDATE / DELETE / FOR UPDATE</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">一律走当前读，强制在索引记录与间隙上加真锁！</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 临键锁边界与防死锁准则</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">Next-Key = Gap 间隙锁 + 行锁</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">两个事务同时锁同一空隙再各执行插入即死锁！</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">主键升序加锁 + 压短事务 ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">消除环路等待，高并发互联网常用 RC 减间隙锁</text>
+  </svg>`,
+  codeTitle:'上线前必跑 EXPLAIN 执行计划体检 + 线上行锁阻塞源头秒级猎杀 SQL',
+  code:`-- 1. 上线门禁：严禁 type='ALL' 全表扫，严查 rows 估算行数与 Extra='Using filesort / Using temporary'
+EXPLAIN SELECT id, amount_cents FROM orders
+ WHERE tenant_id = 't_88' AND status = 'PAID'
+ ORDER BY id DESC LIMIT 20;
+-- 理想结果：type = ref, key = idx_tenant_status_id, Extra = Using index (覆盖索引零回表！)
+
+-- 2. 线上突发锁等待堆积时，1 秒揪出是谁拿着锁不提交（长事务元凶 PID 与连接线程）：
+SELECT r.trx_id AS waiting_trx, r.trx_query AS blocked_sql,
+       b.trx_id AS blocking_trx, b.trx_mysql_thread_id AS killer_conn_id, b.trx_started
+  FROM performance_schema.data_lock_waits w
+  JOIN information_schema.innodb_trx b ON b.trx_id = w.blocking_engine_transaction_id
+  JOIN information_schema.innodb_trx r ON r.trx_id = w.requesting_engine_transaction_id;`,
+  pillars:[
+   ['🍎 锁是加在“索引”上的，不是加在“概念行”上的！','如果 UPDATE orders SET ... WHERE ext_code = "X" 里的 ext_code 没建索引，InnoDB 会扫过整张聚簇索引树并把每一行连同所有间隙全部锁住，整表瞬间停摆！'],
+   ['🍎 区分度高、等值过滤的列放联合索引最左边，范围列放右边','(a, b, c) 索引遇到 WHERE a = 1 AND b > 10 AND c = 5 时，范围条件 b > 10 之后的 c 无法用于索引树快速定位，应调整为 (a, c, b)。'],
+   ['🍎 批量更新多行务必先按主键 ID 升序排序（ORDER BY id ASC）','事务 1 先锁 ID=10 再锁 ID=20，事务 2 先锁 ID=20 再锁 ID=10 必发交叉死锁；全局统一按主键递增顺序加锁可从数学上消灭环路死锁！'],
+   ['❌ 在 BEGIN...COMMIT 事务块里发短信/调远程接口 vs ✅ 先备齐数据再开极短事务','一个卡住 5 秒的远程 RPC 会让数据库连接连同其持有的行锁白白挂起 5 秒，迅速耗光连接池。']
+  ]
+ },
+ 'storage-recovery':{
+  title:'端到端工业级实景拆解：数据制品原子发布（Write-Verify-Flip）与无损可验证备份恢复演练',
+  lead:'无论是发布新的搜索倒排索引、词表配置包还是恢复生产账本，最忌讳“原地边写边让线上读”导致消费者读到半截损坏文件！工业界通用铁律是：不可变版本目录写入 → 摘要与行数对账校验 → 单点指针 CAS 原子切换 → 定期在隔离沙箱实测冷备拉起。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="不可变存储双版本写入校验、CAS 指针原子切换与备份恢复 RPO/RTO 闭环图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 旁路不可变分代写入</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">写入独立目录 /releases/v_204.tmp/</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">线上流量全程稳定读取旧版 v_203 零干扰</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip-hi"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">文件 fsync + 目录项 fsync 双刷盘</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">防掉电后文件内容落盘但目录元数据丢失</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② 切换前四重完整性门禁</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip-hi"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">SHA-256 摘要 + Schema + 行数阈值</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">若新版本条数骤降 90% 自动熔断防空表覆盖！</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">CAS 比较旧版本号切换 current 指针</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">POSIX rename() 或数据库乐观锁防旧发布倒灌</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 保留历史代际与实装恢复</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">引用计数排空后再 GC 老版本</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">保留最近 N-2 个好版本支持 1 秒秒级回指</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">未演练过的备份 = 没有备份 ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">全自动拉起影子库验算真实 RTO 与业务对账</text>
+  </svg>`,
+  codeTitle:'带防缩水熔断、双级 fsync 与 CAS 乐观锁指针推进的不可变存储发布器',
+  code:`import os, hashlib, sqlite3
+
+def atomic_publish_snapshot(staging_file: str, final_dir: str, ver: int, expected_prev_ver: int, meta_db: sqlite3.Connection):
+    # 1. 摘要计算与防空表熔断门禁（防止上游 ETL 故障把 0 字节文件推向线上）
+    raw = open(staging_file, "rb").read()
+    if len(raw) < 1024:
+        raise ValueError("GUARD_TRIPPED: snapshot abnormally small, aborting publish!")
+    digest = hashlib.sha256(raw).hexdigest()
+    target_path = os.path.join(final_dir, f"snapshot_v{ver}_{digest[:8]}.bin")
+    with open(target_path, "wb") as f:
+        f.write(raw)
+        f.flush()
+        os.fsync(f.fileno())  # 确保数据页刷穿页缓存直达持久化介质
+    # 2. CAS 条件推进活跃指针：若期间已有更高版本发布，本次旧任务必须自动放弃！
+    cur = meta_db.execute(
+        "UPDATE active_pointer SET version = ?, path = ?, sha256 = ? WHERE name = 'catalog' AND version = ?",
+        (ver, target_path, digest, expected_prev_ver),
+    )
+    if cur.rowcount != 1:
+        raise RuntimeError("STALE_PUBLISH_REJECTED: active version advanced concurrently")`,
+  pillars:[
+   ['🍎 POSIX 同文件系统下 rename(tmp, live) 是内核级原子的','绝不要写 rm live && cp new live（中间存在几毫秒文件消失窗口导致线上 500 报错）；先创建指向新目录的临时软链，再用 mv -Tf 原子替换软链！'],
+   ['🍎 防范“坏数据被极速同步到所有副本”的逻辑误删灾难','多副本 RAID 或同步主从防的是物理坏盘，防不住误执行 DROP TABLE！核心存储必须开启对象锁（WORM 防篡改）与增量时间点日志归档。'],
+   ['🍎 切换指针后不能立刻物理删除上一版文件','正在处理长请求的旧线程手里还拿着 v203 的读取句柄或分片引用；必须等宽限期排空后再异步回收历史版本。'],
+   ['❌ 备份脚本常年报成功却从未跑过恢复 vs ✅ 每周自动化恢复对账','无数团队真正出事故时才发现备份包缺密钥、缺增量日志或解压需 14 小时远超 RTO 承诺。']
+  ]
+ },
+ 'mysql-recovery':{
+  title:'端到端工业级实景拆解：MySQL 拔电源断电瞬间发生了什么？Redo / Binlog 两阶段提交（2PC）与按点重放',
+  lead:'InnoDB 之所以敢把随机脏页留在内存缓冲池慢慢刷盘却仍保证已提交事务绝不丢失，全靠顺序追加写日志先行（WAL）与引擎层 Redo Log、Server 层 Binlog 的两阶段提交握手！搞懂崩溃恢复的裁决表，才能精准执行误删表后的按时间点恢复（PITR）。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="MySQL Redo Log 与 Binlog 两阶段提交握手、崩溃恢复裁决法则与 PITR 时间点重放全图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 双一持久性（双 1 配置）2PC</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip-hi"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">阶段1: Redo 写盘置 PREPARE (记录 XID)</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">innodb_flush_log_at_trx_commit = 1</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip-hi"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">阶段2: Binlog 落盘 → Redo 标 COMMIT</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">sync_binlog = 1 · 组提交合并并发 fsync</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-amber"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② 断电重启恢复唯一裁决铁律</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">Redo=PREPARE 且 Binlog 无该 XID</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">→ 尚未对外生效，查 Undo Log 彻底回滚！</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip-hi"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">Redo=PREPARE 且 Binlog 已有完整 XID</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">→ 从库可能已复制，自动补齐提交保主从一致！</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ PITR 按位点精准时光倒流</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">凌晨全量物理备份 (XtraBackup)</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">记录精确基线 GTID / Binlog 文件偏移量</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">重放增量至误删前 1 个 GTID ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">隔离实例验算无误后再导回生产表</text>
+  </svg>`,
+  codeTitle:'生产误删数据后的标准 PITR 按 GTID 截断重放命令流（精确停在事故 SQL 前一事务）',
+  code:`# 1. 在隔离恢复实例上拉起最近一次全量物理冷备（假设基线 GTID 停在 uuid:1-58200）
+# xtrabackup --prepare --target-dir=/backup/full_20261129
+
+# 2. 解析增量 Binlog（ROW 格式），锁定误执行 DELETE/DROP 所在的精确事务号（假设事故发生在 uuid:58419）
+mysqlbinlog --base64-output=DECODE-ROWS -vv mysql-bin.000142 | grep -B 8 -E "DELETE FROM orders|DROP TABLE"
+
+# 3. 从全量基线之后重放到事故前最后一个好事务（58418），分毫不差找回全部业务记录！
+mysqlbinlog --include-gtids='3e11fa47-71ca:58201-58418' mysql-bin.000141 mysql-bin.000142 \
+  | mysql -h 127.0.0.1 -P 3307 -u recovery_admin -p`,
+  pillars:[
+   ['🍎 为什么核心账务库必须坚守“双 1”配置与 binlog_format=ROW？','若设成 0 或 2，宿主机断电会丢失最近 1 秒已向用户返回“支付成功”的提交并造成主从永久分叉；而 ROW 格式记录每行修改前后完整镜像，甚至能反向生成闪回（Flashback）回滚 SQL！'],
+   ['🍎 Doublewrite Buffer（双写缓冲）防的是 16KB 数据页断裂（Torn Page）','操作系统文件系统页是 4KB 而 InnoDB 页是 16KB，写一半掉电连 Redo Log 都无法在残破页上重放；先顺序写双写区是数据页最后的救命稻草。'],
+   ['🍎 Redo Log 文件组配太小会引发剧烈的 Checkpoint 抖动','当环形 Redo 追上未刷脏页水位时，所有用户写入被迫停顿等待强刷脏页，TPS 瞬间跌零！生产大库 Redo 容量应留足数 GB 缓冲。'],
+   ['❌ 直接在原生产主库上重放恢复日志 vs ✅ 旁路新实例恢复对账后再回迁','事故现场冒然往主库灌日志极易造成二次污染并覆盖现场证据。']
+  ]
+ },
+ 'mysql-replication':{
+  title:'端到端工业级实景拆解：刚下单跳转到详情页为什么显示“订单不存在”？主从延迟治理与防脑裂高可用切换',
+  lead:'读写分离不是免费午餐：主库提交后到从库 SQL 线程重放生效之间永远存在物理传输与重放延迟窗口！更危险的是主库网络假死触发高可用倒换时，若未锁死旧主写入权限并核验新主日志完整度，就会酿成新旧双主同时接写的“脑裂（Split-Brain）”惨案。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="MySQL 半同步复制、GTID 写后读一致性路由与 Epoch 纪元隔离防脑裂切换架构图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 半同步复制保数据不丢</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip-hi"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">Lossless Semi-Sync (AFTER_SYNC)</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">至少 1 台从库落盘 Relay Log 后主库才对客可见</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">LOGICAL_CLOCK 多线程并行回放</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">避免大事务单线程重放把从库拖慢数十分钟</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② 消灭“写后读旧值”三策略</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip-hi"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">因果位点等待 WAIT_FOR_EXECUTED_GTID</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">会话携带刚写的 GTID，从库追平再返或超时回主</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">核心状态推进一律强制走主库读</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">绝不拿滞后从库查询结果做扣款或发券前置判断！</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 防脑裂主从切换铁律</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">先摘 VIP/代理 + 设旧主 super_read_only</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">KILL 存量长连接，阻断在途残留事务继续落盘</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">选 GTID 最全副本升主 + 递增纪元 ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">证明同一时刻全局至多 1 个合法可写节点</text>
+  </svg>`,
+  codeTitle:'基于会话因果 GTID 令牌实现“写后读强一致路由 + 从库追赶超时自动兜底读主”',
+  code:`def read_order_causal_consistent(primary_db, replica_db, order_id: int, last_write_gtid: str | None):
+    if not last_write_gtid:
+        return replica_db.query_one("SELECT * FROM orders WHERE id = %s", (order_id,))
+    # 询问从库在最多 80ms 内是否已重放完客户端刚才写入的那个事务位点（返回 0 代表已追平！）
+    res = replica_db.query_one(
+        "SELECT WAIT_FOR_EXECUTED_GTID_SET(%s, 0.08) AS timed_out", (last_write_gtid,)
+    )
+    if res["timed_out"] == 0:
+        return replica_db.query_one("SELECT * FROM orders WHERE id = %s", (order_id,))
+    # 从库复制滞后超 80ms，无缝回退主库精准读取，既保用户体验又不压垮主库日常流量！
+    return primary_db.query_one("SELECT * FROM orders WHERE id = %s", (order_id,))`,
+  pillars:[
+   ['🍎 read_only=ON 拦不住拥有 SUPER 权限的应用账号！','无数团队高可用演练翻车是因为业务连接池配了高权限账号，旧主切为 read_only=ON 后照样被写脏；必须同时开启 super_read_only=ON 并主动 KILL 存量连接！'],
+   ['🍎 Seconds_Behind_Master = 0 不代表主从完全零延迟','网络断连重连瞬间或 IO 线程卡住还没拉下新 Binlog 时，SQL 线程以为自己重放完了也会报 0；真正权威的延迟监控是在主库每秒更新一张 heartbeat 心跳时间戳表并在从库实测差值。'],
+   ['🍎 大表无锁在线变更（Online DDL / gh-ost）防打爆从库延迟','直接在亿级主表跑重型 ALTER 会在主库跑完那一刻原样发给从库串行重跑半小时，期间所有从库读延迟爆炸。'],
+   ['❌ 靠 DNS TTL 切换数据库主节点 vs ✅ 代理层/VIP + 短连接纪元校验','JVM 或连接池若缓存旧 DNS 映射不刷新，切换后半小时还会持续往旧主写脏数据！']
+  ]
+ },
+ 'container-runtime':{
+  title:'端到端工业级实景拆解：容器根本不是“轻量级虚拟机”——OverlayFS 分层写时复制、六维命名空间与 PID 1 信号陷阱',
+  lead:'剥开容器的神秘面纱，它在宿主机内核眼里只是一个被 Namespace 蒙住双眼、被 Capabilities/Seccomp 捆住手脚、被 cgroups 卡住水电表并挂载在 OverlayFS 联合目录上的普通 Linux 进程！不懂 PID 1 信号转发与写时复制，就会踩中优雅停机失效与本地盘打满大坑。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="容器 OCI 镜像 OverlayFS 分层架构、Linux Namespace/cgroup 隔离边界与 PID 1 信号处理全图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① OverlayFS 内容寻址分层</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip-hi"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">LowerDir 只读镜像层 (SHA256 共享)</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">同节点拉起 50 个副本共享同一份只读页缓存</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">UpperDir 可写容器层 (Copy-on-Write)</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">首次改大文件触发整文件向上拷贝，严禁写海量日志！</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② 视图隔离 + 权限裁剪 + 配额</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">PID / NET / MNT / UTS / IPC / USER</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">注意：共享同一个宿主机 Linux 内核与 /proc 部分视图！</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip-hi"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">Drop ALL Capabilities + 非 Root 运行</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">Seccomp 拦截高危系统调用 + 只读根文件系统</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ PID 1 信号转发与僵尸回收</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">Shell 形式 CMD 吞掉 SIGTERM ❌</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">/bin/sh -c 占着 PID 1，白等 30s 后遭 SIGKILL 强杀</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">Exec 数组形式 / tini 守护进程 ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">业务直收 SIGTERM 优雅排空并自动收割孤儿僵尸</text>
+  </svg>`,
+  codeTitle:'生产级最小攻击面多阶段构建 Dockerfile（严格对齐构建缓存层级、非 Root 身份与 PID 1 信号契约）',
+  code:`# 阶段 1：编译阶段（重型 SDK 绝不带入运行时镜像）
+FROM golang:1.23-alpine AS builder
+WORKDIR /src
+COPY go.mod go.sum ./
+RUN go mod download          # 依赖不变时 100% 命中镜像层缓存，秒级构建！
+COPY . .
+RUN CGO_ENABLED=0 GOOS=linux go build -trimpath -ldflags="-s -w" -o /out/app ./cmd/server
+
+# 阶段 2：极简非特权运行时（无 Shell/curl 攻击跳板，tini 托管 PID 1，Exec 数组直接收 SIGTERM）
+FROM gcr.io/distroless/static-debian12:nonroot
+COPY --from=builder /out/app /app
+USER 65532:65532
+ENTRYPOINT ["/app"]`,
+  pillars:[
+   ['🍎 镜像层是“只增不减”的：跨 RUN 层 rm 大文件根本减不了镜像体积！','第一行 RUN 下载 1GB 压缩包，第二行 RUN rm 掉它，那 1GB 依然死死封存在第一层的 LowerDir 快照里；下载、解压、清理必须合并在同一条 RUN 指令内完成。'],
+   ['🍎 严禁把业务日志往容器根文件系统里狂写','未经挂载卷隔离的容器可写层会直接吃满宿主机节点磁盘触发 DiskPressure 驱逐全机 Pod；一律直接打向 stdout/stderr 或挂载受配额限制的 emptyDir/PVC。'],
+   ['🍎 部署清单永远锁死不可变镜像 Digest（@sha256:...）而非 :latest','浮动标签 :latest 会让同一批扩容出来的副本跑着不同时刻编译的代码，故障回滚也无从谈起。'],
+   ['❌ 容器加 --privileged 特权模式图省事 vs ✅ 最小权限安全上下文','特权容器几乎等同于直接把宿主机 Root 权限拱手让人，一旦应用存在命令注入漏洞即可一行挂载宿主机磁盘完成容器逃逸！']
+  ]
+ },
+ 'k8s-workloads':{
+  title:'端到端工业级实景拆解：为什么 Kubernetes 滚动发布总在头两秒报一波 502 Bad Gateway？零停机上下线契约',
+  lead:'K8s 新手最困惑的生产事故是“配了 Deployment 滚动更新和优雅停机宽限期，每次发版网关还是掉几十个请求”！真相是：Pod 删除瞬间，向容器发 SIGTERM 与通知 kube-proxy/Ingress 摘除流量是两条完全异步并行的链路——容器若一收信号立刻关监听，在途流量必撞墙！',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="Kubernetes 滚动发布双探针门禁与 Pod 下线摘流并行竞态零停机时序图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 新副本上线：三探针各司其职</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip-hi"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">startupProbe → readinessProbe</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">模型/缓存预热完才挂入 EndpointSlice 接流</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">livenessProbe 绝不可查外部 DB ❌</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">否则数据库抖动 3 秒引发全集群容器自杀式连环重启！</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-amber"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② 旧副本下线：致命并行竞态</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">链路 A: API Server 更新 EndpointSlice</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">同步到全集群节点 IPVS / Ingress 需 1~3 秒</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">链路 B: kubelet 同时触发 preStop/SIGTERM</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">若进程 10ms 立即关端口，这 3 秒新流量全吃 502！</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 真·零丢包优雅停机标准式</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip-hi"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">preStop 等 5s 覆盖全网摘流传播</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">期间正常处理最后几笔在途路由过来的请求</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">停收新连接 → 排空在途 → 退出 ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">terminationGracePeriodSeconds 留足余量</text>
+  </svg>`,
+  codeTitle:'经受万级 QPS 压测零 502 报错的 Kubernetes Deployment 滚动更新与生命周期契约模板',
+  code:`spec:
+  replicas: 6
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 25%         # 先扩容拉起新 Pod 就绪接流，确保发布全程总容量不缩水！
+      maxUnavailable: 0     # 严禁在新副本 Ready 前提前摘掉老副本
+  template:
+    spec:
+      terminationGracePeriodSeconds: 45
+      containers:
+        - name: api
+          readinessProbe:
+            httpGet: { path: /readyz, port: 8080 }
+            periodSeconds: 3
+          lifecycle:
+            preStop:
+              exec:
+                # 挡住 SIGTERM 5 秒，等全集群 kube-proxy/Envoy 完成 Endpoint 摘除后再关监听排空！
+                command: ["sh", "-c", "sleep 5"]`,
+  pillars:[
+   ['🍎 Deployment（无状态可互换）vs StatefulSet（固定网络身份 + 专属持久卷）','跑数据库、Kafka、分布式训练协调节点需要稳定的 pod-0/pod-1 域名与独享云盘时用 StatefulSet；普通微服务一律做成无状态 Deployment。'],
+   ['🍎 就绪探针（Readiness）与存活探针（Liveness）语义截然不同','临时过载或依赖未就绪应该让 Readiness 失败“暂时不接新流量”，绝不能让 Liveness 失败把正在忙活的进程直接杀掉重启！'],
+   ['🍎 配置 PodDisruptionBudget（PDB）锁住集群维护底线','设置 minAvailable: 80% 后，运维执行 kubectl drain 腾空宿主机打补丁时，API Server 会强制卡住驱逐节奏，绝不允许一次性把你所有副本全赶下线。'],
+   ['❌ 改 ConfigMap 误以为 Pod 会自动热重载重启 vs ✅ 挂载滚动或注解哈希联动','环境变量方式注入的 ConfigMap 更新后存量 Pod 完全无感；生产中常将配置 SHA256 写入 Pod 模板 Annotation 触发可控金丝雀滚动更新。']
+  ]
+ },
+ 'scheduling-resources':{
+  title:'端到端工业级实景拆解：kube-scheduler 过滤打分流水线、三级 QoS 驱逐生死簿与跨可用区防团灭拓扑分布',
+  lead:'很多线上雪崩源于两个极端：要么没填 Requests 让调度器把 20 个吃内存怪兽全塞进同一台机器引发连环驱逐；要么没配拓扑打散约束（TopologySpread），结果 3 个高可用副本碰巧全落在同一个可用区的同一台宿主机上，一根网线断掉直接全军覆没！',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="Kubernetes 调度器过滤打分、Requests/Limits 三级 QoS 驱逐优先级与拓扑打散约束图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 调度账本只认 Requests！</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip-hi"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">Filter 过滤 → Score 打分 → Bind 绑定</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">按节点 Allocatable 扣减已绑 Pod 的 Requests 总和</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">Taints 污点排斥 + Tolerations 容忍</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">保护昂贵 GPU/专有网关节点不被杂活鸠占鹊巢</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-amber"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② 节点缺内存时的 QoS 斩首序</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">1. BestEffort (零配置) 最先陪葬 ❌</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">2. Burstable (超用 Requests 越多越先被驱逐)</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip-hi"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">3. Guaranteed (Req == Limit) 免死金牌</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">核心中间件与在线网关务必锁定内存 Req == Limit！</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 多维故障域均匀打散</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip-hi"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">topologySpreadConstraints</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">跨 Zone + 跨 Host 双重约束 maxSkew: 1</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">PriorityClass 分级抢占保核心 ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">容量吃紧时在线主链路自动挤走离线批处理</text>
+  </svg>`,
+  codeTitle:'生产核心服务防单机/单可用区团灭的双层拓扑打散约束（Zone + Node）标准声明',
+  code:`spec:
+  priorityClassName: production-critical
+  topologySpreadConstraints:
+    - maxSkew: 1
+      topologyKey: topology.kubernetes.io/zone      # 第一层：强制均匀横跨 3 个物理可用区！
+      whenUnsatisfiable: DoNotSchedule
+      labelSelector: { matchLabels: { app: payment-core } }
+    - maxSkew: 1
+      topologyKey: kubernetes.io/hostname           # 第二层：同一可用区内分散在不同宿主机！
+      whenUnsatisfiable: ScheduleAnyway
+      labelSelector: { matchLabels: { app: payment-core } }
+  containers:
+    - name: payment-core
+      resources:
+        requests: { cpu: "2000m", memory: "4Gi" }   # 内存 Req == Limit 锁定更高存活保障
+        limits:   { cpu: "4000m", memory: "4Gi" }`,
+  pillars:[
+   ['🍎 Pod 卡在 Pending 时第一反应：kubectl describe pod 看 FailedScheduling','常见如“0/42 nodes are available: 12 Insufficient memory, 30 node(s) had untolerated taint”——调度器账本一清二楚，切勿盲目重启控制器。'],
+   ['🍎 别忘了宿主机 system-reserved / kube-reserved 预留水位','一台 64GiB 的云服务器绝不能分满 64GiB 给业务 Pod！必须给 Linux 内核、kubelet、containerd 与监控守护进程刚性扣留 3~5GiB 安全垫，否则宿主机自身卡死导致整机 NotReady。'],
+   ['🍎 反亲和性（podAntiAffinity Required）副本数超节点数会把自己卡死','若强制要求“每台机器最多跑 1 个副本”，一旦紧急扩容副本数超过节点数，多出来的 Pod 永远调度不上去；用 topologySpreadConstraints maxSkew: 1 则能平滑均匀叠加！'],
+   ['❌ CPU/内存全靠拍脑袋乱填 16C32G 浪费云费 vs ✅ 基于 P99 实测水位 VPA 校准','线上大量集群实测平均利用率不到 12%，只因开发随手虚报 Requests 把调度账本早早占满。']
+  ]
+ },
+ 'k8s-networking':{
+  title:'端到端工业级实景拆解：ClusterIP 根本没有真实网卡！从 CoreDNS、IPVS/eBPF DNAT 到容器跨机对称回包全路径',
+  lead:'你在容器里 ping 一个 Service 的 ClusterIP 永远不通——因为它只是一条活在内核路由/IPVS/eBPF 映射表里的虚拟幻影！看清数据包如何穿过 veth 虚拟网线、在哪里做目标地址改写（DNAT）、又靠什么状态表原路把源 IP 改回 Service VIP，任何网络疑难杂症都无所遁形。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="Kubernetes Pod veth pair、Service ClusterIP IPVS/eBPF DNAT 与 Conntrack 对称回包全链路图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 容器出包：veth 与集群 DNS</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">Pod eth0 ⇄ 宿主机 vethXXXX 虚拟网线</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">每个 Pod 拥有集群内全局唯一扁平直通 IP</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip-hi"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">CoreDNS 解析 svc → 虚拟 VIP 10.96.8.12</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">同命名空间直写短域名 order-api 减搜索轮次！</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② 节点内核 DNAT 透明改写</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip-hi"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">IPVS / Cilium eBPF 哈希表 O(1) 选后端</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">克服万级 Service 下传统 iptables 链式遍历衰减</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">dst: 10.96.8.12 → 改写为 PodB 10.244.2.9</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">同时在源宿主机 Conntrack 表登记该五元组映射！</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 跨节点转发与逆向回包还原</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">PodB 回包 src=10.244.2.9 返回源节点</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">若不改回 VIP，客户端 PodA 会因不认识该 IP 拒收 RST！</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">Conntrack 反查还原 src=10.96.8.12 ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">对上下游应用 100% 透明无感闭环</text>
+  </svg>`,
+  codeTitle:'Kubernetes Service 不通时的 30 秒黄金三层拆解排障法（Pod 直连 → Endpoint 列表 → 节点 IPVS 规则）',
+  code:`# 第 1 步：跳过 Service 直接请求后端 Pod IP（不通 = CNI 网络插件/NetworkPolicy 拦截；通 = Service 层问题）
+kubectl get pods -l app=order-api -o wide
+
+# 第 2 步：核查 Service 是否真正关联到了 Ready 状态的后端切片！（列表为空 99% 是 selector 标签拼错或探针没过）
+kubectl get endpointslices -l kubernetes.io/service-name=order-api
+
+# 第 3 步：登录宿主机直接查内核 IPVS 虚拟服务表与活跃连接权重分流（假定 ClusterIP 为 10.96.8.12:8080）
+ipvsadm -Ln -t 10.96.8.12:8080`,
+  pillars:[
+   ['🍎 Hairpin NAT（发夹弯自调用陷阱）：Pod 通过 Service 调到了自己身上！','如果 PodA 访问 Service 时碰巧随机选中了 PodA 自身，包没出网卡直接回给自己在无发夹模式（promiscuous/hairpin）时会因源目 IP 全是自己而死锁超时！'],
+   ['🍎 想保留公网客户端真实源 IP？关注 externalTrafficPolicy: Local','默认的 Cluster 模式跨节点二次转发会做 SNAT 抹掉客户端真实 IP；设为 Local 后流量只进本机就绪 Pod 零额外跳数且原样保留真实客户端 IP。'],
+   ['🍎 gRPC 长连接打在 ClusterIP 上会导致严重的负载不均！','ClusterIP 是 L4 连接级负载均衡，gRPC 在单条 HTTP/2 长连接上复用成千上万个请求，扩容出来的新 Pod 一滴流量都分不到；必须用 Headless Service 客户端负载均衡或 L7 Envoy 代理。'],
+   ['❌ 默认命名空间全互通裸奔 vs ✅ NetworkPolicy 默认拒绝 + 白名单微隔离','多租户生产集群必须下发 Default-Deny NetworkPolicy，防止一个边缘前端容器被攻破后横向扫描内网数据库。']
+  ]
  }
 };
 
