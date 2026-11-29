@@ -61,7 +61,7 @@ function initReadingGateReturn(toolbar){
 }
 // Reading pace for the remaining-time hint: technical Chinese ~350 characters/min, Latin words ~180/min.
 const chapterReadingMinutes={'linux-resource':8,'virtual-memory-oom':10,'concurrency-pools':11,'distributed-systems':11,'cloud-overview':7,'cloud-compute':17,'vpc-network':26,'network-diagnosis':20,'tcp-event-loop':13,'training-storage':12,'database-index-locks':18,'cache-consistency':15,'storage-recovery':15,'mysql-recovery':12,'mysql-replication':16,'container-runtime':13,'kubernetes-basics':13,'k8s-workloads':13,'scheduling-resources':11,'k8s-networking':14,'k8s-storage':15,'config-secrets':12,'k8s-autoscaling':13,'control-plane-consensus':14,'serverless-execution':24,'message-delivery':11,'delivery':20,'terraform-state':12,'gitops-reconciliation':13,'iam-security':22,'elasticity':23,'slo':20,'observability':15,'incident':12,'resilience':21,'transformer-model':12,'tokenization-embedding':16,'attention-mechanics':21,'transformer-block':18,'position-encoding':18,'autograd-training':18,'gpu-execution':14,'roofline-model':11,'flash-attention-io':20,'tensor-parallel-math':18,'operator-profiling':27,'gpu-cluster':12,'distributed-training':19,'gpu-memory':24,'ddp-code':14,'training-communication':20,'data-pipeline':22,'multinode-lab':21,'checkpoint-recovery':23,'training-performance':14,'training-platform':12,'gpu-scheduling':16,'kubernetes-training':15,'model-serving':33,'quantization-serving':13,'inference-performance':28,'ai-lifecycle':16,'moe-routing':15,'speculative-decoding':16,'agent-runtime':14,'mcp-protocol':18,'agent-security':13,'agent-sandbox':25,'agent-memory':13,'agent-recovery':18,'agent-evaluation':22,'durable-workflows':20,'agent-retrieval':21,'agent-observability':25,'kairo-practice':20,'training-lab':9,'cloud-service-lab':7,'production-readiness':15};
-const chapterAnimatedScenes={'cloud-overview':'C01','linux-resource':'C02','vpc-network':'C03','database-index-locks':'C04','delivery':'C05','elasticity':'C06','tcp-event-loop':'C07','k8s-workloads':'C08','mysql-replication':'C09','slo':'C10','transformer-model':'A01','attention-mechanics':'A02','autograd-training':'A03','gpu-memory':'A04','distributed-training':'A05','inference-performance':'A06','gpu-execution':'A07','flash-attention-io':'A08','model-serving':'A09','tensor-parallel-math':'A10','quantization-serving':'A10','ai-lifecycle':'S03','roofline-model':'S16','agent-runtime':'G01','agent-security':'G02','agent-recovery':'G03','durable-workflows':'G04','agent-memory':'G05','mcp-protocol':'G07','agent-sandbox':'G08','agent-retrieval':'G09','agent-observability':'G10','agent-evaluation':'G11','position-encoding':'A11','checkpoint-recovery':'A12','virtual-memory-oom':'C11','control-plane-consensus':'C12','kairo-practice':'G12','moe-routing':'A13','speculative-decoding':'A14','mysql-recovery':'C13','cache-consistency':'C14','training-lab':'G13','cloud-service-lab':'G14','production-readiness':'S29'};
+const chapterAnimatedScenes={'cloud-overview':'C01','linux-resource':'C02','vpc-network':'C03','database-index-locks':'C04','delivery':'C05','elasticity':'C06','tcp-event-loop':'C07','k8s-workloads':'C08','mysql-replication':'C09','slo':'C10','transformer-model':'A01','attention-mechanics':'A02','autograd-training':'A03','gpu-memory':'A04','distributed-training':'A05','inference-performance':'A06','gpu-execution':'A07','flash-attention-io':'A08','model-serving':'A09','tensor-parallel-math':'A10','quantization-serving':'A10','ai-lifecycle':'S03','roofline-model':'S16','agent-runtime':'G01','agent-security':'G02','agent-recovery':'G03','durable-workflows':'G04','agent-memory':'G05','mcp-protocol':'G07','agent-sandbox':'G08','agent-retrieval':'G09','agent-observability':'G10','agent-evaluation':'G11','position-encoding':'A11','checkpoint-recovery':'A12','virtual-memory-oom':'C11','control-plane-consensus':'C12','kairo-practice':'G12','moe-routing':'A13','speculative-decoding':'A14','mysql-recovery':'C13','cache-consistency':'C14','training-lab':'G13','cloud-service-lab':'G14','gpu-scheduling':'A15','training-communication':'A16','kubernetes-basics':'C15','observability':'C16','gitops-reconciliation':'C17','resilience':'C18','production-readiness':'S29'};
 const foundationChapterSet=new Set(['cloud-overview','linux-resource','distributed-systems','vpc-network','network-diagnosis','transformer-model','tokenization-embedding','attention-mechanics','autograd-training','virtual-memory-oom','concurrency-pools','database-index-locks','cache-consistency']);
 const deepChapterSet=new Set(['operator-profiling','multinode-lab','training-performance','kubernetes-training','quantization-serving','moe-routing','speculative-decoding','kairo-practice','training-lab','cloud-service-lab','production-readiness','tcp-event-loop','mysql-recovery','mysql-replication','control-plane-consensus','terraform-state','gitops-reconciliation','serverless-execution']);
 function defaultChapterPriorityLabel(id){
@@ -4971,6 +4971,406 @@ def trigger_async_checkpoint(model, optimizer, loader, step: int, root: str):
    ['🍎 为什么 nvidia-smi 显示 GPU-Util 100% 毫无参考价值？','只要 GPU 上有哪怕 1 个线程束（比如 NCCL 轮询自旋等待远端网卡包）在跑，GPU-Util 就是 100%！必须看 SM Active、Tensor Core Pipe Busy 与实测 tok/s。'],
    ['🍎 灰故障慢节点（Gray Failure）自动猎杀法','采集每步各 Rank 抵达集合通信前的纯计算耗时 P99：一旦某台机器温度超 83°C 触发降频或 PCIe 掉到 Gen3×4，立即摘除热备替换。'],
    ['❌ 把前 5 步算进吞吐均值 vs ✅ 稳态窗口','首步包含 Triton/CUDA 内核编译、分配器建池与 NCCL 建环，耗时往往是稳态的 20 倍；性能基准必须跳过前 10~20 步预热再取百步中位数！']
+  ]
+ },
+ 'training-platform':{
+  title:'端到端工业级实景拆解：企业级 AI 训练平台的作业代际（Attempt）、故障分型与制品契约',
+  lead:'个人在开发机敲命令行断了重敲即可，但企业级训练平台要同时守护数百个跨夜千卡作业：硬件掉卡自动重排不能覆盖旧日志、代码维度写错不能傻傻重试烧光配额、训练完的模型必须带代码与数据指纹不可变入库。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="AI 训练平台控制面作业提交、故障分型自愈与不可变模型制品注册闭环图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 声明式作业契约与代际隔离</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">Job Spec + 不可变镜像 Digest</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">锁定代码 Git SHA、数据清单版本与配额队列</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip-hi"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">单调递增 Run Attempt (attempt=1,2..)</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">每次容错重拉隔离独立日志流，绝不冲掉首轮现场</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="286" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="465" y="48" text-anchor="middle" class="da-title">② 智能故障分型与分级自愈</text>
+   <rect x="338" y="66" width="254" height="56" rx="8" class="da-chip-hi"/>
+   <text x="465" y="90" text-anchor="middle" class="da-mono-b">基础设施瞬态故障 → 自动排水重拉</text>
+   <text x="465" y="110" text-anchor="middle" class="da-sub">GPU Xid 掉卡 / 网卡闪断：Cordon 坏机 + 换好机续训</text>
+   <rect x="338" y="132" width="254" height="60" rx="8" class="da-chip"/>
+   <text x="465" y="156" text-anchor="middle" class="da-mono-b">用户确定性代码错 → 立即终止退回 ❌</text>
+   <text x="465" y="176" text-anchor="middle" class="da-sub">SyntaxError / 矩阵形状失配严禁盲目重试烧钱！</text>
+   <path d="M612 115 L640 115" class="da-arrow"/>
+   <rect x="644" y="20" width="222" height="190" rx="12" class="da-box da-green"/>
+   <text x="755" y="48" text-anchor="middle" class="da-title">③ 模型制品谱系与交接门禁</text>
+   <rect x="660" y="66" width="190" height="56" rx="8" class="da-chip"/>
+   <text x="755" y="90" text-anchor="middle" class="da-mono-b">Model Registry 不可变制品</text>
+   <text x="755" y="110" text-anchor="middle" class="da-sub">打包权重 + 分词器 + 对话模板 + SHA256</text>
+   <rect x="660" y="132" width="190" height="60" rx="8" class="da-chip-hi"/>
+   <text x="755" y="156" text-anchor="middle" class="da-mono-b">离线精度对拍通过后推推理 ✅</text>
+   <text x="755" y="176" text-anchor="middle" class="da-sub">杜绝推理端错配旧版分词器上线事故</text>
+  </svg>`,
+  codeTitle:'平台控制器核心仲裁逻辑：按退出码与硬件健康信号精准分流“自愈重拉”与“快速失败”',
+  code:`def classify_job_failure(exit_code: int, stderr_tail: str, node_gpu_xid: list[int]) -> str:
+    # 1. 宿主内核检测到硬件不可纠正 ECC / NVLink 掉线 (如 Xid 48, 74, 79)：隔离坏节点并自动续训！
+    if any(xid in {48, 74, 79, 94} for xid in node_gpu_xid):
+        return "CORDON_NODE_AND_RESCHEDULE_FROM_LATEST_CKPT"
+    # 2. 用户代码语法、配置缺键或矩阵维度错：重试 100 次也必败，当场告警退回节省算力配额！
+    if exit_code in {1, 2} and any(err in stderr_tail for err in ("SyntaxError", "RuntimeError: mat1 and mat2")):
+        return "FAIL_FAST_USER_ERROR"
+    return "BOUNDED_BACKOFF_RETRY"`,
+  pillars:[
+   ['🍎 为什么不能直接拿最新检查点目录裸上线推理？','训练检查点里塞满了 84GB 的 Adam 动量与分片元数据，且常缺对话模板与量化配置；必须经导出流水线剥离优化器态、合并校验哈希后注册为正式推理制品。'],
+   ['🍎 坏机不隔离会导致“黑洞吃作业”惨剧','掉了卡的故障机器因为瞬间变空闲，调度器下一秒又会把重拉的作业塞回同一台坏机器无限连环秒挂！重拉前必先自动 Cordon 打污点隔离坏机。'],
+   ['🍎 区分 Job ID 与 Attempt ID','同一个训练任务重拉 3 次共享一个逻辑 Job ID，但落盘监控与日志必须带上 attempt_id，防止排障时新旧进程输出搅成乱麻。'],
+   ['❌ 可变标签 :latest 投毒 vs ✅ 全链路谱系','生产推理回滚若发现精度诡异，必须能从模型制品一键反查出它是由哪次 Commit、哪份数据分片清单、在哪个镜像哈希下训出来的。']
+  ]
+ },
+ 'gpu-scheduling':{
+  title:'端到端工业级实景拆解：Kueue 整组原子准入、拓扑感知装箱与训练/推理潮汐借卡',
+  lead:'企业集群里高优在线推理、紧急百卡预训练与零散实验共享几百张昂贵 GPU：怎样防止两个作业各抢一半卡互锁死等？怎样让 8 卡训练锁死同机 NVLink 不被拆散？怎样在半夜推理低谷把闲置卡自动借给离线训练？',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="Kueue 配额队列整组准入、NVLink 拓扑亲和装箱与优先级抢占借卡架构图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① Gang Scheduling 整组准入</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip-hi"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">All-or-Nothing (minAvailable = N)</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">凑不齐全部 32 张卡时在队列挂起，绝不零散占坑</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">彻底根除互抢半数卡死锁</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">避免已启动 Pod 空转干烧百万算力预算</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="286" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="465" y="48" text-anchor="middle" class="da-title">② 拓扑感知紧凑装箱（Bin-Packing）</text>
+   <rect x="338" y="66" width="254" height="56" rx="8" class="da-chip-hi"/>
+   <text x="465" y="90" text-anchor="middle" class="da-mono-b">1 卡碎任务凑整机，留出完整 8 卡空机</text>
+   <text x="465" y="110" text-anchor="middle" class="da-sub">严防每台 8 卡机器各被占 1 张卡导致大图训练饥饿！</text>
+   <rect x="338" y="132" width="254" height="60" rx="8" class="da-chip"/>
+   <text x="465" y="156" text-anchor="middle" class="da-mono-b">TAS 机架与叶交换机亲和调度</text>
+   <text x="465" y="176" text-anchor="middle" class="da-sub">多机作业优先锁在同一 TOR 交换机下减跨脊跳数</text>
+   <path d="M612 115 L640 115" class="da-arrow"/>
+   <rect x="644" y="20" width="222" height="190" rx="12" class="da-box da-green"/>
+   <text x="755" y="48" text-anchor="middle" class="da-title">③ 多租户借卡与优雅抢占</text>
+   <rect x="660" y="66" width="190" height="56" rx="8" class="da-chip"/>
+   <text x="755" y="90" text-anchor="middle" class="da-mono-b">Cohort 闲置配额跨部门借用</text>
+   <text x="755" y="110" text-anchor="middle" class="da-sub">夜间低优训练借用闲置推理卡跑满集群</text>
+   <rect x="660" y="132" width="190" height="60" rx="8" class="da-chip-hi"/>
+   <text x="755" y="156" text-anchor="middle" class="da-mono-b">抢占前发 SIGTERM 触发紧急存档</text>
+   <text x="755" y="176" text-anchor="middle" class="da-sub">留 60s 宽限期存完 DCP 再优雅腾卡 ✅</text>
+  </svg>`,
+  codeTitle:'生产集群防“碎片占卡”灾难：为什么 AI 调度器必须改 Spread 为 Bin-Packing？',
+  code:`# 灾难现场：10 台 8 卡 H100 (共 80 卡)，先来了 10 个单卡调试 Notebook
+# ❌ K8s 默认 LeastAllocated (打散策略)：每台机器各放 1 个单卡任务 -> 剩余 70 张空闲卡，但连 1 个整机 8 卡作业都起不来！
+# ✅ AI 集群标准 MostAllocated (装箱策略) + Kueue Topology-Aware Scheduling：
+#    把 10 个单卡任务集中塞满 Node-0 (8卡) 与 Node-1 (2卡)，完整保住 Node-2..Node-9 共 8 台整机 8 卡 NVLink 域！`,
+  pillars:[
+   ['🍎 Web 微服务要“打散”，AI 训练要“紧凑装箱”！','无状态微服务怕单机宕机所以跨机器打散；而分布式训练单机拆散跨网走慢速链路会掉速数倍，且碎片卡会彻底锁死大作业整机需求！'],
+   ['🍎 硬件级切卡（MIG）与软件级共享（MPS）怎么选？','多租户不可信开发机或小模型推理必用硬件级 MIG（显存带宽与计算单元物理硬隔离，互不踩踏 OOM）；同任务多进程协同提效可用 CUDA MPS。'],
+   ['🍎 抢占绝不能直接粗暴 SIGKILL','直接硬杀会让被抢占的大作业白白丢掉过去半小时的训练进度；标准流程是捕获 SIGTERM 在当前步末尾立即刷写紧急快照后主动退场。'],
+   ['❌ GPU 配额只管卡数盲区 vs ✅ 四维联合配额','很多训练作业挂起并非没 GPU，而是主机内存（Host RAM 需 ≥ 2× 显存供异步存档！）或本地 NVMe 缓存盘先一步耗尽！']
+  ]
+ },
+ 'kubernetes-training':{
+  title:'端到端工业级实景拆解：Kubeflow PyTorchJob 控制器、无头服务发现与容器 RDMA 直通',
+  lead:'把分布式训练搬上 Kubernetes 绝不是写个普通 Deployment（Deployment 把每个副本一视同仁且单 Pod 重启不会通知队友重建通信环！）。看懂 PyTorchJob Master/Worker 编排、Headless DNS 会合、/dev/shm 与 RDMA 设备插件直通的完整生产清单。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="Kubernetes PyTorchJob 控制面、PodGroup 协同与节点 GPU/RDMA/Shm 挂载图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① PyTorchJob + PodGroup 协同</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">1 Master + (N-1) Workers 角色</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">自动创建 Headless Service 供 MASTER_ADDR 解析</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip-hi"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">RestartPolicy: ExitCode 分级重拉</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">单节点崩溃时协同重置全组通信环从 DCP 恢复</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="286" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="465" y="48" text-anchor="middle" class="da-title">② 容器内 GPU + RDMA + 共享内存</text>
+   <rect x="338" y="66" width="254" height="56" rx="8" class="da-chip-hi"/>
+   <text x="465" y="90" text-anchor="middle" class="da-mono-b">nvidia.com/gpu: 8 + rdma/hca: 8</text>
+   <text x="465" y="110" text-anchor="middle" class="da-sub">Device Plugin 透传显卡与 InfiniBand/RoCE 字符设备</text>
+   <rect x="338" y="132" width="254" height="60" rx="8" class="da-chip-hi"/>
+   <text x="465" y="156" text-anchor="middle" class="da-mono-b">emptyDir { medium: Memory } → /dev/shm</text>
+   <text x="465" y="176" text-anchor="middle" class="da-sub">突破 Docker 默认 64MB 限制，支撑 NCCL 机内高速共享！</text>
+   <path d="M612 115 L640 115" class="da-arrow"/>
+   <rect x="644" y="20" width="222" height="190" rx="12" class="da-box da-green"/>
+   <text x="755" y="48" text-anchor="middle" class="da-title">③ 锁页内存与安全边界</text>
+   <rect x="660" y="66" width="190" height="56" rx="8" class="da-chip"/>
+   <text x="755" y="90" text-anchor="middle" class="da-mono-b">IPC_LOCK + memlock 无限制</text>
+   <text x="755" y="110" text-anchor="middle" class="da-sub">RDMA 注册显存/锁页内存必备内核能力</text>
+   <rect x="660" y="132" width="190" height="60" rx="8" class="da-chip"/>
+   <text x="755" y="156" text-anchor="middle" class="da-mono-b">避免无脑开 hostNetwork: true</text>
+   <text x="755" y="176" text-anchor="middle" class="da-sub">用 SR-IOV / Multus 副网卡兼顾隔离与线速 ✅</text>
+  </svg>`,
+  codeTitle:'生产级 Kubernetes 多机 GPU 训练 Pod 必配三大生死字段（缺一必挂！）',
+  code:`spec:
+  volumes:
+    - name: dshm                              # 1. 必配大容量内存盘 /dev/shm (否则 NCCL/DataLoader 秒报 Bus error!)
+      emptyDir: { medium: Memory, sizeLimit: 64Gi }
+  containers:
+    - name: pytorch
+      securityContext:
+        capabilities: { add: ["IPC_LOCK"] }   # 2. 解锁 RDMA 锁页内存注册权限
+      resources:
+        limits:                               # 3. GPU 必须 Requests == Limits 锁定独占物理卡与 RDMA 网卡
+          nvidia.com/gpu: "8"
+          rdma/rdma_shared_device_a: "8"
+      volumeMounts:
+        - { name: dshm, mountPath: /dev/shm }`,
+  pillars:[
+   ['🍎 为什么不能用普通 Deployment 跑 DDP 训练？','Deployment 没有固定序号与主节点概念，且某台机器掉线重建新 Pod IP 变化后，存活的其余 Pod 仍卡在旧 NCCL 环里死等，无法完成全团握手重连！'],
+   ['🍎 /dev/shm 默认 64MB 是容器训练头号杀手','容器运行时默认只给 /dev/shm 分 64MB；只要开启多进程 DataLoader 传张量或机内 NCCL SHM 通道，几秒内就会写满触发 SIGBUS (Exit 135) 崩溃！'],
+   ['🍎 GPU 节点故障自动自愈链路（NFD + NPD）','Node Problem Detector 实时监听内核 Xid 硬件报错，第一时间给节点打上不可调度条件并通知训练控制器优雅迁移，无需人工半夜起床踢机器。'],
+   ['❌ 几十节点同时拉 30GB 巨型镜像打挂仓库 vs ✅ P2P 分发','百卡作业同一秒拉取 25GB CUDA 镜像会瞬间打爆镜像仓库出口带宽；生产集群标配 Dragonfly/Kraken P2P 节点间分片互传或按需懒加载镜像！']
+  ]
+ },
+ 'inference-performance':{
+  title:'端到端工业级实景拆解：TTFT 首字延迟、TPOT 吐字间隔与 Goodput 合格吞吐帕累托优化',
+  lead:'优化推理性能千万不能只甩出一个冷冰冰的“每秒总词元数 5000 tok/s”——如果为了凑这个高吞吐把并发塞到 512，导致每个用户提问后干等 12 秒才蹦出第一个字，这套线上服务在产品眼里就是彻底不可用的废品！',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="LLM 推理请求全生命周期时延分解与 TTFT/TPOT/Goodput 权衡架构图">
+   <rect x="14" y="20" width="280" height="190" rx="12" class="da-box da-blue"/>
+   <text x="154" y="48" text-anchor="middle" class="da-title">① 请求端到端时延三段式解剖</text>
+   <rect x="30" y="66" width="248" height="56" rx="8" class="da-chip"/>
+   <text x="154" y="90" text-anchor="middle" class="da-mono-b">TTFT = 调度排队 + Prefill 首字计算</text>
+   <text x="154" y="110" text-anchor="middle" class="da-sub">决定用户“觉得响应快不快”（红线常设 P99 &lt; 0.8s）</text>
+   <rect x="30" y="132" width="248" height="60" rx="8" class="da-chip-hi"/>
+   <text x="154" y="156" text-anchor="middle" class="da-mono-b">TPOT (ITL) = 相邻两次吐字平均间隔</text>
+   <text x="154" y="176" text-anchor="middle" class="da-sub">人类阅读速度约 15 词/秒 → TPOT 须 ≤ 50ms 才流畅</text>
+   <path d="M298 115 L326 115" class="da-arrow"/>
+   <rect x="330" y="20" width="276" height="190" rx="12" class="da-box da-amber"/>
+   <text x="468" y="48" text-anchor="middle" class="da-title">② 吞吐 vs 延迟跷跷板与干扰源</text>
+   <rect x="346" y="66" width="244" height="56" rx="8" class="da-chip"/>
+   <text x="468" y="90" text-anchor="middle" class="da-mono-b">增大 Batch → 总吞吐升，单流 TPOT 慢</text>
+   <text x="468" y="110" text-anchor="middle" class="da-sub">冲过 Roofline 拐点后算力饱和，延迟陡峭恶化</text>
+   <rect x="346" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="468" y="156" text-anchor="middle" class="da-mono-b">⚠️ 长 Prefill 插队卡顿在途 Decode</text>
+   <text x="468" y="176" text-anchor="middle" class="da-sub">32K 大文档进场独占 400ms，全场流式吐字集体卡壳！</text>
+   <path d="M610 115 L638 115" class="da-arrow"/>
+   <rect x="642" y="20" width="224" height="190" rx="12" class="da-box da-green"/>
+   <text x="754" y="48" text-anchor="middle" class="da-title">③ 生产黄金指标：Goodput</text>
+   <rect x="658" y="66" width="192" height="56" rx="8" class="da-chip-hi"/>
+   <text x="754" y="90" text-anchor="middle" class="da-mono-b">Chunked Prefill + PD 分离</text>
+   <text x="754" y="110" text-anchor="middle" class="da-sub">把预填充与解码彻底物理隔离消除互扰</text>
+   <rect x="658" y="132" width="192" height="60" rx="8" class="da-chip-hi"/>
+   <text x="754" y="156" text-anchor="middle" class="da-mono-b">SLO 达标最大合格 QPS</text>
+   <text x="754" y="176" text-anchor="middle" class="da-sub">直接换算单张显卡真实承载能力与成本 ✅</text>
+  </svg>`,
+  codeTitle:'生产推理压测标准判据：计算同时满足 TTFT 与 TPOT 双 SLO 红线的 Goodput',
+  code:`def evaluate_serving_goodput(traces: list[dict], duration_s: float,
+                             ttft_slo_ms: float = 800.0, tpot_slo_ms: float = 45.0):
+    # traces 每项记录单条请求实测: {"ttft_ms": ..., "e2e_ms": ..., "output_tokens": ...}
+    good_reqs = 0
+    for r in traces:
+        tpot = (r["e2e_ms"] - r["ttft_ms"]) / max(1, r["output_tokens"] - 1)
+        if r["ttft_ms"] <= ttft_slo_ms and tpot <= tpot_slo_ms:
+            good_reqs += 1
+    goodput_qps = good_reqs / duration_s
+    slo_attainment = good_reqs / max(1, len(traces))
+    return {"goodput_qps": round(goodput_qps, 2), "attainment_pct": round(slo_attainment * 100, 1)}`,
+  pillars:[
+   ['🍎 为什么聊天场景看 TTFT/TPOT，批处理看总吞吐？','在线客服或代码助手需要流式边吐边看，首字慢或中间卡顿用户立刻关页面；而夜间离线清洗百万条语料无交互延迟约束，直接拉满 Batch 榨干总吞吐最省钱！'],
+   ['🍎 压低 TTFT 与压低 TPOT 的手段完全不同','降 TTFT 靠：Prefix Caching 免重算长前缀、FP8 加速矩阵算力、多卡 TP/CP 分担预填充；降 TPOT 靠：W4A16 减少权重搬运字节、多卡 TP 聚合显存带宽、推测解码。'],
+   ['🍎 负载调度切忌轮询（Round-Robin）盲派','大模型请求长短悬殊且有前缀局部性！网关应采用“KV 缓存前缀亲和 + 最小在途词元队列”智能路由，命中热前缀可直接砍掉 80% TTFT！'],
+   ['❌ 用固定长度合成数据压测自嗨 vs ✅ 真实长尾分布回放','全用整齐划一的 512 输入 + 128 输出压测测不出块池碎片与长文队头阻塞，上线前必用脱敏真实流量长度分布回放验收！']
+  ]
+ },
+ 'quantization-serving':{
+  title:'端到端工业级实景拆解：FP8 / W8A8 / W4A16（AWQ）量化原理、离群值驯服与场景选型',
+  lead:'把 70B 大模型从 140GB BF16 压成 35GB INT4 塞进单张显卡，为什么直接四舍五入截断会让模型变傻说胡话，而 AWQ / SmoothQuant 却能做到几乎无损？关键全在驯服那千分之几幅值高达百倍的“激活离群通道（Outliers）”！',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="大模型激活离群值痛点、W4A16 仅权重量化与 FP8/W8A8 算力量化对比图">
+   <rect x="14" y="20" width="276" height="190" rx="12" class="da-box da-amber"/>
+   <text x="152" y="48" text-anchor="middle" class="da-title">① 粗暴整张量量化的灾难 ❌</text>
+   <rect x="30" y="66" width="244" height="56" rx="8" class="da-chip"/>
+   <text x="152" y="90" text-anchor="middle" class="da-mono-b">少数通道出现 ±80 巨型激活离群值</text>
+   <text x="152" y="110" text-anchor="middle" class="da-sub">拉爆全局缩放步长 Δ，99% 正常小值全被量化归 0！</text>
+   <rect x="30" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="152" y="156" text-anchor="middle" class="da-mono-b">AWQ / SmoothQuant 数学等价转移</text>
+   <text x="152" y="176" text-anchor="middle" class="da-sub">X·W = (X·diag(s)⁻¹)·(diag(s)·W) 平摊难度！</text>
+   <path d="M294 115 L322 115" class="da-arrow"/>
+   <rect x="326" y="20" width="276" height="190" rx="12" class="da-box da-blue"/>
+   <text x="464" y="48" text-anchor="middle" class="da-title">② W4A16（Group-128 仅权重量化）</text>
+   <rect x="342" y="66" width="244" height="56" rx="8" class="da-chip-hi"/>
+   <text x="464" y="90" text-anchor="middle" class="da-mono-b">HBM 存 INT4 权重，寄存器反量化算 FP16</text>
+   <text x="464" y="110" text-anchor="middle" class="da-sub">每 128 个权重共享 1 个缩放因子，精度极稳</text>
+   <rect x="342" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="464" y="156" text-anchor="middle" class="da-mono-b">专治小并发 Decode 带宽瓶颈</text>
+   <text x="464" y="176" text-anchor="middle" class="da-sub">权重体积与搬运减 75%，单流吐字立快 ~2.5 倍！</text>
+   <path d="M606 115 L634 115" class="da-arrow"/>
+   <rect x="638" y="20" width="228" height="190" rx="12" class="da-box da-green"/>
+   <text x="752" y="48" text-anchor="middle" class="da-title">③ W8A8 / FP8（权+激双量化）</text>
+   <rect x="654" y="66" width="196" height="56" rx="8" class="da-chip-hi"/>
+   <text x="752" y="90" text-anchor="middle" class="da-mono-b">直接走 H100 FP8 Tensor Core</text>
+   <text x="752" y="110" text-anchor="middle" class="da-sub">硬件峰值算力翻倍（989 → 1979 TFLOPS）！</text>
+   <rect x="654" y="132" width="196" height="60" rx="8" class="da-chip"/>
+   <text x="752" y="156" text-anchor="middle" class="da-mono-b">大并发与长 Prefill 吞吐王者 ✅</text>
+   <text x="752" y="176" text-anchor="middle" class="da-sub">配合 FP8 KV Cache 再翻倍块池容量</text>
+  </svg>`,
+  codeTitle:'两句话彻底分清何时选 W4A16（AWQ/GPTQ），何时选 FP8（E4M3）！',
+  code:`# 场景判别黄金公式（结合 Roofline 算术强度）：
+# 1. 低并发交互 / 显存受限端侧 (Batch < 16, 处在带宽斜坡区):
+#    -> 选 W4A16 (Marlin/AWQ 融合核): HBM 只搬 4-bit 权重省 75% 带宽，寄存器即时转回 FP16 算，单流飞快！
+#    ⚠️ 注意：当 Batch > 128 时，W4A16 反量化指令开销暴露且仍跑慢速 FP16 Tensor Core，反而比不量化还慢！
+# 2. 高并发生产集群 / 超长上下文预填充 (H100/H200/Ada 架构, Batch 大或长 Prompt):
+#    -> 选原生 FP8 (W8A8 + FP8 KV Cache): 显存减半的同时解锁 2 倍硬件 Tensor Core 算力屋顶，全场景通吃！`,
+  pillars:[
+   ['🍎 为什么 AWQ 只保护 1% 权重就能保住大模型智商？','AWQ 发现权重本身重要度并不均等：正对着激活大离群通道的那 1% 权重一旦产生量化误差会被大激活乘百倍放大！先把这 1% 通道放大再量化，误差瞬间消失。'],
+   ['🍎 为什么 FP8 推理普遍选 E4M3 而梯度选 E5M2？','前向权重与激活动态范围较温和但需要更高尾数有效精度（E4M3 含 3 位尾数）；反向梯度跨度极大怕溢出则优先保指数位（E5M2 含 5 位指数）。'],
+   ['🍎 反量化必须融合在矩阵乘核函数内部（Fused Dequant）','如果先调一个独立算子把整个 INT4 矩阵解压成 FP16 写回 HBM、再调 cuBLAS 矩阵乘，搬运量不减反增完全白忙活！必须在寄存器/SRAM 内边读边解边乘。'],
+   ['❌ 只测困惑度 PPL 不测长文代码 vs ✅ 任务级回归','有些量化模型日常闲聊 PPL 仅微增 0.05，但在严格 JSON 结构化输出、多步数学推理或长文大海捞针上已出现退化，上线前必跑业务真题回归集！']
+  ]
+ },
+ 'speculative-decoding':{
+  title:'端到端工业级实景拆解：无损推测解码（Speculative Decoding）数学保真证明与加速账本',
+  lead:'让 0.5B 小模型替 70B 大模型先跑腿连猜 4 个词，70B 大模型一次并行批改——既不用牺牲半点 70B 的智商（数学分布 100% 严格一致），又能把单用户吐字速度直接拉快 2~3 倍！这背后的“修正拒绝采样”堪称推理工程最优雅的魔术。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="无损推测解码小模型连猜、大模型单步并行批改与修正拒绝采样流程图">
+   <rect x="14" y="20" width="268" height="190" rx="12" class="da-box da-blue"/>
+   <text x="148" y="48" text-anchor="middle" class="da-title">① 草稿阶段（Draft K=4 步）</text>
+   <rect x="30" y="66" width="236" height="56" rx="8" class="da-chip"/>
+   <text x="148" y="90" text-anchor="middle" class="da-mono-b">小模型 / Medusa 头 / N-gram 匹配</text>
+   <text x="148" y="110" text-anchor="middle" class="da-sub">权重极小（或零额外模型），4 步仅耗 ~3ms</text>
+   <rect x="30" y="132" width="236" height="60" rx="8" class="da-chip-hi"/>
+   <text x="148" y="156" text-anchor="middle" class="da-mono-b">产出候选链 [x₁, x₂, x₃, x₄] 与 q(x)</text>
+   <text x="148" y="176" text-anchor="middle" class="da-sub">代码补全、RAG 摘录、JSON 模板命中率 >80%</text>
+   <path d="M286 115 L314 115" class="da-arrow"/>
+   <rect x="318" y="20" width="286" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="461" y="48" text-anchor="middle" class="da-title">② 并行验证阶段（Target 仅 1 步！）</text>
+   <rect x="334" y="66" width="254" height="56" rx="8" class="da-chip-hi"/>
+   <text x="461" y="90" text-anchor="middle" class="da-mono-b">拼接 [prefix, x₁..x₄] 单次前向</text>
+   <text x="461" y="110" text-anchor="middle" class="da-sub">只搬 1 次 70B 权重，同时拿到 5 个位置真实 p(x)！</text>
+   <rect x="334" y="132" width="254" height="60" rx="8" class="da-chip"/>
+   <text x="461" y="156" text-anchor="middle" class="da-mono-b">白捡 Decode 期闲置 Tensor Core</text>
+   <text x="461" y="176" text-anchor="middle" class="da-sub">算 5 个词耗时与算 1 个词几乎相等（~20ms）</text>
+   <path d="M608 115 L636 115" class="da-arrow"/>
+   <rect x="640" y="20" width="226" height="190" rx="12" class="da-box da-green"/>
+   <text x="753" y="48" text-anchor="middle" class="da-title">③ 拒绝采样与 KV 回退对齐</text>
+   <rect x="656" y="66" width="194" height="56" rx="8" class="da-chip-hi"/>
+   <text x="753" y="90" text-anchor="middle" class="da-mono-b">以概率 min(1, p(x)/q(x)) 接受</text>
+   <text x="753" y="110" text-anchor="middle" class="da-sub">全中最高一轮直吐 K+1 = 5 个词！</text>
+   <rect x="656" y="132" width="194" height="60" rx="8" class="da-chip"/>
+   <text x="753" y="156" text-anchor="middle" class="da-mono-b">拒位重采 + 裁剪废弃草稿 KV</text>
+   <text x="753" y="176" text-anchor="middle" class="da-sub">数学期望严格还原 p(x) 零精度折损 ✅</text>
+  </svg>`,
+  codeTitle:'15 行核心算法：看懂为什么“接受率 + 残差分布重采样”能严格还原目标模型 p(x)',
+  code:`import torch
+
+def speculative_verify_step(draft_tokens, q_probs, p_probs):
+    # draft_tokens: [K], q_probs: [K, V] (小模型分布), p_probs: [K+1, V] (大模型并行算出的真实分布)
+    accepted = []
+    for i, tok in enumerate(draft_tokens):
+        accept_prob = torch.clamp(p_probs[i, tok] / (q_probs[i, tok] + 1e-12), max=1.0)
+        if torch.rand(()) < accept_prob:
+            accepted.append(int(tok))
+        else:
+            # 首个被拒位置：从残差正部 norm(max(0, p - q)) 直接采样修正词，填平小模型高估缺口！
+            residual = torch.clamp(p_probs[i] - q_probs[i], min=0.0)
+            bonus = int(torch.multinomial(residual / residual.sum(), 1))
+            return accepted + [bonus]                            # 保底多送 1 个绝对正确的词！
+    # 若 K 个草稿全被接受，还可直接白拿大模型第 K+1 位的预测词！
+    return accepted + [int(torch.multinomial(p_probs[-1], 1))]`,
+  pillars:[
+   ['🍎 什么时候推测解码加速猛，什么时候反而负优化？','低并发（Batch 小，GPU 算力大量闲置）+ 高接受率场景（代码生成、文档改写、JSON 提取）加速 2~3 倍；但当集群并发已塞满进入算力受限区时，多算草稿词会争抢宝贵算力反而变慢！'],
+   ['🍎 Prompt Lookup（零草稿模型前缀匹配）奇招','在总结/RAG 问答中回答常大段摘抄原文词语，直接从输入上下文做 N-gram 字符串匹配充当零成本草稿器，连小模型显存都省了！'],
+   ['🍎 EAGLE / Medusa 自回归特征头进阶','无需维护第二个独立小模型的分词器对齐，直接在主模型最后一层隐状态上挂轻量预测头猜后续词，接受率更高且部署极简。'],
+   ['❌ 忘记回滚被拒草稿的 KV 缓存 vs ✅ 游标回退','假设猜了 4 个词只通过前 2 个，大模型与草稿模型的 KV Cache 游标都必须精确截断擦除后 2 个废词，否则下一步上下文就串进脏词了！']
+  ]
+ },
+ 'ai-lifecycle':{
+  title:'端到端工业级实景拆解：生产大模型从数据治理、训练评估、灰度金丝雀到漂移回流闭环',
+  lead:'把模型部署上线产生第一个 200 OK 响应只是万里长征第一步：线上用户真实提问分布随时在变、提示词微调可能悄悄搞崩老接口、上游修改系统指令会导致前缀缓存集体失效。构建可审计、可秒级回滚的 LLMOps 工程飞轮是长期稳定的保障。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="企业级大模型数据版本、评测门禁、金丝雀双轨发布与线上反馈飞轮图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 数据与模型四元不可变绑定</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">Data Hash + Code SHA + 权重 + 模板</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">严查训练集去重与评测集防泄漏污染</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip-hi"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">离线三维准入门禁（Gatekeeper）</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">业务准确率 · 安全拒答红线 · Goodput 压测</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="286" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="465" y="48" text-anchor="middle" class="da-title">② 影子流量与金丝雀渐进切流</text>
+   <rect x="338" y="66" width="254" height="56" rx="8" class="da-chip"/>
+   <text x="465" y="90" text-anchor="middle" class="da-mono-b">Shadow 旁路暗测 → 5% 金丝雀灰度</text>
+   <text x="465" y="110" text-anchor="middle" class="da-sub">真实线上长尾输入检验显存水位与格式稳定性</text>
+   <rect x="338" y="132" width="254" height="60" rx="8" class="da-chip-hi"/>
+   <text x="465" y="156" text-anchor="middle" class="da-mono-b">网关路由权重秒级回滚保底</text>
+   <text x="465" y="176" text-anchor="middle" class="da-sub">旧版实例池热备保留，异常 3 秒切回 100% 旧版</text>
+   <path d="M612 115 L640 115" class="da-arrow"/>
+   <rect x="644" y="20" width="222" height="190" rx="12" class="da-box da-green"/>
+   <text x="755" y="48" text-anchor="middle" class="da-title">③ 线上观测与难例数据飞轮</text>
+   <rect x="660" y="66" width="190" height="56" rx="8" class="da-chip"/>
+   <text x="755" y="90" text-anchor="middle" class="da-mono-b">监控长度分布漂移与缓存命中</text>
+   <text x="755" y="110" text-anchor="middle" class="da-sub">防输入暴涨悄悄吃穿 KV 块池水位</text>
+   <rect x="660" y="132" width="190" height="60" rx="8" class="da-chip-hi"/>
+   <text x="755" y="156" text-anchor="middle" class="da-mono-b">脱敏采集 Badcase 回灌微调 ✅</text>
+   <text x="755" y="176" text-anchor="middle" class="da-sub">每轮故障自动沉淀进永久回归考卷</text>
+  </svg>`,
+  codeTitle:'生产大模型版本发布核检单（Release Readiness Manifest）核心校验逻辑',
+  code:`def verify_model_release_gate(candidate, baseline) -> list[str]:
+    blockers = []
+    if candidate.tokenizer_sha256 != candidate.serving_config_tokenizer_sha256:
+        blockers.append("BLOCKER: 推理服务配置的分词器词表哈希与训练导出权重不一致！")
+    if candidate.eval_accuracy < baseline.eval_accuracy - 0.005:
+        blockers.append(f"BLOCKER: 核心评测集准确率退化 ({candidate.eval_accuracy:.3f} < {baseline.eval_accuracy:.3f})")
+    if candidate.safety_violation_rate > 0.0:
+        blockers.append("BLOCKER: 红队安全越狱回归用例未 100% 拦截！")
+    if candidate.p99_ttft_ms > 800 or candidate.p99_tpot_ms > 45:
+        blockers.append("BLOCKER: 真实长度回放压测未达标线上延迟 SLO！")
+    return blockers`,
+  pillars:[
+   ['🍎 分词器与 Chat Template 错配是线上隐形头号事故','模型权重升到了 v2，推理网关却还套着 v1 的特殊结束符 `<|eot_id|>` 模板——模型永远识别不到停止符一路狂吐胡话直到撞满 max_tokens！'],
+   ['🍎 LoRA 多适配器热加载省卡大招','20 个垂直业务部门各有微调需求时，无需起 20 套昂贵的基座大模型副本；共享同一份只读基座权重，按请求动态切换几십 MB 的 LoRA 矩阵即可！'],
+   ['🍎 警惕系统提示词里的“动态时间戳”毁掉前缀缓存','在万字系统提示词第一行塞进精确到秒的当前时间，会让每个请求的 Prefix Hash 全部失配，KV 缓存命中率瞬间从 95% 跌到 0%！动态字段一律放末尾。'],
+   ['❌ 评测集刷榜自欺欺人 vs ✅ 盲测防泄漏','训练语料若不小心混入了评测题原题，离线跑分 99 分一上线立刻露怯；平台必须在入库阶段跑 MinHash / N-gram 去重剔除测试集重叠样本！']
+  ]
+ },
+ 'training-lab':{
+  title:'端到端工业级实景拆解：S2 综合实战——从零组装高吞吐、抗掉卡的分布式训练工程闭环',
+  lead:'把 A1 算子显存精算、A2 多卡通信与有状态数据管道、A3 整组调度与异步 DCP 容错全部拧成一股绳：面对给定卡数预算与硬件故障注入，交出一份既跑满 MFU 又能在强杀重启后实现位级无损续训的完整工程答卷！',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="分布式训练综合实战从容量定界、流水喂数到故障自愈验收四阶段总图">
+   <rect x="14" y="20" width="204" height="190" rx="12" class="da-box da-blue"/>
+   <text x="116" y="48" text-anchor="middle" class="da-title">① 容量精算与拓扑定界</text>
+   <rect x="28" y="68" width="176" height="54" rx="8" class="da-chip"/>
+   <text x="116" y="92" text-anchor="middle" class="da-mono-b">16Ψ + 激活峰值 &lt; 80% 显存</text>
+   <text x="116" y="110" text-anchor="middle" class="da-sub">机内 TP + 跨机 ZeRO + 重计算</text>
+   <rect x="28" y="132" width="176" height="58" rx="8" class="da-chip-hi"/>
+   <text x="116" y="156" text-anchor="middle" class="da-mono-b">5s 冒烟探针验 RDMA/Shm</text>
+   <text x="116" y="176" text-anchor="middle" class="da-sub">Kueue 整组原子锁卡启动</text>
+   <path d="M222 115 L244 115" class="da-arrow"/>
+   <rect x="248" y="20" width="204" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="350" y="48" text-anchor="middle" class="da-title">② 算力与通信重叠压榨</text>
+   <rect x="262" y="68" width="176" height="54" rx="8" class="da-chip"/>
+   <text x="350" y="92" text-anchor="middle" class="da-mono-b">mmap 预取 + 锁页 DMA</text>
+   <text x="350" y="110" text-anchor="middle" class="da-sub">data_wait 压至 &lt; 1ms 零饥饿</text>
+   <rect x="262" y="132" width="176" height="58" rx="8" class="da-chip-hi"/>
+   <text x="350" y="156" text-anchor="middle" class="da-mono-b">no_sync 窗口 + 梯度分桶</text>
+   <text x="350" y="176" text-anchor="middle" class="da-sub">全局有效词元分母严格对齐</text>
+   <path d="M456 115 L478 115" class="da-arrow"/>
+   <rect x="482" y="20" width="192" height="190" rx="12" class="da-box da-amber"/>
+   <text x="578" y="48" text-anchor="middle" class="da-title">③ 混沌故障注入自愈</text>
+   <rect x="496" y="68" width="164" height="54" rx="8" class="da-chip"/>
+   <text x="578" y="92" text-anchor="middle" class="da-mono-b">异步 DCP 秒级快照</text>
+   <text x="578" y="110" text-anchor="middle" class="da-sub">五位一体状态 + 原子指针</text>
+   <rect x="496" y="132" width="164" height="58" rx="8" class="da-chip"/>
+   <text x="578" y="156" text-anchor="middle" class="da-mono-b">强杀重拉 / 慢卡驱逐</text>
+   <text x="578" y="176" text-anchor="middle" class="da-sub">新 Attempt 自动衔接最新步</text>
+   <path d="M678 115 L700 115" class="da-arrow"/>
+   <rect x="704" y="20" width="162" height="190" rx="12" class="da-box da-green"/>
+   <text x="785" y="48" text-anchor="middle" class="da-title">④ 生产交付四联签收</text>
+   <rect x="716" y="68" width="138" height="54" rx="8" class="da-chip-hi"/>
+   <text x="785" y="92" text-anchor="middle" class="da-mono-b">Loss 对拍 &lt; 1e-6 ✅</text>
+   <text x="785" y="110" text-anchor="middle" class="da-sub">断点恢复等价连续训练</text>
+   <rect x="716" y="132" width="138" height="58" rx="8" class="da-chip-hi"/>
+   <text x="785" y="156" text-anchor="middle" class="da-mono-b">MFU 达标 + 制品封版</text>
+   <text x="785" y="176" text-anchor="middle" class="da-sub">全链路谱系入库上线 🎉</text>
+  </svg>`,
+  codeTitle:'S2 综合实战端到端自动化验收断言：同时考核吞吐稳态、样本零重漏与容错连续性',
+  code:`def verify_training_capstone(continuous_log: dict, fault_resumed_log: dict):
+    # 1. 验证样本游标连续性：中断前后消费的全局样本 ID 集合无一重复、无一遗漏
+    assert fault_resumed_log["seen_sample_ids"] == continuous_log["seen_sample_ids"]
+    # 2. 验证梯度与优化器状态完整恢复：最终步模型参数与 Loss 严格对齐连续基准
+    loss_diff = abs(fault_resumed_log["step_100_loss"] - continuous_log["step_100_loss"])
+    assert loss_diff < 1e-6, f"恢复后轨迹漂移超标: diff={loss_diff}"
+    # 3. 验证异步检查点开销受控：保存步耗时增幅不超过稳态步的 20%
+    assert fault_resumed_log["ckpt_pause_ms"] < 1000, "检查点阻塞主循环过长！"
+    return "PASS: AI 训练工程全链路实战验收通过！"`,
+  pillars:[
+   ['🍎 系统工程思维：先证正确，再压吞吐，终验容错','切忌一上来盲开十种花哨融合优化把 Loss 训飞却找不到是谁改坏的；永远先锁死单步数学基准，每加一项并行或融合都对拍梯度范数与收敛曲线。'],
+   ['🍎 全链路可观测性四张必看大盘','① 实测稳态 MFU 与每步耗时分解；② 全局梯度范数（Grad Norm，暴涨预警稳定性崩塌！）；③ 数据等待耗时与存储带宽；④ 网卡重传/PFC 与 GPU 温度。'],
+   ['🍎 软硬件协同设计的威力','把词表大小、隐藏维、头数全部对齐到 128/256 整数倍，配合 FlashAttention 与 BF16，光靠架构规整就能白赚 25% 以上的集群有效算力！'],
+   ['❌ 人工救火式运维 vs ✅ 声明式平台闭环','真正成熟的 AI Infra 团队让常见掉卡、慢盘、抢占续训全部在 3 分钟内无人值守自动恢复，工程师把精力聚焦在压榨算力上限与新架构探索上。']
   ]
  }
 };
