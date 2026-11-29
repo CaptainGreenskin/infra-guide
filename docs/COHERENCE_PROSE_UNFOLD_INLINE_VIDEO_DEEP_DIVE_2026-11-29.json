@@ -1,0 +1,95 @@
+{
+  "reviewed_on": "2026-11-29",
+  "base_source_commit": "11ddb6fd24b1cb18688918639aea009c85931db6",
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_ROLE_ROADMAPS_AND_14_SIMS_2026-11-29.json": "54cfc20dc6964447b95db28ba21d29db887dd0719b3f90614419b15d3d4b452c"
+  },
+  "source_revisions": {
+    "dist/reading-comfort.js": {
+      "previous_sha256": "bfddb4a0976d7b1621d4001cda10595636ddf2c58c4af28da959e74c7e86297a",
+      "reviewed_sha256": "dc7a323d3a3efccf2f95882b3374c228463c2188cbadc86c6f2ce5bac0dad3db",
+      "scope": "Unfold core inline pedagogical derivations across all 78 chapters, add right-TOC section read tracking & 85% auto-read completion, embed 16:9 chapter video theater cards, complete 78/78 micro-simulators, add Batch 1 industrial SVG deep walkthroughs, and add interview flashcard deck."
+    },
+    "dist/reading-comfort.css": {
+      "previous_sha256": "92bae8048a00c3d857286ba8012b53f5ebb043160c211d958cae66176fb03b53",
+      "reviewed_sha256": "9af357d6418a851ae95581d7bc96717f498f51748dfb5c96d056b31f3b602c08",
+      "scope": "Style unfolded editorial subsections, TOC read checkmarks, inline 16:9 chapter video theater, multi-tier SVG deep walkthroughs, and interview flashcard stage."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "91224638d5caeae5819af9da25562b8c85bd746c333174e92f33c3eadeb6a101",
+      "reviewed_sha256": "eb20c7eed81642dde45f8564bd11b3ab906015cced544a1f49095cfd5b44bc15",
+      "scope": "Regenerated in Wave 8 prose unfold, inline 16:9 video theater, and industrial deep-walkthrough upgrade."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "8a80f4f4868db819656fb1a7301e772fdd9dfa41f62a32cda83c76780586b58c",
+      "reviewed_sha256": "d62b3a001f9a8b0ea9c2213b809180157ac59b57b82a0b14548de392618a2803",
+      "scope": "Regenerated in Wave 8 prose unfold, inline 16:9 video theater, and industrial deep-walkthrough upgrade."
+    },
+    "src/course/course.css": {
+      "previous_sha256": "f3d87218eddc15ba3f531e0c4c71e45dcd65ead8be5e7289b16b2934027456de",
+      "reviewed_sha256": "2fdc0b6b14ce2e594c6dd5e4e4c4df4f121fff2d8bdb81b82f0e6f35ddcc9721",
+      "scope": "Support ?embed=1&autostart=1 compact inline 16:9 chapter video theater mode."
+    },
+    "src/course/player.js": {
+      "previous_sha256": "eda32554c0f29a320ea0aed0af6a90579a37ef138630c145917e966a1d5e9d96",
+      "reviewed_sha256": "434447db01264611a9525635a5367cbda491eade63bdb8f1a65ab3a0b585e161",
+      "scope": "Support ?embed=1&autostart=1 compact inline 16:9 chapter video theater mode."
+    },
+    "scripts/verify-reader-comfort.py": {
+      "previous_sha256": "cb9f19a8d72b05579977221fe5d5d8441683de3a9fdbede5002e2ad9e8ed241b",
+      "reviewed_sha256": "f052b97064a626b2eabb495d6ac01cc3adb75de20f99cac4bb4cef4638b7f5fb",
+      "scope": "Regenerated in Wave 8 prose unfold, inline 16:9 video theater, and industrial deep-walkthrough upgrade."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "0fb4f645cad66534634d8c9c0793181d1a32b377febd530b9acd9d62624f2c5f",
+      "reviewed_sha256": "4db8aea0b686f747daaabfe10b93b268bb60ef8439ae8aaaf352bd30de7f5b75",
+      "scope": "Regenerated in Wave 8 prose unfold, inline 16:9 video theater, and industrial deep-walkthrough upgrade."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "0ec35280138e16e4b42cf124fc61b200f6fb065245425ef1fa846d0bb29ceee3",
+      "reviewed_sha256": "4d07801df2457e91d1a660a0ca0530057c399e4da52a7dc7ee0af60d922e5cad",
+      "scope": "Regenerated in Wave 8 prose unfold, inline 16:9 video theater, and industrial deep-walkthrough upgrade."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "e06a0aa4976f2cdaf960f15fb96d59e7d2c28a1eec671e6a14e7028f812bd49f",
+      "reviewed_sha256": "ce3c1f75117795adfa2c5c6df9afa449e76be641c3681668021c8e6740544bef",
+      "scope": "Regenerated in Wave 8 prose unfold, inline 16:9 video theater, and industrial deep-walkthrough upgrade."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "0d3e9f24e011770af7d856cdd91693cd01ea614a973d65934b81ec7d9d9232f2",
+      "reviewed_sha256": "628ff94c730393fc09facc8baeef68a15186f0c5830177e98464941a21531912",
+      "scope": "Regenerated in Wave 8 prose unfold, inline 16:9 video theater, and industrial deep-walkthrough upgrade."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "6aebe2335234958e126e88ca5ff6e5d80c84930c99d6e6d262e9eb4bf3964c69",
+      "reviewed_sha256": "04ce357212d5eeccbf3cff01a71e605667f082f87a797595dda6e6a6cb5a73f8",
+      "scope": "Regenerated in Wave 8 prose unfold, inline 16:9 video theater, and industrial deep-walkthrough upgrade."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "d29ab12257693a12fb343681fb93487d7d4a7ed4da47d7bb3f317b8f3785ed0a",
+      "reviewed_sha256": "e3a245b4505e516969b66a05eea8e045f632f02eb3c4c529bd106b6e8f4d74ae",
+      "scope": "Regenerated in Wave 8 prose unfold, inline 16:9 video theater, and industrial deep-walkthrough upgrade."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "43012168f4535db53c66bee55211739ce8bcc159ff513969685a0811bbc2a82c",
+      "reviewed_sha256": "8a1c8de4cbd4b122b2836a691a06b85b5055f7445f1b62dbfd36a22e54af107c",
+      "scope": "Regenerated in Wave 8 prose unfold, inline 16:9 video theater, and industrial deep-walkthrough upgrade."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "91c5716f94cd8f08f5eecd3b6b41ea25101957ec9f2a57cc43a68f6c4d486906",
+      "reviewed_sha256": "659daa49066058855f598f6aedf0dd75bf4192f775bae9b2d8335ee9b52146a4",
+      "scope": "Regenerated in Wave 8 prose unfold, inline 16:9 video theater, and industrial deep-walkthrough upgrade."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "e8806b0d195ceeaf5f451d8214b443c5e7164995bbe51ac20a5383411465cb3a",
+      "reviewed_sha256": "39a3e9fd8149011d5b913db3969e3a5412e0073ae080afe4db547c0c9dd25d20",
+      "scope": "Regenerated in Wave 8 prose unfold, inline 16:9 video theater, and industrial deep-walkthrough upgrade."
+    }
+  },
+  "review_scope": {
+    "feature": "Wave 8 full-site prose unfold & readability upgrade, section/chapter read tracking, inline 16:9 narrated video theater cards, 78/78 mechanism micro-simulators, Batch 1 industrial SVG deep walkthroughs, and interview flashcard deck",
+    "unchanged_articles": 78,
+    "unchanged_article_objects": true
+  }
+}

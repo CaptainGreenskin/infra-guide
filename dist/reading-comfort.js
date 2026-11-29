@@ -982,10 +982,101 @@ function initInterviewEnhancements(signal){
  if(!filterBar||filterBar.querySelector('[data-interview-expand]'))return;
  const extra=document.createElement('div');
  extra.className='interview-flashcard-tools';
- extra.innerHTML='<button type="button" data-interview-unmastered aria-pressed="false">只看未掌握</button><button type="button" data-interview-expand>全部展开核对</button><button type="button" data-open-glossary>白话术语词典</button>';
+ extra.innerHTML='<button type="button" class="flashcard-launch-btn" data-interview-flashcard aria-pressed="false">🃏 抽卡盲测模式</button><button type="button" data-interview-unmastered aria-pressed="false">只看未掌握</button><button type="button" data-interview-expand>全部展开核对</button><button type="button" data-open-glossary>白话术语词典</button>';
  filterBar.after(extra);
- let onlyUnmastered=false,allOpen=false;
- const unBtn=extra.querySelector('[data-interview-unmastered]'),expBtn=extra.querySelector('[data-interview-expand]');
+ let onlyUnmastered=false,allOpen=false,deckOpen=false;
+ const fcBtn=extra.querySelector('[data-interview-flashcard]'),unBtn=extra.querySelector('[data-interview-unmastered]'),expBtn=extra.querySelector('[data-interview-expand]');
+
+ const deckPanel=document.createElement('section');
+ deckPanel.className='flashcard-deck-panel';
+ deckPanel.setAttribute('aria-label','面试核心题抽卡主动回忆工作台');
+ deckPanel.hidden=true;
+ extra.after(deckPanel);
+
+ let deckCards=[],deckIdx=0,revealed=false;
+ const trackNames={cloud:'Cloud Infra',ai:'AI Infra',agent:'Agent Infra'};
+ function buildDeck(shuffle=false){
+  const activeTrack=filterBar.querySelector('[data-interview-filter].active')?.dataset.interviewFilter||'all';
+  const pool=[];
+  for(const grp of document.querySelectorAll('[data-interview-track]')){
+   const t=grp.dataset.interviewTrack||'cloud';
+   if(activeTrack!=='all'&&t!==activeTrack)continue;
+   for(const card of grp.querySelectorAll('.interview-card')){
+    const inp=card.querySelector('input[data-check]');
+    if(onlyUnmastered&&inp?.checked)continue;
+    pool.push({card,track:t,inp});
+   }
+  }
+  if(shuffle){
+   for(let i=pool.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[pool[i],pool[j]]=[pool[j],pool[i]];}
+  }
+  deckCards=pool;
+  deckIdx=0;
+  revealed=false;
+ }
+ function renderDeck(){
+  if(!deckOpen)return;
+  if(!deckCards.length){
+   deckPanel.innerHTML='<div class="fc-empty"><strong>🎉 当前筛选范围内题目已全部掌握！</strong><button type="button" class="wc-btn" data-fc-reset-filter>查看全部 12 道核心题</button></div>';
+   return;
+  }
+  if(deckIdx>=deckCards.length)deckIdx=0;
+  if(deckIdx<0)deckIdx=deckCards.length-1;
+  const item=deckCards[deckIdx];
+  const q=(item.card.querySelector('h3')?.textContent||'').trim();
+  const follow=(item.card.querySelector('.interview-follow p')?.textContent||'').trim();
+  const dlHTML=item.card.querySelector('details dl')?.outerHTML||'';
+  const linksHTML=item.card.querySelector('.interview-links')?.innerHTML||'';
+  const isDone=Boolean(item.inp?.checked);
+  const masteredTotal=[...document.querySelectorAll('.interview-card input[data-check]')].filter(i=>i.checked).length;
+
+  deckPanel.innerHTML='<div class="fc-head">'+
+   '<div class="fc-meta"><span class="dt-badge">主动回忆抽卡</span><strong>第 '+(deckIdx+1)+' / '+deckCards.length+' 题</strong><span class="fc-track-pill">'+escapeHTML(trackNames[item.track]||item.track)+'</span>'+(isDone?'<span class="chapter-status-pill is-done">✓ 已掌握</span>':'')+'</div>'+
+   '<div class="fc-actions"><span class="fc-score">总掌握 '+masteredTotal+' / 12</span><button type="button" class="wc-btn" data-fc-shuffle>🔀 随机洗牌</button><button type="button" class="wc-btn" data-fc-close>收起 ×</button></div></div>'+
+   '<div class="fc-stage">'+
+   '<h3 class="fc-question">'+escapeHTML(q)+'</h3>'+
+   (follow?'<div class="fc-followup"><b>面试官连环追问：</b><span>'+escapeHTML(follow)+'</span></div>':'')+
+   (!revealed
+    ?'<button type="button" class="fc-reveal-btn" data-fc-reveal>💡 先在脑中按“结论 → 机制 → 算例 → 边界”默述 30 秒，点击翻转核对参考答案 ↻</button>'
+    :'<div class="fc-answer">'+dlHTML+(linksHTML?'<div class="fc-links">关联深读与动画：'+linksHTML+'</div>':'')+'</div>'+
+     '<div class="fc-rate-bar"><button type="button" class="fc-rate-btn retry" data-fc-rate="retry">🤔 卡壳了 · 留待下轮重测 →</button><button type="button" class="fc-rate-btn pass" data-fc-rate="pass">✅ 已能脱稿讲清 · 标记掌握并下一题 →</button></div>')+
+   '</div>'+
+   '<div class="fc-nav"><button type="button" class="wc-btn" data-fc-prev>← 上一题</button><span>快捷键提示：点击翻转自检比直接看答案记忆留存率高 3 倍</span><button type="button" class="wc-btn" data-fc-next>下一题 →</button></div>';
+ }
+
+ deckPanel.addEventListener('click',e=>{
+  if(e.target.closest('[data-fc-reveal]')){revealed=true;renderDeck();return;}
+  if(e.target.closest('[data-fc-prev]')){deckIdx--;revealed=false;renderDeck();return;}
+  if(e.target.closest('[data-fc-next]')){deckIdx++;revealed=false;renderDeck();return;}
+  if(e.target.closest('[data-fc-shuffle]')){buildDeck(true);renderDeck();return;}
+  if(e.target.closest('[data-fc-close]')){deckOpen=false;deckPanel.hidden=true;fcBtn.classList.remove('active');fcBtn.setAttribute('aria-pressed','false');return;}
+  if(e.target.closest('[data-fc-reset-filter]')){
+   onlyUnmastered=false;unBtn.classList.remove('active');unBtn.setAttribute('aria-pressed','false');
+   syncUnmastered();buildDeck(false);renderDeck();return;
+  }
+  const rate=e.target.closest('[data-fc-rate]')?.dataset.fcRate;
+  if(rate){
+   const cur=deckCards[deckIdx];
+   if(cur?.inp){
+    const want=rate==='pass';
+    if(cur.inp.checked!==want){
+     cur.inp.checked=want;
+     cur.inp.dispatchEvent(new Event('change',{bubbles:true}));
+    }
+   }
+   if(onlyUnmastered&&rate==='pass'){buildDeck(false);}else{deckIdx++;revealed=false;}
+   renderDeck();
+  }
+ },{signal});
+
+ fcBtn.addEventListener('click',()=>{
+  deckOpen=!deckOpen;
+  deckPanel.hidden=!deckOpen;
+  fcBtn.classList.toggle('active',deckOpen);
+  fcBtn.setAttribute('aria-pressed',String(deckOpen));
+  if(deckOpen){buildDeck(false);renderDeck();}
+ },{signal});
+
  function syncUnmastered(){
   const activeTrack=filterBar.querySelector('[data-interview-filter].active')?.dataset.interviewFilter||'all';
   for(const grp of document.querySelectorAll('[data-interview-track]')){
@@ -999,6 +1090,7 @@ function initInterviewEnhancements(signal){
    }
    grp.hidden=!trackMatch||vis===0;
   }
+  if(deckOpen){buildDeck(false);renderDeck();}
  }
  unBtn.addEventListener('click',()=>{
   onlyUnmastered=!onlyUnmastered;
@@ -1007,7 +1099,7 @@ function initInterviewEnhancements(signal){
   syncUnmastered();
  },{signal});
  filterBar.addEventListener('click',()=>requestAnimationFrame(syncUnmastered),{signal});
- document.addEventListener('change',e=>{if(onlyUnmastered&&e.target?.matches?.('input[data-check^="interview:"]'))syncUnmastered();},{signal});
+ document.addEventListener('change',e=>{if(e.target?.matches?.('input[data-check^="interview:"]')){if(onlyUnmastered)syncUnmastered();else if(deckOpen)renderDeck();}},{signal});
  expBtn.addEventListener('click',()=>{
   allOpen=!allOpen;
   document.querySelectorAll('.interview-card details').forEach(d=>{d.open=allOpen;});
@@ -1100,7 +1192,7 @@ function initCollectionWorkbench(){
  collectionAbort?.abort();
  collectionAbort=new AbortController();
  const signal=collectionAbort.signal;
- document.querySelectorAll('.learning-workbench,.chapter-meta-badges,.outline-module-progress,.outline-controls,.stage-jump-rail,.labs-starter-shelf,.problem-triage-guide,.problem-meta-row,.interview-flashcard-tools,.decision-tree-hub,.workshop-coach-bar,.role-sprint-banner,.resources-live-bar').forEach(el=>el.remove());
+ document.querySelectorAll('.learning-workbench,.chapter-meta-badges,.outline-module-progress,.outline-controls,.stage-jump-rail,.labs-starter-shelf,.problem-triage-guide,.problem-meta-row,.interview-flashcard-tools,.flashcard-deck-panel,.decision-tree-hub,.workshop-coach-bar,.role-sprint-banner,.resources-live-bar').forEach(el=>el.remove());
  const path=documentPathname();
  const isHome=path==='/',isOutline=path==='/outline/',isRoadmap=path.startsWith('/roadmap/');
  const isLabs=path==='/labs/',isProblems=path==='/problems/',isInterview=path==='/interview/';
@@ -2883,7 +2975,7 @@ function initCodeBlockPolish(scope){
 
 function initLectureEnhancements(article,signal){
  if(!article||typeof article.querySelector!=='function')return;
- article.querySelectorAll('.lecture-primer,.infra-insight-note').forEach(el=>el.remove());
+ article.querySelectorAll('.lecture-primer,.infra-insight-note,.chapter-video-card,.deep-walkthrough-section').forEach(el=>el.remove());
  const chapterId=canonicalChapterFromPath(documentPathname());
  const primer=chapterId&&chapterLecturePrimers[chapterId];
  if(!primer)return;
@@ -2915,6 +3007,8 @@ function initLectureEnhancements(article,signal){
    injected.push(note);
   }
  }
+ initChapterVideoTheater(article,chapterId,injected,signal);
+ initChapterDeepWalkthrough(article,chapterId,injected,signal);
  initChapterMicroSim(article,chapterId,injected,signal);
  initChapterMasteryCard(article,chapterId,injected,signal);
  signal?.addEventListener?.('abort',()=>injected.forEach(el=>el.remove()),{once:true});
@@ -3306,6 +3400,241 @@ const microSimDefinitions={
    }
   ]
  }
+,
+ 'ring-allreduce-ckpt':{
+  title:'交互沙盘：Ring AllReduce 两阶段环形归约与异步双阶段原子检查点',
+  steps:[
+   {
+    tab:'① Ring AllReduce 环形梯度归约',
+    badge:'通信量恒定 ~2M · 不随卡数爆炸',badgeTone:'blue',
+    summary:'8 张 GPU 围成逻辑环，把梯度切为 8 份顺时针接力：先跑 N-1 步 ReduceScatter 让每卡凑齐 1/8 完整全局和，再跑 N-1 步 AllGather 广播拼齐全部梯度！',
+    metrics:[['单卡收发总字节','2 · (N - 1) / N × 梯度字节 ≈ 2M'],['反向传播重叠（Bucketing）','凑满 25MB 梯度桶立即异步发包，藏在浅层计算后'],['梯度累积窗口优化','前 K-1 微批套 no_sync() 抑制多余跨卡通信'],['慢卡（Straggler）签名','快卡报 Watchdog 超时，真凶是未进集合点的慢卡']],
+    slots:[['第1阶段 ReduceScatter','amber'],['每卡握有 1/N 全局和','new'],['第2阶段 AllGather','new'],['全员梯度位级一致 ✅','shared']]
+   },
+   {
+    tab:'② 裸写单机存档的崩溃陷阱 ❌',
+    badge:'OOM 阻塞 · 半截脏文件毁存档',badgeTone:'red',
+    summary:'若把百 GB 分片状态全往 Rank 0 内存汇集再同步写盘：训练主循环卡死数十分钟，更致命的是写盘中途掉电会留下半截残损文件，重启加载直接报错前功尽弃！',
+    metrics:[['Rank 0 聚合峰值','单机内存瞬间暴涨 OOM 崩溃'],['训练算力空转','全部 GPU 停工傻等磁盘慢速 I/O'],['缺漏 RNG / 数据游标','恢复后重复喂旧样本，Loss 出现剧烈尖刺'],['中途断电后果','覆盖破坏上一版好存档，无法回滚']],
+    slots:[['Rank0 内存撑爆 ❌','err'],['全体 GPU 停工干等','amber'],['写盘中途节点断电 ⚡','err'],['残留半截脏检查点 ❌','err']]
+   },
+   {
+    tab:'③ PyTorch DCP 分片异步快照 + 原子指针切换',
+    badge:'秒级冻结快照 · 全员落盘后原子发布',badgeTone:'green',
+    summary:'各 Rank 先用几百毫秒把本卡分片（权重+优化器+RNG+数据游标）拷入主机锁页内存即刻恢复训练，后台线程并行直写存储；待全员校验落盘后，最后 1 毫秒原子替换 latest 指针！',
+    metrics:[['主训练循环停顿','仅需 D2H 内存快照（< 1 秒），后台异步落盘'],['五位一体必存状态','权重 + Adam 动量 + LR 步数 + 各路 RNG + 数据游标'],['两阶段提交屏障','全员写完 fsync 校验通过前，绝不动旧指针'],['容错重拉精度','与未中断连续训练的样本序列及梯度完全对齐']],
+    slots:[['毫秒级 D2H 快照','new'],['各卡后台并行写分片','shared'],['全员屏障校验完整','amber'],['原子切换 latest 指针 ✅','shared']]
+   }
+  ]
+ },
+ 'gang-gpu-scheduling':{
+  title:'交互沙盘：Kueue 整组原子调度（Gang Scheduling）与数据预取流水线',
+  steps:[
+   {
+    tab:'① 逐 Pod 零散调度的死锁灾难 ❌',
+    badge:'互抢半数卡 · 集群 100% 空烧钱',badgeTone:'red',
+    summary:'集群剩 8 张卡，作业 A（需 8 卡）与作业 B（需 8 卡）同时进场：默认调度器给 A 分 4 张、给 B 分 4 张，两边都在集合通信入口死等剩下的 4 名队友，8 张顶级 GPU 原地干烧电费！',
+    metrics:[['集群空闲卡分配','作业 A 占 4 卡 + 作业 B 占 4 卡（均未凑齐 8 卡）'],['NCCL 初始化状态','双双卡死在 init_process_group 等待全员会合'],['真实有效算力产出','0 tok/s（死锁空转直到超时驱逐）'],['根因剖析','缺乏 All-or-Nothing 整组最小就绪契约']],
+    slots:[['作业A 占4/8卡干等 ⏳','err'],['作业B 占4/8卡干等 ⏳','err'],['剩余可用卡: 0','amber'],['全集群死锁零产出 ❌','err']]
+   },
+   {
+    tab:'② Kueue / Volcano 整组准入与拓扑亲和放置',
+    badge:'All-or-Nothing · 优先锁死同机 NVLink',badgeTone:'green',
+    summary:'开启 Gang Scheduling（minAvailable: 8）：配额控制器一次性为作业 A 原子锁定整台 8 卡机器（机内 NVLink 900GB/s 闭环），作业 B 在队列安静排队不占卡，待 A 跑完或被高优抢占时整组切换！',
+    metrics:[['原子准入契约','凑不齐 8 张卡绝不放行任何 1 个 Pod 占坑'],['硬件拓扑感知','同层 TP 锁死机内 NVLink，跨机走 RDMA 专网'],['运行期重拉语义','单卡硬件掉线时按 Run Attempt 代际整组重拉恢复'],['算力有效利用率','彻底消灭半截占卡死锁 ✅']],
+    slots:[['Kueue 原子批出 8 卡','new'],['锁死同节点 NVLink','shared'],['全员秒级握手开训 ✅','shared'],['作业B 队列有序候补','amber']]
+   },
+   {
+    tab:'③ CPU 多进程预取 + 锁页内存异步喂数',
+    badge:'消除 GPU 锯齿掉零 · 算力吃满',badgeTone:'blue',
+    summary:'GPU 跑第 k 步矩阵乘的同时，多路 CPU Worker 已提前从分片缓存解压好第 k+1 批样本放入锁页内存（pin_memory），经独立 Copy Stream DMA 异步搬入显存，实现零等待无缝衔接！',
+    metrics:[['数据等待耗时 (data_wait)','压降至 ~0 ms（完全藏在前一步计算背后）'],['H2D 传输通道','Pinned Memory → 独立 DMA 引擎异步拷贝'],['跨 Rank 分片契约','严格对齐步数与有状态游标，防单卡提前耗尽挂起'],['GPU SM 利用率曲线','告别过山车锯齿，稳态平直饱满 🚀']],
+    slots:[['CPU 提前预取 k+1 批','amber'],['锁页内存 Pinned Buffer','new'],['DMA 异步重叠拷贝','new'],['GPU 算力零空泡满载 ✅','shared']]
+   }
+  ]
+ },
+ 'token-rope-autograd':{
+  title:'交互沙盘：BPE 词元压缩、RoPE 旋转位置编码与激活重计算省显存',
+  steps:[
+   {
+    tab:'① BPE 子词切分密度与词表头部开销',
+    badge:'同样一句话 · 词元数少一半算力省四分之三',badgeTone:'blue',
+    summary:'输入文本先经 BPE 合并高频字节对映射为整数 ID：若中文或代码切分过碎使序列长度翻倍（L → 2L），不仅生成步数翻倍，自注意力 O(L²) 计算与 KV 缓存也会连带暴涨！',
+    metrics:[['序列长度翻倍代价','自注意力算力涨 4 倍，KV Cache 显存涨 2 倍'],['词嵌入与 LM Head 参数','2 × V × d（词表 V=128256、d=4096 时光词表就占 ~2.1GB）'],['Padding 填充掩码','变长拼批须屏蔽 pad 位，或用 Sequence Packing 零浪费拼包'],['工程选型要点','监控每千字符平均词元数（Fertility）与尾词切碎率']],
+    slots:[['原始 UTF-8 字节流','amber'],['BPE 合并高频子词','new'],['Embedding 查表 [B,L,d]','shared'],['Sequence Packing 零空泡 ✅','shared']]
+   },
+   {
+    tab:'② RoPE 旋转位置编码：绝对旋转推导出相对距离',
+    badge:'内积天然只看相对距离 m - n',badgeTone:'green',
+    summary:'把第 m 位 Query 与第 n 位 Key 的二维特征对分别旋转 mθ 与 nθ 角度：两者做点积时旋转角自动相减为 (m - n)θ，既无需额外缓存位置矩阵，又具备平滑长文外推基础！',
+    metrics:[['核心数学恒等式','⟨R(mθ)q, R(nθ)k⟩ = g(q, k, m - n)'],['多频分档设计','高频分量刻画邻近语法，低频分量捕捉长程跨段依赖'],['长上下文扩展手段','调整基频 θ_base（如 1万→50万）配合 YaRN 插值'],['对 KV Cache 友好度','历史 Key 存入时已带旋转角，追加新词零历史重算 ✅']],
+    slots:[['Query 旋转角 mθ','new'],['Key 旋转角 nθ','new'],['内积仅剩相对角 (m-n)θ','shared'],['天然兼容增量 KV 缓存 ✅','shared']]
+   },
+   {
+    tab:'③ 反向传播激活驻留 vs 梯度检查点（重计算）',
+    badge:'多花 ~33% 前向算力 · 砍掉 70%+ 激活显存',badgeTone:'amber',
+    summary:'算反向梯度 dW = Xᵀ·dY 必须用到前向输入激活 X！全存模式下长序列激活直接撑爆 80G 显存；开启 Activation Checkpointing 后只存每层入口快照，反向用时临时重算本层内部激活！',
+    metrics:[['标准反向显存痛点','L 层全部中间激活同时驻留，随 Batch×Seq 线性暴涨'],['梯度检查点策略','前向丢弃层内大激活，仅保留 Transformer 块边界输入'],['算力换显存账本','仅增加约 1 次额外前向（~33% 算力），换取数倍长序列上限'],['工程黄金搭档','FlashAttention（免存 N×N 矩阵）+ 选择性重计算']],
+    slots:[['仅存层入口轻量快照','shared'],['丢弃层内庞大中间态','amber'],['反向按需局部重算','new'],['单卡跑通超长上下文 🎉','shared']]
+   }
+  ]
+ },
+ 'slo-tail-latency':{
+  title:'交互沙盘：排队尾延迟雪崩、跨实例直方图合并与双窗口错误预算告警',
+  steps:[
+   {
+    tab:'① 利用率逼近 90% 时的排队尾延迟爆炸',
+    badge:'平均耗时看着正常 · P99 早已超时十倍',badgeTone:'red',
+    summary:'根据排队论，当服务或 GPU 批次利用率 ρ 超过 85% 逼近 100% 时，排队等待时间按 ρ / (1 - ρ) 非线性垂直飙升！长提示词大请求更会堵住同队短请求（队头阻塞），拉爆 TTFT 与 P99！',
+    metrics:[['排队放大因子 ρ/(1-ρ)','ρ=50% 时仅 1×；ρ=90% 时暴增至 9×；ρ=98% 时飙至 49×！'],['在线推理双指标拆分','首字延迟 TTFT（算力与排队敏感）vs 吐字间隔 TPOT（带宽敏感）'],['长短请求混跑治理','Chunked Prefill 切片防霸占 + PD 分离独立扩缩'],['压测验收红线','永远报告给定 P99 延迟红线下的最大合格吞吐（Goodput）']],
+    slots:[['负载冲上 92% 水位','amber'],['大请求队头阻塞 🚧','err'],['等待队列指数级堆积','err'],['P99 尾延迟突破秒级 ❌','err']]
+   },
+   {
+    tab:'② 跨实例监控大忌：绝不能对各节点 P99 求平均！',
+    badge:'反模式纠偏 · 直方图分桶累加再算分位数',badgeTone:'blue',
+    summary:'9 台空闲实例各有 10 个快请求（P99=20ms），1 台过载实例积压了 1000 个慢请求（P99=2000ms）：若直接把 10 台机器的 P99 求平均会得出“218ms 一切安好”的致命假象！',
+    metrics:[['错误做法（P99 求均值）','(9×20 + 2000)/10 = 218ms → 完全掩盖九成用户超时！'],['正确做法（Histogram 聚合）','先跨全部实例按耗时桶 sum(rate(bucket))，再算全局分位数'],['追踪采样关联（Exemplar）','从慢延迟直方图桶一键跳进对应的分布式 Trace 慢跨度'],['可观测三支柱闭环','Metrics 定爆炸半径 → Trace 找慢调用 → Logs 查报错上下文']],
+    slots:[['禁算 avg(instance_p99) ❌','err'],['汇总全集群延迟分桶','new'],['histogram_quantile 重算','shared'],['精准揪出局部过载倾斜 ✅','shared']]
+   },
+   {
+    tab:'③ 错误预算燃烧率（Burn Rate）与止血优先铁律',
+    badge:'99.9% SLO 月容忍 43.2 分钟 · 先止血后查根因',badgeTone:'green',
+    summary:'99.9% 可用性意味着 30 天只允许坏 43.2 分钟！双窗口燃烧率告警（1h 与 5m 同时超 14.4× 预算速率）零误报秒级唤醒值班；事故现场第一铁律永远是“先回滚/切流止血，再留取证慢查根因”！',
+    metrics:[['月度错误预算总额','30 天 × 1440 分 × 0.1% = 43.2 分钟总容错额度'],['14.4× 紧急传呼阈值','按此故障速度 3 天内将烧光整月预算（5m 短窗确认未自愈）'],['故障指挥第一动作','5 分钟内回滚变更 / 摘除坏可用区 / 降级非核心特性止血'],['复盘无指责闭环','把人工救火经验固化为自动化准入拦截与混沌演练用例']],
+    slots:[['双窗口捕获 14.4× 燃烧','amber'],['一键回滚变更秒级止血','new'],['保住月度 SLO 预算 ✅','shared'],['沉淀自动化防呆门禁 🛡️','shared']]
+   }
+  ]
+ },
+ 'oom-cgroup-container':{
+  title:'交互沙盘：容器 cgroup CPU 配额节流、Page Cache 与 OOM Exit 137 现场',
+  steps:[
+   {
+    tab:'① 宿主机 CPU 很闲，为什么容器请求却卡爆？',
+    badge:'CFS 配额早早耗尽 · 全员被冻结干等下个周期',badgeTone:'amber',
+    summary:'容器设了 limits.cpu = 2（即每 100ms 周期最多给 200ms CPU 时间），但进程开了 16 个工作线程并发冲锋：前 12.5ms 就把 200ms 配额抢光，剩下 87.5ms 全进程被内核强制冻结（Throttled）！',
+    metrics:[['CFS 周期账本','quota=200ms / period=100ms → 16 线程 12.5ms 即刷爆额度'],['误导性监控表象','宿主机整体 CPU 利用率仅 15%，容器平均 CPU 也没满'],['一锤定音铁证指标','container_cpu_cfs_throttled_periods_total 持续飙升！'],['工程根治处方','按限额对齐线程池大小（如 GOMAXPROCS），或放宽突发 CPU Limit']],
+    slots:[['16 线程前 12ms 抢光配额','amber'],['剩余 88ms 内核强制冻结 🧊','err'],['请求 P99 凭空多出百毫秒','err'],['对齐线程数与配额即愈 ✅','shared']]
+   },
+   {
+    tab:'② 内存看着占满 95%？分清可回收缓存与匿名堆内存',
+    badge:'Page Cache 随时可让路 · Working Set 才是真水位',badgeTone:'blue',
+    summary:'容器频繁读写大文件会把空闲额度填满内核 Page Cache（磁盘页缓存）：遇到应用 malloc 要内存时内核会自动回收干净缓存页；真正决定生死的是不可回收的匿名堆内存与工作集（Working Set）！',
+    metrics:[['安全可回收部分','inactive_file（干净磁盘页缓存，内存吃紧时自动释放）'],['高危不可退让部分','anon 匿名堆内存 + 锁页内存 + 未落盘脏页'],['Kubernetes 驱逐口径','kubelet 看 working_set_bytes 而非粗暴总 rss+cache'],['容量规划准则','核心服务 Requests = Limits（Guaranteed QoS），预留安全余量']],
+    slots:[['应用堆内存 Anon 稳健','shared'],['空闲区填满 Page Cache','new'],['新分配触发平滑回收缓存','shared'],['零误杀榨干物理内存 ✅','shared']]
+   },
+   {
+    tab:'③ 突破内存硬上限：内核 OOM Killer 秒杀（Exit 137）',
+    badge:'SIGKILL (128+9=137) · 应用连遗言日志都来不及写',badgeTone:'red',
+    summary:'一旦容器不可回收内存撞破 memory.max 硬红线，Linux 内核 OOM Killer 直接发出不可捕获的 SIGKILL (9) 当场处决进程：应用日志戛然而止毫无报错，唯有 kubectl describe pod 与内核 dmesg 留有铁证！',
+    metrics:[['退出码破译公式','Exit Code 137 = 128 + 9（SIGKILL 强制击杀）'],['为什么应用日志没报错','SIGKILL 由内核直接回收地址空间，进程无法捕获写遗言'],['必查双证据源','Pod Last State: OOMKilled + 宿主 dmesg 内存账本快照'],['JVM / Python 避坑','容器内堆上限（如 -Xmx）只能设到容器 Limit 的 70%~75%！']],
+    slots:[['堆外+堆内存撞破 Limit 💥','err'],['内核发送 SIGKILL(9)','err'],['Pod 报 OOMKilled (137)','amber'],['留足 25% 堆外安全垫 ✅','shared']]
+   }
+  ]
+ },
+ 'k8s-net-storage-hpa':{
+  title:'交互沙盘：K8s 跨可用区存储拓扑绑定、配置热更新陷阱与 HPA 防抖',
+  steps:[
+   {
+    tab:'① 存储卷先行绑错可用区引发的 Pod 永久 Pending ❌',
+    badge:'Immediate 盲目建盘 · 跨区 GPU 节点挂载死锁',badgeTone:'red',
+    summary:'云盘默认 Immediate 绑定在 AZ-a 建好了盘，结果唯一有空闲 GPU 的节点却在 AZ-b：由于云块存储无法跨可用区挂载，Pod 陷入“有卡挂不上盘、有盘没空卡”的永久 Pending 僵局！',
+    metrics:[['错误卷绑定模式','volumeBindingMode: Immediate（脱离 Pod 调度提前定死 AZ）'],['多约束冲突现场','云盘锁在 zone-a ↔ 空闲 GPU 节点在 zone-b'],['标准根治配置','StorageClass 必设 WaitForFirstConsumer（延迟绑定）！'],['延迟绑定工作流','调度器先综合算准最优节点，再通知存储在该节点同区建盘 ✅']],
+    slots:[['云盘提前建在 AZ-a','err'],['空闲 GPU 仅在 AZ-b','amber'],['跨区无法挂载卡死 Pending ❌','err'],['改延迟绑定同区落盘 ✅','shared']]
+   },
+   {
+    tab:'② ConfigMap 改了线上却不生效？subPath 挂载暗礁',
+    badge:'原子符号链接切换 · subPath 单文件挂载锁死旧 inode',badgeTone:'amber',
+    summary:'K8s 更新目录挂载的 ConfigMap 靠原子替换 ..data 符号链接实现全文件同步热更新；但只要容器用了 subPath 只挂单个文件，Linux 绑定挂载就会死死抱住旧文件 inode，永远收不到热更新！',
+    metrics:[['整目录挂载机制','kubelet 原子切换 ..data 软链（约 1 分钟周期平滑热生效）'],['subPath 挂载陷阱','bind mount 锁死创建瞬间的旧 inode，ConfigMap 改破天也不变！'],['无状态发布最佳实践','把配置哈希写进 Pod 模板注解，随滚动发布确定性分批上线'],['机密凭据防护','开启 Secret 静态加密 + 最小 RBAC 限制列表读取权']],
+    slots:[['整目录挂载: 软链热更新 ✅','shared'],['subPath 挂载: 锁死旧文件 ❌','err'],['配置哈希写入 Pod 注解','new'],['金丝雀分批灰度可控生效 🎉','shared']]
+   },
+   {
+    tab:'③ HPA 自动扩缩容：冷启动滞后与缩容抖动防护',
+    badge:'选准就绪并发前置指标 · 稳态窗口防过山车乒乓',badgeTone:'green',
+    summary:'流量洪峰刚到时新 Pod 拉镜像、加载大模型动辄两分钟，若拿滞后的 CPU 扩容只会把流量分给还没热的半成品实例；必须基于队列深度/并发度提前扩容，并用缩容稳定窗口（默认 5 分钟）防反复震荡！',
+    metrics:[['扩容算式核心','期望副本 = ceil(当前就绪副本 × 当前指标 / 目标水位)'],['冷启动期流量保护','未过 Readiness 探针的新副本不接流且不摊薄就绪分母'],['防乒乓抖动机制','behavior.scaleDown.stabilizationWindowSeconds（缓缩快扩）'],['两级联动链路','HPA 扩 Pod → Pod Pending 触发 Cluster Autoscaler / Karpenter 扩机器']],
+    slots:[['识别队列水位提前快扩','new'],['预热就绪后才纳入接流','shared'],['5 分钟稳态窗平滑缓缩','amber'],['快扩慢缩零抖动稳态 ✅','shared']]
+   }
+  ]
+ },
+ 'mq-visibility-retry':{
+  title:'交互沙盘：重试风暴雪崩、消息可见性超时与死信队列隔离',
+  steps:[
+   {
+    tab:'① 三层无脑同步重试 = 4×4×4 = 64 倍流量自杀风暴 ❌',
+    badge:'故障放大器 · 下游刚抖一下直接被自己人打死',badgeTone:'red',
+    summary:'网关重试 4 次 × 业务服务重试 4 次 × 数据访问层重试 4 次：当下游数据库偶发慢查询抖动时，1 次前端用户点击瞬间裂变成 64 次洪峰冲击波，彻底把半死不活的数据库砸进雪崩深渊！',
+    metrics:[['级联乘积放大倍数','4 × 4 × 4 = 64 倍流量暴击（Retry Storm）'],['同步重试雷区','非幂等写接口严禁盲目重试；过载超时绝不能原速连发'],['工业级标准防线','仅在单一最外层做受控重试 + 指数退避随机抖动（Jitter）'],['全局重试预算熔断','限制重试请求占比 ≤ 10%，超标立即快速失败保大盘']],
+    slots:[['下游偶发慢响应抖动','amber'],['三层嵌套裂变 64 倍请求 💥','err'],['连接池与数据库彻底打崩 ❌','err'],['单层退避抖动 + 10% 预算 ✅','shared']]
+   },
+   {
+    tab:'② 消息队列可见性超时（Visibility Timeout）并发重投',
+    badge:'任务没挂只是跑慢了 · 超时重投引发双 Worker 撞车',badgeTone:'amber',
+    summary:'Worker A 领走任务（可见性锁 30 秒），因大模型推理耗时 45 秒尚未完成：第 30 秒锁自动过期，队列以为 A 死了便把同一条消息再发给 Worker B，导致 A、B 同时处理同一笔业务！',
+    metrics:[['重投触发条件','处理耗时 (45s) > 队列可见性超时锁 (30s)'],['分布式投递铁律','主流 MQ 保证“至少一次（At-Least-Once）”，重复投递是常态'],['双保险工程解法','长任务后台定期续租（Extend Visibility）+ 消费端业务键幂等去重'],['提交确认（Ack）时机','严禁先 Ack 后落库（崩溃丢消息），必须落库成功后再 Ack！']],
+    slots:[['WorkerA 跑满 30s 未完','amber'],['队列锁过期重投给 B','err'],['长任务心跳续租锁 ⏱️','new'],['唯一业务键幂等落库后 Ack ✅','shared']]
+   },
+   {
+    tab:'③ 毒丸消息（Poison Pill）死循环与死信队列（DLQ）隔离',
+    badge:'1 条畸形脏数据不能卡死整条分片消费线',badgeTone:'green',
+    summary:'遇到一条字段损坏永远触发解析崩溃的“毒丸消息”：若无限重试回队会彻底堵死整个分区水位；设置最大投递次数（如 5 次）自动剥离转入死信队列（DLQ）告警人工修复重放，主干消费畅通无阻！',
+    metrics:[['毒丸阻塞危害','单条坏消息反复失败回队，拉爆分区 Consumer Lag 积压'],['自动隔离门限','maxReceiveCount = 5 → 超限自动路由至独立 DLQ 队列'],['Serverless 并发保护','限制函数实例最大并发槽位，防瞬时积压冲垮下游关系库'],['闭环排障恢复','修正解析兼容逻辑后，将 DLQ 消息安全回灌主队列重放']],
+    slots:[['识别连挂 5 次毒丸消息','amber'],['自动剥离移入 DLQ 隔离区','new'],['主队列正常消息零阻塞畅跑 ✅','shared'],['修复后一键安全重放回灌 🎉','shared']]
+   }
+  ]
+ },
+ 'gitops-canary-dr':{
+  title:'交互沙盘：Terraform 状态锁、GitOps 漂移自愈与跨可用区 N-1 容灾',
+  steps:[
+   {
+    tab:'① 手工改线上配置 vs IaC 远端状态锁与 GitOps 自愈',
+    badge:'消灭雪花服务器 · Git 唯一事实源持续调谐',badgeTone:'blue',
+    summary:'两人同时跑 terraform apply 靠远端状态锁（State Lock）防并发写坏账本；半夜有人手工 kubectl edit 临时改乱了线上副本数，Argo CD 巡检发现实态偏离 Git 声明，秒级告警或自动对齐回标准态！',
+    metrics:[['Terraform 安全铁律','远端加密存储 tfstate + 强一致状态锁 + 严审 Plan 增删差异'],['GitOps 调谐闭环','Pull 模式持续对比 Git 期望态与集群实态，自动修复配置漂移'],['IAM 权限评估铁律','默认全拒 → Explicit Deny（显式拒绝）一票否决高于任何 Allow！'],['制品供应链防篡改','锁定不可变镜像 Digest（@sha256:...）而非可变 :latest 标签']],
+    slots:[['远端 State Lock 防并发冲突','new'],['捕获手工配置漂移 Drift','amber'],['GitOps 自动收敛回标准态','shared'],['Explicit Deny 守住安全红线 🛡️','shared']]
+   },
+   {
+    tab:'② 渐进式金丝雀发布与数据库前后向兼容迁移',
+    badge:'1% → 10% → 100% 指标护航 · 扩充收缩法零停机改表',badgeTone:'green',
+    summary:'新版本先切 2% 真实流量自动比对错误率与 P99 延迟，异常秒退回旧版；若涉及改数据库列名，绝不能直接 RENAME 砸挂正在跑的旧版实例，必须走“加新列双写 → 回填校验 → 切读 → 删旧列”四步兼容演进！',
+    metrics:[['金丝雀自动熔断判据','对比基线组与实验组 5xx 率及 P99，超阈值秒级切回 0%'],['滚动期双版本共存铁律','发布期间新旧代码同时读写同一个库，Schema 必须双向兼容！'],['零停机改表范式','Expand（新增兼容字段）→ 双写回填 → 切新代码 → Contract（清理）'],['回滚速度底线','回滚只允许切流量/切旧镜像（秒级），严禁依赖耗时重新编译']],
+    slots:[['2% 金丝雀流量自动对拍','new'],['Expand-Contract 兼容改表','shared'],['异常秒级切流零资损回滚','amber'],['平滑扩至 100% 全量交付 ✅','shared']]
+   },
+   {
+    tab:'③ 跨可用区（Multi-AZ）N-1 容量冗余与 RPO/RTO 实战验收',
+    badge:'单机房断电流量暴涨 50% · 不压测的备份等于没备份',badgeTone:'amber',
+    summary:'3 个可用区各扛 33% 流量、日常水位看似安全的 75%：一旦 AZ-1 光纤挖断，剩余 2 个区瞬间涌入 1.5 倍流量冲破 112.5% 连环雪崩！生产多活日常水位必须严控在 (N-1)/N（三区 ≤ 60%）以内！',
+    metrics:[['三可用区 N-1 安全水位','日常单区负载必须 ≤ 60%（留足接管单区全挂的冗余头寸）'],['RPO（恢复点目标）','最多允许丢多少数据（异步复制 RPO>0 vs 多数派同步 RPO=0）'],['RTO（恢复时间目标）','从故障发生到业务完全恢复服务的最大容忍时长'],['韧性工程金律','未经定期真实恢复演练的备份与主从切换，故障当天必掉链子！']],
+    slots:[['日常三区水位严控 ≤55%','shared'],['模拟单 AZ 整区断网演练 ⚡','amber'],['剩余双区稳接 100% 流量 ✅','new'],['实测达标 RPO 与 RTO 🎉','shared']]
+   }
+  ]
+ },
+ 'agent-trace-kairo':{
+  title:'交互沙盘：Agent 全链路 Token 成本归因追踪与节点失联租约接管验收',
+  steps:[
+   {
+    tab:'① 单次任务暗藏 18 轮循环：分布式 Span 与缓存命中归因',
+    badge:'看清每一分钱花在哪一轮提示词与工具重试上',badgeTone:'blue',
+    summary:'用户只问了一句话，后台 Agent 却跑了规划、检索、3 次工具报错重试与总结验证：通过父子 trace_id / span_id 串联每一跳的输入词元、前缀缓存命中率与工具延迟，精准揪出吞噬预算的死循环节点！',
+    metrics:[['单任务必采账本字段','prompt_tokens / cached_tokens / completion_tokens / tool_latency'],['失控循环硬熔断','设置单任务最大轮次（Max Steps）与美元成本硬上限预算'],['Prompt 缓存省钱利器','固定系统指令与工具定义置顶，命中 Prefix Cache 立省 50%~90%'],['质量×成本帕累托路由','简单提取分发小模型，复杂规划才升档旗舰推理模型']],
+    slots:[['根任务 Trace 挂载预算帽','new'],['逐轮记录缓存命中与耗时','shared'],['揪出第4轮冗余大输出瓶颈','amber'],['熔断死循环省下 70% 成本 ✅','shared']]
+   },
+   {
+    tab:'② 执行中途 Worker 节点断电：租约过期与代际围栏接管',
+    badge:'Lease Fencing · 彻底阻断僵尸旧进程诈尸乱写',badgeTone:'amber',
+    summary:'Worker-1 领走长任务执行到第 3 步突然宿主机断网失联：控制面待租约（Lease）到期递增代际号 epoch=2 派给 Worker-2 从持久检查点续跑；就算 Worker-1 随后网络恢复“诈尸”发写请求，也会被服务端以旧代际 epoch=1 < 2 当场拒之门外！',
+    metrics:[['失联检测机制','Worker 定期续租心跳，超时未续自动释放任务所有权'],['防脑裂核心武器','递增代际围栏令牌（Fencing Token / Epoch）单调严格校验'],['接管恢复起点','读取最新已提交持久检查点与工具幂等回执，绝不重头盲跑'],['僵尸旧节点结局','携带过期 epoch=1 的一切迟到写操作被存储层 100% 拒绝 🛡️']],
+    slots:[['Worker1 失联租约到期','amber'],['递增 epoch=2 派单 Worker2','new'],['从第3步检查点无缝续跑 ✅','shared'],['拦截旧 epoch=1 诈尸写入 🛡️','err']]
+   },
+   {
+    tab:'③ 端到端交付适航取证（Airworthiness Gate）四项联检',
+    badge:'权限 · 幂等 · 证据 · 成本四维闭环签字放行',badgeTone:'green',
+    summary:'上线生产级 Agent（如 Kairo 综合实战）前的最终适航大门：同时核验越权读被拒（安全审计）、崩溃重试仅单次生效（幂等回执）、回答引用与源库当前版本一致（证据溯源）以及全链路时延成本不超标！',
+    metrics:[['安全越权回归探针','无委托权限对象必须返回 object_denied 且零正文泄露'],['故障注入恢复探针','强杀进程重拉后核对数据库业务效果严格等于 1 次'],['检索时效与引用探针','废止旧版文档零混入，每条结论锚点与源数据精确匹配'],['可运维发布结论','四维自动化契约全绿通过，方可升版放行生产流量 🚀']],
+    slots:[['最小权限门禁验真 ✅','shared'],['断网重拉单次生效 ✅','shared'],['引用溯源零幻觉 ✅','shared'],['全栈适航签字上线 🎉','shared']]
+   }
+  ]
+ }
 };
 
 const chapterMicroSimMap={
@@ -3344,8 +3673,515 @@ const chapterMicroSimMap={
  'agent-sandbox':'mcp-security-gate',
  'agent-retrieval':'hybrid-rag-acl',
  'agent-memory':'hybrid-rag-acl',
- 'agent-evaluation':'hybrid-rag-acl'
+ 'agent-evaluation':'hybrid-rag-acl',
+ 'ddp-code':'ring-allreduce-ckpt',
+ 'training-communication':'ring-allreduce-ckpt',
+ 'multinode-lab':'ring-allreduce-ckpt',
+ 'checkpoint-recovery':'ring-allreduce-ckpt',
+ 'training-performance':'ring-allreduce-ckpt',
+ 'training-lab':'ring-allreduce-ckpt',
+ 'gpu-cluster':'gang-gpu-scheduling',
+ 'data-pipeline':'gang-gpu-scheduling',
+ 'training-platform':'gang-gpu-scheduling',
+ 'gpu-scheduling':'gang-gpu-scheduling',
+ 'kubernetes-training':'gang-gpu-scheduling',
+ 'ai-lifecycle':'gang-gpu-scheduling',
+ 'tokenization-embedding':'token-rope-autograd',
+ 'position-encoding':'token-rope-autograd',
+ 'autograd-training':'token-rope-autograd',
+ 'inference-performance':'slo-tail-latency',
+ 'slo':'slo-tail-latency',
+ 'observability':'slo-tail-latency',
+ 'incident':'slo-tail-latency',
+ 'production-readiness':'slo-tail-latency',
+ 'cloud-overview':'oom-cgroup-container',
+ 'virtual-memory-oom':'oom-cgroup-container',
+ 'cloud-compute':'oom-cgroup-container',
+ 'container-runtime':'oom-cgroup-container',
+ 'cloud-service-lab':'oom-cgroup-container',
+ 'scheduling-resources':'k8s-net-storage-hpa',
+ 'k8s-networking':'k8s-net-storage-hpa',
+ 'k8s-storage':'k8s-net-storage-hpa',
+ 'config-secrets':'k8s-net-storage-hpa',
+ 'k8s-autoscaling':'k8s-net-storage-hpa',
+ 'elasticity':'k8s-net-storage-hpa',
+ 'distributed-systems':'mq-visibility-retry',
+ 'serverless-execution':'mq-visibility-retry',
+ 'message-delivery':'mq-visibility-retry',
+ 'training-storage':'gitops-canary-dr',
+ 'delivery':'gitops-canary-dr',
+ 'terraform-state':'gitops-canary-dr',
+ 'gitops-reconciliation':'gitops-canary-dr',
+ 'iam-security':'gitops-canary-dr',
+ 'resilience':'gitops-canary-dr',
+ 'agent-observability':'agent-trace-kairo',
+ 'kairo-practice':'agent-trace-kairo'
 };
+
+
+const chapterDeepWalkthroughs={
+ 'transformer-model':{
+  title:'端到端工业级实景拆解：一条真实请求在 Llama-3-8B 中的完整张量旅程',
+  lead:'把课本里的迷你算例放大到工业界真实的 Llama-3-8B（词表 128,256 · 隐藏维 4096 · 32 层 · 32 个查询头 / 8 个键值头 GQA · SwiGLU 中间维 14,336），看清输入“请用一句话解释什么是 Transformer”（假设切分为 10 个 Token）从进入显卡到逐字流式吐出的每一步真实形状与硬件瓶颈。',
+  svg:`<svg viewBox="0 0 880 250" class="deep-arch-svg" role="img" aria-label="Llama-3-8B 端到端张量流转与硬件瓶颈全貌图">
+   <rect x="12" y="18" width="148" height="214" rx="12" class="da-box da-blue"/>
+   <text x="86" y="46" text-anchor="middle" class="da-title">① 分词与嵌入</text>
+   <text x="86" y="72" text-anchor="middle" class="da-mono">"请用一句话..."</text>
+   <text x="86" y="96" text-anchor="middle" class="da-sub">BPE 词表 V=128,256</text>
+   <rect x="26" y="114" width="120" height="44" rx="7" class="da-chip"/>
+   <text x="86" y="134" text-anchor="middle" class="da-mono-b">[1, 10] int32</text>
+   <text x="86" y="151" text-anchor="middle" class="da-sub">↓ 查表 Embedding</text>
+   <rect x="26" y="168" width="120" height="46" rx="7" class="da-chip-hi"/>
+   <text x="86" y="190" text-anchor="middle" class="da-mono-b">[1, 10, 4096]</text>
+   <text x="86" y="206" text-anchor="middle" class="da-sub">BF16 · 80 KB</text>
+   <path d="M164 125 L192 125" class="da-arrow"/>
+   <rect x="196" y="18" width="246" height="214" rx="12" class="da-box da-indigo"/>
+   <text x="319" y="46" text-anchor="middle" class="da-title">② ×32 层 Decoder Block（Prefill）</text>
+   <text x="319" y="68" text-anchor="middle" class="da-badge-blue">Compute-Bound · Tensor Core 满载</text>
+   <rect x="212" y="82" width="214" height="58" rx="8" class="da-chip"/>
+   <text x="319" y="103" text-anchor="middle" class="da-mono-b">RMSNorm → GQA (32Q / 8KV)</text>
+   <text x="319" y="121" text-anchor="middle" class="da-sub">RoPE 旋转 + FlashAttention 片上融合</text>
+   <text x="319" y="135" text-anchor="middle" class="da-sub">免落盘 N×N 矩阵 · 写 KV 缓存槽 0..9</text>
+   <rect x="212" y="150" width="214" height="64" rx="8" class="da-chip"/>
+   <text x="319" y="172" text-anchor="middle" class="da-mono-b">RMSNorm → SwiGLU FFN</text>
+   <text x="319" y="191" text-anchor="middle" class="da-sub">[1,10,4096] → [1,10,14336] → [1,10,4096]</text>
+   <text x="319" y="206" text-anchor="middle" class="da-sub">每层残差相加 X + SubLayer(X)</text>
+   <path d="M446 125 L474 125" class="da-arrow"/>
+   <rect x="478" y="18" width="218" height="214" rx="12" class="da-box da-amber"/>
+   <text x="587" y="46" text-anchor="middle" class="da-title">③ Decode 自回归逐词吐字</text>
+   <text x="587" y="68" text-anchor="middle" class="da-badge-amber">Memory-Bound · HBM 带宽受限</text>
+   <rect x="494" y="82" width="186" height="62" rx="8" class="da-chip"/>
+   <text x="587" y="104" text-anchor="middle" class="da-mono-b">新词输入仅 [1, 1, 4096]</text>
+   <text x="587" y="122" text-anchor="middle" class="da-sub">每吐 1 词仍须搬运 ~16GB 权重</text>
+   <text x="587" y="137" text-anchor="middle" class="da-sub">+ 读取历史全部 KV 缓存块</text>
+   <rect x="494" y="154" width="186" height="60" rx="8" class="da-chip-hi"/>
+   <text x="587" y="176" text-anchor="middle" class="da-mono-b">PagedAttention 分页管理</text>
+   <text x="587" y="196" text-anchor="middle" class="da-sub">GQA 把 KV 缓存体积直砍 75%</text>
+   <path d="M700 125 L728 125" class="da-arrow"/>
+   <rect x="732" y="18" width="136" height="214" rx="12" class="da-box da-green"/>
+   <text x="800" y="46" text-anchor="middle" class="da-title">④ LM Head 采样</text>
+   <text x="800" y="76" text-anchor="middle" class="da-mono-b">[1, 1, 128256]</text>
+   <text x="800" y="98" text-anchor="middle" class="da-sub">Logits 词表打分</text>
+   <rect x="744" y="114" width="112" height="48" rx="7" class="da-chip"/>
+   <text x="800" y="135" text-anchor="middle" class="da-mono-b">Softmax + Top-p</text>
+   <text x="800" y="152" text-anchor="middle" class="da-sub">温度缩放采样</text>
+   <rect x="744" y="172" width="112" height="44" rx="7" class="da-chip-hi"/>
+   <text x="800" y="193" text-anchor="middle" class="da-mono-b">SSE 流式吐字</text>
+   <text x="800" y="208" text-anchor="middle" class="da-sub">接回末位续跑 ↻</text>
+  </svg>`,
+  codeTitle:'Llama-3-8B 单层前向传播真实张量维度与算力/显存对照追踪',
+  code:`# 输入: Batch = 1, Prompt 长度 S = 10, 隐藏维 d = 4096 (BF16, 2 Bytes/元素)
+tokens = tokenize("请用一句话解释什么是 Transformer")   # shape: [1, 10]
+x = embed_tokens[tokens]                                 # [1, 10, 4096] -> 查表 [128256, 4096]
+
+# === 1. Grouped-Query Attention (GQA: 32 个 Query 头, 8 个 KV 头, head_dim = 128) ===
+h = rms_norm(x)                                          # [1, 10, 4096] (融合算子省 HBM 往返)
+q = h @ W_q                                              # [1, 10, 4096] x [4096, 4096]  -> 32 头
+k = h @ W_k                                              # [1, 10, 4096] x [4096, 1024]  -> 仅 8 头 (省 75% KV!)
+v = h @ W_v                                              # [1, 10, 4096] x [4096, 1024]  -> 仅 8 头
+q, k = apply_rope(q, k, pos_ids=range(10))               # 注入旋转相对位置编码
+kv_cache.append(k, v)                                    # 写入 Paged KV 物理块 (单词 32 层共占 128 KB)
+attn_out = flash_attn(q, kv_cache.k, kv_cache.v) @ W_o   # [1, 10, 4096] (片上 SRAM 分块归约)
+x = x + attn_out                                         # 第 1 次残差连接
+
+# === 2. SwiGLU 前馈网络 (占整层约 2/3 参数量与计算量!) ===
+h2 = rms_norm(x)
+ffn_out = (silu(h2 @ W_gate) * (h2 @ W_up)) @ W_down     # [1,10,4096] -> [1,10,14336] -> [1,10,4096]
+x = x + ffn_out                                          # 第 2 次残差连接 (重复 ×32 层后送入 LM Head)`,
+  pillars:[
+   ['🍎 算子融合层（CUDA / Triton）','RMSNorm、RoPE 与 SwiGLU 虽计算量不到矩阵乘的 5%，但未融合时会反复读写 GB 级 HBM 显存，是 Kernel Fusion 首要目标。'],
+   ['🍎 显存与训练层（ZeRO / TP / CP）','8B 模型 BF16 权重约 16GB，但混合精度 Adam 训练稳态高达 ~128GB（16Ψ），必须靠 ZeRO 分片与激活重计算装进多卡。'],
+   ['🍎 推理服务层（PagedAttention）','Prefill 阶段 10 词并行乘权重属算力受限（定 TTFT）；Decode 阶段每步仅 [1, 4096] 窄向量乘全部权重属带宽受限（定 TPOT）。'],
+   ['❌ 常见误区 vs ✅ 工程真相','误区：“参数越少推理一定越快”；真相：若生成序列极长且未用 GQA/FP8 KV 量化，几十 GB 的历史 KV 缓存搬运会反客为主卡死吞吐！']
+  ]
+ },
+ 'cloud-overview':{
+  title:'端到端工业级实景拆解：10,000 QPS 生产订单请求的全栈穿行与排障地图',
+  lead:'从用户在手机点下“查看订单”那一毫秒算起，一条 HTTPS 请求在真实公有云生产架构（DNS → L7 Envoy 网关 → 多可用区 K8s Pod → Redis 缓存 → RDS MySQL 主备）中究竟经历了哪几跳？每一跳耗时多少、归谁负责、断在哪里怎么一秒定位？',
+  svg:`<svg viewBox="0 0 880 240" class="deep-arch-svg" role="img" aria-label="云上高可用微服务请求全链路架构图">
+   <rect x="14" y="24" width="138" height="192" rx="12" class="da-box da-blue"/>
+   <text x="83" y="52" text-anchor="middle" class="da-title">① 客户端与边缘</text>
+   <text x="83" y="80" text-anchor="middle" class="da-mono">DNS 解析 ~2ms</text>
+   <text x="83" y="102" text-anchor="middle" class="da-sub">(本地缓存命中)</text>
+   <rect x="26" y="120" width="114" height="76" rx="8" class="da-chip"/>
+   <text x="83" y="146" text-anchor="middle" class="da-mono-b">TLS 1.3 1-RTT</text>
+   <text x="83" y="168" text-anchor="middle" class="da-sub">证书校验 + 加密</text>
+   <text x="83" y="185" text-anchor="middle" class="da-sub">透传 X-Request-ID</text>
+   <path d="M156 120 L184 120" class="da-arrow"/>
+   <rect x="188" y="24" width="184" height="192" rx="12" class="da-box da-indigo"/>
+   <text x="280" y="52" text-anchor="middle" class="da-title">② 云负载均衡 + 网关</text>
+   <text x="280" y="74" text-anchor="middle" class="da-badge-blue">数据面入口 · ~0.8ms</text>
+   <rect x="204" y="90" width="152" height="50" rx="8" class="da-chip"/>
+   <text x="280" y="112" text-anchor="middle" class="da-mono-b">ALB / Envoy Ingress</text>
+   <text x="280" y="130" text-anchor="middle" class="da-sub">JWT 验签 · 令牌桶限流</text>
+   <rect x="204" y="150" width="152" height="50" rx="8" class="da-chip-hi"/>
+   <text x="280" y="172" text-anchor="middle" class="da-mono-b">仅转发 Ready 端点</text>
+   <text x="280" y="190" text-anchor="middle" class="da-sub">长连接池复用免握手</text>
+   <path d="M376 120 L404 120" class="da-arrow"/>
+   <rect x="408" y="24" width="218" height="192" rx="12" class="da-box da-green"/>
+   <text x="517" y="52" text-anchor="middle" class="da-title">③ 多可用区 K8s 业务容器</text>
+   <text x="517" y="74" text-anchor="middle" class="da-badge-blue">AZ-a / AZ-b / AZ-c 多活 · ~3ms</text>
+   <rect x="424" y="90" width="186" height="52" rx="8" class="da-chip"/>
+   <text x="517" y="112" text-anchor="middle" class="da-mono-b">Order-Service Pods</text>
+   <text x="517" y="130" text-anchor="middle" class="da-sub">核验调用者是否拥有该订单</text>
+   <rect x="424" y="150" width="186" height="50" rx="8" class="da-chip"/>
+   <text x="517" y="172" text-anchor="middle" class="da-mono-b">cgroup CPU/Mem 隔离</text>
+   <text x="517" y="190" text-anchor="middle" class="da-sub">服务身份 mTLS/IAM 调下游</text>
+   <path d="M630 120 L658 120" class="da-arrow"/>
+   <rect x="662" y="24" width="204" height="192" rx="12" class="da-box da-amber"/>
+   <text x="764" y="52" text-anchor="middle" class="da-title">④ 缓存与持久化存储</text>
+   <rect x="678" y="72" width="172" height="58" rx="8" class="da-chip"/>
+   <text x="764" y="96" text-anchor="middle" class="da-mono-b">Redis 集群 (~0.5ms)</text>
+   <text x="764" y="116" text-anchor="middle" class="da-sub">挡住 90% 热点重复读</text>
+   <rect x="678" y="140" width="172" height="62" rx="8" class="da-chip-hi"/>
+   <text x="764" y="164" text-anchor="middle" class="da-mono-b">MySQL 一主两备 (~2ms)</text>
+   <text x="764" y="184" text-anchor="middle" class="da-sub">Redo WAL + 跨区故障切换</text>
+  </svg>`,
+  codeTitle:'线上接口变慢或报错时，资深 SRE 黄金 60 秒分段计时诊断命令',
+  code:`# 1. 一条 curl 命令拆清 DNS、TCP 建连、TLS 握手与后端首包等待 (TTFB)
+curl -o /dev/null -s -w \\
+  "dns=%{time_namelookup}s tcp=%{time_connect}s tls=%{time_appconnect}s ttfb=%{time_starttransfer}s total=%{time_total}s code=%{http_code}\\n" \\
+  -H "X-Request-ID: diag-9021" https://api.prod.internal/orders/O-104
+
+# 2. 按控制面 vs 数据面快速定界：
+# - 若 tcp 接近超时(1s+): 查安全组/NetworkPolicy 丢包或全连接队列溢出
+# - 若 tls 正常但 ttfb 高达 2.0s: 网络已通！用 X-Request-ID 查网关与应用 Trace 慢在 Redis 还是 SQL 锁
+# - 若发布新版本期间偶发 502: 查 K8s Pod 是否缺 readinessProbe + preStop 排空窗口`,
+  pillars:[
+   ['🍎 数据面 vs 控制面铁律','用户每秒上万次读写走“数据面”（要求低延迟、控制面短暂升级时仍能照常服务）；扩容、改路由、滚动发版走“控制面”。'],
+   ['🍎 双重身份安全边界','既要验“终端用户身份”（李四不能查张三的订单，防水平越权），又要验“服务工作负载身份”（订单服务只能连订单库，不能读薪资库）。'],
+   ['🍎 云共享责任模型（Shared Responsibility）','买了托管 RDS 数据库只省掉了坏盘换盘和装补丁；慢 SQL 缺索引、误删表没开回档、账号密码硬编码泄露 100% 仍是研发团队自己的责任！'],
+   ['❌ 排障大忌 vs ✅ 证据链二分法','大忌：一见超时就盲目重启服务或翻倍扩容；正确做法：沿着 DNS → TCP/TLS → 网关 → 应用 → 存储找“最后一个留下成功证据的节点”。']
+  ]
+ },
+ 'gpu-memory':{
+  title:'端到端工业级实景拆解：7B 与 70B 大模型训练显存逐字节精算账本',
+  lead:'为什么 7B 模型推理只需 14GB 显存，一开全参数混合精度 AdamW 训练却瞬间冲破 112GB 炸穿单张 80G H100？把四大显存房客（权重、梯度、优化器状态、前向激活）拆到每一个字节算清，并行选型就不再靠猜。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="7B 模型混合精度训练 16Ψ 稳态显存与激活峰值结构图">
+   <rect x="16" y="20" width="520" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="276" y="48" text-anchor="middle" class="da-title">模型稳态显存 = 16Ψ Bytes（7B 模型共 112 GB，与 Batch 无关）</text>
+   <rect x="32" y="68" width="76" height="122" rx="8" class="da-chip"/>
+   <text x="70" y="118" text-anchor="middle" class="da-mono-b">BF16 权重</text>
+   <text x="70" y="140" text-anchor="middle" class="da-sub">2Ψ = 14GB</text>
+   <rect x="116" y="68" width="76" height="122" rx="8" class="da-chip"/>
+   <text x="154" y="118" text-anchor="middle" class="da-mono-b">BF16 梯度</text>
+   <text x="154" y="140" text-anchor="middle" class="da-sub">2Ψ = 14GB</text>
+   <rect x="200" y="68" width="320" height="122" rx="8" class="da-chip-hi"/>
+   <text x="360" y="102" text-anchor="middle" class="da-title">AdamW FP32 优化器三件套（独占 75% 稳态显存！）</text>
+   <text x="360" y="130" text-anchor="middle" class="da-mono-b">FP32 主权重(4Ψ) + 一阶动量 m(4Ψ) + 二阶方差 v(4Ψ)</text>
+   <text x="360" y="156" text-anchor="middle" class="da-sub">12Ψ = 84 GB（防止 1e-4 微小更新在 BF16 下舍入归零！）</text>
+   <path d="M542 115 L568 115" class="da-arrow"/>
+   <rect x="574" y="20" width="290" height="190" rx="12" class="da-box da-amber"/>
+   <text x="719" y="48" text-anchor="middle" class="da-title">动态激活与临时缓冲（随 B×S 暴涨）</text>
+   <rect x="592" y="68" width="254" height="56" rx="8" class="da-chip"/>
+   <text x="719" y="92" text-anchor="middle" class="da-mono-b">前向保存激活 Activations</text>
+   <text x="719" y="112" text-anchor="middle" class="da-sub">靠 FlashAttention + 梯度检查点削峰 70%+</text>
+   <rect x="592" y="134" width="254" height="56" rx="8" class="da-chip"/>
+   <text x="719" y="158" text-anchor="middle" class="da-mono-b">NCCL 通信桶 + 分配器碎片</text>
+   <text x="719" y="178" text-anchor="middle" class="da-sub">注意看 max_memory_allocated 峰值！</text>
+  </svg>`,
+  codeTitle:'面试与容量评审必背：10 行 Python 精准核算出任意大模型的卡数底线',
+  code:`def estimate_training_vram_gb(params_b: float, zero_stage: int = 0, num_gpus: int = 8):
+    # 1. 模型状态稳态账本 (Mixed Precision BF16 + FP32 AdamW)
+    weights_gb   = 2 * params_b          # BF16 参数: 2 Bytes/param
+    grads_gb     = 2 * params_b          # BF16 梯度: 2 Bytes/param
+    opt_state_gb = 12 * params_b         # FP32 主权重(4) + m(4) + v(4) = 12 Bytes/param
+
+    if zero_stage == 1: opt_state_gb /= num_gpus
+    elif zero_stage == 2: opt_state_gb /= num_gpus; grads_gb /= num_gpus
+    elif zero_stage == 3: opt_state_gb /= num_gpus; grads_gb /= num_gpus; weights_gb /= num_gpus
+    return round(weights_gb + grads_gb + opt_state_gb, 2)
+# 7B @ 8 卡: DDP=112GB(OOM!) -> ZeRO-1=38.5GB -> ZeRO-2=26.25GB -> ZeRO-3=14.0GB/卡`,
+  pillars:[
+   ['🍎 为什么必须保留 FP32 主权重？','BF16 只有 7 位尾数（精度约 0.8%），当学习率 1e-4 乘梯度产生 1e-6 量级更新时，直接加到 BF16 权重上会彻底发生“大数吃小数”下溢停滞！'],
+   ['🍎 ZeRO-1/2 是性价比甜点','只要单卡放得下 1 份权重+激活，优先开 ZeRO-1 或 ZeRO-2（通信量与标准 DDP 同级），不到单卡塞不下巨型模型时不轻易开跨机 ZeRO-3。'],
+   ['🍎 激活显存治理三板斧','① 必开 FlashAttention（消灭 O(S²) 注意力矩阵落盘）；② 开启选择性 Activation Checkpointing；③ 超长序列（128K+）切分 Context Parallel。'],
+   ['❌ 调优误区 vs ✅ 观测准则','误区：看 nvidia-smi 显存占了 78G/80G 以为快崩了；真相：那是 PyTorch 缓存分配器预留池，真正逼近 OOM 看 max_memory_allocated() 与重分配次数！']
+  ]
+ },
+ 'model-serving':{
+  title:'端到端工业级实景拆解：vLLM / SGLang 现代推理引擎是如何榨干 GPU 吞吐的？',
+  lead:'如果直接用裸 model.generate() 部署大模型，80G 显卡并发跑不到 8 路就会被 KV 缓存碎片塞爆，且短请求全被长请求堵死。现代生产推理引擎靠“PagedAttention 虚拟分页 + Continuous Batching 迭代级拼批 + Prefix Caching 前缀共享”三大支柱实现 10 倍吞吐跃升。',
+  svg:`<svg viewBox="0 0 880 235" class="deep-arch-svg" role="img" aria-label="现代 LLM 推理引擎连续批处理与分页 KV 缓存架构图">
+   <rect x="14" y="20" width="256" height="195" rx="12" class="da-box da-blue"/>
+   <text x="142" y="48" text-anchor="middle" class="da-title">① 动态调度器（迭代级拼批）</text>
+   <rect x="30" y="66" width="224" height="60" rx="8" class="da-chip"/>
+   <text x="142" y="90" text-anchor="middle" class="da-mono-b">Continuous Batching</text>
+   <text x="142" y="110" text-anchor="middle" class="da-sub">请求 A 一吐出 EOS 当步即退场腾卡</text>
+   <rect x="30" y="136" width="224" height="62" rx="8" class="da-chip-hi"/>
+   <text x="142" y="160" text-anchor="middle" class="da-mono-b">Chunked Prefill 切片</text>
+   <text x="142" y="180" text-anchor="middle" class="da-sub">长提示拆成 512 词块防卡死在途吐字</text>
+   <path d="M274 118 L304 118" class="da-arrow"/>
+   <rect x="308" y="20" width="292" height="195" rx="12" class="da-box da-indigo"/>
+   <text x="454" y="48" text-anchor="middle" class="da-title">② PagedAttention 物理块池</text>
+   <rect x="326" y="66" width="256" height="60" rx="8" class="da-chip"/>
+   <text x="454" y="90" text-anchor="middle" class="da-mono-b">逻辑序列 → 页表 → 非连续物理块</text>
+   <text x="454" y="110" text-anchor="middle" class="da-sub">按 16 Tokens/Block 按需申领，零预留浪费</text>
+   <rect x="326" y="136" width="256" height="62" rx="8" class="da-chip-hi"/>
+   <text x="454" y="160" text-anchor="middle" class="da-mono-b">Radix / Hash Prefix Caching</text>
+   <text x="454" y="180" text-anchor="middle" class="da-sub">共用万字系统提示词引用同一只读物理块</text>
+   <path d="M604 118 L634 118" class="da-arrow"/>
+   <rect x="638" y="20" width="228" height="195" rx="12" class="da-box da-green"/>
+   <text x="752" y="48" text-anchor="middle" class="da-title">③ 水位保护与解耦架构</text>
+   <rect x="654" y="66" width="196" height="60" rx="8" class="da-chip"/>
+   <text x="752" y="90" text-anchor="middle" class="da-mono-b">块池满时抢占重算 / Swap</text>
+   <text x="752" y="110" text-anchor="middle" class="da-sub">保核心在途请求不触发硬件 OOM</text>
+   <rect x="654" y="136" width="196" height="62" rx="8" class="da-chip"/>
+   <text x="752" y="160" text-anchor="middle" class="da-mono-b">Prefill / Decode (PD) 分离</text>
+   <text x="752" y="180" text-anchor="middle" class="da-sub">算力卡与带宽卡解耦独立扩缩容</text>
+  </svg>`,
+  codeTitle:'生产推理服务上线前必算的 KV Cache 并发容量与吞吐压测公式',
+  code:`# 以 Llama-3-8B (32层, 8个KV头, head_dim=128, BF16=2B) 部署在单张 80GB H100 为例：
+kv_bytes_per_token = 2 * 32 * 8 * 128 * 2               # = 131,072 Bytes = 128 KB / Token
+model_weights_gb   = 16.0                               # 8B × 2 Bytes
+usable_kv_pool_gb  = 80.0 * 0.90 - model_weights_gb - 4 # 预留 90% 水位与激活工作区 ≈ 52 GB
+
+max_total_tokens   = (usable_kv_pool_gb * 1024**3) // kv_bytes_per_token  # ≈ 425,984 Tokens!
+# 若平均上下文 4096 Tokens，单卡物理块池可同时承载 ~104 路并发请求而零碎片溢出！`,
+  pillars:[
+   ['🍎 静态批处理 vs 连续批处理','静态批必须等全组最啰嗦的 2000 字请求说完才放下一批进场；连续批在每个词元步边界即时腾退完结请求、塞入新请求。'],
+   ['🍎 为什么块大小常取 16 个词元？','块太小会导致页表元数据膨胀且 GPU Warp 访存不连续；块太大则会让末尾最后一格的内部碎片率重新抬头。'],
+   ['🍎 多租户前缀缓存安全红线','跨请求复用 Prefix KV 块必须把 tenant_id / 权限作用域纳入块哈希键，严防侧信道探知其他租户私密提示词！'],
+   ['❌ 压测误区 vs ✅ 生产标准','误区：只看离线总 tok/s 峰值；生产标准：必须在锁死 TTFT P99 < 500ms 且 TPOT P99 < 30ms 的体验红线下测最大 Goodput！']
+  ]
+ },
+ 'kubernetes-basics':{
+  title:'端到端工业级实景拆解：敲下 kubectl apply 后，Kubernetes 控制面与节点内部全链路时序',
+  lead:'很多初学者背熟了十几种 YAML 字段，却说不清敲下 kubectl apply -f deploy.yaml 后 Pod 究竟是怎么在某台物理机上长出来的。顺着“API 准入落盘 etcd → 控制器级联建对象 → 调度器打分选机 → kubelet 拉起容器与网络”走通一遍，一切排障都有章可循。',
+  svg:`<svg viewBox="0 0 880 235" class="deep-arch-svg" role="img" aria-label="Kubernetes 声明式控制面调谐与节点落地全链路图">
+   <rect x="14" y="20" width="268" height="195" rx="12" class="da-box da-blue"/>
+   <text x="148" y="48" text-anchor="middle" class="da-title">① API Server 唯一大门与 etcd</text>
+   <rect x="30" y="66" width="236" height="60" rx="8" class="da-chip"/>
+   <text x="148" y="90" text-anchor="middle" class="da-mono-b">AuthN → RBAC → Admission</text>
+   <text x="148" y="110" text-anchor="middle" class="da-sub">身份认证 · 权限校验 · Webhook 注入校验</text>
+   <rect x="30" y="136" width="236" height="62" rx="8" class="da-chip-hi"/>
+   <text x="148" y="160" text-anchor="middle" class="da-mono-b">etcd Raft 多数派落盘</text>
+   <text x="148" y="180" text-anchor="middle" class="da-sub">唯一状态源 · Watch 事件流推送各组件</text>
+   <path d="M286 118 L314 118" class="da-arrow"/>
+   <rect x="318" y="20" width="266" height="195" rx="12" class="da-box da-indigo"/>
+   <text x="451" y="48" text-anchor="middle" class="da-title">② 控制器级联调谐与调度选机</text>
+   <rect x="334" y="66" width="234" height="60" rx="8" class="da-chip"/>
+   <text x="451" y="90" text-anchor="middle" class="da-mono-b">Deployment → ReplicaSet → Pod</text>
+   <text x="451" y="110" text-anchor="middle" class="da-sub">对比期望副本数与实态，补齐待调度 Pod</text>
+   <rect x="334" y="136" width="234" height="62" rx="8" class="da-chip"/>
+   <text x="451" y="160" text-anchor="middle" class="da-mono-b">kube-scheduler 过滤 + 打分</text>
+   <text x="451" y="180" text-anchor="middle" class="da-sub">写回 spec.nodeName（调度器绝不自己启容器！）</text>
+   <path d="M588 118 L616 118" class="da-arrow"/>
+   <rect x="620" y="20" width="246" height="195" rx="12" class="da-box da-green"/>
+   <text x="743" y="48" text-anchor="middle" class="da-title">③ 节点 kubelet + kube-proxy</text>
+   <rect x="636" y="66" width="214" height="60" rx="8" class="da-chip"/>
+   <text x="743" y="90" text-anchor="middle" class="da-mono-b">kubelet 调 CRI / CNI / CSI</text>
+   <text x="743" y="110" text-anchor="middle" class="da-sub">建沙箱 · 插虚拟网卡 · 挂卷 · 跑探针</text>
+   <rect x="636" y="136" width="214" height="62" rx="8" class="da-chip-hi"/>
+   <text x="743" y="160" text-anchor="middle" class="da-mono-b">Readiness 通过 → Endpoints</text>
+   <text x="743" y="180" text-anchor="middle" class="da-sub">节点 iptables/IPVS 写入新后端正式接流</text>
+  </svg>`,
+  codeTitle:'Pod 卡在不同异常状态时，一眼锁死对应控制面或节点组件的排障速查',
+  code:`# 1. Pod 停在 Pending  -> 卡在调度器 (kube-scheduler)! 查节点资源余量、污点或 PVC 可用区冲突：
+kubectl describe pod <pod-name> | grep -A 8 "Events:"
+
+# 2. Pod 停在 ContainerCreating -> 已选好机器，卡在目标节点 kubelet (CNI 网卡分配或 CSI 挂盘超时)!
+# 3. Pod 停在 ImagePullBackOff  -> 镜像名拼错、私有仓库 imagePullSecrets 缺权限或节点外网不通
+# 4. Pod Running 但 0/1 Ready   -> 容器进程虽活但 readinessProbe 未通过，Service 绝不会向它转发流量`,
+  pillars:[
+   ['🍎 水平触发（Level-Triggered）自愈设计','控制器不只盯某一次增量通知，而是持续对齐“期望状态 vs 真实状态”——哪怕中间控制面断网重启，醒来重对一遍账就能无损收敛。'],
+   ['🍎 所有组件只跟 API Server 说话','kubelet、scheduler、controller-manager 互不直连也不直读 etcd，统一通过 API Server Watch 缓存协作，配合 resourceVersion 乐观锁防并发覆写。'],
+   ['🍎 控制面短暂抖动不影响在途流量','就算 API Server 重启升级 30 秒，节点上已写入内核的 IPVS/eBPF 转发规则与容器进程属于数据面，线上用户请求照常秒回！'],
+   ['❌ 常见误解 vs ✅ 核心机制','误解：“Deployment 直接管理容器生死”；真相：Deployment 管 ReplicaSet（负责版本与灰度比例），ReplicaSet 才管 Pod 副本个数！']
+  ]
+ },
+ 'agent-runtime':{
+  title:'端到端工业级实景拆解：企业级 Agent 运行时的安全边界、MCP 协议与幂等执行闭环',
+  lead:'把大模型接上真实业务数据库和支付工具后，“能跑通 Demo”和“敢上生产”之间隔着四道工程鸿沟：模型只是不可信的参数提议者，真正的权限校验、沙箱隔离、工具幂等去重与步数成本熔断，全部由 Agent Runtime 铁腕兜底。',
+  svg:`<svg viewBox="0 0 880 235" class="deep-arch-svg" role="img" aria-label="生产级 Agent Runtime 架构与安全执行闭环图">
+   <rect x="14" y="20" width="186" height="195" rx="12" class="da-box da-amber"/>
+   <text x="107" y="48" text-anchor="middle" class="da-title">① 模型推理层（提议者）</text>
+   <rect x="28" y="68" width="158" height="60" rx="8" class="da-chip"/>
+   <text x="107" y="92" text-anchor="middle" class="da-mono-b">LLM Tool-Call 提议</text>
+   <text x="107" y="112" text-anchor="middle" class="da-sub">输出结构化 JSON 参数</text>
+   <rect x="28" y="138" width="158" height="58" rx="8" class="da-chip"/>
+   <text x="107" y="162" text-anchor="middle" class="da-sub">⚠️ 受外部网页/文档影响</text>
+   <text x="107" y="180" text-anchor="middle" class="da-sub">本身不持有任何直连秘钥</text>
+   <path d="M204 118 L232 118" class="da-arrow"/>
+   <rect x="236" y="20" width="368" height="195" rx="12" class="da-box da-indigo"/>
+   <text x="420" y="48" text-anchor="middle" class="da-title">② Agent Runtime 运行时内核（策略 · 状态 · 预算守门人）</text>
+   <rect x="252" y="68" width="162" height="128" rx="8" class="da-chip"/>
+   <text x="333" y="94" text-anchor="middle" class="da-mono-b">Schema + 权限门禁</text>
+   <text x="333" y="118" text-anchor="middle" class="da-sub">• 校验参数类型与值域</text>
+   <text x="333" y="140" text-anchor="middle" class="da-sub">• 核验委托身份最小权限</text>
+   <text x="333" y="162" text-anchor="middle" class="da-sub">• 高危写操作人工审批签名</text>
+   <text x="333" y="182" text-anchor="middle" class="da-sub">• 步数/Token 预算硬熔断</text>
+   <rect x="426" y="68" width="162" height="128" rx="8" class="da-chip-hi"/>
+   <text x="507" y="94" text-anchor="middle" class="da-mono-b">持久状态机与幂等账本</text>
+   <text x="507" y="118" text-anchor="middle" class="da-sub">• 调外部工具前先落盘 op_id</text>
+   <text x="507" y="140" text-anchor="middle" class="da-sub">• 崩溃重启先查回执防双扣</text>
+   <text x="507" y="162" text-anchor="middle" class="da-sub">• 工作记忆 vs 权威源库分离</text>
+   <text x="507" y="182" text-anchor="middle" class="da-sub">• 全链路 Span 归因审计</text>
+   <path d="M608 118 L636 118" class="da-arrow"/>
+   <rect x="640" y="20" width="226" height="195" rx="12" class="da-box da-green"/>
+   <text x="753" y="48" text-anchor="middle" class="da-title">③ MCP 工具与隔离沙箱</text>
+   <rect x="656" y="68" width="194" height="60" rx="8" class="da-chip"/>
+   <text x="753" y="92" text-anchor="middle" class="da-mono-b">MCP Server 标准契约</text>
+   <text x="753" y="112" text-anchor="middle" class="da-sub">区分协议层报错与业务 isError</text>
+   <rect x="656" y="138" width="194" height="58" rx="8" class="da-chip"/>
+   <text x="753" y="162" text-anchor="middle" class="da-mono-b">MicroVM 代码沙箱</text>
+   <text x="753" y="180" text-anchor="middle" class="da-sub">禁出公网 · 限 CPU/内存/时长</text>
+  </svg>`,
+  codeTitle:'生产级 Agent 工具调用必守的“先落盘意图 → 校验权限 → 幂等执行”标准循环',
+  code:`def execute_tool_step(step_ctx, proposal):
+    # 1. 硬预算与 JSON Schema 预检（绝不把畸形参数或超步数请求发往下游）
+    assert step_ctx.turn < step_ctx.max_turns and validate_schema(proposal)
+    # 2. 服务端独立核验调用者委托令牌（绝不信任 Prompt 自称的管理员身份！）
+    require_delegated_permission(step_ctx.subject_token, proposal.tool, proposal.resource_id)
+    # 3. 绑定确定性操作号 op_id 先落盘意图，崩溃重放时优先命中历史回执，保证精确一次副作用
+    op_id = f"{step_ctx.run_id}:{step_ctx.turn}:{proposal.tool}"
+    if cached := ledger.get_receipt(op_id):
+        return cached
+    result = mcp_client.call_tool(proposal.tool, proposal.args, idempotency_key=op_id)
+    ledger.save_receipt(op_id, result)
+    return result`,
+  pillars:[
+   ['🍎 提议权与执行权严格分离','大模型只负责产出“想调哪个工具、传什么参数”的草稿（Proposal）；能否放行、用谁的凭据执行完全由确定性代码运行时裁决。'],
+   ['🍎 任务完成 ≠ 模型说“我已经改好了”','验收必须跳过模型的礼貌回复，直接向权威数据库/文件系统核对真实状态变更与审计回执！'],
+   ['🍎 流式工具参数必须收齐再验','SSE 流式输出函数参数时，半截未闭合 JSON 绝对禁止边收边触发真实写操作，必须等块结束校验完整 Schema 后再放行。'],
+   ['❌ 致命反模式 vs ✅ 工业红线','反模式：把数据库超级账号配给 Agent 靠系统提示词写“请只查当前用户数据”；红线：按当次用户会话签发最小只读/行级作用域短期令牌！']
+  ]
+ }
+};
+
+function initChapterVideoTheater(article,chapterId,injected,signal){
+ const sceneId=chapterId&&chapterAnimatedScenes[chapterId];
+ const sec1=article?.querySelector('#section-1');
+ if(!sceneId||!sec1||typeof sec1.appendChild!=='function')return;
+ article.querySelectorAll('.chapter-video-card').forEach(el=>el.remove());
+
+ const isS2=/^[ACG](0[7-9]|10)$/.test(sceneId);
+ const seasonLabel=isS2?'第二季进阶图解课':'第一季核心图解课';
+ const fullUrl=hostedPath('/courses/#'+sceneId+'/0');
+ const embedUrl=hostedPath('/courses/?embed=1&autostart=1#'+sceneId+'/0');
+ const h1Text=(article.querySelector('h1')?.textContent||'本章核心机制').trim();
+
+ const card=document.createElement('section');
+ card.className='chapter-video-card';
+ card.setAttribute('aria-label','本章配套 16:9 配音动画视频剧场');
+ card.innerHTML='<div class="cvc-bar">'+
+  '<div class="cvc-meta"><span class="cvc-badge">🎬 16:9 配音视频课 · '+escapeHTML(sceneId)+'</span><strong>'+escapeHTML(seasonLabel)+'：边听边看 3 分钟吃透本章动态流转</strong></div>'+
+  '<a class="cvc-ext" href="'+escapeHTML(fullUrl)+'">全屏剧场 ↗</a></div>'+
+  '<div class="cvc-stage" data-cvc-stage>'+
+  '<button type="button" class="cvc-poster" data-cvc-play aria-label="在本页直接播放 '+escapeHTML(sceneId)+' 配音动画视频课">'+
+  '<span class="cvc-play-ring" aria-hidden="true">▶</span>'+
+  '<span class="cvc-poster-title">'+escapeHTML(h1Text)+'</span>'+
+  '<span class="cvc-poster-sub">点击免跳转直接播放 · 真人感中文语音导讲 + 16:9 分步矢量动画 + 逐句同步字幕</span>'+
+  '</button></div>';
+
+ card.querySelector('[data-cvc-play]')?.addEventListener('click',()=>{
+  const stage=card.querySelector('[data-cvc-stage]');
+  if(!stage)return;
+  stage.classList.add('is-playing');
+  stage.innerHTML='<iframe class="cvc-iframe" src="'+escapeHTML(embedUrl)+'" title="'+escapeHTML(sceneId+' '+h1Text+' 配音动画视频课')+'" allow="autoplay; fullscreen"></iframe>';
+ },{signal});
+
+ sec1.appendChild(card);
+ injected.push(card);
+}
+
+function initChapterDeepWalkthrough(article,chapterId,injected,signal){
+ const spec=chapterId&&chapterDeepWalkthroughs[chapterId];
+ const sec1=article?.querySelector('#section-1');
+ if(!spec||!sec1||typeof sec1.after!=='function')return;
+ article.querySelectorAll('.deep-walkthrough-section').forEach(el=>el.remove());
+
+ const sec=document.createElement('section');
+ sec.className='deep-walkthrough-section';
+ sec.setAttribute('aria-label',spec.title);
+ const pillarsHTML=spec.pillars.map(([k,v])=>'<div class="dw-pillar"><strong>'+escapeHTML(k)+'</strong><p>'+escapeHTML(v)+'</p></div>').join('');
+ sec.innerHTML='<div class="dw-head"><span class="dw-eyebrow">INDUSTRIAL END-TO-END DEEP DIVE · 工业级全链路深度精讲</span><h3>'+escapeHTML(spec.title)+'</h3><p>'+escapeHTML(spec.lead)+'</p></div>'+
+  '<figure class="dw-figure">'+spec.svg+'<figcaption>图：工业界生产规格端到端数据流、模块边界与性能瓶颈全景对照</figcaption></figure>'+
+  '<div class="code-block"><div class="code-head"><span>'+escapeHTML(spec.codeTitle)+'</span></div><pre><code>'+escapeHTML(spec.code)+'</code></pre></div>'+
+  '<div class="dw-pillars">'+pillarsHTML+'</div>';
+
+ sec1.after(sec);
+ initCodeBlockPolish(sec);
+ injected.push(sec);
+}
+
+function initTrackEntryCockpit(article,signal){
+ const overview=article?.querySelector(':scope > .track-entry-overview');
+ if(!overview||typeof overview.appendChild!=='function')return;
+ overview.querySelectorAll('.track-cockpit-strip').forEach(el=>el.remove());
+ const trackKey=overview.querySelector('h2[id^="track-overview-"]')?.id.replace('track-overview-','')||'cloud';
+ const sceneMap={cloud:'C01',ai:'A01',agent:'G01'};
+ const {done}=collectChapterStatus();
+ const seen=new Set(),chapters=[];
+ for(const a of document.querySelectorAll('.sidebar details a[href*="/article/"]')){
+  if(a.closest('summary'))continue;
+  const id=new URL(a.href,location.href).pathname.match(/\/article\/([a-z0-9-]+)\/?$/)?.[1];
+  if(!id||seen.has(id))continue;
+  seen.add(id);
+  const title=a.textContent.trim().split(/[：:]/)[0].trim();
+  chapters.push({id,href:a.getAttribute('href'),title});
+ }
+ const readCount=chapters.filter(c=>done.has(c.id)).length;
+ const remMins=chapters.filter(c=>!done.has(c.id)).reduce((s,c)=>s+(chapterReadingMinutes[c.id]||15),0);
+ const nextUnread=chapters.find(c=>!done.has(c.id));
+ const pct=chapters.length?Math.round(readCount/chapters.length*100):0;
+
+ const strip=document.createElement('div');
+ strip.className='track-cockpit-strip';
+ strip.innerHTML='<div class="tc-top"><strong>本方向学习进度：已掌握 '+readCount+' / '+chapters.length+' 章（'+pct+'%）</strong>'+
+  '<span>'+(remMins>0?'预计剩余主干阅读约 '+Math.max(1,Math.round(remMins/60*10)/10)+' 小时':'🎉 本方向全部章节已通关！')+'</span></div>'+
+  '<div class="metric-bar"><i style="width:'+pct+'%"></i></div>'+
+  '<div class="tc-actions">'+
+  (readCount>0&&nextUnread?'<a class="tc-btn primary" href="'+escapeHTML(nextUnread.href)+'">🚀 继续下一未读章：'+escapeHTML(nextUnread.title)+' →</a>':'')+
+  '<a class="tc-btn" href="'+escapeHTML(hostedPath('/courses/?scene='+(sceneMap[trackKey]||'C01')))+'">🎬 看本方向 10 幕动画图解课 ↗</a>'+
+  '<button type="button" class="tc-btn" data-tc-toolkit>🧮 显存·容量速算尺</button>'+
+  '<button type="button" class="tc-btn" data-tc-glossary>术语词典</button></div>';
+ overview.appendChild(strip);
+ strip.querySelector('[data-tc-toolkit]')?.addEventListener('click',()=>openInfraToolkitDialog(trackKey==='cloud'?'cloud':'ai'),{signal});
+ strip.querySelector('[data-tc-glossary]')?.addEventListener('click',()=>openGlossaryDialog(''),{signal});
+ signal?.addEventListener?.('abort',()=>strip.remove(),{once:true});
+}
+
+function initReadableArticleFlow(article,toolbar,signal){
+ if(!article||typeof article.querySelectorAll!=='function')return;
+ const isDesktop=typeof window.innerWidth!=='number'||window.innerWidth>650;
+ const compactPref=readStore('infraguide-compact-details',false)===true;
+ const candidates=[...article.querySelectorAll('.article-section details:not(.article-case):not(.lecture-map-details), details.concept-review, details.references')].filter(d=>{
+  const sum=(d.querySelector(':scope > summary')?.textContent||'').trim();
+  if(!sum)return false;
+  if(/展开参考答案|展开推理|留下本章阅读记录|分享这一章|展开完整\s*\S+\.(py|sh|go|yaml|sql|js|ts|cu)|选读实战|本章实战与验收/.test(sum))return false;
+  return true;
+ });
+ function applyUnfold(unfold){
+  for(const d of candidates){
+   d.open=unfold;
+   d.classList.toggle('editorial-unfolded',unfold);
+  }
+ }
+ if(isDesktop&&!compactPref)applyUnfold(true);
+
+ const disp=toolbar?.querySelector('.reading-display');
+ if(disp&&candidates.length>0&&!disp.querySelector('[data-reader-unfold]')){
+  const btn=document.createElement('button');
+  btn.type='button';
+  btn.dataset.readerUnfold='1';
+  let unfolded=isDesktop&&!compactPref;
+  const syncBtn=()=>{
+   btn.setAttribute('aria-pressed',String(unfolded));
+   btn.textContent=unfolded?'收起推导':'展开推导';
+   btn.title=unfolded?'收起正文中展开的算例与延伸小节':'一键展开正文全部推导算例与参考资料';
+  };
+  syncBtn();
+  btn.addEventListener('click',()=>{
+   unfolded=!unfolded;
+   writeStore('infraguide-compact-details',!unfolded);
+   applyUnfold(unfolded);
+   syncBtn();
+  },{signal});
+  disp.prepend(btn);
+  signal?.addEventListener?.('abort',()=>btn.remove(),{once:true});
+ }
+}
 
 function initChapterMicroSim(article,chapterId,injected,signal){
  const simKey=chapterId&&chapterMicroSimMap[chapterId];
@@ -3670,7 +4506,9 @@ function initReadingComfort(){
  const targets=new Map(navLinks.map(link=>[link,linkTarget(link)]));
  const updateProgress=initReadingProgress(article,toolbar,signal);
  const rememberPosition=initReadingResume(toolbar,sections,signal);
+ initReadableArticleFlow(article,toolbar,signal);
  initChapterCompass(article,toolbar,signal);
+ initTrackEntryCockpit(article,signal);
  initLectureEnhancements(article,signal);
  initCodeBlockPolish(article);
  initInlineGlossary(article,signal);
@@ -3687,6 +4525,40 @@ function initReadingComfort(){
   if(optional)active=optional.section.id;
   for(const {link,caseBody} of directoryCaseLinks)link.hidden=!caseBody.open;
   updateProgress();
+  const mainSecs=sections.filter(s=>/^section-\d+$/.test(s.id));
+  if(mainSecs.length){
+   const passedIds=new Set();
+   for(const s of mainSecs){if(s.getBoundingClientRect().top<=edge+120)passedIds.add(s.id);}
+   const tocBox=document.querySelector('.toc');
+   if(tocBox){
+    let badge=tocBox.querySelector('.toc-read-meter');
+    if(!badge){
+     badge=document.createElement('div');
+     badge.className='toc-read-meter';
+     const h=tocBox.querySelector('h2, .toc-title, strong')||tocBox.firstElementChild;
+     if(h?.after)h.after(badge);else tocBox.prepend(badge);
+    }
+    badge.textContent='本页已读 '+passedIds.size+' / '+mainSecs.length+' 节';
+    badge.classList.toggle('is-complete',passedIds.size===mainSecs.length);
+    for(const link of navLinks){
+     const tid=targets.get(link);
+     if(tid&&/^section-\d+$/.test(tid))link.classList.toggle('is-section-read',passedIds.has(tid));
+    }
+   }
+   const lastSec=mainSecs[mainSecs.length-1];
+   if(window.scrollY>180&&lastSec&&lastSec.getBoundingClientRect().bottom<=window.innerHeight+160){
+    const chId=canonicalChapterFromPath(documentPathname());
+    if(chId&&!article.dataset.autoMarkedRead){
+     article.dataset.autoMarkedRead='1';
+     const prog=readStore('cloudinfra-progress',{});
+     if(prog&&typeof prog==='object'&&!prog[chId]){
+      prog[chId]=true;
+      writeStore('cloudinfra-progress',prog);
+      if(sidebar)syncSidebarProgress(sidebar);
+     }
+    }
+   }
+  }
   if(active===lastActive)return;lastActive=active;
   if(window.scrollY>0)rememberPosition(active);
   for(const link of navLinks){

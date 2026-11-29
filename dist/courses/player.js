@@ -227,7 +227,10 @@
   let recording = false;
   let visualOnly = false;
   let headlessRender = false;
-  let instructor = new URL(location.href).searchParams.get('mode') === 'instructor';
+  const urlParams = new URL(location.href).searchParams;
+  const isEmbed = urlParams.get('embed') === '1';
+  if (isEmbed) document.documentElement.classList.add('is-embed');
+  let instructor = urlParams.get('mode') === 'instructor';
   let timer = null;
   let toastTimer = null;
   let pilotIdx = 0;
@@ -2938,9 +2941,10 @@
   if ($('speed-cycle')) $('speed-cycle').textContent = speedLabel(playbackRate());
   if ($('voice')) { $('voice').setAttribute('aria-pressed', String(speaking)); $('voice').textContent = speaking ? '配音开' : '静音'; }
   bindMediaSession();
-  const resume = resumeTarget();
+  const resume = isEmbed ? null : resumeTarget();
   if (resume) history.replaceState(null, '', `${location.pathname}${location.search}#${resume.id}/${Math.max(0, Number(resume.step) || 0)}`);
   readHash();
   if (resume) toast(`已回到上次位置：${current().id} · ${current().title}，可从目录换课。`);
   requestAnimationFrame(resizeStage);
+  if (isEmbed && urlParams.get('autostart') === '1') setTimeout(() => { if (!playing) setPlaying(true); }, 140);
 })();

@@ -1,0 +1,184 @@
+{
+  "program": "InfraGuide Continuous Text Content Maturity & Narrated Video Course Construction",
+  "updated_at": "2026-11-29T18:55:00+08:00",
+  "cadence_cron": "*/30 * * * *",
+  "principles": [
+    "100% native original InfraGuide content and visuals — never link or associate external third-party open-source repositories.",
+    "Every chapter receives AIInfraGuide-grade industrial depth: bespoke multi-tier vector SVG architecture diagram + macOS production tensor/command trace block + structured engineering pillars + open unfolded derivations.",
+    "Every new animated video lesson includes 4 structured steps, bespoke 1040x540 vector stage renderer, real macOS Tingting -16 LUFS AAC (.m4a) voiceover + beat-synced timelines.json, and lights up the inline 16:9 chapter video card.",
+    "Every scheduled wave must pass verify-reader-comfort.py, verify-course-playback.py, and all 158 checks in check-all.cjs --pages before pushing to GitHub Pages."
+  ],
+  "text_maturity": {
+    "total_chapters": 78,
+    "completed_deep_walkthrough_chapters": [
+      "transformer-model",
+      "cloud-overview",
+      "gpu-memory",
+      "model-serving",
+      "kubernetes-basics",
+      "agent-runtime"
+    ],
+    "pending_batches": [
+      {
+        "batch_id": "text-batch-2",
+        "title": "AI 模型计算与算子核心章（A1 剩余 10 章）",
+        "chapters": [
+          "tokenization-embedding",
+          "attention-mechanics",
+          "transformer-block",
+          "position-encoding",
+          "autograd-training",
+          "gpu-execution",
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "batch_id": "text-batch-3",
+        "title": "分布式训练与集群容错（A1.12 + A2 全部 9 章）",
+        "chapters": [
+          "moe-routing",
+          "gpu-cluster",
+          "distributed-training",
+          "ddp-code",
+          "training-communication",
+          "data-pipeline",
+          "multinode-lab",
+          "checkpoint-recovery",
+          "training-performance"
+        ]
+      },
+      {
+        "batch_id": "text-batch-4",
+        "title": "AI 平台调度与推理优化（A3 剩余 8 章）",
+        "chapters": [
+          "training-platform",
+          "gpu-scheduling",
+          "kubernetes-training",
+          "inference-performance",
+          "quantization-serving",
+          "speculative-decoding",
+          "ai-lifecycle",
+          "training-lab"
+        ]
+      },
+      {
+        "batch_id": "text-batch-5",
+        "title": "系统前置基础、计算与云网络（P0 + C1 + C2 共 9 章）",
+        "chapters": [
+          "linux-resource",
+          "virtual-memory-oom",
+          "concurrency-pools",
+          "distributed-systems",
+          "cloud-compute",
+          "vpc-network",
+          "network-diagnosis",
+          "tcp-event-loop",
+          "training-storage"
+        ]
+      },
+      {
+        "batch_id": "text-batch-6",
+        "title": "数据库、缓存与存储高可用（C3 全部 5 章 + C4 前 4 章）",
+        "chapters": [
+          "cache-consistency",
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication",
+          "container-runtime",
+          "k8s-workloads",
+          "scheduling-resources",
+          "k8s-networking"
+        ]
+      },
+      {
+        "batch_id": "text-batch-7",
+        "title": "Kubernetes 进阶、Serverless 与平台工程（C4 后 4 章 + C5 + C6 + C7）",
+        "chapters": [
+          "k8s-storage",
+          "config-secrets",
+          "k8s-autoscaling",
+          "control-plane-consensus",
+          "serverless-execution",
+          "message-delivery",
+          "delivery",
+          "terraform-state",
+          "gitops-reconciliation",
+          "iam-security"
+        ]
+      },
+      {
+        "batch_id": "text-batch-8",
+        "title": "SRE 可观测容灾、Agent 全栈与综合实战（C8 + C9 + G1.1..G10 + S1..S3 共 17 章）",
+        "chapters": [
+          "elasticity",
+          "slo",
+          "observability",
+          "incident",
+          "resilience",
+          "mcp-protocol",
+          "agent-security",
+          "agent-sandbox",
+          "agent-recovery",
+          "agent-memory",
+          "agent-evaluation",
+          "durable-workflows",
+          "agent-retrieval",
+          "agent-observability",
+          "kairo-practice",
+          "cloud-service-lab",
+          "production-readiness"
+        ]
+      }
+    ]
+  },
+  "video_construction": {
+    "completed_decks": {
+      "lessons_s1": 18,
+      "season2": 12,
+      "overview": 30,
+      "inline_chapter_video_embed": true
+    },
+    "pending_season3_batches": [
+      {
+        "batch_id": "video-batch-1",
+        "title": "第三季 · 首批 6 节配音动画课（A11-A12 / C11-C12 / G11-G12）",
+        "scenes": [
+          { "id": "A11", "chapter": "flash-attention-io", "topic": "FlashAttention 分块 SRAM 与在线 Softmax 重定标" },
+          { "id": "A12", "chapter": "checkpoint-recovery", "topic": "PyTorch DCP 分布式异步快照与两阶段原子存档" },
+          { "id": "C11", "chapter": "virtual-memory-oom", "topic": "Page Cache 回收、Working Set 与 OOM Exit 137" },
+          { "id": "C12", "chapter": "control-plane-consensus", "topic": "etcd Raft 多数派提交、网络分区防脑裂与乐观锁" },
+          { "id": "G11", "chapter": "mcp-protocol", "topic": "MCP JSON-RPC 协议分层、流式收齐与错误边界" },
+          { "id": "G12", "chapter": "agent-retrieval", "topic": "BM25+向量混合检索 RRF 与交付前 ACL 权限复检" }
+        ]
+      },
+      {
+        "batch_id": "video-batch-2",
+        "title": "第三季 · 第二批 6 节配音动画课（A13-A14 / C13-C14 / G13-G14）",
+        "scenes": [
+          { "id": "A13", "chapter": "moe-routing", "topic": "MoE 稀疏专家 Top-K 路由、容量因子与负载均衡" },
+          { "id": "A14", "chapter": "speculative-decoding", "topic": "草稿小模型并行猜词与目标大模型单步无损拒绝采样" },
+          { "id": "C13", "chapter": "mysql-recovery", "topic": "InnoDB Undo MVCC 与 Redo/Binlog 两阶段崩溃恢复" },
+          { "id": "C14", "chapter": "k8s-workloads", "topic": "滚动发布 Endpoints 异步摘流与 preStop 零中断排空" },
+          { "id": "G13", "chapter": "agent-sandbox", "topic": "MicroVM 代码执行沙箱、网络白名单与配额隔离" },
+          { "id": "G14", "chapter": "agent-observability", "topic": "多轮 Agent 分布式 Span、前缀缓存省钱与预算熔断" }
+        ]
+      },
+      {
+        "batch_id": "video-batch-3",
+        "title": "第三季 · 第三批 6 节配音动画课（A15-A16 / C15-C16 / G15-G16）",
+        "scenes": [
+          { "id": "A15", "chapter": "gpu-scheduling", "topic": "Kueue Gang Scheduling 整组原子准入防占卡死锁" },
+          { "id": "A16", "chapter": "quantization-serving", "topic": "FP8 / AWQ 权重量化、分组缩放因子与吐字加速" },
+          { "id": "C15", "chapter": "cache-consistency", "topic": "旁路缓存并发旧值回填、Singleflight 与租约防击穿" },
+          { "id": "C16", "chapter": "slo", "topic": "跨实例直方图分位数聚合与双窗口 14.4x 燃烧率告警" },
+          { "id": "G15", "chapter": "agent-evaluation", "topic": "Agent 离线基准集、轨迹断言与幻觉引用核验" },
+          { "id": "G16", "chapter": "kairo-practice", "topic": "Kairo 生产接入：节点失联租约围栏接管与四维适航验收" }
+        ]
+      }
+    ]
+  }
+}

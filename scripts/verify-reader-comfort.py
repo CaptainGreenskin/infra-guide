@@ -108,6 +108,11 @@ def check(page, base: str, article: str, label: str) -> None:
         assert page.locator('.micro-sim-card').is_visible(), (label, article, 'micro-sim visible')
         page.click('[data-msim-step="1"]')
         assert page.locator('[data-msim-step="1"].active').count() == 1, (label, article, 'micro-sim step switch')
+    if article in ('transformer-model', 'agent-runtime'):
+        assert page.locator('.chapter-video-card').is_visible(), (label, article, 'inline chapter video card')
+        assert page.locator('.deep-walkthrough-section').is_visible(), (label, article, 'industrial deep walkthrough')
+    if label == 'chrome desktop':
+        assert page.locator('.toc-read-meter').is_visible(), (label, article, 'toc read meter')
     page.evaluate('window.scrollTo(0, 700)')
     page.wait_for_timeout(120)
     assert page.evaluate("document.querySelector('.back-to-top-btn')?.classList.contains('is-visible')"), (label, article, 'back-to-top visible')
@@ -172,6 +177,11 @@ def check_workbench(page, base: str, label: str) -> None:
     assert page.locator('.reading-toolbar [data-open-glossary]').is_visible(), (label, 'module glossary btn')
     # Check Interview flashcard controls & Search instant glossary hit
     page.goto(base + '/interview/', wait_until='networkidle')
+    page.click('[data-interview-flashcard]')
+    assert page.locator('.flashcard-deck-panel').is_visible(), (label, 'interview flashcard deck open')
+    page.click('[data-fc-reveal]')
+    assert page.locator('.fc-answer').is_visible(), (label, 'interview flashcard answer reveal')
+    page.click('[data-fc-close]')
     page.click('[data-interview-expand]')
     open_details = page.evaluate("[...document.querySelectorAll('.interview-card details')].filter(d => d.open).length")
     assert open_details == 12, (label, 'interview expand all', open_details)

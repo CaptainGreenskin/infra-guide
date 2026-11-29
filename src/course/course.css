@@ -1345,6 +1345,13 @@ body.recording .mobile-companion { display: none !important; }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
 }
 
+html.is-embed body { height: 100vh; height: 100dvh; min-height: 0; overflow: hidden; }
+html.is-embed .course-header, html.is-embed .course-footer, html.is-embed #pilots, html.is-embed #record-mode, html.is-embed #visual-only, html.is-embed #notes-toggle { display: none !important; }
+html.is-embed .dock-group:has(> #pilots) { display: none !important; }
+html.is-embed .course-layout { padding: 6px 8px 50px; flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; }
+html.is-embed .player-dock { bottom: 5px; padding: 3px 8px; gap: 5px; }
+html.is-embed .player-dock kbd { display: none; }
+
 @media print {
   body { background: white; color: black; display: block; }
   .course-header, #course-app, .player-dock, .course-footer, .course-status, .record-exit, dialog { display: none !important; }
