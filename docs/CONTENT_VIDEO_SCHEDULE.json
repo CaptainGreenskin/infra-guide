@@ -1,6 +1,6 @@
 {
   "program": "InfraGuide Continuous Text Content Maturity & Narrated Video Course Construction",
-  "updated_at": "2026-11-29T22:17:00+08:00",
+  "updated_at": "2026-11-29T22:48:00+08:00",
   "cadence_cron": "*/30 * * * *",
   "principles": [
     "100% native original InfraGuide content and visuals — never link or associate external third-party open-source repositories.",
@@ -71,33 +71,26 @@
       "delivery",
       "terraform-state",
       "gitops-reconciliation",
-      "iam-security"
+      "iam-security",
+      "elasticity",
+      "slo",
+      "observability",
+      "incident",
+      "resilience",
+      "mcp-protocol",
+      "agent-security",
+      "agent-sandbox",
+      "agent-recovery",
+      "agent-memory",
+      "agent-evaluation",
+      "durable-workflows",
+      "agent-retrieval",
+      "agent-observability",
+      "kairo-practice",
+      "cloud-service-lab",
+      "production-readiness"
     ],
-    "pending_batches": [
-      {
-        "batch_id": "text-batch-8",
-        "title": "SRE 可观测容灾、Agent 全栈与综合实战（C8 + C9 + G1.1..G10 + S1..S3 共 17 章）",
-        "chapters": [
-          "elasticity",
-          "slo",
-          "observability",
-          "incident",
-          "resilience",
-          "mcp-protocol",
-          "agent-security",
-          "agent-sandbox",
-          "agent-recovery",
-          "agent-memory",
-          "agent-evaluation",
-          "durable-workflows",
-          "agent-retrieval",
-          "agent-observability",
-          "kairo-practice",
-          "cloud-service-lab",
-          "production-readiness"
-        ]
-      }
-    ]
+    "pending_batches": []
   },
   "video_construction": {
     "completed_decks": {
@@ -128,5 +121,6 @@
       ]
     },
     "pending_season3_batches": []
-  }
+  },
+  "status": "COMPLETED_100_PERCENT"
 }
