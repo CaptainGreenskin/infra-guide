@@ -1,0 +1,85 @@
+{
+  "reviewed_on": "2026-11-29",
+  "base_source_commit": "88659cc702e5dfe503e96a6208efe3c793e6b186",
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_EDITORIAL_LECTURE_UX_2026-11-29.json": "0b409dd6ea270867990ebfdb3c2309f6429036ec0df646d1ad04826e7862d1ca"
+  },
+  "source_revisions": {
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "e05812df934c1c689e3c466deeb4a4d2c8f9d00ef018a53adba002417efee498",
+      "reviewed_sha256": "dcb1ff0f5d700a6d373f14293df2b3ab9b2be7febd11052542374e45e3925664",
+      "scope": "Regenerated in Wave 4 full-site editorial & visual upgrade."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "2763a5531b9d0d07d3e241315cd1e98cbf05e403312a6fd56501622e949f3959",
+      "reviewed_sha256": "7530154d8d51301dd7c1376795acfe26886d160bb6bcf2e94b426fed540dc4c3",
+      "scope": "Regenerated in Wave 4 full-site editorial & visual upgrade."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "c4ed9512c092fa204420f08ddc9239894849a8a472d7f7f2d5b8611f834b7c4e",
+      "reviewed_sha256": "28e7ae4c166c7669c543a6bd1b4751c3b5901f073c422471e17a2c6d6e2826fe",
+      "scope": "Regenerated in Wave 4 full-site editorial & visual upgrade."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "19e2a95836cf762003a9b726c65ad632bbd580b2557ece21c19479de4c9698e1",
+      "reviewed_sha256": "736bf1ddfa855f6e5ffc51035e8b1eb28a2b81f3ea2edc14bbe5d099cb583468",
+      "scope": "Regenerated in Wave 4 full-site editorial & visual upgrade."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "763838091448910d26bc951eab616fa88a5bd5ce27737aee534cfd782b00ef44",
+      "reviewed_sha256": "aff5e7b94a026b5027f2b6c96822f96e05bce7583f8463351f81de0b656ecfda",
+      "scope": "Regenerated in Wave 4 full-site editorial & visual upgrade."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "a56fdb4d825efa55f3c363c435f79b3fc4a3ccb5fb115b9f80139b33f6d019a7",
+      "reviewed_sha256": "04f3081f53f38062befe6333c771b6350c6af846ef47cbb70226df4d0d31c5be",
+      "scope": "Regenerated in Wave 4 full-site editorial & visual upgrade."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "c3316c23e7b7b1e8f303e095250bb1b28ff4f300dbf1e97d526ca1eac3d1e6ff",
+      "reviewed_sha256": "3878bd8937c1ee9774f3362e169a60b19aff963d3bfe4ceb02a5064a221d8abb",
+      "scope": "Regenerated in Wave 4 full-site editorial & visual upgrade."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "35d2c6e8c359ae221aa0f64380fdf9608d189c310e54e99beb3384161e4f8bcc",
+      "reviewed_sha256": "293e822243b6fe924fa5b185ae2699d2c9b70d457b20a60d4afa091d8895f781",
+      "scope": "Regenerate lightweight article reader runtime and search shards."
+    },
+    "dist/reading-comfort.css": {
+      "previous_sha256": "fc139c4528782da2bcd64a5e96835c7d1fd875d6c275acac960280ccc27e232f",
+      "reviewed_sha256": "ecae136e40a95b67af3b0a6c8f25cd851cef3eb9c335584fe392d47dfe6beeb8",
+      "scope": "Add homepage square architectural grid & ambient glow, brand gradient, and dual-theme (airy light / deep dark) syntax-highlighted code blocks with non-copyable line numbers."
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "f1ddab7ddce8ed9d874b8d8ff69062cb9ea85e52a64a63820d0fb232c07ce6f3",
+      "reviewed_sha256": "85debee932eaea0b87efbd2f697d561a7316122319c730c7854c8dba6b2688e5",
+      "scope": "Expand engineering lecture primers, everyday analogies, industrial mapping tables, and section optimization callouts to all 78/78 chapters, plus lossless client-side code syntax highlighting and line numbers."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "275cb0e985792b223dc9d7ebb6eb1c74dd14b307b1106b4facad37d0144e4122",
+      "reviewed_sha256": "9fc9b14a5e695cd0660cce32df1c09f4b45fc149c82b990091dd0e0764175a48",
+      "scope": "Regenerate complete runtime bundle manifest."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "e33a06be87db785d30d7890de246fd3220f44bfec808ee983813a58d8eda97b9",
+      "reviewed_sha256": "c22efdcc520bda46f81daf770493708999a35337cecd0b67e4821470a19e95a2",
+      "scope": "Regenerated after 78-chapter lecture primer and code syntax highlighting upgrades."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "6c7b40af18198e9a6653508486471dbc8b553bd365b514c23051289d66250f6a",
+      "reviewed_sha256": "fbdf9c3ed1402099c49abedcb31977814bf92e3cbd92a53ee81ca0e66a0f05c9",
+      "scope": "Regenerate static reading publication fingerprint after Wave 4 full-site editorial & code UX upgrades."
+    },
+    "scripts/verify-reader-comfort.py": {
+      "previous_sha256": "d1122bb78a75734a0ef545cd3afb7dde5b528f6366e380e812db5d33e72e6434",
+      "reviewed_sha256": "b58f7b8f65f5e509f443ab9b0fbf77a54318dce4e81e7658f8b83053d40ad4d1",
+      "scope": "Assert lecture primers, analogies, mapping tables, optimization callouts, and code block syntax polish across all tested tracks on Chrome and WebKit."
+    }
+  },
+  "review_scope": {
+    "feature": "Wave 4 full-site 78/78 chapter coverage of engineering lecture primers, analogies, industrial mapping tables & inline optimization callouts, plus dual-theme syntax-highlighted code blocks with line numbers and homepage grid glow",
+    "unchanged_articles": 78,
+    "unchanged_article_objects": true
+  }
+}

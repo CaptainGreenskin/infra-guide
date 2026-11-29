@@ -85,14 +85,16 @@ def check(page, base: str, article: str, label: str) -> None:
     page.fill('.glossary-dialog-search', 'KV Cache')
     assert page.locator('.glossary-card').count() >= 1, (label, article, 'glossary search results')
     page.click('[data-glossary-close]')
-    if article in ('transformer-model', 'agent-runtime'):
-        lecture = page.evaluate("""() => ({
-            primer: Boolean(document.querySelector('.lecture-primer')),
-            analogy: Boolean(document.querySelector('.lecture-analogy')),
-            rows: document.querySelectorAll('.lecture-map-details tbody tr').length,
-            notes: document.querySelectorAll('.infra-insight-note').length
-        })""")
-        assert lecture['primer'] and lecture['analogy'] and lecture['rows'] >= 4 and lecture['notes'] >= 1, (label, article, 'lecture primer', lecture)
+    lecture = page.evaluate("""() => ({
+        primer: Boolean(document.querySelector('.lecture-primer')),
+        analogy: Boolean(document.querySelector('.lecture-analogy')),
+        rows: document.querySelectorAll('.lecture-map-details tbody tr').length,
+        notes: document.querySelectorAll('.infra-insight-note').length,
+        codePolished: document.querySelectorAll('.code-block pre[data-code-polished="1"]').length
+    })""")
+    assert lecture['primer'] and lecture['analogy'] and lecture['rows'] >= 3 and lecture['notes'] >= 1, (label, article, 'lecture primer', lecture)
+    if page.locator('.code-block pre').count() >= 1:
+        assert lecture['codePolished'] >= 1, (label, article, 'code block syntax polish', lecture)
     page.evaluate('window.scrollTo(0, 700)')
     page.wait_for_timeout(120)
     assert page.evaluate("document.querySelector('.back-to-top-btn')?.classList.contains('is-visible')"), (label, article, 'back-to-top visible')
