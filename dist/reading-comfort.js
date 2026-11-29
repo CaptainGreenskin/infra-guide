@@ -6344,6 +6344,536 @@ ipvsadm -Ln -t 10.96.8.12:8080`,
    ['🍎 gRPC 长连接打在 ClusterIP 上会导致严重的负载不均！','ClusterIP 是 L4 连接级负载均衡，gRPC 在单条 HTTP/2 长连接上复用成千上万个请求，扩容出来的新 Pod 一滴流量都分不到；必须用 Headless Service 客户端负载均衡或 L7 Envoy 代理。'],
    ['❌ 默认命名空间全互通裸奔 vs ✅ NetworkPolicy 默认拒绝 + 白名单微隔离','多租户生产集群必须下发 Default-Deny NetworkPolicy，防止一个边缘前端容器被攻破后横向扫描内网数据库。']
   ]
+ } ,
+ 'k8s-storage':{
+  title:'端到端工业级实景拆解：为什么 PVC 绑好了 Pod 却永远卡在 ContainerCreating？跨可用区拓扑死锁与 CSI 挂载全链路',
+  lead:'云盘（EBS/云硬盘）是有严格物理可用区归属的“重力资源”！如果 StorageClass 误用默认的 Immediate 立即绑定模式，云盘在可用区 A 创建完，Pod 却因节点亲和或余量被调度到可用区 B，就会陷入永远挂不上的跨区拓扑死锁。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="Kubernetes StorageClass 延迟绑定防跨可用区死锁、CSI 两阶段挂载与快照恢复全图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-amber"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 经典跨 AZ 死锁 vs 延迟绑定</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">Immediate 盲建盘在 Zone-A ❌</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">Pod 只能落 Zone-B → 跨区云盘无法挂载死锁！</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip-hi"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">WaitForFirstConsumer 延迟绑定 ✅</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">先由调度器拍板选定节点，再在同 AZ 建盘</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-blue"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② CSI 控制面挂载 + 节点格式化</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">Attach: 调云 API 挂到宿主机 /dev/nvme1</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">注意单机最多挂盘数限制与 RWO 独占锁冲突！</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip-hi"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">Mount: mkfs.ext4 → bind 进容器目录</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">fsGroupChangePolicy: OnRootMismatch 免慢扫</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 防误删回收策略与在线扩容</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip-hi"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">reclaimPolicy: Retain 铁律</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">误删 PVC 绝不连带销毁底层生产云盘数据！</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">VolumeSnapshot + 在线扩容 ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">allowVolumeExpansion: true 零停机涨容量</text>
+  </svg>`,
+  codeTitle:'生产有状态工作负载黄金 StorageClass 定义（防跨可用区死锁 + 防删 PVC 毁库 + 百万小文件秒级启动）',
+  code:`apiVersion: storage.k8s.io/v1
+kind: StorageClass
+metadata:
+  name: prod-nvme-retain
+provisioner: ebs.csi.aws.com
+volumeBindingMode: WaitForFirstConsumer   # 核心：等 Pod 调度落定宿主机后再同可用区建盘！
+reclaimPolicy: Retain                     # 铁律：防止手滑 kubectl delete pvc 直接把生产库物理销毁！
+allowVolumeExpansion: true                # 允许线上直接改大 PVC requests.storage 热扩容文件系统
+parameters:
+  type: gp3
+  fsType: ext4`,
+  pillars:[
+   ['🍎 ReadWriteOnce（RWO）云盘滚动更新卡住 Multi-Attach Error 怎么破？','Deployment 默认先起新副本再杀旧副本，若新副本调度到了另一台宿主机，独占型 RWO 云盘拒绝双机同挂就会卡死！有状态单盘服务要么用 StatefulSet，要么把策略改为 Recreate。'],
+   ['🍎 百万文件卷导致 Pod 启动卡死 10 分钟：必配 OnRootMismatch','默认 kubelet 每次启动都会递归 chown 遍历整个持久卷里的几百万个文件改权限；加上 securityContext.fsGroupChangePolicy: OnRootMismatch 后只有根目录权限不符才改一次，启动秒成！'],
+   ['🍎 宿主机断电失联时有状态 Pod 为何卡在 Terminating 无法漂移？','为了防止原节点假死还在往云盘写脏数据造成双写损坏，K8s 默认死等原节点确认卸载后才敢在别处重挂，切勿盲目加 --force --grace-period=0 硬删有状态 Pod。'],
+   ['❌ 拿默认 Delete 回收策略跑生产数据库 vs ✅ Retain + 定期快照克隆验证','动态供给默认常为 Delete，命名空间一清理底层云盘灰飞烟灭且无法撤回。']
+  ]
+ },
+ 'config-secrets':{
+  title:'端到端工业级实景拆解：改了 ConfigMap 为什么线上配置迟迟不生效，或者一秒钟全站 500 团灭？',
+  lead:'配置变更是线上事故榜首常客：一方面，用环境变量或 subPath 挂载进容器的配置文件永远不会收到 kubelet 软链自动热更新；另一方面，缺乏分批灰度的全局动态配置推送，只要写错一行正则就会在 1 秒内毒死全球所有可用区的全部实例！',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="Kubernetes ConfigMap 原子软链更新机制、subPath 不更新陷阱与密钥信封加密架构图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① kubelet 原子软链热同步机制</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip-hi"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">目录挂载 ..data → 时间戳目录原子切换</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">约 60~90s 同步周期内完成整包无半截切换</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">env 注入 / subPath 单文件挂载 ⚠️</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">内核绑定死旧 inode，直到 Pod 重启前永不更新！</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-amber"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② Secret 默认只是 Base64 编码！</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">etcd 未开 KMS 落盘即明文裸奔 ❌</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">严禁把原生 Secret YAML 直接提交进 Git 仓库！</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip-hi"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">KMS 信封加密 + External Secrets</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">按需从云凭据管家动态拉取短效轮转令牌</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 配置即代码：不可变灰度演进</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip-hi"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">immutable: true + 带哈希后缀命名</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">减轻 kubelet Watch 压力且保留历史回退锚点</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">Schema 预检 + 跟从代码分批发布 ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">金丝雀单实例报错立即熔断，绝不污染全站</text>
+  </svg>`,
+  codeTitle:'监听 ..data 符号链接原子切换事件（inotify）+ 热重载前强 Schema 语法兜底防炸服模板',
+  code:`def reload_config_safely(config_path: str, current_cfg: dict) -> dict:
+    """收到文件变更信号后先做严格 Schema 与值域校验；若新配置不合法则告警并坚守旧好配置！"""
+    try:
+        candidate = json.loads(open(config_path, "r", encoding="utf-8").read())
+        assert isinstance(candidate.get("timeout_ms"), int) and 50 <= candidate["timeout_ms"] <= 10000
+        assert 0.0 <= candidate.get("sample_rate", 0.1) <= 1.0
+    except Exception as exc:
+        logger.error("REJECT_BAD_CONFIG_RELOAD: keeping last-known-good config! err=%s", exc)
+        metrics.inc("config_reload_rejected_total")
+        return current_cfg   # 绝不允许一条脏配置把正在跑的进程直接 panic 搞崩！
+    return candidate`,
+  pillars:[
+   ['🍎 把配置变更当成与发代码同等级的高危生产变更','统计表明大厂超 40% 的 P0/P1 全局大故障是由“改一行配置/特性开关全量秒推”引发的；配置推送同样必须经过静态校验、单可用区 5% 灰度观察与自动回滚！'],
+   ['🍎 inotify 监听挂载配置文件时要监听父目录而非单个文件路径','因为 kubelet 热更新是通过原子替换 ..data 符号链接实现的，如果直接 watch 具体文件旧 inode，第一次替换后监听句柄就脱钩失效了！'],
+   ['🍎 大规模集群开启 ConfigMap/Secret immutable: true','不可变配置让 kubelet 完全省去周期性轮询 API Server 的开销，每次改配置生成新版本号对象跟随 Deployment 滚动发布，可追溯性拉满。'],
+   ['❌ 在日志与报错栈里不小心打印出完整环境变量/连接串 vs ✅ 敏感字段类型级脱敏','结构体将密码定义为 SecretString 重写格式化方法为 "***"，从根源杜绝密钥流进 ELK 日志系统。']
+  ]
+ },
+ 'k8s-autoscaling':{
+  title:'端到端工业级实景拆解：流量洪峰已经把站冲垮了，为什么 HPA 还在慢吞吞等扩容？双层弹性滞后算术',
+  lead:'弹性扩缩容不是神仙响指：从洪峰抵达、Metrics Server 15s 采样、HPA 算出缺口、遇上宿主机满载触发节点池向云厂商申请新虚拟机（60~120s）、拉取数 GB 镜像到通过就绪探针，整条冷扩容链路往往长达 2~3 分钟！算不清排队时间预算，自动扩缩就是马后炮。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="Kubernetes HPA 副本弹性与 Karpenter 节点扩容双层时延滞后及缓冲池架构图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-amber"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 冷扩容 150s 死亡滞后拆解</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">指标采集 15s + HPA 同步 15s = 30s</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">若节点已满 → Pending 触发云主机拉起 +75s</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">拉大镜像 30s + 应用冷启动预热 15s</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">前 2.5 分钟全靠存量旧副本硬扛，超载即雪崩！</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-blue"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② 选对先行指标：队列深度优于 CPU</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip-hi"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">期望副本 = ⌈当前副本 × 当前值 / 目标值⌉</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">IO 等待型服务卡死时 CPU 反而在跌，按 CPU 扩必瞎！</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip-hi"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">KEDA 绑定在途并发 / 消息积压数</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">流量刚抬头毫秒级感知，快扩容、慢缩容防抖动</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 预留缓冲气垫（Headroom）</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip-hi"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">低优先级占位 Pause Pod 缓冲池</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">业务扩容秒级抢占现成热节点，后台异步补机器</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">缩容冷却窗 300s 防乒乓震荡 ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">定时大促配合 CronHPA 提前 15 分钟预热到位</text>
+  </svg>`,
+  codeTitle:'生产级“快扩慢缩（Fast Scale-Up / Cautious Scale-Down）”HPA v2 弹性行为策略声明',
+  code:`apiVersion: autoscaling/v2
+kind: HorizontalPodAutoscaler
+metadata:
+  name: api-gateway-hpa
+spec:
+  scaleTargetRef: { apiVersion: apps/v1, kind: Deployment, name: api-gateway }
+  minReplicas: 6
+  maxReplicas: 60
+  metrics:
+    - type: Pods
+      pods:
+        metric: { name: http_in_flight_requests }     # 直接盯在途请求并发数，比滞后的 CPU 灵敏十倍！
+        target: { type: AverageValue, averageValue: "40" }
+  behavior:
+    scaleUp:
+      stabilizationWindowSeconds: 0                   # 扩容零犹豫：发现洪峰立即成倍拉起！
+      policies: [{ type: Percent, value: 100, periodSeconds: 15 }]
+    scaleDown:
+      stabilizationWindowSeconds: 300                 # 缩容稳 5 分钟：防波浪流量来回杀建折腾连接池
+      policies: [{ type: Percent, value: 10, periodSeconds: 60 }]`,
+  pillars:[
+   ['🍎 未设 resources.requests 时基于 CPU 百分比的 HPA 永远算不出数！','HPA 的利用率分母就是 Pod 的 requests.cpu；一旦漏配 requests，HPA 状态会直接报 FailedGetResourceMetric 彻底罢工。'],
+   ['🍎 警惕新拉起副本的“冷缓存/JIT 编译拖累效应”','Java 服务刚启动头 30 秒做类加载与 C2 JIT 编译会瞬间飙满 200% CPU，若 HPA 未忽略未就绪新副本的启动毛刺，就会误判继续疯狂无限连环扩容！'],
+   ['🍎 应用无状态瘦身是提速弹性的治本之道','把 4GB 臃肿容器镜像瘦身到 120MB 并开启节点镜像预热或按需懒加载（eStargz/SOCI），能把扩容就绪时间从 2 分钟硬生生压进 8 秒内！'],
+   ['❌ 以为开了 HPA 下游数据库也能无限抗压 vs ✅ maxReplicas 对齐下游连接池上限','网关盲目扩到 500 个副本瞬间把后端单主 MySQL 的 max_connections 打爆，结果扩得越猛死得越快！']
+  ]
+ },
+ 'control-plane-consensus':{
+  title:'端到端工业级实景拆解：Kubernetes 大脑 etcd 如何靠 Raft 多数派与乐观并发版本号统御万级节点？',
+  lead:'整个 K8s 集群所有控制组件（Scheduler、Controller Manager、kubelet）本质上全是无状态的——唯一持有全集群状态真值的只有 etcd！理解 Raft 奇数节点多数派提交、MVCC 单调修订号（resourceVersion）乐观锁与 Watch 流恢复，才算真正摸到了云原生控制面的命门。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="etcd Raft 多数派日志提交、MVCC resourceVersion 乐观并发控制与 Watch 增量流架构图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① Raft 多数派与磁盘延迟红线</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip-hi"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">Quorum = ⌊N/2⌋ + 1 (3节点容1挂 / 5容2挂)</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">为什么绝不用 4 节点？多写1份却同样只能挂1台！</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">WAL fsync P99 必须 &lt; 10ms ⚠️</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">慢盘拖超时心跳引发 Leader 频繁改选控制面雪崩</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② MVCC 多版本与 CAS 乐观锁</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip-hi"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">全局单调 Revision → resourceVersion</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">每次改对象必带读到的旧版本号做原子比对</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">并发冲突返回 409 Conflict 重读重试</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">零分布式悲观死锁，保障多控制器安全并发协作</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ Watch 书签与压缩防雪崩</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">Compaction 清理过老历史版本</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">滞后客户端收到 410 Gone 需带分页重拉基线</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">Watch Bookmarks 推进游标 ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">防止海量客户端重连瞬间全量 List 打爆内存</text>
+  </svg>`,
+  codeTitle:'Kubernetes 控制器标准“读最新缓存 → 修改副本 → 带 resourceVersion 乐观锁重试更新”范式',
+  code:`# 为什么严禁在客户端写出死循环全量 kubectl get pods（不带缓存直接穿透打 etcd）？
+# 1000 个节点同时无界全量 List 大对象会瞬间耗尽 API Server 数十 GB 内存引发控制面 OOM！
+
+def reconcile_update_with_occ(k8s_api, name: str, mutate_fn, max_retries: int = 4):
+    for attempt in range(max_retries):
+        obj = k8s_api.get_object(name)  # 包含 metadata.resourceVersion (对应 etcd mod_revision)
+        updated = mutate_fn(copy.deepcopy(obj))
+        try:
+            # 底层转换成 etcd Txn: IF mod_revision(key) == obj.resourceVersion THEN PUT updated
+            return k8s_api.replace_object(name, updated)
+        except ApiConflict409Error:
+            time.sleep(0.02 * (2 ** attempt))  # 其他控制器刚改过该对象，重读最新状态再合并提交！
+    raise RuntimeError("OCC_RETRY_EXHAUSTED")`,
+  pillars:[
+   ['🍎 etcd 数据库配额默认仅 2GB~8GB（mvcc_database_space_exceeded 告警）！','一旦不设 TTL 狂往集群里塞几十万条已完成的 Job 或超大 CRD，撞满空间上限后 etcd 会立刻自动进入全局只读保护模式（NOSPACE Alarm），必须执行 compact + defrag 才能恢复写入。'],
+   ['🍎 高频 Event 事件流必须与主业务 etcd 实例物理拆库隔离','大规模集群每秒成千上万条 Pod Event 刷盘，单独拆出专用 etcd-events 集群能保护核心状态库免受 IO 抖动波及。'],
+   ['🍎 etcd 快照恢复时绝不能漏掉 --Cluster-Token / 新纪元重置','用 etcdutl snapshot restore 从备份恢复多节点集群时，必须全员停老进程并生成新集群身份，切忌混入还带着更高旧 Term 的残留节点把恢复数据冲掉！'],
+   ['❌ 把 etcd 和高负载业务容器混部在同一块共享云盘上 vs ✅ 独占本地低延迟 NVMe SSD','一次邻居容器刷大文件把磁盘延迟拉到 80ms，就能直接触发 Raft Leader 掉线改选。']
+  ]
+ },
+ 'serverless-execution':{
+  title:'端到端工业级实景拆解：Serverless 微虚拟机冷启动内幕、执行环境复用暗坑与事件重试死信闭环',
+  lead:'函数计算看似“只管写业务函数，免运维按毫秒计费”，但在底层 Firecracker 微虚拟机生命周期里藏着两大致命反直觉陷阱：把数据库连接建在 Handler 内部会在高并发下瞬间打爆连接数；而把请求级用户状态存在全局变量里又会在热容器复用时造成跨用户串号泄漏！',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="Serverless 微虚拟机冷热启动阶段、连接复用边界与异步事件重试死信队列架构图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① Init 冷启动 vs Invoke 热复用</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">Cold: 拉沙箱 + 挂载代码 + 跑全局 Init</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">快照恢复 (SnapStart) 与预置并发消除首包尖刺</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip-hi"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">Warm: 解冻沙箱直接调 handler(event)</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">全局 SDK 客户端可复用，但严禁残留上个用户隐私！</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-amber"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② 瞬时千并发打爆传统关系库</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">1000 个独立函数实例 × 1 连接 = 1000连接</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">直连 MySQL/PG 瞬间触发 Too many connections ❌</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip-hi"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">前置 RDS Proxy / PgBouncer 连接复用网关</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">加上函数并发度硬上限（Reserved Concurrency）护航</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 异步事件至少一次投递与 DLQ</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">返回后后台线程会被立刻冻结 ❄️！</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">严禁 return 响应后起异步协程偷发埋点日志</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">event_id 幂等 + 死信队列 (DLQ) ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">失败重试上限后落盘死信告警，防死循环烧钱</text>
+  </svg>`,
+  codeTitle:'生产级 Serverless 函数标准骨架（全局热复用连接客户端 + 请求级上下文零污染 + 事件幂等门禁）',
+  code:`# ✅ 全局作用域（仅在微虚拟机冷启动 Init 阶段执行 1 次，后续成百上千次热调用零开销直接复用！）
+DB_PROXY_CLIENT = create_pooled_proxy_client(max_connections=1, connect_timeout=1.5)
+
+def handler(event: dict, context):
+    event_id = event["id"]
+    # 1. 事件源为 At-Least-Once 投递，必须先过幂等去重账本
+    if not DB_PROXY_CLIENT.try_claim_event(event_id, ttl_seconds=86400):
+        return {"status": "SKIPPED_DUPLICATE", "event_id": event_id}
+    # 2. 严禁往 /tmp 堆积不清理的临时大文件（同一热实例 /tmp 跨调用共享，写满 512MB 直接炸后续请求！）
+    result = process_payload_statelessly(event["data"])
+    # 3. 返回前务必 flush 完所有指标与缓冲（return 下一毫秒沙箱 CPU 就会被宿主机 cgroup 彻底冰封！）
+    DB_PROXY_CLIENT.flush_telemetry()
+    return {"status": "OK", "result": result}`,
+  pillars:[
+   ['🍎 算清 Serverless 与常驻容器的成本交叉点（Break-Even Point）','突发潮汐、低频Webhook、异步转码用 Serverless 能省 80% 闲置费；但若 24 小时持续高水位满载跑，常驻预留容器集群往往比按 GB·秒计费便宜 2~4 倍！'],
+   ['🍎 严防“递归事件死循环”一夜刷爆十万美金云账单！','函数监听 S3 桶上传事件处理完图片又写回同一个 S3 桶前缀，会瞬间触发指数级自我套娃调用；务必隔离输入桶/输出桶并配置账户并发熔断上限！'],
+   ['🍎 内存规格在 Serverless 里同时决定分配到的 CPU 时间片比例','调大函数内存（如从 256MB 升到 1024MB）往往让计算耗时缩短为 1/4，总 GB·秒费用几乎不变但延迟快了四倍！'],
+   ['❌ 在 Handler 返回前不设外部调用超时 vs ✅ 超时小于函数总时限留足收尾窗口','若函数总超时 10s 而下游 HTTP 死等 15s，平台强杀沙箱时连一行结构化错误日志都发不出去。']
+  ]
+ },
+ 'message-delivery':{
+  title:'端到端工业级实景拆解：消息队列“不丢、不重、不堵”三关通关——事务发件箱、手动确认与毒丸死信隔离',
+  lead:'把消息队列接进核心链路后最怕两件事：写完数据库正要发消息时进程崩了导致下游永远收不到通知（丢消息）；或者消费者刚拿到消息还没落库就自动回复了 ACK，重启后该笔业务彻底人间蒸发！真正可靠的异步解耦靠的是端到端三段握手机制。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="消息队列本地事务发件箱、Broker 多数派刷盘确认与消费者先落库后手动 ACK 全链路图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 生产端：同库事务发件箱</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip-hi"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">业务表 + outbox 表同一 ACID 事务提交</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">消灭“改库成功但发 MQ 失败”的双写不一致黑洞！</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">Relay 轮询/CDC 投递 + 等待 Broker Confirm</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">收到 acks=all 多数派落盘回执才标发件箱已发送</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② Broker 层：分区顺序与水位</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip-hi"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">按 order_id 哈希路由进同一 Partition</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">保障同一订单“创建→支付→发货”严格局部保序</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">acks=all + min.insync.replicas=2</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">单台 Broker 坏盘断电零已确认消息丢失</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 消费端：先落库幂等、最后 ACK</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip-hi"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">禁 auto_ack！业务落库成功再提交位点</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">实现有效精确一次处理（At-Least-Once + 幂等）</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">毒丸消息超 5 次转入 DLQ 死信 ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">绝不让 1 条坏格式消息卡死整条分区的后续十万消息</text>
+  </svg>`,
+  codeTitle:'消费端“业务副作用与消息幂等键同事务落库 → 成功后手动提交消费确认”黄金闭环',
+  code:`def consume_payment_message(msg, db_conn, consumer_channel):
+    try:
+        payload = json.loads(msg.body)
+    except json.JSONDecodeError:
+        # 毒丸畸形报文：重试一万次也不可能成功，立即转入死信队列 (DLQ) 告警并确认推进游标！
+        publish_to_dlq(msg, reason="MALFORMED_JSON")
+        consumer_channel.basic_ack(msg.delivery_tag)
+        return
+
+    with db_conn.transaction():
+        # 幂等去重表与业务状态更新原子绑定；即便上次刚提交完还没来得及发 ACK 就断电，重投也会被安全跳过！
+        inserted = db_conn.execute_insert_ignore("INSERT INTO inbox_dedup (msg_id) VALUES (%s)", (msg.id,))
+        if inserted:
+            db_conn.execute("UPDATE shipments SET state = 'READY' WHERE order_id = %s", (payload["order_id"],))
+    # 铁律：唯有本地事务真正 COMMIT 落盘后，才向 Broker 发送 ACK！
+    consumer_channel.basic_ack(msg.delivery_tag)`,
+  pillars:[
+   ['🍎 Kafka 消费者组实例数超过 Partition 分区数时多出来的机器完全空转！','遇到百万消息严重积压时，光把消费 Pod 从 8 个扩到 64 个却不扩 Topic 的 8 个分区，那 56 个新 Pod 根本分不到任何分区！紧急排障可临时用消费者接力转发到高分区临时队列并发消化。'],
+   ['🍎 警惕慢处理触发 max.poll.interval.ms 超时引发无限 Rebalance 活锁','一批拉了 500 条消息调慢接口算了 6 分钟超过心跳上限，Broker 判定消费者已死收回分区重分给别人，结果全组无限重复算同一批消息永远推不动位点！'],
+   ['🍎 端到端精确一次（Exactly-Once）不是靠网络魔法，而是“至少一次投递 + 消费端确定性幂等”','任何声称跨异构外部系统（如发短信+改 MySQL）纯靠中间件就能零改造实现 Exactly-Once 的宣传都违背分布式不可能原理。'],
+   ['❌ 拿消息队列存几十 MB 的视频/大报表原文 vs ✅ 传对象存储 URI 引用指针（Claim Check）','大包会直接堵死 Broker 网络线程与页缓存，消息体永远保持在 KB 级元数据与签名链接。']
+  ]
+ },
+ 'delivery':{
+  title:'端到端工业级实景拆解：平台工程零事故交付——不可变制品晋级与“扩展—迁移—收缩”无损数据库演进',
+  lead:'为什么一发版再回滚会把整个线上彻底搞残？因为很多团队在发 v2 代码的同时直接执行了破坏性的列重命名或删列 SQL，一旦 v2 出 Bug 切回 v1 镜像，旧版代码查不到被改掉的旧列名当场全线崩溃！代码与有状态 Schema 的解耦演进是交付工程皇冠上的明珠。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="单次构建不可变制品签名晋级与 Expand-and-Contract 三阶段向前向后兼容数据库变更图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① Build Once, Promote Everywhere</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip-hi"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">同一个镜像 Digest 贯穿预发与生产</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">严禁生产单独重编代码！附带 SBOM 与签名验真</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">发布与特性解耦（Feature Flags）</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">新分支暗装上线，异常 1 秒关开关无需重推镜像</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② 数据库三步无损演进法则</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip-hi"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">1. Expand: 新增可空列（绝不改删旧列）</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">此时线上存量 v1 代码继续读写旧列 100% 兼容</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">2. Migrate: 双写新旧列 + 后台回填存量</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">灰度切读新列，期间随时可 0 资损秒级退回 v1！</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 渐进式爆炸半径控制</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">3. Contract: 稳定数天后再下线旧列</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">确认无任何旧版实例存活后再做最终清理</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">Canary 1% → 单 AZ → 全球分波次 ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">错误率或 P99 越界自动触发流水线回滚</text>
+  </svg>`,
+  codeTitle:'CI 流水线破坏性数据库迁移自动阻断门禁（拦截会搞挂滚动更新与回滚能力的危险 DDL）',
+  code:`DANGEROUS_DDL_PATTERNS = [
+    ("DROP COLUMN", "禁止在代码仍引用旧列的同一次发版中直接删列！请先发一版去除代码引用的过渡版本。"),
+    ("RENAME COLUMN", "直接重命名列会让滚动更新期间的新旧版本必有一方当场报 Unknown column 崩溃！"),
+    ("NOT NULL", "大表新增 NOT NULL 且无 DEFAULT 值会锁表或令存量 v1 INSERT 语句立刻全部报错失败！"),
+]
+
+def lint_migration_sql_backward_compatible(sql_text: str) -> list[str]:
+    upper = " ".join(sql_text.upper().split())
+    violations = []
+    for token, msg in DANGEROUS_DDL_PATTERNS:
+        if token in upper and ("DEFAULT" not in upper if token == "NOT NULL" else True):
+            violations.append(f"MIGRATION_GATE_BLOCKED [{token}]: {msg}")
+    return violations`,
+  pillars:[
+   ['🍎 先判断“能不能安全回滚”，再按下生产发布按钮！','任何单向不可逆变更（如改消息序列化格式、改缓存结构体字段类型、删表列）只要没做新旧双版本兼容读取，回滚按钮就是摆设。'],
+   ['🍎 Protobuf / JSON 接口演进严守“只增可选字段、永不复用已废弃字段编号”','在 Protobuf 里把删掉的 string 字段 4 号位改成 int64 复用，线上混合部署期间反序列化立刻发生灾难性错位解析！'],
+   ['🍎 严禁周五下午下班前或节假日前夕全量推非紧急大版本','留足白天的研发在岗黄金观测窗口与低风险分波次烘焙时间（Bake Time），是最朴素却最管用的工程纪律。'],
+   ['❌ 测试环境重跑编译再打包上生产 vs ✅ 单一构建制品跨环境晋级','二次构建会因上游依赖悄悄发了小补丁而引入预发从未测过的幽灵差异。']
+  ]
+ },
+ 'terraform-state':{
+  title:'端到端工业级实景拆解：Terraform 三方状态对账（代码·State·云实况）、远端并发锁与无损重构防误删生产库',
+  lead:'基础设施即代码（IaC）最大的惊魂时刻莫过于：原本只想给模块改个更优雅的变量名，terraform plan 却冷冰冰地显示“1 to add, 1 to destroy（准备销毁你的生产 RDS 主库并重建）”！透彻理解资源地址映射、远端状态锁与 moved 声明块是平台工程师的护身符。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="Terraform 期望代码、远端加锁状态文件与云端真实资源三方比对及无损重构全图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 远端加密状态 + 分布式互斥锁</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip-hi"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">S3 版本化存储 + DynamoDB/锁门禁</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">两人同时跑 apply 必拦截后者，防写坏状态JSON！</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">注意：.tfstate 内含数据库初始明文密码</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">严禁入库 Git！远端桶必须强制 KMS 服务端加密</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② 三方有向无环图（DAG）差分</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">Refresh 刷云 API → 对齐 State → 比对 .tf</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">揪出控制台手工乱改安全组引发的线上漂移(Drift)</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip-hi"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">PR 阶段生成锁定二进制 Plan 文件</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">人工审批通过后精确执行该份 Plan，杜绝偷换变更</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 零销毁重构与爆炸半径拆栈</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip-hi"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">moved {} 块重绑地址 + prevent_destroy</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">改模块名仅改状态映射，云端真实实例纹丝不动！</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">按环境与网络/存储/应用分层拆 State ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">告别全司挤一个巨无霸 State 每次刷半小时的噩梦</text>
+  </svg>`,
+  codeTitle:'生产核心有状态资源防销毁护栏（prevent_destroy）+ 模块重构零停机 moved 声明模板',
+  code:`# 1. 重构模块路径时用 moved 显式告知 Terraform“这是同一个物理库搬家，绝不是删旧建新！”
+moved {
+  from = aws_db_instance.legacy_orders
+  to   = module.core_datastore.aws_db_instance.orders_primary
+}
+
+# 2. 核心生产数据库、VPC 与对象存储桶一律焊死生命周期防误删保险栓：
+resource "aws_db_instance" "orders_primary" {
+  identifier        = "prod-orders-pg16"
+  instance_class    = "db.r7g.2xlarge"
+  deletion_protection = true               # 第一重：云厂商 API 级防删锁
+  lifecycle {
+    prevent_destroy = true                 # 第二重：Terraform Plan 阶段遇到替换/销毁直接硬报错阻断！
+  }
+}`,
+  pillars:[
+   ['🍎 用 for_each（字典键寻址）彻底取代脆弱的 count（数组下标寻址）！','用 count 创建 5 个子网后一旦删掉列表第 0 项，后面 1~4 号下标全部前移错位，导致整串子网被连环销毁重建！改用 for_each 按名称键索引，删谁只动谁。'],
+   ['🍎 看清 Plan 里的 "~ update in-place" 与 "-/+ destroy and then create replacement"','有些云资源属性（如改云主机所属子网或数据库存储加密密钥）不支持原地修改，会触发先删后建；CI 必须对任何有状态资源的 replacement 亮红灯强审！'],
+   ['🍎 紧急手工救火改了云控制台后，第二天第一件事是 import / 回写同步进 .tf','否则下次别人正常跑 CI apply 时，Terraform 会毫不留情地把你昨晚手工加的救命防火墙规则当成漂移给还原抹掉！'],
+   ['❌ 在笔记本本地跑生产 terraform apply vs ✅ 统一收口至 PR 审计流水线','个人电脑环境变量脏、版本不一且无审计留痕，极易连错账号把测试脚本打到生产环境。']
+  ]
+ },
+ 'gitops-reconciliation':{
+  title:'端到端工业级实景拆解：GitOps 拉模式持续调谐闭环——为什么 Argo CD 显示 Synced 绿灯业务却全挂了？',
+  lead:'传统 CI 直接拿高危集群管理员密钥执行 kubectl apply 属于“一推了之”的开环盲打：集群之后被人手工偷改了、或是新镜像拉取失败 CrashLoopBackOff，CI 早就绿灯退出了！GitOps 靠集群内控制器持续比对自愈，且严格区分“YAML 已提交（Synced）”与“业务真存活（Healthy）”。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="GitOps 集群内拉模式持续调谐防漂移、Synced 与 Healthy 双状态解耦及渐进验证全图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① Pull 拉模式消灭集群外高危密钥</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip-hi"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">Git 唯一事实源 (Single Source of Truth)</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">每次线上变更对应一条经签名的 Git Commit</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">CI 只构建推镜像 + 提配置仓库 PR</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">外部 CI 零生产 K8s kubeconfig 凭据暴露面！</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-amber"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② Synced ≠ Healthy 核心分野</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">Synced = API Server 收下了 YAML ⚠️</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">哪怕镜像名写错拉不下来，Deployment 对象也已一致！</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip-hi"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">Healthy = 副本全就绪 + 业务指标达标</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">叠加 Prometheus 成功率分析才算真正交付闭环</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 漂移自愈（Self-Heal）与波次</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip-hi"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">检测手工 kubectl edit 漂移秒级纠偏</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">杜绝“救火临时改了线上却没人记得记文档”的腐化</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">SyncWaves 有序编排 + git revert ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">先建 CRD/迁移再更新应用，一行回退秒回历史稳态</text>
+  </svg>`,
+  codeTitle:'集成 Prometheus 真实线上错误率门禁的渐进式金丝雀调谐模板（Argo Rollouts AnalysisTemplate）',
+  code:`apiVersion: argoproj.io/v1alpha1
+kind: AnalysisTemplate
+metadata:
+  name: success-rate-slo-gate
+spec:
+  metrics:
+    - name: http-5xx-error-ratio
+      interval: 30s
+      count: 4
+      # 不仅看容器进没进程存活，更直接查网关真实业务成功率！低于 99.5% 自动中止金丝雀并退回旧版：
+      successCondition: result[0] >= 0.995
+      provider:
+        prometheus:
+          address: http://prometheus.monitoring.svc:9090
+          query: |
+            sum(rate(http_requests_total{app="checkout",status!~"5.."}[1m]))
+            / sum(rate(http_requests_total{app="checkout"}[1m]))`,
+  pillars:[
+   ['🍎 应用源码仓（App Repo）与部署配置仓（Env Manifest Repo）务必物理分离','如果写在一起，调谐机器人每次自动修改镜像 Tag 提交 Commit 又会反过来重新触发应用代码全套编译单元测试，陷入死循环风暴！'],
+   ['🍎 配置 ignoreDifferences 排除由 HPA / Webhook 合法动态托管的字段','如果开了 HPA 自动调 replicas，Git 仓库里还写死 replicas: 3 且不排除该字段，GitOps 控制器就会和 HPA 打架——HPA 刚扩到 20 个，控制器一秒又给压回 3 个！'],
+   ['🍎 慎开无脑自动 Prune（级联删除）在根级 ApplicationSet 上！','一旦有人写错目录路径导致渲染出空列表，开启自动 Prune 的控制器会以为“期望删除全集群所有命名空间”，酿成毁灭性清场事故；核心有状态资源必加 Prune=false 注解保护。'],
+   ['❌ 紧急排障时忘记先暂停 Auto-Sync 就手工改线上 Pod vs ✅ 走 PR 或临时挂起同步窗','没关自愈就手工改，3 秒后立刻被控制器覆盖打回原形。']
+  ]
+ },
+ 'iam-security':{
+  title:'端到端工业级实景拆解：零信任身份与最小权限（IAM）——消灭永久静态密钥（AK/SK）与策略评估裁决机',
+  lead:'云上最惨痛的数据泄露 90% 不是黑客攻破了加密算法，而是开发者不小心把拥有 AdministratorAccess 的永久静态 AccessKey 硬编码提交到了代码库或日志里！现代云安全底座的核心是：用 OIDC 短效工作负载身份彻底取代静态密钥，并用显式拒绝边界锁死爆炸半径。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="云原生 OIDC 工作负载短效联邦令牌换取与 IAM 显式拒绝优先策略评估引擎全图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 零静态密钥：OIDC 联邦换票</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip-hi"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">Pod 挂载绑定期限 JWT (Projected SA)</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">绑定特定 Namespace + ServiceAccount + 受众</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip-hi"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">STS AssumeRoleWithWebIdentity</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">换取 15~60 分钟自动轮转临时凭据，零硬编码 AK！</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② IAM 策略裁决铁律（先后序）</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">1. Explicit Deny 显式拒绝一票否决！</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">哪怕同时绑了超级管理员 Allow 也绝对过不去</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip-hi"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">2. 权限边界交集 → Allow → 默认隐式拒绝</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">精确限定 Action + Resource ARN + Condition</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 防提权逃逸与全审计闭环</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">严控 iam:PassRole 与 K8s bind/escalate</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">防止低权开发借新建高权 Pod 曲线窃取管理员角色！</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">IMDSv2 防 SSRF + CloudTrail 审计 ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">细到每一次读桶、每一次 AssumeRole 全程留痕</text>
+  </svg>`,
+  codeTitle:'IAM 多源策略确定性评估引擎核心逻辑（显式拒绝优先 + 组织级权限边界交集 + 默认零信任拒绝）',
+  code:`def evaluate_iam_request(principal_policies: list, boundary_policy, req_action: str, req_resource: str, ctx: dict) -> str:
+    # 铁律 1：任何一条匹配的 Explicit Deny 拥有最高一票否决权（如 SCP 禁止公网暴露存储桶或关停审计日志）
+    for stmt in principal_policies + ([boundary_policy] if boundary_policy else []):
+        if stmt.effect == "Deny" and stmt.matches(req_action, req_resource, ctx):
+            return "DENY_EXPLICIT"
+    # 铁律 2：若设置了 Permission Boundary（权限天花板），必须在天花板与身份策略两边同时命中 Allow！
+    if boundary_policy and not boundary_policy.allows(req_action, req_resource, ctx):
+        return "DENY_BY_PERMISSION_BOUNDARY"
+    if any(stmt.effect == "Allow" and stmt.matches(req_action, req_resource, ctx) for stmt in principal_policies):
+        return "ALLOW"
+    return "DENY_IMPLICIT_DEFAULT"  # 铁律 3：默认拒绝一切未明确授权的操作！`,
+  pillars:[
+   ['🍎 宿主机务必强制开启 IMDSv2（Hop Limit = 1 + PUT Session Token）！','最经典的云原生攻击链是利用 Web 应用的 SSRF 漏洞请求 169.254.169.254 直接偷走整台宿主机的 IAM 角色密钥；IMDSv2 要求先发带 TTL 头的 PUT 换令牌且限制跨容器跳数为 1，一招彻底封死 SSRF 偷票！'],
+   ['🍎 Kubernetes Pod 禁用不使用的默认 ServiceAccount 自动挂载','95% 的普通业务微服务根本不需要调 K8s API Server，在 Pod 模板设 automountServiceAccountToken: false 能让攻击者就算拿了容器 Shell 也摸不到任何集群凭据。'],
+   ['🍎 Action: "*" 与 Resource: "*" 是权限审计的一级红线','订单服务只需要读出 s3://prod-invoices/2026/*，绝不能图省事给 s3:* 覆盖全公司所有机密备份桶！'],
+   ['❌ 应急排障授予永久管理员权限忘回收 vs ✅ JIT（Just-In-Time）限时审批提权','线上救火通过工单临时签发 2 小时自动过期的提权会话并开启全屏操作录屏审计。']
+  ]
  }
 };
 

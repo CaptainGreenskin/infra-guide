@@ -1,6 +1,6 @@
 {
   "program": "InfraGuide Continuous Text Content Maturity & Narrated Video Course Construction",
-  "updated_at": "2026-11-29T21:46:00+08:00",
+  "updated_at": "2026-11-29T22:17:00+08:00",
   "cadence_cron": "*/30 * * * *",
   "principles": [
     "100% native original InfraGuide content and visuals — never link or associate external third-party open-source repositories.",
@@ -61,25 +61,19 @@
       "container-runtime",
       "k8s-workloads",
       "scheduling-resources",
-      "k8s-networking"
+      "k8s-networking",
+      "k8s-storage",
+      "config-secrets",
+      "k8s-autoscaling",
+      "control-plane-consensus",
+      "serverless-execution",
+      "message-delivery",
+      "delivery",
+      "terraform-state",
+      "gitops-reconciliation",
+      "iam-security"
     ],
     "pending_batches": [
-      {
-        "batch_id": "text-batch-7",
-        "title": "Kubernetes 进阶、Serverless 与平台工程（C4 后 4 章 + C5 + C6 + C7）",
-        "chapters": [
-          "k8s-storage",
-          "config-secrets",
-          "k8s-autoscaling",
-          "control-plane-consensus",
-          "serverless-execution",
-          "message-delivery",
-          "delivery",
-          "terraform-state",
-          "gitops-reconciliation",
-          "iam-security"
-        ]
-      },
       {
         "batch_id": "text-batch-8",
         "title": "SRE 可观测容灾、Agent 全栈与综合实战（C8 + C9 + G1.1..G10 + S1..S3 共 17 章）",
