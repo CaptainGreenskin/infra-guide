@@ -104,7 +104,7 @@ def check(page, base: str, article: str, label: str) -> None:
     assert page.locator('.tk-scale-row').count() >= 8, (label, article, 'toolkit scale rows')
     page.click('[data-toolkit-close]')
     assert page.locator('dialog.toolkit-dialog[open]').count() == 0, (label, article, 'toolkit dialog closed')
-    if article in ('transformer-model', 'k8s-workloads'):
+    if article in ('transformer-model', 'k8s-workloads', 'agent-runtime'):
         assert page.locator('.micro-sim-card').is_visible(), (label, article, 'micro-sim visible')
         page.click('[data-msim-step="1"]')
         assert page.locator('[data-msim-step="1"].active').count() == 1, (label, article, 'micro-sim step switch')
@@ -185,6 +185,22 @@ def check_workbench(page, base: str, label: str) -> None:
     page.locator('[data-wc-step]').first.click()
     assert page.locator('[data-wc-step].is-done').count() == 1, (label, 'workshop rubric toggle')
     assert not page.evaluate('document.documentElement.scrollWidth > innerWidth'), (label, '/interview/design/ overflow')
+    # Check 7-role career roadmap switcher & #route-ai promotion above #route-cloud
+    page.goto(base + '/roadmap/ai-training/', wait_until='networkidle')
+    assert page.locator('.role-sprint-banner').is_visible() and page.locator('.rsb-pill').count() == 7, (label, 'role sprint banner')
+    ai_before_cloud = page.evaluate("""() => {
+        const ai = document.getElementById('route-ai'), cloud = document.getElementById('route-cloud');
+        return Boolean(ai && cloud && (ai.compareDocumentPosition(cloud) & Node.DOCUMENT_POSITION_FOLLOWING));
+    }""")
+    assert ai_before_cloud, (label, '/roadmap/ai-training/ #route-ai promoted to top')
+    assert not page.evaluate('document.documentElement.scrollWidth > innerWidth'), (label, '/roadmap/ai-training/ overflow')
+    # Check Resources instant direction & search filter bar
+    page.goto(base + '/resources/', wait_until='networkidle')
+    assert page.locator('.resources-live-bar').is_visible(), (label, 'resources live bar')
+    page.fill('.res-search-input', 'Transformer')
+    tf_vis = page.evaluate("[...document.querySelectorAll('.resource-row')].filter(r => r.style.display !== 'none' && !r.hidden).length")
+    assert 1 <= tf_vis <= 10, (label, 'resources search Transformer', tf_vis)
+    assert not page.evaluate('document.documentElement.scrollWidth > innerWidth'), (label, '/resources/ overflow')
 
 
 def main() -> None:

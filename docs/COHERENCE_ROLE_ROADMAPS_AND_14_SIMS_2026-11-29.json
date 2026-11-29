@@ -1,0 +1,85 @@
+{
+  "reviewed_on": "2026-11-29",
+  "base_source_commit": "f3b8d4f0538ab058bf22fe09528b6923a6b89980",
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_MICRO_SIMS_AND_WORKSHOP_COACH_2026-11-29.json": "bf5b6d736e417438abfc8fe8ca60c12c0ae81e710500fca90d6f5d04679c25ca"
+  },
+  "source_revisions": {
+    "dist/reading-comfort.js": {
+      "previous_sha256": "7bd67aa883dabb27c46b028c3d1e9281df98a174769145519a68eaaffe7ef070",
+      "reviewed_sha256": "bfddb4a0976d7b1621d4001cda10595636ddf2c58c4af28da959e74c7e86297a",
+      "scope": "Expand in-chapter mechanism micro-simulators to 14 simulators across 36 chapters, add 7-role career roadmap switcher & #route-ai/#route-agent top promotion, and add /resources/ instant direction & search filter bar."
+    },
+    "dist/reading-comfort.css": {
+      "previous_sha256": "de86f269ab3f7156d6d60b345a80c2d70f769b71a8589493929873fb6b7523aa",
+      "reviewed_sha256": "92bae8048a00c3d857286ba8012b53f5ebb043160c211d958cae66176fb03b53",
+      "scope": "Style 7-role career sprint banner (.role-sprint-banner) and /resources/ live filter bar (.resources-live-bar) across desktop and mobile."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "425a40a23f3e62536fe70a3904049f4f2b5e1b6b1e5b851e1e6dbf6e07710456",
+      "reviewed_sha256": "91224638d5caeae5819af9da25562b8c85bd746c333174e92f33c3eadeb6a101",
+      "scope": "Regenerated in Wave 7 14-simulator, 7-role roadmap & resources hub upgrade."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "6e70047480dcb5c5d54e81c57bd7c6e4606d4124f420ed0cf13a5bfe6af75aaf",
+      "reviewed_sha256": "8a80f4f4868db819656fb1a7301e772fdd9dfa41f62a32cda83c76780586b58c",
+      "scope": "Regenerated in Wave 7 14-simulator, 7-role roadmap & resources hub upgrade."
+    },
+    "scripts/verify-reader-comfort.py": {
+      "previous_sha256": "ea5464b4ee81bced495dd7ff8da22f63a2f2322aef3e586011ea5d9812687ee5",
+      "reviewed_sha256": "cb9f19a8d72b05579977221fe5d5d8441683de3a9fdbede5002e2ad9e8ed241b",
+      "scope": "Extend Chrome and WebKit real-browser checks to assert 3-track micro-simulators, 7-role career roadmap top promotion, and /resources/ live search."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "fe2deb6c245b5bce7119518de6a438172190fc894284333b9225a4eeb5424850",
+      "reviewed_sha256": "0fb4f645cad66534634d8c9c0793181d1a32b377febd530b9acd9d62624f2c5f",
+      "scope": "Regenerated in Wave 7 14-simulator, 7-role roadmap & resources hub upgrade."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "7030167dcc8837c3bb1386b14107429fe4dba933a086c04cc78094164744d4cc",
+      "reviewed_sha256": "0ec35280138e16e4b42cf124fc61b200f6fb065245425ef1fa846d0bb29ceee3",
+      "scope": "Regenerated in Wave 7 14-simulator, 7-role roadmap & resources hub upgrade."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "43bd4ddf72f30a7dd54f352a4d1117f12c71d186ac92dce78a60f815b36aefb5",
+      "reviewed_sha256": "e06a0aa4976f2cdaf960f15fb96d59e7d2c28a1eec671e6a14e7028f812bd49f",
+      "scope": "Regenerated in Wave 7 14-simulator, 7-role roadmap & resources hub upgrade."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "dab53344cc61f404c3d4ec80d69b9e943d31e92122166c11fe66d26320be116f",
+      "reviewed_sha256": "0d3e9f24e011770af7d856cdd91693cd01ea614a973d65934b81ec7d9d9232f2",
+      "scope": "Regenerated in Wave 7 14-simulator, 7-role roadmap & resources hub upgrade."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "57f9d048cbe22c11eff813635da7d2bfd4408e9e14bde29fc6ed9e96c46edca1",
+      "reviewed_sha256": "6aebe2335234958e126e88ca5ff6e5d80c84930c99d6e6d262e9eb4bf3964c69",
+      "scope": "Regenerated in Wave 7 14-simulator, 7-role roadmap & resources hub upgrade."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "990c6164249350649b5865293196706e25bf477efab997504a264140e864fda6",
+      "reviewed_sha256": "d29ab12257693a12fb343681fb93487d7d4a7ed4da47d7bb3f317b8f3785ed0a",
+      "scope": "Regenerated in Wave 7 14-simulator, 7-role roadmap & resources hub upgrade."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "e2d4550ae9d574eece7b4afbac1286759f7301bbb48cb51d39a31aca2bd9e04c",
+      "reviewed_sha256": "43012168f4535db53c66bee55211739ce8bcc159ff513969685a0811bbc2a82c",
+      "scope": "Regenerated in Wave 7 14-simulator, 7-role roadmap & resources hub upgrade."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "8e1a5327d3a798382695b340d4b0a861821fdc37debc4eb1db2a2b08c1199d36",
+      "reviewed_sha256": "91c5716f94cd8f08f5eecd3b6b41ea25101957ec9f2a57cc43a68f6c4d486906",
+      "scope": "Regenerated in Wave 7 14-simulator, 7-role roadmap & resources hub upgrade."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "bee0fc6e014d0c4f66e78fb27f791add1bd3376a8778f0c6c417b7a38002755b",
+      "reviewed_sha256": "e8806b0d195ceeaf5f451d8214b443c5e7164995bbe51ac20a5383411465cb3a",
+      "scope": "Regenerated in Wave 7 14-simulator, 7-role roadmap & resources hub upgrade."
+    }
+  },
+  "review_scope": {
+    "feature": "Wave 7 14 interactive mechanism micro-simulators across 36 chapters, 7-role career roadmap sprint hub with active track promotion, and /resources/ instant direction & search filter bar",
+    "unchanged_articles": 78,
+    "unchanged_article_objects": true
+  }
+}
