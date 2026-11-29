@@ -302,7 +302,7 @@ function showGlossaryPopover(anchorEl,entry){
 function initInlineGlossary(article,signal){
  const skipSelector='pre,code,a,button,summary,figure,table,h1,h2,h3,h4,h5,h6,.glossary-term,.first-concept-term,.interactive,.position-lab,.callout>strong';
  const seen=new Set();
- const blocks=article.querySelectorAll('.article-section > p, .article-section > ul > li, .article-section > ol > li');
+ const blocks=article.querySelectorAll('.article-section > p, .article-section > ul > li, .article-section > ol > li, .knowledge-point > p, .knowledge-point > ul > li');
  for(const block of blocks){
   if(seen.size>=20)break;
   const walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT);
@@ -427,9 +427,45 @@ function initReadingResume(toolbar,sections,signal){
  };
 }
 
+function initModuleCompass(article,toolbar,signal){
+ const cleanPath=String(documentPathname()||'').replace(/^\/infra-guide(?=\/)/,'');
+ const moduleId=cleanPath.match(/^\/module\/([a-z0-9-]+)\/?$/)?.[1];
+ if(!moduleId||!toolbar||typeof articles==='undefined')return;
+ const mod=typeof moduleFor==='function'&&moduleFor(moduleId);
+ const modChapters=articles.filter(a=>a.module===moduleId);
+ if(!mod||!modChapters.length)return;
+ const doneSet=collectChapterStatus().done;
+ const readCount=modChapters.filter(a=>doneSet.has(a.id)).length;
+ const totalMins=modChapters.reduce((sum,a)=>sum+(chapterReadingMinutes[a.id]||14),0);
+ const trackLabel=(typeof trackDefinitions!=='undefined'&&trackDefinitions[mod.track]?.label)||'系统知识';
+ const startCollapsed=window.innerWidth<=650;
+ const compass=document.createElement('section');
+ compass.className='chapter-compass module-compass'+(startCollapsed?' is-collapsed':'');
+ compass.setAttribute('aria-label','本模块章节路线与阅读进度');
+ const itemsHTML=modChapters.map(a=>{
+  const mins=chapterReadingMinutes[a.id]||14,scene=chapterAnimatedScenes[a.id],isDone=doneSet.has(a.id);
+  const prio=defaultChapterPriorityLabel(a.id);
+  const shortTitle=typeof chapterDirectoryTitle==='function'?chapterDirectoryTitle(a):a.title;
+  return '<a class="module-compass-item'+(isDone?' is-done':'')+'" href="'+escapeHTML(hostedPath('/article/'+a.id+'/'))+'"><div><strong>'+escapeHTML(a.number+' '+shortTitle)+'</strong><small>'+escapeHTML(prio)+' · 约 '+mins+' 分钟'+(scene?' · 动画 '+scene:'')+(isDone?' · ✓ 已读':'')+'</small></div><span>→</span></a>';
+ }).join('');
+ compass.innerHTML='<div class="compass-bar"><div class="compass-loc"><span class="compass-track">'+escapeHTML(trackLabel+' · '+mod.n+' '+mod.name)+'</span><span>共 '+modChapters.length+' 章 · 已读 '+readCount+'/'+modChapters.length+' · 合计约 '+totalMins+' 分钟</span></div><div class="module-compass-actions"><a class="compass-start-link" href="'+escapeHTML(hostedPath('/article/'+modChapters[0].id+'/'))+'">读本模块第 1 章 →</a><button type="button" class="compass-fold-btn" data-compass-fold aria-expanded="'+(!startCollapsed)+'">'+(startCollapsed?'展开章节清单 ▾':'收起清单 ▴')+'</button></div></div>'+
+  '<div class="compass-body"><p class="compass-kicker">本模块下属 '+modChapters.length+' 章阅读清单（可先浏览下方核心概念图，再按编号逐章深入）：</p><div class="module-compass-grid">'+itemsHTML+'</div></div>';
+ const insertAfter=article.querySelector(':scope > .reader-resume')||toolbar;
+ insertAfter.after(compass);
+ const foldBtn=compass.querySelector('[data-compass-fold]');
+ foldBtn.addEventListener('click',()=>{
+  const next=!compass.classList.contains('is-collapsed');
+  compass.classList.toggle('is-collapsed',next);
+  foldBtn.setAttribute('aria-expanded',String(!next));
+  foldBtn.textContent=next?'展开章节清单 ▾':'收起清单 ▴';
+ },{signal});
+ signal.addEventListener('abort',()=>compass.remove(),{once:true});
+}
+
 function initChapterCompass(article,toolbar,signal){
  const chapterId=canonicalChapterFromPath(documentPathname());
- if(!chapterId||!toolbar)return;
+ if(!chapterId){initModuleCompass(article,toolbar,signal);return;}
+ if(!toolbar)return;
  const meta=typeof articleById==='function'?articleById(chapterId):null;
  const ctx=meta&&typeof chapterReadingContext==='function'?chapterReadingContext(meta):null;
  const trackLabel=(ctx&&typeof trackDefinitions!=='undefined'&&trackDefinitions[ctx.track]?.label)||'综合实战';
@@ -499,11 +535,21 @@ function initChapterCompass(article,toolbar,signal){
 function initChapterCompanionTools(article,toolbar,signal){
  const chapterId=canonicalChapterFromPath(documentPathname());
  const display=toolbar?.querySelector('.reading-display');
- if(!chapterId||!display)return;
+ if(!display)return;
+ const added=[];
+ const glossaryBtn=document.createElement('button');
+ glossaryBtn.type='button';
+ glossaryBtn.dataset.openGlossary='1';
+ glossaryBtn.title='打开基础设施白话术语词典';
+ glossaryBtn.textContent='术语';
+ glossaryBtn.addEventListener('click',()=>openGlossaryDialog(''),{signal});
+ display.querySelector('[data-reader-large]')?.before(glossaryBtn);
+ added.push(glossaryBtn);
+ signal.addEventListener('abort',()=>added.forEach(p=>p.remove()),{once:true});
+ if(!chapterId)return;
  const left=ensureToolbarLeftGroup(toolbar);
  const scene=chapterAnimatedScenes[chapterId];
  const labs=article.querySelector('#chapter-experiments');
- const added=[];
  if(scene){
   const a=document.createElement('a');
   a.className='reader-companion-pill';
@@ -524,16 +570,6 @@ function initChapterCompanionTools(article,toolbar,signal){
   left.appendChild(btn);
   added.push(btn);
  }
- const glossaryBtn=document.createElement('button');
- glossaryBtn.type='button';
- glossaryBtn.dataset.openGlossary='1';
- glossaryBtn.title='打开基础设施白话术语词典';
- glossaryBtn.textContent='术语';
- glossaryBtn.addEventListener('click',()=>openGlossaryDialog(''),{signal});
- display.querySelector('[data-reader-large]')?.before(glossaryBtn);
- added.push(glossaryBtn);
-
- signal.addEventListener('abort',()=>added.forEach(p=>p.remove()),{once:true});
  // Enrich bottom continuation cards with estimated reading minutes & completion state.
  const doneSet=collectChapterStatus().done;
  for(const link of article.querySelectorAll('.article-nav a[href*="/article/"], .goal-reading-nav a[href*="/article/"]')){
@@ -728,16 +764,289 @@ function initRoadmapJumpRail(done,signal){
  }
 }
 
+function initLabsHub(done,inProgress,signal){
+ const nav=document.querySelector('.lab-track-nav');
+ if(!nav)return;
+ const units=[...document.querySelectorAll('.lab-learning-unit')];
+ if(!units.length)return;
+
+ const starters=[
+  {track:'cloud',badge:'Cloud · 零依赖精选',title:'CPU 时间与请求等待是两笔账',env:'Python 3.9+ 标准库 · 10 秒跑完',why:'亲眼对比墙钟耗时与进程 CPU 记账，一眼看懂“机器空闲却请求很慢”。',targetId:'lab-cloud-cpu'},
+  {track:'ai',badge:'AI · 零依赖精选',title:'手算 Attention 与逐词元增量计算',env:'Python 3.9+ 标准库 · 无需 GPU',why:'不用装 PyTorch 也能跑通因果掩码与 KV 缓存复用，验证误差为 0。',targetId:'lab-ai-attention'},
+  {track:'agent',badge:'Agent · 零依赖精选',title:'重试两次，为什么只有一次业务效果',env:'Python 3.9+ 标准库 / SQLite',why:'模拟工具提交后进程崩溃，验证原操作号（op_id）如何防止重复写入。',targetId:'lab-agent-effects'}
+ ];
+ const shelf=document.createElement('section');
+ shelf.className='labs-starter-shelf';
+ shelf.setAttribute('aria-label','零配置新手入门实验精选');
+ shelf.innerHTML='<div class="starter-shelf-head"><div><strong>第一次跑实验？先从这 3 个零配置脚本开始</strong><span>只需本机自带 Python 3.9+ 标准库，无需安装 Docker、K8s 或 GPU 驱动</span></div></div>'+
+  '<div class="starter-shelf-grid">'+starters.map(s=>'<a class="starter-lab-card" data-starter-target="'+s.targetId+'" href="'+escapeHTML(hostedPath('/labs/?track='+s.track+'#'+s.targetId))+'"><small>'+escapeHTML(s.badge)+'</small><strong>'+escapeHTML(s.title)+'</strong><p>'+escapeHTML(s.why)+'</p><span>'+escapeHTML(s.env)+' →</span></a>').join('')+'</div>';
+ nav.before(shelf);
+ shelf.addEventListener('click',e=>{
+  const card=e.target.closest('[data-starter-target]');
+  if(!card)return;
+  const localEl=document.getElementById(card.dataset.starterTarget);
+  if(localEl&&!localEl.hidden){
+   e.preventDefault();
+   const parentOpt=localEl.closest('details.lab-optional');
+   if(parentOpt)parentOpt.open=true;
+   localEl.scrollIntoView({behavior:'smooth',block:'center'});
+  }
+ },{signal});
+
+ const classify=unit=>{
+  const env=(unit.querySelector('.lab-environment')?.textContent||'').trim();
+  const kind=(unit.querySelector('.lab-evidence-kind')?.textContent||'').trim();
+  if(kind.includes('目标环境手册'))return 'handbook';
+  if(/标准库/.test(env)&&!/Docker|kind|Kubernetes|MySQL|PostgreSQL|Redis|Prometheus|Cilium|SPIRE|Kueue|Qdrant|QEMU/i.test(env))return 'stdlib';
+  if(/Docker|kind|Kubernetes|MySQL|PostgreSQL|Redis|Prometheus|Cilium|SPIRE|Kueue|Qdrant|QEMU/i.test(env))return 'cluster';
+  return 'local';
+ };
+ const unitData=units.map(unit=>{
+  const cat=classify(unit);
+  unit.dataset.labEnvCat=cat;
+  const chHref=unit.querySelector('[data-lab-mechanism],[data-lab-run]')?.getAttribute('href')||'';
+  const chId=chHref.match(/\/article\/([a-z0-9-]+)\//)?.[1]||'';
+  const metaRow=unit.querySelector('.lab-unit-meta');
+  if(chId&&metaRow){
+   const wrap=document.createElement('span');
+   wrap.className='chapter-meta-badges';
+   const scene=chapterAnimatedScenes[chId];
+   if(scene){const s=document.createElement('span');s.className='chapter-scene-pill';s.textContent='动画 '+scene;wrap.appendChild(s);}
+   if(done.has(chId)){const b=document.createElement('span');b.className='chapter-status-pill is-done';b.textContent='✓ 章节已读';wrap.appendChild(b);}
+   else if(inProgress.has(chId)){const b=document.createElement('span');b.className='chapter-status-pill is-active';b.textContent='章节阅读中';wrap.appendChild(b);}
+   if(wrap.childNodes.length)metaRow.appendChild(wrap);
+  }
+  return {unit,cat,text:unit.textContent.toLowerCase()};
+ });
+
+ const countCat=c=>unitData.filter(u=>c==='all'||(c==='local'?(u.cat==='stdlib'||u.cat==='local'):u.cat===c)).length;
+ const bar=document.createElement('div');
+ bar.className='outline-controls lab-filter-bar';
+ bar.setAttribute('role','region');
+ bar.setAttribute('aria-label','按运行环境与关键词筛选实验');
+ bar.innerHTML='<div class="outline-filter-pills" role="group" aria-label="按实验运行环境筛选">'+
+  '<button type="button" class="active" data-lab-filter="all">全部 ('+unitData.length+')</button>'+
+  '<button type="button" data-lab-filter="stdlib">零依赖 · 标准库 ('+countCat('stdlib')+')</button>'+
+  '<button type="button" data-lab-filter="local">本机 Python / PyTorch ('+countCat('local')+')</button>'+
+  '<button type="button" data-lab-filter="cluster">容器 / K8s / 数据库 ('+countCat('cluster')+')</button>'+
+  '<button type="button" data-lab-filter="handbook">目标硬件手册 ('+countCat('handbook')+')</button></div>'+
+  '<div class="outline-tools-right"><input type="search" class="outline-search lab-search-input" placeholder="搜实验名、.py 脚本或技术词…" aria-label="搜索实验任务"><button type="button" data-open-glossary>术语词典 ('+beginnerGlossary.length+')</button></div>'+
+  '<p class="outline-filter-status" aria-live="polite" hidden></p>';
+ nav.after(bar);
+
+ let mode='all';
+ const searchInput=bar.querySelector('.lab-search-input'),statusEl=bar.querySelector('.outline-filter-status');
+ const optDetails=[...document.querySelectorAll('details.lab-optional')];
+ const savedOpt=new Map(optDetails.map(d=>[d,d.open]));
+ function applyLabFilter(){
+  const q=searchInput.value.trim().toLowerCase();
+  const filtering=mode!=='all'||q.length>0;
+  let shown=0;
+  for(const item of unitData){
+   const matchMode=mode==='all'||(mode==='local'?(item.cat==='stdlib'||item.cat==='local'):item.cat===mode);
+   const matchQ=!q||item.text.includes(q);
+   const vis=matchMode&&matchQ;
+   item.unit.hidden=!vis;
+   if(vis)shown++;
+  }
+  for(const d of optDetails){
+   const hasVis=[...d.querySelectorAll('.lab-learning-unit')].some(u=>!u.hidden);
+   d.hidden=filtering&&!hasVis;
+   if(filtering&&hasVis)d.open=true;
+   else if(!filtering)d.open=Boolean(savedOpt.get(d));
+  }
+  for(const sec of document.querySelectorAll('.lab-track-section')){
+   sec.hidden=filtering&&![...sec.querySelectorAll('.lab-learning-unit')].some(u=>!u.hidden);
+  }
+  if(filtering){
+   statusEl.hidden=false;
+   const labelMap={all:'全部环境',stdlib:'零依赖 Python 标准库',local:'本机 Python / PyTorch',cluster:'容器 / K8s / 数据库',handbook:'目标硬件手册'}[mode];
+   statusEl.innerHTML='<span>当前筛选：<b>'+escapeHTML(labelMap+(q?' · 含“'+searchInput.value.trim()+'”':''))+'</b>，共匹配 <b>'+shown+'</b> / '+unitData.length+' 项任务</span><button type="button" data-lab-reset>清除筛选 ×</button>';
+   statusEl.querySelector('[data-lab-reset]')?.addEventListener('click',()=>{
+    mode='all';searchInput.value='';
+    bar.querySelectorAll('[data-lab-filter]').forEach(b=>b.classList.toggle('active',b.dataset.labFilter==='all'));
+    applyLabFilter();
+   });
+  }else statusEl.hidden=true;
+ }
+ bar.querySelector('.outline-filter-pills').addEventListener('click',e=>{
+  const btn=e.target.closest('[data-lab-filter]');
+  if(!btn)return;
+  mode=btn.dataset.labFilter;
+  bar.querySelectorAll('[data-lab-filter]').forEach(b=>b.classList.toggle('active',b===btn));
+  applyLabFilter();
+ },{signal});
+ searchInput.addEventListener('input',applyLabFilter,{signal});
+ bar.querySelector('[data-open-glossary]')?.addEventListener('click',()=>openGlossaryDialog(''),{signal});
+}
+
+function initProblemsHub(done,inProgress,signal){
+ const firstTrack=document.querySelector('.problem-track');
+ if(!firstTrack)return;
+ const triage=document.createElement('section');
+ triage.className='problem-triage-guide';
+ triage.setAttribute('aria-label','基础设施排障三步心智模型');
+ triage.innerHTML='<div class="triage-head"><strong>排障第一性原理：遇到线上异常，先按这 3 步缩小包围圈</strong><span>先定边界与等待类型，再点下方具体现象核对证据</span></div>'+
+  '<div class="triage-steps">'+
+  '<div class="triage-step"><span>01</span><div><b>找最后成功阶段</b><p>沿“DNS → TCP/TLS → 网关 → 进程 → 存储”顺藤摸瓜，先确认请求最后成功停在哪一跳。</p></div></div>'+
+  '<div class="triage-step"><span>02</span><div><b>分清计算忙与排队等</b><p>CPU 低而响应慢，优先排查锁竞争、连接池耗尽、下游 I/O 等待或容器配额节流，切忌盲目加机器。</p></div></div>'+
+  '<div class="triage-step"><span>03</span><div><b>看权威落盘而非口头状态</b><p>HTTP 200、Synced 绿灯或模型回答“已完成”都不算数，必须核对 Pod UID、WAL 连续性与接收方回执。</p></div></div></div>';
+ firstTrack.before(triage);
+
+ const tracks=[...document.querySelectorAll('.problem-track')];
+ const allRows=[...document.querySelectorAll('.problem-list a')];
+ for(const row of allRows){
+  const chId=new URL(row.href,location.href).pathname.match(/\/article\/([a-z0-9-]+)\/?$/)?.[1];
+  const bodyDiv=row.querySelector('div');
+  if(!chId||!bodyDiv)continue;
+  const meta=typeof articleById==='function'?articleById(chId):null;
+  const mins=chapterReadingMinutes[chId],scene=chapterAnimatedScenes[chId];
+  const metaBar=document.createElement('div');
+  metaBar.className='problem-meta-row';
+  if(meta){
+   const c=document.createElement('span');
+   c.className='problem-ch-pill';
+   c.textContent=meta.number+' '+(typeof chapterDirectoryTitle==='function'?chapterDirectoryTitle(meta):meta.title);
+   metaBar.appendChild(c);
+  }
+  if(mins){const t=document.createElement('span');t.className='chapter-time-pill';t.textContent='约 '+mins+' 分钟';metaBar.appendChild(t);}
+  if(scene){const s=document.createElement('span');s.className='chapter-scene-pill';s.textContent='动画 '+scene;metaBar.appendChild(s);}
+  if(done.has(chId)){const b=document.createElement('span');b.className='chapter-status-pill is-done';b.textContent='✓ 已读';metaBar.appendChild(b);}
+  else if(inProgress.has(chId)){const b=document.createElement('span');b.className='chapter-status-pill is-active';b.textContent='阅读中';metaBar.appendChild(b);}
+  bodyDiv.appendChild(metaBar);
+ }
+
+ const countByTrack=id=>document.querySelectorAll('#problems-'+id+' .problem-list a').length;
+ const bar=document.createElement('div');
+ bar.className='outline-controls problem-controls';
+ bar.setAttribute('role','region');
+ bar.setAttribute('aria-label','故障现象领域筛选与检索');
+ bar.innerHTML='<div class="outline-filter-pills" role="group" aria-label="按技术领域筛选故障现象">'+
+  '<button type="button" class="active" data-problem-filter="all">全部现象 ('+allRows.length+')</button>'+
+  '<button type="button" data-problem-filter="cloud">Cloud 排障 ('+countByTrack('cloud')+')</button>'+
+  '<button type="button" data-problem-filter="ai">AI 训练与推理 ('+countByTrack('ai')+')</button>'+
+  '<button type="button" data-problem-filter="agent">Agent 执行与权限 ('+countByTrack('agent')+')</button></div>'+
+  '<div class="outline-tools-right"><input type="search" class="outline-search problem-search-input" placeholder="搜故障现象（如 403、OOM、超时）…" aria-label="搜索现场故障现象"><button type="button" data-open-glossary>术语词典 ('+beginnerGlossary.length+')</button></div>'+
+  '<p class="outline-filter-status" aria-live="polite" hidden></p>';
+ triage.after(bar);
+
+ let mode='all';
+ const searchInput=bar.querySelector('.problem-search-input'),statusEl=bar.querySelector('.outline-filter-status');
+ function applyProblemFilter(){
+  const q=searchInput.value.trim().toLowerCase();
+  const filtering=mode!=='all'||q.length>0;
+  let shown=0;
+  for(const tr of tracks){
+   const tKey=tr.id.replace(/^problems-/,'');
+   const matchTrack=mode==='all'||mode===tKey;
+   let visInTrack=0;
+   for(const a of tr.querySelectorAll('.problem-list a')){
+    const vis=matchTrack&&(!q||a.textContent.toLowerCase().includes(q));
+    a.hidden=!vis;
+    if(vis){shown++;visInTrack++;}
+   }
+   tr.hidden=visInTrack===0;
+  }
+  if(filtering){
+   statusEl.hidden=false;
+   statusEl.innerHTML='<span>共匹配 <b>'+shown+'</b> / '+allRows.length+' 个现场问题</span><button type="button" data-problem-reset>显示全部 ×</button>';
+   statusEl.querySelector('[data-problem-reset]')?.addEventListener('click',()=>{
+    mode='all';searchInput.value='';
+    bar.querySelectorAll('[data-problem-filter]').forEach(b=>b.classList.toggle('active',b.dataset.problemFilter==='all'));
+    applyProblemFilter();
+   });
+  }else statusEl.hidden=true;
+ }
+ bar.querySelector('.outline-filter-pills').addEventListener('click',e=>{
+  const btn=e.target.closest('[data-problem-filter]');
+  if(!btn)return;
+  mode=btn.dataset.problemFilter;
+  bar.querySelectorAll('[data-problem-filter]').forEach(b=>b.classList.toggle('active',b===btn));
+  applyProblemFilter();
+ },{signal});
+ searchInput.addEventListener('input',applyProblemFilter,{signal});
+ bar.querySelector('[data-open-glossary]')?.addEventListener('click',()=>openGlossaryDialog(''),{signal});
+}
+
+function initInterviewEnhancements(signal){
+ const filterBar=document.querySelector('.interview-filter');
+ if(!filterBar||filterBar.querySelector('[data-interview-expand]'))return;
+ const extra=document.createElement('div');
+ extra.className='interview-flashcard-tools';
+ extra.innerHTML='<button type="button" data-interview-unmastered aria-pressed="false">只看未掌握</button><button type="button" data-interview-expand>全部展开核对</button><button type="button" data-open-glossary>白话术语词典</button>';
+ filterBar.after(extra);
+ let onlyUnmastered=false,allOpen=false;
+ const unBtn=extra.querySelector('[data-interview-unmastered]'),expBtn=extra.querySelector('[data-interview-expand]');
+ function syncUnmastered(){
+  const activeTrack=filterBar.querySelector('[data-interview-filter].active')?.dataset.interviewFilter||'all';
+  for(const grp of document.querySelectorAll('[data-interview-track]')){
+   const trackMatch=activeTrack==='all'||grp.dataset.interviewTrack===activeTrack;
+   let vis=0;
+   for(const card of grp.querySelectorAll('.interview-card')){
+    const checked=Boolean(card.querySelector('input[data-check]')?.checked);
+    const show=trackMatch&&(!onlyUnmastered||!checked);
+    card.hidden=!show;
+    if(show)vis++;
+   }
+   grp.hidden=!trackMatch||vis===0;
+  }
+ }
+ unBtn.addEventListener('click',()=>{
+  onlyUnmastered=!onlyUnmastered;
+  unBtn.classList.toggle('active',onlyUnmastered);
+  unBtn.setAttribute('aria-pressed',String(onlyUnmastered));
+  syncUnmastered();
+ },{signal});
+ filterBar.addEventListener('click',()=>requestAnimationFrame(syncUnmastered),{signal});
+ document.addEventListener('change',e=>{if(onlyUnmastered&&e.target?.matches?.('input[data-check^="interview:"]'))syncUnmastered();},{signal});
+ expBtn.addEventListener('click',()=>{
+  allOpen=!allOpen;
+  document.querySelectorAll('.interview-card details').forEach(d=>{d.open=allOpen;});
+  expBtn.textContent=allOpen?'全部收起自测':'全部展开核对';
+ },{signal});
+ extra.querySelector('[data-open-glossary]')?.addEventListener('click',()=>openGlossaryDialog(''),{signal});
+}
+
+function initSearchGlossaryHook(){
+ const input=document.getElementById('search-input'),status=document.getElementById('search-status'),dialog=document.getElementById('search-dialog');
+ if(!input||!status||input.dataset.glossaryBound||typeof status.after!=='function')return;
+ input.dataset.glossaryBound='1';
+ const box=document.createElement('div');
+ box.id='search-glossary-hit';
+ box.className='search-glossary-hit';
+ box.hidden=true;
+ status.after(box);
+ function updateHit(){
+  const raw=(input.value||'').trim();
+  if(raw.length<2){box.hidden=true;box.innerHTML='';return;}
+  const q=raw.toLowerCase();
+  const hit=beginnerGlossary.find(([t])=>t.toLowerCase()===q)
+   ||beginnerGlossary.find(([t])=>t.toLowerCase().startsWith(q))
+   ||beginnerGlossary.find(([t])=>t.toLowerCase().includes(q));
+  if(!hit){box.hidden=true;box.innerHTML='';return;}
+  const [term,cat,def]=hit;
+  box.hidden=false;
+  box.innerHTML='<div class="search-glossary-top"><span><b>术语速解 · '+escapeHTML(term)+'</b><em class="glossary-cat-pill">'+escapeHTML(beginnerGlossaryCategories[cat])+'</em></span><button type="button" data-search-open-glossary>词典全文 ↗</button></div><p>'+escapeHTML(def)+'</p>';
+  box.querySelector('[data-search-open-glossary]')?.addEventListener('click',()=>{dialog?.close?.();openGlossaryDialog(term);});
+ }
+ input.addEventListener('input',updateHit);
+ dialog?.addEventListener?.('close',()=>{box.hidden=true;box.innerHTML='';});
+}
+
 function initCollectionWorkbench(){
  collectionAbort?.abort();
  collectionAbort=new AbortController();
  const signal=collectionAbort.signal;
- document.querySelectorAll('.learning-workbench,.chapter-meta-badges,.outline-module-progress,.outline-controls,.stage-jump-rail').forEach(el=>el.remove());
+ document.querySelectorAll('.learning-workbench,.chapter-meta-badges,.outline-module-progress,.outline-controls,.stage-jump-rail,.labs-starter-shelf,.problem-triage-guide,.problem-meta-row,.interview-flashcard-tools').forEach(el=>el.remove());
  const path=documentPathname();
  const isHome=path==='/',isOutline=path==='/outline/',isRoadmap=path.startsWith('/roadmap/');
+ const isLabs=path==='/labs/',isProblems=path==='/problems/',isInterview=path==='/interview/';
  if(isHome)initHomeInteractive(signal);
- if(!isHome&&!isOutline&&!isRoadmap)return;
  const {done,inProgress,latest}=collectChapterStatus();
+ if(isLabs)initLabsHub(done,inProgress,signal);
+ if(isProblems)initProblemsHub(done,inProgress,signal);
+ if(isInterview)initInterviewEnhancements(signal);
+ if(!isHome&&!isOutline&&!isRoadmap)return;
  const courseRaw=readStore('infraguide-course-progress',null);
  const courseDone=courseRaw?.done&&typeof courseRaw.done==='object'?Object.keys(courseRaw.done).filter(k=>courseRaw.done[k]).length:0;
  const courseLast=courseRaw?.last?.id?courseRaw.last:null;
@@ -823,6 +1132,7 @@ function initCollectionWorkbench(){
 function initReadingComfort(){
  if(typeof document.createElement!=='function')return; // Static rendering has no browser DOM.
  comfortAbort?.abort();
+ initSearchGlossaryHook();
  const article=document.querySelector('.doc-layout .article'),root=document.documentElement;
  const preference=readStore('infraguide-reading',{large:false,focus:false});
  root.classList.toggle('reading-large',!!article&&preference.large===true);

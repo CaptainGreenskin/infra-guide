@@ -119,6 +119,33 @@ def check_workbench(page, base: str, label: str) -> None:
         if route == '/roadmap/':
             assert page.locator('.roadmap-mythbuster').is_visible(), (label, 'roadmap mythbuster')
             assert page.locator('.stage-jump-chip').count() >= 5, (label, 'roadmap stage jump rail')
+    # Check Labs zero-install starter shelf & environment filter
+    page.goto(base + '/labs/', wait_until='networkidle')
+    assert page.locator('.starter-lab-card').count() == 3, (label, 'labs starter shelf')
+    page.click('[data-lab-filter="stdlib"]')
+    stdlib_count = page.evaluate("[...document.querySelectorAll('.lab-learning-unit')].filter(u => !u.hidden).length")
+    assert 10 <= stdlib_count < 100, (label, 'labs stdlib filter', stdlib_count)
+    assert not page.evaluate('document.documentElement.scrollWidth > innerWidth'), (label, '/labs/ overflow')
+    # Check Problems 3-step triage, chapter badges & search
+    page.goto(base + '/problems/', wait_until='networkidle')
+    assert page.locator('.triage-step').count() == 3 and page.locator('.problem-ch-pill').count() == 20, (label, 'problems triage/badges')
+    page.fill('.problem-search-input', '403')
+    vis_probs = page.evaluate("[...document.querySelectorAll('.problem-list a')].filter(a => !a.hidden).length")
+    assert vis_probs == 1, (label, 'problems search 403', vis_probs)
+    assert not page.evaluate('document.documentElement.scrollWidth > innerWidth'), (label, '/problems/ overflow')
+    # Check Module compass & glossary button on /module/model-foundations/
+    page.goto(base + '/module/model-foundations/', wait_until='networkidle')
+    assert page.locator('.module-compass').is_visible() and page.locator('.module-compass-item').count() >= 8, (label, 'module compass')
+    assert page.locator('.reading-toolbar [data-open-glossary]').is_visible(), (label, 'module glossary btn')
+    # Check Interview flashcard controls & Search instant glossary hit
+    page.goto(base + '/interview/', wait_until='networkidle')
+    page.click('[data-interview-expand]')
+    open_details = page.evaluate("[...document.querySelectorAll('.interview-card details')].filter(d => d.open).length")
+    assert open_details == 12, (label, 'interview expand all', open_details)
+    page.click('#search-open')
+    page.fill('#search-input', 'KV Cache')
+    assert page.locator('#search-glossary-hit').is_visible(), (label, 'search glossary hit')
+    page.click('#search-close')
 
 
 def main() -> None:

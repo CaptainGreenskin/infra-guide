@@ -270,7 +270,7 @@
 
 /* Beginner-first architecture: typography balance, end-to-end request panorama, persona chooser,
    domain knowledge map, outline spine filters, roadmap jump rail, chapter compass, and interactive glossary. */
-.infra-hero h1,.collection h1,.article h1,.section-heading h2,.panorama-header h2,.domain-col h3{text-wrap:balance}
+.infra-hero h1,.collection h1,.article h1,.section-heading h2,.panorama-header h2,.domain-col h3,.starter-shelf-head strong,.triage-head strong{text-wrap:balance}
 @media(max-width:650px){.brand{font-size:16px;gap:8px}.brand-light{display:inline}}
 
 /* Toolbar left grouping keeps directory, compass toggle, animation & lab pills aligned cleanly. */
@@ -463,4 +463,63 @@
  .glossary-dialog-controls{padding:10px 14px}
  .glossary-dialog-search{font-size:16px}
  .glossary-list{padding:10px 14px 16px}
+}
+
+/* Wave 2: Labs zero-install starter shelf, Problems 3-step triage & badges,
+   Module chapter compass, Interview flashcard controls, and Search instant glossary card. */
+.labs-starter-shelf{margin:20px 0 22px;padding:18px 20px;border:1px solid var(--line);border-left:3px solid var(--green);border-radius:11px;background:var(--surface);box-shadow:var(--shadow)}
+.starter-shelf-head{margin-bottom:13px}
+.starter-shelf-head strong{display:block;font-size:16px;color:var(--text);margin-bottom:2px}
+.starter-shelf-head span{font-size:12.5px;color:var(--muted)}
+.starter-shelf-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.starter-lab-card{display:flex;flex-direction:column;gap:5px;padding:13px 14px;border:1px solid var(--line);border-radius:9px;background:var(--bg);transition:border-color .15s,transform .15s}
+.starter-lab-card:hover{border-color:var(--blue);transform:translateY(-2px)}
+.starter-lab-card small{font-size:11px;font-weight:700;color:var(--green)}
+.starter-lab-card strong{font-size:14px;line-height:1.45;color:var(--text)}
+.starter-lab-card p{margin:0;font-size:12.5px;line-height:1.65;color:var(--muted);flex:1}
+.starter-lab-card span{font-size:11.5px;font-weight:600;color:var(--blue);margin-top:2px}
+.lab-filter-bar{margin:-16px 0 30px}
+
+.problem-triage-guide{margin:18px 0 20px;padding:18px 20px;border:1px solid var(--line);border-left:3px solid var(--blue);border-radius:11px;background:var(--surface);box-shadow:var(--shadow)}
+.triage-head{margin-bottom:12px}
+.triage-head strong{display:block;font-size:15.5px;color:var(--text);margin-bottom:2px}
+.triage-head span{font-size:12.5px;color:var(--muted)}
+.triage-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.triage-step{display:grid;grid-template-columns:26px minmax(0,1fr);gap:8px;padding:11px 13px;border:1px solid var(--line);border-radius:8px;background:var(--bg)}
+.triage-step>span{font:700 12px/1.6 ui-monospace,monospace;color:var(--blue)}
+.triage-step b{display:block;font-size:13.5px;color:var(--text);margin-bottom:3px}
+.triage-step p{margin:0;font-size:12px;line-height:1.68;color:var(--muted)}
+.problem-meta-row{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:7px}
+.problem-ch-pill{display:inline-block;padding:1px 8px;border-radius:999px;background:var(--blue-soft);color:var(--blue);font-size:11px;font-weight:600}
+
+.module-compass-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.compass-start-link{display:inline-flex;align-items:center;min-height:30px;padding:4px 11px;border-radius:6px;background:var(--blue);color:#fff;font-size:12px;font-weight:600}
+:root.dark .compass-start-link{color:#101722}
+.compass-start-link:hover{filter:brightness(.95)}
+.module-compass-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.module-compass-item{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:9px 12px;border:1px solid var(--line);border-radius:7px;background:var(--bg);transition:border-color .15s}
+.module-compass-item:hover{border-color:var(--blue)}
+.module-compass-item.is-done{border-left:3px solid var(--green)}
+.module-compass-item strong{display:block;font-size:13px;line-height:1.45;color:var(--text)}
+.module-compass-item small{display:block;font-size:11px;color:var(--muted);margin-top:2px}
+.module-compass-item>span{color:var(--blue);font-size:13px;flex:none}
+
+.interview-flashcard-tools{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 8px}
+.interview-flashcard-tools button{min-height:34px;padding:5px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--text);font-size:12px;font-weight:600}
+.interview-flashcard-tools button:hover{border-color:var(--blue);color:var(--blue)}
+.interview-flashcard-tools button.active{background:var(--blue);border-color:var(--blue);color:#fff}
+:root.dark .interview-flashcard-tools button.active{color:#101722}
+
+.search-glossary-hit{margin:2px 16px 6px;padding:10px 13px;border:1px solid var(--line);border-left:3px solid var(--blue);border-radius:8px;background:var(--soft)}
+.search-glossary-hit[hidden]{display:none}
+.search-glossary-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:4px}
+.search-glossary-top span{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.search-glossary-top b{font-size:13px;color:var(--text)}
+.search-glossary-top em{font-style:normal}
+.search-glossary-top button{border:0;background:none;color:var(--blue);font-size:12px;font-weight:600;padding:2px 4px}
+.search-glossary-hit p{margin:0;font-size:12.5px;line-height:1.65;color:var(--muted)}
+
+@media(max-width:900px){
+ .starter-shelf-grid,.triage-steps{grid-template-columns:1fr}
+ .module-compass-grid{grid-template-columns:1fr}
 }

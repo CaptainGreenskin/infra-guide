@@ -1,0 +1,50 @@
+{
+  "reviewed_on": "2026-11-29",
+  "base_source_commit": "d7f0e09b2513144a7eae129387f5ac410f5095c5",
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_BEGINNER_ARCHITECTURE_2026-11-28.json": "79c2a416a21d7177fda056f5e1eb1e74c6f5b405f3c5786746628bfb367a4ea2"
+  },
+  "source_revisions": {
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "0a73ccce3b1fbe246cab03c70aa9b759fdf9e1b2b3b58ddb009eff4ba3c2202c",
+      "reviewed_sha256": "006645a214b6014ec3fcd560e544487cbb79e35604063d128d01b6af2ae15c3f",
+      "scope": "Regenerate lightweight article reader runtime and search shards."
+    },
+    "dist/reading-comfort.css": {
+      "previous_sha256": "8494968bd4be73d615eb72e66bcd9537caa4dd6a6d57479b94ee904b9a6ee5f2",
+      "reviewed_sha256": "4e72afb3df1b42c6eb541a27c0e9dbe2bef4015f1e3ed8ab5a0aac8625b45a06",
+      "scope": "Style the Labs starter shelf, Problems triage banner & chapter pills, Module chapter compass, Interview flashcard bar, and Search glossary card across desktop, mobile and dark mode."
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "f91996b4d41f0b1bd5aee470cf0921132d1ea098603f7bf546fadcd009b5577e",
+      "reviewed_sha256": "436ec027d7d3c51399eea5e1c88eb5ebbd31df700a0b2bf41655ec604bc6cfa9",
+      "scope": "Add Labs zero-install starter shelf & environment filter, Problems 3-step triage & symptom search, 14-module chapter compass & inline glossary, Interview flashcard controls, and Search modal instant glossary card."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "17fa7764dd5bb6810f951237eb234887f422b128ceae2c3261abdde8c6d075c2",
+      "reviewed_sha256": "008239f5c348118c3ff548ee2d357711f4f5171ca3ce80aeabcdfeb8006fbac6",
+      "scope": "Regenerate complete runtime bundle manifest."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "4c159bcdc27f38451d93b0f9fca0c953b1ea42393d48d2cc05a254c189db1ebc",
+      "reviewed_sha256": "6922a3e66f3f6376f69c27e8a2223c6dea1b7b15802929ea9d3744ee53e7232b",
+      "scope": "Regenerated after reviewed beginner hub enhancements."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "8974a8c208c68d8ff283c6766593e660385be9da9ae5b1093ebae62fe43ae595",
+      "reviewed_sha256": "e9605ed453422ffe9bd860447b283ccfb6fe7d667f8d610f70b94df87aee401e",
+      "scope": "Regenerate static reading publication fingerprint after Wave 2 learning hub upgrades."
+    },
+    "scripts/verify-reader-comfort.py": {
+      "previous_sha256": "de0dd4e1c39d37a877bbe7a59d987b6801463342ef5058aa8032e1e6554e3ac9",
+      "reviewed_sha256": "6184ed2c2594093ed2ec085d101c69271f78cae62f24deb600321b6331402015",
+      "scope": "Extend Chrome and WebKit real-browser checks to cover /labs/ starter shelf & stdlib filter, /problems/ triage & search, /module/* compass, /interview/ flashcard controls, and #search-dialog glossary hit."
+    }
+  },
+  "review_scope": {
+    "feature": "Wave 2 beginner hub enhancements: /labs/ zero-install starter shelf & environment filter, /problems/ 3-step triage & symptom search, /module/* chapter compass & glossary, /interview/ flashcard controls, and Cmd+K search glossary hit",
+    "unchanged_articles": 78,
+    "unchanged_article_objects": true
+  }
+}
