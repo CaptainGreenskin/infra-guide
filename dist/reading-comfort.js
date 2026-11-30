@@ -487,10 +487,21 @@ function initModuleCompass(article,toolbar,signal){
   leadEl=document.createElement('section');
   leadEl.className='module-human-lead';
   leadEl.setAttribute('aria-label','本领域白话导读与生活比喻');
+  const chainHTML=modChapters.map((a,idx)=>{
+   const shortTitle=typeof chapterDirectoryTitle==='function'?chapterDirectoryTitle(a):a.title.split(/[：:]/)[0];
+   const chSub=typeof plainChapterGuides==='object'&&plainChapterGuides&&plainChapterGuides[a.id]?plainChapterGuides[a.id].subtitle:'';
+   const isDone=doneSet.has(a.id);
+   return '<a class="mfc-step'+(isDone?' is-done':'')+'" href="'+escapeHTML(hostedPath('/article/'+a.id+'/'))+'">'+
+    '<span class="mfc-idx">第 '+(idx+1)+' 步 · '+escapeHTML(a.number)+(isDone?' ✓':'')+'</span>'+
+    '<strong>'+escapeHTML(shortTitle)+'</strong>'+
+    (chSub?'<small>'+escapeHTML(chSub)+'</small>':'')+
+   '</a>';
+  }).join('');
   leadEl.innerHTML='<div class="mhl-eyebrow">📖 领域白话总览 · '+escapeHTML(mod.n+' '+mod.name)+'</div>'+
    '<h2>'+escapeHTML(modGuide.headline)+'</h2>'+
    (Array.isArray(modGuide.story)?modGuide.story:[modGuide.story]).filter(Boolean).map(p=>'<p>'+escapeHTML(p)+'</p>').join('')+
-   (modGuide.analogy?'<aside class="pg-analogy-card"><strong>🏠 生活比喻秒懂本领域</strong><p>'+escapeHTML(modGuide.analogy)+'</p></aside>':'');
+   (modGuide.analogy?'<aside class="pg-analogy-card"><strong>🏠 生活比喻秒懂本领域</strong><p>'+escapeHTML(modGuide.analogy)+'</p></aside>':'')+
+   '<div class="module-flow-chain" aria-label="本领域章节前后递进顺序"><div class="mfc-head"><strong>🗺️ 30 秒看清本领域 '+modChapters.length+' 章递进顺序</strong><span>从第 1 步顺着往下读，上一章刚好是下一章的铺垫</span></div><div class="mfc-grid">'+chainHTML+'</div></div>';
  }
 
  const compass=document.createElement('section');
@@ -4132,6 +4143,330 @@ const microSimDefinitions={
     slots:[['Prompt:mask=0','empty'],['思考调工具:mask=1','shared'],['沙箱返回:mask=0','empty'],['总结答案:mask=1','shared']]
    }
   ]
+ },
+ 'cfs-cpu-throttle':{
+  title:'CFS 配额消费券：为什么宿主机只跑了 30%，容器却卡出了 500ms 尖刺？',
+  subtitle:'把 CPU Limit=0.5 核看成“每 100ms 发放 50ms 时间消费券”：一旦 8 个线程并发抢券，不到 7ms 就把整周期额度花光并被内核强行关禁闭 93ms！',
+  steps:[
+   {
+    tab:'① 每 100ms 发 50ms 时间消费券',
+    badge:'Limit = 0.5 核 · 单线程刚刚好',badgeTone:'green',
+    summary:'K8s 给容器配了 cpu.limit = 500m，对应 Linux CFS 每 100ms（cfs_period_us）发放 50ms（cfs_quota_us）的 CPU 时间券。单线程慢慢算时刚好够用，不会触发节流。',
+    metrics:[['结算周期 period','100 ms（每 100ms 重置一次钱包）'],['单周期总额度 quota','50 ms（所有线程共享同一张消费卡！）'],['单线程平稳耗时','45 ms < 50 ms（余额充足不限流）'],['throttled_time 计数','0 ms（丝滑运行零卡顿）']],
+    slots:[['周期:100ms','read'],['总额度:50ms','shared'],['单线程花45ms','new'],['剩余:5ms安全','shared']]
+   },
+   {
+    tab:'② 8 线程并发 6.25ms 刷爆额度！',
+    badge:'被内核强行冻结等待 93.75ms',badgeTone:'amber',
+    summary:'业务收到突发请求，容器里 8 个工作线程同时上核狂算！8 个线程跑 6.25ms 就累计花掉了 8 × 6.25 = 50ms 额度——哪怕宿主机还有 60 个空闲核，这整个容器也会被内核立刻冻结整整 93.75ms 等下周期发券！',
+    metrics:[['8 线程并行消耗速度','8 核 × 6.25 ms = 50 ms（瞬间刷爆！）'],['容器强制关禁闭时长','100 - 6.25 = 93.75 ms（全员暂停！）'],['宿主机整体 CPU 利用率','仅 28%（看着很闲，P99 却飙上天）'],['诊断金指标','container_cpu_cfs_throttled_periods 激增']],
+    slots:[['0~6ms:8核狂算','new'],['第6.25ms:额度清零','new'],['7~100ms:全员冻结!','empty'],['P99飙升+94ms','new']]
+   },
+   {
+    tab:'③ 破局：保底 Request + 放宽或取消硬 Limit',
+    badge:'闲时借用突发算力 · 忙时按权重公平保底',badgeTone:'green',
+    summary:'给在线延迟敏感服务准确设置 cpu.requests 保底权重（cpu.shares），适当放宽或移除过紧的硬性 cpu.limits，同时收敛容器内部线程池并发数（如 GOMAXPROCS / ActiveProcessorCount），彻底消灭无谓节流尖刺！',
+    metrics:[['Requests 保底权重','宿主机繁忙时严格按份额保底分配'],['宿主机空闲突发能力','允许短时借用空闲核跑完毛刺，零冻结'],['运行时线程数对齐','自动感知 Cgroup 核数，不再盲开 64 线程'],['改造后 P99 尾延迟','从 520 ms 骤降至 18 ms']],
+    slots:[['Request保底权重','shared'],['闲时免冻结借算力','shared'],['收敛内部线程数','new'],['P99稳在18ms','shared']]
+   }
+  ]
+ },
+ 'threadpool-backpressure':{
+  title:'线程池与连接池排队护城河：无界队列是怎么把小抖动放大成雪崩的？',
+  subtitle:'对比“无界队列死扛到全员超时 OOM”与“有界队列 + 舱壁隔离 + 快速拒绝背压”：宁可秒拒 5% 溢出流量，也绝不让 100% 正常请求陪葬！',
+  steps:[
+   {
+    tab:'① 无界队列陷阱：排到天荒地老',
+    badge:'堆积 5 万僵尸任务 · 算出来时早超时了',badgeTone:'amber',
+    summary:'下游数据库偶发慢了 200ms，上游如果用无界队列（LinkedBlockingQueue 默认 21 亿），几万个请求瞬间堆进内存。等工作线程好不容易捞出队头任务执行时，客户端早在 3 秒前就超时断开并重发了第 2 遍！',
+    metrics:[['内存队列堆积量','52,000 个请求对象（老年代瞬间塞满）'],['队头任务排队等待','8.4 秒 > 客户端 3 秒超时（纯做无用功！）'],['重试风暴放大倍数','超时重发把入口流量又翻了 3 倍'],['最终结局','Full GC 卡死或 OOM 整组实例团灭']],
+    slots:[['入口重试×3','new'],['无界队列塞5万','new'],['排队8.4s已作废','empty'],['FullGC雪崩','new']]
+   },
+   {
+    tab:'② 慢接口抢光全局连接池（无舱壁）',
+    badge:'1 个报表慢 SQL 拖死登录与下单',badgeTone:'amber',
+    summary:'导出报表和核心下单共用同一个 50 连接的 DB 连接池：50 个慢报表把连接全占满卡住，导致耗时仅 2ms 的核心登录和下单连不上库，整站跟着一起白屏！',
+    metrics:[['全局共享连接池','50 / 50 被慢报表全部霸占'],['核心下单接口耗时','原本 2 ms → 现卡死在 getConnection 超时'],['故障爆炸半径','非核心边缘功能 100% 击穿核心主链路'],['架构病根','缺乏按业务重要度切分的舱壁（Bulkhead）']],
+    slots:[['慢报表占满50连接','new'],['登录拿不到连接','empty'],['下单拿不到连接','empty'],['全站连坐瘫痪','new']]
+   },
+   {
+    tab:'③ 有界队列 + 独立舱壁 + 秒级背压拒绝',
+    badge:'快速削掉溢出毛刺 · 95% 核心流量稳如泰山',badgeTone:'green',
+    summary:'核心与非核心拆分独立连接池舱壁；线程池改用短有界队列（如容量 128）并绑定剩余超时预算（Deadline），队列一满立即在 1ms 内返回 HTTP 429 触发上游降级，保住 95% 队列内请求丝滑跑通！',
+    metrics:[['舱壁隔离效果','慢报表最多占自己 8 个连接，核心池 42 个零受扰'],['有界队列长度','128（最大排队等待严格封顶 < 150ms）'],['溢出背压响应','1 ms 快速返回 429，不攒内存不攒僵尸任务'],['核心下单成功率','高压下依然稳守 99.9%']],
+    slots:[['核心独立池:42连接','shared'],['有界队列:128封顶','shared'],['溢出1ms快拒429','new'],['已超时任务直接丢弃','shared']]
+   }
+  ]
+ },
+ 'vpc-route-return':{
+  title:'VPC 路由回程与安全组排障沙盒：为什么包发过去了却收不到回信？',
+  subtitle:'顺着“子网路由表选路 → 有状态安全组 / 无状态 NACL → SNAT/DNAT 地址改写”走一趟，3 秒揪出云网络不通的真凶！',
+  steps:[
+   {
+    tab:'① 去程通、回程丢（非对称路由黑洞）',
+    badge:'包能到目标网卡，回包却拐进了黑洞',badgeTone:'amber',
+    summary:'私网机器 A 访问对端专网 B：去程路由表配了对等连接 「pcx-01」，数据包顺利抵达 B；但 B 所在子网忘了配回指 A 网段的路由，回包默认走公网网关直接被丢弃，表现为 「SYN_SENT」 一直卡死！',
+    metrics:[['A → B 去程抓包','B 的 eth0 明确收到了 SYN 包'],['B → A 回程查表','未命中私网路由，误走 0.0.0.0/0 公网网关丢弃'],['A 侧连接现象','connect() 持续卡在 SYN_SENT 直至超时'],['排障铁律','网络通信永远是双向的，必查去回两张路由表！']],
+    slots:[['A发出SYN(通)','shared'],['pcx对等连接(通)','shared'],['B收到并回SYN+ACK','read'],['B回程缺路由丢包!','new']]
+   },
+   {
+    tab:'② 安全组放行了，无状态 NACL 却拦了回包',
+    badge:'有状态 vs 无状态防火墙的经典踩坑',badgeTone:'amber',
+    summary:'实例安全组（Security Group）是“有状态的”——入站放行 443，出站回包自动放行；但子网级网络 ACL（NACL）是“无状态的”，如果 NACL 出站没放行客户端随机高位临时端口（32768–60999），回包照样被一刀拦死！',
+    metrics:[['实例级安全组 SG','有状态连接跟踪 conntrack：入放行则回自动通'],['子网级 NACL','无状态逐包检查：去程入站与回程出站必须双配'],['最常漏配端口段','客户端源随机临时端口 32768–60999'],['抓包特征','实例内能看到回包发出，对端却死活收不到']],
+    slots:[['SG入站443:放行','shared'],['SG回程:自动放行','shared'],['NACL入站443:放行','read'],['NACL出站高位端口:拦截!','new']]
+   },
+   {
+    tab:'③ 私网出公网：NAT 网关源地址改写（SNAT）',
+    badge:'去回路径对称 + 状态表精准还原内网 IP',badgeTone:'green',
+    summary:'私网子网没有公网 IP，路由表将 「0.0.0.0/0」 指向公网子网里的 NAT 网关：NAT 网关把源 IP 「10.0.2.15」 改写成弹性公网 EIP 发出，并在连接跟踪表记下映射，收到公网回包后再精准还原递交回内网机器！',
+    metrics:[['私网路由下一跳','0.0.0.0/0 → nat-gw（严禁直指 igw！）'],['出站 SNAT 改写','10.0.2.15:51234 → EIP 203.0.113.8:60102'],['回包自动逆向还原','查 NAT 会话表精准转回 10.0.2.15:51234'],['安全性收益','内网机器既能主动拉镜像补丁，又不暴露公网入口']],
+    slots:[['私网10.0.2.15发出','read'],['NAT网关改源为EIP','new'],['公网目标正常回包','shared'],['NAT还原回私网机器','shared']]
+   }
+  ]
+ },
+ 'storage-three-types':{
+  title:'块存储 vs 文件存储 vs 对象存储：大模型训练数据该放哪一层？',
+  subtitle:'从“千万张散碎小图打爆对象存储请求费”到“WebDataset 顺序分片 + 本地 NVMe 预热缓存”，算清吞吐、延迟与账单！',
+  steps:[
+   {
+    tab:'① 千万散碎小文件直读对象存储（GPU 饿死）',
+    badge:'每次 HTTP GET 高延迟 · 显卡利用率跌破 15%',badgeTone:'amber',
+    summary:'把 5000 万张 40KB 的碎图片直接扔在 S3/OSS 对象存储里随机 GET：虽然对象存储容量无限且单价便宜，但每次 HTTP 首字节延迟高达 15~40ms，GPU 算完一步要干等几百毫秒喂数据，利用率惨跌到 12%！',
+    metrics:[['单次小对象 GET 延迟','15 ~ 40 ms（全耗在 HTTP 握手与元数据寻址）'],['每秒 API 请求费','数万 QPS 把小请求账单刷爆'],['GPU 真实计算占比','仅 12%（88% 时间在空转等数据喂入）'],['典型反模式','海量随机小文件直接挂载对象存储当本地盘读']],
+    slots:[['5000万碎文件随机GET','new'],['HTTP延迟30ms/次','new'],['DataLoader严重阻塞','empty'],['GPU空转仅12%忙碌','new']]
+   },
+   {
+    tab:'② 三类云存储各司其职边界表',
+    badge:'按延迟、并发共享与成本精确选型',badgeTone:'green',
+    summary:'云硬盘（块存储 EBS）像插在单机上的专属 NVMe，微秒级低延迟适合数据库日志与单机盘；并行文件存储（POSIX/Lustre）支持百机同时挂载共享读写代码与近期 Checkpoint；对象存储（S3/OSS）适合百 PB 原始语料底座与冷归档！',
+    metrics:[['块存储（云盘/NVMe）','0.1~1 ms 极低延迟 · 适合 DB WAL 与本地高速缓存'],['并行文件存储（FSx/CPFS）','多机 POSIX 共享高吞吐 · 适合热 Checkpoint 与共享目录'],['对象存储（S3/OSS）','11 个 9 耐久 + 超低单价 · 适合海量原始数据集与归档'],['选型口诀','延迟敏感情景用块，多机协同读写用文件，海量底座用对象']],
+    slots:[['块存储:微秒级单机盘','shared'],['并行文件:多机共享热盘','shared'],['对象存储:百PB廉价底座','shared'],['三层协同零短板','new']]
+   },
+   {
+    tab:'③ 打包大块顺序流 + 本地 NVMe 缓存（GPU 跑满 96%）',
+    badge:'随机碎读变 64MB 顺序流 · 带宽瞬间拉满',badgeTone:'green',
+    summary:'把散碎样本打包成每个 128MB 的 tar/parquet 连续分片存于对象存储，训练节点边算边顺序流式预取到本地 NVMe SSD 缓存盘：大块顺序读把网络吞吐直接拉满数 GB/s，GPU 计算利用率飙升至 96%！',
+    metrics:[['存储分片规格','数千个碎样本合并为 128 MB 连续分片（WebDataset）'],['读取模式蜕变','海量随机 HTTP GET → 少量大块顺序流式吞吐'],['本地 NVMe 预热层','第 2 个 Epoch 直接命中本地 SSD 微秒级读取'],['GPU 有效利用率','从 12% 跃升至 96%']],
+    slots:[['对象存储存128MB分片','shared'],['后台顺序流式拉取','read'],['本地NVMe高速缓存','new'],['GPU满载96%不饿卡','shared']]
+   }
+  ]
+ },
+ 'decoder-residual-norm':{
+  title:'Pre-Norm 残差高速公路与 SwiGLU 门控：为什么深层大模型不会梯度消失？',
+  subtitle:'对比“Post-Norm 主干被层层缩放截断”与“Pre-Norm 恒等直通主干 + RMSNorm + SwiGLU 双门控提纯”，一眼看懂现代 Decoder Block！',
+  steps:[
+   {
+    tab:'① Post-Norm 老架构：深层梯度过山车',
+    badge:'归一化卡在主干道上 · 不用热身极易炸梯度',badgeTone:'amber',
+    summary:'早期 Transformer 把 LayerNorm 放在残差相加之后（「x = Norm(x + SubLayer(x))」）：反向传播时梯度每回退一层都要被迫乘一次归一化缩放因子，叠到 64 层以上时底层梯度要么衰减趋零、要么在训练初期直接引爆 NaN！',
+    metrics:[['Post-Norm 公式','x_{l+1} = LayerNorm(x_l + F(x_l))'],['反传梯度路径','每一层都必须穿过 Norm 雅可比矩阵，无直通车道'],['训练稳定性代价','极其依赖漫长的学习率 Warmup，稍大即崩'],['深层扩展上限','超过 32~48 层后收敛明显变难']],
+    slots:[['残差相加后再Norm','new'],['主干梯度层层受阻','new'],['深层底层梯度萎缩','empty'],['极易发散报NaN','new']]
+   },
+   {
+    tab:'② Pre-Norm + RMSNorm：无损残差高速公路',
+    badge:'主干恒等直通 ∂x_L/∂x_0 含常数项 I · 百层稳训',badgeTone:'green',
+    summary:'现代大模型（Llama / Qwen / DeepSeek）全部改用 Pre-Norm（「x = x + SubLayer(RMSNorm(x))」）：主干道是一条没有任何阻拦的纯加法高速公路，第 100 层的梯度能原封不动直达第 1 层！同时 RMSNorm 去掉冗余均值平移，省下约 30% 归一化访存开销。',
+    metrics:[['Pre-Norm 公式','x_{l+1} = x_l + F(RMSNorm(x_l))'],['残差高速公路','反传梯度恒含 +1 直通项，120 层深网照样稳训'],['RMSNorm 瘦身收益','省去减均值与偏置 β，少一趟张量扫描更省带宽'],['数值锚点效果','激活幅值全程受控，彻底告别莫名其妙的 Loss 尖刺']],
+    slots:[['主干x直通不拦路','shared'],['旁路先做RMSNorm','new'],['Attention/FFN增量加工','read'],['加回主干稳训百层','shared']]
+   },
+   {
+    tab:'③ SwiGLU 门控前馈层：注意力沟通后精准消化知识',
+    badge:'内容通路 × SiLU 门控开关 · 同样参数量表达力更强',badgeTone:'green',
+    summary:'如果说自注意力是“词与词开会交换上下文”，紧随其后的 SwiGLU 前馈网就是“每个词关起门来独立消化并提取事实记忆”：用门控支路 「SiLU(xW_gate)」 动态决定放行多少内容支路 「xW_up」，再投回隐藏维加回残差主干！',
+    metrics:[['双支路门控公式','(SiLU(x W_gate) ⊙ (x W_up)) W_down'],['中间维经典配比','约为 8/3 d_model（如 4096 → 14336 → 4096）'],['参数占比真相','FFN 占据整块 Decoder 约 2/3 的权重与算力！'],['功能分工','Attention 负责跨词路由信息，SwiGLU 负责特征非线性提纯']],
+    slots:[['Attention跨词交换信息','read'],['W_gate算平滑门控开关','new'],['⊙逐元素筛选W_up内容','new'],['W_down投回主干输出','shared']]
+   }
+  ]
+ },
+ 'dataloader-prefetch':{
+  title:'训练数据流水线与序列打包（Packing）：把浪费在 Padding 空气上的算力夺回来！',
+  subtitle:'看清“短句子补零浪费 65% 算力 + CPU 解码卡脖子”如何蜕变为“多进程异步预取 Pin-Memory + 序列拼接跨样本掩码”！',
+  steps:[
+   {
+    tab:'① 同步解码 + 暴力补零 Padding（双重浪费）',
+    badge:'65% 矩阵乘在算无意义 0 · GPU 算完干等 CPU',badgeTone:'amber',
+    summary:'一个 Batch 里有 1 条 4096 长文本和 7 条 300 字短对话：如果按最长样本对齐补 「<pad>」，整批张量里高达 65% 全是占位零，Tensor Core 却照样花真金白银把它们全算了一遍！更糟的是单线程同步分词让 GPU 每步都要停下来等 CPU。',
+    metrics:[['Batch 有效词元率','仅 35%（65% 算力全浪费在 <pad> 占位符上！）'],['CPU 侧同步耗时','每步停顿 85 ms 等分词组批，GPU 周期性掉零'],['PCIe 拷贝阻塞','普通分页内存需二次中转才能 DMA 上卡'],['有效吞吐 Token/s','仅 3,800 tok/s/GPU']],
+    slots:[['短样本补满65%零!','new'],['GPU白算海量Pad位','new'],['同步等CPU分词85ms','empty'],['有效吞吐惨淡','new']]
+   },
+   {
+    tab:'② 多 Worker 异步预取 + 锁页内存（Pin Memory）',
+    badge:'CPU 提前备好后两锅菜 · DMA 异步搬运零停顿',badgeTone:'green',
+    summary:'开启多进程 DataLoader（「num_workers=8, prefetch_factor=2」）并启用 「pin_memory=True」 + 「non_blocking=True」：当 GPU 正在算第 k 步时，CPU 早已把第 k+1、k+2 步的数据放入锁页内存并通过独立拷贝流悄悄搬上显存，计算流水线严丝合缝！',
+    metrics:[['后台预取缓冲深度','始终提前备好 2~4 个微批守在显存门口'],['锁页内存 DMA 直传','省去操作系统临时页拷贝，H2D 与计算重叠'],['数据等待停顿时间','从 85 ms 压至 < 0.3 ms（几乎完全隐藏）'],['断点确定性恢复','记录全局样本游标，重启后精确续读不重喂不漏喂']],
+    slots:[['8个Worker后台解码','shared'],['锁页内存Pin-Memory','new'],['DMA异步拷贝重叠计算','shared'],['GPU连续满载零断流','shared']]
+   },
+   {
+    tab:'③ 序列打包（Sequence Packing）+ 文档隔离掩码',
+    badge:'多条短样本首尾拼满 4096 · 有效算力冲上 98%！',badgeTone:'green',
+    summary:'把 10 条长短不一的短对话首尾拼接塞满一条完整的 4096 序列，彻底消灭 「<pad>」 气泡！同时传入每段样本的起止边界（「cu_seqlens」）重置位置编码并在不同样本间加上块对角注意力掩码，既把有效词元率拉到 98%，又严防前后两条无关对话串味！',
+    metrics:[['打包后有效词元率','98.4%（算力几乎 100% 用在真实语料上！）'],['跨文档串味防护','FlashAttention varlen 严格隔离各子文档注意力边界'],['位置编码重置','每段新样本起点 position_id 重新从 0 计数'],['真实训练有效吞吐','从 3,800 飙升至 10,600 tok/s/GPU（提升 2.8 倍！）']],
+    slots:[['样本A+B+C拼满4096','shared'],['消灭Padding空泡','new'],['块对角Mask防串味','shared'],['有效吞吐暴涨2.8×','shared']]
+   }
+  ]
+ },
+ 'quantization-outlier':{
+  title:'量化离群值救星（AWQ / FP8 分组缩放）：为什么粗暴转 INT4 会让模型变傻？',
+  subtitle:'1% 的激活离群通道幅值比普通通道大 100 倍！看分组缩放与显著通道保护如何“省下一半显存、留住 99% 智商”。',
+  steps:[
+   {
+    tab:'① 整张量粗暴量化：1 个巨无霸挤扁 99% 小数字',
+    badge:'Per-Tensor 单一比例尺 · 普通权重全被四舍五入成 0',badgeTone:'amber',
+    summary:'大模型隐藏层里有不到 1% 的“离群激活通道”数值高达 ±65，而其余 99% 的正常通道都在 ±0.5 以内。如果整层共用一把 INT4 比例尺（仅 16 个刻度），刻度全被 ±65 撑大，导致那 99% 的细腻权重统统被四舍五入抹成 0，模型当场胡言乱语！',
+    metrics:[['离群通道幅值对比','少数通道高达 65.0 vs 普通通道 ±0.4（相差百倍！）'],['整层单一比例尺步长','Δ = 65 / 7 ≈ 9.28（粗糙得像拿米尺量头发丝）'],['普通权重下场','±0.4 / 9.28 → round(0.04) = 0（信息成片归零！）'],['PPL 困惑度恶化','从 5.6 暴涨到 84.0（模型彻底失智）']],
+    slots:[['1%离群值高达65.0','new'],['撑爆全局单一比例尺','new'],['99%细腻权重归零!','empty'],['模型困惑度崩盘','new']]
+   },
+   {
+    tab:'② 分组细粒度量化（Group-Size=128）+ AWQ 保护',
+    badge:'每 128 个数配专属比例尺 + 放大 1% 关键通道',badgeTone:'green',
+    summary:'第一招：把权重切成每 128 个元素一小格（Group-wise），每格单独配一把贴身比例尺，离群值再也祸害不了隔壁组！第二招（AWQ）：顺着校准激活找出那 1% 最敏感的显著输入通道，量化前先把对应权重乘 s 放大保护，算完在激活侧除回去，精度几乎无损！',
+    metrics:[['细粒度分组粒度','group_size = 128（每组独立 FP16 scale 仅多占 0.125 bit）'],['AWQ 显著通道保护','不搞混合精度分支，靠等价缩放平滑化解离群冲击'],['70B 模型权重显存','FP16 需 140 GB（2 张 H100）→ INT4 仅 38 GB（单卡装下！）'],['PPL 精度保持度','5.68 vs 原版 5.60（肉眼几乎分辨不出差异）']],
+    slots:[['每128权重独立Scale','shared'],['AWQ放大保护1%要害','new'],['权重瘦身至38GB单卡','shared'],['留住99%原版智商','shared']]
+   },
+   {
+    tab:'③ 推理硬件加速：W4A16 省带宽 vs FP8 双降算力',
+    badge:'小并发救带宽瓶颈 · 高并发喂饱 FP8 Tensor Core',badgeTone:'green',
+    summary:'不同并发场景选不同量化甜点：低并发 Decode 受困于“搬权重慢”，用 W4A16（4-bit 权重搬进片上秒解压乘 FP16 激活）直接让吐字速度翻 2.4 倍；高并发 Prefill 或大 Batch 受困于“算得慢”，在 H100 上启用 W8A8 FP8 让权重与激活同享翻倍 Tensor Core 算力！',
+    metrics:[['W4A16 适用甜点','小 Batch 在线流式吐字：HBM 权重搬运量直降 75%'],['W8A8 FP8 适用甜点','高并发吞吐与长文首字：算力峰值比 BF16 再翻 2 倍'],['KV Cache FP8 量化','长上下文会话缓存再砍半，单机并发路数翻番'],['上线验收红线','必测代码/数学/工具调用长链任务，不只看闲聊']],
+    slots:[['小并发用W4A16省带宽','shared'],['高并发用FP8翻倍算力','shared'],['KV缓存同步量化扩容','new'],['严测代码数学防暗伤','shared']]
+   }
+  ]
+ },
+ 'canary-rollback-gate':{
+  title:'金丝雀渐进发布与自动回滚门禁：怎么把烂版本拦在 1% 流量里？',
+  subtitle:'对比“全量一把梭导致全站故障 40 分钟”与“镜像构建解耦 → 1% 金丝雀对标基线 → 错误预算超标 15 秒自动切回旧版”！',
+  steps:[
+   {
+    tab:'① 全量直发灾难：1 行空指针炸翻 100% 用户',
+    badge:'边跑线上边现编依赖 + 全量覆盖 · 恢复慢如蜗牛',badgeTone:'amber',
+    summary:'反面做法：把未锁死依赖的脚本直接全量推上 100 台生产机器。新版本里藏了一个特定机型才触发的空指针，上线 10 秒全站 500 报错飙到 35%；更惨的是回滚还要重新走 12 分钟构建打包，整整瘫痪半小时！',
+    metrics:[['爆炸影响面','100% 生产流量同时中招（无灰度缓冲带）'],['回滚耗时瓶颈','现编旧代码打包耗时 12 分钟（MTTR 极长）'],['错误预算损耗','1 次事故直接透支全年 99.95% 可用性配额'],['根因教训','可变制品 + 全量爆炸半径 + 人工盯屏慢回滚']],
+    slots:[['全量覆盖100%实例','new'],['上线即飙35%报错','new'],['重新打包苦等12分钟','empty'],['全年SLA瞬间击穿','new']]
+   },
+   {
+    tab:'② 1% 金丝雀流量染色 + 黄金指标自动比对',
+    badge:'不可变镜像 SHA256 · 新旧同台PK错误率与P99',badgeTone:'green',
+    summary:'正道做法：CI 产出一份带唯一 SHA256 指纹的不可变镜像，先拉起 1 个金丝雀副本只接 1% 真实流量，控制器自动对比金丝雀与 99% 稳定基线的 HTTP 5xx 率、P99 延迟和内存增长斜率，连续观察 5 分钟全绿才允许迈向 10% → 50% → 100%！',
+    metrics:[['初始爆炸半径上限','严格锁死在 1%（99% 大盘用户完全无感）'],['自动对标基线指标','5xx 错误率 < 0.2% 且 P99 涨幅 < 10%'],['制品一致性保障','预发验过的同一份镜像摘要原封不动进生产'],['渐进放量阶梯','1% (5min) → 10% (10min) → 50% → 100%']],
+    slots:[['不可变镜像SHA256','shared'],['1%金丝雀先试水','new'],['自动PK基线5xx与P99','read'],['达标才逐级放量','shared']]
+   },
+   {
+    tab:'③ 门禁拦截秒级回滚：15 秒无损切回旧版',
+    badge:'只切网关权重不重编代码 · 止血快于人工眨眼',badgeTone:'green',
+    summary:'一旦金丝雀在 1% 阶段暴露 P99 飙高或 5xx 突破阈值，发布控制器无需人工审批，15 秒内直接把网关流量权重 100% 切回仍在原地热备的旧版副本集，随后自动冻结发布流水线并附上火焰图与异常日志供研发线下复盘！',
+    metrics:[['异常侦测到切流止血','15 秒全自动完成（无需半夜打电话摇人）'],['回滚底层动作','仅切路由权重指回热备旧版 Pod，零重编等待'],['数据库兼容铁律','遵循 Expand-Contract 先扩字段再改代码，回滚不崩库'],['大盘实际受损量','< 0.01% 请求（业务大盘稳如直线）']],
+    slots:[['侦测金丝雀P99越界','new'],['15秒权重切回旧版Pod','shared'],['旧版兼容Schema无损','shared'],['自动冻结并留存现场','read']]
+   }
+  ]
+ },
+ 'terraform-gitops-reconcile':{
+  title:'Terraform 状态锁与 GitOps 自愈闭环：谁半夜手工改了线上配置？',
+  subtitle:'一边防“两人同时 apply 踩坏云资源账本”，一边用“控制器持续比对 Git 唯一真相自动纠偏配置漂移”！',
+  steps:[
+   {
+    tab:'① 手工点控制台造成“配置漂移（Drift）”',
+    badge:'线上真实状态 ≠ 代码仓库 · 下次发布直接把补丁冲掉',badgeTone:'amber',
+    summary:'半夜排障时工程师登录云控制台手动把安全组端口改开、把副本数调到 20，却忘了同步回代码仓库。两周后常规发版一跑，工具按旧代码把端口关死、副本打回 4 个，当场引发二次事故！这种“线上与代码脱节”就叫配置漂移。',
+    metrics:[['事故导火索','绕过 Git 直接 SSH / 点控制台手改生产配置'],['潜伏期隐患','当时看似修好了，实则埋下下次发布的定时炸弹'],['并发改账本风险','无远端锁时两人同时 terraform apply 会写坏 tfstate'],['审计盲区','查不清谁在什么时候把超时从 5s 改成了 60s']],
+    slots:[['半夜手工点控制台改','new'],['线上状态偏离Git仓库','new'],['潜伏两周无人知晓','empty'],['下次发布覆盖引爆!','new']]
+   },
+   {
+    tab:'② Terraform 远端状态锁 + Plan 变更预演单',
+    badge:'先锁账本先看增删改清单 · 严防误删数据库',badgeTone:'green',
+    summary:'基础设施即代码（IaC）铁律：状态文件 「terraform.tfstate」 必须存远端对象存储并配状态锁（抢不到锁自动排队）；任何变更在 PR 里先跑 「terraform plan」 亮出精确账单——一旦看到 「destroy」（重建销毁有状态数据库）立刻红灯拦截，绝不盲目执行！',
+    metrics:[['远端状态并发锁','DynamoDB / OSS 互斥锁确保同一时刻仅 1 人改基础设施'],['Plan 预演重点审查','区分原地修改 (~ update) 与毁灭重建 (-/+ replace)！'],['环境目录强隔离','dev / staging / prod 状态文件物理隔离防误连生产'],['每一次变更留痕','Git Commit + PR 审批人 + Plan 快照永久可追溯']],
+    slots:[['抢占远端State互斥锁','shared'],['生成Plan增删改预演','read'],['拦截高危Destroy重建','new'],['审批通过精准Apply','shared']]
+   },
+   {
+    tab:'③ GitOps 拉取式调谐循环：偏离即自动拉回正轨',
+    badge:'集群内控制器盯紧 Git · 30 秒发现漂移并自愈',badgeTone:'green',
+    summary:'ArgoCD / Flux 控制器常驻集群内部，每隔几十秒主动拉取 Git 仓库里的期望声明与集群实际状态做 Diff：无论是有人手滑删了 Service，还是手工偷改了环境变量，控制器都会立刻告警并按策略自动将其纠偏回 Git 唯一真相，且 CI 无需持有生产集群高危管理员密钥！',
+    metrics:[['控制流方向反转','集群向外 Pull 拉取 Git（CI 流水线零生产集群私钥！）'],['漂移自愈周期','持续对比 Desired vs Live，秒级发现并自动对齐'],['回滚极简操作','一次 「git revert」 提交即可把整套配置原子退回上一版'],['合规安全水位','彻底终结“雪花服务器”与黑盒手工运维']],
+    slots:[['Git仓库=唯一事实源','shared'],['控制器持续Diff巡检','read'],['揪出手工漂移并自愈','new'],['git revert一键回滚','shared']]
+   }
+  ]
+ },
+ 'iam-scoped-token':{
+  title:'零信任短效令牌 vs 永久超级 AK：怎么把密钥泄露的爆炸半径压成 0？',
+  subtitle:'告别“代码里硬编码永久管理员 AccessKey”的灭顶之灾，看工作负载身份（OIDC）如何签发 15 分钟自动作废的最小权限临时凭证！',
+  steps:[
+   {
+    tab:'① 永久超级密钥（Root AK）写死在配置里',
+    badge:'一旦误传 GitHub 或日志打印 · 攻击者搬空整朵云',badgeTone:'amber',
+    summary:'最致命的云安全事故几乎全是同一个剧本：为了省事申请了一把永不过期的全局 「*:*」 管理员 AccessKey 写进配置文件，结果实习生不小心推上公开仓库或被报错日志打了出来——黑客爬虫 3 分钟内扫到密钥，直接开百台矿机、删库勒索！',
+    metrics:[['凭证有效寿命','永久有效（泄露数月都毫无察觉）'],['权限爆炸半径','Action: * / Resource: *（一把钥匙通开全公司所有库）'],['轮换改造难度','几十个服务共用同一把 AK，一换全挂根本不敢动'],['安全定级','最高危 P0 红线反模式']],
+    slots:[['永久有效超级AK','new'],['硬编码误入日志/仓库','new'],['黑客3分钟全自动扫获','empty'],['全云资源裸奔失守!','new']]
+   },
+   {
+    tab:'② 工作负载身份联邦（OIDC → STS 15 分钟短效票）',
+    badge:'零静态密钥落盘 · 到点自动作废偷走也白搭',badgeTone:'green',
+    summary:'Pod 或 CI 任务启动时根本不需要存任何静态密码：凭 K8s / GitHub 签发的带签名身份断言（OIDC JWT）向云 STS 安全令牌服务实时换取一张“15 分钟自动过期”的临时令牌，内存里用完即焚，就算截获了过一刻钟也变成废纸！',
+    metrics:[['磁盘静态密码数量','0 个（彻底消灭硬编码与定期人工换密烦恼）'],['STS 临时凭证寿命','15 ~ 60 分钟自动失效，动态续签'],['身份绑定精度','精确校验 Namespace + ServiceAccount 签名防冒充'],['审计溯源清晰度','云审计日志直接定位到具体哪个 Pod 调的哪次 API']],
+    slots:[['Pod持OIDC签名断言','read'],['向STS换取临时凭证','new'],['仅15分钟短效自动过期','shared'],['零静态密码落盘','shared']]
+   },
+   {
+    tab:'③ 最小权限边界：精确锁死到单桶单前缀',
+    badge:'显式 Deny 优先兜底 · 被攻破也摸不到隔壁一分钱数据',badgeTone:'green',
+    summary:'给发票识别服务配策略时，绝不给“对象存储全读写”，而是精确锁死“仅允许读取 「s3://corp-invoices/2026/*」、严禁 DeleteBucket、且源 IP 必须来自生产 VPC 终端节点”——就算该容器被攻破，攻击者连隔壁工资单桶的边都摸不到！',
+    metrics:[['IAM 裁决最高铁律','默认全拒绝 → 任何一条 Explicit Deny 一票否决全部 Allow！'],['资源级精细围栏','仅限 「corp-invoices/2026/*」 的 「GetObject」 只读动作'],['网络上下文双锁','附加 Condition 强制要求走内网 VPC Endpoint 访问'],['横向移动防御效果','爆炸半径被死死焊在单个业务目录内']],
+    slots:[['默认隐式全拒绝','shared'],['仅放行指定目录只读','new'],['VPC内网源条件双锁','shared'],['Explicit Deny一票否决','shared']]
+   }
+  ]
+ },
+ 'serverless-ack-inbox':{
+  title:'Serverless 冷启动与事件幂等收件箱：为什么不能“一收到消息就回 ACK”？',
+  subtitle:'一边用预置并发消除毫秒级冷启动毛刺，一边用“先落库去重再回 ACK”守住至少一次投递下的零丢单、零重扣底线！',
+  steps:[
+   {
+    tab:'① 缩容归零后的冷启动毛刺（首请求卡 1.8 秒）',
+    badge:'拉镜像 + 启运行时 + 建连接全算在第一个倒霉用户头上',badgeTone:'amber',
+    summary:'函数计算闲置 10 分钟后自动缩容到 0 实例省钱；此时突然涌入一波抢购请求，平台必须现场分配沙箱、挂载代码、启动语言虚拟机并初始化数据库连接池，导致前几十个请求白白干等 1.8 秒，重型 AI 依赖甚至卡上 10 秒！',
+    metrics:[['空闲期账单成本','$0（极致按需计费，不跑不花钱）'],['冷启动串行链路','调度沙箱(200ms) + 拉包解压(500ms) + 初始化连接(1100ms)'],['热复用对比差距','冷启动 1,800 ms vs 实例热复用仅 6 ms（差 300 倍！）'],['数据库隐患','千个函数瞬间并发冷启动会把传统 MySQL 连接数打爆']],
+    slots:[['闲置缩容至0实例','empty'],['突发请求触发冷启动','new'],['拉包+建连接卡1.8s','new'],['热实例复用仅6ms','shared']]
+   },
+   {
+    tab:'② 致命丢单陷阱：先回 ACK 再慢慢处理',
+    badge:'函数半路 OOM 崩溃 · 消息已被队列删掉永远找不回！',badgeTone:'amber',
+    summary:'新手最常犯的血泪错误：函数一拿到队列消息就立刻调用 「ack()」 告诉队列“我收到了”，然后再去调支付接口写库——结果写库到一半容器内存超限（OOM）直接暴毙，队列早已把消息彻底删除，这笔用户付过钱的订单人间蒸发！',
+    metrics:[['错误动作顺序','① 先回 ACK 删消息 → ② 执行扣款写库 → ③ 中途崩溃丢单！'],['可见性超时误配','函数跑 45 秒，队列 visibility_timeout 仅设 30 秒也会引发双发'],['故障后果','静默丢单（对账时才发现钱收了货没发）'],['正确底线原则','业务状态未持久化落盘前，绝对不准提前回 ACK！']],
+    slots:[['一进函数先回ACK(错!)','new'],['队列永久删除消息','new'],['写库半路OOM暴毙!','empty'],['订单永久丢失无痕','new']]
+   },
+   {
+    tab:'③ 正确闭环：同一事务写幂等收件箱 → 成功后回 ACK',
+    badge:'至少一次投递 + 唯一业务单号去重 = 精确生效一次！',badgeTone:'green',
+    summary:'面对分布式队列必然存在的重复投递（At-least-once），在数据库同一个本地事务里同时插入 「inbox(event_id UNIQUE)」 去重记录与业务订单状态，事务提交落盘后再回 「ACK」！就算回 ACK 时网络闪断引发重投，第二次进来撞上唯一索引也会安全跳过不重扣！',
+    metrics:[['原子事务捆绑','INSERT inbox(event_id) + UPDATE 订单状态 同事务提交'],['重投去重效果','唯一键冲突自动识别“已处理”，直接幂等返回成功 ACK'],['毒丸消息兜底','连续失败超 5 次自动转入死信队列 DLQ 告警，不堵死主通道'],['端到端可靠性','零丢单 + 零重复扣款 + 预置并发护航低延迟']],
+    slots:[['预置热实例6ms接单','shared'],['同事务写Inbox+改状态','new'],['落盘成功再回ACK','shared'],['重投撞唯一键安全跳过','shared']]
+   }
+  ]
+ },
+ 'k8s-three-probes':{
+  title:'K8s 三种探针与优雅停机：为什么乱配 Liveness 会引发连环无限重启？',
+  subtitle:'分清 Startup / Readiness / Liveness 三道门禁的职责边界，再看 「preStop」 如何化解删 Pod 时的 502 报错毛刺！',
+  steps:[
+   {
+    tab:'① Liveness 探针配得太急或连带查下游（连环自杀）',
+    badge:'慢启动还没加载完就被杀 · 下游抖动引发全团重启雪崩',badgeTone:'amber',
+    summary:'两大高频生产惨案：① 大模型或重型 Java 服务加载需要 45 秒，Liveness 却设了 15 秒超时，每次刚加载到 33% 就被 kubelet 一枪毙掉重来，陷入永世不得超生的 「CrashLoopBackOff」；② 在 「/livez」 里顺手去 ping Redis，结果 Redis 抖了 2 秒，导致 50 个健康的业务 Pod 集体自杀重启！',
+    metrics:[['存活探针错误用法','在 livenessProbe 里检查外部 DB / Redis 连通性'],['连环自杀后果','下游闪抖 2 秒 → 全集群 Pod 集体重启 → 冷启动把下游彻底压垮'],['慢启动死循环','启动需 45s > 探针容忍 15s = 永远起不来'],['排障铁律','Liveness 只能查“我自己的主进程死锁没”，绝不查外部依赖！']],
+    slots:[['启动需45s/下游闪抖','read'],['Liveness第15s判死刑!','new'],['kubelet强杀健康容器','new'],['全团无限重启雪崩!','empty']]
+   },
+   {
+    tab:'② 三种探针各司其职黄金分工',
+    badge:'Startup 护慢热 · Readiness 切流量 · Liveness 只救死锁',badgeTone:'green',
+    summary:'用三把精密手术刀各管一段：① 「startupProbe」 给慢启动服务宽限最多 120 秒，启动成功前冻结其他探针；② 「readinessProbe」 发现本地缓存未热或下游繁忙时，温和地把该 Pod 从 Service 转发列表暂时摘除（不杀进程！）；③ 「livenessProbe」 只在进程彻底卡死僵死时才动手重启。',
+    metrics:[['StartupProbe 职责','一次性保护慢启动模型加载，跑通即功成身退'],['ReadinessProbe 职责','打不过来时暂时摘流量喘口气，恢复后秒级重新接单'],['LivenessProbe 职责','极简轻量自检，仅当死锁无法自愈时才重启兜底'],['服务稳定性提升','彻底根治慢启动死循环与依赖抖动连坐重启']],
+    slots:[['Startup护航慢加载','shared'],['Readiness温和摘挂流量','new'],['Liveness极简救死锁','shared'],['零误杀稳态运行','shared']]
+   },
+   {
+    tab:'③ 滚动发布零 502：并行异步竞态与 preStop 缓冲',
+    badge:'先摘流量等在途请求跑完 · 再体面收工退出',badgeTone:'green',
+    summary:'删 Pod 时 K8s 同时并行干两件事：① 发 「SIGTERM」 让容器停机；② 通知各节点 「kube-proxy」 从转发列表摘除该 IP。如果容器收到信号 1ms 就秒退关端口，而节点转发规则要过 1 秒才同步完，这 1 秒涌进来的流量全撞上关闭端口报 502！加一段 「preStop: sleep 5」 先等流量摘干净再排空退出，实现 100% 零报错发版！',
+    metrics:[['删 Pod 并发竞态窗口','kube-proxy / Ingress 刷新 Endpoints 通常滞后 0.5 ~ 3 秒'],['无缓冲直接退出后果','每次滚动发版必爆几十个 HTTP 502 Bad Gateway'],['preStop 黄金缓冲','先标记未就绪并 sleep 5s 等新流量彻底断流'],['优雅收尾闭环','停接新单 → 跑完手头在途请求 → 刷盘退出零报错']],
+    slots:[['标记Terminating摘IP','read'],['preStop缓冲5s等同步','new'],['跑完手头在途请求','shared'],['零502体面退出','shared']]
+   }
+  ]
  }
 };
 
@@ -4143,8 +4478,8 @@ const chapterMicroSimMap={
  'distributed-training':'zero-sharding',
  'gpu-memory':'zero-sharding',
  'kubernetes-basics':'k8s-drain',
- 'k8s-workloads':'k8s-drain',
- 'vpc-network':'k8s-drain',
+ 'k8s-workloads':'k8s-three-probes',
+ 'vpc-network':'vpc-route-return',
  'database-index-locks':'mvcc-locks',
  'mysql-recovery':'mvcc-locks',
  'agent-recovery':'agent-idempotency',
@@ -4153,18 +4488,18 @@ const chapterMicroSimMap={
  'operator-profiling':'tensor-3d-parallel',
  'moe-routing':'moe-speculative',
  'speculative-decoding':'moe-speculative',
- 'quantization-serving':'moe-speculative',
+ 'quantization-serving':'quantization-outlier',
  'roofline-model':'roofline-bottleneck',
  'gpu-execution':'roofline-bottleneck',
- 'transformer-block':'roofline-bottleneck',
+ 'transformer-block':'decoder-residual-norm',
  'control-plane-consensus':'raft-quorum',
  'mysql-replication':'raft-quorum',
  'storage-recovery':'raft-quorum',
  'cache-consistency':'cache-stampede',
- 'concurrency-pools':'cache-stampede',
+ 'concurrency-pools':'threadpool-backpressure',
  'tcp-event-loop':'epoll-framing',
  'network-diagnosis':'epoll-framing',
- 'linux-resource':'epoll-framing',
+ 'linux-resource':'cfs-cpu-throttle',
  'agent-security':'mcp-security-gate',
  'mcp-protocol':'mcp-security-gate',
  'agent-runtime':'mcp-security-gate',
@@ -4179,7 +4514,7 @@ const chapterMicroSimMap={
  'training-performance':'ring-allreduce-ckpt',
  'training-lab':'ring-allreduce-ckpt',
  'gpu-cluster':'gang-gpu-scheduling',
- 'data-pipeline':'gang-gpu-scheduling',
+ 'data-pipeline':'dataloader-prefetch',
  'training-platform':'gang-gpu-scheduling',
  'gpu-scheduling':'gang-gpu-scheduling',
  'kubernetes-training':'gang-gpu-scheduling',
@@ -4204,14 +4539,14 @@ const chapterMicroSimMap={
  'k8s-autoscaling':'k8s-net-storage-hpa',
  'elasticity':'k8s-net-storage-hpa',
  'distributed-systems':'mq-visibility-retry',
- 'serverless-execution':'mq-visibility-retry',
+ 'serverless-execution':'serverless-ack-inbox',
  'message-delivery':'mq-visibility-retry',
- 'training-storage':'gitops-canary-dr',
- 'delivery':'gitops-canary-dr',
- 'terraform-state':'gitops-canary-dr',
- 'gitops-reconciliation':'gitops-canary-dr',
- 'iam-security':'gitops-canary-dr',
- 'resilience':'gitops-canary-dr',
+ 'training-storage':'storage-three-types',
+ 'delivery':'canary-rollback-gate',
+ 'terraform-state':'terraform-gitops-reconcile',
+ 'gitops-reconciliation':'terraform-gitops-reconcile',
+ 'iam-security':'iam-scoped-token',
+ 'resilience':'canary-rollback-gate',
  'agent-observability':'agent-trace-kairo',
  'kairo-practice':'agent-trace-kairo',
  'rl-post-training':'rl-memory-hybrid-sim',
@@ -9059,7 +9394,23 @@ function initUnifiedBookChapter(article,toolbar,signal){
   appendPara(secData.paras[0]);
   if(secData.paras.length>1)appendPara(secData.paras[1]);
 
-  for(const vEl of visualEls)proseBox.appendChild(vEl);
+  for(const vEl of visualEls){
+   if(vEl.tagName==='FIGURE'&&!vEl.querySelector('.fig-human-guide')){
+    const imgSrc=vEl.querySelector('img')?.getAttribute('src')||'';
+    const svgStem=imgSrc.match(/([^/]+)\.svg(?:\?|$)/)?.[1]||'';
+    const diagText=svgStem&&typeof plainDiagramGuides==='object'&&plainDiagramGuides?plainDiagramGuides[svgStem]:'';
+    if(diagText){
+     const dlOrig=vEl.querySelector('figcaption a[download]');
+     const dlHref=dlOrig?dlOrig.getAttribute('href'):'';
+     const guideBar=document.createElement('div');
+     guideBar.className='fig-human-guide';
+     guideBar.innerHTML='<div class="fhg-top"><span class="fhg-badge">👀 3 秒看懂上图</span>'+(dlHref?'<a class="fhg-dl" href="'+escapeHTML(dlHref)+'" download>下载高清矢量图 (SVG) ↗</a>':'')+'</div><p>'+escapeHTML(diagText)+'</p>';
+     vEl.appendChild(guideBar);
+     restores.push(()=>guideBar.remove());
+    }
+   }
+   proseBox.appendChild(vEl);
+  }
 
   if(secData.table&&Array.isArray(secData.table.headers)&&Array.isArray(secData.table.rows)){
    const tw=document.createElement('div');

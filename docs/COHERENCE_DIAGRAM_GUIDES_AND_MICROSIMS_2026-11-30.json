@@ -1,0 +1,665 @@
+{
+  "reviewed_on": "2026-11-30",
+  "base_source_commit": "d916c5e801f91856a9bb3cf878d0e91948ed2f82",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_FULLSTACK_ATLAS_702_GISTS_2026-11-30.json": "682f0247bcbc9a47dbd44fb4a33f4fd7a116a816e88910dc68930e1e92d80b09"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "6f4cb16e72d6d10c666d029a2df8afa3318596a844766989c2af46d0aec39ca0",
+      "reviewed_sha256": "541ee894c7220918cf0de791319e601331f3c03bf81fb2d4587fd59254b58229",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "dbba6b19013df425d7114a81223094714079c214a520fe590761bf76688e9230",
+      "reviewed_sha256": "e1766358856bedee85bd22aeba51cfedfbfbf20fa647048fdadf94a3559c7ded",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "2fa9a05033c327e2be3a178209e096b99f31473c1eb0afceab751af58cf1961d",
+      "reviewed_sha256": "f1ed8cd5cd80b2275076b67d21927cd2fe51c9ba1f17bd1592a78a8058c1edab",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "38e1615c3d52ababf7d0887a18adb9ee2f34ca63f3b192df2371ab3e2a5325d4",
+      "reviewed_sha256": "035873e64aa92637e5dc56418b6639dce166712269638d245b83d3cbb2bb965c",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "64bcbca8abda6e773f620dda210bf0f3cc28ea0bc7191e2513268a1a448ef14a",
+      "reviewed_sha256": "4591d8a9b2e6cf0dd2f970d80a21d283ba7f71e19b1b150c1ce3cb9e47703f07",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "39b3bf7d07889c033efe7ecbc3c4c7fa4f93e1ed0fe58d4b1b3e651d7ffac287",
+      "reviewed_sha256": "4e0daf0a2355af675d54abdd3db6213b8a5fe4e31247b459b3657fdb499a1ab1",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "41cf452113bbb4a77acf9f3a1f929a17feb955b83c63101919aae583736fce69",
+      "reviewed_sha256": "f91426a04561e6170ea6c970caf787d75147640e989afc41aeab484de648627a",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "272c17b00fb474b52498a8f06b7cff75e46b83b68b81ee6c841f0270fad5d123",
+      "reviewed_sha256": "5c1968cb95ae30b7ffb97ab00da66fdb66dc0f56234806c0499aac831e0d636a",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "b8df84481d2953de4f45cb1be22acc86f7207e1984a4b77e7c925e65639ba8fa",
+      "reviewed_sha256": "e8135f146b84e55915681cbb5b5f0bbf337b2ca95105040a8631439a97cca41d",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "8926f0d88473030593e81fc949f0f16362b8cebb4212c402b5eb0de2ee44ebfa",
+      "reviewed_sha256": "0aadf99da48122a8d85601383604d361be2ca4c3ea4a0820c4662e6d9edfa037",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "434938bf6aa9ec741eb297d7e616228a144e8528e7c4b15c8614827b289a66c3",
+      "reviewed_sha256": "9d2bd2875f98d21994b0444644b231bdf3fd714de2b3d31d472052f2375891d8",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "778917bbe0c5651de8f530cdf889bde551e9904e4d560bcadeab6f477998369f",
+      "reviewed_sha256": "c71c671e7a62824755f58b1140396994761ff054ad3867a329ce3fe77eb96691",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "0ffd1afb890695eb342ae892aa770cf5802e32c37836937978e2b747edf7ee9e",
+      "reviewed_sha256": "9f92425ceeef0210473db882d5a51846c454b823743f8dc4337ed793a07a6037",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "ff61377988176e1490d61ac6279af278993471541f2bd612bb1de9261845ce69",
+      "reviewed_sha256": "86bb3162f1b6bb8b9a10ca02c71153d1bff48c5f229f9b48f6fe91133c3f069c",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "0c59aba02adc0a92f045adf432b09c8ec41b25aa70eb01cc619338dc0da3f936",
+      "reviewed_sha256": "a6540dbaad26310778d023601e7f01c2568f8876774a192d295f79774a231ab5",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "e3615d9d075b15657be88e0d9ec66495e983c7940267258f04b01fc8166dde6f",
+      "reviewed_sha256": "a29c12eac30b534a7bae77275f33b5c1bd72093219d49f1b66ea91aa9a64e3c8",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "b29f8f28de2eff66cdae664cbc918f126ce74d7f4673a82b668ba99f16f0aee3",
+      "reviewed_sha256": "2643408fd5293df89fc5270f844c53383655540d5699a71432bc9779c796d820",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "a40c701e8ea6b44206e5964541f1ef83f7d7ad947e7fbc70897065a37240a68e",
+      "reviewed_sha256": "c6c526b63418c346a7bbd6bf547a444c1db9d388f343c28d639067e0cc1523eb",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "90377c743c6a578b82c20ae7c4a27c044577a200694144757145843a7031b908",
+      "reviewed_sha256": "94a4876238dfa3f8c17f5dc238de1a0182cb1610801babd77f8aecad7bc87b6c",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "81db760f72ff897b66870e774a3d9ac15a0b4bbde2b4c490864f14e28fda3d5d",
+      "reviewed_sha256": "3565f3cf77fa168bb051031ba96dfbd055310e9f8fd21d8a5cad9895222ecd71",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "8eea1d7c6c02196251d44cf64e2facc096a7c779c832ee88164a495442873278",
+      "reviewed_sha256": "aa1483e3c1c8bc07dc105593c54b781a265301c0574109e48a2d761e1e3abad9",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "f5eeddacdbab1ba9caeed05ebfd475c261e96d7c46e9ec8a409b80c7252de117",
+      "reviewed_sha256": "c758c1282c7d7a555367cd0f92b6af23d0f5b6a711bc3b9e668decf61b5b1f17",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "949bc84cd19f56463abfecef5612f212c8dec3feade5eb3456de322ef072df49",
+      "reviewed_sha256": "369d3863026166fb05492e2c1af1a5bd6456fbe647f5a431a6c2fc2473984fc8",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "a49eacd56fdcebca05daa828b50ac2a9bdaf85aa9097b11c3d473503d55ed8da",
+      "reviewed_sha256": "b1cee66473560dd8685f8249137a8d4cf781cb6193b0784bc116cbe7b2e0e33d",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "c20e3ae80751cca3481bd7cc26a743f7e2dd00be5e71317cac7480e69ec3ee3e",
+      "reviewed_sha256": "a22cb440aa17ad109b948195f9f16f7552a5ad22fbf9aa3f68ed2c9ac56507d7",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "069b363e221de4c9fe1c7bcb1842ce91011c699fa67000e72e6223a3e984feb4",
+      "reviewed_sha256": "b44894adb6740f1ff448136c30cc70c222b3fe309f95536cdd595b399eb585c0",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "b8a6ed1083dcf13280f0f96de5080db3e86dfbbb6a056dce8b71c096e02bfa14",
+      "reviewed_sha256": "ca80dda03ee4eeab1df5f63dee417d32e4a1fc7f2840646700bb4ec97899781e",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "fe0cc40c11024faba6d807b703f66fcbd0ab680b1dc910aa632d3da0fe43ed5a",
+      "reviewed_sha256": "f94eda72cef07f449a985efd62b5bdbf2a8805a630295f788defaa7e5e48968a",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "ea5d735a7687f92ec93e368caf08c6f473a8e661a2eef579db0d547e9419d74f",
+      "reviewed_sha256": "5c65654d43d384791a07695b7079bc6a568dd3d606bb319cd65dc73464695c60",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "f1c68347d5f13583331476568d6e09fc252355cc3eedd31aaf8dba3b4caf8dd6",
+      "reviewed_sha256": "c184186443081ad2bb7323979b47cf31cf1fe8b0a0fb89046ec9d199ecee33b0",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "a3e85bc96769c35aee3c4a959f3016e5013f62db64399a20dfff592d43c8a01d",
+      "reviewed_sha256": "3b003c02e5ee8d7a6b2bd3f5093b1c202fa784cdfe42b187661146ee0dc68cbc",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "14d1655b9a54e17f9173c840e90ef72796a6305a06d58eb333d258feffe8c880",
+      "reviewed_sha256": "8c4f3eb6283747e212192abe58592667648c194d7d68cddde4df66fc632dce88",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "0e04228ba5838efbb66cb41531f82aa4438b5724c23dd11464e73855754366ca",
+      "reviewed_sha256": "151159273c023cd3de300b0f169594d79902f09594c46571724b4ae2ff6f243e",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "84d831d7404ac181c3f1ffd23e5b60a79c81edcf924702e5a68d095acbdf7b1e",
+      "reviewed_sha256": "98ba2daec29922fad2c9665686ad274a4918854d9603b7fb55cc3c50a1693958",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "a4c5f3cc4b5090154cd5af8a2c4b8b84d952800a5aaaf34ccf6d15dc699e1d8c",
+      "reviewed_sha256": "3f619a1036065ea607cd44e76345e6d4dc62eca4454210953484c7239f1a9e6a",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "50f225c02233c8315acdd2cbd58440ab343d15a6592630117ee6a5b2be8a9309",
+      "reviewed_sha256": "d96b4185ecc5da213774a6da8edeffbc34d035028b1182f8d90c622e3530641b",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "2589c88bad9170c8c285ce8623859ad5039228a80adbff956caad36dbdf6767a",
+      "reviewed_sha256": "9def36708b23798b385d64ed58d4606995b3cb1b71fa9660c8353225c7f67096",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "98d59be0a84659b5bd5c0ec1c99bdbd5e34ec5e13865d75bdddaae152837680d",
+      "reviewed_sha256": "e511c4688f2997c2b1dedfa48f101fb56b3726aabc9f7d532c70506600dd7d55",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "4f98af28c20ad0e9123505d8258658461422547a9918e3673ed101dbc0e49702",
+      "reviewed_sha256": "b8203f81f6eec3378ba7df936bc496682059ecd40d6404c7416e3e74fc69ac4f",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "0c149c5c4219859a7177ac69bcd85f8e3e9fb54451739fd34099f39c3f8a2dd2",
+      "reviewed_sha256": "37bb70891ba16a2643e0146ec5c1cdc01b1d36669be81be46877fde0c2fe1831",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "ebeeafd3303b803cdf9dc7794da097d46756d250ae0cd87c5f76a9f9ae140761",
+      "reviewed_sha256": "f78eb0659db0d182d6d4c2da2489687b8dc4f64d35867361f2f7422eaad56c92",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "47cf719e1aca6a5c66d5ac12cd06538b43683c4dd1f6d0f603c9bd68d36d8988",
+      "reviewed_sha256": "427f758203b4836e92ba9ef7bd123e6cf87a9ce9fe4219dd38b4a3437731ce7e",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "2e357e253cf181235bea03ddbf92ec085db1f7d1a19bc5e745592fab33351e5c",
+      "reviewed_sha256": "c974af9561911f64569614cc1f1ce74741ec033e9cff4656b61f3a633febf91b",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "cb342f8a7070801c9d89a49312dd76893279b6e6e1ab7496f05daf2a43df3775",
+      "reviewed_sha256": "69141df05961f785766414c932e784f2f39968f10f82b9800ae604c94d4968cd",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "876bdaf001549045ff87be9d752b12e06d56d119cd45e6eb9a0901914bf0c887",
+      "reviewed_sha256": "dfa12ac4ffdf72c6a5efaf257f8eb4c07ca3d039a06781ccf5d4bb2a226745a6",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "594d95c5d0b71ff79342320e589d4c9f1838135b9b740d95a1ce202cd632b590",
+      "reviewed_sha256": "e5fac0d8bf71717ca52752e653f9bcc171e7d73fe25cf0712ef8cab05970f39f",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "fbc1e714af72f6548f28a241c59998a76c7ca3821eb782e0f24151e864c16493",
+      "reviewed_sha256": "9a03b24e02cd85f9c25707c402242375ec4dbdcae8d7b2dc6d62341a0238272a",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "14ac62894337b85e82641b6b2f32b0f44b8bcf4faeb75beccfed2891c0a945c0",
+      "reviewed_sha256": "9ea4a4a31b69a109195d8f5c2a74a35c0a93855c8e8d0676fe42c2a8656e76af",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "9ca1e66d120388cc584e74c504e0601dcafcdf7ca38a684dd7a3f77dde736b30",
+      "reviewed_sha256": "a257f770f7776888ad8e30cf902984f496fb769fb0a9efa8a9298cd0e8ddd012",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "6e2fc8a9eefde8bb40b025430c9231c8a3e5e4947c2470792b76a9ec30777727",
+      "reviewed_sha256": "c9e5277118543a236a939d0a5d86589885d53037aefbf368e95852a5236bd97f",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "9bf192793eb7ada7d789b749806473c66a6afaa3ef6afda9ea4eaec934e14ada",
+      "reviewed_sha256": "dc6c7114ddded93e1e545361abe5076f659df2bcda23d38c37ac5bf97459ce50",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "2c714cf99503f7dede7aef0a45d6df8ced50a822d98c7cdf64b92fba5f4c43dd",
+      "reviewed_sha256": "355b69b8ce0865d7cf7a6aff701d1b5bb0066544b43937a0065ae59f9797c247",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "4b0d2486d7e222cb87d8f18da0132f7fe03a94533b6c176966e15dec887fd273",
+      "reviewed_sha256": "d8b60ebb7dc915557ab4df048ebbfaacdb8fb81f7c447937071e3ed490dc031d",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "2100c2dc753e557639306ce190afc53ba3776637201701acd4df3f8a46e79e5f",
+      "reviewed_sha256": "2ea7c3423d31a5c7dfb05c70c3415d43f7aeb185abea98e828dcea0510366ead",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "8854a63f10c33d1138acd5b7ec55e374b4f2cd4300bbb7f592812c6b984b545a",
+      "reviewed_sha256": "476e02f54ec377e54e7604570a4acfd03e03b5343aa188ebb29fb0480ec2fb00",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "125d02c4cd2b2b2db05aa85d41a0c04c6665f5dea3c563bda3428d09cf580929",
+      "reviewed_sha256": "da44c6969d5ddc5dd3546c5689ddfabeab5fc05e84dec1cb0848bcab2e5f420d",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "1667f611ab5154017088a6a80566029278b6a5a8250158e99a8c029a74a360bc",
+      "reviewed_sha256": "c97d2bea9a90a8c6985a1efebbbede0c8d34dbfddac3a4689bb429f07311fea6",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "8b5633850cabad994a7f8d041efe820e59f7a27ae793e29be72d7f8d24ffb24f",
+      "reviewed_sha256": "1eaeb43aead17a6b401e6228cc319a4553724c26dfb1a49eafd8aa9cf5bf0581",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "64f4ae15d78269b49b52bbd186efc191543c013230f33ec996587246b62cf545",
+      "reviewed_sha256": "f49738f4d67dd98b612d9de875f706f491da0c847fc9710247234a928029f217",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "08e799878d240a3602c7d69f66fae031065e4147f9cfa310f29ea970eb850be6",
+      "reviewed_sha256": "0abdf3982a988c9fc6694027f32373fdecda84da9b6d0527d357acd80364f703",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "fa5d8c75db5c5aa1f8aa6baa4271fa703ddc18c213188b4843b33107500dd1ae",
+      "reviewed_sha256": "a00a60bae11b13c3c8695fd68f858436e0223eb5366d47eae82430c4497652af",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "9121aa0bc0db339a28edc1f444b75a4c177dbc0dc66e9a623aecc205b70956bd",
+      "reviewed_sha256": "1927f1a6c615bee89d50de34ef44ff90416f65b705655e0f8f4b183485c2e65c",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "cb4f569bd434b069fafd658e043cf1cadd8e19a3124892dd0723c4bc99fbd420",
+      "reviewed_sha256": "acc1d08893d1e50adc154e41abb8780facf47027e030204a46f90d286f455f8a",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "d923f1621089eb8612480763beb85fc3932a76f015719e5beb77281297ca3475",
+      "reviewed_sha256": "27288a7df783b06c1a5161011525afc56b764b50169c4d3a9de132ac056ccc76",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "a4b98a703d79a998ab7c95096b53cd232b84a749d2c483e9f376594b3114218b",
+      "reviewed_sha256": "3e9f3d557fd7ce3764d834bb8444e901626332d95dd2162df5868713a3fefd4a",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "4f235d8982bea679df4d978c9dc0a36b6ac3488e15f067a9f3c7446bddd601fc",
+      "reviewed_sha256": "def5c6b377469edce19a42a11846928eda46b0baccdaa279d3ff071c513561d5",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "91d50f39bd67de045d63c79fc120b60b93b26c9e3716bec082539fa1b647b509",
+      "reviewed_sha256": "83dc23465ed76c537bb5513cb37732fcb173fddb17a78ef350a12e46bc1ed05d",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "cbc780ad9bd844ba114577b6ce5cbc4cd3ecc0cb8c9d7fe1cb9e6216c97b1d62",
+      "reviewed_sha256": "bda3b7754983c266518cda85c3ee8336cc29fcb199a588b41f83e741b9b65c09",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "807a2646b452eabaa7718f4cba73311ede0a14436f9ad77fcf186bc474f8fc78",
+      "reviewed_sha256": "fbe07d884cc2752ccbaf22c9fe6ce8649947694f29ae8b43d48d7b1edb818bb4",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "bc13819fa344ca6f8f513d718f9c8de18918b43aa9bb60eb4ab9a046ea5cd53c",
+      "reviewed_sha256": "b90de4c05cb1e70f476b8f04f94707e869f3dfdbcf14725cd01a638714f0c717",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "bdd32ea5f8c21ccdc6ec77802e7abd3808bdb625fbdd9afcaa8f07da567dd26c",
+      "reviewed_sha256": "1d01ce346e5a3ff1c82741bfd36d65d19fd6d56e97a3c75af42e55d434b7c714",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "f20010948a9953c212bf8c04c1fbc27898db996325c8591ec081ebed40a3f78c",
+      "reviewed_sha256": "734b4ef1d9c764dc01b25c0c59f66c858e721ca4242020636eed5a22d198e029",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "0e47b958967ca76f96e89751596a74afd2451ef2dd8b1656f823ef552f46bc3a",
+      "reviewed_sha256": "c57df7ffa46812998f92909cd5c33d43efe554a50144108a680fada9df76fb5d",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "858c035899a3d4c3f049f64da328865f2fc810032acb4d578d13905340d6674f",
+      "reviewed_sha256": "3bdfec7c095f5567a28442381d01876c02699cab660415d19f1b1c255449123f",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "105801a7165ff66d5543e0ea139234c79de63533a02be75ee4fe790d96733a2c",
+      "reviewed_sha256": "3fdbda30a544aa92e4963385ecffac27c045b25d159fd439c05ee351c8caa3a0",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "8cf056411a0aac20bb5944b0008a372014ca912349d02b786bb22f9520b034d9",
+      "reviewed_sha256": "cf24b7c2695fa6581af840f4b2ae388f15a3c43a4f6a08f8d511636f9990e06f",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "53753c4867548d03f6f0daec18f82b7517fbc0228f08cfb5c19a9446e7df9864",
+      "reviewed_sha256": "be9277a9dc5bb42c9baf47e498fb9cfd1bdf27715c6c0cc2ed0bfe78e1a5934d",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "2de3339734fe339061f9f6e60f61b7087364b738e23d39ff36ee0b9100db242b",
+      "reviewed_sha256": "b813dc6dd1c1288d2339fa8b071423c09ff00698a97fb9901ea2a77df97e3cb6",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "b93bed0c5fca4ddbab712f381956892accd38785ee9148e87d42bb6ebf32e4e6",
+      "reviewed_sha256": "603a87c002d408ea59a05aeebaa5a093efdbf634357e1e08e4f2b2b9cc6d86c9",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "2225f27c518c2e0287ddd7a58338d52754eca14b2ce73c6e64109634790fb9cf",
+      "reviewed_sha256": "55270c498a25fffd2c5cf8397a44010ddacf92ca9e90349512f7b4d3fbd2a123",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "69919692bc7f24411c4cbaca1a958a887e381196dd17479911bf6e3b11332e3b",
+      "reviewed_sha256": "79832caa0e01fbe1137f2bd8fee7edbfb8f0d6deae93cfdd9155201c670f830e",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "726ee2be5cdbd2e9bc74866f5c54a7c247f5b9747eb6d84cadc03f6d250c5a9f",
+      "reviewed_sha256": "d4d1c971839201732566603e194b66626d649f4259dcf762ac4d48848093cee4",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "32dcb1a8ca1aaa0bfbed5ab94b1565f73c302bf463de1a09f51e50699734ce1d",
+      "reviewed_sha256": "4a1e4f7392fb78e8d2107727828703f76c8978e23d5c874c8b1000494b2f6224",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/index.html": {
+      "previous_sha256": "d3c29f7d70e1732562e8451885c7b83a580cf3b116a5f9f71c3ce41754c3bf5a",
+      "reviewed_sha256": "aa57c4b44c9fd38a388074f07c8a855ab8c82e7fd75000fffffb97331b5e8228",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "73fede037b0c92b20f1ba8353d71a22c8b4b0a0012072437ea3e045dbf7e784a",
+      "reviewed_sha256": "50dcb93eebc5526a22851af98ae16b562461362d31f61be77b4f57fd12753abe",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "31d18f5a0c1cd2d926f7b21ef274e7ae0ad8be9febcb3e24771f846dd1fceaa7",
+      "reviewed_sha256": "5c6d7de3d6b6196b19809e75415eb0cdafd31b08616f6e9a6139d043e318c7d6",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "e8e788ebf23a276be4567238bc53cf23012606de035e3d3154aed69d94d6da94",
+      "reviewed_sha256": "0e7199d6f094920c5d96a24d43f23dc6418d75a6fadb52a0a7abb450837ee1ae",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "8c57652ffdb759e203653331ae2c44ad62f1fe9f99955829584b0425f9e2a524",
+      "reviewed_sha256": "18fdfc8c68448a305f25478e9b5bf4ae64502e1874dcfd91ffb6491c3d9de3b7",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "5d741e9b3cb75aa746d344e4bfd19afadfb610c0a1338a8fa7503cbf2318346a",
+      "reviewed_sha256": "25c645a34ad3f3f1455a9e36eefa4512b8571d18cc2e5c7244bcefa1f5ee5355",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "a0e1face58647eced6a4661dcde88f650d3bf1f09c14804dc681a353fc41191b",
+      "reviewed_sha256": "13f46618250b7d4a99ec668bc1b37625ae1c0e40508755135da4acfaa5b731e9",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "4ad1df06d890445e199f350cee30f93d57331ca6768f98b0180076b813ee0270",
+      "reviewed_sha256": "9f665ad54fc08af5cf37d3b7ff4140d7d759b51376d498b04ebfa61b98a52b7f",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "f07bcbe3e05d645f4fde6cbe5664fef3b1c4ea3adb0396527bf9075a9f6d8609",
+      "reviewed_sha256": "aae7181da3469d2fdc052e43edf20f90c6e2eafbf5bd550a3587fea4951062c9",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "8d782df94a7c2feee07f8cb966a7165d20e44a1990465650cec005bdf62668d0",
+      "reviewed_sha256": "653259e95662b48070b2d90fd00d66840e80b4203dd8e6c4e6c6bda565599d3a",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "b56e0d779dc1329fd28c08983fc54e4fba6419d5a7302aad3b9d48fb0b02c669",
+      "reviewed_sha256": "89dc477db1d63342a65669a615265965ff03b8cf245e8ea55241e3a82a5c967c",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "b6385dacf4e70b6e9e18872a18a89cfc2e1b2893b17890aa8e4217bf4d86e81c",
+      "reviewed_sha256": "15a56bf47baf299aaf427a19e715f471696c629394662566e2998bf3ade59528",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "73c642a80a6df512cd16c8307af106cc7d995d5f32179395c5961128af52c50c",
+      "reviewed_sha256": "ff6316d228f71a3e6968d1ab83b223d27708bec376d78337ab098c08e10c73ec",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "73146295817a5255e9812a82f2fd85426a807e80dd39741375633f8fb4c62867",
+      "reviewed_sha256": "3f794bccb1530f050fe41d46caac1beb4aaf38121bddaa3b772848c544a7939b",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "85a2cbcad943a31cfe7b1c7491fd52c34fb552faab0203d8e1da8eaecb5009ad",
+      "reviewed_sha256": "9fd25abd6e937e6ed824f14086e90642c15ef3c0ef4d4ce97a1eabefcd354daf",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "e29ac0a4febdd86ba56fca75179a1ca857bb8ca469ab9b7f38487820ab877ec3",
+      "reviewed_sha256": "d8dbc8cc9d01f9d5f88c8b45e593150c0b0e980d78209e733ca341562c5e4396",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "6a20d0accc8566e796b482b52c8917cf6089798ab0870cd8e9bef4a951d5e506",
+      "reviewed_sha256": "d75220b2fad562fa32bf03f9d3af6f6cfb0e909c8f974b3937a6c6d50b9c9b46",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "2f27a7ec7bee59146af96941360da53cec30fa66fae9ff8e90071af6154e4036",
+      "reviewed_sha256": "18c9ce4c34ff7487fe4d76bd0beab20f7b02df234b53c26b9acd4be84ae6fa33",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "16051457de56a739d5c2c6ee701ca4c2c78dfba9480c3891e43da11f66800308",
+      "reviewed_sha256": "a1d15b5024d23505eb3f8cf0dae737a958af62cd6986bb62707c5db6c09e3d5f",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "a2d3bac8b90da2706ca7faf4c6f97d12318765f2f82e04bf20356ee50699cfb8",
+      "reviewed_sha256": "a990e9bd0f80842af92fe3e285b2f7caa2ce1aa99df139bd9444c3c29b43f706",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "2e07aa5c2ec530dcb2f0cf9c3b1b35ed095daac0832d94272c3f3ec14734446d",
+      "reviewed_sha256": "763cc28217f6654ae55436d3ba9dac2967974e99906bd109be7d6f406eda1cd5",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "c285cbf1d9d253dc344f588404e8805801f416cd286311532b4727d0822073b9",
+      "reviewed_sha256": "46b4e17fd95bd24d15663de83fe8cfc1bae570d552705553399981f6c79e57cc",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "c23ff337c7781a43c3ea9e8a9655753dfccbbcd11e12d4699d77e86cfb815c0c",
+      "reviewed_sha256": "aebb10dabf5dfdc323f80d5a45a330ec731b72b627add2276af2e1595fd83c94",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "25252f9152ac5297e098e5f3374607c21b06f4be111fea877671b30066d66eee",
+      "reviewed_sha256": "66ae8ac7f753434cdd8553f3f5aee47559e583e057e91e2dd2302078d2683f8b",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "cac9633cc7c1ebc7040f9b4c5ccaa272321c3b7e23943ab9fa9f5a8037efb095",
+      "reviewed_sha256": "71dc528bdc02a882b9552954151383d9c6ed60d62a71ba9c99a19da0f7f50aea",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "5b5647b97dadb326eecbb779f6acd25fdd17436f939e6c387cad6293b9f09a8e",
+      "reviewed_sha256": "617e9b369c54535d1dadc181195540421362b68ddd865976018d0ded585e0f14",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "11c3d32100ab8404ae2d0635a07ce1b83282ba25ba629ed94b74c9fc151ff385",
+      "reviewed_sha256": "11de4e822ecd6e4c5586c38412b3dc9cc0960ed0b687f8d65d62027b538edfb7",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "3c239cb9d4c66ba6f53ab2239bb8586179025892e16ec6ea07e68fbea7abdf6c",
+      "reviewed_sha256": "4a5037d63badbb2e57b9dcd5951b001e8a92657c40241dcdef88950dd25d7830",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "eab227a40a3e5d6f61b2e434a13cda58dffe8a063ab88ab1098bd01f16928298",
+      "reviewed_sha256": "76aa1fe76cfb74044a940536eb6ce36d585e8adf6481b2d754bb39f93fec24f9",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/reading-comfort.css": {
+      "previous_sha256": "57e7de0bba55a85d501552aed0dd2176c34b455c0189a1093af114fdd3b2a05a",
+      "reviewed_sha256": "adcfb8e7e502d20b96327fd30b36f478e7f497b7719057ba158a01686199e48f",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "c52cae33893fb7d30b33eb275bfbea166f268ee8bbd9f27d77d6cc345f9d6d51",
+      "reviewed_sha256": "308e121de67950b778081e40f0d59e68736cae67ffd9227e21b842ab2e3894eb",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "5bca4f52c83ccbb915ab2c4459bfad21633f0b023fe8634072c8a9d56b01309b",
+      "reviewed_sha256": "2e70948a5945533fd56707615ac886d335a18f61dbfe4cbe26d93e7d190a534c",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "5d5dfc3ea25bd25e86b1a1141e6be940973cbffcb22bd6fb99cbf22626c361af",
+      "reviewed_sha256": "fc632bab49a594ca5454e160c91ca5e44edbf2651a5142ce28d9fcd17c926fd2",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "426758c83738d7a488f5346b0e8cddb5081d0de8eb84b84ecc67ae6778d3c32c",
+      "reviewed_sha256": "505998290d91b809f424374b7e34f2c5b50fdf2c74e02d823e0cc904cabd0227",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "10b05f461a479c51add3fc76459fb8639392edc459d1556b64df5b919d5accba",
+      "reviewed_sha256": "80a0261adb6eaae7a1b0a3b0be9e62fd3bab1338030c134ebbdb52a929eee45d",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "d2525e2b655cc2a61854128fec80209a9481e38618db59e04aa98cad0eb6a363",
+      "reviewed_sha256": "842644fb4307ba6b137d42fbcaff3f14dd06b2cff5771ca5e42c6b6982ac9e77",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "120a4d1b08d554099c053c01fee023bf6368e4fc69602950825627d3f0970e4a",
+      "reviewed_sha256": "7a0bf9d6d112e7afba3206e6106c789801b23325ae2febc177ce39a4b5995ea5",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "a03e67075915c94d24cd6bebb07d31038574c1dcc193558a4e3091cdf5780ca4",
+      "reviewed_sha256": "15767eac32ac303d073a1af4c02b621cbfac835e2ffaf233eeb321ce7b657b8c",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "545daf4e29b6ef9e9d023710d1bc76f89de72fe2c7e86c189d69ea5067a4200a",
+      "reviewed_sha256": "fbbc05b90d5e84999d000fefd738939f36c60150be916e399057ed48a29f8e8c",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "53d32b5569e1fcf67f05425d9144da1a8f32eefd8c8841064cacd3458f07b035",
+      "reviewed_sha256": "0123b6453c7cce82bf8faf89cfe66d227c525b2daae1fc7f82b41f9ba5cc19e7",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "81f0d8cf86be8a7b09f521d704b73e2f884b96abd081e4431849dde2937ac549",
+      "reviewed_sha256": "453aeb3b0de53e27d0c87b2b64f2511eaadf16739f07b722262b7e5cd43c8f00",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "2b967a969276b6fa91f5cd7c3735972e75628c20ba10ac9051ebe759917fe40a",
+      "reviewed_sha256": "6a5c92ad0affb070e9dfbbb5d8eee403f0aa26ac1ff9be3aa0d088df5d3f9b24",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "b89286cac7d33d496ff23dc6becbd1b6c6ca3b62d7d9dc0dab8641ae7fd22fb3",
+      "reviewed_sha256": "5c53325f0c0e78b384d69023a499d1b8a6fb074b72008a6792f366ade3bc7a36",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "916b694cc594ff3ce0a1d86ddce604da94411c48666265a2b19cfcaecd7fad7a",
+      "reviewed_sha256": "abd8e2aca6f2f0d39be04fa5852717d8b9bf3288bd8803d0b9fdfa84177891ea",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "14b2c77e30c0df7cafedac49e943ab647e7e740a09fa0ecd5416e2c63bc7701d",
+      "reviewed_sha256": "0aefaa42dafaca2bfd2552734bb1b985164430564cf9ecf4d8a04d80aee614fa",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "1202a3545e28a503073e4921f7d1ce3dce70270342aa1fcd5a0edc921ac96e4a",
+      "reviewed_sha256": "32b14ca3ee9793b2f4b390b9a634d5520f15f98a0d11d90a2b4b7c9d27439606",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    },
+    "scripts/verify-reader-comfort.py": {
+      "previous_sha256": "0f75a0b3a9113f4dc0b6412fcbf4484d59a9076d68bc200f6c0daec1059617af",
+      "reviewed_sha256": "105b7c6a721cd383eef161ff4515e01a9bb4155a22522b46b6b3954608043358",
+      "scope": "Add 257 plain-Chinese inline SVG diagram walkthrough guides, 12 topic-exact interactive mechanism sandboxes, and sequential chapter flowchains across all 14 domain module pages."
+    }
+  },
+  "review_scope": {
+    "chapters": 82,
+    "reader_mastery_claims_added": 0
+  }
+}

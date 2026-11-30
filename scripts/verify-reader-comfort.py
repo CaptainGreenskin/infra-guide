@@ -148,10 +148,24 @@ def check(page, base: str, article: str, label: str) -> None:
     assert page.locator('.tk-scale-row').count() >= 8, (label, article, 'toolkit scale rows')
     page.click('[data-toolkit-close]')
     assert page.locator('dialog.toolkit-dialog[open]').count() == 0, (label, article, 'toolkit dialog closed')
-    if article in ('transformer-model', 'k8s-workloads', 'agent-runtime', 'rl-post-training'):
+    if page.locator('.sec-human-prose > figure').count() >= 1:
+        assert page.locator('.sec-human-prose > figure .fig-human-guide').count() >= 1, (label, article, 'inline svg fig-human-guide present')
+        assert page.locator('.sec-human-prose > figure .fig-human-guide').first.is_visible(), (label, article, 'inline svg fig-human-guide visible')
+        old_cap_vis = page.evaluate("(() => { const fc = document.querySelector('.sec-human-prose > figure:has(.fig-human-guide) > figcaption'); return fc ? getComputedStyle(fc).display !== 'none' : false; })()")
+        assert not old_cap_vis, (label, article, 'old cryptic figcaption hidden when fig-human-guide present')
+    if article in ('transformer-model', 'k8s-workloads', 'agent-runtime', 'rl-post-training', 'linux-resource', 'vpc-network', 'transformer-block'):
         assert page.locator('.micro-sim-card').is_visible(), (label, article, 'micro-sim visible')
         page.click('[data-msim-step="1"]')
         assert page.locator('[data-msim-step="1"].active').count() == 1, (label, article, 'micro-sim step switch')
+        msim_title = page.locator('.micro-sim-card h3, .micro-sim-head strong, .micro-sim-card').first.text_content() or ''
+        if article == 'k8s-workloads':
+            assert '三种探针' in msim_title, (label, article, 'topic-exact k8s probes microsim', msim_title)
+        elif article == 'linux-resource':
+            assert 'CFS 配额消费券' in msim_title, (label, article, 'topic-exact cfs microsim', msim_title)
+        elif article == 'vpc-network':
+            assert 'VPC 路由回程' in msim_title, (label, article, 'topic-exact vpc microsim', msim_title)
+        elif article == 'transformer-block':
+            assert 'Pre-Norm 残差高速公路' in msim_title, (label, article, 'topic-exact decoder microsim', msim_title)
     if article in ('transformer-model', 'agent-runtime', 'rl-post-training'):
         assert page.locator('.chapter-video-card').is_visible(), (label, article, 'inline chapter video card')
     if article in ('transformer-model', 'agent-runtime'):
@@ -232,9 +246,10 @@ def check_workbench(page, base: str, label: str) -> None:
     vis_probs = page.evaluate("[...document.querySelectorAll('.problem-list a')].filter(a => !a.hidden).length")
     assert vis_probs == 1, (label, 'problems search 403', vis_probs)
     assert not page.evaluate('document.documentElement.scrollWidth > innerWidth'), (label, '/problems/ overflow')
-    # Check Module human lead, compass, chapter subtitles & glossary button on /module/model-foundations/
+    # Check Module human lead, sequential flowchain, compass, chapter subtitles & glossary button on /module/model-foundations/
     page.goto(base + '/module/model-foundations/', wait_until='networkidle')
     assert page.locator('.module-human-lead').is_visible(), (label, 'module human lead visible')
+    assert page.locator('.module-flow-chain .mfc-step').count() >= 8, (label, 'module sequential flowchain steps')
     assert page.locator('.module-compass').is_visible() and page.locator('.module-compass-item').count() >= 8, (label, 'module compass')
     assert page.locator('.module-item-sub').count() >= 8, (label, 'module item plain subtitles')
     assert page.locator('.module-reference-drawer > summary').is_visible(), (label, 'module reference drawer')
