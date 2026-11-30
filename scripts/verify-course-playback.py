@@ -126,6 +126,21 @@ def check_playback(browser_type, base: str, device: dict | None, label: str) -> 
     assert course_links['labText'].startswith('动手实验：') and '#lab-ai-encoder-decoder' in course_links['labHref'] and course_links['zipHref'].endswith('/labs/encoder-decoder.zip'), (label, 'course lab loop', course_links)
 
     if not device:
+        stage_layout = page.evaluate("""() => {
+            const hook = document.getElementById('scene-plain-hook');
+            const g = document.querySelector('.stage-grid').getBoundingClientRect();
+            const m = document.querySelector('.stage-meta-bar').getBoundingClientRect();
+            const c = document.querySelector('.caption-band').getBoundingClientRect();
+            return {
+                hookText: hook ? hook.textContent.trim() : '',
+                hookVisible: Boolean(hook && hook.getBoundingClientRect().height > 10),
+                routeCount: document.querySelectorAll('#directory-groups-routes [data-resume-scene]').length,
+                noOverlap: g.bottom <= m.top + 2 && m.bottom <= c.top + 2
+            };
+        }""")
+        assert stage_layout['hookVisible'] and stage_layout['hookText'].startswith('💡 一眼看懂：'), (label, 'plain hook bar', stage_layout)
+        assert stage_layout['routeCount'] == 79, (label, '79 ordered topical route buttons', stage_layout)
+        assert stage_layout['noOverlap'], (label, 'cinema stage bands do not overlap', stage_layout)
         press('#dock-directory')
         page.fill('#directory-search-input', 'DDP')
         assert page.locator('.dir-hit-btn').count() >= 1, (label, '109-scene directory instant search')
