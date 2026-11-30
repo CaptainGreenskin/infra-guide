@@ -1,0 +1,668 @@
+{
+  "reviewed_on": "2026-11-30",
+  "base_source_commit": "c047a427d25a1dbdfd7511c948d00a3d919e7aac",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_FULL_SITE_PLAIN_READABILITY_2026-11-30.json": "4a980fe8a296817a650793f17af8b817958bed935e5762ae6c9e696db19c60fa"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "2558fef471c0ca85671d3db4b4bb08c3208a859249697668ea3cc35fb6441b6a",
+      "reviewed_sha256": "30baf33595467b2e5903dc937b5888d24c54a5529201be99e7c04fa742442706",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "0ba1f163b8dbd661ac5bf32a52361e87e14d9b9df64dd547e0ff6fa1afde98b8",
+      "reviewed_sha256": "d25aea7119f2235d08f57b1b8afda019dce5a69122814db703efd9c33d2a2c84",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "0266aa50f3ac2ab120665570da3aeb64910798b9f5ca623d6d1d44953ec9b7cc",
+      "reviewed_sha256": "bb674737ebd9dea1dc4e3470cd42fa41f5bfb3934a89349ee451a01a03b5cd7a",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "38430e5cd6c94746e37a61e7ce8736b418b2c5a0ccdef24af0c0d0c5b5aca83c",
+      "reviewed_sha256": "a71f9c95cca10dd412fb922c539c670ab2bc08158a1d1f223449e07931f2503f",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "a67168a4e57ad5e3e75c564e66f5d0c8587b9388cfd2244055c747accd2ac700",
+      "reviewed_sha256": "ff85efca170fa412607259d18a0585c790e54618175589e7535bf73c0eefd0a2",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "499fb337491c3f732f775491089be2b633407a5fbc93550b6707a3de2a54044d",
+      "reviewed_sha256": "bf9ec8d90c5d162a885da22b996f3bd55ed7257c1c7c13b5b20a37f9e0f4f123",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "ed7ee12a94d73552216418b89d4a19db2e6fc403d5716492da6d78e73ac8d359",
+      "reviewed_sha256": "e12e99fb76542260231a16bd947404f95a25ee5152853ebca70a18970855ba9a",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "b724a8ec16900742dbcde18eb3a45433429e9cac90eb9e03f34852f6986908b9",
+      "reviewed_sha256": "95cfd692f83bed20e51675fdde0c6d5ce9b2e669b8cf440d9f963fa8883cdda4",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "4a2a9f6dc088e6e7c11b647e46206705ba51e7994b95a25335956f87b6abac3c",
+      "reviewed_sha256": "8d9047c4ef457b8d0eeda748a872112375eb4dc0afad6bb80b032fba61d40dfb",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "3a1121a9ba1767f834dcd0d1c34736816e6ac8129eac3ad4ecc72745802fc726",
+      "reviewed_sha256": "7ac60ea530b70458dc26e45c07e5766627d3c3009eef1db18b7abb18295ea45b",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "1265bfec53cfdcf0d646ad7ffa31ed8e7f298d4a6cd6452bae955b57cdaade2c",
+      "reviewed_sha256": "37bbaff0f873ebd9f2875ba24d0ca65ef696601ffd461469b468d7652c2feed3",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "edcb67c83c5a5b3656f1ba113e597758c4a1b132a3b511fa1a2991e2e1fa780f",
+      "reviewed_sha256": "b405ac33c5bff0d256f489efc57d531558ebf793e020d054530160816951404c",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "9bef89abf923476d79fbd3f686ef6ec12fa2b300f234f69e02e1e5445b4be238",
+      "reviewed_sha256": "8fa87e73c210d27e1af0e22d5195b926d5b0f4ae47f5f31fe31012e16574b63c",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "0a9b7b30dac80566711628f68e554c33b128f6290e853f0ae012c4988bd35c80",
+      "reviewed_sha256": "423f1bea736c54c758c07c201adb3259aefe2019b68a0028ef12e1e9e55dc822",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "694a64ec831b8128243f558e83d99b45ef586288ec2ef64674f9a2a07ab93579",
+      "reviewed_sha256": "597d61ff491ecfae9914093fb028e8dacb0fe962ef2e8a7788550cc59692a481",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "69ae254884b24f9d499b35088b77ca79364739a679656393173ddc70cc3e16bf",
+      "reviewed_sha256": "775a9c869930aae83859f9d18e4c11bfc63dac5ac68bfbf90e518ce40ce1d570",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "73ed4c852ad351c3bc2e06e0c4c3cfcdb6518bde20c8941012cb2e53163baa81",
+      "reviewed_sha256": "4924640722bd34bbafae25a2fd0693e0d26f776488fe257dd08906ed892b0ad4",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "bbe0ea2b1eb6af47002af2c1032af66e914ddbe2f88014847a28d30399e41a81",
+      "reviewed_sha256": "41e677d176149b047ee21a2e395a85168cd1cb5111115cd1ca96d96641bce321",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "acac4ab3f8cf18da911298df2b92535150964052bdd8aa51c9e5682cdf5a34ae",
+      "reviewed_sha256": "2e0059d2b02e5273d55ac9890863ab3ddf855a2ad4446fca31b0726bb1b33468",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "b8cd3aad8509e2a34f42b551474a49acc5d0e1159b573a5ab8b99a93969cc279",
+      "reviewed_sha256": "d9b68474d628c01bfef6fc66a795c76fe60d2cf9bde5c759153c72b3efb3bd86",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "a82e8671201ac8f6b3008b75fbde60fa51752a6d5c06dc8b258fadfcdc0a7d38",
+      "reviewed_sha256": "1b821b0b60dae1040b9519a4e81518b45365151a67c2b21a7aa5b69f1f6c6824",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "0481bd4c02b4b0198d1b28715c75813a1150d59f30ebf383da93bac7caff3cff",
+      "reviewed_sha256": "0974a7be2d56d98856d6bf2c14f3e1291754d15b03eb52d3c44396edca313eb6",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "b74774f9523de3ca243f3d41a8b3d3a2d5845b835f12f7f093246957d7a5f257",
+      "reviewed_sha256": "45f3dcef90c061107bb82fcdbf0b45c061a95ace51a681cb7fcfedd87f278539",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "7b93e9f2e142d25878351e5a07c2d40793d2bdac164b0b665b066a3a89f49401",
+      "reviewed_sha256": "db2c824b424b94e6abd0ca0fcd03a0705bb1e320fb9b315f3c8143101fef0af4",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "4a5fb884c678314419e2f34d992e72454a362cea63d10cfddcbac80cb222c9f5",
+      "reviewed_sha256": "b392eec93f4dc885df099e5b442560fd2c027dcb661d37002f112e670d2f73ab",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "e74fbc9008a95dc2b5967be2d33a9758c2e7af5cf2d184573e0a469e389989eb",
+      "reviewed_sha256": "f86dc01f20f25ff998022cfb819478df4ee64593f277fd63205b93023a3d5094",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "7654e81f94be5976d9df443e31d971b074d880f03545b28cc3ee9d44ded143e3",
+      "reviewed_sha256": "46767cbb6d5ba22fba83bab2a94cbe27ccb10a001c15c544347e904b3721fea2",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "ec02dc13136e1cbbe2a481f6c4cc8714666f495e6fb78f34856921503c1526dd",
+      "reviewed_sha256": "4c762a7eddd6425492768662d76a89cd1dcb6aa36ac6bdadc3079d05be8f1f17",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "3582335e5387ede685b3370fd88c08addf76fbbc24f4466a62b510ec2110f4a5",
+      "reviewed_sha256": "46b6f99282d89f08d6fa32eb143fd4af7ba68c050549ef289f7da9d6586c649e",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "45bcf71b494360bff0038475acb7109d49b01583f6c1518584cf4c7f5ec97d80",
+      "reviewed_sha256": "1c3ef7ad8dfef7cfc76701736369cbe580709dbee4bcb91eba448d17751e75fb",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "d1f9a0b610dbd2c5fc0968ee760ca7b0d605846fad4830001ad66ac5eee16322",
+      "reviewed_sha256": "07cff7476dc15342cb3f9fe7719f23acac78a8b04ec7ae259c97b7df45fe784b",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "18c7757637f7e4f752c9592733273c6fc78c7763a5cb3116ef023692cbe6278a",
+      "reviewed_sha256": "9c0b6681c8d6feb8863f2a445e0646464b55a3e1d2a66a94674261df2123be7b",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "1a904a79311f1ffad0ce738a5b0acd868d00fc050295d0f853ea30c08014717f",
+      "reviewed_sha256": "b059d571691e77147454cb943cce207144e09598e9bb722b2b9e15a6fbf426d0",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "4e077812e942cf94e2b4d229ed23e34102f23f58a189aecd6516b09d1a234415",
+      "reviewed_sha256": "b509dd72c7448af3e965a1f9a932c9d0511b1e61a5bc508c16593deef9b987ef",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "4f6d16d28c80e0cf873cf42754f713a8bd974fb8384d80e3d01d03d0f70c8dd9",
+      "reviewed_sha256": "5569540950bf7de7b7a180b2b2f024d052cd8ee0c19038af6d095ea38ad855c0",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "2f6e586435471bfe9936416efbd907689490ea6335061c998e1cc524eb70bfc8",
+      "reviewed_sha256": "65a105ef18154856264ffe9f84b7f470f2a209da832bc616c08eb3963419de0f",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "11c724f029fde7847b6fc09ae2cd86ffa2faf4895938d2cc2064e79366b15d91",
+      "reviewed_sha256": "3fcf1a1c18e9d687bd9179f500aa578310f1c4b0274e72d7573850bb757e9ab9",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "9ad69b82bf96a2a9ccbb3afeba829c7bbeefbbe66ed7072198e544de3255cb64",
+      "reviewed_sha256": "ee3ebb835da1a250a47eead751d97c9c7bff01e913f55d93d79cf8bb411b120a",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "448b3b053443e68891f1aad75a6404d52b8e7ba61d6221331b96b6ba7ce20855",
+      "reviewed_sha256": "5ce5d299c0ddd62f71e9f22dad6b8a53e87aba1daad8fb94780edc9bda7f1a7c",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "91acafaf5b91611604fa71d8b5ca24e35f5b07f6e7e43a06793cf0678c7180d4",
+      "reviewed_sha256": "7f4aae47e2c7a854bea115a230191cc459bbfa73c199fdaaeb05a42da2e3ed7e",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "461846017cb08ba9c102645c7582feb67495bc9263a64f69e0c9f16832f117f3",
+      "reviewed_sha256": "dc36ae21fb661ecd529779cb158f72ea1773d64656108933f6c7cfcf23ae1846",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "f62bff10ecff1ce7e1cc89394efd2ec90dbbafbf61b0a62e21e73b4e8b26b754",
+      "reviewed_sha256": "58bc301eb0c404b8a7e1a761a3edc6b8208da810dfa4b65c067e5ad793f6dbdf",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "3b647242e92b43657b481e5129f36f1fa579d901b3c1a0e6fe9d35f0e78436f1",
+      "reviewed_sha256": "d61ddb2b4c92c02692e0def954d03511dbdec7ed8b7d8fe0f8091ccf7752ea0a",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "f2d7ad4be3fddb148983478d3f6288ce75a662f2e446753b06df7b4448c242a7",
+      "reviewed_sha256": "d36048dc624a052fa2d8af0f6c9f22a827ce46308b18061a5b38c8516c871e57",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "093b8126ed226372ca5c2fae68313208ae0725f3a4a123def2123ef88f524e04",
+      "reviewed_sha256": "045cca61cdc0c5c5fa8b4fb953f4f9e439440f48d86da27af282c2b238457d8f",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "588ad6f5f5c21d5805ec9254bb33dccf63cd64af201417a72e996fbe05055259",
+      "reviewed_sha256": "7d045192a5e3d3beb33869a18874b16aaa052e59a2ce93102e25e72ca1df0e3c",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "1e5a3c007b4adf7c0d96641bcece331226d3dcf8e41424dd8248598ff380e63f",
+      "reviewed_sha256": "5bcbe73268fd83faf78bc52730c616eac6e3f10d1c5b5d469c05fcaa257e2429",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "5bae8619184288563419376e8c4dd470e77db8c5504448041577cee8f7926349",
+      "reviewed_sha256": "035c9138a18e47b705183e467c66d4f2424cce59f562cc7185f8cff3bf459d32",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "11468ad4648e98044b399926b0b205fbcc1f1231668094674c57b347a05b5587",
+      "reviewed_sha256": "3370906c62a81fbe9e94353a9204d14c8d5d3a378905636060d1aa170ebea0bc",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "2f6bd029a7f6accf6357d41160add4e0eaeefc74a48fff08d08d53a74649778a",
+      "reviewed_sha256": "ab0c9d0fcbc518bb3eef4f77d16b47eee35d7d47871215135244b1a7615851e6",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "4436f6796a58bb4ffa43b658f292a04c983684d2fb03dacec070526eb6fc0c84",
+      "reviewed_sha256": "545fdba00bf98bd866a8bc54102bd84642e89cff7286b15f56f3b61fcfb52dbf",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "393796a1a5512ab10d78e917e0fd799a40fe3c36ae07f8ed1a591e6331ae0311",
+      "reviewed_sha256": "7b24f1fe26da94c1d9608081baca0f3fc060bdb04d4f590156dddb0b7c134466",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "35d30f8f3372b886b2d44cd97444a64f3972ef8edb091be831df4fb48572e668",
+      "reviewed_sha256": "7e0126f896d7e24cf47c05fd01ed8a77712aa3cae12e97fe99da9c2d6122aeba",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "136bccd88e9325567711804bac7e17c7d612dcef1c904466f2b78d0d2bb48997",
+      "reviewed_sha256": "a1f679aa7f4176bf9fe7a06867978f6c46c32c1cb6deaffe837daaa2c2d387e5",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "3b42e2b331cdd9fe67af9dab8b65c5e336e07301e66a697e39f9ff1dd389513d",
+      "reviewed_sha256": "15bfedcc43dde1a46b9926bb72a2e8edfa9f0f27437ef0908df0f7ea6ae76753",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "3a1a50292eb59db3d079e0efe7bf38f46619f49cadc111a54e9d5df130d5fdcb",
+      "reviewed_sha256": "d4fe0945ba72f04b98ae1b9405a619a9f39b2bc2329f16fc75cc3d1f17175d0c",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "385d1915cb8201f29cfa44466675c6ca7cc7cf7b5c83cf350ecf6556c6e97a31",
+      "reviewed_sha256": "b2bc36bc0bb0364a742aece918d83ad6aadf044994a095bb8d89589d7f542d5d",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "e55a6ea897e998cc8f0200797e961709361106480448d1a6ccd0f108b0f51e10",
+      "reviewed_sha256": "053e1dd1af8d4183d67b5a0bfafed6f2c0a8bb4e95eaae5407c59002e6ec0498",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "318396b8a4c15d2389a07c59a386ca2c55ce3f3439669af035e913efd6222943",
+      "reviewed_sha256": "6b4604afb80ec82a7589a1ee83bc691138a9f57f4eb13600a9552a587187d5e2",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "c1d65756c3dcd8e7bf450462ec412042b909dc7d31ae1ef3003926ffa243fbd2",
+      "reviewed_sha256": "7d32ea5982125c09c5b0dbec0aa3de6b9f285bae1ecf88f38e530c9dcfa7f989",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "39797a6b0634291a345acd7ad05bd7b2a23aefa65bd33de32bc0d962cb20ab38",
+      "reviewed_sha256": "8d08b76b23ac787c50d3a8ba12755ad47adfc70b43be9141d15d1572c875cd05",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "6ffae2d58ab0f4a97239f1b549646ab9cba175ac8fdb58f844242e7f8d926055",
+      "reviewed_sha256": "a3af9e1b6138160b56261e76304026c326d4e716a0b5fcf79df5bf8afe95e120",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "8fb0559da13f3a250f0ca0a836297ddd0e1875a1e995da803255ca025b6eedd1",
+      "reviewed_sha256": "aaf6e9759bfd7c767e56d7069e6b2f24fca1f4ffc1c6c0ac7e10418c6e75aa08",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "85d21151de947f8394a30b4e383b622de9c3f3869fa2c87259c8e0331f12d643",
+      "reviewed_sha256": "cc72568dde2ddb9e938d3278c555622bd1eb69d4e7abccd557961742616ee674",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "323c375aa9579df4c47c913c356698ffc1c63930f1c44f0eb3bf22e9206d0aea",
+      "reviewed_sha256": "c0b30f8f75098f37ec2ddf46165d9c00f6f415e6487247707339add28c71390b",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "eaecebcc268b539d2159037ef66e537aa71a6fe3c3d0bca3ef38a38a76626c0e",
+      "reviewed_sha256": "7d2c8e0b216d1f8fe4c1b361fd562637f93f35e99bbfc3481888e4ff873626c4",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "d1e1626fbc6dafc83dbc1f1b1d4e444d7573828bb4051d0c663224ccae692c9d",
+      "reviewed_sha256": "88fd586f7d4ac374bea3ca46356fce5f25b4bf17b939942499b871b915057d3e",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "786031c6aeada794fec346be3a9028a9f51acf2fbab23efe23af9d5b4b108f7f",
+      "reviewed_sha256": "158577a10770a7fa5dd151e796e28e82fa462bcbb35592813786ff1798829f58",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "b4a7923cab86a2d5c4060bca0878490ebd9a0d3afdf95d6c2b0451398195a177",
+      "reviewed_sha256": "b5a4fda994076b14e6061fc6832ddced64e178596653b276a9cee239c1651afc",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "fb07b4269fd3f18639b94f6a6a94c319a5af67e5289f841cfa97a7fe6ad2eb83",
+      "reviewed_sha256": "e01a01a61b51c6fda8173042220c0ef7b592720e2fdb3f8273b7ecc78286f024",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "a33ac2b420b7f47bf181f649bebca9a29b7ac02a2adb2ba3969ac07cec07941a",
+      "reviewed_sha256": "b3b0ac91f34eddc3af868df880d77397d514b75905091b25e7dcd84433177564",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "7b8545a50ce7e771551b1f9c8107e07c0dd1917363085f5aa5676962da838756",
+      "reviewed_sha256": "d71d23a196808ad382aa3b70f9a8310f489f4a9081b0b17e3cf8a4c25c7e14e9",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "3a81b13edb7d4513e93fa0dfe3a4f329e3bd619d024458426c7f42ec2a45601c",
+      "reviewed_sha256": "da19fd64acf2a25173e4110ddea8903bdabb6e325501fe1956da6e4da3aa24f2",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "0faa502f2f4c43a33d55f56192c806f7f29ad112e46632c4a2fa033eaa1626d1",
+      "reviewed_sha256": "2159e67bda583c43540319e69faeff5ddcde22a61c9410223194131fad3ff271",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "16234e8ebf4ca5385a4f83d2c93ef5cec11e5afdec799b855b80e8033dc8b6ee",
+      "reviewed_sha256": "1a9a290ccd505848a196f4600deb2135f6e27185d1ef21031a7635980923e0b0",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "0fc1fd71e57063e0011bbbbee67201eedfddc7bd0d48cae7b1160d4ae07bede5",
+      "reviewed_sha256": "1e2c397114916b7b665fb1d2b6d0b725589ec509f99fa4d007a1b262b4c32e64",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "e9043ebbd77a5ad18e52f54f18a768c4a8e5bfefa20cb02c622ba7c350c8bdff",
+      "reviewed_sha256": "738c8e23059b22d88f7c7947e7f04baaa3a1c86de06f35419f75fd48a7e93991",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "eb300059e8da5f43455257ddbb7f8e1558bf4f204017730ff8f1c0b705e4d1c6",
+      "reviewed_sha256": "d8e49c60d3d6346d2d3138af2e80041cd7bd780deae0dec8d13c071b43b0a98c",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "80dbac356fa391434c5ddf5c2637776ecacd1fb6233afd562bc1731c2eb4a556",
+      "reviewed_sha256": "73ff43e6ecbe75e9185ebb5b2900321a24b281550452c0b60f44eab4ba372ff4",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "e8814c768389aae9ad25ab61f8d39968a73c5e0dd2150ac13083bbea4d1737ba",
+      "reviewed_sha256": "b3cd7f06171b4ddd0a5655fa8952c6d876de5dc7ce70c8179ddf0ed377b82a44",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "f310fe0a408bd2a4553bca7b95e672fc60054d0f8e8556df8e1501fcacf93eb4",
+      "reviewed_sha256": "031861c0fd1cc710bc2f8d8d824555edb6db5b64b9868438c128277df90d80d9",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "eee0c10b67fa972c50c2f613d7ebeab1f011dfa037f284cbe01e4644694d5978",
+      "reviewed_sha256": "c2bb14c17a141236026c6106a0f6569a2b75956b9edcf29a4e445d42f83158b7",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "3dc83442f29c0554439d05cbc949fec028e748a38cbe50dfac1f7abd1f338521",
+      "reviewed_sha256": "b56a9af0e9f932247dc5ab2541d8f56a97c1c68fe4ea57baec1b5061a65b35fc",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/index.html": {
+      "previous_sha256": "a5a491c5bb034e5054148e99725d6294f12e0b39fa51a14da8d67d5a5f469936",
+      "reviewed_sha256": "59b1a6a16753678052fc58d73b7703b01cf80575a34a9f7edecc4e7f8c49a768",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "38500e95f784dd13728ee89ffcbb3c713f888b8ecd76dbe169b23c07c0d102a8",
+      "reviewed_sha256": "a9c50d1df621ac2ad2d8d9f59fc90328303668a1cb57d19bd4df1cdeeee02b5b",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "c395f9c1b53c44c2f1732e9c2843434946232e13e9ab32efa729ed345aa214db",
+      "reviewed_sha256": "822810bcf756dfeda23860d7d783b2324718c4aa8274f2942d07c8a586c1fd77",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "1d2bb8f1f767b9337d690f29581f886dd926599d14aa405e70826bc28451e17c",
+      "reviewed_sha256": "90801ce103e1326a77b2c03912cf6384009c0ab0c52f7b18d21affc743d16fa0",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "a8a8591c001c1bba04a3db919f6d7047a8bc0f383c94119f903b4396d09fcbe0",
+      "reviewed_sha256": "afd262da768f13407753ce6866c549711f75299c776dff1aa66141cf688328a2",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "3e30a4fcf99f8b06d4a0178f33e9923f1f3ebcb56fb6db8ae0950e553f7f37ad",
+      "reviewed_sha256": "7273d9d5d184f76af26702a1bf487bd9e0723a403e64fe4c8f0752af2b9bb381",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "a916825bb2d57c94e6b2b35443f839b084ac81115bfa862911359a2a43507453",
+      "reviewed_sha256": "51312ecd661bac5d64627b5f2a3ad0097d7627d1be71456536816502a34a561b",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "75176885a37d7b9b3346c2341d0109a2262bc013a9147d51fc0ff571257ba5bf",
+      "reviewed_sha256": "240c31c6f53d76a2fd77211005b51f47748ffc5e872daa6d844aaf3d70145b0d",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "7d80254a95ee66f1803084d910ccad922728fedf31f53e1b78a552d72138bc9c",
+      "reviewed_sha256": "723a4d0d277b06d08c98f8e91f09789aa7c9ed5be5d5cfcc5b3427c85074ef7b",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "5890c4eb80518da7ea0ca41f964afa542e5ad58a5535f98b54a609e30fe52bb4",
+      "reviewed_sha256": "1b8f9f64f0619fb8e664fb817b832e23cb92a8d6c8b95e578ead1a8b1438da2a",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "3a30edd23f459501387602bc3b85e83bd991ec3ebeadd1f1374ded4cb30807d3",
+      "reviewed_sha256": "02720ea5697b26b777caa0834c48cd71f7d50238c333b202eb6ad4a7bfe3949c",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "ff0ccab6e8f247c2eabaad136d07fce95d3f0a805c2b045aa66156869296bdf7",
+      "reviewed_sha256": "afd6ed6d12b7ae19304025b23a5661f29087113f84729a1a843d2bea2c934a51",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "ddf0e742ab62f009813bdaab69406f35b01556083f4e82c30e94d1d9dcf5053c",
+      "reviewed_sha256": "85ecfafb5e946ad601c2f7573569f863d73d72396f46d0cf300ecf6f750964b7",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "b8e08a65ba8bf822a4cab004b43f3b8c340763aecc6f0ef6c1a3a5ebe3e91ab9",
+      "reviewed_sha256": "802295b612113cd82a92f07544f0ffa9cedf1e9fcca127eede915fe285dc6198",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "938f3ad95311153d826ba8d4a9dd45b2b0e8777736cefebbe6d15049ad1ae9fd",
+      "reviewed_sha256": "f2e21df7b9a598a18b00aa2161be6fa679389e3f3f63cd98fd96c6e992285208",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "8469184ca75415eabee37344b26ffdae6f50cc8ddc257c591010194a0773d551",
+      "reviewed_sha256": "fea3eee69d430d1a0a9b4fc1cc8667e304081fee455117e0f54d2dd8feae6695",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "7d9d9766896a41fed244f447471c02f887e5cb0d65af87e56976fbef4d57128f",
+      "reviewed_sha256": "6902cb256f3781acd14c9998e772cf99243d3c3f8d8f6d833002bcc72bbe3518",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "114aa2943dfef516c2139ea2b8d2c6399c2eec6a0a9619ac9944da2dc2832d41",
+      "reviewed_sha256": "c9ba91160ebf8ce1870ca38ee2ff95ab89b655d4a6623553d62ded968a7558fa",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "e135994906531bb349440785394546db35036f51db76830da42713897cb96cc0",
+      "reviewed_sha256": "205540514a71e464b371b34ba96102ab88b4cfd21211fbf8737e8f988d161f14",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "2983258d3d7ecd79f562fa5e268995180048c0a4f7ddb13a812f43a21e2a54cd",
+      "reviewed_sha256": "e12ad0befbc6943c2a89e0367097872f43c3031a07fd3a7a03c4e7806fe71940",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "2725c09d1c8cc6565bc83298f330a4aaff5db6a5b9b56e206860c0f96cf39154",
+      "reviewed_sha256": "da9797430385c6a254dc0b5b666d9d989445cada537c68412e2ad8547ec2b858",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "e176269066f19bfa8e48fbfb742f2663b3f9e9d02e977c843926d961f748a6e1",
+      "reviewed_sha256": "7aaeff16dc5d2c8775df22799e6828fb5af551fa746ad4ef4b79de1f3897c9b5",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "f889fa9cccebe2b59504a1a73c9a4f2661f64fe2f4bd27f0c14be22796e1946a",
+      "reviewed_sha256": "022673841ba9a55ae0d3a5239cd0f5419d5e1173c80bc8462599a2699113d042",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "722d75b8285ea83284d7260b46cf7822d11ee8e4cbf5d1775e63265c10434977",
+      "reviewed_sha256": "28cd7f831ddbcd3de29e49f69b27c5ac31231707c9ee568c1acc74bce99c0de5",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "10df5daf726cd5191661df2a7ce04b30795c68f481fc7ea3784b9c033abe167b",
+      "reviewed_sha256": "6dfb4144ce1db9a5fc84ccac706e09153667521cbc9b909dbb0d917f3ca38e4b",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "650c75efb742f047e495dbcf0cd87942eb97ebd6272cda47753e56754068a812",
+      "reviewed_sha256": "bef46d50025011b31c0d3890e2c8138e81f228b216da05785b8f876d183a6bbd",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "11115b117e6e643f7ca59f1e189f05779d09f6955b7975aa936c14927298d1ae",
+      "reviewed_sha256": "009a77cd05adf9c05dc60faac7a592dd2db99cae1e1e0c1e48493ddd96bce544",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "c41f80803e5227490921bb675c51ca641fc8468d5145992734905b3432bd3c7b",
+      "reviewed_sha256": "1bf306e32ddc1434ec56a9fe04bc2c9ad8b32c88705e02c93e947ce2a23cbc9d",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "88bf64928a3f52f295690186173db6ddb064912de5ed2ac2d9233d033a08d336",
+      "reviewed_sha256": "0d9e81b9721cc8a33d5dc24dbd559db60fd2fccb6678a67f963b7f5cad0cb64f",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/reading-comfort.css": {
+      "previous_sha256": "d1c01b2466448ca1ebf856470433d308ce7c349dd88b1f3d2c9294637f424558",
+      "reviewed_sha256": "b0887ebfbf87bb606c14787154c425f5b347601b6f5fc6feec42ce28e67fec74",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "635ca7ec927c548c9e3b347efc7917fcd95fd74fe7028ded85ee725ed8392187",
+      "reviewed_sha256": "72c04595114315c44f7e7c36ff09eab7f7025bf5863ada45e8d2a228352346d4",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "68c5e924bd0c7183b433c86697e409b94742f8d61c321c5fa210097a8289df5a",
+      "reviewed_sha256": "b326eb8215e6823ddbf64d273049db7dde86c5cdad80c7c3371fbdd240b2ae2b",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "154c2282b105500ca066724173911ea5e34e3e1fc1144b004fdeda8b2ab55578",
+      "reviewed_sha256": "5ef67ae8a512aee6da1cef74637ebad4e2e845a904b0b39074324b50310717a5",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "99eff0878233f8ab50cdde5ab542827429d7c329fca84604b90eaf312014cc94",
+      "reviewed_sha256": "1a856637ded66513d6e7f78e3982c4a84fdf71de108aebd224c0b538f2802df1",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "243dc98108247102b3226b7bb487f2cb3df655b69076b6b65caa1f778431765f",
+      "reviewed_sha256": "3a2887dd142b46d2098b70bd2367851da4d5a85cbc787e2d7273d1cd91162e84",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "f5e4d3bb64ee5263f5e2f8d1c5ce4b6174d531e8599c40c039657af47d2ec085",
+      "reviewed_sha256": "36b32e409a8d9d187c1b024a6af1438b7366366d9f3550d39248dd83e565f29a",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "9916b99e9f03f874ceebcb93cc5054b6d0e9db36464dedb3698f30a7dca9e18a",
+      "reviewed_sha256": "299f644b3b12ec7215e079043334e6c7246e9e33c197f517318b89023a6ac91b",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "8043b93e2e290d06431f445aa9aaa0821eab4accd97cf4d08c655de0dfaddbc0",
+      "reviewed_sha256": "af9fd343e01f918c543cf63838529dfbe6c5615f90f0a3b78827b8fd7021ab99",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "42b4d16e249bc106b43b99c2b8bbd01815a8a4f3cd369ccb9a39792ef92693b5",
+      "reviewed_sha256": "0ecdba44ed2f1df93a2aa4fa5b2c411d6e1d47be5bbce14f2a3ad46e38284a69",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "1273848db90a177448a45e49d773967d96937b4e80668b7e571396eec9725ef3",
+      "reviewed_sha256": "b2355b7234651a2c73b81e1951c7d5f39fe2e9bc5a0bef9aed9b551bc7a4eb8e",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "c804a9a0046d4e85fae9bff76c9094262790823baebaa4fa5290315bbefcd06b",
+      "reviewed_sha256": "28f25f3e98186b7e89ff03ddc87e233a452c2c7b9245c628b5997e936fdb0476",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "6969eaea7b37f664c8d4961124265c4341b994d034432e675d20ebab9c23e9de",
+      "reviewed_sha256": "cb799fb8d5f4334d16a3feebfe31c30e905a17fbea7860468d2e5e7a3c9d37a8",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "490ff1a55b9401f0a5139ca982acee9fdd3ba56633339c178a5b77bffd57e4e3",
+      "reviewed_sha256": "db835d3866291c79c704597b13076c8ab204ca558646ff94f4612cdfb12c1a8f",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "5f9c53c233af6750b19e0f7ac6f6831ab8c4217f86ac5fe82a450d5460fd2ea7",
+      "reviewed_sha256": "e1326923e19a322bdb6a752a011f3189ec10ceb68962c1ce87f61d4ac7064086",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "129ffadaa1e339979b9e93933042e6d5fd807e1becc67604ae6c3e7ce4a65645",
+      "reviewed_sha256": "050815fc5b1468ea47794396d696e3ef4f6873c98fbd8ebd84cda6ca6a2847f8",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "c742f679a61f458ca30e08a8e53508c6bb9e7300aea0ee8af81bba6bd8cc6239",
+      "reviewed_sha256": "26bc7d3588c5334c538111a314bd7b3f676b83dd20767cf116953340306c452a",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    },
+    "scripts/verify-reader-comfort.py": {
+      "previous_sha256": "8b829c814b3fc7e44cf7294b8ced558138f09783a5af1c0ea2920cb3440ddffe",
+      "reviewed_sha256": "a012b4b69e9476b2bbf2bfe290cd1e8e9ebb542f0e772d17027850c0c59d3959",
+      "scope": "Unified full-chapter plain-Chinese book overhaul across all 82 chapters (702 sections) and 14 domain module pages: every section rewritten in flowing human Chinese with inline figures/widgets preserved and raw lab code in per-section expandable drawers, single-row reading toolbar, and plain-Chinese module overviews."
+    }
+  },
+  "review_scope": {
+    "chapters": 82,
+    "sections_rewritten": 702,
+    "domain_modules_rewritten": 14,
+    "unified_book_mode": true,
+    "reader_mastery_claims_added": 0
+  }
+}

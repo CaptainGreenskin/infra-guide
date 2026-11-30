@@ -83,12 +83,42 @@ const beginnerGlossary=[
  ['GAE',5,'广义优势估计：通过指数加权时序差分残差在偏差与方差之间平滑折中，逐词元评估动作好坏。','ppo-dpo-grpo',1],
  ['Rollout',6,'强化学习自回归采样生成阶段：策略模型逐词元写出完整候选轨迹，通常占据后训练七成以上挂钟时间。','rl-rollout-engine',1],
  ['RLVR',5,'基于可验证奖励的强化学习：用确定性数学解析器或代码单测沙箱取代神经网络打分头驱动长思维链涌现。','rl-verifier-sandbox',1],
+ ['全归约',5,'多卡协同通信动作（AllReduce）：把所有显卡算出的局部梯度对应相加求平均，再让每张卡都拿到同一份完整结果。','training-communication',1],
+ ['数据并行',5,'多卡训练最常用的分工方式：每张显卡复制一份完整模型、各读不同训练数据切片，每步结束后同步平均梯度。','distributed-training',1],
+ ['梯度累积',5,'显存不够塞下大批次时，先分几次算小批次并把梯度累加在原地，攒够步数再统一做一次参数更新与跨卡同步。','ddp-code',1],
+ ['张量并行',5,'把同一层过大的权重矩阵按列或按行切开分给机内多张显卡协同相乘，算完立刻在高速总线上拼回结果。','tensor-parallel-math',1],
+ ['流水线并行',5,'把几十层深的大模型按层切段分给不同显卡接力计算，并把大批次切成微批次塞满流水线以减少空等气泡。','tensor-parallel-math',1],
+ ['检查点',5,'训练中途定期把模型参数、优化器动量和随机数状态存盘留底（Checkpoint），机器故障重启后可接着训而不白跑。','checkpoint-recovery',1],
+ ['反向传播',4,'顺着前向计算的链路从后往前逐层链式求导，算出每个参数对最终预测误差负多少责任。','autograd-training',1],
+ ['注意力',4,'让当前词元回头扫描前文所有词元、按相关性打分加权汇总上下文信息的机制。','attention-mechanics',1],
+ ['位置编码',4,'给并行输入的每个词元打上顺序坐标印记（如正余弦波或旋转角度 RoPE），让模型分清词的先后距离。','position-encoding',1],
+ ['词元',4,'分词器切出来的最小文本积木块（Token），可以是一个汉字、英文词根或标点符号，对应唯一的整数编号。','tokenization-embedding',1],
+ ['显存',5,'显卡自带的高带宽主内存（HBM），存放模型权重、梯度、优化器状态、激活值与推理键值缓存。','gpu-memory',1],
+ ['带宽',5,'单位时间内通道最多能搬运的数据字节量；很多算子慢不是芯片算不动，而是卡在显存或网络搬运带宽太窄。','roofline-model',1],
+ ['吞吐量',6,'系统在单位时间内成功处理完的请求总数或生成的词元总数，衡量整体产能高低。','inference-performance',1],
+ ['预填充',6,'推理第一阶段（Prefill）：一次性并行读入用户的整段提示词，算出首个输出词并填好初始键值缓存。','model-serving',1],
+ ['投机解码',6,'用轻量小模型快速连猜几个候选词，再交给大模型一次性并行验稿，在不损音质的前提下成倍提速生成。','speculative-decoding',1],
+ ['强化学习',5,'不靠标准答案逐字描红，而是让模型自己生成完整回答、根据裁判打分高低调整后续输出概率的后训练范式。','rl-post-training',1],
+ ['奖励模型',5,'吸收人类偏好排序训练出的裁判网络，给模型生成的回答打出标量好坏分以指导策略更新。','rl-post-training',1],
+ ['主从复制',1,'数据库主库把已提交的变更日志实时传给从库重放，实现读写分离与主库故障时的备库接管。','mysql-replication',1],
+ ['事务',1,'把多步读写绑成“要么全部成功生效、要么全部撤销回滚”的原子操作单元，守住账目一致性。','mysql-recovery',1],
+ ['索引',1,'数据库为加速查找预先排好序的目录树（如 B+ 树），免去每次查询都把整张大表从头翻到尾。','database-index-locks',1],
+ ['死锁',1,'两个并发任务各自占住一把锁又去等对方手里的锁，互相卡死谁也走不动，需系统检测并回滚其中一方解围。','database-index-locks',1],
+ ['缓存',1,'把高频读取的结果暂存在极快的内存里挡住洪峰，关键难点在于底层数据改了之后怎样防脏防穿透。','cache-consistency',1],
+ ['状态锁',3,'基础设施变更（如 Terraform）开始前先锁住远程状态账本，防止两名工程师同一时刻并发改坏线上资源。','terraform-state',1],
+ ['控制面',2,'负责接管配置声明、做调度决策与故障编排的“大脑后台”（如 K8s API Server 与调度器）。','kubernetes-basics',1],
+ ['数据面',2,'真正每秒承接并转发成千上万用户业务请求流量的“一线干活通道”（如业务容器与代理网关）。','cloud-overview',1],
+ ['负载均衡',1,'站在集群大门前把涌入的用户请求均匀派发给后排健康实例、自动摘除故障机器的流量总前台。','cloud-overview',1],
+ ['尾延迟',3,'最慢那 1% 倒霉请求所经历的耗时（如 p99）；平均值再漂亮，尾延迟飙高也会让大批用户觉得卡顿。','observability',1],
+ ['止血',3,'线上故障发生时的第一要务：先通过回滚、切流、限流或降级快速恢复用户可用，事后再深挖代码根因。','incident',1],
+ ['工作流',7,'把跨越几分钟甚至几天的多步长任务每步结果持久化落盘，断电重启后能从断点接着往下跑的编排引擎。','durable-workflows',1],
+ ['智能体',7,'由大模型负责规划提议下一步、由受控运行时验权调用外部工具并核对真实产物的闭环系统。','agent-runtime',1],
  ['CPU',0,'中央处理器，擅长处理复杂分支与系统调度指令。','linux-resource',0],
  ['GPU',0,'图形与并行数值处理器，拥有成千上万个计算单元，适合矩阵与张量并行运算。','gpu-execution',0],
- ['进程',0,'正在运行的一份程序实例，拥有独立的虚拟地址空间与文件描述符表。','linux-resource',0],
- ['线程',0,'进程内部的一条执行流；同一进程的多个线程共享内存，但各有自己的调用栈。','concurrency-pools',0],
- ['虚拟机',0,'通过虚拟化层模拟出独立 CPU、内存与网卡并运行完整客户机内核的计算环境。','cloud-compute',0],
- ['容器',0,'共享宿主机 Linux 内核，用 namespace 隔离视图、用 cgroup 限制资源的应用运行实例。','container-runtime',0],
+ ['进程',0,'正在运行的一份程序实例，拥有独立的虚拟地址空间与文件描述符表。','linux-resource',1],
+ ['线程',0,'进程内部的一条执行流；同一进程的多个线程共享内存，但各有自己的调用栈。','concurrency-pools',1],
+ ['虚拟机',0,'通过虚拟化层模拟出独立 CPU、内存与网卡并运行完整客户机内核的计算环境。','cloud-compute',1],
+ ['容器',0,'共享宿主机 Linux 内核，用 namespace 隔离视图、用 cgroup 限制资源的应用运行实例。','container-runtime',1],
  ['vCPU',0,'云主机对外提供的逻辑 CPU 执行单元，通常对应物理核上的硬件线程而非独占物理核。','cloud-compute',1],
  ['Hypervisor',0,'虚拟机监控器（如 KVM），负责将物理 CPU、内存和设备安全切分给多台虚拟机。','cloud-compute',1],
  ['namespace',0,'Linux 命名空间，决定进程“能看到哪些进程号、网卡、挂载点与主机名”。','container-runtime',1],
@@ -307,12 +337,11 @@ function showGlossaryPopover(anchorEl,entry){
 }
 
 function initInlineGlossary(article,signal){
- const skipSelector='pre,code,a,button,summary,figure,table,h1,h2,h3,h4,h5,h6,.glossary-term,.first-concept-term,.interactive,.position-lab,.callout>strong,.lecture-primer,.infra-insight-note,.chapter-mastery-card,.micro-sim-card';
- const seenPlain=new Set(),seenDeep=new Set();
- const blocks=article.querySelectorAll('.plain-guide-sheet .pg-section > p, .article-section > p, .article-section > ul > li, .article-section > ol > li, .knowledge-point > p, .knowledge-point > ul > li');
+ const skipSelector='pre,code,a,button,summary,figure,table,h1,h2,h3,h4,h5,h6,.glossary-term,.first-concept-term,.interactive,.position-lab,.callout>strong,.sec-human-callout>strong,.lecture-primer,.infra-insight-note,.chapter-mastery-card,.micro-sim-card';
+ const seen=new Set();
+ const blocks=article.querySelectorAll('.sec-human-prose > p, .module-human-lead > p, .article-section > p, .article-section > ul > li, .article-section > ol > li, .knowledge-point > p, .knowledge-point > ul > li');
  for(const block of blocks){
-  const seen=block.closest('.plain-guide-sheet')?seenPlain:seenDeep;
-  if(seen.size>=20)continue;
+  if(seen.size>=24)break;
   const walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT);
   const textNodes=[];
   let node;
@@ -320,17 +349,16 @@ function initInlineGlossary(article,signal){
    if(node.nodeValue&&node.nodeValue.length>=2&&!node.parentElement?.closest(skipSelector))textNodes.push(node);
   }
   for(const textNode of textNodes){
-   if(seen.size>=20)break;
+   if(seen.size>=24)break;
    const raw=textNode.nodeValue;
    inlineGlossaryRegex.lastIndex=0;
    let match,cursor=0,frag=null;
    while((match=inlineGlossaryRegex.exec(raw))!==null){
     const term=match[0],at=match.index;
-    if(seen.has(term)||seen.size>=20)continue;
+    if(seen.has(term)||seen.size>=24)continue;
     const before=raw.slice(0,at),after=raw.slice(at+term.length);
     if(/[A-Za-z0-9_]/.test(term[0])&&/[A-Za-z0-9_.-]$/.test(before))continue;
     if(/[A-Za-z0-9_]/.test(term[term.length-1])&&/^[A-Za-z0-9_.-]/.test(after))continue;
-    if(/[\u3400-\u9fff]/.test(term)&&/^[\u3400-\u9fff]/.test(after)&&!/^(?:是|指|与|和|或|的|在|中|下|后|前|时|把|会|让|可|能)/.test(after))continue;
     seen.add(term);
     if(!frag)frag=document.createDocumentFragment();
     if(at>cursor)frag.appendChild(document.createTextNode(raw.slice(cursor,at)));
@@ -393,19 +421,17 @@ function initReadingProgress(article,toolbar,signal){
  const bar=document.createElement('span');bar.className='reading-progress';bar.setAttribute('aria-hidden','true');
  const remaining=document.createElement('span');remaining.className='reading-remaining';
  toolbar.appendChild(bar);toolbar.querySelector('.reading-display')?.prepend(remaining);
- // Count prose a reader actually meets in the currently active reading mode.
+ // Count prose a reader actually meets on the visible page.
  function computeVisibleMinutes(){
-  const mode=article.dataset.activeReadingMode;
-  const scope=mode==='plain'?article.querySelector('.plain-guide-sheet')||article:article;
-  const prose=[...scope.querySelectorAll('h1,h2,h3,h4,p,li,th,td,figcaption,blockquote')].filter(el=>!el.closest('pre,details:not([open]),.reading-toolbar,.chapter-compass,.lecture-primer,.infra-insight-note,.chapter-mastery-card,.micro-sim-card,li li,blockquote p,td p')&&(mode==='plain'||!el.closest('.plain-guide-sheet'))).map(el=>el.textContent).join(' ');
-  return Math.max(2,Math.round(readingMinutes(prose)));
+  const prose=[...article.querySelectorAll('h1,h2,h3,h4,p,li,th,td,figcaption,blockquote')].filter(el=>!el.closest('pre,details:not([open]),.reading-toolbar,.chapter-compass,.lecture-primer,.infra-insight-note,.chapter-mastery-card,.micro-sim-card,li li,blockquote p,td p')&&(!el.getClientRects||el.getClientRects().length>0)).map(el=>el.textContent).join(' ');
+  return Math.max(3,Math.round(readingMinutes(prose)));
  }
- let total=computeVisibleMinutes(),lastMode=article.dataset.activeReadingMode||'';
+ let total=computeVisibleMinutes();
  const key=location.pathname,chapterId=canonicalChapterFromPath(documentPathname());
  let shown='',markedDone=Boolean(readingResumeStore()[key]?.done);
  signal.addEventListener('abort',()=>{bar.remove();remaining.remove();},{once:true});
- return function update(){
-  if((article.dataset.activeReadingMode||'')!==lastMode){lastMode=article.dataset.activeReadingMode||'';total=computeVisibleMinutes();shown='';}
+ return function update(recalc=false){
+  if(recalc){total=computeVisibleMinutes();shown='';}
   // 0 at the page position where the chapter first fills the screen, 1 when its end reaches the bottom edge.
   const box=article.getBoundingClientRect(),top=box.top+window.scrollY,start=Math.max(0,top-window.innerHeight),end=Math.max(start+1,top+box.height-window.innerHeight);
   const ratio=Math.min(1,Math.max(0,(window.scrollY-start)/(end-start)));
@@ -452,7 +478,21 @@ function initModuleCompass(article,toolbar,signal){
  const readCount=modChapters.filter(a=>doneSet.has(a.id)).length;
  const totalMins=modChapters.reduce((sum,a)=>sum+(chapterReadingMinutes[a.id]||14),0);
  const trackLabel=(typeof trackDefinitions!=='undefined'&&trackDefinitions[mod.track]?.label)||'系统知识';
- const startCollapsed=window.innerWidth<=650;
+ const modGuide=typeof plainModuleGuides==='object'&&plainModuleGuides?plainModuleGuides[moduleId]:null;
+ const startCollapsed=false;
+ const inserted=[],restores=[];
+
+ let leadEl=null;
+ if(modGuide){
+  leadEl=document.createElement('section');
+  leadEl.className='module-human-lead';
+  leadEl.setAttribute('aria-label','本领域白话导读与生活比喻');
+  leadEl.innerHTML='<div class="mhl-eyebrow">📖 领域白话总览 · '+escapeHTML(mod.n+' '+mod.name)+'</div>'+
+   '<h2>'+escapeHTML(modGuide.headline)+'</h2>'+
+   (Array.isArray(modGuide.story)?modGuide.story:[modGuide.story]).filter(Boolean).map(p=>'<p>'+escapeHTML(p)+'</p>').join('')+
+   (modGuide.analogy?'<aside class="pg-analogy-card"><strong>🏠 生活比喻秒懂本领域</strong><p>'+escapeHTML(modGuide.analogy)+'</p></aside>':'');
+ }
+
  const compass=document.createElement('section');
  compass.className='chapter-compass module-compass'+(startCollapsed?' is-collapsed':'');
  compass.setAttribute('aria-label','本模块章节路线与阅读进度');
@@ -460,12 +500,53 @@ function initModuleCompass(article,toolbar,signal){
   const mins=chapterReadingMinutes[a.id]||14,scene=chapterAnimatedScenes[a.id],isDone=doneSet.has(a.id);
   const prio=defaultChapterPriorityLabel(a.id);
   const shortTitle=typeof chapterDirectoryTitle==='function'?chapterDirectoryTitle(a):a.title;
-  return '<a class="module-compass-item'+(isDone?' is-done':'')+'" href="'+escapeHTML(hostedPath('/article/'+a.id+'/'))+'"><div><strong>'+escapeHTML(a.number+' '+shortTitle)+'</strong><small>'+escapeHTML(prio)+' · 约 '+mins+' 分钟'+(scene?' · 动画 '+scene:'')+(isDone?' · ✓ 已读':'')+'</small></div><span>→</span></a>';
+  const chSub=typeof plainChapterGuides==='object'&&plainChapterGuides&&plainChapterGuides[a.id]?plainChapterGuides[a.id].subtitle:'';
+  return '<a class="module-compass-item'+(isDone?' is-done':'')+'" href="'+escapeHTML(hostedPath('/article/'+a.id+'/'))+'"><div><strong>'+escapeHTML(a.number+' '+shortTitle)+'</strong>'+(chSub?'<span class="module-item-sub">'+escapeHTML(chSub)+'</span>':'')+'<small>'+escapeHTML(prio)+' · 约 '+mins+' 分钟'+(scene?' · 动画 '+scene:'')+(isDone?' · ✓ 已读':'')+'</small></div><span>→</span></a>';
  }).join('');
  compass.innerHTML='<div class="compass-bar"><div class="compass-loc"><span class="compass-track">'+escapeHTML(trackLabel+' · '+mod.n+' '+mod.name)+'</span><span>共 '+modChapters.length+' 章 · 已读 '+readCount+'/'+modChapters.length+' · 合计约 '+totalMins+' 分钟</span></div><div class="module-compass-actions"><a class="compass-start-link" href="'+escapeHTML(hostedPath('/article/'+modChapters[0].id+'/'))+'">读本模块第 1 章 →</a><button type="button" class="compass-fold-btn" data-compass-fold aria-expanded="'+(!startCollapsed)+'">'+(startCollapsed?'展开章节清单 ▾':'收起清单 ▴')+'</button></div></div>'+
-  '<div class="compass-body"><p class="compass-kicker">本模块下属 '+modChapters.length+' 章阅读清单（可先浏览下方核心概念图，再按编号逐章深入）：</p><div class="module-compass-grid">'+itemsHTML+'</div></div>';
+  '<div class="compass-body"><p class="compass-kicker">本模块下属 '+modChapters.length+' 章阅读清单（每章已配完整白话精讲与交互图示）：</p><div class="module-compass-grid">'+itemsHTML+'</div></div>';
+
  const insertAfter=article.querySelector(':scope > .reader-resume')||toolbar;
- insertAfter.after(compass);
+ if(leadEl){insertAfter.after(leadEl,compass);inserted.push(leadEl,compass);}
+ else{insertAfter.after(compass);inserted.push(compass);}
+
+ // Tuck dense formal reference blocks beneath the interactive concept map into a collapsible drawer
+ const conceptMap=article.querySelector(':scope > .field-concept-map');
+ const refBlocks=[...article.querySelectorAll(':scope > .concept-path, :scope > .knowledge-body, :scope > .field-map-practice, :scope > .knowledge-examples, :scope > .knowledge-references')];
+ if(conceptMap&&refBlocks.length){
+  const refDrawer=document.createElement('details');
+  refDrawer.className='module-reference-drawer';
+  const refBody=document.createElement('div');
+  refBody.className='module-reference-drawer-body';
+  refDrawer.innerHTML='<summary>📚 展开本领域详细术语定义汇编、推导公式与实验索引</summary>';
+  refDrawer.appendChild(refBody);
+  for(const b of refBlocks){
+   const parent=b.parentNode,next=b.nextSibling;
+   restores.push(()=>parent.insertBefore(b,next));
+   refBody.appendChild(b);
+  }
+  conceptMap.after(refDrawer);
+  inserted.push(refDrawer);
+  const openIfHashInside=()=>{
+   const hid=location.hash?decodeURIComponent(location.hash.slice(1)):'';
+   const t=hid&&document.getElementById(hid);
+   if(t&&refDrawer.contains(t)){
+    for(let p=t;p&&p!==article;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;
+   }
+  };
+  openIfHashInside();
+  window.addEventListener('hashchange',openIfHashInside,{signal});
+  article.addEventListener('click',e=>{
+   const a=e.target.closest('a[href*="#"]');
+   if(!a)return;
+   const hid=a.getAttribute('href').split('#')[1];
+   const t=hid&&document.getElementById(decodeURIComponent(hid));
+   if(t&&refDrawer.contains(t)){
+    for(let p=t;p&&p!==article;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;
+   }
+  },{signal});
+ }
+
  const foldBtn=compass.querySelector('[data-compass-fold]');
  foldBtn.addEventListener('click',()=>{
   const next=!compass.classList.contains('is-collapsed');
@@ -473,123 +554,27 @@ function initModuleCompass(article,toolbar,signal){
   foldBtn.setAttribute('aria-expanded',String(!next));
   foldBtn.textContent=next?'展开章节清单 ▾':'收起清单 ▴';
  },{signal});
- signal.addEventListener('abort',()=>compass.remove(),{once:true});
+ signal.addEventListener('abort',()=>{restores.reverse().forEach(fn=>fn());inserted.forEach(el=>el.remove());},{once:true});
 }
 
 function initChapterCompass(article,toolbar,signal){
  const chapterId=canonicalChapterFromPath(documentPathname());
  if(!chapterId){initModuleCompass(article,toolbar,signal);return;}
- if(!toolbar)return;
- const meta=typeof articleById==='function'?articleById(chapterId):null;
- const ctx=meta&&typeof chapterReadingContext==='function'?chapterReadingContext(meta):null;
- const trackLabel=(ctx&&typeof trackDefinitions!=='undefined'&&trackDefinitions[ctx.track]?.label)||'综合实战';
- let stageText='';
- if(ctx&&typeof courseReadingStages!=='undefined'&&courseReadingStages[ctx.track]){
-  const stages=courseReadingStages[ctx.track];
-  const sIdx=stages.findIndex(s=>s[1].includes(chapterId));
-  if(sIdx>=0){
-   const pos=stages[sIdx][1].indexOf(chapterId)+1;
-   stageText='第 '+(sIdx+1)+'/'+stages.length+' 阶段：'+stages[sIdx][0]+'（'+pos+'/'+stages[sIdx][1].length+'）';
-  }
- }
- const priority=defaultChapterPriorityLabel(chapterId);
- const spaceCjk=s=>s.replace(/([\u4e00-\u9fff])([A-Za-z0-9])/g,'$1 $2').replace(/([A-Za-z0-9])([\u4e00-\u9fff])/g,'$1 $2');
- const steps=[...article.querySelectorAll('#concept-path .concept-step')].slice(0,3).map((el,i)=>{
-  const rawTitle=spaceCjk((el.querySelector('h3')?.textContent||'').replace(/^\s*\d+\s*/,'').trim());
-  const body=spaceCjk((el.querySelector('p')?.textContent||'').trim());
-  return {no:'0'+(i+1),title:rawTitle,body};
- }).filter(s=>s.title&&s.body);
- const causalLinks=[];
- for(const p of article.querySelectorAll('.chapter-connection > p')){
-  const kind=(p.querySelector('b')?.textContent||'').trim();
-  const link=p.querySelector('a[href]');
-  if(kind&&link)causalLinks.push('<span><b>'+escapeHTML(kind)+'</b><a href="'+escapeHTML(link.getAttribute('href'))+'">'+escapeHTML(link.textContent.trim())+'</a></span>');
- }
- if(!steps.length&&!stageText)return;
- const storedPref=readStore('infraguide-compass-collapsed',null);
- const startCollapsed=storedPref===null?true:Boolean(storedPref);
- const compass=document.createElement('section');
- compass.className='chapter-compass'+(startCollapsed?' is-collapsed':'');
- compass.setAttribute('aria-label','本章知识脉络与三步直觉导读');
- compass.innerHTML='<div class="compass-bar"><div class="compass-loc"><span class="compass-track">'+escapeHTML(trackLabel)+'</span>'+(stageText?'<span>'+escapeHTML(stageText)+'</span>':'')+'<span class="compass-priority">'+escapeHTML(priority)+'</span></div><button type="button" class="compass-fold-btn" data-compass-fold aria-expanded="'+(!startCollapsed)+'">'+(startCollapsed?'展开 30 秒导读 ▾':'收起导读 ▴')+'</button></div>'+
-  '<div class="compass-body">'+(steps.length?'<p class="compass-kicker">读正文前，用 30 秒抓住本章三个核心直觉：</p><div class="compass-steps">'+steps.map(s=>'<div class="compass-step"><strong><span>'+s.no+'</span>'+escapeHTML(s.title)+'</strong><p>'+escapeHTML(s.body)+'</p></div>').join('')+'</div>':'')+
-  (causalLinks.length?'<div class="compass-links">'+causalLinks.join('')+'</div>':'')+'</div>';
- const insertAfter=article.querySelector(':scope > .reader-resume')||toolbar;
- insertAfter.after(compass);
-
- const left=ensureToolbarLeftGroup(toolbar);
- const tbBtn=document.createElement('button');
- tbBtn.type='button';
- tbBtn.className='reader-companion-pill reader-compass-toggle';
- tbBtn.dataset.compassToggle='1';
- const foldBtn=compass.querySelector('[data-compass-fold]');
- function syncCompassUI(collapsed){
-  compass.classList.toggle('is-collapsed',collapsed);
-  foldBtn.setAttribute('aria-expanded',String(!collapsed));
-  foldBtn.textContent=collapsed?'展开 30 秒导读 ▾':'收起导读 ▴';
-  tbBtn.setAttribute('aria-pressed',String(!collapsed));
-  tbBtn.textContent=collapsed?'脉络导读 ▾':'脉络导读';
- }
- syncCompassUI(startCollapsed);
- function toggleCompass(){
-  const next=!compass.classList.contains('is-collapsed');
-  syncCompassUI(next);
-  writeStore('infraguide-compass-collapsed',next);
- }
- foldBtn.addEventListener('click',toggleCompass,{signal});
- tbBtn.addEventListener('click',()=>{
-  if(compass.classList.contains('is-collapsed')){syncCompassUI(false);writeStore('infraguide-compass-collapsed',false);compass.scrollIntoView({behavior:'smooth',block:'nearest'});}
-  else toggleCompass();
- },{signal});
- left.appendChild(tbBtn);
- signal.addEventListener('abort',()=>{compass.remove();tbBtn.remove();},{once:true});
 }
 
 function initChapterCompanionTools(article,toolbar,signal){
  const chapterId=canonicalChapterFromPath(documentPathname());
  const display=toolbar?.querySelector('.reading-display');
  if(!display)return;
- const added=[];
- const calcBtn=document.createElement('button');
- calcBtn.type='button';
- calcBtn.className='reader-calc-btn';
- calcBtn.dataset.openToolkit='1';
- calcBtn.title='打开显存、并发容量速算器与硬件延迟比例尺';
- calcBtn.textContent='速算';
- calcBtn.addEventListener('click',()=>openInfraToolkitDialog('ai'),{signal});
  const glossaryBtn=document.createElement('button');
  glossaryBtn.type='button';
  glossaryBtn.dataset.openGlossary='1';
  glossaryBtn.title='打开基础设施白话术语词典';
  glossaryBtn.textContent='术语';
  glossaryBtn.addEventListener('click',()=>openGlossaryDialog(''),{signal});
- display.querySelector('[data-reader-large]')?.before(calcBtn,glossaryBtn);
- added.push(calcBtn,glossaryBtn);
- signal.addEventListener('abort',()=>added.forEach(p=>p.remove()),{once:true});
+ display.querySelector('[data-reader-large]')?.before(glossaryBtn);
+ signal.addEventListener('abort',()=>glossaryBtn.remove(),{once:true});
  if(!chapterId)return;
- const left=ensureToolbarLeftGroup(toolbar);
- const scene=chapterAnimatedScenes[chapterId];
- const labs=article.querySelector('#chapter-experiments');
- if(scene){
-  const a=document.createElement('a');
-  a.className='reader-companion-pill';
-  a.href=hostedPath('/courses/?scene='+scene);
-  a.textContent='动画 '+scene+' ↗';
-  a.title='打开本章配套 16:9 动画图解（'+scene+'）';
-  left.appendChild(a);
-  added.push(a);
- }
- if(labs){
-  const count=labs.querySelectorAll('li').length;
-  const btn=document.createElement('a');
-  btn.className='reader-companion-pill reader-lab-pill';
-  btn.href=location.pathname+location.search+'#chapter-experiments';
-  btn.textContent='实验'+(count?' · '+count:'')+' ↓';
-  btn.title='跳到本章可复现实验与记录';
-  btn.addEventListener('click',event=>{event.preventDefault();labs.open=true;history.pushState(null,'',btn.getAttribute('href'));labs.scrollIntoView({behavior:'instant',block:'start'});},{signal});
-  left.appendChild(btn);
-  added.push(btn);
- }
  // Enrich bottom continuation cards with estimated reading minutes & completion state.
  const doneSet=collectChapterStatus().done;
  for(const link of article.querySelectorAll('.article-nav a[href*="/article/"], .goal-reading-nav a[href*="/article/"]')){
@@ -3075,42 +3060,55 @@ function initCodeBlockPolish(scope){
 
 function initLectureEnhancements(article,signal){
  if(!article||typeof article.querySelector!=='function')return;
- article.querySelectorAll('.lecture-primer,.infra-insight-note,.chapter-video-card,.deep-walkthrough-section').forEach(el=>el.remove());
+ article.querySelectorAll('.lecture-primer,.infra-insight-note,.chapter-video-card,.deep-walkthrough-section,.chapter-advanced-drawer').forEach(el=>el.remove());
  const chapterId=canonicalChapterFromPath(documentPathname());
- const primer=chapterId&&chapterLecturePrimers[chapterId];
- if(!primer)return;
+ if(!chapterId)return;
  const injected=[];
- const sec1=article.querySelector('#section-1');
- const h2=sec1?.querySelector(':scope > h2')||sec1?.querySelector('h2');
- if(h2&&typeof h2.after==='function'){
-  const openAttr=typeof window.innerWidth==='number'&&window.innerWidth<=650?'':' open';
-  const thead='<thead><tr>'+primer.headers.map(h=>'<th>'+formatLectureInline(h)+'</th>').join('')+'</tr></thead>';
-  const tbody='<tbody>'+primer.rows.map(r=>'<tr>'+r.map(c=>'<td>'+formatLectureInline(c)+'</td>').join('')+'</tr>').join('')+'</tbody>';
-  const box=document.createElement('aside');
-  box.className='lecture-primer';
-  box.setAttribute('aria-label','工程视野导读与工业级规格对照');
-  box.innerHTML='<div class="lecture-primer-head"><span class="lecture-primer-badge">工程导读</span><span>'+formatLectureInline(primer.headline)+'</span></div>'+
-   '<p>'+formatLectureInline(primer.why)+'</p>'+
-   '<div class="lecture-analogy"><b>🎯 秒懂类比：</b>'+formatLectureInline(primer.analogy)+'</div>'+
-   '<details class="lecture-map-details"'+openAttr+'><summary>📊 '+formatLectureInline(primer.mapTitle)+'</summary><div class="table-wrap"><table>'+thead+tbody+'</table></div></details>';
-  h2.after(box);
-  injected.push(box);
- }
- if(Array.isArray(primer.notes)){
-  for(const [secNo,noteText] of primer.notes){
-   const sec=article.querySelector('#section-'+secNo);
-   if(!sec||typeof sec.appendChild!=='function')continue;
-   const note=document.createElement('div');
-   note.className='infra-insight-note';
-   note.innerHTML='<strong>💡 工程优化映射：</strong>'+formatLectureInline(noteText);
-   sec.appendChild(note);
-   injected.push(note);
+ const isUnified=article.dataset.unifiedBook==='1';
+ const primer=chapterLecturePrimers[chapterId];
+ if(primer&&!isUnified){
+  const sec1=article.querySelector('#section-1');
+  const h2=sec1?.querySelector(':scope > h2')||sec1?.querySelector('h2');
+  if(h2&&typeof h2.after==='function'){
+   const openAttr=typeof window.innerWidth==='number'&&window.innerWidth<=650?'':' open';
+   const thead='<thead><tr>'+primer.headers.map(h=>'<th>'+formatLectureInline(h)+'</th>').join('')+'</tr></thead>';
+   const tbody='<tbody>'+primer.rows.map(r=>'<tr>'+r.map(c=>'<td>'+formatLectureInline(c)+'</td>').join('')+'</tr>').join('')+'</tbody>';
+   const box=document.createElement('aside');
+   box.className='lecture-primer';
+   box.setAttribute('aria-label','工程视野导读与工业级规格对照');
+   box.innerHTML='<div class="lecture-primer-head"><span class="lecture-primer-badge">工程导读</span><span>'+formatLectureInline(primer.headline)+'</span></div>'+
+    '<p>'+formatLectureInline(primer.why)+'</p>'+
+    '<div class="lecture-analogy"><b>🎯 秒懂类比：</b>'+formatLectureInline(primer.analogy)+'</div>'+
+    '<details class="lecture-map-details"'+openAttr+'><summary>📊 '+formatLectureInline(primer.mapTitle)+'</summary><div class="table-wrap"><table>'+thead+tbody+'</table></div></details>';
+   h2.after(box);
+   injected.push(box);
+  }
+  if(Array.isArray(primer.notes)){
+   for(const [secNo,noteText] of primer.notes){
+    const sec=article.querySelector('#section-'+secNo);
+    if(!sec||typeof sec.appendChild!=='function')continue;
+    const note=document.createElement('div');
+    note.className='infra-insight-note';
+    note.innerHTML='<strong>💡 工程优化映射：</strong>'+formatLectureInline(noteText);
+    sec.appendChild(note);
+    injected.push(note);
+   }
   }
  }
  initChapterVideoTheater(article,chapterId,injected,signal);
  initChapterDeepWalkthrough(article,chapterId,injected,signal);
  initChapterMicroSim(article,chapterId,injected,signal);
  initChapterMasteryCard(article,chapterId,injected,signal);
+ // Tuck dense industrial deep-walkthrough specs into a clean expandable drawer so main reading flow stays calm
+ const dw=article.querySelector(':scope > .deep-walkthrough-section');
+ if(dw&&isUnified&&typeof dw.before==='function'){
+  const adv=document.createElement('details');
+  adv.className='chapter-advanced-drawer';
+  adv.innerHTML='<summary>🏗️ 展开工业级架构规格对照与底层张量参数映射</summary>';
+  dw.before(adv);
+  adv.appendChild(dw);
+  injected.push(adv);
+ }
  signal?.addEventListener?.('abort',()=>injected.forEach(el=>el.remove()),{once:true});
 }
 
@@ -8204,14 +8202,14 @@ function initChapterVideoTheater(article,chapterId,injected,signal){
   stage.innerHTML='<iframe class="cvc-iframe" src="'+escapeHTML(embedUrl)+'" title="'+escapeHTML(sceneId+' '+h1Text+' 配音动画视频课')+'" allow="autoplay; fullscreen"></iframe>';
  },{signal});
 
- const lastSec=[...article.querySelectorAll(':scope > .article-section')].pop()||sec1;
+ const lastSec=article.querySelector(':scope > .chapter-qna-recap')||article.querySelector(':scope > details.article-case')||[...article.querySelectorAll(':scope > .article-section')].pop()||sec1;
  lastSec.after(card);
  injected.push(card);
 }
 
 function initChapterDeepWalkthrough(article,chapterId,injected,signal){
  const spec=chapterId&&chapterDeepWalkthroughs[chapterId];
- const lastSec=[...article.querySelectorAll(':scope > .article-section')].pop();
+ const lastSec=article.querySelector(':scope > .chapter-qna-recap')||article.querySelector(':scope > details.article-case')||[...article.querySelectorAll(':scope > .article-section')].pop();
  if(!spec||!lastSec||typeof lastSec.after!=='function')return;
  article.querySelectorAll('.deep-walkthrough-section').forEach(el=>el.remove());
 
@@ -8268,9 +8266,8 @@ function initTrackEntryCockpit(article,signal){
 }
 
 function initReadableArticleFlow(article,toolbar,signal){
- if(!article||typeof article.querySelectorAll!=='function')return;
+ if(!article||typeof article.querySelectorAll!=='function'||article.dataset.unifiedBook==='1')return;
  const isDesktop=typeof window.innerWidth!=='number'||window.innerWidth>650;
- const compactPref=readStore('infraguide-compact-details',false)===true;
  const candidates=[...article.querySelectorAll('.article-section details:not(.article-case):not(.lecture-map-details), details.concept-review, details.references')].filter(d=>{
   const sum=(d.querySelector(':scope > summary')?.textContent||'').trim();
   if(!sum)return false;
@@ -8283,37 +8280,14 @@ function initReadableArticleFlow(article,toolbar,signal){
    d.classList.toggle('editorial-unfolded',unfold);
   }
  }
- // Keep optional side tangents folded by default so the main narrative stays linear and digestible.
  const wantUnfold=readStore('infraguide-unfold-details',false)===true&&isDesktop;
  if(wantUnfold)applyUnfold(true);
-
- const disp=toolbar?.querySelector('.reading-display');
- if(disp&&candidates.length>0&&!disp.querySelector('[data-reader-unfold]')){
-  const btn=document.createElement('button');
-  btn.type='button';
-  btn.dataset.readerUnfold='1';
-  let unfolded=wantUnfold;
-  const syncBtn=()=>{
-   btn.setAttribute('aria-pressed',String(unfolded));
-   btn.textContent=unfolded?'收起推导':'展开推导';
-   btn.title=unfolded?'收起正文中展开的算例与延伸小节':'一键展开正文全部推导算例与参考资料';
-  };
-  syncBtn();
-  btn.addEventListener('click',()=>{
-   unfolded=!unfolded;
-   writeStore('infraguide-unfold-details',unfolded);
-   applyUnfold(unfolded);
-   syncBtn();
-  },{signal});
-  disp.prepend(btn);
-  signal?.addEventListener?.('abort',()=>btn.remove(),{once:true});
- }
 }
 
 function initChapterMicroSim(article,chapterId,injected,signal){
  const simKey=chapterId&&chapterMicroSimMap[chapterId];
  const sim=simKey&&microSimDefinitions[simKey];
- const lastSec=[...article.querySelectorAll(':scope > .article-section')].pop();
+ const lastSec=article.querySelector(':scope > .chapter-qna-recap')||article.querySelector(':scope > details.article-case')||[...article.querySelectorAll(':scope > .article-section')].pop();
  if(!sim||!lastSec||typeof lastSec.after!=='function')return;
  article.querySelectorAll('.micro-sim-card').forEach(el=>el.remove());
 
@@ -8475,158 +8449,162 @@ function initChapterMasteryCard(article,chapterId,injected,signal){
 }
 
 let sharedBackToTopBtn=null;
-function initPlainHumanGuideMode(article,toolbar,signal,onModeSwitched){
+function initUnifiedBookChapter(article,toolbar,signal){
  const chapterId=canonicalChapterFromPath(documentPathname());
  const guide=chapterId&&typeof plainChapterGuides==='object'&&plainChapterGuides?plainChapterGuides[chapterId]:null;
+ const secRewrites=chapterId&&typeof fullSectionRewrites==='object'&&fullSectionRewrites?fullSectionRewrites[chapterId]:null;
  const sec1=article?.querySelector('#section-1');
- if(!guide||!sec1||!toolbar||typeof sec1.before!=='function')return null;
+ if(!guide||!Array.isArray(secRewrites)||!sec1||!toolbar||typeof sec1.before!=='function')return null;
 
- article.querySelectorAll('.plain-guide-sheet,.deep-mode-return-bar,.section-plain-hint').forEach(el=>el.remove());
- toolbar.querySelectorAll('.reading-mode-switch').forEach(el=>el.remove());
+ const inserted=[],restores=[];
+ article.dataset.unifiedBook='1';
 
- const sceneId=chapterAnimatedScenes[chapterId];
- const hasSim=Boolean(chapterMicroSimMap[chapterId]&&microSimDefinitions[chapterMicroSimMap[chapterId]]);
-
- const sheet=document.createElement('div');
- sheet.className='plain-guide-sheet';
- sheet.setAttribute('aria-label','本章白话通俗讲义');
-
- const flowHTML=guide.flowSteps.map(([st,act,out])=>
-  '<div class="pg-flow-step"><div class="pg-flow-top"><strong>'+escapeHTML(st)+'</strong><p>'+escapeHTML(act)+'</p></div><span class="pg-flow-tag">'+escapeHTML(out)+'</span></div>'
- ).join('');
-
- const thead='<thead><tr>'+guide.calcHeaders.map(h=>'<th>'+escapeHTML(h)+'</th>').join('')+'</tr></thead>';
- const tbody='<tbody>'+guide.calcRows.map(r=>'<tr>'+r.map(c=>'<td>'+escapeHTML(c)+'</td>').join('')+'</tr>').join('')+'</tbody>';
-
- const qnaHTML=guide.qna.map(([q,a])=>
-  '<div class="pg-qna-card"><strong>💬 '+escapeHTML(q)+'</strong><p>'+escapeHTML(a)+'</p></div>'
- ).join('');
-
- const mediaHTML=(sceneId||hasSim)?
-  '<div class="pg-media-links"><span>想边听边看动画，或亲手点一点模拟沙盘？</span><div class="pg-media-btns">'+
-  (sceneId?'<a href="'+escapeHTML(hostedPath('/courses/#'+sceneId+'/0'))+'">🎬 看 3 分钟配音动画课（'+escapeHTML(sceneId)+'） ↗</a>':'')+
-  (hasSim?'<button type="button" data-pg-open-sim>🎛️ 打开本章交互模拟沙盘 →</button>':'')+
-  '</div></div>':'';
-
- sheet.innerHTML=
-  '<div class="pg-lead-banner"><span class="pg-lead-icon" aria-hidden="true">💡</span><div class="pg-lead-copy"><small>白话一句话讲明白</small><strong>'+escapeHTML(guide.subtitle)+'</strong></div></div>'+
-  '<section class="pg-section" id="pg-sec-1"><h2><span class="section-index">01</span>为什么会有这个东西？</h2>'+
-   guide.pain.map(p=>'<p>'+escapeHTML(p)+'</p>').join('')+
-   '<aside class="pg-analogy-card"><strong>🏠 '+escapeHTML(guide.analogy.title)+'</strong><p>'+escapeHTML(guide.analogy.body)+'</p></aside></section>'+
-  '<section class="pg-section" id="pg-sec-2"><h2><span class="section-index">02</span>'+escapeHTML(guide.flowTitle)+'</h2>'+
-   '<div class="pg-flow-grid" role="list" aria-label="四步核心流程">'+flowHTML+'</div>'+
-   guide.walkthrough.map(p=>'<p>'+escapeHTML(p)+'</p>').join('')+'</section>'+
-  '<section class="pg-section" id="pg-sec-3"><h2><span class="section-index">03</span>'+escapeHTML(guide.calcTitle)+'</h2>'+
-   '<p>'+escapeHTML(guide.calcIntro)+'</p>'+
-   '<div class="table-wrap"><table>'+thead+tbody+'</table></div>'+
-   '<div class="pg-takeaway"><b>🎯 一句话抓住本质：</b>'+escapeHTML(guide.calcTakeaway)+'</div></section>'+
-  '<section class="pg-section" id="pg-sec-4"><h2><span class="section-index">04</span>新手最常卡壳的 3 个追问</h2>'+
-   '<div class="pg-qna-list">'+qnaHTML+'</div></section>'+
-  mediaHTML+
-  '<div class="pg-deep-cta"><div class="pg-deep-cta-copy"><strong>🔬 已经看懂大白话原理了？可以继续深挖工程细节</strong><span>切换到「源码与实验版」，查看本章完整 Python / 系统实验代码、逐节推导与迁移练习。</span></div><button type="button" data-switch-reading-mode="deep">展开源码与实验版 →</button></div>';
-
- const returnBar=document.createElement('div');
- returnBar.className='deep-mode-return-bar';
- returnBar.innerHTML='<span>🔬 当前为<strong>「源码与实验验证版」</strong>（已为每节附上白话导读提示）</span><button type="button" data-switch-reading-mode="plain">← 切回 📖 白话通俗版</button>';
-
- sec1.before(sheet,returnBar);
-
- // Add 1-line plain-Chinese hint right under each technical <h2> in Deep Mode
- if(Array.isArray(guide.sectionHints)){
-  guide.sectionHints.forEach((hint,idx)=>{
-   const sec=article.querySelector('#section-'+(idx+1));
-   const h2=sec?.querySelector(':scope > h2');
-   if(h2&&hint){
-    const p=document.createElement('p');
-    p.className='section-plain-hint';
-    p.innerHTML='💡 <b>这节说人话：</b>'+escapeHTML(hint);
-    h2.after(p);
-   }
-  });
+ // Open any case wrapper so all numbered sections flow in one seamless linear chapter
+ for(const caseEl of article.querySelectorAll('details.article-case')){
+  const wasOpen=caseEl.open;
+  caseEl.open=true;
+  caseEl.classList.add('unified-case-open');
+  restores.push(()=>{caseEl.open=wasOpen;caseEl.classList.remove('unified-case-open');});
  }
-
- // Segmented switcher in toolbar
- const left=ensureToolbarLeftGroup(toolbar);
- const sw=document.createElement('div');
- sw.className='reading-mode-switch';
- sw.setAttribute('role','tablist');
- sw.setAttribute('aria-label','切换白话版与源码版');
- sw.innerHTML='<button type="button" role="tab" data-reading-mode="plain">📖 白话通俗版</button><button type="button" role="tab" data-reading-mode="deep">🔬 源码与实验版</button>';
- left.appendChild(sw);
-
- // Sync desktop right-hand TOC (.toc)
  const tocBox=document.querySelector('.toc');
- let plainTocNav=null;
  if(tocBox){
-  tocBox.querySelectorAll('.toc-plain-nav').forEach(el=>el.remove());
-  plainTocNav=document.createElement('div');
-  plainTocNav.className='toc-plain-nav';
-  const baseHref=location.pathname+location.search;
-  plainTocNav.innerHTML=[
-   ['pg-sec-1','1. 为什么会有这个东西？'],
-   ['pg-sec-2','2. '+guide.flowTitle],
-   ['pg-sec-3','3. '+guide.calcTitle],
-   ['pg-sec-4','4. 常见追问与避坑']
-  ].map(([id,lbl])=>'<div class="chapter-toc-section"><a data-toc="'+id+'" href="'+escapeHTML(baseHref+'#'+id)+'">'+escapeHTML(lbl)+'</a></div>').join('');
-  tocBox.appendChild(plainTocNav);
+  for(const tc of tocBox.querySelectorAll('details.chapter-toc-case-details')){
+   const wasOpen=tc.open;
+   tc.open=true;
+   tc.classList.add('unified-toc-case-open');
+   restores.push(()=>{tc.open=wasOpen;tc.classList.remove('unified-toc-case-open');});
+  }
  }
 
- const params=new URLSearchParams(location.search);
- const hashTarget=location.hash?decodeURIComponent(location.hash.slice(1)):'';
- const needsDeepForHash=Boolean(hashTarget&&!hashTarget.startsWith('pg-sec-')&&!hashTarget.startsWith('track-overview')&&document.getElementById(hashTarget));
- const initialMode=(params.get('mode')==='deep'||needsDeepForHash)?'deep':'plain';
+ const allSecs=[...article.querySelectorAll('.article-section[id^="section-"]')];
+ const sceneId=chapterAnimatedScenes[chapterId];
+ const labsEl=article.querySelector('#chapter-experiments');
 
- function setMode(mode,{scrollTop=false}={}){
-  const m=mode==='deep'?'deep':'plain';
-  article.dataset.activeReadingMode=m;
-  returnBar.hidden=(m!=='deep');
-  sw.querySelectorAll('[data-reading-mode]').forEach(btn=>{
-   const on=btn.dataset.readingMode===m;
-   btn.classList.toggle('active',on);
-   btn.setAttribute('aria-selected',String(on));
+ // 1. Top-of-chapter human lead banner + everyday analogy
+ const lead=document.createElement('section');
+ lead.className='chapter-human-lead';
+ lead.setAttribute('aria-label','本章白话导读与生活比喻');
+ lead.innerHTML='<div class="chl-top"><span class="chl-badge">📖 全章白话精讲 · 共 '+allSecs.length+' 节连贯图解</span><div class="chl-pills">'+
+  (sceneId?'<a class="chl-pill" href="'+escapeHTML(hostedPath('/courses/#'+sceneId+'/0'))+'">🎬 3 分钟配音动画课（'+escapeHTML(sceneId)+'） ↗</a>':'')+
+  (labsEl?'<a class="chl-pill" href="'+escapeHTML(location.pathname+location.search+'#chapter-experiments')+'" data-chl-labs>🔬 本章可复现实验 ↓</a>':'')+
+  '</div></div>'+
+  '<p class="chl-subtitle">💡 <b>一句话读懂本章：</b>'+escapeHTML(guide.subtitle)+'</p>'+
+  (guide.analogy?'<div class="chl-analogy"><strong>🏠 '+escapeHTML(guide.analogy.title)+'</strong><p>'+escapeHTML(guide.analogy.body)+'</p></div>':'');
+
+ const leadAnchor=article.querySelector(':scope > .guided-contract')||sec1;
+ leadAnchor.before(lead);
+ inserted.push(lead);
+
+ lead.querySelector('[data-chl-labs]')?.addEventListener('click',e=>{
+  e.preventDefault();
+  for(let p=labsEl;p&&p!==article;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;
+  if(labsEl.tagName==='DETAILS')labsEl.open=true;
+  history.pushState(null,'',e.currentTarget.getAttribute('href'));
+  labsEl.scrollIntoView({behavior:'smooth',block:'start'});
+ },{signal});
+
+ // 2. Rewrite each numbered section in-place while keeping live figures/widgets and tucking raw lab code into a clean drawer
+ allSecs.forEach((sec,idx)=>{
+  const secData=secRewrites[idx];
+  const h2=sec.querySelector(':scope > h2');
+  if(!secData||!Array.isArray(secData.paras)||!secData.paras.length||!h2)return;
+
+  const origChildren=[...sec.childNodes];
+  restores.push(()=>{
+   sec.querySelectorAll(':scope > .sec-human-prose, :scope > .section-lab-drawer').forEach(el=>el.remove());
+   for(const n of origChildren)sec.appendChild(n);
   });
-  if(tocBox){
-   for(const child of tocBox.children){
-    if(child.matches('.toc-title,.toc-read-meter'))continue;
-    if(child===plainTocNav)child.hidden=(m!=='plain');
-    else child.hidden=(m==='plain');
-   }
+
+  const visualEls=[...sec.querySelectorAll('figure, .interactive, .position-lab, #attention-demo, #scaling-demo, #kv-demo, #slo-demo, #topology-demo')].filter(el=>
+   !el.closest('details:not(.article-case)')&&!el.parentElement?.closest('figure, .interactive, .position-lab, #attention-demo, #scaling-demo, #kv-demo, #slo-demo, #topology-demo')
+  );
+  const hasCode=Boolean(sec.querySelector('pre code'));
+
+  const proseBox=document.createElement('div');
+  proseBox.className='sec-human-prose';
+  const appendPara=txt=>{
+   if(!txt)return;
+   const p=document.createElement('p');
+   p.textContent=txt;
+   proseBox.appendChild(p);
+  };
+  appendPara(secData.paras[0]);
+  if(secData.paras.length>1)appendPara(secData.paras[1]);
+
+  for(const vEl of visualEls)proseBox.appendChild(vEl);
+
+  if(secData.table&&Array.isArray(secData.table.headers)&&Array.isArray(secData.table.rows)){
+   const tw=document.createElement('div');
+   tw.className='table-wrap sec-human-table';
+   tw.innerHTML='<table><thead><tr>'+secData.table.headers.map(h=>'<th>'+escapeHTML(h)+'</th>').join('')+'</tr></thead><tbody>'+
+    secData.table.rows.map(r=>'<tr>'+r.map(c=>'<td>'+escapeHTML(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+   proseBox.appendChild(tw);
   }
-  if(scrollTop)window.scrollTo({top:0,behavior:'smooth'});
-  if(typeof onModeSwitched==='function')onModeSwitched(m);
+
+  for(let k=2;k<secData.paras.length;k++)appendPara(secData.paras[k]);
+
+  if(secData.callout){
+   const co=document.createElement('aside');
+   co.className='sec-human-callout';
+   co.innerHTML='<strong>💡 一句话点透：</strong><span>'+escapeHTML(secData.callout)+'</span>';
+   proseBox.appendChild(co);
+  }
+
+  const keepAtTop=n=>n===h2||(n.nodeType===1&&(n.classList?.contains('legacy-subsection-anchor')||n.matches?.('a[href*="#reader-trial-"], p:has(> a[href*="#reader-trial-"])')));
+  const toDrawer=[...sec.childNodes].filter(n=>!keepAtTop(n));
+  const hasElementContent=toDrawer.some(n=>n.nodeType===1);
+
+  h2.after(proseBox);
+  if(hasElementContent){
+   const drawer=document.createElement('details');
+   drawer.className='section-lab-drawer';
+   const sum=document.createElement('summary');
+   sum.textContent=hasCode?'🔬 展开本节配套实验源码与原始验证记录':'📐 展开本节原始推导与补充记录';
+   const body=document.createElement('div');
+   body.className='section-lab-drawer-body';
+   for(const n of toDrawer)body.appendChild(n);
+   drawer.append(sum,body);
+   proseBox.after(drawer);
+  }
+ });
+
+ // 3. End-of-chapter 3 Q&A recap right after the final section
+ if(Array.isArray(guide.qna)&&guide.qna.length){
+  const recap=document.createElement('section');
+  recap.className='chapter-qna-recap';
+  recap.setAttribute('aria-label','本章核心追问与避坑复盘');
+  recap.innerHTML='<div class="cqr-head"><span class="cqr-eyebrow">QUICK RECAP · 读完回味</span><h2>💬 合上书本前，这 3 个关键追问你能答上来吗？</h2></div>'+
+   '<div class="pg-qna-list">'+guide.qna.map(([q,a])=>'<div class="pg-qna-card"><strong>💬 '+escapeHTML(q)+'</strong><p>'+escapeHTML(a)+'</p></div>').join('')+'</div>';
+  const endAnchor=article.querySelector(':scope > details.article-case')||[...article.querySelectorAll(':scope > .article-section')].pop();
+  if(endAnchor?.after){endAnchor.after(recap);inserted.push(recap);}
  }
 
- setMode(initialMode);
-
- sw.addEventListener('click',e=>{
-  const btn=e.target.closest('[data-reading-mode]');
-  if(btn)setMode(btn.dataset.readingMode,{scrollTop:true});
- },{signal});
+ // 4. Auto-open any collapsed drawer if URL hash or internal anchor click targets an ID inside it
+ function revealHashTarget(rawHash){
+  if(!rawHash)return;
+  let id='';
+  try{id=decodeURIComponent(rawHash.replace(/^#/,''));}catch{return;}
+  if(!id)return;
+  const target=document.getElementById(id);
+  if(!target||!article.contains(target))return;
+  for(let p=target;p&&p!==article;p=p.parentElement)if(p.tagName==='DETAILS')p.open=true;
+ }
+ if(location.hash)revealHashTarget(location.hash);
+ window.addEventListener('hashchange',()=>revealHashTarget(location.hash),{signal});
  article.addEventListener('click',e=>{
-  const swBtn=e.target.closest('[data-switch-reading-mode]');
-  if(swBtn){setMode(swBtn.dataset.switchReadingMode,{scrollTop:true});return;}
-  const simBtn=e.target.closest('[data-pg-open-sim]');
-  if(simBtn){
-   setMode('deep');
-   requestAnimationFrame(()=>article.querySelector('.micro-sim-card')?.scrollIntoView({behavior:'smooth',block:'center'}));
-  }
+  const a=e.target.closest('a[href*="#"]');
+  if(!a)return;
+  const idx=a.getAttribute('href').indexOf('#');
+  if(idx>=0)revealHashTarget(a.getAttribute('href').slice(idx));
  },{signal});
- window.addEventListener('hashchange',()=>{
-  const h=location.hash?decodeURIComponent(location.hash.slice(1)):'';
-  if(h&&!h.startsWith('pg-sec-')&&article.dataset.activeReadingMode==='plain'&&document.getElementById(h)){
-   setMode('deep');
-   requestAnimationFrame(()=>document.getElementById(h)?.scrollIntoView({behavior:'instant',block:'start'}));
-  }
- },{signal});
+
  signal.addEventListener('abort',()=>{
-  delete article.dataset.activeReadingMode;
-  sheet.remove();returnBar.remove();sw.remove();
-  plainTocNav?.remove();
-  if(tocBox)for(const ch of tocBox.children)ch.hidden=false;
-  article.querySelectorAll('.section-plain-hint').forEach(el=>el.remove());
+  delete article.dataset.unifiedBook;
+  restores.reverse().forEach(fn=>fn());
+  inserted.forEach(el=>el.remove());
  },{once:true});
 
- return {setMode};
+ return true;
 }
 
 function initBackToTopButton(){
@@ -8693,8 +8671,7 @@ function initReadingComfort(){
  buttons.large.addEventListener('click',()=>change('large'),{signal});
  buttons.focus.addEventListener('click',()=>change('focus'),{signal});
 
- let triggerModeRefresh=()=>{};
- const plainCtrl=initPlainHumanGuideMode(article,toolbar,signal,()=>{triggerModeRefresh();});
+ initUnifiedBookChapter(article,toolbar,signal);
 
  const navLinks=[...document.querySelectorAll('.toc a')];
  const desktopTargets=new Map(navLinks.filter(link=>link.dataset.toc).map(link=>[link.dataset.toc,link]));
@@ -8703,7 +8680,7 @@ function initReadingComfort(){
   const current=location.pathname+location.search;
   for(const [id,link] of desktopTargets)link.setAttribute('href',current+'#'+encodeURIComponent(id));
  }
- const sections=[...article.querySelectorAll('.pg-section[id],.concept-path[id],.article-section[id],.knowledge-point[id],.knowledge-examples[id],.field-concept-map[id],.chapter-lab-links[id],.article-section h3[id],.article-section h4[id]')].filter(el=>el.matches('h3,h4')?desktopTargets.has(el.id)||!el.closest('details'):el.querySelector('h2,summary'));
+ const sections=[...article.querySelectorAll('.concept-path[id],.article-section[id],.knowledge-point[id],.knowledge-examples[id],.field-concept-map[id],.chapter-lab-links[id],.article-section h3[id],.article-section h4[id]')].filter(el=>el.matches('h3,h4')?(!el.closest('.section-lab-drawer')&&(desktopTargets.has(el.id)||!el.closest('details'))):(!el.closest('.module-reference-drawer')&&el.querySelector('h2,summary')));
  // Authored details can have public fragments without adding entries to the outline.
  const optionalDetails=[...article.querySelectorAll('.article-section[id] details:not(.article-case)')]
   .filter(detail=>detail.id||detail.querySelector('h3,h4,[id]'))
@@ -8789,19 +8766,18 @@ function initReadingComfort(){
 
  function linkTarget(link){const url=new URL(link.href,location.href),section=url.searchParams.get('section'),id=url.hash?decodeURIComponent(url.hash.slice(1)):section?(/^\d+$/.test(section)?'section-'+section:section):'';if(url.pathname!==location.pathname&&!article.contains(document.getElementById(id)))return '';return id;}
  const targets=new Map(navLinks.map(link=>[link,linkTarget(link)]));
- const updateProgress=initReadingProgress(article,toolbar,signal);
- const rememberPosition=initReadingResume(toolbar,sections,signal);
- initReadableArticleFlow(article,toolbar,signal);
  initChapterCompass(article,toolbar,signal);
  initTrackEntryCockpit(article,signal);
  initLectureEnhancements(article,signal);
  initCodeBlockPolish(article);
  initInlineGlossary(article,signal);
  initReaderKeyboardShortcuts(article,signal);
+ initReadableArticleFlow(article,toolbar,signal);
+ const updateProgress=initReadingProgress(article,toolbar,signal);
+ const rememberPosition=initReadingResume(toolbar,sections,signal);
  const directoryLinks=[...directoryNav.querySelectorAll('[data-reader-target]')];
  let queued=false,lastActive='';
- triggerModeRefresh=()=>{lastActive='';updateCurrent();};
- function updateCurrent(){
+ function updateCurrent(recalcProgress=false){
   queued=false;
   const edge=toolbar.getBoundingClientRect().bottom+48;
   const visibleSections=sections.filter(s=>!s.closest('details:not([open])')&&s.getClientRects().length);
@@ -8811,15 +8787,8 @@ function initReadingComfort(){
    (summary||detail).getBoundingClientRect().bottom<=edge&&detail.getBoundingClientRect().bottom>edge);
   if(optional)active=optional.section.id;
   for(const {link,caseBody} of directoryCaseLinks)link.hidden=!caseBody.open;
-  for(const link of directoryLinks){
-   const tid=link.dataset.readerTarget||'';
-   if(article.dataset.activeReadingMode==='plain')link.hidden=!tid.startsWith('pg-sec-');
-   else if(tid.startsWith('pg-sec-'))link.hidden=true;
-   else if(!directoryCaseLinks.some(c=>c.link===link))link.hidden=false;
-  }
-  updateProgress();
-  const isPlainMode=article.dataset.activeReadingMode==='plain';
-  const mainSecs=sections.filter(s=>isPlainMode?/^pg-sec-\d+$/.test(s.id):/^section-\d+$/.test(s.id));
+  updateProgress(recalcProgress);
+  const mainSecs=sections.filter(s=>/^section-\d+$/.test(s.id));
   if(mainSecs.length){
    const passedIds=new Set();
    for(const s of mainSecs){if(s.getClientRects().length&&s.getBoundingClientRect().top<=edge+120)passedIds.add(s.id);}
@@ -8836,7 +8805,7 @@ function initReadingComfort(){
     badge.classList.toggle('is-complete',passedIds.size===mainSecs.length);
     for(const link of navLinks){
      const tid=targets.get(link);
-     if(tid&&(/^(?:pg-sec|section)-\d+$/.test(tid)))link.classList.toggle('is-section-read',passedIds.has(tid));
+     if(tid&&/^section-\d+$/.test(tid))link.classList.toggle('is-section-read',passedIds.has(tid));
     }
    }
    const lastSec=mainSecs[mainSecs.length-1];
@@ -8870,9 +8839,9 @@ function initReadingComfort(){
   }
   for(const link of directoryLinks){if(link.dataset.readerTarget===active)link.setAttribute('aria-current','location');else link.removeAttribute('aria-current');}
  }
- function schedule(){if(!queued){queued=true;requestAnimationFrame(updateCurrent);}}
+ function schedule(){if(!queued){queued=true;requestAnimationFrame(()=>updateCurrent(false));}}
  window.addEventListener('scroll',schedule,{passive:true,signal});
  window.addEventListener('resize',schedule,{passive:true,signal});
- article.addEventListener('toggle',schedule,{capture:true,signal});
+ article.addEventListener('toggle',()=>requestAnimationFrame(()=>updateCurrent(true)),{capture:true,signal});
  schedule();
 }

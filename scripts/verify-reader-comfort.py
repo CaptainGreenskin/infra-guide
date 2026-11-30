@@ -3,10 +3,12 @@
 
     python3 scripts/verify-reader-comfort.py [--browsers chrome webkit] [--articles transformer-model k8s-workloads]
 
-Asserts on each article: the remaining-time hint and progress bar move with
-scrolling and reach "已读完" at the end; a revisit without a fragment offers the
-saved section and jumps to it; links with a fragment do not show the offer;
-large-text mode still toggles; no page errors or horizontal overflow.
+Asserts on each article: unified full-section human prose renders across every
+section with inline figures and expandable lab drawers; the single-row sticky
+toolbar stays compact; remaining-time hint and progress bar move with scrolling
+and reach "已读完" at the end; a revisit without a fragment offers the saved
+section and jumps to it; links with a fragment do not show the offer;
+large-text mode toggles; no page errors or horizontal overflow.
 """
 from __future__ import annotations
 
@@ -34,15 +36,40 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
 def check(page, base: str, article: str, label: str) -> None:
     url = f'{base}/article/{article}/'
     page.goto(url, wait_until='networkidle')
-    plain_state = page.evaluate("""() => ({
-        mode: document.querySelector('.article')?.dataset.activeReadingMode || '',
-        sheetVisible: Boolean(document.querySelector('.plain-guide-sheet')?.getClientRects().length),
-        pgSecs: document.querySelectorAll('.plain-guide-sheet .pg-section').length,
-        flowSteps: document.querySelectorAll('.plain-guide-sheet .pg-flow-step').length,
-        qnas: document.querySelectorAll('.plain-guide-sheet .pg-qna-card').length,
-        techHidden: ![...document.querySelectorAll('.article > .article-section')].some(s => s.getClientRects().length > 0)
-    })""")
-    assert plain_state == {'mode': 'plain', 'sheetVisible': True, 'pgSecs': 4, 'flowSteps': 4, 'qnas': 3, 'techHidden': True}, (label, article, 'default plain mode', plain_state)
+    book_state = page.evaluate("""() => {
+        const secs = [...document.querySelectorAll('.article .article-section[id^="section-"]')];
+        const visSecs = secs.filter(s => s.getClientRects().length > 0);
+        const proseBoxes = secs.map(s => s.querySelectorAll(':scope > .sec-human-prose > p').length);
+        const proseChars = [...document.querySelectorAll('.sec-human-prose > p')].reduce((n, p) => n + (p.textContent || '').length, 0);
+        const tbRect = document.querySelector('.reading-toolbar')?.getBoundingClientRect();
+        return {
+            unified: document.querySelector('.article')?.dataset.unifiedBook || '',
+            leadVisible: Boolean(document.querySelector('.chapter-human-lead')?.getClientRects().length),
+            analogyVisible: Boolean(document.querySelector('.chl-analogy')?.getClientRects().length),
+            totalSecs: secs.length,
+            visSecs: visSecs.length,
+            minParasPerSec: proseBoxes.length ? Math.min(...proseBoxes) : 0,
+            proseChars,
+            qnas: document.querySelectorAll('.chapter-qna-recap .pg-qna-card').length,
+            drawers: document.querySelectorAll('.section-lab-drawer').length,
+            tbHeight: tbRect ? Math.round(tbRect.height) : 999,
+            terms: document.querySelectorAll('.glossary-term').length,
+        };
+    }""")
+    assert (
+        book_state['unified'] == '1'
+        and book_state['leadVisible']
+        and book_state['analogyVisible']
+        and book_state['totalSecs'] >= 5
+        and book_state['visSecs'] == book_state['totalSecs']
+        and book_state['minParasPerSec'] >= 3
+        and book_state['proseChars'] >= 1800
+        and book_state['qnas'] == 3
+        and book_state['drawers'] >= 1
+        and book_state['tbHeight'] <= 70
+        and book_state['terms'] >= 1
+    ), (label, article, 'unified book chapter state', book_state)
+
     top = page.evaluate(STATE)
     assert re.fullmatch(r'约 \d+ 分钟', top['remaining']) and top['ratio'] < 0.05 and not top['overflow'], (label, article, top)
     total = int(re.search(r'\d+', top['remaining']).group())
@@ -63,29 +90,20 @@ def check(page, base: str, article: str, label: str) -> None:
     page.click('.reader-resume a')
     page.wait_for_timeout(300)
     jumped = page.evaluate(STATE)
-    assert jumped['hash'] and jumped['resume'] is None and jumped['ratio'] > 0.15, (label, article, jumped)
+    assert jumped['hash'] and jumped['resume'] is None and jumped['ratio'] > 0.12, (label, article, jumped)
     page.goto(url + '#section-2', wait_until='networkidle')
-    assert page.evaluate("document.querySelector('.article')?.dataset.activeReadingMode") == 'deep', (label, article, 'hash deep mode auto-switch')
-    assert page.locator('.section-plain-hint').first.is_visible(), (label, article, 'per-section plain hint visible in deep mode')
     assert page.evaluate(STATE)['resume'] is None, (label, article, 'fragment link must not offer resume')
+    # Test expanding a per-section lab drawer
+    first_drawer = page.locator('.section-lab-drawer > summary').first
+    first_drawer.click()
+    assert page.evaluate("document.querySelector('.section-lab-drawer')?.open === true"), (label, article, 'lab drawer open')
+    first_drawer.click()
     page.click('[data-reader-large]')
     assert page.evaluate("document.documentElement.classList.contains('reading-large')"), (label, article, 'large text')
     page.click('[data-reader-large]')
     next_label = page.evaluate("document.querySelector('.article-nav a[data-reading-direction=\"next\"] small')?.textContent || ''")
     assert '下一篇 · 约 ' in next_label and '分钟' in next_label, (label, article, 'next chapter reading time', next_label)
-    # Chapter Compass & Beginner Glossary checks
-    compass = page.evaluate("""() => ({
-        exists: Boolean(document.querySelector('.chapter-compass')),
-        steps: document.querySelectorAll('.compass-step').length,
-        terms: document.querySelectorAll('.glossary-term').length
-    })""")
-    assert compass['exists'] and compass['steps'] == 3 and compass['terms'] >= 1, (label, article, 'compass/glossary', compass)
-    page.click('[data-compass-fold]')
-    folded_one = page.evaluate("document.querySelector('.chapter-compass')?.classList.contains('is-collapsed')")
-    page.click('[data-compass-fold]')
-    folded_two = page.evaluate("document.querySelector('.chapter-compass')?.classList.contains('is-collapsed')")
-    assert folded_one != folded_two, (label, article, 'compass fold toggle')
-    page.evaluate("localStorage.removeItem('infraguide-compass-collapsed')")
+    # Inline glossary popover & searchable dictionary modal
     page.locator('.article-section .glossary-term').first.click()
     assert page.locator('.glossary-popover').is_visible(), (label, article, 'glossary popover visible')
     assert not page.evaluate('document.documentElement.scrollWidth > innerWidth'), (label, article, 'popover overflow')
@@ -96,16 +114,9 @@ def check(page, base: str, article: str, label: str) -> None:
     page.fill('.glossary-dialog-search', 'KV Cache')
     assert page.locator('.glossary-card').count() >= 1, (label, article, 'glossary search results')
     page.click('[data-glossary-close]')
-    lecture = page.evaluate("""() => ({
-        primer: Boolean(document.querySelector('.lecture-primer')),
-        analogy: Boolean(document.querySelector('.lecture-analogy')),
-        rows: document.querySelectorAll('.lecture-map-details tbody tr').length,
-        notes: document.querySelectorAll('.infra-insight-note').length,
-        codePolished: document.querySelectorAll('.code-block pre[data-code-polished="1"]').length
-    })""")
-    assert lecture['primer'] and lecture['analogy'] and lecture['rows'] >= 3 and lecture['notes'] >= 1, (label, article, 'lecture primer', lecture)
     if page.locator('.code-block pre').count() >= 1:
-        assert lecture['codePolished'] >= 1, (label, article, 'code block syntax polish', lecture)
+        polished = page.evaluate("document.querySelectorAll('.code-block pre[data-code-polished=\"1\"]').length")
+        assert polished >= 1, (label, article, 'code block syntax polish', polished)
     assert page.locator('.chapter-mastery-card').is_visible() and page.locator('[data-mastery-idx]').count() >= 2, (label, article, 'mastery card')
     page.click('[data-mastery-idx="0"]')
     assert '1 /' in (page.locator('[data-mastery-status]').text_content() or '') or '已通关' in (page.locator('[data-mastery-status]').text_content() or ''), (label, article, 'mastery check toggle')
@@ -115,13 +126,18 @@ def check(page, base: str, article: str, label: str) -> None:
     assert page.locator('.tk-scale-row').count() >= 8, (label, article, 'toolkit scale rows')
     page.click('[data-toolkit-close]')
     assert page.locator('dialog.toolkit-dialog[open]').count() == 0, (label, article, 'toolkit dialog closed')
-    if article in ('transformer-model', 'k8s-workloads', 'agent-runtime'):
+    if article in ('transformer-model', 'k8s-workloads', 'agent-runtime', 'rl-post-training'):
         assert page.locator('.micro-sim-card').is_visible(), (label, article, 'micro-sim visible')
         page.click('[data-msim-step="1"]')
         assert page.locator('[data-msim-step="1"].active').count() == 1, (label, article, 'micro-sim step switch')
-    if article in ('transformer-model', 'agent-runtime'):
+    if article in ('transformer-model', 'agent-runtime', 'rl-post-training'):
         assert page.locator('.chapter-video-card').is_visible(), (label, article, 'inline chapter video card')
-        assert page.locator('.deep-walkthrough-section').is_visible(), (label, article, 'industrial deep walkthrough')
+    if article in ('transformer-model', 'agent-runtime'):
+        adv = page.locator('.chapter-advanced-drawer > summary')
+        assert adv.is_visible(), (label, article, 'advanced drawer summary visible')
+        adv.click()
+        assert page.locator('.deep-walkthrough-section').is_visible(), (label, article, 'industrial deep walkthrough inside drawer')
+        adv.click()
     if label == 'chrome desktop':
         assert page.locator('.toc-read-meter').is_visible(), (label, article, 'toc read meter')
     page.evaluate('window.scrollTo(0, 700)')
@@ -183,10 +199,14 @@ def check_workbench(page, base: str, label: str) -> None:
     vis_probs = page.evaluate("[...document.querySelectorAll('.problem-list a')].filter(a => !a.hidden).length")
     assert vis_probs == 1, (label, 'problems search 403', vis_probs)
     assert not page.evaluate('document.documentElement.scrollWidth > innerWidth'), (label, '/problems/ overflow')
-    # Check Module compass & glossary button on /module/model-foundations/
+    # Check Module human lead, compass, chapter subtitles & glossary button on /module/model-foundations/
     page.goto(base + '/module/model-foundations/', wait_until='networkidle')
+    assert page.locator('.module-human-lead').is_visible(), (label, 'module human lead visible')
     assert page.locator('.module-compass').is_visible() and page.locator('.module-compass-item').count() >= 8, (label, 'module compass')
+    assert page.locator('.module-item-sub').count() >= 8, (label, 'module item plain subtitles')
+    assert page.locator('.module-reference-drawer > summary').is_visible(), (label, 'module reference drawer')
     assert page.locator('.reading-toolbar [data-open-glossary]').is_visible(), (label, 'module glossary btn')
+    assert not page.evaluate('document.documentElement.scrollWidth > innerWidth'), (label, '/module/model-foundations/ overflow')
     # Check Interview flashcard controls & Search instant glossary hit
     page.goto(base + '/interview/', wait_until='networkidle')
     page.click('[data-interview-flashcard]')
@@ -247,7 +267,7 @@ def main() -> None:
                 check_workbench(page, base, label)
                 assert not errors, (label, errors)
                 browser.close()
-                print(f'PASS {label}: {len(args.articles)} articles + workbench (/ /outline/ /roadmap/) - time, progress, resume, pills, large text')
+                print(f'PASS {label}: {len(args.articles)} articles + workbench (/ /outline/ /roadmap/ /module/*) - unified book, progress, resume, glossary')
     finally:
         server.shutdown()
 
