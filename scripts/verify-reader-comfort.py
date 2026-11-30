@@ -34,6 +34,15 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
 def check(page, base: str, article: str, label: str) -> None:
     url = f'{base}/article/{article}/'
     page.goto(url, wait_until='networkidle')
+    plain_state = page.evaluate("""() => ({
+        mode: document.querySelector('.article')?.dataset.activeReadingMode || '',
+        sheetVisible: Boolean(document.querySelector('.plain-guide-sheet')?.getClientRects().length),
+        pgSecs: document.querySelectorAll('.plain-guide-sheet .pg-section').length,
+        flowSteps: document.querySelectorAll('.plain-guide-sheet .pg-flow-step').length,
+        qnas: document.querySelectorAll('.plain-guide-sheet .pg-qna-card').length,
+        techHidden: ![...document.querySelectorAll('.article > .article-section')].some(s => s.getClientRects().length > 0)
+    })""")
+    assert plain_state == {'mode': 'plain', 'sheetVisible': True, 'pgSecs': 4, 'flowSteps': 4, 'qnas': 3, 'techHidden': True}, (label, article, 'default plain mode', plain_state)
     top = page.evaluate(STATE)
     assert re.fullmatch(r'约 \d+ 分钟', top['remaining']) and top['ratio'] < 0.05 and not top['overflow'], (label, article, top)
     total = int(re.search(r'\d+', top['remaining']).group())
@@ -56,6 +65,8 @@ def check(page, base: str, article: str, label: str) -> None:
     jumped = page.evaluate(STATE)
     assert jumped['hash'] and jumped['resume'] is None and jumped['ratio'] > 0.15, (label, article, jumped)
     page.goto(url + '#section-2', wait_until='networkidle')
+    assert page.evaluate("document.querySelector('.article')?.dataset.activeReadingMode") == 'deep', (label, article, 'hash deep mode auto-switch')
+    assert page.locator('.section-plain-hint').first.is_visible(), (label, article, 'per-section plain hint visible in deep mode')
     assert page.evaluate(STATE)['resume'] is None, (label, article, 'fragment link must not offer resume')
     page.click('[data-reader-large]')
     assert page.evaluate("document.documentElement.classList.contains('reading-large')"), (label, article, 'large text')
@@ -75,7 +86,7 @@ def check(page, base: str, article: str, label: str) -> None:
     folded_two = page.evaluate("document.querySelector('.chapter-compass')?.classList.contains('is-collapsed')")
     assert folded_one != folded_two, (label, article, 'compass fold toggle')
     page.evaluate("localStorage.removeItem('infraguide-compass-collapsed')")
-    page.locator('.glossary-term').first.click()
+    page.locator('.article-section .glossary-term').first.click()
     assert page.locator('.glossary-popover').is_visible(), (label, article, 'glossary popover visible')
     assert not page.evaluate('document.documentElement.scrollWidth > innerWidth'), (label, article, 'popover overflow')
     page.click('.glossary-pop-close')
@@ -149,7 +160,8 @@ def check_workbench(page, base: str, label: str) -> None:
             assert visible_basic == 13, (label, 'outline basic filter', visible_basic)
             page.click('[data-outline-reset]')
             visible_all = page.evaluate("[...document.querySelectorAll('#full-outline .outline-chapter')].filter(a => !a.hidden).length")
-            assert visible_all == 82, (label, 'outline reset filter', visible_all)
+            plain_subs = page.locator('#full-outline .outline-plain-sub').count()
+            assert visible_all == 82 and plain_subs == 82, (label, 'outline reset filter & 82 plain subtitles', visible_all, plain_subs)
         if route == '/roadmap/':
             assert page.locator('.roadmap-mythbuster').is_visible(), (label, 'roadmap mythbuster')
             assert page.locator('.stage-jump-chip').count() >= 5, (label, 'roadmap stage jump rail')

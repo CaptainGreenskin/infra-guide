@@ -308,10 +308,11 @@ function showGlossaryPopover(anchorEl,entry){
 
 function initInlineGlossary(article,signal){
  const skipSelector='pre,code,a,button,summary,figure,table,h1,h2,h3,h4,h5,h6,.glossary-term,.first-concept-term,.interactive,.position-lab,.callout>strong,.lecture-primer,.infra-insight-note,.chapter-mastery-card,.micro-sim-card';
- const seen=new Set();
- const blocks=article.querySelectorAll('.article-section > p, .article-section > ul > li, .article-section > ol > li, .knowledge-point > p, .knowledge-point > ul > li');
+ const seenPlain=new Set(),seenDeep=new Set();
+ const blocks=article.querySelectorAll('.plain-guide-sheet .pg-section > p, .article-section > p, .article-section > ul > li, .article-section > ol > li, .knowledge-point > p, .knowledge-point > ul > li');
  for(const block of blocks){
-  if(seen.size>=20)break;
+  const seen=block.closest('.plain-guide-sheet')?seenPlain:seenDeep;
+  if(seen.size>=20)continue;
   const walker=document.createTreeWalker(block,NodeFilter.SHOW_TEXT);
   const textNodes=[];
   let node;
@@ -392,13 +393,19 @@ function initReadingProgress(article,toolbar,signal){
  const bar=document.createElement('span');bar.className='reading-progress';bar.setAttribute('aria-hidden','true');
  const remaining=document.createElement('span');remaining.className='reading-remaining';
  toolbar.appendChild(bar);toolbar.querySelector('.reading-display')?.prepend(remaining);
- // Count prose a reader actually meets: skip code listings and folded optional material.
- const prose=[...article.querySelectorAll('h1,h2,h3,h4,p,li,th,td,figcaption,blockquote')].filter(el=>!el.closest('pre,details:not([open]),.reading-toolbar,.chapter-compass,.lecture-primer,.infra-insight-note,.chapter-mastery-card,.micro-sim-card,li li,blockquote p,td p')).map(el=>el.textContent).join(' ');
- const total=Math.max(1,Math.round(readingMinutes(prose)));
+ // Count prose a reader actually meets in the currently active reading mode.
+ function computeVisibleMinutes(){
+  const mode=article.dataset.activeReadingMode;
+  const scope=mode==='plain'?article.querySelector('.plain-guide-sheet')||article:article;
+  const prose=[...scope.querySelectorAll('h1,h2,h3,h4,p,li,th,td,figcaption,blockquote')].filter(el=>!el.closest('pre,details:not([open]),.reading-toolbar,.chapter-compass,.lecture-primer,.infra-insight-note,.chapter-mastery-card,.micro-sim-card,li li,blockquote p,td p')&&(mode==='plain'||!el.closest('.plain-guide-sheet'))).map(el=>el.textContent).join(' ');
+  return Math.max(2,Math.round(readingMinutes(prose)));
+ }
+ let total=computeVisibleMinutes(),lastMode=article.dataset.activeReadingMode||'';
  const key=location.pathname,chapterId=canonicalChapterFromPath(documentPathname());
  let shown='',markedDone=Boolean(readingResumeStore()[key]?.done);
  signal.addEventListener('abort',()=>{bar.remove();remaining.remove();},{once:true});
  return function update(){
+  if((article.dataset.activeReadingMode||'')!==lastMode){lastMode=article.dataset.activeReadingMode||'';total=computeVisibleMinutes();shown='';}
   // 0 at the page position where the chapter first fills the screen, 1 when its end reaches the bottom edge.
   const box=article.getBoundingClientRect(),top=box.top+window.scrollY,start=Math.max(0,top-window.innerHeight),end=Math.max(start+1,top+box.height-window.innerHeight);
   const ratio=Math.min(1,Math.max(0,(window.scrollY-start)/(end-start)));
@@ -675,6 +682,19 @@ function initOutlineControls(signal){
  const allChapters=[...document.querySelectorAll('#full-outline .outline-chapter')];
  const detailsList=[...document.querySelectorAll('#full-outline details[data-directory-module]')];
  if(!allChapters.length)return;
+ if(typeof plainChapterGuides==='object'&&plainChapterGuides){
+  for(const link of allChapters){
+   if(link.querySelector('.outline-plain-sub'))continue;
+   const chId=new URL(link.href,location.href).pathname.match(/\/article\/([a-z0-9-]+)\/?$/)?.[1];
+   const sub=chId&&plainChapterGuides[chId]?.subtitle;
+   if(sub){
+    const span=document.createElement('span');
+    span.className='outline-plain-sub';
+    span.textContent='白话：'+sub;
+    link.appendChild(span);
+   }
+  }
+ }
  const getPrio=link=>(link.querySelector('.chapter-priority')?.textContent||'').trim();
  const basicCount=allChapters.filter(l=>getPrio(l)==='基础必修').length;
  const spineCount=allChapters.filter(l=>{const p=getPrio(l);return p==='基础必修'||p==='岗位重点';}).length;
@@ -751,6 +771,19 @@ function initOutlineControls(signal){
 }
 
 function initRoadmapJumpRail(done,signal){
+ if(typeof plainChapterGuides==='object'&&plainChapterGuides){
+  for(const link of document.querySelectorAll('.roadmap-step a[id^="route-chapter-"]')){
+   if(link.querySelector('.roadmap-plain-sub'))continue;
+   const chId=new URL(link.href,location.href).pathname.match(/\/article\/([a-z0-9-]+)\/?$/)?.[1];
+   const sub=chId&&plainChapterGuides[chId]?.subtitle;
+   if(sub){
+    const span=document.createElement('span');
+    span.className='roadmap-plain-sub';
+    span.textContent='💡 '+sub;
+    link.appendChild(span);
+   }
+  }
+ }
  for(const course of document.querySelectorAll('.complete-course')){
   const steps=[...course.querySelectorAll(':scope > .roadmap-step')];
   if(steps.length<2)continue;
@@ -8171,14 +8204,15 @@ function initChapterVideoTheater(article,chapterId,injected,signal){
   stage.innerHTML='<iframe class="cvc-iframe" src="'+escapeHTML(embedUrl)+'" title="'+escapeHTML(sceneId+' '+h1Text+' 配音动画视频课')+'" allow="autoplay; fullscreen"></iframe>';
  },{signal});
 
- sec1.appendChild(card);
+ const lastSec=[...article.querySelectorAll(':scope > .article-section')].pop()||sec1;
+ lastSec.after(card);
  injected.push(card);
 }
 
 function initChapterDeepWalkthrough(article,chapterId,injected,signal){
  const spec=chapterId&&chapterDeepWalkthroughs[chapterId];
- const sec1=article?.querySelector('#section-1');
- if(!spec||!sec1||typeof sec1.after!=='function')return;
+ const lastSec=[...article.querySelectorAll(':scope > .article-section')].pop();
+ if(!spec||!lastSec||typeof lastSec.after!=='function')return;
  article.querySelectorAll('.deep-walkthrough-section').forEach(el=>el.remove());
 
  const sec=document.createElement('section');
@@ -8190,7 +8224,8 @@ function initChapterDeepWalkthrough(article,chapterId,injected,signal){
   '<div class="code-block"><div class="code-head"><span>'+escapeHTML(spec.codeTitle)+'</span></div><pre><code>'+escapeHTML(spec.code)+'</code></pre></div>'+
   '<div class="dw-pillars">'+pillarsHTML+'</div>';
 
- sec1.after(sec);
+ const anchor=article.querySelector(':scope > .chapter-video-card')||lastSec;
+ anchor.after(sec);
  initCodeBlockPolish(sec);
  injected.push(sec);
 }
@@ -8248,14 +8283,16 @@ function initReadableArticleFlow(article,toolbar,signal){
    d.classList.toggle('editorial-unfolded',unfold);
   }
  }
- if(isDesktop&&!compactPref)applyUnfold(true);
+ // Keep optional side tangents folded by default so the main narrative stays linear and digestible.
+ const wantUnfold=readStore('infraguide-unfold-details',false)===true&&isDesktop;
+ if(wantUnfold)applyUnfold(true);
 
  const disp=toolbar?.querySelector('.reading-display');
  if(disp&&candidates.length>0&&!disp.querySelector('[data-reader-unfold]')){
   const btn=document.createElement('button');
   btn.type='button';
   btn.dataset.readerUnfold='1';
-  let unfolded=isDesktop&&!compactPref;
+  let unfolded=wantUnfold;
   const syncBtn=()=>{
    btn.setAttribute('aria-pressed',String(unfolded));
    btn.textContent=unfolded?'收起推导':'展开推导';
@@ -8264,7 +8301,7 @@ function initReadableArticleFlow(article,toolbar,signal){
   syncBtn();
   btn.addEventListener('click',()=>{
    unfolded=!unfolded;
-   writeStore('infraguide-compact-details',!unfolded);
+   writeStore('infraguide-unfold-details',unfolded);
    applyUnfold(unfolded);
    syncBtn();
   },{signal});
@@ -8276,8 +8313,8 @@ function initReadableArticleFlow(article,toolbar,signal){
 function initChapterMicroSim(article,chapterId,injected,signal){
  const simKey=chapterId&&chapterMicroSimMap[chapterId];
  const sim=simKey&&microSimDefinitions[simKey];
- const sec2=article.querySelector('#section-2');
- if(!sim||!sec2||typeof sec2.appendChild!=='function')return;
+ const lastSec=[...article.querySelectorAll(':scope > .article-section')].pop();
+ if(!sim||!lastSec||typeof lastSec.after!=='function')return;
  article.querySelectorAll('.micro-sim-card').forEach(el=>el.remove());
 
  const box=document.createElement('section');
@@ -8308,7 +8345,8 @@ function initChapterMicroSim(article,chapterId,injected,signal){
   if(btn){idx=Number(btn.dataset.msimStep);render();}
  },{signal});
  render();
- sec2.appendChild(box);
+ const anchor=article.querySelector(':scope > .deep-walkthrough-section')||article.querySelector(':scope > .chapter-video-card')||lastSec;
+ anchor.after(box);
  injected.push(box);
 }
 
@@ -8437,6 +8475,160 @@ function initChapterMasteryCard(article,chapterId,injected,signal){
 }
 
 let sharedBackToTopBtn=null;
+function initPlainHumanGuideMode(article,toolbar,signal,onModeSwitched){
+ const chapterId=canonicalChapterFromPath(documentPathname());
+ const guide=chapterId&&typeof plainChapterGuides==='object'&&plainChapterGuides?plainChapterGuides[chapterId]:null;
+ const sec1=article?.querySelector('#section-1');
+ if(!guide||!sec1||!toolbar||typeof sec1.before!=='function')return null;
+
+ article.querySelectorAll('.plain-guide-sheet,.deep-mode-return-bar,.section-plain-hint').forEach(el=>el.remove());
+ toolbar.querySelectorAll('.reading-mode-switch').forEach(el=>el.remove());
+
+ const sceneId=chapterAnimatedScenes[chapterId];
+ const hasSim=Boolean(chapterMicroSimMap[chapterId]&&microSimDefinitions[chapterMicroSimMap[chapterId]]);
+
+ const sheet=document.createElement('div');
+ sheet.className='plain-guide-sheet';
+ sheet.setAttribute('aria-label','本章白话通俗讲义');
+
+ const flowHTML=guide.flowSteps.map(([st,act,out])=>
+  '<div class="pg-flow-step"><div class="pg-flow-top"><strong>'+escapeHTML(st)+'</strong><p>'+escapeHTML(act)+'</p></div><span class="pg-flow-tag">'+escapeHTML(out)+'</span></div>'
+ ).join('');
+
+ const thead='<thead><tr>'+guide.calcHeaders.map(h=>'<th>'+escapeHTML(h)+'</th>').join('')+'</tr></thead>';
+ const tbody='<tbody>'+guide.calcRows.map(r=>'<tr>'+r.map(c=>'<td>'+escapeHTML(c)+'</td>').join('')+'</tr>').join('')+'</tbody>';
+
+ const qnaHTML=guide.qna.map(([q,a])=>
+  '<div class="pg-qna-card"><strong>💬 '+escapeHTML(q)+'</strong><p>'+escapeHTML(a)+'</p></div>'
+ ).join('');
+
+ const mediaHTML=(sceneId||hasSim)?
+  '<div class="pg-media-links"><span>想边听边看动画，或亲手点一点模拟沙盘？</span><div class="pg-media-btns">'+
+  (sceneId?'<a href="'+escapeHTML(hostedPath('/courses/#'+sceneId+'/0'))+'">🎬 看 3 分钟配音动画课（'+escapeHTML(sceneId)+'） ↗</a>':'')+
+  (hasSim?'<button type="button" data-pg-open-sim>🎛️ 打开本章交互模拟沙盘 →</button>':'')+
+  '</div></div>':'';
+
+ sheet.innerHTML=
+  '<div class="pg-lead-banner"><span class="pg-lead-icon" aria-hidden="true">💡</span><div class="pg-lead-copy"><small>白话一句话讲明白</small><strong>'+escapeHTML(guide.subtitle)+'</strong></div></div>'+
+  '<section class="pg-section" id="pg-sec-1"><h2><span class="section-index">01</span>为什么会有这个东西？</h2>'+
+   guide.pain.map(p=>'<p>'+escapeHTML(p)+'</p>').join('')+
+   '<aside class="pg-analogy-card"><strong>🏠 '+escapeHTML(guide.analogy.title)+'</strong><p>'+escapeHTML(guide.analogy.body)+'</p></aside></section>'+
+  '<section class="pg-section" id="pg-sec-2"><h2><span class="section-index">02</span>'+escapeHTML(guide.flowTitle)+'</h2>'+
+   '<div class="pg-flow-grid" role="list" aria-label="四步核心流程">'+flowHTML+'</div>'+
+   guide.walkthrough.map(p=>'<p>'+escapeHTML(p)+'</p>').join('')+'</section>'+
+  '<section class="pg-section" id="pg-sec-3"><h2><span class="section-index">03</span>'+escapeHTML(guide.calcTitle)+'</h2>'+
+   '<p>'+escapeHTML(guide.calcIntro)+'</p>'+
+   '<div class="table-wrap"><table>'+thead+tbody+'</table></div>'+
+   '<div class="pg-takeaway"><b>🎯 一句话抓住本质：</b>'+escapeHTML(guide.calcTakeaway)+'</div></section>'+
+  '<section class="pg-section" id="pg-sec-4"><h2><span class="section-index">04</span>新手最常卡壳的 3 个追问</h2>'+
+   '<div class="pg-qna-list">'+qnaHTML+'</div></section>'+
+  mediaHTML+
+  '<div class="pg-deep-cta"><div class="pg-deep-cta-copy"><strong>🔬 已经看懂大白话原理了？可以继续深挖工程细节</strong><span>切换到「源码与实验版」，查看本章完整 Python / 系统实验代码、逐节推导与迁移练习。</span></div><button type="button" data-switch-reading-mode="deep">展开源码与实验版 →</button></div>';
+
+ const returnBar=document.createElement('div');
+ returnBar.className='deep-mode-return-bar';
+ returnBar.innerHTML='<span>🔬 当前为<strong>「源码与实验验证版」</strong>（已为每节附上白话导读提示）</span><button type="button" data-switch-reading-mode="plain">← 切回 📖 白话通俗版</button>';
+
+ sec1.before(sheet,returnBar);
+
+ // Add 1-line plain-Chinese hint right under each technical <h2> in Deep Mode
+ if(Array.isArray(guide.sectionHints)){
+  guide.sectionHints.forEach((hint,idx)=>{
+   const sec=article.querySelector('#section-'+(idx+1));
+   const h2=sec?.querySelector(':scope > h2');
+   if(h2&&hint){
+    const p=document.createElement('p');
+    p.className='section-plain-hint';
+    p.innerHTML='💡 <b>这节说人话：</b>'+escapeHTML(hint);
+    h2.after(p);
+   }
+  });
+ }
+
+ // Segmented switcher in toolbar
+ const left=ensureToolbarLeftGroup(toolbar);
+ const sw=document.createElement('div');
+ sw.className='reading-mode-switch';
+ sw.setAttribute('role','tablist');
+ sw.setAttribute('aria-label','切换白话版与源码版');
+ sw.innerHTML='<button type="button" role="tab" data-reading-mode="plain">📖 白话通俗版</button><button type="button" role="tab" data-reading-mode="deep">🔬 源码与实验版</button>';
+ left.appendChild(sw);
+
+ // Sync desktop right-hand TOC (.toc)
+ const tocBox=document.querySelector('.toc');
+ let plainTocNav=null;
+ if(tocBox){
+  tocBox.querySelectorAll('.toc-plain-nav').forEach(el=>el.remove());
+  plainTocNav=document.createElement('div');
+  plainTocNav.className='toc-plain-nav';
+  const baseHref=location.pathname+location.search;
+  plainTocNav.innerHTML=[
+   ['pg-sec-1','1. 为什么会有这个东西？'],
+   ['pg-sec-2','2. '+guide.flowTitle],
+   ['pg-sec-3','3. '+guide.calcTitle],
+   ['pg-sec-4','4. 常见追问与避坑']
+  ].map(([id,lbl])=>'<div class="chapter-toc-section"><a data-toc="'+id+'" href="'+escapeHTML(baseHref+'#'+id)+'">'+escapeHTML(lbl)+'</a></div>').join('');
+  tocBox.appendChild(plainTocNav);
+ }
+
+ const params=new URLSearchParams(location.search);
+ const hashTarget=location.hash?decodeURIComponent(location.hash.slice(1)):'';
+ const needsDeepForHash=Boolean(hashTarget&&!hashTarget.startsWith('pg-sec-')&&!hashTarget.startsWith('track-overview')&&document.getElementById(hashTarget));
+ const initialMode=(params.get('mode')==='deep'||needsDeepForHash)?'deep':'plain';
+
+ function setMode(mode,{scrollTop=false}={}){
+  const m=mode==='deep'?'deep':'plain';
+  article.dataset.activeReadingMode=m;
+  returnBar.hidden=(m!=='deep');
+  sw.querySelectorAll('[data-reading-mode]').forEach(btn=>{
+   const on=btn.dataset.readingMode===m;
+   btn.classList.toggle('active',on);
+   btn.setAttribute('aria-selected',String(on));
+  });
+  if(tocBox){
+   for(const child of tocBox.children){
+    if(child.matches('.toc-title,.toc-read-meter'))continue;
+    if(child===plainTocNav)child.hidden=(m!=='plain');
+    else child.hidden=(m==='plain');
+   }
+  }
+  if(scrollTop)window.scrollTo({top:0,behavior:'smooth'});
+  if(typeof onModeSwitched==='function')onModeSwitched(m);
+ }
+
+ setMode(initialMode);
+
+ sw.addEventListener('click',e=>{
+  const btn=e.target.closest('[data-reading-mode]');
+  if(btn)setMode(btn.dataset.readingMode,{scrollTop:true});
+ },{signal});
+ article.addEventListener('click',e=>{
+  const swBtn=e.target.closest('[data-switch-reading-mode]');
+  if(swBtn){setMode(swBtn.dataset.switchReadingMode,{scrollTop:true});return;}
+  const simBtn=e.target.closest('[data-pg-open-sim]');
+  if(simBtn){
+   setMode('deep');
+   requestAnimationFrame(()=>article.querySelector('.micro-sim-card')?.scrollIntoView({behavior:'smooth',block:'center'}));
+  }
+ },{signal});
+ window.addEventListener('hashchange',()=>{
+  const h=location.hash?decodeURIComponent(location.hash.slice(1)):'';
+  if(h&&!h.startsWith('pg-sec-')&&article.dataset.activeReadingMode==='plain'&&document.getElementById(h)){
+   setMode('deep');
+   requestAnimationFrame(()=>document.getElementById(h)?.scrollIntoView({behavior:'instant',block:'start'}));
+  }
+ },{signal});
+ signal.addEventListener('abort',()=>{
+  delete article.dataset.activeReadingMode;
+  sheet.remove();returnBar.remove();sw.remove();
+  plainTocNav?.remove();
+  if(tocBox)for(const ch of tocBox.children)ch.hidden=false;
+  article.querySelectorAll('.section-plain-hint').forEach(el=>el.remove());
+ },{once:true});
+
+ return {setMode};
+}
+
 function initBackToTopButton(){
  if(sharedBackToTopBtn||!document.body||typeof document.body.appendChild!=='function'||typeof window.addEventListener!=='function')return;
  const btn=document.createElement('button');
@@ -8501,6 +8693,9 @@ function initReadingComfort(){
  buttons.large.addEventListener('click',()=>change('large'),{signal});
  buttons.focus.addEventListener('click',()=>change('focus'),{signal});
 
+ let triggerModeRefresh=()=>{};
+ const plainCtrl=initPlainHumanGuideMode(article,toolbar,signal,()=>{triggerModeRefresh();});
+
  const navLinks=[...document.querySelectorAll('.toc a')];
  const desktopTargets=new Map(navLinks.filter(link=>link.dataset.toc).map(link=>[link.dataset.toc,link]));
  // The static track entry carries the same outline without any request query.
@@ -8508,7 +8703,7 @@ function initReadingComfort(){
   const current=location.pathname+location.search;
   for(const [id,link] of desktopTargets)link.setAttribute('href',current+'#'+encodeURIComponent(id));
  }
- const sections=[...article.querySelectorAll('.concept-path[id],.article-section[id],.knowledge-point[id],.knowledge-examples[id],.field-concept-map[id],.chapter-lab-links[id],.article-section h3[id],.article-section h4[id]')].filter(el=>el.matches('h3,h4')?desktopTargets.has(el.id)||!el.closest('details'):el.querySelector('h2,summary'));
+ const sections=[...article.querySelectorAll('.pg-section[id],.concept-path[id],.article-section[id],.knowledge-point[id],.knowledge-examples[id],.field-concept-map[id],.chapter-lab-links[id],.article-section h3[id],.article-section h4[id]')].filter(el=>el.matches('h3,h4')?desktopTargets.has(el.id)||!el.closest('details'):el.querySelector('h2,summary'));
  // Authored details can have public fragments without adding entries to the outline.
  const optionalDetails=[...article.querySelectorAll('.article-section[id] details:not(.article-case)')]
   .filter(detail=>detail.id||detail.querySelector('h3,h4,[id]'))
@@ -8605,20 +8800,29 @@ function initReadingComfort(){
  initReaderKeyboardShortcuts(article,signal);
  const directoryLinks=[...directoryNav.querySelectorAll('[data-reader-target]')];
  let queued=false,lastActive='';
+ triggerModeRefresh=()=>{lastActive='';updateCurrent();};
  function updateCurrent(){
   queued=false;
   const edge=toolbar.getBoundingClientRect().bottom+48;
-  let active=sections[0]?.id||'';
-  for(const section of sections){if(section.closest('details:not([open])')||!section.getClientRects().length)continue;if(section.getBoundingClientRect().top<=edge)active=section.id;else break;}
+  const visibleSections=sections.filter(s=>!s.closest('details:not([open])')&&s.getClientRects().length);
+  let active=visibleSections[0]?.id||sections[0]?.id||'';
+  for(const section of visibleSections){if(section.getBoundingClientRect().top<=edge)active=section.id;else break;}
   const optional=optionalDetails.find(({detail,summary})=>!detail.closest('details:not([open])')&&detail.getClientRects().length&&
    (summary||detail).getBoundingClientRect().bottom<=edge&&detail.getBoundingClientRect().bottom>edge);
   if(optional)active=optional.section.id;
   for(const {link,caseBody} of directoryCaseLinks)link.hidden=!caseBody.open;
+  for(const link of directoryLinks){
+   const tid=link.dataset.readerTarget||'';
+   if(article.dataset.activeReadingMode==='plain')link.hidden=!tid.startsWith('pg-sec-');
+   else if(tid.startsWith('pg-sec-'))link.hidden=true;
+   else if(!directoryCaseLinks.some(c=>c.link===link))link.hidden=false;
+  }
   updateProgress();
-  const mainSecs=sections.filter(s=>/^section-\d+$/.test(s.id));
+  const isPlainMode=article.dataset.activeReadingMode==='plain';
+  const mainSecs=sections.filter(s=>isPlainMode?/^pg-sec-\d+$/.test(s.id):/^section-\d+$/.test(s.id));
   if(mainSecs.length){
    const passedIds=new Set();
-   for(const s of mainSecs){if(s.getBoundingClientRect().top<=edge+120)passedIds.add(s.id);}
+   for(const s of mainSecs){if(s.getClientRects().length&&s.getBoundingClientRect().top<=edge+120)passedIds.add(s.id);}
    const tocBox=document.querySelector('.toc');
    if(tocBox){
     let badge=tocBox.querySelector('.toc-read-meter');
@@ -8632,7 +8836,7 @@ function initReadingComfort(){
     badge.classList.toggle('is-complete',passedIds.size===mainSecs.length);
     for(const link of navLinks){
      const tid=targets.get(link);
-     if(tid&&/^section-\d+$/.test(tid))link.classList.toggle('is-section-read',passedIds.has(tid));
+     if(tid&&(/^(?:pg-sec|section)-\d+$/.test(tid)))link.classList.toggle('is-section-read',passedIds.has(tid));
     }
    }
    const lastSec=mainSecs[mainSecs.length-1];
