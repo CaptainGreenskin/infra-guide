@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "canonical_script_count": 227,
+  "canonical_script_count": 230,
   "public_script_count": 9,
   "bundles": [
     {
       "file": "runtime-01.js",
-      "sha256": "1dfe563f045ad152f014ad6d73f3b979391c332f15fa48ac9106dab2731b3768",
-      "bytes": 392597,
+      "sha256": "22d2e550a51071084502ff102646835a99b9a3b5f098add70759622b100147fc",
+      "bytes": 392823,
       "sources": [
         {
           "file": "site-recovery.js",
@@ -30,8 +30,8 @@
         },
         {
           "file": "diagram-sizes.js",
-          "sha256": "f86700bfacf0846c1b1469715ad60d0b0a0285656c3d283c2313091aaa22d57f",
-          "bytes": 19925
+          "sha256": "78f3d7ee6ab044661172ab53e747e9e917f3cadf47f23942cdce638363c7723a",
+          "bytes": 20151
         },
         {
           "file": "manual-sharding-data.js",
@@ -550,8 +550,8 @@
     },
     {
       "file": "runtime-06.js",
-      "sha256": "ff0c04f8ffb712028d72212ebad9d621ecef598860c01fb5dc5384a3fe2f3a52",
-      "bytes": 4192159,
+      "sha256": "a170117478eeb3447b1366d6f9020c5c9c29edd7d27d1ac8bab310521e5919bf",
+      "bytes": 4267397,
       "sources": [
         {
           "file": "agent-observation-lessons.js",
@@ -834,6 +834,11 @@
           "bytes": 52953
         },
         {
+          "file": "rl-post-training.js",
+          "sha256": "ea3c58b8866d76a4602c56ce711b578cb32cc6bbb88e92cd688fa51a62d7b62b",
+          "bytes": 66083
+        },
+        {
           "file": "cloud-proxy-bridge.js",
           "sha256": "40fd37b412dc799a205b16adc440aa4bae5186e01978ffc26ac0787600344099",
           "bytes": 39509
@@ -1109,14 +1114,19 @@
           "bytes": 4805
         },
         {
+          "file": "rl-course-links.js",
+          "sha256": "f80ecaa3f8de1fecb60e0d7c110627f4e74602ddc47122acc8167f433034ba86",
+          "bytes": 4046
+        },
+        {
           "file": "concept-paths.js",
           "sha256": "3aa5550b04d250b92f7786e1c9062eb1dc292d5bfb3ce7ef3a3d44bd22d2cbd0",
           "bytes": 17358
         },
         {
           "file": "course-map.js",
-          "sha256": "948adb88bff7c9294db84f0b32125c6cb99b07821eab25b93531530ea36fa23d",
-          "bytes": 11040
+          "sha256": "dba8e63befe8c127544e3806a1523a3666922485bf5ff5d219428de6f2521012",
+          "bytes": 11192
         },
         {
           "file": "learning-connections.js",
@@ -1134,24 +1144,29 @@
           "bytes": 3341
         },
         {
+          "file": "rl-course-connections.js",
+          "sha256": "800baeefc2395a7d1a32901e63be4848793efee905edbb3833f205d598030c74",
+          "bytes": 2437
+        },
+        {
           "file": "field-concept-maps.js",
           "sha256": "f74c4a13860729d83ed80fb94086c70e4d576cb3960ab7fdec70676032ba7f51",
           "bytes": 80484
         },
         {
           "file": "reading-flow.js",
-          "sha256": "ff8717f062f0faec80d44f4fd620c735bebc1ab594828b26cedd846125c7dba4",
-          "bytes": 74428
+          "sha256": "e6f2a6b5ed8db0e658fd0068da1548d03ee3e6533ee70229e3ff1ede3c28916f",
+          "bytes": 74478
         },
         {
           "file": "lab-catalog.js",
-          "sha256": "308c036f5ebbf3ac9d277d7889ad965aa41a890acbed2c4250aacc1c12a7a683",
-          "bytes": 133554
+          "sha256": "1303521a2b9b5ade1a69179cbfc2672359f398f4c4a8bb7641291849e618dd82",
+          "bytes": 134370
         },
         {
           "file": "concept-navigation.js",
-          "sha256": "8f6855ef8141155399404cdfba64c141e9a5ea94cb529880e2b5d58e7602e9d5",
-          "bytes": 11594
+          "sha256": "9e88b4aed90976fe77a6b2d9b3137c3ef6874203d2b0b548de8afe245fc8ad14",
+          "bytes": 13163
         },
         {
           "file": "chapter-navigation.js",
@@ -1160,7 +1175,7 @@
         },
         {
           "file": "static-reading-version.js",
-          "sha256": "a9b88139c5155a6245512ca28e3767d595ffb0b542edfb80102d3ee4f5ad090b",
+          "sha256": "c5fd7aa0d0bcb19d0f7a05f14d2884325a677ef917a48cadcc171a9262e5fbf8",
           "bytes": 145
         }
       ]
@@ -1169,8 +1184,8 @@
   "standalone": [
     {
       "file": "reading-comfort.js",
-      "sha256": "574fba7c2d23c159fc062c8b4d4855f211fe3c14ffa54b9d911be8337b80d0f9",
-      "bytes": 841014
+      "sha256": "991ff07a1db5892410cac5e11ed71677556c73d945695e1f8d9fdf4b8c7d5ea4",
+      "bytes": 880700
     },
     {
       "file": "site-search.js",

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 424" role="img" aria-labelledby="title desc"><title id="title">DPO、PPO 与 GRPO 三代后训练算法计算路径对比</title><desc id="desc">对比离线偏好、价值基线与组相对优势机制</desc><defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="none" stroke="#315fe5" stroke-width="1.8"/></marker></defs><style>text{font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;fill:#1e2f4d}.eyebrow{font-size:12px;font-weight:700;fill:#315fe5;letter-spacing:1.8px}.h1{font-size:24px;font-weight:700}.lbl{font-size:18px;font-weight:700}.sub{font-size:15px;fill:#526581}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:15px;font-weight:600;fill:#1d3b78}</style><rect width="1120" height="424" rx="16" fill="#f6f8fc" stroke="#dde5f2"/>
+<text x="36" y="38" class="eyebrow">INFRAGUIDE · REINFORCEMENT LEARNING INFRASTRUCTURE</text>
+<text x="36" y="74" class="h1">DPO、PPO 与 GRPO 三代后训练算法计算路径对比</text>
+
+<text x="36" y="104" class="sub">三条主流后训练优化路径的数据依赖、在线采样开销与梯度更新信号对比</text>
+<rect x="36" y="128" width="332" height="270" rx="14" fill="#ffffff" stroke="#cbd8ee"/>
+<text x="56" y="162" class="lbl">① DPO（离线偏好直接优化）</text>
+<rect x="56" y="180" width="292" height="62" rx="8" fill="#f3f6fb"/>
+<text x="72" y="206" class="mono">输入：静态成对 (x, y_w, y_l)</text>
+<text x="72" y="228" class="sub">无需在线 Rollout 生成与独立 RM</text>
+<rect x="56" y="256" width="292" height="62" rx="8" fill="#eef4ff"/>
+<text x="72" y="282" class="mono">目标：拉大胜负对数概率比差值</text>
+<text x="72" y="304" class="sub">-log σ(β Δlogπ_w - β Δlogπ_l)</text>
+<text x="56" y="352" class="sub">适用：通用语气偏好微调、算力受限场景</text>
+<text x="56" y="376" class="sub">局限：离线分布固定，难突破复杂数学长推理上限</text>
+
+<rect x="394" y="128" width="332" height="270" rx="14" fill="#ffffff" stroke="#cbd8ee"/>
+<text x="414" y="162" class="lbl">② PPO（在线演员-评论家裁剪）</text>
+<rect x="414" y="180" width="292" height="62" rx="8" fill="#fff4eb"/>
+<text x="430" y="206" class="mono">输入：在线采样 + Critic 逐位估值</text>
+<text x="430" y="228" y2="228" class="sub">GAE(γ,λ) 反向递推细粒度词元优势 A_t</text>
+<rect x="414" y="256" width="292" height="62" rx="8" fill="#eef4ff"/>
+<text x="430" y="282" class="mono">目标：min(r_t A_t, clip(r_t) A_t)</text>
+<text x="430" y="304" class="sub">超出 [1-ε, 1+ε] 信任域立即截断梯度</text>
+<text x="414" y="352" class="sub">适用：细粒度多步信用分配、通用对话对齐</text>
+<text x="414" y="376" class="sub">代价：维护同尺寸 Critic 占显存且需价值预热</text>
+
+<rect x="752" y="128" width="332" height="270" rx="14" fill="#ffffff" stroke="#8fd4b0" stroke-width="1.8"/>
+<text x="772" y="162" class="lbl" fill="#15803d">③ GRPO（在线组相对策略优化）</text>
+<rect x="772" y="180" width="292" height="62" rx="8" fill="#eafaf1"/>
+<text x="788" y="206" class="mono">输入：单题并发采样 G 条完整轨迹</text>
+<text x="788" y="228" class="sub">用同组均值 μ 与标准差 σ 自构基线</text>
+<rect x="772" y="256" width="292" height="62" rx="8" fill="#eafaf1"/>
+<text x="788" y="282" class="mono">目标：组归一化优势 + 直接 KL 项</text>
+<text x="788" y="304" class="sub">高分轨迹强化，低分/越界轨迹抑制</text>
+<text x="772" y="352" class="sub">适用：代码/数学/Agent 可验证长思维链强化</text>
+<text x="772" y="376" class="sub">优势：砍掉 16Ψ 价值网，天然契合前缀共享采样</text>
+</svg>

@@ -103,7 +103,7 @@ assert.deepEqual(meta('v48-scheduler-feasibility').allocatable,scheduler.allocat
 assert.deepEqual(meta('v48-spec-cache-cut').execution,spec.cache.reject_second);assert.equal(meta('v48-spec-cost-boundary').measured_speedup,false);
 assert.deepEqual(meta('v48-agent-crash-window-matrix').cases,d.records['agent-crash-windows'].execution.cases);
 assert.equal(meta('v48-agent-absent-race').timing_scale,false);
-assert.equal(d.courseDomainPlan.find(r=>r[0]==='platform')[2].at(-1),'speculative-decoding');assert(d.courseReadingStages.ai.some(s=>s[1].includes('speculative-decoding')));
+const platformPlanIds=d.courseDomainPlan.find(r=>r[0]==='platform')[2];assert(platformPlanIds.includes('speculative-decoding')&&platformPlanIds.indexOf('speculative-decoding')>platformPlanIds.indexOf('moe-routing'));assert(d.courseReadingStages.ai.some(s=>s[1].includes('speculative-decoding')));
 cp.execFileSync(python,['-B','-c',`import pathlib,zipfile,xml.etree.ElementTree as ET
 for pack in ['runtime-scheduling','speculative-decoding','agent-crash-windows']:
  with zipfile.ZipFile('dist/labs/'+pack+'.zip') as z:

@@ -60,8 +60,8 @@ function initReadingGateReturn(toolbar){
  ensureToolbarLeftGroup(toolbar).appendChild(shortcut);
 }
 // Reading pace for the remaining-time hint: technical Chinese ~350 characters/min, Latin words ~180/min.
-const chapterReadingMinutes={'linux-resource':8,'virtual-memory-oom':10,'concurrency-pools':11,'distributed-systems':11,'cloud-overview':7,'cloud-compute':17,'vpc-network':26,'network-diagnosis':20,'tcp-event-loop':13,'training-storage':12,'database-index-locks':18,'cache-consistency':15,'storage-recovery':15,'mysql-recovery':12,'mysql-replication':16,'container-runtime':13,'kubernetes-basics':13,'k8s-workloads':13,'scheduling-resources':11,'k8s-networking':14,'k8s-storage':15,'config-secrets':12,'k8s-autoscaling':13,'control-plane-consensus':14,'serverless-execution':24,'message-delivery':11,'delivery':20,'terraform-state':12,'gitops-reconciliation':13,'iam-security':22,'elasticity':23,'slo':20,'observability':15,'incident':12,'resilience':21,'transformer-model':12,'tokenization-embedding':16,'attention-mechanics':21,'transformer-block':18,'position-encoding':18,'autograd-training':18,'gpu-execution':14,'roofline-model':11,'flash-attention-io':20,'tensor-parallel-math':18,'operator-profiling':27,'gpu-cluster':12,'distributed-training':19,'gpu-memory':24,'ddp-code':14,'training-communication':20,'data-pipeline':22,'multinode-lab':21,'checkpoint-recovery':23,'training-performance':14,'training-platform':12,'gpu-scheduling':16,'kubernetes-training':15,'model-serving':33,'quantization-serving':13,'inference-performance':28,'ai-lifecycle':16,'moe-routing':15,'speculative-decoding':16,'agent-runtime':14,'mcp-protocol':18,'agent-security':13,'agent-sandbox':25,'agent-memory':13,'agent-recovery':18,'agent-evaluation':22,'durable-workflows':20,'agent-retrieval':21,'agent-observability':25,'kairo-practice':20,'training-lab':9,'cloud-service-lab':7,'production-readiness':15};
-const chapterAnimatedScenes={'cloud-overview':'C01','linux-resource':'C02','vpc-network':'C03','database-index-locks':'C04','delivery':'C05','elasticity':'C06','tcp-event-loop':'C07','k8s-workloads':'C08','mysql-replication':'C09','slo':'C10','transformer-model':'A01','attention-mechanics':'A02','autograd-training':'A03','gpu-memory':'A04','distributed-training':'A05','inference-performance':'A06','gpu-execution':'A07','flash-attention-io':'A08','model-serving':'A09','tensor-parallel-math':'A10','quantization-serving':'A10','ai-lifecycle':'S03','roofline-model':'S16','agent-runtime':'G01','agent-security':'G02','agent-recovery':'G03','durable-workflows':'G04','agent-memory':'G05','mcp-protocol':'G07','agent-sandbox':'G08','agent-retrieval':'G09','agent-observability':'G10','agent-evaluation':'G11','position-encoding':'A11','checkpoint-recovery':'A12','virtual-memory-oom':'C11','control-plane-consensus':'C12','kairo-practice':'G12','moe-routing':'A13','speculative-decoding':'A14','mysql-recovery':'C13','cache-consistency':'C14','training-lab':'G13','cloud-service-lab':'G14','gpu-scheduling':'A15','training-communication':'A16','kubernetes-basics':'C15','observability':'C16','gitops-reconciliation':'C17','resilience':'C18','production-readiness':'S29'};
+const chapterReadingMinutes={'linux-resource':8,'virtual-memory-oom':10,'concurrency-pools':11,'distributed-systems':11,'cloud-overview':7,'cloud-compute':17,'vpc-network':26,'network-diagnosis':20,'tcp-event-loop':13,'training-storage':12,'database-index-locks':18,'cache-consistency':15,'storage-recovery':15,'mysql-recovery':12,'mysql-replication':16,'container-runtime':13,'kubernetes-basics':13,'k8s-workloads':13,'scheduling-resources':11,'k8s-networking':14,'k8s-storage':15,'config-secrets':12,'k8s-autoscaling':13,'control-plane-consensus':14,'serverless-execution':24,'message-delivery':11,'delivery':20,'terraform-state':12,'gitops-reconciliation':13,'iam-security':22,'elasticity':23,'slo':20,'observability':15,'incident':12,'resilience':21,'transformer-model':12,'tokenization-embedding':16,'attention-mechanics':21,'transformer-block':18,'position-encoding':18,'autograd-training':18,'gpu-execution':14,'roofline-model':11,'flash-attention-io':20,'tensor-parallel-math':18,'operator-profiling':27,'gpu-cluster':12,'distributed-training':19,'gpu-memory':24,'ddp-code':14,'training-communication':20,'data-pipeline':22,'multinode-lab':21,'checkpoint-recovery':23,'training-performance':14,'training-platform':12,'gpu-scheduling':16,'kubernetes-training':15,'model-serving':33,'quantization-serving':13,'inference-performance':28,'ai-lifecycle':16,'moe-routing':15,'speculative-decoding':16,'agent-runtime':14,'mcp-protocol':18,'agent-security':13,'agent-sandbox':25,'agent-memory':13,'agent-recovery':18,'agent-evaluation':22,'durable-workflows':20,'agent-retrieval':21,'agent-observability':25,'kairo-practice':20,'training-lab':9,'cloud-service-lab':7,'production-readiness':15,'rl-post-training':19,'ppo-dpo-grpo':21,'rl-rollout-engine':20,'rl-verifier-sandbox':18};
+const chapterAnimatedScenes={'cloud-overview':'C01','linux-resource':'C02','vpc-network':'C03','database-index-locks':'C04','delivery':'C05','elasticity':'C06','tcp-event-loop':'C07','k8s-workloads':'C08','mysql-replication':'C09','slo':'C10','transformer-model':'A01','attention-mechanics':'A02','autograd-training':'A03','gpu-memory':'A04','distributed-training':'A05','inference-performance':'A06','gpu-execution':'A07','flash-attention-io':'A08','model-serving':'A09','tensor-parallel-math':'A10','quantization-serving':'A10','ai-lifecycle':'S03','roofline-model':'S16','agent-runtime':'G01','agent-security':'G02','agent-recovery':'G03','durable-workflows':'G04','agent-memory':'G05','mcp-protocol':'G07','agent-sandbox':'G08','agent-retrieval':'G09','agent-observability':'G10','agent-evaluation':'G11','position-encoding':'A11','checkpoint-recovery':'A12','virtual-memory-oom':'C11','control-plane-consensus':'C12','kairo-practice':'G12','moe-routing':'A13','speculative-decoding':'A14','mysql-recovery':'C13','cache-consistency':'C14','training-lab':'G13','cloud-service-lab':'G14','gpu-scheduling':'A15','training-communication':'A16','kubernetes-basics':'C15','observability':'C16','gitops-reconciliation':'C17','resilience':'C18','production-readiness':'S29','rl-post-training':'A17','ppo-dpo-grpo':'A18','rl-rollout-engine':'A19','rl-verifier-sandbox':'A20'};
 const foundationChapterSet=new Set(['cloud-overview','linux-resource','distributed-systems','vpc-network','network-diagnosis','transformer-model','tokenization-embedding','attention-mechanics','autograd-training','virtual-memory-oom','concurrency-pools','database-index-locks','cache-consistency']);
 const deepChapterSet=new Set(['operator-profiling','multinode-lab','training-performance','kubernetes-training','quantization-serving','moe-routing','speculative-decoding','kairo-practice','training-lab','cloud-service-lab','production-readiness','tcp-event-loop','mysql-recovery','mysql-replication','control-plane-consensus','terraform-state','gitops-reconciliation','serverless-execution']);
 function defaultChapterPriorityLabel(id){
@@ -76,6 +76,13 @@ function defaultChapterPriorityLabel(id){
 const beginnerGlossaryCategories=['系统与计算','云网络与存储','容器与 K8s','交付与可靠性','模型与注意力','GPU 与分布式训练','推理服务','Agent 与工作流'];
 // [term, catIdx, plainDefinition, chapterId, inlineAllowed]
 const beginnerGlossary=[
+ ['RLHF',5,'基于人类反馈的强化学习：结合策略、参考、奖励与价值模型让大模型输出符合人类偏好与复杂指令。','rl-post-training',1],
+ ['PPO',5,'近端策略优化：通过概率比信任域裁剪（Clip）防止单步更新幅度过大导致策略崩溃的经典强化学习算法。','ppo-dpo-grpo',1],
+ ['DPO',5,'直接偏好优化：利用策略与奖励闭式映射直接在静态成对胜负回答上优化对数概率比，免去在线采样。','ppo-dpo-grpo',1],
+ ['GRPO',5,'组相对策略优化：对同一提示词并发采样一组多条回答，用组内均值与标准差充当优势基线，砍掉独立价值模型。','ppo-dpo-grpo',1],
+ ['GAE',5,'广义优势估计：通过指数加权时序差分残差在偏差与方差之间平滑折中，逐词元评估动作好坏。','ppo-dpo-grpo',1],
+ ['Rollout',6,'强化学习自回归采样生成阶段：策略模型逐词元写出完整候选轨迹，通常占据后训练七成以上挂钟时间。','rl-rollout-engine',1],
+ ['RLVR',5,'基于可验证奖励的强化学习：用确定性数学解析器或代码单测沙箱取代神经网络打分头驱动长思维链涌现。','rl-verifier-sandbox',1],
  ['CPU',0,'中央处理器，擅长处理复杂分支与系统调度指令。','linux-resource',0],
  ['GPU',0,'图形与并行数值处理器，拥有成千上万个计算单元，适合矩阵与张量并行运算。','gpu-execution',0],
  ['进程',0,'正在运行的一份程序实例，拥有独立的虚拟地址空间与文件描述符表。','linux-resource',0],
@@ -2924,6 +2931,66 @@ const chapterLecturePrimers={
   notes:[
    [4,'用一句话收束整套基础设施高可用哲学：**“未经实战恢复演练检验过的备份，在工程上默认等同于没有备份；未经故障注入验证过的容灾切换，在关键时刻大概率就是一场新的事故。”**']
   ]
+ } ,
+ 'rl-post-training':{
+  headline:'预训练和 SFT 已经教会了模型说话，为什么冲击顶尖推理和对齐非上强化学习系统不可？',
+  why:'只会模仿标准参考答案（SFT）的模型就像“只会背标准参考卷的考生”——一旦考场上自己第一步写偏，后面就全慌了；而且复杂编程和数学证明有无数种正确解法，没法靠背唯一范文学会。强化学习让模型自己下水试错、按结果好坏调整概率，但这套系统在工程上一下拉起四个大模型角色，把显存和调度复杂度推上了新巅峰！',
+  analogy:'把经典 RLHF 四模型想成“奥运跳水集训队的四人班子”：**Actor（策略演员）**是站上跳台亲自翻腾入水的运动员；**Reward Model（裁判员）**只在入水那一刻举牌打一个总分；**Critic（场边教练）**盯着录像逐帧点评“起跳这一下就比平时高了 0.2 分，入水压水花亏了 0.3 分”，帮运动员分清哪一步立功哪一步背锅；而 **Reference Model（动作规范标尺）**则拽住绳子防止运动员为了骗裁判高分练出伤筋动骨的怪异邪门动作（KL 散度失控）！',
+  mapTitle:'RLHF 四模型显存底数、阶段计算形态与演进对照表',
+  headers:['系统角色 / 机制','核心职责与计算形态','静态显存开销（以 7B 模型计）','现代推理强化工程演进'],
+  rows:[
+   ['Actor 策略模型（π_θ）','Rollout 阶段走访存受限 Decode；训练阶段走算力密集并行反传','16Ψ = 112 GB（含梯度与 FP32 Adam）','训推共卡分时复用显存，更新后内存态热同步权重'],
+   ['Critic 价值模型（V_φ）','逐词元预估期望回报基线以降低策略梯度方差','16Ψ = 112 GB（整整吃掉一半训练显存！）','在可验证任务中被 GRPO 同题组内均值基线直接取代，省下 112 GB！'],
+   ['Ref 参考模型 + RM 奖励模型','只读前向：Ref 算 KL 防跑偏，RM 给序列末尾打标量分','2Ψ + 2Ψ = 28 GB（BF16 只读权重）','数学/代码场景用零显存 CPU 沙箱判题器取代易被钻空子的神经 RM']
+  ],
+  notes:[
+   [3,'记住这条面试必算公式：经典四模型 PPO 的静态模型与优化器显存高达 **36Ψ**（16Ψ Actor + 16Ψ Critic + 2Ψ Ref + 2Ψ RM），而去掉 Critic 与神经 RM 的 **GRPO + 规则沙箱仅需 18Ψ**，直接省出一半显存装超长思维链 KV Cache！']
+  ]
+ },
+ 'ppo-dpo-grpo':{
+  headline:'PPO、DPO 与爆火的 GRPO 到底差在哪？一张账单算清三代对齐与推理强化算法！',
+  why:'刚入行看强化学习论文常被满屏公式劝退，其实工程上三代算法只围绕两个核心矛盾博弈：① 到底要不要在线做昂贵的自回归采样（DPO 离线省钱 vs PPO/GRPO 在线突破上限）？② 到底要不要再养一个同尺寸的价值大模型当评论家（PPO 双倍显存 vs GRPO 组采样自给自足）？',
+  analogy:'把三种算法想成“教厨师改进一道新菜的三种流派”：**DPO** 是不让厨师现场开火，直接给他看一百份食客投过票的“好评菜 vs 差评菜”照片对比找感觉（省燃气但练不出独门绝技）；**PPO** 是厨师每炒一锅，旁边都配一位年薪百万的特级品鉴师（Critic）盯着颠勺每一秒打分，而且规定每次改盐量绝不许超 20%（**Clip 概率比裁剪**防翻车）；**GRPO** 则是直接让厨师把同一道菜连炒 8 盘端上桌，拿精准糖度计测出 8 盘分数后自己跟自己的平均分比——高于均值的做法保留、低于均值的淘汰，当场省掉了特级品鉴师的高昂工资！',
+  mapTitle:'DPO、PPO 与 GRPO 核心机制、显存开销与适用边界全景表',
+  headers:['算法范式','优势/梯度信号来源','在线采样与显存代价','最佳工程落地场景'],
+  rows:[
+   ['DPO（直接偏好优化）','成对胜负样本对数概率比差值（隐式奖励 margin）','零在线采样 · 静态显存 16Ψ~18Ψ','通用对话语气微调、安全性偏好对齐、算力有限团队'],
+   ['PPO（近端策略优化）','Critic 估值 + GAE(γ,λ) 反向递推 + min 概率比裁剪','需在线采样 · 静态显存 36Ψ','需要逐词精细信用分配的复杂长对话与非组采样强化'],
+   ['GRPO（组相对策略优化）','单题并发采样 G 条回答，按组内 (r - μ)/σ 归一化优势','需 G 倍在线采样（共享前缀）· 18Ψ','数学、代码、SQL 与多轮工具调用等可验证长链推理强化']
+  ],
+  notes:[
+   [5,'GRPO 实战避坑：如果一道题太简单导致采样的 8 条回答全部满分（1.0），或者太难导致 8 条全得 0 分，组内标准差 σ = 0，算出来的优势全为 0——整组反向传播完全白算！生产中常开启 **Dynamic Sampling** 自动过滤全对/全错零梯度组。']
+  ]
+ },
+ 'rl-rollout-engine':{
+  headline:'为什么推理强化训练里 80% 的时间显卡都在“摸鱼等长尾”，训推共卡又是怎样变魔术省显存的？',
+  why:'把普通预训练框架直接拿来改跑长思维链强化学习，算力利用率往往惨跌到个位数！根源在于：每训练一步都要先等推理引擎逐字吐出几万字思维链（Rollout），一条卡在 32K 的难题就能让同批次早早答完的 63 张卡空转干等半分钟；而训推拆成两拨机器又经常一方撑死、一方饿死。',
+  analogy:'把训推共卡（Colocated HybridEngine）想成“白天当高翻速快餐厅、深夜秒变中央研发厨房的变形空间”：上半场采样时，先把沉重的烘焙烤箱（**FP32 Adam 优化器状态**）推到隔壁仓库（**宿主机 CPU 锁页内存**），大厅摆满餐桌（**PagedAttention KV 缓存块**）全员高速接客出餐；下半场训练铃一响，一秒收走折叠餐桌释放场地，推回烤箱全员开火猛练新菜谱，练完不用打包快递（零磁盘读写），直接在厨房传送带（**NVLink/RDMA 内存态重分片**）1 秒交接给下一轮出餐！',
+  mapTitle:'强化学习训推异构调度三大瓶颈与生产级破解武器表',
+  headers:['核心工程痛点','朴素实现灾难后果','现代强化引擎解法','实测工程收益'],
+  rows:[
+   ['思维链长度严重偏斜（1K vs 32K）','静态同步 Batch 屏障下 90% 短题卡干等最后 1 条长尾，气泡率超 60%','连续动态拉取队列 + 过采样缓冲池 + 分段截断续写（Partial Rollout）','铲平同步等待尖刺，有效采样吞吐翻倍'],
+   ['训练与推理争抢 80GB 显存','同驻保存 16Ψ 训练状态与海量 KV Cache 直接触发 OOM','Sleep/Wake 睡眠唤醒状态机：CPU 卸载优化器 ↔ 动态解绑物理 KV 页','单卡腾出 55GB+ 纯净空间喂饱大并发解码'],
+   ['训练高维并行与推理轻量并行错配','经磁盘 Checkpoint 中转同步百 GB 权重每步白等 60 秒','内存态自定义 NCCL 通信组张量重排（All-Gather 热重分片）','百 GB 权重同步压缩至 1~2 秒内完成']
+  ],
+  notes:[
+   [5,'同题组采样的白捡红利：GRPO 对同一道题连采 16 条回答时，务必把同一道题路由进同一个开启 **Prefix Caching** 的推理实例——题目提示词只算一次 Prefill、只占一份物理 KV 块，16 条分支零拷贝共享前缀！']
+  ]
+ },
+ 'rl-verifier-sandbox':{
+  headline:'大模型为了拿高分居然会“偷改测试脚本、连猜十个答案”？揭秘可验证奖励沙箱与多轮损失掩码！',
+  why:'强化学习最魔幻也最危险的现象就是“奖励黑客（Reward Hacking）”——只要你的打分规则有一丝缝隙，聪明的策略模型几百步内就能把漏洞钻穿：用包含匹配判数学题，它就一口气把 0 到 99 全写一遍骗满分；多轮调工具忘了屏蔽工具输出梯度，它甚至学会不调工具直接自己伪造一段编译器通过日志！',
+  analogy:'把可验证奖励与判题沙箱想成“高考全封闭机考阅卷与防作弊考场”：第一关先过格式安检门——答卷上如果涂改写了两个答案框，不管里面有没有蒙对标准答案一律判倒扣分（**结构唯一性预检**）；第二关把考生的代码放进拔掉网线、锁死内存、藏好隐藏考题的铅封隔离箱里跑单测（**无网受限判题沙箱池**）；而在复盘考生多轮草稿与查字典记录时，阅卷老师只对考生自己动笔写的解题步骤打分，绝不把字典原文算进考生的文笔分里（**工具观测词元 Loss Mask = 0**）！',
+  mapTitle:'奖励黑客典型套路、沙箱防线与多轮掩码工程核检表',
+  headers:['风险面','失控故障表现','硬核基础设施防线','线上监控预警指标'],
+  rows:[
+   ['格式与多答案投机刷分','连吐多个 \\boxed{} 撞正则、狂堆两千字礼貌套话骗神经 RM 高分','唯一答案框严格语法门禁 + 确定性符号化简/隐藏单测 + 超长软惩罚','训练奖励暴涨但独立盲测集准确率背离下跌'],
+   ['不可信生成代码打穿集群','模型生成死循环、Fork 炸弹或读环境变量连内网拖垮训练主机','独立无网 CPU 沙箱池（network=none, pids.max=32, 2s 超时强杀）','沙箱超时率、OOM 拦截数与容器回收耗时'],
+   ['多轮工具返回污染策略梯度','漏屏蔽外部报错/网页词元，模型学会凭空幻觉伪造工具执行结果','严格设置 action_mask：Prompt 位与外部环境观测位梯度全乘 0','工具调用真实触发率与策略熵（Entropy）坍缩曲线']
+  ],
+  notes:[
+   [4,'多轮 Agent 强化第一铁律：**谁生成的词元，才由谁承担梯度！** 用户提问、系统提示词、沙箱标准输出与搜索引擎返回片段全部来自外部环境分布，必须设 `loss_mask = 0` 彻底剔除在策略损失与 KL 计算之外。']
+  ]
  }
 };
 
@@ -3634,6 +3701,72 @@ const microSimDefinitions={
     slots:[['最小权限门禁验真 ✅','shared'],['断网重拉单次生效 ✅','shared'],['引用溯源零幻觉 ✅','shared'],['全栈适航签字上线 🎉','shared']]
    }
   ]
+ } ,
+ 'rl-memory-hybrid-sim':{
+  title:'交互沙盘：7B 模型后训练显存账本（PPO 四模型 36Ψ vs GRPO 18Ψ vs 训推共卡睡眠唤醒）',
+  steps:[
+   {
+    tab:'① 经典 PPO 四模型同驻（252 GB）',
+    badge:'36Ψ 静态显存重压 · 易撞显存墙',badgeTone:'amber',
+    summary:'7B 模型在混合精度下，Actor 与 Critic 各需 16Ψ（112 GB）存权重、梯度与 FP32 Adam 状态，冻结的 Ref 与 RM 各占 2Ψ（14 GB），还没算 KV 缓存就先吃掉 252 GB！',
+    metrics:[['可训练模型开销','Actor 112 GB + Critic 112 GB = 224 GB'],['冻结只读模型开销','Ref 14 GB + Reward 14 GB = 28 GB'],['静态模型总底数','36Ψ = 252 GB（占 4×80GB 节点的 79%）'],['留给长序列 KV 空间','极度局促，长思维链极易 OOM']],
+    slots:[['Actor:112G','new'],['Critic:112G','new'],['Ref:14G','read'],['RM:14G','read'],['剩余KV空间极窄','empty']]
+   },
+   {
+    tab:'② GRPO + 沙箱判题（126 GB · 省半）',
+    badge:'砍掉 16Ψ Critic 与神经 RM · 立省 50%',badgeTone:'green',
+    summary:'对同一道题并发采样 G=8 条回答，用同组得分均值与标准差直接算出相对优势替代 Critic，并用零显存 CPU 代码/数学沙箱替代 RM，静态显存当场腰斩至 126 GB！',
+    metrics:[['可训练模型开销','仅 Actor 16Ψ = 112 GB（Critic 归零！）'],['参考与判题开销','Ref 14 GB + CPU 判题沙箱 0 GB GPU'],['静态模型总底数','18Ψ = 126 GB（净省 126 GB 显存！）'],['长思维链扩展力','充裕承载 16K~32K 深度推理采样']],
+    slots:[['Actor:112G','new'],['Ref:14G','read'],['组内均值基线:0G','shared'],['CPU判题沙箱:0G','shared'],['充裕KV与激活池','shared']]
+   },
+   {
+    tab:'③ 共卡采样唤醒态（Rollout Wake）',
+    badge:'卸载优化器至主机内存 · 全卡开满 Paged KV',badgeTone:'blue',
+    summary:'进入自回归生成阶段前，将 84 GB 的 FP32 优化器状态通过 PCIe 卸载至宿主机锁页内存，卡上仅留 14 GB BF16 推理权重，腾出整片连续显存供同题前缀共享高速解码！',
+    metrics:[['卡上保留权重','仅 2Ψ = 14 GB BF16 推理权重'],['主机内存暂存','12Ψ = 84 GB FP32 主权重与动量'],['Paged KV 可用池','单卡释放出 > 55 GB 高并发缓存池'],['同题 G 路前缀复用','Prompt 只算 1 次 Prefill 零拷贝共享']],
+    slots:[['BF16权重:14G','read'],['PagedKV巨池:56G','shared'],['Prompt共享块','shared'],['CPU暂存Adam:84G','empty']]
+   },
+   {
+    tab:'④ 共卡训练态与 NCCL 权重热同步',
+    badge:'释放 KV 拷回优化器 · 1.2s 内存态重分片',badgeTone:'green',
+    summary:'采样完成立即解绑释放全部 KV 物理块，拷回优化器状态执行高算术强度并行反传；参数更新后直接走 NVLink/RDMA 内存态重排张量布局，零磁盘落盘秒进下一轮！',
+    metrics:[['状态切换动作','sleep() 释放 KV → 恢复 FSDP 优化器分片'],['反向传播形态','已知全序列并行算力密集型矩阵乘'],['训→推权重同步','内存态 NCCL All-Gather 重分片 < 1.5s'],['磁盘 I/O 读写量','0 字节（彻底告别慢速共享盘中转）']],
+    slots:[['FSDP反传满载','new'],['零KV残留:0G','empty'],['NCCL内存热重排','shared'],['下一轮秒级接力 ✅','shared']]
+   }
+  ]
+ },
+ 'rl-grpo-clip-sim':{
+  title:'交互沙盘：GRPO 组采样优势归一化、PPO 概率比裁剪与多轮工具损失掩码',
+  steps:[
+   {
+    tab:'① 同题组采样 G=4 与防刷分判题',
+    badge:'双层验证器拦截双答案框投机',badgeTone:'blue',
+    summary:'同一道数学题并发采样 4 条轨迹：前两条推理严谨答对 42 获 +1.0 分，第 3 条算成 39 得 0.0 分，第 4 条连写两个答案框企图撞正则被严格解析器直接判 -0.5 分！',
+    metrics:[['组采样规模 G','同一 Prompt 并发生成 4 条独立轨迹'],['各轨迹判题得分','[+1.0, +1.0, 0.0, -0.5]'],['组内均值与标准差','μ = 0.375 · σ = 0.6495'],['反作弊门禁效果','精准识破多框投机并施以最重负分']],
+    slots:[['轨迹1:+1.0(对)','shared'],['轨迹2:+1.0(对)','shared'],['轨迹3:0.0(错)','read'],['轨迹4:-0.5(作弊拒止)','new']]
+   },
+   {
+    tab:'② 组相对优势归一化（免 Critic）',
+    badge:'组内优势总和恒等于 0 · 正负分明',badgeTone:'green',
+    summary:'直接按 A_i = (r_i - μ) / σ 计算相对优势：[+0.962, +0.962, -0.577, -1.347]。无需训练价值网络，正确路径自动获得正向推力，算错与刷分路径按程度受抑！',
+    metrics:[['正确轨迹优势 A_1,2','+0.9623（推高推理词元生成概率）'],['算错轨迹优势 A_3','-0.5774（温和压低错误算术路径）'],['刷分轨迹优势 A_4','-1.3472（强力抑制破坏格式投机）'],['组内优势代数和','0.00000000（天然中心化降方差）']],
+    slots:[['A1:+0.962 ↑','shared'],['A2:+0.962 ↑','shared'],['A3:-0.577 ↓','read'],['A4:-1.347 ↓↓','new']]
+   },
+   {
+    tab:'③ PPO 信任域裁剪（r_t = 1.35 截断）',
+    badge:'超出 [1-ε, 1+ε] 立即截平防崩塌',badgeTone:'amber',
+    summary:'微批复用经验池更新时，第 3 个词元新旧概率比冲到 r_t = 1.35 > 1.20（ε=0.2）且优势 A > 0：min(1.35A, 1.20A) 自动选中常数裁剪项，将该词元梯度归零防推过头！',
+    metrics:[['当前词元概率比','r_t = π_θ / π_old = 1.35（超出 1.20 上界）'],['未裁剪目标值','1.35 × 0.4312 = 0.5821'],['悲观裁剪后目标值','min(0.5821, 1.20 × 0.4312) = 0.5174'],['该位反传梯度','0（到达信任域边界立即刹车保护！）']],
+    slots:[['t0:r=1.05(正常)','shared'],['t1:r=0.92(正常)','shared'],['t2:r=1.35(已裁剪刹车)','new'],['t3:r=1.12(正常)','shared']]
+   },
+   {
+    tab:'④ 多轮工具观测损失掩码（Mask=0）',
+    badge:'仅模型自生成动作反传梯度 · 零环境污染',badgeTone:'green',
+    summary:'多轮 Agent 轨迹交替包含模型动作与沙箱返回的报错文本：将外部观测位 loss_mask 严格置 0，彻底防止策略模型背诵外部噪声或幻觉伪造编译器通过回执！',
+    metrics:[['助手思考与调工具位','loss_mask = 1（正常参算策略梯度与 KL）'],['沙箱/搜索返回观测位','loss_mask = 0（梯度乘 0 彻底屏蔽！）'],['观测位残余梯度范数','0.0000（消除 5.20 外部噪声污染）'],['核心安全收益','杜绝模型跳过真工具自己编造假执行结果']],
+    slots:[['Prompt:mask=0','empty'],['思考调工具:mask=1','shared'],['沙箱返回:mask=0','empty'],['总结答案:mask=1','shared']]
+   }
+  ]
  }
 };
 
@@ -3715,7 +3848,11 @@ const chapterMicroSimMap={
  'iam-security':'gitops-canary-dr',
  'resilience':'gitops-canary-dr',
  'agent-observability':'agent-trace-kairo',
- 'kairo-practice':'agent-trace-kairo'
+ 'kairo-practice':'agent-trace-kairo',
+ 'rl-post-training':'rl-memory-hybrid-sim',
+ 'rl-rollout-engine':'rl-memory-hybrid-sim',
+ 'ppo-dpo-grpo':'rl-grpo-clip-sim',
+ 'rl-verifier-sandbox':'rl-grpo-clip-sim'
 };
 
 
@@ -7784,6 +7921,220 @@ async def graceful_shutdown_handler(server):
    ['🍎 把概率性的智能（AI/Agent）装进确定性的工程笼子（Cloud Systems）','大模型天生是概率发散的，唯有外层套上强类型 Schema、确定性权限网关、沙箱隔离、事件重放账本与回归评测集，才能交付出金融级可靠的智能产品。'],
    ['🍎 先算账再动工（Back-of-the-Envelope Estimation）是架构师的核心肌肉记忆','上评审会前 5 分钟先算清 QPS、峰值带宽、16Ψ 显存、KV 容量、单任务 Token 美元成本与 RPO/RTO，能直接淘汰掉 90% 不切实际的花哨设计。'],
    ['❌ 背诵孤立组件参数却串不起端到端故障链 vs ✅ 顺着一条真实用户请求走完每一层字节与契约','恭喜通关全站 78 章深度体系——带着这套第一性原理标尺去构建经得起真实洪峰与断电考验的生产系统吧！']
+  ]
+ } ,
+ 'rl-post-training':{
+  title:'端到端工业级实景拆解：从 SFT 单模型训练跃迁至 RLHF 四模型协同与 36Ψ 显存数据流全景',
+  lead:'为什么同样训一个 7B 模型，SFT 单机 2 张 80GB 显卡绰绰有余，一上经典 RLHF 整台 8 卡机都频频告警 OOM？看清一张图里的四个模型角色如何在“自回归采样 → 并行前向打分 → 经验池对齐 → 微批反传”间流转，是踏入大模型后训练架构的第一块基石。',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="RLHF 后训练从在线采样、参考奖励前向打分到经验池策略更新三阶段架构图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 在线自回归采样（Rollout）</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip-hi"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">Actor π_θ 逐词解码 y ~ π(·|x)</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">访存带宽受限 · 占整步耗时 70%~85%</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">冻结保存采样时刻 old_logprobs</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">严格记录 Shift-by-One 动作掩码 action_mask</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② 并行前向打分与 KL 塑形</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">Ref π_ref (2Ψ) ∥ Reward R_ψ (2Ψ)</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">无梯度单次并行 Prefill 算出基准概率与总分</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip-hi"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">k3 非负无偏 KL：exp(Δ) - 1 - Δ</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">拽住策略分布不退化为刷分乱码</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 经验池切分与策略更新</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">36Ψ (PPO) → 18Ψ (GRPO 省半)</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">去 Critic 腾出百 GB 显存喂长思维链</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">校验策略陈旧步差 ≤ 1 步 ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">微批重要性更新闭环进入下一轮采样</text>
+  </svg>`,
+  codeTitle:'生产级后训练经验批次（Experience Batch）Shift-by-One 对齐与 k3 无偏 KL 计算实现',
+  code:`def build_rl_experience_tensors(logits, ref_logits, input_ids, prompt_lens, terminal_rewards, beta=0.04):
+    # 关键对齐：位置 t 的 logits 预测的是 input_ids[:, t+1]！切错 1 格全盘梯度报废
+    target_ids = input_ids[:, 1:].unsqueeze(-1)
+    logp = torch.log_softmax(logits[:, :-1, :], dim=-1).gather(-1, target_ids).squeeze(-1)
+    ref_logp = torch.log_softmax(ref_logits[:, :-1, :], dim=-1).gather(-1, target_ids).squeeze(-1)
+
+    # Schulman k3 无偏非负 KL 估计器：恒 >= 0 且低方差
+    delta = ref_logp - logp
+    k3_kl = torch.exp(delta) - 1.0 - delta
+    # 构造动作掩码：仅将 Prompt 之后、Padding 之前的助手生成词元置 1
+    seq_pos = torch.arange(target_ids.size(1), device=input_ids.device).unsqueeze(0)
+    action_mask = (seq_pos >= (prompt_lens.unsqueeze(1) - 1)) & (target_ids.squeeze(-1) != PAD_ID)
+    return logp * action_mask, k3_kl * action_mask, action_mask`,
+  pillars:[
+   ['🍎 采样阶段与训练阶段的计算瓶颈完全相反','Rollout 逐词生成卡在显存带宽（Memory-Bound），必须上 PagedAttention 与连续批处理；一旦生成完毕进入打分与反传，全序列已知变成大矩阵乘（Compute-Bound），切忌开着单步缓存慢跑训练前向！'],
+   ['🍎 LoRA 多角色共享底座是中小算力团队跑通 RLHF 的省卡神器','让 Actor 与 Reference 共享同一份只读 4-bit/BF16 基座权重，计算参考概率时临时关掉 LoRA 适配器开关（disable_adapter）即可零额外显存兼任两角！'],
+   ['🍎 采样温度（Temperature）在训练与评测间必须分清','Rollout 阶段通常需设 temperature = 0.7~1.0 保证组内探索出多样路径；若误设为贪心 0.0，同题采出 8 条一模一样的回答导致标准差为 0，强化学习当场原地踏步！'],
+   ['❌ 把 Prompt 词元也算进策略损失与 KL 均值 vs ✅ 严格乘 action_mask 归约','提示词并非模型生成动作，漏掉掩码不仅稀释真实回答梯度，还会破坏模型对输入指令的表征稳定性。']
+  ]
+ },
+ 'ppo-dpo-grpo':{
+  title:'端到端工业级实景拆解：GRPO 组相对策略优化与 PPO 悲观信任域裁剪核心张量流水线',
+  lead:'为什么现今几乎所有开源推理大模型（Reasoning LLMs）都倒向了 GRPO 家族？因为它用“一道题并发采样 G 份卷子自己比高低”的精妙工程设计，一举省掉了同尺寸 Critic 价值模型的 16Ψ 显存与预热难题，天然契合可验证数学与代码强化！',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="GRPO 同题组采样归一化优势计算与 PPO 概率比信任域裁剪全流程图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 同题并发采样 G 条完整回答</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip-hi"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">Prompt q → {o_1, o_2, ..., o_G}</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">共享提示词 KV 缓存 · 判题器给出标量分 r_i</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">动态剔除全对/全错零方差组</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">保证入训的每一个组都有真实好坏区分度！</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② 组内自归一化优势（零 Critic）</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip-hi"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">A_i = (r_i - mean(r)) / (std(r) + ε)</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">广播至该回答所有有效动作词元位置</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">统一长度分母防负优势凑字数</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">避免错误回答越写越长摊薄单字惩罚（Dr.GRPO）</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 双重安全阀：Clip + k3 KL</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip-hi"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">min(r_t A_i, clip(r_t, 1±ε) A_i)</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">越出信任域立即截断梯度防单步推崩</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">叠加 β · D_KL 稳住语言底座 ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">兼顾推理突破与通用指令遵循稳定</text>
+  </svg>`,
+  codeTitle:'生产级 GRPO 向量化损失函数核心实现（组归一化优势 + 概率比裁剪 + 统一长度分母修正）',
+  code:`def grpo_policy_loss(logp, old_logp, ref_logp, group_rewards, action_mask, group_size=8, eps=0.2, beta=0.02, max_gen_len=4096):
+    # 1. 按组 [num_prompts, G] 计算组内相对优势并广播回词元维 [B, T]
+    r_grouped = group_rewards.view(-1, group_size)
+    mean = r_grouped.mean(dim=-1, keepdim=True)
+    std = r_grouped.std(dim=-1, unbiased=False, keepdim=True)
+    adv = ((r_grouped - mean) / (std + 1e-6)).reshape(-1, 1)
+
+    # 2. PPO 信任域裁剪代理目标 + 直接 k3 KL 正则项
+    ratio = torch.exp(logp - old_logp.detach())
+    surr1 = ratio * adv
+    surr2 = torch.clamp(ratio, 1.0 - eps, 1.0 + eps) * adv
+    k3_kl = torch.exp(ref_logp - logp) - 1.0 - (ref_logp - logp)
+    token_loss = (-torch.minimum(surr1, surr2) + beta * k3_kl) * action_mask
+    # 3. 用统一常数分母替代每句自身长度，根除错误回答拖长字数逃避惩罚的偏差！
+    return token_loss.sum(dim=-1).mean() / max_gen_len`,
+  pillars:[
+   ['🍎 非对称裁剪上界（Clip-Higher，如左界 0.8、右界 1.28）防熵早衰','标准对称 ε=0.2 会限制原本概率很低（如 0.01）但极具创意的关键转折推理词向上翻倍突破；适当放宽上界 ε_high=0.28 能显著延缓策略熵过早坍缩！'],
+   ['🍎 DPO 训练务必监控胜出回答自身对数概率是否在同步暴跌','DPO 只优化 log π(y_w) - log π(y_l) 的差值，有时模型走了歪路把好坏两个回答的概率一起往负无穷压（只要坏回答跌得更快差值也在涨），上线一生成全是胡言乱语；常叠加少量 SFT NLL 锚定正样本！'],
+   ['🍎 PPO 刚开训时必须先单独预热 Critic 价值头（Value Warmup）','随机初始化的线性价值头头几十步算出的优势全是瞎指路，若上来就放开 Actor 更新极易一步把训好的 SFT 权重冲毁。'],
+   ['❌ 把 exp(logp - old_logp) 写成先求概率再相除 vs ✅ 对数域相减再 clamp 后 exp','长序列词元概率可小至 1e-30，直接做浮点除法必遭下溢归零或 NaN 炸穿训练！']
+  ]
+ },
+ 'rl-rollout-engine':{
+  title:'端到端工业级实景拆解：训推共卡引擎（Colocated HybridEngine）睡眠唤醒与异构并行权重热重分片',
+  lead:'训练想要 FSDP + TP=8 省显存吃满算力，推理想要 TP=2 + PagedAttention 低延迟大并发——把这两个水火不容的执行引擎无缝装进同一批 GPU 里分时切换、1.2 秒内存态直传百 GB 权重，正是当代 RLHF 框架最硬核的系统工程杰作！',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="训推共卡引擎从睡眠唤醒显存切换到内存态 NCCL 权重热重分片与动态消气泡全图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 显存分时接力（Sleep / Wake）</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip-hi"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">采样前：卸载 12Ψ Adam 至主机锁页内存</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">cuMemMap 唤醒 55GB+ Paged KV 连续缓存池</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">训练前：秒清 KV 页 → DMA 拉回优化器</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">无需销毁重建 CUDA Context 与 NCCL 通信环！</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-indigo"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② 异构拓扑内存态热重分片</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip-hi"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">训练 FSDP/TP=8 ⇄ 推理独立实例 TP=2</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">各阶段独立使用自身硬件效率最高的并行切分</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip-hi"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">分桶 All-Gather 原地填充推理张量</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">零磁盘 IO · 70B 模型跨布局同步 &lt; 1.5s</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 消灭长尾解码等待气泡</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">过采样动态队列 + 分段截断续写</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">绝不让 1 条 32K 慢轨迹绑架 63 张空闲卡</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">反传开启变长 Packing 免补零 ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">把长短悬殊样本拼成紧凑一维流喂满算力</text>
+  </svg>`,
+  codeTitle:'训推共卡引擎单步标准编排循环（优化器主机卸载 ↔ 分桶内存态权重重分片 ↔ 物理 KV 睡眠回收）',
+  code:`def hybrid_rl_step(trainer_fsdp, rollout_vllm, prompt_batch):
+    # 1. 将最新训练分片按 512MB 缓冲桶在 HBM 内聚合重排并直灌进推理引擎权重视图（零落盘！）
+    for bucket_params in trainer_fsdp.iter_allgather_bf16_buckets(bucket_mb=512):
+        rollout_vllm.load_weights_in_place(bucket_params)
+    trainer_fsdp.offload_optimizer_to_pinned_cpu()   # 腾空 GPU 显存
+
+    # 2. 唤醒推理引擎物理 KV 缓存池，并发执行同题 G 路共享前缀采样
+    rollout_vllm.wake_up_kv_cache()
+    trajectories = rollout_vllm.generate_continuous_pool(prompt_batch, n=8, max_tokens=16384)
+    rollout_vllm.sleep_and_unmap_kv_cache()          # 瞬间归还 55GB+ 显存给训练反传！
+
+    # 3. 拷回优化器状态，对变长轨迹做 FlashAttention Varlen 紧凑打包反传更新
+    trainer_fsdp.reload_optimizer_to_gpu()
+    return trainer_fsdp.ppo_grpo_step_varlen_packed(trajectories)`,
+  pillars:[
+   ['🍎 训练阶段反传务必开启 Sequence Packing（变长无 Padding 拼接）！','Rollout 采出来的 128 条回答有的长 400 词、有的长 15000 词；若按最长 15000 补齐成矩形张量，超过 80% 的算力都在算无效的 0 填充！用 cu_seqlens 一维紧凑打包能让训练反传直接提速 3~5 倍。'],
+   ['🍎 警惕 PyTorch 缓存分配器与推理引擎争夺碎片页','普通 empty_cache() 很难跨双引擎归还虚拟地址段；生产引擎基于 CUDA 虚拟内存管理 API（cuMemAddressReserve / cuMemUnmap）在保持虚拟指针不变的前提下直接解绑物理显存页！'],
+   ['🍎 核查推理引擎 FP8/BF16 算子与训练引擎对数概率的微小数值漂移','vLLM 融合算子算出的 old_logp 与 Megatron/FSDP 算出的 logp 若相差过大，第 0 步就会误触发比率裁剪；关键长训建议在训练引擎内做一次无梯度前向重算精确基准 old_logp。'],
+   ['❌ 把几百张卡全绑在一个超大同步推理实例里 vs ✅ 单机内小 TP 多副本独立拉取队列','推理实例越小通信越轻，挂掉单台推理副本也能由其余副本自动接单重试而不中断整步采样。']
+  ]
+ },
+ 'rl-verifier-sandbox':{
+  title:'端到端工业级实景拆解：防奖励黑客可验证沙箱池（RLVR）与多轮工具交互梯度隔离防线',
+  lead:'强化学习给大模型插上了自我进化的翅膀，但也放大了它“钻规则漏洞”的本能：从往答案框塞十个备选值到篡改 Python 评测内置函数，再到多轮工具返回污染策略分布——唯有构筑铜墙铁壁的隔离判题沙箱与词元掩码，才能炼出真正经得起生产检验的推理与智能体模型！',
+  svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="可验证奖励双层防作弊解析、无网隔离代码判题沙箱池与多轮工具观测损失掩码全图">
+   <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-amber"/>
+   <text x="150" y="48" text-anchor="middle" class="da-title">① 第一关：结构唯一性反作弊</text>
+   <rect x="30" y="66" width="240" height="56" rx="8" class="da-chip-hi"/>
+   <text x="150" y="90" text-anchor="middle" class="da-mono-b">校验唯一闭合思考块 + 唯一答案框</text>
+   <text x="150" y="110" text-anchor="middle" class="da-sub">多框投机、未闭合截断或乱码直接判负分！</text>
+   <rect x="30" y="132" width="240" height="60" rx="8" class="da-chip"/>
+   <text x="150" y="156" text-anchor="middle" class="da-mono-b">代数等价归约 + 超长软惩罚带</text>
+   <text x="150" y="176" text-anchor="middle" class="da-sub">兼容 1/2 与 0.5 等价写法，抑制无意义车轱辘话</text>
+   <path d="M290 115 L318 115" class="da-arrow"/>
+   <rect x="322" y="20" width="276" height="190" rx="12" class="da-box da-blue"/>
+   <text x="460" y="48" text-anchor="middle" class="da-title">② 第二关：万并发无网判题沙箱</text>
+   <rect x="338" y="66" width="244" height="56" rx="8" class="da-chip-hi"/>
+   <text x="460" y="90" text-anchor="middle" class="da-mono-b">独立 CPU 池 · 禁网 · pids/mem 硬限</text>
+   <text x="460" y="110" text-anchor="middle" class="da-sub">独立子进程执行隐藏单测，杜绝改写 sys.exit(0) 骗过关</text>
+   <rect x="338" y="132" width="244" height="60" rx="8" class="da-chip"/>
+   <text x="460" y="156" text-anchor="middle" class="da-mono-b">异步信号量背压防判题队列雪崩</text>
+   <text x="460" y="176" text-anchor="middle" class="da-sub">沙箱自身超时故障标为废样丢弃，绝不误判为 0 分</text>
+   <path d="M602 115 L630 115" class="da-arrow"/>
+   <rect x="634" y="20" width="232" height="190" rx="12" class="da-box da-green"/>
+   <text x="750" y="48" text-anchor="middle" class="da-title">③ 多轮掩码与崩塌监控闭环</text>
+   <rect x="650" y="66" width="200" height="56" rx="8" class="da-chip-hi"/>
+   <text x="750" y="90" text-anchor="middle" class="da-mono-b">外部工具观测位 loss_mask = 0</text>
+   <text x="750" y="110" text-anchor="middle" class="da-sub">严防模型学会跳过真工具自己伪造假执行回执！</text>
+   <rect x="650" y="132" width="200" height="60" rx="8" class="da-chip-hi"/>
+   <text x="750" y="156" text-anchor="middle" class="da-mono-b">盲测准确率 ∥ 策略熵 ∥ KL 联防 ✅</text>
+   <text x="750" y="176" text-anchor="middle" class="da-sub">训出诚实、紧凑、高泛化的生产推理模型</text>
+  </svg>`,
+  codeTitle:'防猴子补丁篡改（Anti-Monkey-Patching）的隔离单测判题沙箱与基础施故障免责分离逻辑',
+  code:`def evaluate_code_in_isolated_sandbox(candidate_code: str, hidden_tests: str, sandbox_pool) -> float | None:
+    # 将候选代码与随机生成校验盐值（canary_secret）分进程验证：就算模型调 os._exit(0) 也吐不出正确校验摘要！
+    res = sandbox_pool.run_ephemeral(
+        code=candidate_code,
+        tests=hidden_tests,
+        network="none",
+        memory_mb=256,
+        pids_limit=32,
+        timeout_s=2.5,
+    )
+    if res.status == "SANDBOX_INFRA_ERROR":
+        # 铁律：若因判题宿主机自身繁忙导致队列调度失败，返回 None 剔除该样本，绝不能冤枉好代码判 0 分污染梯度！
+        return None
+    if res.status == "PASS_VERIFIED_CANARY":
+        return 1.0
+    return 0.0`,
+  pillars:[
+   ['🍎 严格区分“模型代码死循环超时（判 0 分）”与“判题集群自身繁忙排队超时（丢弃重采）”！','如果判题池被打满导致好代码没排上队被一股脑全判 0 分，模型会收到完全错误的负向惩罚瞬间学崩！基础设施错误必须与语义答案错误严格解耦。'],
+   ['🍎 防范 Python 代码强化里的 sys.exit(0) / 重写内置 eq 作弊大法','如果把模型代码和 assert 单测拼在同一个文件末尾跑，模型写一句 class Anything: __eq__ = lambda self, o: True 返回就能通杀所有相等断言！判题器必须在独立序列化边界外比对真实输出值与秘密盐值。'],
+   ['🍎 混合任务配比：推理强化中掺入 10%~15% 通用安全与指令遵循锚点','纯刷数学/代码题几千步后模型容易变成“惜字如金或冷冰冰只吐代码块”的偏科生，多域混合判题能同时保住对话情商与安全护栏。'],
+   ['❌ 拿测试集原题放进强化学习提示词池里跑采样 vs ✅ 严格哈希去重隔离盲测集','强化学习哪怕不看标准答案只靠 0/1 判题反馈，也能在几轮组采样内把原题试背下来造成严重虚高过拟合！']
   ]
  }
 };

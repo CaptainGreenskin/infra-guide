@@ -1,0 +1,113 @@
+{
+  "reviewed_on": "2026-11-30",
+  "base_source_commit": "81ac7d2fcc7e402409e11f445ad7077e47b2d36d",
+  "status": "reviewed",
+  "historical_eight_hour_counts_unchanged": true,
+  "preserved_previous_records": {
+    "docs/CONTENT_BEGINNER_ARCHITECTURE_2026-11-28.json": "08d7fe13664cc3e7bc8de09a30d59b250d8000bd1bd88545e6de23ee1af2f502"
+  },
+  "new_chapter_reviews": [
+    {
+      "id": "rl-post-training",
+      "module": "platform",
+      "title": "强化学习后训练系统：从 SFT、奖励信号到四模型显存与数据流",
+      "track": "ai",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-11-30",
+      "review_scope": "Four native reinforcement learning and post-training infrastructure chapters (A3.10-A3.13): objects, dependencies, hand-calculated memory/loss/advantage derivations, deterministic Python stdlib lab, failure counterexamples and scope. Prior 78 chapters and numbers unchanged.",
+      "observation": "Deterministic Python 3 stdlib lab (dist/labs/rl-post-training/rl_post_training_lab.py) verified against recorded report: 36Psi=252GB PPO vs 18Psi=126GB GRPO ledger, GAE/PPO clip at r_2=1.35, DPO loss=0.59364958, GRPO G=4 group advantages + -0.5 multi-box rejection + loss_mask=0 zeroing 5.2 tool-token contamination, and 60.94% vs 43.75% rollout bubble; no multi-node GPU cluster throughput claim.",
+      "reviewed_content_sha256": "f6a01d23cc68189896da96ce1b1426b788889eea20d5113e7d8f36ad1cad1dd4"
+    },
+    {
+      "id": "ppo-dpo-grpo",
+      "module": "platform",
+      "title": "对齐与推理强化算法：PPO、DPO 与 GRPO 的目标、梯度与组采样",
+      "track": "ai",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-11-30",
+      "review_scope": "Four native reinforcement learning and post-training infrastructure chapters (A3.10-A3.13): objects, dependencies, hand-calculated memory/loss/advantage derivations, deterministic Python stdlib lab, failure counterexamples and scope. Prior 78 chapters and numbers unchanged.",
+      "observation": "Deterministic Python 3 stdlib lab (dist/labs/rl-post-training/rl_post_training_lab.py) verified against recorded report: 36Psi=252GB PPO vs 18Psi=126GB GRPO ledger, GAE/PPO clip at r_2=1.35, DPO loss=0.59364958, GRPO G=4 group advantages + -0.5 multi-box rejection + loss_mask=0 zeroing 5.2 tool-token contamination, and 60.94% vs 43.75% rollout bubble; no multi-node GPU cluster throughput claim.",
+      "reviewed_content_sha256": "62dff32f1c014ee77a5e338c026e08033a75b002a736b7e9f0e4951ae8b17a1f"
+    },
+    {
+      "id": "rl-rollout-engine",
+      "module": "platform",
+      "title": "训推一体与异构调度：Rollout 长尾气泡、共卡切换与权重热同步",
+      "track": "ai",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-11-30",
+      "review_scope": "Four native reinforcement learning and post-training infrastructure chapters (A3.10-A3.13): objects, dependencies, hand-calculated memory/loss/advantage derivations, deterministic Python stdlib lab, failure counterexamples and scope. Prior 78 chapters and numbers unchanged.",
+      "observation": "Deterministic Python 3 stdlib lab (dist/labs/rl-post-training/rl_post_training_lab.py) verified against recorded report: 36Psi=252GB PPO vs 18Psi=126GB GRPO ledger, GAE/PPO clip at r_2=1.35, DPO loss=0.59364958, GRPO G=4 group advantages + -0.5 multi-box rejection + loss_mask=0 zeroing 5.2 tool-token contamination, and 60.94% vs 43.75% rollout bubble; no multi-node GPU cluster throughput claim.",
+      "reviewed_content_sha256": "1cc220d4f0de5f040d7c27e8374ac3824042ff16791eb4fcad182ed074a7681b"
+    },
+    {
+      "id": "rl-verifier-sandbox",
+      "module": "platform",
+      "title": "可验证奖励与多轮环境：规则判题、沙箱执行与奖励黑客防御",
+      "track": "ai",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-11-30",
+      "review_scope": "Four native reinforcement learning and post-training infrastructure chapters (A3.10-A3.13): objects, dependencies, hand-calculated memory/loss/advantage derivations, deterministic Python stdlib lab, failure counterexamples and scope. Prior 78 chapters and numbers unchanged.",
+      "observation": "Deterministic Python 3 stdlib lab (dist/labs/rl-post-training/rl_post_training_lab.py) verified against recorded report: 36Psi=252GB PPO vs 18Psi=126GB GRPO ledger, GAE/PPO clip at r_2=1.35, DPO loss=0.59364958, GRPO G=4 group advantages + -0.5 multi-box rejection + loss_mask=0 zeroing 5.2 tool-token contamination, and 60.94% vs 43.75% rollout bubble; no multi-node GPU cluster throughput claim.",
+      "reviewed_content_sha256": "cbe04ec2f7ac93383206d6de8a2d74f59423a979b5b4be57eebb86a27bc1a93f"
+    }
+  ],
+  "new_concept_reviews": [
+    {
+      "id": "rl-post-training",
+      "reviewed_at": "2026-11-30",
+      "scope": "Three staged concept relationships precede each RL post-training chapter; body explains the same objects, numerical invariants and sandbox boundaries.",
+      "observation": "Each declared term is introduced in the sequence; prior 78 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "d910dc4595de4bf3f4f7cf55d3001e2c98649ea876d2095e38c5fa34e2cf5013"
+    },
+    {
+      "id": "ppo-dpo-grpo",
+      "reviewed_at": "2026-11-30",
+      "scope": "Three staged concept relationships precede each RL post-training chapter; body explains the same objects, numerical invariants and sandbox boundaries.",
+      "observation": "Each declared term is introduced in the sequence; prior 78 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "5ede72a660ef51780475b26e2a77cc483e62e109ec90be72c0e364c2b452024b"
+    },
+    {
+      "id": "rl-rollout-engine",
+      "reviewed_at": "2026-11-30",
+      "scope": "Three staged concept relationships precede each RL post-training chapter; body explains the same objects, numerical invariants and sandbox boundaries.",
+      "observation": "Each declared term is introduced in the sequence; prior 78 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "4fad62cfbe1ff734f64bd1c3f0ef8dac30e85e216c442c147d02be7905cb6b61"
+    },
+    {
+      "id": "rl-verifier-sandbox",
+      "reviewed_at": "2026-11-30",
+      "scope": "Three staged concept relationships precede each RL post-training chapter; body explains the same objects, numerical invariants and sandbox boundaries.",
+      "observation": "Each declared term is introduced in the sequence; prior 78 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "f892094e253fc4c966afe71c30a9ba3f0e43e24d1adb1ed05839a89ccda55734"
+    }
+  ],
+  "knowledge_revisions": [
+    {
+      "id": "sv-contract",
+      "reviewed_at": "2026-11-30",
+      "scope": "Connect existing platform serving/release knowledge points to the four new RL post-training chapters in learning order.",
+      "observation": "Same 95 field points and 101 map nodes; zero external third-party tutorial repo links.",
+      "previous_content_sha256": "4a2ffdafebc7b878a9ecfcc02f9f3f796e3057582366aab53d23249fd779050f",
+      "reviewed_content_sha256": "7117646fe5b49341e0708d43243cb89a74bc1c69393ecd2136c51cedaba55d9c"
+    },
+    {
+      "id": "sv-batching",
+      "reviewed_at": "2026-11-30",
+      "scope": "Connect existing platform serving/release knowledge points to the four new RL post-training chapters in learning order.",
+      "observation": "Same 95 field points and 101 map nodes; zero external third-party tutorial repo links.",
+      "previous_content_sha256": "5b3c631cc81179ae31a6c6ebe35a01aae31e1febda79ecb5022df352ada77890",
+      "reviewed_content_sha256": "e9cac900be1a026825508d701bb8a9343dd29e8b8b7e55d9416204b20cfb0c97"
+    },
+    {
+      "id": "sv-release",
+      "reviewed_at": "2026-11-30",
+      "scope": "Connect existing platform serving/release knowledge points to the four new RL post-training chapters in learning order.",
+      "observation": "Same 95 field points and 101 map nodes; zero external third-party tutorial repo links.",
+      "previous_content_sha256": "38c63d462323556a6568c57c3905425149fe01f180f9a9ea3e1f935b507cf479",
+      "reviewed_content_sha256": "db189346c6a372db81d0a44bb15f2197af3df32381323318e6d38d55b1140bd1"
+    }
+  ],
+  "body_revisions": [],
+  "revised_teaching_units": []
+}

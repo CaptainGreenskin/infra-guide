@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 440" role="img" aria-labelledby="title desc"><title id="title">多轮工具掩码（Action Masking）与可验证奖励防黑客沙箱</title><desc id="desc">展示多轮轨迹梯度掩码与严格沙箱判题防作弊门禁</desc><defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="none" stroke="#315fe5" stroke-width="1.8"/></marker></defs><style>text{font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;fill:#1e2f4d}.eyebrow{font-size:12px;font-weight:700;fill:#315fe5;letter-spacing:1.8px}.h1{font-size:24px;font-weight:700}.lbl{font-size:18px;font-weight:700}.sub{font-size:15px;fill:#526581}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:15px;font-weight:600;fill:#1d3b78}</style><rect width="1120" height="440" rx="16" fill="#f6f8fc" stroke="#dde5f2"/>
+<text x="36" y="38" class="eyebrow">INFRAGUIDE · REINFORCEMENT LEARNING INFRASTRUCTURE</text>
+<text x="36" y="74" class="h1">多轮工具掩码（Action Masking）与可验证奖励防黑客沙箱</text>
+
+<text x="36" y="104" class="sub">多轮工具 Agent 强化学习与可验证奖励（RLVR）：仅对助手自生成动作词元反传梯度，严格遮蔽外部环境观测返回</text>
+<rect x="36" y="128" width="1048" height="136" rx="12" fill="#ffffff" stroke="#cbd8ee"/>
+<text x="58" y="160" class="lbl">多轮轨迹词元级损失掩码（Loss Mask）：防止策略模型背诵或伪造外部工具输出</text>
+<rect x="58" y="178" width="180" height="64" rx="8" fill="#f3f6fb"/><text x="74" y="205" class="mono">Prompt 提问</text><text x="74" y="228" class="sub">mask = 0（不更新）</text>
+<rect x="252" y="178" width="220" height="64" rx="8" fill="#dbeafe" stroke="#60a5fa"/><text x="268" y="205" class="mono">思考 + 调工具动作</text><text x="268" y="228" class="sub" fill="#1d4ed8">mask = 1（策略梯度更新 ✅）</text>
+<rect x="486" y="178" width="244" height="64" rx="8" fill="#fee2e2" stroke="#f87171"/><text x="502" y="205" class="mono">沙箱/搜索返回观测</text><text x="502" y="228" class="sub" fill="#b91c1c">mask = 0（强制清零梯度 ⛔）</text>
+<rect x="744" y="178" width="318" height="64" rx="8" fill="#dbeafe" stroke="#60a5fa"/><text x="760" y="205" class="mono">归纳推理 + 最终 \boxed{42}</text><text x="760" y="228" class="sub" fill="#1d4ed8">mask = 1（策略梯度更新 ✅）</text>
+
+<rect x="36" y="282" width="1048" height="136" rx="12" fill="#ffffff" stroke="#8fd4b0" stroke-width="1.8"/>
+<text x="58" y="314" class="lbl" fill="#15803d">防奖励黑客（Anti-Reward-Hacking）沙箱双层门禁：先验结构唯一下落，再跑隔离测试集</text>
+<rect x="58" y="332" width="312" height="68" rx="8" fill="#fff4eb"/><text x="74" y="358" class="mono">攻击样例：连吐 \boxed{42} \boxed{0}</text><text x="74" y="382" class="sub">朴素正则包含匹配误判满分 → 严格解析器直接判 -0.5！</text>
+<rect x="392" y="332" width="320" height="68" rx="8" fill="#eef4ff"/><text x="408" y="358" class="mono">代码判题：隐藏测试集 + 禁网微沙箱</text><text x="408" y="382" class="sub">防止硬编码题库答案或修改测试框架偷拿满分</text>
+<rect x="734" y="332" width="328" height="68" rx="8" fill="#eafaf1"/><text x="750" y="358" class="mono">监控指标：奖励涨但熵崩/长度暴增</text><text x="750" y="382" class="sub">叠加超长软惩罚与 KL 锚点稳住探索多样性</text>
+</svg>

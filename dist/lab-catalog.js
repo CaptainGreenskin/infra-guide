@@ -53,6 +53,7 @@ const labArchiveCatalog={
  'training-useful-tokens':{folder:'training-useful-tokens',title:'有效 token、填充计算与实际 CPU 训练计时'},
  'int8-batch-quality':{folder:'int8-batch-quality',title:'动态 INT8 合批、分类门槛与前向计时'},
  'kubernetes-pdb-rollout':{folder:'kubernetes-pdb-rollout',title:'Kubernetes 驱逐、直接删除与滚动更新'},
+ 'rl-post-training':{folder:'rl-post-training',title:'强化学习显存账本、PPO/GRPO 与多轮掩码验证'},
  'ddp-uneven-join':{folder:'ddp-uneven-join',title:'DDP 输入耗尽、归约分母与动量恢复'},
  'mcp-catalog-refresh':{folder:'mcp-catalog-refresh',title:'MCP 工具目录变化、批准与写入边界'},
  'tls-proxy-hops':{folder:'tls-proxy-hops',title:'HTTPS 代理两段身份与连接复用'},
@@ -540,6 +541,12 @@ labLearningCatalog.push(
   observe:'跟同一任务从基础 37 到补录后的 42，核对旧批准拒绝、匹配批准发布和重复恢复后的报告数。',
   scope:'固定合成来源、受控动作和本机审批夹具。模型泛化及 Kairo 接入另验。'}
 );
+labLearningCatalog.push({
+ id:'ai-rl-post-training',track:'ai',stage:2,title:'四模型显存减半与同题组采样是怎样对上同一套优势与掩码的',chapter:'rl-post-training',anchor:'rl-post-training-run',pack:'rl-post-training',
+ files:['rl_post_training_lab.py','README.md'],env:'Python 3 标准库 · macOS / Linux 零外部依赖',kind:'确定性数学轨迹与反例拦截记录',
+ observe:'逐项复算 7B 模型 36Ψ 与 18Ψ 静态账本、4 步 GAE 裁剪、DPO 隐式奖励差值、GRPO 防刷分判题与多轮工具掩码清零。',
+ scope:'本机标准库确定性核对；跨机 NCCL 权重热重分片与容器内核隔离压测另见分布式训练与沙箱实验。'
+});
 labLearningCatalog.sort((a,b)=>['cloud','ai','agent'].indexOf(a.track)-['cloud','ai','agent'].indexOf(b.track)||a.stage-b.stage);
 function labCatalogRecordPath(unit){const pack=labArchiveCatalog[unit.pack];return 'labs/'+(pack?.folder||unit.folder)+'/'+(pack?.record||'validation.json');}
 function labCatalogSourcePath(unit,file){const pack=labArchiveCatalog[unit.pack];return 'labs/'+(unit.folder||pack.folder)+'/'+file;}

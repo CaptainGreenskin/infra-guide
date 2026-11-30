@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 452" role="img" aria-labelledby="title desc"><title id="title">训推共卡（HybridEngine）显存分时复用与长尾采样气泡治理</title><desc id="desc">展示同步长尾气泡与共卡睡眠唤醒三阶段闭环</desc><defs><marker id="arr" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8" fill="none" stroke="#315fe5" stroke-width="1.8"/></marker></defs><style>text{font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;fill:#1e2f4d}.eyebrow{font-size:12px;font-weight:700;fill:#315fe5;letter-spacing:1.8px}.h1{font-size:24px;font-weight:700}.lbl{font-size:18px;font-weight:700}.sub{font-size:15px;fill:#526581}.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:15px;font-weight:600;fill:#1d3b78}</style><rect width="1120" height="452" rx="16" fill="#f6f8fc" stroke="#dde5f2"/>
+<text x="36" y="38" class="eyebrow">INFRAGUIDE · REINFORCEMENT LEARNING INFRASTRUCTURE</text>
+<text x="36" y="74" class="h1">训推共卡（HybridEngine）显存分时复用与长尾采样气泡治理</text>
+
+<text x="36" y="104" class="sub">推理强化中 75%+ 耗时花在自回归生成（Rollout）：通过共卡分时睡眠唤醒与连续动态队列消除长尾等待气泡</text>
+<rect x="36" y="128" width="1048" height="128" rx="12" fill="#ffffff" stroke="#cbd8ee"/>
+<text x="58" y="158" class="lbl" fill="#b45309">反模式：静态同步 Batch 屏障（1 条 8K 长思维链卡住其余 3 张早早算完 1K 的 GPU 空转干等，气泡率 60.9%）</text>
+<rect x="58" y="174" width="190" height="24" rx="5" fill="#3b82f6"/><text x="258" y="191" class="sub">GPU0: 1024 tok (4s) → 空闲等待 28s...</text>
+<rect x="58" y="204" width="280" height="24" rx="5" fill="#3b82f6"/><text x="348" y="221" class="sub">GPU1: 2048 tok (8s) → 空闲等待 24s...</text>
+<rect x="58" y="232" width="880" height="16" rx="4" fill="#f59e0b"/><text x="948" y="245" class="sub">GPU3: 8192 tok (32s 长尾)</text>
+
+<rect x="36" y="274" width="1048" height="156" rx="12" fill="#ffffff" stroke="#8fd4b0" stroke-width="1.8"/>
+<text x="58" y="306" class="lbl" fill="#15803d">生产正解：训推共卡引擎（Colocated HybridEngine）三阶段显存接力与权重热重分片</text>
+<rect x="58" y="324" width="308" height="86" rx="10" fill="#eef4ff" stroke="#93b4f5"/>
+<text x="76" y="352" class="lbl">① Rollout 推理唤醒态</text>
+<text x="76" y="376" class="mono">TP=2 · Paged KV 占满显存</text>
+<text x="76" y="398" class="sub">同题 G 路共享提示词 Prefix Cache</text>
+<path d="M372 367 L404 367" stroke="#315fe5" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="412" y="324" width="296" height="86" rx="10" fill="#fff4eb" stroke="#f3b684"/>
+<text x="430" y="352" class="lbl">② 睡眠切换与训练态</text>
+<text x="430" y="376" class="mono">释放 KV → 拷回 CPU 优化器状态</text>
+<text x="430" y="398" class="sub">FSDP/TP=8 高算术强度并行反传</text>
+<path d="M714 367 L746 367" stroke="#315fe5" stroke-width="2.2" marker-end="url(#arr)"/>
+<rect x="754" y="324" width="308" height="86" rx="10" fill="#eafaf1" stroke="#7fd1a8"/>
+<text x="772" y="352" class="lbl">③ 内存态 NCCL 权重直传</text>
+<text x="772" y="376" class="mono">All-Gather 重排张量 &lt; 1.5s ✅</text>
+<text x="772" y="398" class="sub">零磁盘 Checkpoint 落盘读写开销</text>
+</svg>

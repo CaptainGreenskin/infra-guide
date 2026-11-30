@@ -126,7 +126,7 @@ function validateExtendedDecks(decks, playerSource) {
   const s3Scenes = season3.tracks.flatMap(t => t.scenes);
   const ovScenes = overview.chapters.flatMap(c => c.scenes);
   assert.deepEqual(s2Scenes.map(s => s.id), ['A07', 'A08', 'A09', 'A10', 'C07', 'C08', 'C09', 'C10', 'G07', 'G08', 'G09', 'G10'], 'Season 2 has 12 ordered scenes');
-  assert(s3Scenes.length >= 6 && s3Scenes.every(s => /^[ACG]1[1-9]$/.test(s.id)), 'Season 3 has ordered A1x/C1x/G1x scenes');
+  assert(s3Scenes.length >= 6 && s3Scenes.every(s => /^[ACG](?:1[1-9]|2[0-9])$/.test(s.id)), 'Season 3 has ordered A1x/C1x/G1x scenes');
   assert.deepEqual(ovScenes.map(s => s.id), Array.from({ length: 30 }, (_, i) => 'S' + String(i + 1).padStart(2, '0')), 'Overview has 30 ordered scenes S01..S30');
 
   let extraSteps = 0;

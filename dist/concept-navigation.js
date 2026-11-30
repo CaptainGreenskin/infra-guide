@@ -64,6 +64,10 @@ const conceptDirectoryTitles={
  'ai-lifecycle':'模型产物、评估与发布',
  'moe-routing':'MoE 路由与专家执行',
  'speculative-decoding':'推测解码与缓存回退',
+ 'rl-post-training':'强化后训练与四模型账本',
+ 'ppo-dpo-grpo':'PPO、DPO 与 GRPO 算法',
+ 'rl-rollout-engine':'训推共卡与采样调度',
+ 'rl-verifier-sandbox':'可验证奖励与判题沙箱',
  'agent-runtime':'Agent 组成与执行循环',
  'mcp-protocol':'MCP 工具协议与 SDK',
  'agent-security':'Agent 身份与权限',
@@ -85,6 +89,7 @@ const conceptDirectoryGroups={
  'training-platform':'训练作业平台',
  'model-serving':'推理服务',
  'moe-routing':'专家模型与生成优化',
+ 'rl-post-training':'强化学习与推理后训练',
  'agent-runtime':'任务与工具',
  'agent-recovery':'状态、恢复与验收',
  'durable-workflows':'工作流、检索与观测',
@@ -120,11 +125,15 @@ const conceptSectionTitles={
  'operator-profiling':['算子、类型与内存布局','稳定 Softmax 与数值参考','GPU 线程映射与树形归约','GEMM 访问、分块与同步','FLOP、字节与算术强度','预热、异步计时与测量边界','CPU 轨迹与 GPU 采集边界','CPU/CUDA 实现与数值验收','算子正确性与性能判据'],
  'production-readiness':['服务目标与任务契约','进程职责与持久记录','任务负载与执行槽预算','身份、来源与模型版本','效果提交与进程恢复','独立产物验收与评估集合','观测记录与执行边界','HTTP、模型与任务恢复实战'],
  'training-platform':['作业、worker、rank 与执行轮次','准入、启动与训练生命周期','任务契约与控制器协调','训练终态与不可变产物','失败分类、重试与取消','控制、执行与发布的交接','提交、等待与终态仲裁练习'],
- 'agent-runtime':['Agent 的组成与职责','工具调用契约','执行循环与预算','错误分类与重试','任务状态与操作身份','任务完成与产物验证','Kairo 接入关系','HTTP 工具实战','流式工具调用']
+ 'agent-runtime':['Agent 的组成与职责','工具调用契约','执行循环与预算','错误分类与重试','任务状态与操作身份','任务完成与产物验证','Kairo 接入关系','HTTP 工具实战','流式工具调用'],
+ 'rl-post-training':['预训练、微调与强化目标差异','RLHF 四模型分工与数据流','36Ψ 静态显存账本核算','经验缓冲区张量契约','同策略新鲜度与陈旧边界','KL 散度位置与无偏估计','四模型账本与轨迹核对实战','轻量化推理强化演进路线'],
+ 'ppo-dpo-grpo':['策略梯度方差与优势基线','GAE 四步轨迹逐项手算','PPO 悲观概率比裁剪','DPO 闭式偏好对数比','GRPO 同题组采样去价值网','长度归一化偏差与工程修正','PPO 与 GRPO 数值核对实战','三大后训练算法选型表'],
+ 'rl-rollout-engine':['自回归采样耗时与长尾偏斜','训推分离与训推共卡权衡','共卡睡眠唤醒显存状态机','训练到推理内存态热重分片','前缀缓存共享与分段续写','异策略步差与重要性修正','长尾气泡率对比调度实战','后训练容量与经验池容错'],
+ 'rl-verifier-sandbox':['古德哈特定律与奖励黑客','可验证奖励双层判题契约','高并发无网判题沙箱池','多轮工具观测词元损失掩码','过程奖励与结果奖励取舍','强化训练四大健康监控信号','防作弊判题与掩码核对实战','AI 后训练与 Agent 全栈闭环']
 };
 function chapterDirectoryTitle(article){return conceptDirectoryTitles[article.id]||article.title;}
 function chapterSectionTitle(article,index){return conceptSectionTitles[article.id]?.[index]||article.sections[index][0];}
-const optionalConceptReviews=new Set(['cloud-overview','transformer-model','agent-runtime','cloud-compute','kubernetes-basics','tokenization-embedding','attention-mechanics','agent-security','agent-memory','transformer-block','position-encoding','agent-sandbox','agent-recovery','cloud-service-lab','storage-recovery','k8s-storage','autograd-training','gpu-memory','durable-workflows','vpc-network','network-diagnosis','training-communication','data-pipeline','agent-observability','serverless-execution','message-delivery','model-serving','inference-performance','agent-evaluation','agent-retrieval','linux-resource','virtual-memory-oom','concurrency-pools','distributed-systems','training-platform','gpu-scheduling','kubernetes-training','mcp-protocol','kairo-practice','operator-profiling','training-storage','database-index-locks','cache-consistency','gpu-execution','roofline-model','flash-attention-io','tensor-parallel-math','container-runtime','k8s-workloads','scheduling-resources','checkpoint-recovery','training-performance','k8s-networking','config-secrets','k8s-autoscaling','quantization-serving','ai-lifecycle','delivery','resilience','multinode-lab','terraform-state','iam-security','gpu-cluster','distributed-training','production-readiness','tcp-event-loop','mysql-recovery','mysql-replication','ddp-code','training-lab','slo','observability','incident','control-plane-consensus','gitops-reconciliation','elasticity','moe-routing','speculative-decoding']);
+const optionalConceptReviews=new Set(['cloud-overview','transformer-model','agent-runtime','cloud-compute','kubernetes-basics','tokenization-embedding','attention-mechanics','agent-security','agent-memory','transformer-block','position-encoding','agent-sandbox','agent-recovery','cloud-service-lab','storage-recovery','k8s-storage','autograd-training','gpu-memory','durable-workflows','vpc-network','network-diagnosis','training-communication','data-pipeline','agent-observability','serverless-execution','message-delivery','model-serving','inference-performance','agent-evaluation','agent-retrieval','linux-resource','virtual-memory-oom','concurrency-pools','distributed-systems','training-platform','gpu-scheduling','kubernetes-training','mcp-protocol','kairo-practice','operator-profiling','training-storage','database-index-locks','cache-consistency','gpu-execution','roofline-model','flash-attention-io','tensor-parallel-math','container-runtime','k8s-workloads','scheduling-resources','checkpoint-recovery','training-performance','k8s-networking','config-secrets','k8s-autoscaling','quantization-serving','ai-lifecycle','delivery','resilience','multinode-lab','terraform-state','iam-security','gpu-cluster','distributed-training','production-readiness','tcp-event-loop','mysql-recovery','mysql-replication','ddp-code','training-lab','slo','observability','incident','control-plane-consensus','gitops-reconciliation','elasticity','moe-routing','speculative-decoding','rl-post-training','ppo-dpo-grpo','rl-rollout-engine','rl-verifier-sandbox']);
 function chapterInitialConceptTerms(article){return optionalConceptReviews.has(article.id)?new Set():conceptSeen(chapterConceptPaths[article.id]);}
 const optionalCaseSections={'agent-runtime':[7,8]};
 function isOptionalCaseSection(article,index){return optionalCaseSections[article.id]?.includes(index)||false;}

@@ -170,6 +170,6 @@ function chapterReadingNav(a){
    const next=normalizeProseSpacingAndQuotes(section[1]);
    if(next!==section[1]){section[1]=next;modified=true;}
   }
-  if(modified)article.updated='2026.11.28';
+  if(modified&&(!article.updated||article.updated<'2026.11.28'))article.updated='2026.11.28';
  }
 })();

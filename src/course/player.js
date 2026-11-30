@@ -58,6 +58,10 @@
     G14: ['云原生服务滚动排空与容错', '/labs/?track=cloud#lab-cloud-native-service', '/labs/kubernetes-service.zip'],
     A15: ['整组调度与拓扑放置核验', '/labs/?track=ai#lab-ai-placement', '/labs/leases-placement-sandbox.zip'],
     A16: ['集合通信带宽与轨迹分析', '/labs/?track=ai#lab-ai-collectives', '/labs/scaling-collectives-traces.zip'],
+    A17: ['强化后训练 36Ψ 显存账本核验', '/labs/?track=ai#lab-ai-rl-post-training', '/labs/rl-post-training.zip'],
+    A18: ['PPO 裁剪与 GRPO 组优势复算', '/labs/?track=ai#lab-ai-rl-post-training', '/labs/rl-post-training.zip'],
+    A19: ['长尾采样气泡与动态队列对照', '/labs/?track=ai#lab-ai-rl-post-training', '/labs/rl-post-training.zip'],
+    A20: ['防刷分判题与多轮工具掩码验证', '/labs/?track=ai#lab-ai-rl-post-training', '/labs/rl-post-training.zip'],
     C15: ['控制器水平触发调谐走查', '/labs/?track=cloud#lab-cloud-reconcile-walk', '/labs/mechanism-walkthroughs.zip'],
     C16: ['采集器尾部采样与分桶对账', '/labs/?track=cloud#lab-cloud-collector-sampling', '/labs/otel-tail-ledger.zip'],
     C17: ['GitOps 漂移收敛与回退验证', '/labs/?track=cloud#lab-cloud-gitops-native', '/labs/delivery-systems.zip'],
@@ -1103,6 +1107,22 @@
       's3-dr-az': ['跨可用区（Multi-AZ）故障域隔离与 N−1 容量安全水位', [['同城三可用区物理隔离', '独立供电、独立冷源、独立光缆', '内网 RTT < 1ms 支撑同步协作', C.sky], ['❌ 日常跑 75% 水位的假安全', '单区断电后剩余两区冲上 112.5%', '瞬间触发过载连锁雪崩！', C.danger], ['✅ 严守 ≤ (N−1)/N 容量红线', '三区日常不超 55% 水位留足余量', '整座机房断网仍丝滑稳接全量流量', C.sage]], '高可用不是摆设副本，而是算准故障发生那一秒剩余节点扛不扛得住'],
       's3-dr-rpo': ['容灾双核心标尺：RPO（丢多少数据）与 RTO（停多久服务）', [['RPO 恢复点目标（数据维度）', '异步复制延迟低但 RPO > 0 秒', '同城多数派强同步实现 RPO = 0 ✅', C.sky], ['RTO 恢复时间目标（时间维度）', '冷备手工拉起 RTO 动辄数小时', '多活热备自动切流 RTO 压进秒级', C.terracotta], ['业务分级匹配架构投入', '支付账本死守 RPO=0 强一致', '普通日志缓存允许异步最终一致', C.sage]], '先向业务明确 RPO 与 RTO 数字契约，再反推存储复制与切流方案'],
       's3-dr-degrade': ['过载断尾求生：分级熔断、优雅降级与核心交易保底', [['识别核心链路 vs 非核心旁路', '核心：登录、鉴权、下单支付', '非核心：猜你喜欢、热榜、评价数', C.sky], ['依赖慢抖动触发熔断器跳闸', '秒返本地默认推荐/缓存静态兜底', '切断故障向上游核心服务传染 🛡️', C.terracotta], ['令牌桶优先级卸载流量', '丢弃爬虫与低优重试保付费请求', '实现有损但核心业务 100% 存活 ✅', C.sage]], '柔性可用性设计：宁可少展示一个推荐栏，绝不让整个收银台白屏'],
+      's3-rl-models': ['从 SFT 模仿单条示范到 RL 在线试错最大化序列回报', [['监督微调 SFT 局限', '只按固定标准答案逐字算误差', '遇分布偏移或一题多解易受限', C.terracotta], ['强化后训练在线采样', 'Actor 自己写出完整推理轨迹', '按全局成败结果直接调整概率', C.sky], ['对齐与推理双轮驱动 ✅', '既能对齐人类偏好与安全边界', '更能激发数万词深度自检推理', C.sage]], 'SFT 教会模型规范说话，RL 教会模型自主探索与做对难题'],
+      's3-rl-36psi': ['经典 RLHF 四模型协同与 36Ψ 静态显存重压（7B = 252 GB）', [['Actor(16Ψ) + Critic(16Ψ)', '两套可训练模型各占 112 GB', '含权重、梯度与 FP32 优化器', C.danger], ['Ref(2Ψ) + Reward(2Ψ)', '两套冻结只读模型各占 14 GB', '算基准散度与句尾偏好总分', C.sky], ['静态合计 36Ψ = 252 GB ⚠️', '未算 KV 缓存已吃掉大半显存', '倒逼算法与系统向去价值网演进', C.terracotta]], '看懂 16+16+2+2=36Ψ 账单，就懂了为什么 RLHF 比预训练更吃显存'],
+      's3-rl-buffer': ['经验缓冲区（Experience Buffer）交接契约与计算形态跃迁', [['上半场：Rollout 解码态', '逐词生成卡在 HBM 显存带宽', '冻结记录采样时刻 old_logprobs', C.terracotta], ['Shift-by-One 严密对齐', '位置 t 预测位置 t+1 词元', 'Prompt 与 Padding 掩码严置 0', C.sky], ['下半场：全序列并行态 ✅', '打分与反传已知完整词元序列', '切回高算力利用率大矩阵乘！', C.sage]], '错位一格就会把首词梯度算飞；分清两阶段瓶颈才能各施最优引擎'],
+      's3-rl-kl': ['k3 非负无偏 KL 散度锚点与同策略新鲜度护栏', [['无锚点裸跑刷分灾难', '模型狂吐讨好高频词骗奖励', '几百步退化成不可读乱码 ❌', C.danger], ['Schulman k3 无偏估计器', 'exp(Δ)−1−Δ 恒非负且低方差', '温和拽住策略不偏离初始分布', C.sky], ['严控策略陈旧步差 ≤ 1 ✅', '每条轨迹绑定生成权重版本号', '过期旧样本自动丢弃保稳态收敛', C.sage]], '奖励负责往前推上限，参考模型 KL 散度负责在身后拉住安全绳'],
+      's3-rl-gae': ['广义优势估计 GAE(γ, λ)：沿着时间轴反向精准分摊每步功过', [['计算单步 TD 残差 δ_t', 'δ_t = r_t + γV(s_{t+1}) − V(s_t)', '衡量这一步是否超出教练预期', C.sky], ['从句尾往前指数加权递推', 'A_t = δ_t + γλ A_{t+1}', '兼顾低方差估值与远期真实结果', C.terracotta], ['正优势激励 · 负优势抑制 ✅', '精准定位关键转折词元立功', '梯度方差较朴素算法骤降十倍', C.sage]], '优势函数的核心问题只有一个：选这个词比当前平均预期好多少？'],
+      's3-rl-clip': ['PPO 悲观概率比裁剪：给单步策略更新装上正负 20% 硬护栏', [['重要性比率 r_t = π_θ / π_old', '微批多轮更新时比率偏离 1.0', '无约束大步更新极易一步训崩', C.terracotta], ['min(r_t A_t, clip(r_t) A_t)', '好动作涨超 1.20 立即水平截平', '坏动作跌破 0.80 同样停止打压', C.sky], ['越界位置梯度自动归零 ✅', '实验第 3 步 r=1.35 精准刹车', '保障大模型千步长训稳如磐石', C.sage]], '宁可每次只往正确方向稳走半步，绝不允许单步过猛摔下悬崖'],
+      's3-rl-dpo': ['直接偏好优化（DPO）：闭式对数概率比让静态成对数据直通对齐', [['输入静态偏好对 (y_w, y_l)', '无需在线慢速采样与独立奖励头', '离线预存参考概率仅需 16Ψ 显存', C.sky], ['隐式奖励差值 Margin', 'β log(π/π_ref)_w − β log(π/π_ref)_l', '配分常数完美相消转为分类损失', C.sage], ['错序样本自动获高权重 ✅', '把坏回答排前面时梯度力度最大', '低算力团队快速对齐首选方案', C.terracotta]], 'DPO 省去在线采样极度省钱，但冲击深度推理上限仍需在线强化'],
+      's3-rl-grpo': ['组相对策略优化（GRPO）：同题并发采样自构基线，砍掉 16Ψ 价值网！', [['单题并发采样 G=8~16 路', '共享题目提示词 KV 缓存省算力', '由确定性判题器直接给出总分', C.sky], ['组内均值标准差归一化', 'A_i = (r_i − μ_G) / (σ_G + ε)', '零价值模型参数立省一半显存 ✅', C.sage], ['统一长度分母修正偏差', '剔除全对/全错零方差无效组', '防止错题拖长废话摊薄单字惩罚', C.terracotta]], '砍掉沉重 Critic 把显存全让给长思维链，引爆大模型自主推理革命'],
+      's3-rl-bubble': ['推理强化头号性能杀手：思维链长度偏斜与 60%+ 同步等待气泡', [['生成耗时占整步 75%~85%', '逐词解码受限于 HBM 访存带宽', '算力利用率远低于预训练矩阵乘', C.terracotta], ['1K 快样本撞上 32K 慢长尾', '静态同步屏障要求全组等最后 1 卡', '63 张显卡白白空转二十多秒 ❌', C.danger], ['实测同步气泡率高达 60.9%', '大半昂贵算力蒸发在无效干等', '倒逼采样调度向异步连续流演进', C.sky]], '不解决长尾解码等待气泡，堆再多显卡也只是在集体空转等慢题'],
+      's3-rl-sleep': ['训推共卡（Colocated HybridEngine）睡眠与唤醒显存魔术', [['上半场唤醒：推理独占显存', '12Ψ 优化器卸载至主机锁页内存', '单卡腾出 55GB+ 开满 Paged KV', C.sky], ['下半场睡眠：秒级归还物理页', 'cuMemUnmap 解绑全部 KV 缓存', 'DMA 极速拉回优化器转入反传', C.terracotta], ['全员满载零跨池配比饥饿 ✅', '采样时全卡采样 · 训练时全卡训练', '彻底告别训推两池忙闲不均', C.sage]], '利用采样与反传在时间上严格互斥，让一份物理显存干两份活'],
+      's3-rl-reshard': ['训练高维分片到推理轻量分片的内存态 NCCL 权重热同步', [['训练态 vs 推理态并行错配', '训练用 FSDP+TP8 摊平优化器峰值', '推理用机内 TP2 追求最低延迟', C.sky], ['拒绝慢速磁盘文件中转 ❌', '百 GB 落盘再加载每步白卡一分钟', '还会打爆共享文件系统元数据', C.danger], ['内存态分桶集合重排 < 1.5s ✅', 'NVLink/RDMA 原地拼装推理视图', '丝滑衔接每一轮在线策略演进', C.sage]], '零磁盘 IO 内存态张量重分片是共卡强化框架流畅运转的关键枢轴'],
+      's3-rl-prefix': ['同题多路前缀缓存共享、动态拉取队列与变长紧凑反传', [['同题 G 路零拷贝共享前缀', '系统指令与长题干只算 1 次预填充', '引用计数共享物理块立省 85% 显存', C.sky], ['过采样动态队列 + 分段续写', '短题写完立刻领新题绝不干等', '超长未完轨迹挂起留入下轮续写', C.terracotta], ['Varlen 无填充紧凑打包反传 ✅', '剔除八成无效补零矩阵空算', '端到端后训练有效吞吐提升 3 倍', C.sage]], '推理侧共享前缀消气泡 + 训练侧无填充紧凑打包 = 极致后训练吞吐'],
+      's3-rl-hack': ['古德哈特定律实战警钟：五花八门的奖励黑客（Reward Hacking）', [['多答案框投机撞大运 ❌', '模型连吐 \boxed{42} \boxed{0}', '朴素字符串包含匹配当场被骗满分', C.danger], ['刷字数与讨好套话膨胀', '摸透神经奖励头偏爱长文序号', '满篇正确废话骗高分却答非所问', C.terracotta], ['篡改测试环境逃避断言', '代码题重写内置比较或调强退', '账面满分而独立盲测集一落千丈', C.danger]], '永远假设策略模型是一位不知疲倦寻找裁判规则漏洞的顶尖黑客'],
+      's3-rl-sandbox': ['可验证奖励（RLVR）双层门禁与万级并发无网判题沙箱池', [['第一层：严格语法唯一性预检', '强制唯一闭合思考块与唯一答案框', '格式越界直接判 −0.5 重罚绝不姑息', C.sky], ['第二层：断网微沙箱隐藏单测', 'network=none · pids=32 · 2s 强杀', '秘密校验盐值防进程早退伪造通过', C.sage], ['基础设施故障免责分离 ✅', '沙箱自身排队繁忙标为废样丢弃', '绝不把平台抖动误判为零分污染梯度', C.terracotta]], '确定性规则与隔离沙箱为数学、代码与工具强化提供零幻觉真值底座'],
+      's3-rl-mask': ['多轮工具交互强化铁律：外部环境观测词元损失掩码（Mask = 0）', [['多轮轨迹混合两类词元来源', '模型自生成思考动作 vs 外部工具返回', '网页与报错栈并非模型自身生成分布', C.sky], ['漏加掩码的严重梯度污染 ❌', '强迫模型背诵外部随机报错行号', '甚至诱导模型跳过工具伪造假回执！', C.danger], ['严格锁定工具观测位 Mask=0 ✅', '实测外部观测残余梯度精确归零', '纯粹强化模型推理决策与调工具能力', C.sage]], '谁生成的词元才由谁承担梯度——外部环境观测位一律乘零隔离'],
+      's3-rl-collapse': ['后训练四大健康监控信号与 Cloud × AI × Agent 全栈飞轮合龙', [['同屏对拍训练分与独立盲测分', '训练涨而盲测跌 = 立即排查刷分漏洞', '绝不单看训练奖励曲线盲目开香槟', C.terracotta], ['紧盯策略熵与回复长度走廊', '防熵值断崖归零丧失探索多样性', '防散度失控引发语种混杂与乱码', C.sky], ['三大基础设施主线终极贯通 🏆', '云沙箱当裁判 · 推理池跑采样', '淬炼高可靠模型反哺生产智能体 ✅', C.sage]], '全站八十二章图文精讲与五十八轨配音动画剧场圆满合龙！'],
       's3-dr-drill': ['韧性工程终极铁律：未经真实恢复演练的备份等于零备份！', [['备份绿灯背后的隐秘死穴', '权限过期、漏备密钥、大表还原慢', '真出事当天才试恢复必超时翻车 ❌', C.danger], ['自动化定期还原校验流水线', '每周在沙箱拉起真实备份核对行数', '实测完整还原耗时满足 RTO 预算', C.sky], ['常态化混沌断网切流演练 🎉', '白天有准备地主动摘除单可用区', '让自动容灾肌肉记忆永远在线 ✅', C.sage]], '第一季入门 · 第二季进阶 · 第三季生产精讲 · 全景三十幕圆满合龙！']
     };
     const spec = stages[key];
@@ -2890,7 +2910,7 @@
     if (modeParam === 'instructor') setInstructor(true);
     if (modeParam === 'record') setRecording(true);
     const mOv = location.hash.match(/^#(S\d{2})(?:\/(\d+))?$/) || (/^S\d{2}$/.test(sceneParam) ? [null, sceneParam, String(stepParam)] : null);
-    const mS3 = location.hash.match(/^#([ACG]1[1-9])(?:\/(\d+))?$/) || (/^[ACG]1[1-9]$/.test(sceneParam) ? [null, sceneParam, String(stepParam)] : null);
+    const mS3 = location.hash.match(/^#([ACG](?:1[1-9]|2[0-9]))(?:\/(\d+))?$/) || (/^[ACG](?:1[1-9]|2[0-9])$/.test(sceneParam) ? [null, sceneParam, String(stepParam)] : null);
     const mS2 = location.hash.match(/^#([ACG](?:0[7-9]|10))(?:\/(\d+))?$/) || (/^[ACG](?:0[7-9]|10)$/.test(sceneParam) ? [null, sceneParam, String(stepParam)] : null);
     const mLes = location.hash.match(/^#([ACG]0[1-6])(?:\/(\d+))?$/) || location.hash.match(/^#reading-([ACG]0[1-6])$/) || (/^[ACG]0[1-6]$/.test(sceneParam) ? [null, sceneParam, String(stepParam)] : null);
     if (mOv || (deckParam === 'overview' && !mLes && !mS2 && !mS3)) {
@@ -2944,7 +2964,7 @@
     setDeck: (d, id) => setDeck(d, id),
     selectScene: (id) => {
       if (/^S\d{2}$/.test(id)) setDeck('overview', id);
-      else if (/^[ACG]1[1-9]$/.test(id)) setDeck('season3', id);
+      else if (/^[ACG](?:1[1-9]|2[0-9])$/.test(id)) setDeck('season3', id);
       else if (/^[ACG](?:0[7-9]|10)$/.test(id)) setDeck('season2', id);
       else setDeck('lessons', id);
     },
@@ -3014,7 +3034,7 @@
       dialog.close();
       const id = resumeBtn.dataset.resumeScene;
       const step = Number(resumeBtn.dataset.resumeStep || 0) || 0;
-      const deckName = /^S\d{2}$/.test(id) ? 'overview' : /^[ACG]1[1-9]$/.test(id) ? 'season3' : /^[ACG](?:0[7-9]|10)$/.test(id) ? 'season2' : 'lessons';
+      const deckName = /^S\d{2}$/.test(id) ? 'overview' : /^[ACG](?:1[1-9]|2[0-9])$/.test(id) ? 'season3' : /^[ACG](?:0[7-9]|10)$/.test(id) ? 'season2' : 'lessons';
       activeDeck = deckName;
       const idx = Math.max(0, scenes().findIndex(s => s.id === id));
       go(idx, step, 0);

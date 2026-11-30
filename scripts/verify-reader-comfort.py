@@ -149,7 +149,7 @@ def check_workbench(page, base: str, label: str) -> None:
             assert visible_basic == 13, (label, 'outline basic filter', visible_basic)
             page.click('[data-outline-reset]')
             visible_all = page.evaluate("[...document.querySelectorAll('#full-outline .outline-chapter')].filter(a => !a.hidden).length")
-            assert visible_all == 78, (label, 'outline reset filter', visible_all)
+            assert visible_all == 82, (label, 'outline reset filter', visible_all)
         if route == '/roadmap/':
             assert page.locator('.roadmap-mythbuster').is_visible(), (label, 'roadmap mythbuster')
             assert page.locator('.stage-jump-chip').count() >= 5, (label, 'roadmap stage jump rail')

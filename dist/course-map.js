@@ -8,7 +8,7 @@ const courseDomainPlan=[
  ...cloudModulePlan.map(row=>[row[0],row[1],[...row[7]]]),
  ['model-foundations','A1',['transformer-model','tokenization-embedding','attention-mechanics','transformer-block','position-encoding','autograd-training','gpu-execution','roofline-model','flash-attention-io','tensor-parallel-math','operator-profiling']],
  ['training','A2',['gpu-cluster','distributed-training','gpu-memory','ddp-code','training-communication','data-pipeline','multinode-lab','checkpoint-recovery','training-performance']],
- ['platform','A3',['training-platform','gpu-scheduling','kubernetes-training','model-serving','quantization-serving','inference-performance','ai-lifecycle','moe-routing','speculative-decoding']],
+ ['platform','A3',['training-platform','gpu-scheduling','kubernetes-training','model-serving','quantization-serving','inference-performance','ai-lifecycle','moe-routing','speculative-decoding','rl-post-training','ppo-dpo-grpo','rl-rollout-engine','rl-verifier-sandbox']],
  ['agent','G',['agent-runtime','mcp-protocol','agent-security','agent-sandbox','agent-recovery','agent-memory','agent-evaluation','durable-workflows','agent-retrieval','agent-observability','kairo-practice']],
  ['practice','S',['training-lab','cloud-service-lab','production-readiness']]
 ];
@@ -48,7 +48,7 @@ const courseReadingStages={
   ['GPU 执行、IO 与层内并行',['gpu-execution','roofline-model','flash-attention-io','tensor-parallel-math','operator-profiling']],
   ['训练系统与资源模型',['gpu-cluster','distributed-training','gpu-memory']],
   ['执行、恢复与作业平台',['ddp-code','training-communication','data-pipeline','multinode-lab','checkpoint-recovery','training-performance','training-platform','gpu-scheduling','kubernetes-training','training-lab']],
-  ['推理、量化与模型发布',['model-serving','quantization-serving','inference-performance','ai-lifecycle','moe-routing','speculative-decoding']]
+  ['推理、量化与模型发布',['model-serving','quantization-serving','inference-performance','ai-lifecycle','moe-routing','speculative-decoding','rl-post-training','ppo-dpo-grpo','rl-rollout-engine','rl-verifier-sandbox']]
  ],
  agent:[
   ['任务与执行边界',['agent-runtime','mcp-protocol','agent-security','agent-sandbox']],

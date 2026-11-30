@@ -1,17 +1,17 @@
 # InfraGuide
 
-面向中文初学者和面试准备者的基础设施课程。全站 78 章，包含 Cloud、AI、Agent 三条主线与 3 章综合实战。
+面向中文初学者和面试准备者的基础设施课程。全站 82 章，包含 Cloud、AI、Agent 三条主线与 3 章综合实战。
 
 [在线阅读](https://captaingreenskin.github.io/infra-guide/) · [动画图解课](https://captaingreenskin.github.io/infra-guide/courses/) · [学习大纲](https://captaingreenskin.github.io/infra-guide/outline/) · [岗位路线](https://captaingreenskin.github.io/infra-guide/roadmap/) · [实验室](https://captaingreenskin.github.io/infra-guide/labs/)
 
-16:9 暗色宽屏图解舞台覆盖三套课程：第一季 18 节专题课（72 步）、第二季 12 节进阶机制课（48 步）与 30 幕全景总览课（74 步），合计 60 幕、194 个分步图解。支持同步单行中文字幕、`?mode=instructor` 讲师提词栏、`H` 纯净录制模式、手动/自动播放与无脚本文字讲义，每课直达对应正文与可复跑实验。
+16:9 暗色宽屏图解舞台覆盖四套课程：第一季 18 节专题课（72 步）、第二季 12 节进阶机制课（48 步）、第三季 22 节生产精讲课（88 步，含强化学习与推理后训练专题）与 30 幕全景总览课（74 步），合计 82 幕、282 个分步图解。支持同步单行中文字幕、`?mode=instructor` 讲师提词栏、`H` 纯净录制模式、手动/自动播放与无脚本文字讲义，每课直达对应正文与可复跑实验。
 
 ## 学什么
 
 | 方向 | 从哪读起 | 接着学什么 |
 | --- | --- | --- |
 | Cloud Infra | [从一次订单请求读起](https://captaingreenskin.github.io/infra-guide/track/cloud/) | 虚拟化、网络、存储与数据库、Kubernetes、Serverless、IaC/GitOps、安全、容量与 SRE |
-| AI Infra | [从一句话怎样变成模型输入读起](https://captaingreenskin.github.io/infra-guide/track/ai/) | Transformer、GPU 与算子、分布式训练、作业调度、推理与发布 |
+| AI Infra | [从一句话怎样变成模型输入读起](https://captaingreenskin.github.io/infra-guide/track/ai/) | Transformer、GPU 与算子、分布式训练、作业调度、推理与发布、强化学习与推理后训练（RLHF / PPO / DPO / GRPO / HybridEngine / RLVR） |
 | Agent Infra | [从一次工具调用怎样完成任务读起](https://captaingreenskin.github.io/infra-guide/track/agent/) | 工具契约、权限、状态与恢复、上下文、检索、评估、沙箱与 Kairo 接入验收 |
 
 方向入口直接打开第一章。想看全貌，先沿 14 张领域关系图认清对象，再读知识点和实验。每份实验标明运行环境、预期结果和已有证据。准备面试可以从 7 条岗位路线中选一条，按先修顺序读到对应实战。
@@ -138,7 +138,7 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 
 打开 [http://127.0.0.1:4173](http://127.0.0.1:4173)。`dist`也可以直接部署到支持目录`index.html`的静态托管服务。
 
-动画课的“播放课程”使用 `dist/course-audio/` 中的本地配音（30 节课各一条、全景总览按 6 章各一条，共 36 条 AAC 音轨，按 -16 LUFS 归一化）和 `timelines.json` 节拍表，字幕、图解步骤与音频时间对齐；音轨或节拍表缺失时退回浏览器朗读。修改课程口播后，先重新渲染课程视频，再导出网页音轨：
+动画课的“播放课程”使用 `dist/course-audio/` 中的本地配音（52 节课各一条、全景总览按 6 章各一条，共 58 条 AAC 音轨，按 -16 LUFS 归一化）和 `timelines.json` 节拍表，字幕、图解步骤与音频时间对齐；音轨或节拍表缺失时退回浏览器朗读。修改课程口播后，先重新渲染课程视频，再导出网页音轨：
 
 ```sh
 python3 scripts/export-course-web-audio.py   # 默认读取 ../../outputs/courses-video
@@ -189,7 +189,7 @@ python dist/labs/ai-agent-systems/token_ddp.py
 | `dist/labs/` | 实验源码、下载包、执行记录 |
 | `scripts/` | 页面生成、内容检查与实验验证 |
 | `docs/` | 内容审阅与迭代记录 |
-| `dist/**/index.html` | 生成的119个页面（118个规范入口与1个旧入口兼容页）；由内容脚本重新生成 |
+| `dist/**/index.html` | 生成的123个页面（122个规范入口与1个旧入口兼容页）；由内容脚本重新生成 |
 
 修改正文后，用与 CI 相同的入口检查。`--pages` 另检查 GitHub 项目路径：
 

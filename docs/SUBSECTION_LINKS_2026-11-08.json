@@ -1372,6 +1372,34 @@
         "mcp-model-tool-observation",
         "native-mcp-http-authorization"
       ]
+    },
+    {
+      "id": "rl-post-training",
+      "targets": [
+        "rl-post-training-run"
+      ],
+      "visible_targets": []
+    },
+    {
+      "id": "ppo-dpo-grpo",
+      "targets": [
+        "ppo-dpo-grpo-run"
+      ],
+      "visible_targets": []
+    },
+    {
+      "id": "rl-rollout-engine",
+      "targets": [
+        "rl-rollout-bubble-run"
+      ],
+      "visible_targets": []
+    },
+    {
+      "id": "rl-verifier-sandbox",
+      "targets": [
+        "rl-verifier-mask-run"
+      ],
+      "visible_targets": []
     }
   ]
 }
