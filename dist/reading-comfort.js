@@ -61,7 +61,7 @@ function initReadingGateReturn(toolbar){
 }
 // Reading pace for the remaining-time hint: technical Chinese ~350 characters/min, Latin words ~180/min.
 const chapterReadingMinutes={'linux-resource':8,'virtual-memory-oom':10,'concurrency-pools':11,'distributed-systems':11,'cloud-overview':7,'cloud-compute':17,'vpc-network':26,'network-diagnosis':20,'tcp-event-loop':13,'training-storage':12,'database-index-locks':18,'cache-consistency':15,'storage-recovery':15,'mysql-recovery':12,'mysql-replication':16,'container-runtime':13,'kubernetes-basics':13,'k8s-workloads':13,'scheduling-resources':11,'k8s-networking':14,'k8s-storage':15,'config-secrets':12,'k8s-autoscaling':13,'control-plane-consensus':14,'serverless-execution':24,'message-delivery':11,'delivery':20,'terraform-state':12,'gitops-reconciliation':13,'iam-security':22,'elasticity':23,'slo':20,'observability':15,'incident':12,'resilience':21,'transformer-model':12,'tokenization-embedding':16,'attention-mechanics':21,'transformer-block':18,'position-encoding':18,'autograd-training':18,'gpu-execution':14,'roofline-model':11,'flash-attention-io':20,'tensor-parallel-math':18,'operator-profiling':27,'gpu-cluster':12,'distributed-training':19,'gpu-memory':24,'ddp-code':14,'training-communication':20,'data-pipeline':22,'multinode-lab':21,'checkpoint-recovery':23,'training-performance':14,'training-platform':12,'gpu-scheduling':16,'kubernetes-training':15,'model-serving':33,'quantization-serving':13,'inference-performance':28,'ai-lifecycle':16,'moe-routing':15,'speculative-decoding':16,'agent-runtime':14,'mcp-protocol':18,'agent-security':13,'agent-sandbox':25,'agent-memory':13,'agent-recovery':18,'agent-evaluation':22,'durable-workflows':20,'agent-retrieval':21,'agent-observability':25,'kairo-practice':20,'training-lab':9,'cloud-service-lab':7,'production-readiness':15,'rl-post-training':19,'ppo-dpo-grpo':21,'rl-rollout-engine':20,'rl-verifier-sandbox':18};
-const chapterAnimatedScenes={'cloud-overview':'C01','linux-resource':'C02','vpc-network':'C03','database-index-locks':'C04','delivery':'C05','elasticity':'C06','tcp-event-loop':'C07','k8s-workloads':'C08','mysql-replication':'C09','slo':'C10','transformer-model':'A01','attention-mechanics':'A02','autograd-training':'A03','gpu-memory':'A04','distributed-training':'A05','inference-performance':'A06','gpu-execution':'A07','flash-attention-io':'A08','model-serving':'A09','tensor-parallel-math':'A10','quantization-serving':'A10','ai-lifecycle':'S03','roofline-model':'S16','agent-runtime':'G01','agent-security':'G02','agent-recovery':'G03','durable-workflows':'G04','agent-memory':'G05','mcp-protocol':'G07','agent-sandbox':'G08','agent-retrieval':'G09','agent-observability':'G10','agent-evaluation':'G11','position-encoding':'A11','checkpoint-recovery':'A12','virtual-memory-oom':'C11','control-plane-consensus':'C12','kairo-practice':'G12','moe-routing':'A13','speculative-decoding':'A14','mysql-recovery':'C13','cache-consistency':'C14','training-lab':'G13','cloud-service-lab':'G14','gpu-scheduling':'A15','training-communication':'A16','kubernetes-basics':'C15','observability':'C16','gitops-reconciliation':'C17','resilience':'C18','production-readiness':'S29','rl-post-training':'A17','ppo-dpo-grpo':'A18','rl-rollout-engine':'A19','rl-verifier-sandbox':'A20'};
+const chapterAnimatedScenes={'cloud-overview':'C01','linux-resource':'C02','vpc-network':'C03','database-index-locks':'C04','delivery':'C05','elasticity':'C06','tcp-event-loop':'C07','k8s-workloads':'C08','mysql-replication':'C09','slo':'C10','transformer-model':'A01','attention-mechanics':'A02','autograd-training':'A03','gpu-memory':'A04','distributed-training':'A05','inference-performance':'A06','gpu-execution':'A07','flash-attention-io':'A08','model-serving':'A09','tensor-parallel-math':'A10','quantization-serving':'A10','ai-lifecycle':'S03','roofline-model':'S16','agent-runtime':'G01','agent-security':'G02','agent-recovery':'G03','durable-workflows':'G04','agent-memory':'G05','mcp-protocol':'G07','agent-sandbox':'G08','agent-retrieval':'G09','agent-observability':'G10','agent-evaluation':'G11','position-encoding':'A11','checkpoint-recovery':'A12','virtual-memory-oom':'C11','control-plane-consensus':'C12','kairo-practice':'G12','moe-routing':'A13','speculative-decoding':'A14','mysql-recovery':'C13','cache-consistency':'C14','training-lab':'G13','cloud-service-lab':'G14','gpu-scheduling':'A15','training-communication':'A16','kubernetes-basics':'C15','observability':'C16','gitops-reconciliation':'C17','resilience':'C18','production-readiness':'S29','rl-post-training':'A17','ppo-dpo-grpo':'A18','rl-rollout-engine':'A19','rl-verifier-sandbox':'A20','tokenization-embedding':'A21','transformer-block':'A22','operator-profiling':'A23','gpu-cluster':'A24','ddp-code':'A25','data-pipeline':'A26','multinode-lab':'A27','training-performance':'A28','training-platform':'A29','kubernetes-training':'A30','concurrency-pools':'C19','distributed-systems':'C20','cloud-compute':'C21','network-diagnosis':'C22','training-storage':'C23','storage-recovery':'C24','container-runtime':'C25','scheduling-resources':'C26','k8s-networking':'C27','k8s-storage':'C28','config-secrets':'C29','k8s-autoscaling':'C30','serverless-execution':'C31','message-delivery':'C32','terraform-state':'C33','iam-security':'C34','incident':'C35'};
 const foundationChapterSet=new Set(['cloud-overview','linux-resource','distributed-systems','vpc-network','network-diagnosis','transformer-model','tokenization-embedding','attention-mechanics','autograd-training','virtual-memory-oom','concurrency-pools','database-index-locks','cache-consistency']);
 const deepChapterSet=new Set(['operator-profiling','multinode-lab','training-performance','kubernetes-training','quantization-serving','moe-routing','speculative-decoding','kairo-practice','training-lab','cloud-service-lab','production-readiness','tcp-event-loop','mysql-recovery','mysql-replication','control-plane-consensus','terraform-state','gitops-reconciliation','serverless-execution']);
 function defaultChapterPriorityLabel(id){
@@ -1202,12 +1202,37 @@ function initSearchGlossaryHook(){
   const q=raw.toLowerCase();
   const hit=beginnerGlossary.find(([t])=>t.toLowerCase()===q)
    ||beginnerGlossary.find(([t])=>t.toLowerCase().startsWith(q))
-   ||beginnerGlossary.find(([t])=>t.toLowerCase().includes(q));
-  if(!hit){box.hidden=true;box.innerHTML='';return;}
-  const [term,cat,def]=hit;
+   ||beginnerGlossary.find(([t])=>t.toLowerCase().includes(q))
+   ||beginnerGlossary.find(([, ,def])=>def.toLowerCase().includes(q));
+  const plainHits=[];
+  if(typeof plainChapterGuides==='object'&&plainChapterGuides&&typeof articles!=='undefined'){
+   for(const a of articles){
+    const g=plainChapterGuides[a.id];
+    if(!g)continue;
+    const hay=(a.number+' '+a.title+' '+g.subtitle+' '+(g.analogy?.title||'')+' '+(g.analogy?.body||'')+' '+(g.pain?.[0]||'')+' '+(g.calcTitle||'')).toLowerCase();
+    if(hay.includes(q)){
+     const score=(a.title.toLowerCase().includes(q)?4:0)+(g.subtitle.toLowerCase().includes(q)?3:0)+((g.analogy?.title||'').toLowerCase().includes(q)?2:1);
+     plainHits.push({a,g,score});
+    }
+   }
+   plainHits.sort((x,y)=>y.score-x.score);
+  }
+  const topChapters=plainHits.slice(0,3);
+  if(!hit&&!topChapters.length){box.hidden=true;box.innerHTML='';return;}
+  let html='';
+  if(hit){
+   const [term,cat,def]=hit;
+   html+='<div class="search-glossary-top"><span><b>术语速解 · '+escapeHTML(term)+'</b><em class="glossary-cat-pill">'+escapeHTML(beginnerGlossaryCategories[cat])+'</em></span><button type="button" data-search-open-glossary>词典全文 ↗</button></div><p>'+escapeHTML(def)+'</p>';
+  }
+  if(topChapters.length){
+   html+='<div class="search-plain-chapters"><div class="spc-label">📖 白话章节秒懂直达</div>'+topChapters.map(({a,g})=>
+    '<a class="spc-item" href="'+escapeHTML(hostedPath('/article/'+a.id+'/'))+'"><strong>'+escapeHTML(a.number+' '+a.title)+'</strong><span>💡 '+escapeHTML(g.subtitle)+'</span></a>'
+   ).join('')+'</div>';
+  }
   box.hidden=false;
-  box.innerHTML='<div class="search-glossary-top"><span><b>术语速解 · '+escapeHTML(term)+'</b><em class="glossary-cat-pill">'+escapeHTML(beginnerGlossaryCategories[cat])+'</em></span><button type="button" data-search-open-glossary>词典全文 ↗</button></div><p>'+escapeHTML(def)+'</p>';
-  box.querySelector('[data-search-open-glossary]')?.addEventListener('click',()=>{dialog?.close?.();openGlossaryDialog(term);});
+  box.innerHTML=html;
+  box.querySelector('[data-search-open-glossary]')?.addEventListener('click',()=>{dialog?.close?.();openGlossaryDialog(hit[0]);});
+  box.querySelectorAll('.spc-item').forEach(link=>link.addEventListener('click',()=>dialog?.close?.()));
  }
  input.addEventListener('input',updateHit);
  dialog?.addEventListener?.('close',()=>{box.hidden=true;box.innerHTML='';});
@@ -1237,7 +1262,7 @@ function initCollectionWorkbench(){
  const checksRaw=readStore('cloudinfra-checks',{});
  const checksCount=checksRaw&&typeof checksRaw==='object'?Object.values(checksRaw).filter(Boolean).length:0;
  const hasAnyActivity=done.size>0||inProgress.size>0||courseDone>0||Boolean(courseLast)||checksCount>0;
- const totalChapters=typeof articles!=='undefined'&&Array.isArray(articles)?articles.length:78;
+ const totalChapters=typeof articles!=='undefined'&&Array.isArray(articles)?articles.length:82;
  if(hasAnyActivity||isOutline||isRoadmap){
   const bench=document.createElement('section');
   bench.className='learning-workbench'+(hasAnyActivity?'':' is-welcome');
@@ -1263,14 +1288,14 @@ function initCollectionWorkbench(){
    resumeActions.push('<button type="button" class="workbench-resume-btn" data-bench-toolkit>速算与延迟尺</button>');
   }
   const readPct=Math.min(100,Math.round(done.size/totalChapters*100));
-  const coursePct=Math.min(100,Math.round(courseDone/60*100));
+  const coursePct=Math.min(100,Math.round(courseDone/109*100));
   const headCopy=hasAnyActivity
    ?'<strong>个人学习工作台</strong><span>进度自动保存在当前浏览器</span>'
    :'<strong>第一次来？先选一种最轻松的切入方式</strong><span>无需注册登录 · 你的阅读小节、动画进度与自检勾选会自动保存在本浏览器</span>';
   bench.innerHTML='<div class="workbench-head"><div>'+headCopy+'</div><div class="workbench-actions">'+resumeActions.join('')+'</div></div>'+
    '<div class="workbench-metrics">'+
    '<a class="workbench-metric" href="'+escapeHTML(hostedPath('/outline/'))+'"><div class="metric-top"><span>章节深度阅读</span><b>'+(hasAnyActivity?done.size+' / '+totalChapters+' 章':'含 13 章零基础必修')+'</b></div><div class="metric-bar"><i style="width:'+readPct+'%"></i></div><small>'+(inProgress.size?'进行中 '+inProgress.size+' 章 · 点击查看全局目录':'全站共 '+totalChapters+' 章 · 读到底部或点已读自动点亮')+'</small></a>'+
-   '<a class="workbench-metric" href="'+escapeHTML(hostedPath('/courses/'))+'"><div class="metric-top"><span>16:9 动画图解课</span><b>'+(hasAnyActivity?courseDone+' / 60 幕':'60 幕配音推演')+'</b></div><div class="metric-bar"><i style="width:'+coursePct+'%"></i></div><small>'+(courseLast?'上次停在 '+escapeHTML(courseLast.id)+' · 三季共 60 幕':'第一季 18 节 · 第二季 12 节 · 全景 30 幕')+'</small></a>'+
+   '<a class="workbench-metric" href="'+escapeHTML(hostedPath('/courses/'))+'"><div class="metric-top"><span>16:9 配音动画剧场</span><b>'+(hasAnyActivity?courseDone+' / 109 幕':'109 幕配音推演')+'</b></div><div class="metric-bar"><i style="width:'+coursePct+'%"></i></div><small>'+(courseLast?'上次停在 '+escapeHTML(courseLast.id)+' · 全站共 109 幕':'100% 覆盖 82 章 · 79 节精讲 + 全景 30 幕')+'</small></a>'+
    '<a class="workbench-metric" href="'+escapeHTML(hostedPath('/interview/'))+'"><div class="metric-top"><span>自检与面试演练</span><b>'+(hasAnyActivity?'已掌握 '+checksCount+' 项':'12 道跨层核心题')+'</b></div><div class="metric-bar"><i style="width:'+Math.min(100,checksCount*4)+'%"></i></div><small>按“结论 → 机制 → 算例 → 边界”开口复述</small></a>'+
    '</div>';
   const anchor=isHome?document.querySelector('.infra-hero'):document.querySelector('.collection > .description');
@@ -7907,7 +7932,7 @@ async def graceful_shutdown_handler(server):
  },
  'production-readiness':{
   title:'端到端工业级实景拆解：S3 终极架构设计评审（PRR）——让 Cloud、AI 与 Agent 贯通为一条可验证的生产工程大动脉',
-  lead:'站在全站 78 章知识体系的制高点俯瞰，现代智能基础设施早已不再是割裂的孤岛：公有云 VPC 与 Kubernetes 托举起 GPU 算力池，PagedAttention 推理引擎向持久工作流 Agent 输出词元，Agent 再经由零信任沙箱与幂等账本安全读写云数据库——用一套统一的容量、安全、SLO 与成本标尺完成终极合龙！',
+  lead:'站在全站 82 章知识体系的制高点俯瞰，现代智能基础设施早已不再是割裂的孤岛：公有云 VPC 与 Kubernetes 托举起 GPU 算力池，PagedAttention 推理引擎向持久工作流 Agent 输出词元，Agent 再经由零信任沙箱与幂等账本安全读写云数据库——用一套统一的容量、安全、SLO 与成本标尺完成终极合龙！',
   svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="Cloud 云原生底座、AI 算力推理集群与 Agent 持久安全执行全栈贯通终极架构评审全景图">
    <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
    <text x="150" y="48" text-anchor="middle" class="da-title">① Cloud 底座：零信任与韧性承载</text>
@@ -7951,7 +7976,7 @@ async def graceful_shutdown_handler(server):
    ['🍎 第一性原理贯通三界：一切基础设施优化本质都在解“物理瓶颈 × 失败边界 × 成本效率”联立方程','无论是 Linux 页缓存、InnoDB WAL、GPU HBM 显存墙还是 Agent 上下文预算，底层全在运用批处理摊销、局部性缓存、异步流水重叠与确定性状态机这四把通用钥匙！'],
    ['🍎 把概率性的智能（AI/Agent）装进确定性的工程笼子（Cloud Systems）','大模型天生是概率发散的，唯有外层套上强类型 Schema、确定性权限网关、沙箱隔离、事件重放账本与回归评测集，才能交付出金融级可靠的智能产品。'],
    ['🍎 先算账再动工（Back-of-the-Envelope Estimation）是架构师的核心肌肉记忆','上评审会前 5 分钟先算清 QPS、峰值带宽、16Ψ 显存、KV 容量、单任务 Token 美元成本与 RPO/RTO，能直接淘汰掉 90% 不切实际的花哨设计。'],
-   ['❌ 背诵孤立组件参数却串不起端到端故障链 vs ✅ 顺着一条真实用户请求走完每一层字节与契约','恭喜通关全站 78 章深度体系——带着这套第一性原理标尺去构建经得起真实洪峰与断电考验的生产系统吧！']
+   ['❌ 背诵孤立组件参数却串不起端到端故障链 vs ✅ 顺着一条真实用户请求走完每一层字节与契约','恭喜通关全站 82 章深度体系——带着这套第一性原理标尺去构建经得起真实洪峰与断电考验的生产系统吧！']
   ]
  } ,
  'rl-post-training':{
@@ -8480,14 +8505,17 @@ function initUnifiedBookChapter(article,toolbar,signal){
  const sceneId=chapterAnimatedScenes[chapterId];
  const labsEl=article.querySelector('#chapter-experiments');
 
- // 1. Top-of-chapter human lead banner + everyday analogy
+ // 1. Top-of-chapter human lead banner + everyday analogy + optional Web Speech TTS audiobook reader
+ const hasSpeech=typeof window!=='undefined'&&'speechSynthesis' in window&&typeof SpeechSynthesisUtterance!=='undefined';
  const lead=document.createElement('section');
  lead.className='chapter-human-lead';
  lead.setAttribute('aria-label','本章白话导读与生活比喻');
  lead.innerHTML='<div class="chl-top"><span class="chl-badge">📖 全章白话精讲 · 共 '+allSecs.length+' 节连贯图解</span><div class="chl-pills">'+
+  (hasSpeech?'<button type="button" class="chl-pill chl-listen-btn" data-chl-listen>🎧 听本章朗读</button>':'')+
   (sceneId?'<a class="chl-pill" href="'+escapeHTML(hostedPath('/courses/#'+sceneId+'/0'))+'">🎬 3 分钟配音动画课（'+escapeHTML(sceneId)+'） ↗</a>':'')+
   (labsEl?'<a class="chl-pill" href="'+escapeHTML(location.pathname+location.search+'#chapter-experiments')+'" data-chl-labs>🔬 本章可复现实验 ↓</a>':'')+
   '</div></div>'+
+  '<div class="chapter-tts-bar" data-tts-bar hidden><span class="tts-status" data-tts-status>准备就绪</span><div class="tts-controls"><button type="button" data-tts-act="toggle">⏸ 暂停</button><button type="button" data-tts-act="next">⏭ 下一段</button><button type="button" data-tts-act="rate">1.0x</button><button type="button" data-tts-act="stop">⏹ 停止</button></div></div>'+
   '<p class="chl-subtitle">💡 <b>一句话读懂本章：</b>'+escapeHTML(guide.subtitle)+'</p>'+
   (guide.analogy?'<div class="chl-analogy"><strong>🏠 '+escapeHTML(guide.analogy.title)+'</strong><p>'+escapeHTML(guide.analogy.body)+'</p></div>':'');
 
@@ -8568,15 +8596,122 @@ function initUnifiedBookChapter(article,toolbar,signal){
   }
  });
 
- // 3. End-of-chapter 3 Q&A recap right after the final section
+ // 2b. Inject 4-step visual causal flow strip right after Section 1 so every chapter has an architectural overview diagram
+ if(Array.isArray(guide.flowSteps)&&guide.flowSteps.length>=3&&guide.flowTitle){
+  const flowBox=document.createElement('section');
+  flowBox.className='chapter-flow-strip';
+  flowBox.setAttribute('aria-label','本章四步核心流程图解');
+  flowBox.innerHTML='<div class="cfs-head"><span class="cfs-eyebrow">VISUAL FLOW · 四步串起全局</span><strong>🗺️ '+escapeHTML(guide.flowTitle)+'</strong></div>'+
+   '<div class="pg-flow-grid" role="list">'+guide.flowSteps.map(([st,act,out])=>
+    '<div class="pg-flow-step" role="listitem"><div class="pg-flow-top"><strong>'+escapeHTML(st)+'</strong><p>'+escapeHTML(act)+'</p></div><span class="pg-flow-tag">'+escapeHTML(out)+'</span></div>'
+   ).join('')+'</div>';
+  sec1.after(flowBox);
+  inserted.push(flowBox);
+ }
+
+ const endAnchor=article.querySelector(':scope > details.article-case')||[...article.querySelectorAll(':scope > .article-section')].pop();
+
+ // 3a. End-of-chapter finger-math comparison ledger
+ if(guide.calcTitle&&Array.isArray(guide.calcHeaders)&&Array.isArray(guide.calcRows)&&endAnchor?.after){
+  const calcCard=document.createElement('section');
+  calcCard.className='chapter-calc-card';
+  calcCard.setAttribute('aria-label','本章心算对比账本');
+  const thead='<thead><tr>'+guide.calcHeaders.map(h=>'<th>'+escapeHTML(h)+'</th>').join('')+'</tr></thead>';
+  const tbody='<tbody>'+guide.calcRows.map(r=>'<tr>'+r.map(c=>'<td>'+escapeHTML(c)+'</td>').join('')+'</tr>').join('')+'</tbody>';
+  calcCard.innerHTML='<div class="ccc-head"><span class="cfs-eyebrow">MENTAL MATH · 算笔明白账</span><h2>🧮 '+escapeHTML(guide.calcTitle)+'</h2>'+(guide.calcIntro?'<p>'+escapeHTML(guide.calcIntro)+'</p>':'')+'</div>'+
+   '<div class="table-wrap">'+('<table>'+thead+tbody+'</table>')+'</div>'+
+   (guide.calcTakeaway?'<div class="pg-takeaway"><b>🎯 一句话抓住本质：</b>'+escapeHTML(guide.calcTakeaway)+'</div>':'');
+  endAnchor.after(calcCard);
+  inserted.push(calcCard);
+ }
+
+ // 3b. End-of-chapter 3 Q&A recap with optional active-recall answer masking
  if(Array.isArray(guide.qna)&&guide.qna.length){
   const recap=document.createElement('section');
   recap.className='chapter-qna-recap';
   recap.setAttribute('aria-label','本章核心追问与避坑复盘');
-  recap.innerHTML='<div class="cqr-head"><span class="cqr-eyebrow">QUICK RECAP · 读完回味</span><h2>💬 合上书本前，这 3 个关键追问你能答上来吗？</h2></div>'+
-   '<div class="pg-qna-list">'+guide.qna.map(([q,a])=>'<div class="pg-qna-card"><strong>💬 '+escapeHTML(q)+'</strong><p>'+escapeHTML(a)+'</p></div>').join('')+'</div>';
-  const endAnchor=article.querySelector(':scope > details.article-case')||[...article.querySelectorAll(':scope > .article-section')].pop();
-  if(endAnchor?.after){endAnchor.after(recap);inserted.push(recap);}
+  recap.innerHTML='<div class="cqr-head-row"><div class="cqr-head"><span class="cqr-eyebrow">QUICK RECAP · 读完回味</span><h2>💬 合上书本前，这 3 个关键追问你能答上来吗？</h2></div><button type="button" class="cqr-mask-btn" data-qna-mask-toggle aria-pressed="false">🙈 遮住答案先自测</button></div>'+
+   '<div class="pg-qna-list">'+guide.qna.map(([q,a])=>'<div class="pg-qna-card"><strong>💬 '+escapeHTML(q)+'</strong><p class="pg-qna-ans">'+escapeHTML(a)+'</p><button type="button" class="pg-qna-peek" hidden>👁️ 点击揭晓答案</button></div>').join('')+'</div>';
+  const qnaAnchor=article.querySelector(':scope > .chapter-calc-card')||endAnchor;
+  if(qnaAnchor?.after){qnaAnchor.after(recap);inserted.push(recap);}
+  const maskBtn=recap.querySelector('[data-qna-mask-toggle]');
+  let masked=false;
+  maskBtn?.addEventListener('click',()=>{
+   masked=!masked;
+   maskBtn.setAttribute('aria-pressed',String(masked));
+   maskBtn.textContent=masked?'👁️ 展开全部答案':'🙈 遮住答案先自测';
+   recap.querySelectorAll('.pg-qna-card').forEach(c=>{
+    c.classList.toggle('is-masked',masked);
+    const peek=c.querySelector('.pg-qna-peek');
+    if(peek)peek.hidden=!masked;
+   });
+  },{signal});
+  recap.addEventListener('click',e=>{
+   const peek=e.target.closest('.pg-qna-peek');
+   if(!peek)return;
+   const card=peek.closest('.pg-qna-card');
+   card?.classList.remove('is-masked');
+   peek.hidden=true;
+  },{signal});
+ }
+
+ // 3c. Wire paragraph-by-paragraph highlighted TTS audiobook mode
+ if(hasSpeech){
+  const listenBtn=lead.querySelector('[data-chl-listen]'),ttsBar=lead.querySelector('[data-tts-bar]'),ttsStatus=lead.querySelector('[data-tts-status]');
+  const rates=[1,1.25,1.5];
+  let rateIdx=0,pIdx=0,paused=false,active=false,paras=[];
+  const clearHi=()=>article.querySelectorAll('.is-speaking-para').forEach(el=>el.classList.remove('is-speaking-para'));
+  const stopTTS=()=>{
+   active=false;paused=false;
+   try{window.speechSynthesis.cancel();}catch{}
+   clearHi();
+   if(ttsBar)ttsBar.hidden=true;
+   if(listenBtn)listenBtn.textContent='🎧 听本章朗读';
+  };
+  const speakCurrent=()=>{
+   if(!active||pIdx>=paras.length){stopTTS();return;}
+   clearHi();
+   const el=paras[pIdx];
+   el.classList.add('is-speaking-para');
+   const rect=el.getBoundingClientRect();
+   if(rect.top<90||rect.bottom>window.innerHeight-60)el.scrollIntoView({behavior:'smooth',block:'center'});
+   if(ttsStatus)ttsStatus.textContent='🎧 正在朗读第 '+(pIdx+1)+' / '+paras.length+' 段';
+   const u=new SpeechSynthesisUtterance(el.textContent||'');
+   u.lang='zh-CN';
+   u.rate=rates[rateIdx];
+   u.onend=()=>{if(active&&!paused){pIdx++;speakCurrent();}};
+   u.onerror=()=>stopTTS();
+   try{window.speechSynthesis.cancel();window.speechSynthesis.speak(u);}catch{stopTTS();}
+  };
+  listenBtn?.addEventListener('click',()=>{
+   if(active){stopTTS();return;}
+   paras=[...article.querySelectorAll('.sec-human-prose > p')];
+   if(!paras.length)return;
+   active=true;paused=false;pIdx=0;
+   if(ttsBar)ttsBar.hidden=false;
+   listenBtn.textContent='⏹ 退出朗读';
+   const tBtn=ttsBar?.querySelector('[data-tts-act="toggle"]');
+   if(tBtn)tBtn.textContent='⏸ 暂停';
+   speakCurrent();
+  },{signal});
+  ttsBar?.addEventListener('click',e=>{
+   const act=e.target.closest('[data-tts-act]')?.dataset.ttsAct;
+   if(!act)return;
+   if(act==='stop'){stopTTS();return;}
+   if(act==='next'){paused=false;pIdx++;speakCurrent();return;}
+   if(act==='rate'){
+    rateIdx=(rateIdx+1)%rates.length;
+    e.target.textContent=rates[rateIdx].toFixed(rates[rateIdx]===1?1:2).replace(/0$/,'')+'x';
+    if(active&&!paused)speakCurrent();
+    return;
+   }
+   if(act==='toggle'){
+    if(!active)return;
+    if(!paused){paused=true;try{window.speechSynthesis.pause();}catch{}e.target.textContent='▶ 继续';if(ttsStatus)ttsStatus.textContent='⏸ 已暂停（第 '+(pIdx+1)+' / '+paras.length+' 段）';}
+    else{paused=false;try{window.speechSynthesis.resume();}catch{}e.target.textContent='⏸ 暂停';if(ttsStatus)ttsStatus.textContent='🎧 正在朗读第 '+(pIdx+1)+' / '+paras.length+' 段';}
+   }
+  },{signal});
+  signal.addEventListener('abort',stopTTS,{once:true});
  }
 
  // 4. Auto-open any collapsed drawer if URL hash or internal anchor click targets an ID inside it

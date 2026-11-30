@@ -50,6 +50,8 @@ def check(page, base: str, article: str, label: str) -> None:
             visSecs: visSecs.length,
             minParasPerSec: proseBoxes.length ? Math.min(...proseBoxes) : 0,
             proseChars,
+            flowSteps: document.querySelectorAll('.chapter-flow-strip .pg-flow-step').length,
+            calcVisible: Boolean(document.querySelector('.chapter-calc-card')?.getClientRects().length),
             qnas: document.querySelectorAll('.chapter-qna-recap .pg-qna-card').length,
             drawers: document.querySelectorAll('.section-lab-drawer').length,
             tbHeight: tbRect ? Math.round(tbRect.height) : 999,
@@ -64,6 +66,8 @@ def check(page, base: str, article: str, label: str) -> None:
         and book_state['visSecs'] == book_state['totalSecs']
         and book_state['minParasPerSec'] >= 3
         and book_state['proseChars'] >= 1800
+        and book_state['flowSteps'] == 4
+        and book_state['calcVisible']
         and book_state['qnas'] == 3
         and book_state['drawers'] >= 1
         and book_state['tbHeight'] <= 70
@@ -190,7 +194,7 @@ def check_workbench(page, base: str, label: str) -> None:
     assert not page.evaluate('document.documentElement.scrollWidth > innerWidth'), (label, '/labs/ overflow')
     # Check Problems 3-step triage, interactive decision tree, chapter badges & search
     page.goto(base + '/problems/', wait_until='networkidle')
-    assert page.locator('.triage-step').count() == 3 and page.locator('.problem-ch-pill').count() == 20, (label, 'problems triage/badges')
+    assert page.locator('.triage-step').count() == 3 and page.locator('.problem-ch-pill').count() == 24, (label, 'problems triage/badges')
     assert page.locator('.decision-tree-hub').is_visible(), (label, 'decision tree visible')
     page.click('[data-dt-next="q2_fit"]')
     page.click('[data-dt-next="res_ddp"]')
@@ -220,6 +224,8 @@ def check_workbench(page, base: str, label: str) -> None:
     page.click('#search-open')
     page.fill('#search-input', 'KV Cache')
     assert page.locator('#search-glossary-hit').is_visible(), (label, 'search glossary hit')
+    page.fill('#search-input', '扣两次钱')
+    assert page.locator('#search-glossary-hit .spc-item').count() >= 1, (label, 'search plain-Chinese symptom direct chapter hit')
     page.click('#search-close')
     # Check Interview practice workshop coach bar & 15-min timer controls
     page.goto(base + '/interview/design/', wait_until='networkidle')

@@ -421,18 +421,18 @@ function homePage(){
  document.title='InfraGuide · 云计算、AI Infra 与 Agent Infra 中文学习指南';
  $('#app').innerHTML=`<main id="main" class="container home-reading" tabindex="-1">
  <section class="infra-hero"><div class="eyebrow"><span class="dot"></span> 说人话、零黑话 · 人人都能看懂的底层系统教程</div>
- <div class="hero-grid"><div class="hero-lead"><h1>基础设施学习指南</h1><p>拒绝一上来就甩满屏英文缩写和天书公式！全站 ${articles.length} 章全部配备<strong>「📖 白话通俗讲义」</strong>：先用点外卖、排工位、写草稿的生活比喻把原理讲透，想深挖时再一键展开底层源码与实验。</p>
- <div class="buttons"><a class="btn" href="/outline/">浏览全站白话目录（${articles.length} 章） →</a><a class="btn secondary" href="/courses/?deck=overview">看 3 分钟配音动画课 ↗</a><a class="btn secondary" href="/interview/">面试题库与抽卡 →</a></div>
+ <div class="hero-grid"><div class="hero-lead"><h1>基础设施学习指南</h1><p>拒绝一上来就甩满屏英文缩写和天书公式！全站 ${articles.length} 章共 702 个小节已全部写成连贯的<strong>「📖 白话通俗图书正文」</strong>：用点外卖、排工位、写草稿的生活比喻串起 298 幅原生矢量图，每章配齐专属 16:9 配音动画课与在线交互沙盘。</p>
+ <div class="buttons"><a class="btn" href="/outline/">浏览全站白话目录（${articles.length} 章） →</a><a class="btn secondary" href="/courses/?deck=overview">看 16:9 配音动画剧场 ↗</a><a class="btn secondary" href="/interview/">面试题库与抽卡 →</a></div>
  <p class="home-route-link"><a href="#system-panorama">1 分钟看懂 Cloud / AI / Agent 各自管什么 ↓</a> · <a href="/roadmap/">7 条岗位学习路线 →</a> · <a href="/labs/">动手小实验 →</a></p></div>
  <aside class="hero-blueprint" aria-label="四维学习闭环"><div class="blueprint-head"><span>HOW TO READ</span><span>从零基础到真懂 · 四步阶梯</span></div>
- <a class="blueprint-step" href="/outline/"><strong>01 · 白话通俗讲义</strong><span>每章先讲生活比喻、四步流程图与明白账，零门槛秒懂</span><em>${articles.length} 章 →</em></a>
- <a class="blueprint-step" href="/courses/?deck=overview"><strong>02 · 配音动画剧场</strong><span>82 幕真人感中文语音 + 16:9 动态图解，边听边看</span><em>82 幕 ↗</em></a>
- <a class="blueprint-step" href="/labs/"><strong>03 · 源码与小实验</strong><span>看懂原理后再切到源码模式，本机 Python 亲手复现</span><em>可下载 →</em></a>
- <a class="blueprint-step" href="/roadmap/"><strong>04 · 岗位路线与面试</strong><span>按云平台、SRE、AI 训推、Agent 串成体系从容作答</span><em>7 路线 →</em></a></aside></div></section>
+ <a class="blueprint-step" href="/outline/"><strong>01 · 全章白话精讲</strong><span>82 章 702 节全部说人话，矢量图穿插与语音听书</span><em>${articles.length} 章 →</em></a>
+ <a class="blueprint-step" href="/courses/?deck=overview"><strong>02 · 配音动画剧场</strong><span>每章专属 16:9 动态图解 + 真人感中文语音字幕</span><em>109 幕 ↗</em></a>
+ <a class="blueprint-step" href="/labs/"><strong>03 · 沙盘与可跑源码</strong><span>82 台在线交互沙盘 + 每节底部可展开复跑实验</span><em>可下载 →</em></a>
+ <a class="blueprint-step" href="/roadmap/"><strong>04 · 岗位路线与面试</strong><span>按云平台、SRE、AI 训推、强化学习与 Agent 串成体系</span><em>7 路线 →</em></a></aside></div></section>
  ${homeRequestPanoramaHTML()}
  <section class="track-grid" id="module-grid" aria-label="三条学习路线">${Object.keys(trackDefinitions).map(trackCard).join('')}</section>
  ${homePersonaFinderHTML()}
- <section class="section" id="sample-readings"><div class="section-heading"><div><h2>挑一篇试读 5 分钟，看看是不是真的好懂</h2><p>下面三篇分别是三条方向的代表章，点进去直接看「📖 白话通俗版」。 <a class="inline-link" href="/about/#reader-trial">参加 15 分钟试读 →</a></p></div></div>
+ <section class="section" id="sample-readings"><div class="section-heading"><div><h2>挑一篇试读 5 分钟，看看是不是真的好懂</h2><p>下面三篇分别是三条方向的代表章，点进去直接体验全章白话连贯精讲、语音听书与配音动画。 <a class="inline-link" href="/about/#reader-trial">参加 15 分钟试读 →</a></p></div></div>
  <div class="start-paths">${[
  ['Cloud Infra','约 5 分钟','服务“99.9% 可用”到底允许错几次？','slo','不用背任何统计概念，拿 1000 次真实点单算清楚什么叫成功率、什么叫故障容忍额度。','看完顺手算一算：1000 单里成功了 990 单，离 99% 的及格线还剩多少容错空间？','纯白话图文 · 零环境要求'],
  ['AI Infra','约 6 分钟','大模型为什么需要“显存草稿本（KV Cache）”？','model-serving','用“续写小说要不要每写一个新字就把整本书从头重读一遍”讲透大模型推理提速的核心秘密。','看完立刻明白：为什么你发一段一万字长文时，第一秒等得久、后面吐字却飞快。','纯白话图文 · 含交互演示'],
@@ -547,13 +547,17 @@ const problemGroups={
   ['检查点能加载，继续训练却变了','从下一次更新查起，对照优化器、随机状态和已消费的输入位置。','checkpoint-recovery','checkpoint-ddp-optimizer-state'],
   ['权重放得下，并发却上不去','先数每条请求保留的历史位置和字节，再按并发算总占用。','model-serving','section-4'],
   ['两份首词元延迟报告对不上','统一客户端的起止时刻，再把服务端排队和模型计算分开。','inference-performance','native-inference-queue'],
-  ['推测解码少跑一批，前向工作却变多','分别数每批送入的位置、回退后保留的位置和客户端实际收到的词元。','speculative-decoding','native-ngram-work-accounting']
+  ['推测解码少跑一批，前向工作却变多','分别数每批送入的位置、回退后保留的位置和客户端实际收到的词元。','speculative-decoding','native-ngram-work-accounting'],
+   ['后训练还没开始采样，四模型就先把显存撑爆了','拆算策略、评论家、参考与奖励模型的 36 倍底数，评估改用 GRPO 省掉评论家。','rl-post-training','section-3'],
+   ['推理强化采样时，大半显卡长期空闲干等长尾','对比同批最长与最短思维链耗时，把死板同步屏障换成动态队列与训推共卡。','rl-rollout-engine','section-2'],
+   ['强化学习训练分暴涨，独立盲测准确率却下跌','先查是否出现多答案框或套话刷分，再核对无网判题沙箱与外部观测词元掩码。','rl-verifier-sandbox','section-2']
  ],
  agent:[
   ['工具已经生效，任务还停在运行中','用原操作号查接收方回执，确认写入是否已提交。','agent-recovery','recovery-lookup-after-commit'],
   ['工具返回的文字要求提升权限','查可信调用者、任务授权和目标资源，确认谁有权作出决定。','agent-security','section-2'],
   ['Agent 说任务成功，实际产物却不对','把实际读取的材料和返回的报告分别核对，再按任务要求判定。','agent-evaluation','evaluation-read-output-check'],
-  ['恢复后的任务显示完成，却拿不到指定版本的报告','按原操作号找到回执，再核对接收方实际保存的来源版本。','kairo-practice','kairo-native-commit-readback']
+  ['恢复后的任务显示完成，却拿不到指定版本的报告','按原操作号找到回执，再核对接收方实际保存的来源版本。','kairo-practice','kairo-native-commit-readback'],
+   ['长工作流换人接管后，旧进程醒来把新状态覆盖了','每次接管递增栅栏代际号，由存储端拒绝携带旧代际令牌的滞后写入。','durable-workflows','section-4']
  ]
 };
 function problemsPage(){
@@ -1183,7 +1187,7 @@ function resourcesPage(){
  const choice=(value,label,kind)=>'<a href="'+resourceFilterHref(kind==='language'?value:language,kind==='media'?value:media)+'"'+(value===(kind==='language'?language:media)?' aria-current="true"':'')+'>'+label+'</a>';
  const filters='<section class="resource-filters" id="resource-filter" aria-label="筛选资料"><div><span>正文语言</span>'+choice('all','全部','language')+choice('zh','中文 / 译文','language')+'</div><div><span>形式</span>'+choice('all','全部','media')+choice('video','含视频入口','media')+'</div><p role="status">显示 '+list.length+' / '+learningResources.length+' 项。视频语言看条目标注，中文正文可能配英文导览。</p></section>';
  const nav='<nav class="resource-jumps" aria-label="资料方向">'+['cloud','ai','agent'].map(id=>'<a href="'+resourceFilterHref(language,media,id)+'">'+trackDefinitions[id].label+' ↓</a>').join('')+'</nav>';
- const stageBanner='<section class="course-theater-banner" aria-labelledby="course-theater-heading"><div class="course-theater-top"><span>本站原创互动视频课 · 16:9 暗色图解剧场</span><a href="/courses/?mode=instructor">讲师提词模式 ↗</a></div><h2 id="course-theater-heading">从一条请求走通 Cloud、AI 与 Agent（共 60 幕分步动画 + 同步配音字幕）</h2><p>与全站 78 章使用同一套算例与实验边界，支持自动配音连播、节拍拖动、单行中文字幕与一键跳回对应原文章节。</p><div class="path-links"><a class="btn" href="/courses/?deck=overview">全景总览 · 30 幕 →</a><a href="/courses/?scene=C01">Cloud 专题 · 10 节 ↗</a><a href="/courses/?scene=A01">AI 专题 · 10 节 ↗</a><a href="/courses/?scene=G01">Agent 专题 · 10 节 ↗</a></div></section>';
+ const stageBanner='<section class="course-theater-banner" aria-labelledby="course-theater-heading"><div class="course-theater-top"><span>本站原创互动视频课 · 16:9 暗色图解剧场</span><a href="/courses/?mode=instructor">讲师提词模式 ↗</a></div><h2 id="course-theater-heading">从一条请求走通 Cloud、AI、强化学习与 Agent（共 109 幕分步动画 + 85 集同步配音视频课）</h2><p>100% 覆盖全站 82 章！与各章白话正文共用同一套生活比喻、算例与实验边界，支持自动配音连播、节拍拖动、单行中文字幕与一键跳回对应原文章节。</p><div class="path-links"><a class="btn" href="/courses/?deck=overview">全景总览 · 30 幕 →</a><a href="/courses/?scene=C01">Cloud 专题 · 35 节 ↗</a><a href="/courses/?scene=A01">AI 与训练 · 26 节 ↗</a><a href="/courses/?scene=A17">强化学习专题 · 4 节 ↗</a><a href="/courses/?scene=G01">Agent 专题 · 14 节 ↗</a></div></section>';
  const tracks=['cloud','ai','agent'].map(track=>{
   const items=list.filter(r=>r.track===track),initial=starters[track].map(id=>items.find(r=>r.id===id)).filter(Boolean);
   return '<section class="resource-track" id="'+track+'"><h2>'+trackDefinitions[track].label+'</h2>'+(initial.length?'<div class="resource-start"><b>入门先看</b><div>'+initial.map(r=>'<a href="'+resourceFilterHref(language,media,'resource-'+r.id)+'">'+r.title+' ↓</a>').join('')+'</div></div>':'')+(items.length?items.map(r=>resourceRow(r)).join(''):'<p>当前筛选下暂无匹配条目。可切换正文语言或形式，或先按本站中文章节学习。</p>')+'</section>';

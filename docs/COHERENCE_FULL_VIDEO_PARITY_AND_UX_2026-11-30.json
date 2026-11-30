@@ -1,0 +1,709 @@
+{
+  "reviewed_on": "2026-11-30",
+  "base_source_commit": "c7faad698ff0b67cd6d7045035143f63d726f886",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_UNIFIED_702_SECTIONS_PLAIN_BOOK_2026-11-30.json": "a94a7e4c62705ff34be00e1d9164b3c32d70c968eda6f96aad6368f20cb949ee"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "30baf33595467b2e5903dc937b5888d24c54a5529201be99e7c04fa742442706",
+      "reviewed_sha256": "fb99416f626ece381e09c945cb607a7ec497b5f519606e8aba35c5bef1333f88",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "d25aea7119f2235d08f57b1b8afda019dce5a69122814db703efd9c33d2a2c84",
+      "reviewed_sha256": "50fdde3be9be72e7a30898d4c3fb440e7d7a780cccfbb7235cef693ad7159ca4",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "bb674737ebd9dea1dc4e3470cd42fa41f5bfb3934a89349ee451a01a03b5cd7a",
+      "reviewed_sha256": "f0a96c4557ca8df702670191edb62e52f841d046533332905726a91e78f740c7",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "a71f9c95cca10dd412fb922c539c670ab2bc08158a1d1f223449e07931f2503f",
+      "reviewed_sha256": "d04045b666d1913a5332ad865b04ab41f8b094b6258747b23e94911fd02351c7",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "ff85efca170fa412607259d18a0585c790e54618175589e7535bf73c0eefd0a2",
+      "reviewed_sha256": "57f8143225f63220b4538b037b5bf299b386592eb58cf55896275ceed4cbd48f",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "bf9ec8d90c5d162a885da22b996f3bd55ed7257c1c7c13b5b20a37f9e0f4f123",
+      "reviewed_sha256": "79a06a819512116a9163a140a22f307f92e41c05712cb9ecd8696e1aae5ccdd0",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "e12e99fb76542260231a16bd947404f95a25ee5152853ebca70a18970855ba9a",
+      "reviewed_sha256": "73935bbd47aac4cd2bff49905b8a69a55c22ffacce712bea20dfb0ae0a9fcecc",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "95cfd692f83bed20e51675fdde0c6d5ce9b2e669b8cf440d9f963fa8883cdda4",
+      "reviewed_sha256": "7accfe20e474a9db574a83e292cbe7270368162110eb721feced4a46961c947d",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "8d9047c4ef457b8d0eeda748a872112375eb4dc0afad6bb80b032fba61d40dfb",
+      "reviewed_sha256": "d81b2957c387fab373f59f21d96ad53c07a26a14be0a2b3af07292e414062c55",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "7ac60ea530b70458dc26e45c07e5766627d3c3009eef1db18b7abb18295ea45b",
+      "reviewed_sha256": "ef94be98c10e24db4e51ea78398eaf086aeddd5df58814c0836685035ce16bff",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "37bbaff0f873ebd9f2875ba24d0ca65ef696601ffd461469b468d7652c2feed3",
+      "reviewed_sha256": "b454388e2e7a61cc4df0a75ea40db6b3179ad32d131f1cdbe3d51f8fcd86d977",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "b405ac33c5bff0d256f489efc57d531558ebf793e020d054530160816951404c",
+      "reviewed_sha256": "3a9e702021335f269c424fe8bcffb642d5aa467c6ffe18e0ec0a1d89b2cd2c7e",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "8fa87e73c210d27e1af0e22d5195b926d5b0f4ae47f5f31fe31012e16574b63c",
+      "reviewed_sha256": "c4023600b3a96954968ca755571c94af259b80081b80475452b695d5fc017c2d",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "423f1bea736c54c758c07c201adb3259aefe2019b68a0028ef12e1e9e55dc822",
+      "reviewed_sha256": "3a6c76ba00a8db9c4687448379346dcb9aa98437925881fe1ff20de0079c7698",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "597d61ff491ecfae9914093fb028e8dacb0fe962ef2e8a7788550cc59692a481",
+      "reviewed_sha256": "505e118e14193b9e8affd9e83c3ebc14b954501f9546e79a7ca963d5b1cecf81",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "775a9c869930aae83859f9d18e4c11bfc63dac5ac68bfbf90e518ce40ce1d570",
+      "reviewed_sha256": "19f307bb4a98dafa05bdc895544f063bd7d8c6b0f05ccf7d3b7b40faf10354a9",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "4924640722bd34bbafae25a2fd0693e0d26f776488fe257dd08906ed892b0ad4",
+      "reviewed_sha256": "d62e5f0aaece76efefea9aaa157bf99cc8e5e156f098ab63472b17c765dccc16",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "41e677d176149b047ee21a2e395a85168cd1cb5111115cd1ca96d96641bce321",
+      "reviewed_sha256": "0bbee1bc60dd75b7840ef2cc0a2204b2d32a9e27b93b2c8496a307668607bd7a",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "2e0059d2b02e5273d55ac9890863ab3ddf855a2ad4446fca31b0726bb1b33468",
+      "reviewed_sha256": "c7570b42b226fb3369d3ce3324754e0eb55732b13a690ea236b05c592eb90be5",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "d9b68474d628c01bfef6fc66a795c76fe60d2cf9bde5c759153c72b3efb3bd86",
+      "reviewed_sha256": "9c2eee7d1fedbbaa4d81496968e9689063d5d47e37373ff75504b1f2aa885f7e",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "1b821b0b60dae1040b9519a4e81518b45365151a67c2b21a7aa5b69f1f6c6824",
+      "reviewed_sha256": "7804976e828d5562dad320bae4042e8f69389bb47c9973ec2b9051c0ab6739b9",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "0974a7be2d56d98856d6bf2c14f3e1291754d15b03eb52d3c44396edca313eb6",
+      "reviewed_sha256": "d74b4a8947c2f94121640f6462fc5b8b7fe03d9367483dd61cc68c593b2b24eb",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "45f3dcef90c061107bb82fcdbf0b45c061a95ace51a681cb7fcfedd87f278539",
+      "reviewed_sha256": "d09bf942a85253cb1c6bf14b966b6f7a352e6089b036ad621fddfa0bfc4b295d",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "db2c824b424b94e6abd0ca0fcd03a0705bb1e320fb9b315f3c8143101fef0af4",
+      "reviewed_sha256": "34a43be02f41bb80c0512e0482f6207d71ecc6cf411632307e52c03f818ec2c8",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "b392eec93f4dc885df099e5b442560fd2c027dcb661d37002f112e670d2f73ab",
+      "reviewed_sha256": "3932706b5c1e197760f61ccf23392d67d4ece6c9bd9b7ca2d48bdc1ec3589a22",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "f86dc01f20f25ff998022cfb819478df4ee64593f277fd63205b93023a3d5094",
+      "reviewed_sha256": "9cc8e5a15e6085fbee8b5ee837f7c1e393c8fed02fa6fcad8c822daeb923f896",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "46767cbb6d5ba22fba83bab2a94cbe27ccb10a001c15c544347e904b3721fea2",
+      "reviewed_sha256": "07caf9348e44e85fc1404797fe1734996dc9d7c766c5827d836bc05b019f92fb",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "4c762a7eddd6425492768662d76a89cd1dcb6aa36ac6bdadc3079d05be8f1f17",
+      "reviewed_sha256": "9d25bc59bfe9d8cb91e8c46becdde618c140958fa7765d687325ae26bc821f02",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "46b6f99282d89f08d6fa32eb143fd4af7ba68c050549ef289f7da9d6586c649e",
+      "reviewed_sha256": "f8dccb59f30d5c9f5a57f38b4de244d51f6762cc09468c29832217bc92c2f5d9",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "1c3ef7ad8dfef7cfc76701736369cbe580709dbee4bcb91eba448d17751e75fb",
+      "reviewed_sha256": "bd318c5d4ac71cbbf0f00ce4a2f9f29e49001ed54fe860208000346c77ea3983",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "07cff7476dc15342cb3f9fe7719f23acac78a8b04ec7ae259c97b7df45fe784b",
+      "reviewed_sha256": "54e144fec8558cd22d120e7fc22bc8c9845f9af310d2f19ac5c1cd4ed6d94b54",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "9c0b6681c8d6feb8863f2a445e0646464b55a3e1d2a66a94674261df2123be7b",
+      "reviewed_sha256": "675c6f7f81634d872dd4a67c7c9511f9d2cd4632fd1b53c0a26e0341be385e00",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "b059d571691e77147454cb943cce207144e09598e9bb722b2b9e15a6fbf426d0",
+      "reviewed_sha256": "0b3219c0831336ff7254db30070009fcbfb4896b4ab2e2a2f28a325dfe2b1d1f",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "b509dd72c7448af3e965a1f9a932c9d0511b1e61a5bc508c16593deef9b987ef",
+      "reviewed_sha256": "ef82e43bcbfda9c2938de92ddbcda77276350c35f65e279b3ce856549ca9b44d",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "5569540950bf7de7b7a180b2b2f024d052cd8ee0c19038af6d095ea38ad855c0",
+      "reviewed_sha256": "44ef2b8db69245e481e9f33e4d5ddfb94e466f21f0dc162b6a41d4a425990294",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "65a105ef18154856264ffe9f84b7f470f2a209da832bc616c08eb3963419de0f",
+      "reviewed_sha256": "7bcbb5a4a5c8349a00644b1b137ffd0fd697090efd548ba4554013254ac5d68b",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "3fcf1a1c18e9d687bd9179f500aa578310f1c4b0274e72d7573850bb757e9ab9",
+      "reviewed_sha256": "28053577beb0a1fec6195885a1b95ca6fa304c5b90d2dcae05d709c441b43b14",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "ee3ebb835da1a250a47eead751d97c9c7bff01e913f55d93d79cf8bb411b120a",
+      "reviewed_sha256": "4b1341f2de958fd903a047ca39e14beec2e7320d87b7a1143c1f10a12b2701fe",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "5ce5d299c0ddd62f71e9f22dad6b8a53e87aba1daad8fb94780edc9bda7f1a7c",
+      "reviewed_sha256": "5100808eecb1e73c3801ca78605d18bbaf7ef320b7bcb91f55b8e0609a873df5",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "7f4aae47e2c7a854bea115a230191cc459bbfa73c199fdaaeb05a42da2e3ed7e",
+      "reviewed_sha256": "f05903dd56798af6347c120426b7e575960521f7712e9b2431676838baa4dac7",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "dc36ae21fb661ecd529779cb158f72ea1773d64656108933f6c7cfcf23ae1846",
+      "reviewed_sha256": "bff5f04392ca3c13189c32b45aced22eadcfe17dbe0c5afb4cbc500963d013ef",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "58bc301eb0c404b8a7e1a761a3edc6b8208da810dfa4b65c067e5ad793f6dbdf",
+      "reviewed_sha256": "975d8ac6c377a69208373c90a8377b6795e138fb3d7a859372c03e77d0734b8c",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "d61ddb2b4c92c02692e0def954d03511dbdec7ed8b7d8fe0f8091ccf7752ea0a",
+      "reviewed_sha256": "b6b99968c8fe890e50a2bde8a8538fd4bcb15f403236a73d679151e42c322111",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "d36048dc624a052fa2d8af0f6c9f22a827ce46308b18061a5b38c8516c871e57",
+      "reviewed_sha256": "6c93f58a8f951d3dcb13794b1c0badd2e2e32a7800dfc8b4e3bfa9b56b0aabac",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "045cca61cdc0c5c5fa8b4fb953f4f9e439440f48d86da27af282c2b238457d8f",
+      "reviewed_sha256": "efc62dcfdcfaa67c801a79b90c8b9ecda8d4fce744979a173aa85575dd9ffce9",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "7d045192a5e3d3beb33869a18874b16aaa052e59a2ce93102e25e72ca1df0e3c",
+      "reviewed_sha256": "a5b7e782145759589b0b7b010840842eefddb48803602ffbf4223e63a1442d96",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "5bcbe73268fd83faf78bc52730c616eac6e3f10d1c5b5d469c05fcaa257e2429",
+      "reviewed_sha256": "93ace1051b6d90ec5d830e3428df730e2f7d6fc5e0546f8398b0c5ec075f199e",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "035c9138a18e47b705183e467c66d4f2424cce59f562cc7185f8cff3bf459d32",
+      "reviewed_sha256": "4ca5c22dbfbab20546aa490b3e171de43bc55dfa5dd15b75c4f90688d83ef9cd",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "3370906c62a81fbe9e94353a9204d14c8d5d3a378905636060d1aa170ebea0bc",
+      "reviewed_sha256": "ef07a7ebde7d7a6a59959ec5d8c653702e2146d6b0856af0ad7d0a82d72c6de8",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "ab0c9d0fcbc518bb3eef4f77d16b47eee35d7d47871215135244b1a7615851e6",
+      "reviewed_sha256": "1049ae87cb5e6fabd1b5cbf2b7ebce76dad72ceeea3921ea7b80ad5a1f3e86bb",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "545fdba00bf98bd866a8bc54102bd84642e89cff7286b15f56f3b61fcfb52dbf",
+      "reviewed_sha256": "ab4bb4d6175cfbc7c641a8eae3757e122198511eef434e3d4ed3262a03535fc1",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "7b24f1fe26da94c1d9608081baca0f3fc060bdb04d4f590156dddb0b7c134466",
+      "reviewed_sha256": "6cdd6fff239ebe33510a5ce2f0aab4981a6014905bec32fa9b91e50bf0a54664",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "7e0126f896d7e24cf47c05fd01ed8a77712aa3cae12e97fe99da9c2d6122aeba",
+      "reviewed_sha256": "82d1bb04c19be6c84e06f4361300ea7bee7a60419bdd8d41c128a954aff12cf8",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "a1f679aa7f4176bf9fe7a06867978f6c46c32c1cb6deaffe837daaa2c2d387e5",
+      "reviewed_sha256": "08bd083200278ee93634c346ad264624033e48fef8617eb4e016218bbb20574b",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "15bfedcc43dde1a46b9926bb72a2e8edfa9f0f27437ef0908df0f7ea6ae76753",
+      "reviewed_sha256": "7db7a7f1f6a712b708d82b525016b2ba14cc60270f25cc1ee8948086835f5795",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "d4fe0945ba72f04b98ae1b9405a619a9f39b2bc2329f16fc75cc3d1f17175d0c",
+      "reviewed_sha256": "e94c64b2af98b017912848416607820eb1590b69f5730ebcc9128926babafdee",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "b2bc36bc0bb0364a742aece918d83ad6aadf044994a095bb8d89589d7f542d5d",
+      "reviewed_sha256": "14dee6181a6fb08e34f43f5437fdf2420fac405b75858eb190c92f1d00812873",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "053e1dd1af8d4183d67b5a0bfafed6f2c0a8bb4e95eaae5407c59002e6ec0498",
+      "reviewed_sha256": "f06a4299d3b1443aa23a5dc3c2a1bf30a06246fdc750bfe01ed1754c1976a420",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "6b4604afb80ec82a7589a1ee83bc691138a9f57f4eb13600a9552a587187d5e2",
+      "reviewed_sha256": "58fa074bbb3fb7a58c1d659afe6d43cf4d7f049ae27cecf2cfc974b099305ecc",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "7d32ea5982125c09c5b0dbec0aa3de6b9f285bae1ecf88f38e530c9dcfa7f989",
+      "reviewed_sha256": "0aa04abf3f1549f8f31704e0f46a2b02dabe44f6bec7ff4bf8306773b8e37a70",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "8d08b76b23ac787c50d3a8ba12755ad47adfc70b43be9141d15d1572c875cd05",
+      "reviewed_sha256": "b165f601486efebf0c6ce95ab22bb789b88a625e1ff867e320cd7947133df522",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "a3af9e1b6138160b56261e76304026c326d4e716a0b5fcf79df5bf8afe95e120",
+      "reviewed_sha256": "44cd052bdeeedab1c9377b19dad25aa1c94190d8b78689dc93f04eb3ff097ca7",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "aaf6e9759bfd7c767e56d7069e6b2f24fca1f4ffc1c6c0ac7e10418c6e75aa08",
+      "reviewed_sha256": "090387d77218f245da97aa82cb04a1d277d175c3673c486cf256001841458597",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "cc72568dde2ddb9e938d3278c555622bd1eb69d4e7abccd557961742616ee674",
+      "reviewed_sha256": "bdf95299dffc1ac94985d842ce075c3494c5a2559e6ce1dd83114d49776863e3",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "c0b30f8f75098f37ec2ddf46165d9c00f6f415e6487247707339add28c71390b",
+      "reviewed_sha256": "279cf759ac28a8216a9777486b41916d7ce89fd18d0cf20ae4956117ab7c5db3",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "7d2c8e0b216d1f8fe4c1b361fd562637f93f35e99bbfc3481888e4ff873626c4",
+      "reviewed_sha256": "f3d30cd29263db06988f4db0463ecde962fc631e2c59d44b79e6c72188ff90e2",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "88fd586f7d4ac374bea3ca46356fce5f25b4bf17b939942499b871b915057d3e",
+      "reviewed_sha256": "350abef34aebb8c79634b9e86a9d931af69d1c3b4fdbdfff5cec480617312b46",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "158577a10770a7fa5dd151e796e28e82fa462bcbb35592813786ff1798829f58",
+      "reviewed_sha256": "637b0a559153972a1e7fafff1249c7f4f4df893ff21f6014754341909f94059a",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "b5a4fda994076b14e6061fc6832ddced64e178596653b276a9cee239c1651afc",
+      "reviewed_sha256": "2a91c1f2735adb16d52af5ad87d8cb8c8ddd8e7cd01ed879b84e4a3b43d99cb0",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "e01a01a61b51c6fda8173042220c0ef7b592720e2fdb3f8273b7ecc78286f024",
+      "reviewed_sha256": "1249553d298a8efd67b2c6896870b0bfe9edb3d49db70c6ac4ea18cfb0c9c48b",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "b3b0ac91f34eddc3af868df880d77397d514b75905091b25e7dcd84433177564",
+      "reviewed_sha256": "581b4354a6fb01d80873fa419c35c696404a7e4df1432a15b28bf38fc09e8e91",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "d71d23a196808ad382aa3b70f9a8310f489f4a9081b0b17e3cf8a4c25c7e14e9",
+      "reviewed_sha256": "d1e4cda1a02b2e941c4367d637de1ba65381a531f61218785a30b757dd7d3069",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "da19fd64acf2a25173e4110ddea8903bdabb6e325501fe1956da6e4da3aa24f2",
+      "reviewed_sha256": "06ba333fc9944d51f41a970925f14af427a4e3e2e17ca844e20175ee389fb5de",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "2159e67bda583c43540319e69faeff5ddcde22a61c9410223194131fad3ff271",
+      "reviewed_sha256": "826bcdc21beffb6262e510ad6e4f466d3c2345ab5397d638c949273d2213885e",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "1a9a290ccd505848a196f4600deb2135f6e27185d1ef21031a7635980923e0b0",
+      "reviewed_sha256": "638b0523f1dcaf3d7d6da547c369e198f9bdf30dea4574250602d64172dd3e05",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "1e2c397114916b7b665fb1d2b6d0b725589ec509f99fa4d007a1b262b4c32e64",
+      "reviewed_sha256": "f3d0dbe15b3534f3e53f1b297ce54755ef13ff64d7c032b686d48a6f76f7ceae",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "738c8e23059b22d88f7c7947e7f04baaa3a1c86de06f35419f75fd48a7e93991",
+      "reviewed_sha256": "93e9102726273b27ebee7f27626fa8ef6889f7bd7fd75d40026e19cc3832c1b1",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "d8e49c60d3d6346d2d3138af2e80041cd7bd780deae0dec8d13c071b43b0a98c",
+      "reviewed_sha256": "4b73a168b9cfa31fa15506b949653ce8e632d910888685149e3e6e300ae61a22",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "73ff43e6ecbe75e9185ebb5b2900321a24b281550452c0b60f44eab4ba372ff4",
+      "reviewed_sha256": "034715a18c8325906ca7a78324e08a499fefb4e193eb8e679ddf388d8ca0b715",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "b3cd7f06171b4ddd0a5655fa8952c6d876de5dc7ce70c8179ddf0ed377b82a44",
+      "reviewed_sha256": "c93c1864953a82dbbbcb6a524b6dd94489dd1f96548571991386b0d33b6d003a",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "031861c0fd1cc710bc2f8d8d824555edb6db5b64b9868438c128277df90d80d9",
+      "reviewed_sha256": "4ad7684c4ee5162fab8d2037436b70a3ea9657b5075b506e341920b3fa3bdbe5",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "c2bb14c17a141236026c6106a0f6569a2b75956b9edcf29a4e445d42f83158b7",
+      "reviewed_sha256": "3abda699c2bb541f1e5288c8338a880d4f3ca05f3fedfada3511f592f792f5f5",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "b56a9af0e9f932247dc5ab2541d8f56a97c1c68fe4ea57baec1b5061a65b35fc",
+      "reviewed_sha256": "f24641063f756e2f4713af091dc35908645e2f6883eefbd4216e813a4836a07c",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/courses/course-data.js": {
+      "previous_sha256": "778f8e4a2ace8238c2f7f6779592e62cec5a3fb25ace7f0770f4179fce4142f2",
+      "reviewed_sha256": "b76dda06d4e2884c00b17552a3a1beed22e1b7f2671a9b92184f1f99cd15d7a3",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/courses/index.html": {
+      "previous_sha256": "1db8633b0b462cfa085908daa63a1e20188db32e6e034cbe6fa8b6fe7f83859e",
+      "reviewed_sha256": "5fc71ba446dd5969212e42f5e218f90af7b18d4c29d727ee67642464e9b9399e",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/courses/player.js": {
+      "previous_sha256": "25c8784c39038bdfb52ba45bccb194b871696317344ebe0fb978c40f5a225d79",
+      "reviewed_sha256": "345ae229f21e9d39d09f50c9fec6a39d662a8b267034c7c8b31a48e29705d76b",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/index.html": {
+      "previous_sha256": "59b1a6a16753678052fc58d73b7703b01cf80575a34a9f7edecc4e7f8c49a768",
+      "reviewed_sha256": "f68e5dee957089aa0986e594271931addc5752b24fca30df3bb24225a5c58b0e",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "a9c50d1df621ac2ad2d8d9f59fc90328303668a1cb57d19bd4df1cdeeee02b5b",
+      "reviewed_sha256": "b507db0e6ebdbeca20f6697d886cb85bd2c75bd68202b16716ce1ae485fc2912",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "822810bcf756dfeda23860d7d783b2324718c4aa8274f2942d07c8a586c1fd77",
+      "reviewed_sha256": "cf4ea4ee20267f67e8248296a6e636887338db21ffe251233dc0eadba0d7b67f",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "90801ce103e1326a77b2c03912cf6384009c0ab0c52f7b18d21affc743d16fa0",
+      "reviewed_sha256": "b8fecf6398e6a750f22343ebd0da51c32e183a6cdcd10d0d527f637a40e0202c",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "afd262da768f13407753ce6866c549711f75299c776dff1aa66141cf688328a2",
+      "reviewed_sha256": "c16a94df40a544dadb8b1d3bc3d5a4ffe37a69c401b04e58f6b05d4f1ecefaf4",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "7273d9d5d184f76af26702a1bf487bd9e0723a403e64fe4c8f0752af2b9bb381",
+      "reviewed_sha256": "182d16e371a61e6701c03dbd547b7b319f6c66729bc6c98409417a48f1cc53ca",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "51312ecd661bac5d64627b5f2a3ad0097d7627d1be71456536816502a34a561b",
+      "reviewed_sha256": "dcbffbb7e310b16cb4a9c9d1f0017dd966839668430021b8af5a5f525da73db3",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "240c31c6f53d76a2fd77211005b51f47748ffc5e872daa6d844aaf3d70145b0d",
+      "reviewed_sha256": "ad946e279f89a0492ad8cd7d04e5cc5f13316a895c891952d1ca41712dccdc75",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "723a4d0d277b06d08c98f8e91f09789aa7c9ed5be5d5cfcc5b3427c85074ef7b",
+      "reviewed_sha256": "fda2c9ab4d2acb34115e4c689137c40b91c209d990b9dd45d09866e2327c188e",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "1b8f9f64f0619fb8e664fb817b832e23cb92a8d6c8b95e578ead1a8b1438da2a",
+      "reviewed_sha256": "85bf9463d477f490efda335c9a8a70f4198fa22b1210cb20f04b4d22763ee434",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/learning-resources.js": {
+      "previous_sha256": "b2f17a0294a204257db373595ae1195b1cea05e84f1f55c645e9e9fe92a08260",
+      "reviewed_sha256": "e1b9c607b07a5161f53874483cdef66df1c2cd9d447af27aa43e8618ca58af73",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "02720ea5697b26b777caa0834c48cd71f7d50238c333b202eb6ad4a7bfe3949c",
+      "reviewed_sha256": "4914481d263339cee67d37372870bb03b77b044876e387edef32e4e2cf6a8e03",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "afd6ed6d12b7ae19304025b23a5661f29087113f84729a1a843d2bea2c934a51",
+      "reviewed_sha256": "0467fa478250f671a629be3e9f03f7998b1777c32188a2b854ff30827c299558",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "85ecfafb5e946ad601c2f7573569f863d73d72396f46d0cf300ecf6f750964b7",
+      "reviewed_sha256": "4167fe1ee4504fcbb807b0a98ae37acbd772d90b958f1412f2ccf3131efff565",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "802295b612113cd82a92f07544f0ffa9cedf1e9fcca127eede915fe285dc6198",
+      "reviewed_sha256": "8f5c86f2c16de1d2d1e6330578a0f9ecc2a1582e8f51466d57e63eea349417df",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "f2e21df7b9a598a18b00aa2161be6fa679389e3f3f63cd98fd96c6e992285208",
+      "reviewed_sha256": "fd5349acb949e1125be3286d9ad93258329ba9cc2658b4209921c5091463894c",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "fea3eee69d430d1a0a9b4fc1cc8667e304081fee455117e0f54d2dd8feae6695",
+      "reviewed_sha256": "82da9fe8a1e7e23b268c3e9a3d8428af3fd5f06a6362b76194829ba31c693875",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "6902cb256f3781acd14c9998e772cf99243d3c3f8d8f6d833002bcc72bbe3518",
+      "reviewed_sha256": "dbeb0536aeb4b72bc826e19b273265688874cfe8ed8b5a474a8c7f82057ad2fc",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "c9ba91160ebf8ce1870ca38ee2ff95ab89b655d4a6623553d62ded968a7558fa",
+      "reviewed_sha256": "3c7c673222807fe62bbce322e763d5d08e6f225cce22d016979fc2c4cbcad850",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "205540514a71e464b371b34ba96102ab88b4cfd21211fbf8737e8f988d161f14",
+      "reviewed_sha256": "39e9fbd232edb9cd17db75ad0d082983eacf86ac8be1ce62576b003d25226ffc",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "e12ad0befbc6943c2a89e0367097872f43c3031a07fd3a7a03c4e7806fe71940",
+      "reviewed_sha256": "c59d8872862685a4f5e2e0cb01c5770fbdc85b12a6842302359c6f40958748d1",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "da9797430385c6a254dc0b5b666d9d989445cada537c68412e2ad8547ec2b858",
+      "reviewed_sha256": "79dab63189b4d56277327b8321de9a1b38b023666dc2421362859e944bda079c",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "7aaeff16dc5d2c8775df22799e6828fb5af551fa746ad4ef4b79de1f3897c9b5",
+      "reviewed_sha256": "80b5691be8f9dd86fa8958c562c3df43fa9bfacdd3c22207380af92d12698b6a",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "022673841ba9a55ae0d3a5239cd0f5419d5e1173c80bc8462599a2699113d042",
+      "reviewed_sha256": "22e2192df3894a828b0b4d22ea80447f6ea10466a28b3a5051dd29e4bb7ad064",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "28cd7f831ddbcd3de29e49f69b27c5ac31231707c9ee568c1acc74bce99c0de5",
+      "reviewed_sha256": "38aa1769560eda36a7d9d24a07223e31d9a3ac2d723eefc23cab4ef102819324",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "6dfb4144ce1db9a5fc84ccac706e09153667521cbc9b909dbb0d917f3ca38e4b",
+      "reviewed_sha256": "c6d53757f8e1bc063f097884795c46508ef6c035a1ad8c8112eabb0d8bf50820",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "bef46d50025011b31c0d3890e2c8138e81f228b216da05785b8f876d183a6bbd",
+      "reviewed_sha256": "604b82e93a3807e183ddd7d91aed98540f7d9c4d8bb7351cd2ce082f68c9f5c6",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "1bf306e32ddc1434ec56a9fe04bc2c9ad8b32c88705e02c93e947ce2a23cbc9d",
+      "reviewed_sha256": "3d5b0bc95c7401dc6e7d900e621efebd37c2218a3e5507f434f35a3a6bb419d0",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "0d9e81b9721cc8a33d5dc24dbd559db60fd2fccb6678a67f963b7f5cad0cb64f",
+      "reviewed_sha256": "f673892767a360ea04195e9904b9492266f4b8d9145b9e053b31a3844ffca7b5",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/reading-comfort.css": {
+      "previous_sha256": "b0887ebfbf87bb606c14787154c425f5b347601b6f5fc6feec42ce28e67fec74",
+      "reviewed_sha256": "cd0058758951b66901678b57a158130f82fa96477b68fb46371d6767bc20bf96",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "72c04595114315c44f7e7c36ff09eab7f7025bf5863ada45e8d2a228352346d4",
+      "reviewed_sha256": "121f5468affc68b7cc593afa27644b2391b04b363386724b834feb3cd44a5fc7",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "b326eb8215e6823ddbf64d273049db7dde86c5cdad80c7c3371fbdd240b2ae2b",
+      "reviewed_sha256": "8069b1d546a1fc47155e34002d871b84a0d45396d0f6ae0af6103fe33a03e133",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "5ef67ae8a512aee6da1cef74637ebad4e2e845a904b0b39074324b50310717a5",
+      "reviewed_sha256": "738183cee0de96e91cc7e0265c84103d7e4c19377f177309e44b2035b20be760",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "1a856637ded66513d6e7f78e3982c4a84fdf71de108aebd224c0b538f2802df1",
+      "reviewed_sha256": "f5de6cea667b615cb66a9ee4c3b5a4b8a331fd9ed44f6898358c26c0fc73df7b",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "3a2887dd142b46d2098b70bd2367851da4d5a85cbc787e2d7273d1cd91162e84",
+      "reviewed_sha256": "db73df7139fb0595dd41fe80226b694a53d33813cb62b9107d25c97bbb815863",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "36b32e409a8d9d187c1b024a6af1438b7366366d9f3550d39248dd83e565f29a",
+      "reviewed_sha256": "5f69210cad24a7cfa0f9e5d9bbd22b55d71478c0ca7704040ec043e9d01ad804",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "299f644b3b12ec7215e079043334e6c7246e9e33c197f517318b89023a6ac91b",
+      "reviewed_sha256": "624b657e9bd92bd3087ae99c8eaf1e6f474ad17c1b8fd4ec56219332f5c64fbc",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "af9fd343e01f918c543cf63838529dfbe6c5615f90f0a3b78827b8fd7021ab99",
+      "reviewed_sha256": "21484ab38b29643aeea4f1bb7c6bf8416e515144005528d3daaf070b4c27d858",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "0ecdba44ed2f1df93a2aa4fa5b2c411d6e1d47be5bbce14f2a3ad46e38284a69",
+      "reviewed_sha256": "bc2617c12650b5d493186b7c8447d9cfb260260407ffec8a0ce1e4f218425bac",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "b2355b7234651a2c73b81e1951c7d5f39fe2e9bc5a0bef9aed9b551bc7a4eb8e",
+      "reviewed_sha256": "0f57de361b761710fd4b621cc5e939859cd2ae9090e149054e1187c7dd282676",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "28f25f3e98186b7e89ff03ddc87e233a452c2c7b9245c628b5997e936fdb0476",
+      "reviewed_sha256": "a58308ac0b9f18159b3aef629a81cc824207dde283eb540176fa3bf38e81f079",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/site-pages.js": {
+      "previous_sha256": "41e2874952541b95aef32f889c67edbd96d42edb766e2f748e67a64dbbd73c89",
+      "reviewed_sha256": "439199cefe6bf6b5a69b8320d78f7b33220937ab49b1486d4cd995b6968ba09e",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "cb799fb8d5f4334d16a3feebfe31c30e905a17fbea7860468d2e5e7a3c9d37a8",
+      "reviewed_sha256": "403c72160b6203e2ad9027224b03f2ec0ec593de0ed0173ff5737dd9640f6f68",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "db835d3866291c79c704597b13076c8ab204ca558646ff94f4612cdfb12c1a8f",
+      "reviewed_sha256": "eca593269812dd348aeb3627df0df8df61623a05f83ede2a82eac95cd17a6f6b",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "e1326923e19a322bdb6a752a011f3189ec10ceb68962c1ce87f61d4ac7064086",
+      "reviewed_sha256": "08e466cc119d443dfff55df6d5ba319b5f74da3f145a1b1078d70ff4e2b6478c",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "050815fc5b1468ea47794396d696e3ef4f6873c98fbd8ebd84cda6ca6a2847f8",
+      "reviewed_sha256": "9f36dd2d88fad91502dd416b219340a96deffd4589b4d00255d04d728d95faa3",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "26bc7d3588c5334c538111a314bd7b3f676b83dd20767cf116953340306c452a",
+      "reviewed_sha256": "efba165e4a625d9e9ad59d4ff239fea30b5ff9353a2a4ed4baa7576d46ba5789",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "scripts/check-courses.cjs": {
+      "previous_sha256": "29cb23d38ca56436a90dd0859a0d124b7a9824e9e1164efebe692f00270b7571",
+      "reviewed_sha256": "9050904b49d718083a9e11f1cb29832b994fc06b58aa3bce111dcaed3648b193",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "scripts/verify-reader-comfort.py": {
+      "previous_sha256": "a012b4b69e9476b2bbf2bfe290cd1e8e9ebb542f0e772d17027850c0c59d3959",
+      "reviewed_sha256": "ffbcd9a896a26850ef369280a81c95f5f10d23bb3e6c9a5034e8220d6653c323",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "src/course/course-data.js": {
+      "previous_sha256": "778f8e4a2ace8238c2f7f6779592e62cec5a3fb25ace7f0770f4179fce4142f2",
+      "reviewed_sha256": "b76dda06d4e2884c00b17552a3a1beed22e1b7f2671a9b92184f1f99cd15d7a3",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "src/course/index.html": {
+      "previous_sha256": "4c8980f004cce2a26850243b3ca5f9c8b074d3fa5b69a9f2d04f85e4af8fc577",
+      "reviewed_sha256": "e3a3b0c1b33900d1c80c85bbfbac01df7c0db746c7c38ac4e21e8cca3ba5eccc",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    },
+    "src/course/player.js": {
+      "previous_sha256": "25c8784c39038bdfb52ba45bccb194b871696317344ebe0fb978c40f5a225d79",
+      "reviewed_sha256": "345ae229f21e9d39d09f50c9fec6a39d662a8b267034c7c8b31a48e29705d76b",
+      "scope": "100% 82-chapter narrated 16:9 animated video course parity (adding 27 Season 3 lessons A21-A30 & C19-C35 -> 109 total scenes / 85 studio audio tracks), per-chapter 4-step visual causal flow strips, mental-math comparison cards, active-recall Q&A toggle, paragraph-highlighted Web Speech audiobook mode, instant plain-Chinese search chapter hits, and 4 new RL/workflow troubleshooting items."
+    }
+  },
+  "review_scope": {
+    "chapters": 82,
+    "chapters_with_dedicated_video_course": 82,
+    "total_animated_scenes": 109,
+    "total_narration_tracks": 85,
+    "troubleshooting_symptoms": 24,
+    "reader_mastery_claims_added": 0
+  }
+}
