@@ -684,6 +684,7 @@ function initOutlineControls(signal){
  const basicCount=allChapters.filter(l=>getPrio(l)==='基础必修').length;
  const spineCount=allChapters.filter(l=>{const p=getPrio(l);return p==='基础必修'||p==='岗位重点';}).length;
  const deepCount=allChapters.filter(l=>getPrio(l)==='专题深入').length;
+ const starredCount=allChapters.filter(l=>l.dataset.starred==='1').length;
 
  const bar=document.createElement('div');
  bar.className='outline-controls';
@@ -693,8 +694,9 @@ function initOutlineControls(signal){
   '<button type="button" class="active" data-outline-filter="all">全部 ('+allChapters.length+')</button>'+
   '<button type="button" data-outline-filter="basic">新手必读 · 基础必修 ('+basicCount+')</button>'+
   '<button type="button" data-outline-filter="spine">核心主干 ('+spineCount+')</button>'+
-  '<button type="button" data-outline-filter="deep">专题深入 ('+deepCount+')</button></div>'+
-  '<div class="outline-tools-right"><input type="search" class="outline-search" placeholder="搜章节或编号（如 KV Cache）…" aria-label="按关键词筛选大纲章节"><button type="button" data-outline-expand>展开全部模块</button><button type="button" data-open-toolkit>显存·容量速算尺</button><button type="button" data-open-glossary>术语词典 ('+beginnerGlossary.length+')</button></div>'+
+  '<button type="button" data-outline-filter="deep">专题深入 ('+deepCount+')</button>'+
+  '<button type="button" data-outline-filter="starred">⭐ 收藏与笔记 ('+starredCount+')</button></div>'+
+  '<div class="outline-tools-right"><input type="search" class="outline-search" placeholder="搜章节或编号（如 KV Cache）…" aria-label="按关键词筛选大纲章节"><button type="button" data-outline-expand>展开全部模块</button><button type="button" data-export-notes>📥 导出笔记</button><button type="button" data-open-toolkit>显存·容量速算尺</button><button type="button" data-open-glossary>术语词典 ('+beginnerGlossary.length+')</button></div>'+
   '<p class="outline-filter-status" aria-live="polite" hidden></p>';
  firstTree.before(bar);
 
@@ -708,7 +710,7 @@ function initOutlineControls(signal){
   let shown=0;
   for(const link of allChapters){
    const prio=getPrio(link);
-   const matchMode=mode==='all'||(mode==='basic'&&prio==='基础必修')||(mode==='spine'&&(prio==='基础必修'||prio==='岗位重点'))||(mode==='deep'&&prio==='专题深入');
+   const matchMode=mode==='all'||(mode==='basic'&&prio==='基础必修')||(mode==='spine'&&(prio==='基础必修'||prio==='岗位重点'))||(mode==='deep'&&prio==='专题深入')||(mode==='starred'&&link.dataset.starred==='1');
    const matchQuery=!q||link.textContent.toLowerCase().includes(q)||(link.getAttribute('title')||'').toLowerCase().includes(q);
    const visible=matchMode&&matchQuery;
    link.hidden=!visible;
@@ -728,8 +730,9 @@ function initOutlineControls(signal){
   }
   if(filtering){
    statusEl.hidden=false;
-   const modeName={basic:'新手必读（基础必修）',spine:'核心主干（必修 + 岗位重点）',deep:'专题深入',all:'全部章节'}[mode];
-   statusEl.innerHTML='<span>当前筛选：<b>'+escapeHTML(modeName+(q?' · 含“'+searchInput.value.trim()+'”':''))+'</b>，共匹配 <b>'+shown+'</b> / '+allChapters.length+' 章</span><button type="button" data-outline-reset>清除筛选 ×</button>';
+   const modeName={basic:'新手必读（基础必修）',spine:'核心主干（必修 + 岗位重点）',deep:'专题深入',starred:'重点收藏与笔记章节',all:'全部章节'}[mode];
+   const emptyHint=(mode==='starred'&&shown===0)?'（打开任意章节点击顶部「☆ 收藏本章」或「📝 随手笔记」即可加入此处）':'';
+   statusEl.innerHTML='<span>当前筛选：<b>'+escapeHTML(modeName+(q?' · 含“'+searchInput.value.trim()+'”':''))+'</b>，共匹配 <b>'+shown+'</b> / '+allChapters.length+' 章'+escapeHTML(emptyHint)+'</span><button type="button" data-outline-reset>清除筛选 ×</button>';
    statusEl.querySelector('[data-outline-reset]')?.addEventListener('click',()=>{
     mode='all';searchInput.value='';
     bar.querySelectorAll('[data-outline-filter]').forEach(b=>b.classList.toggle('active',b.dataset.outlineFilter==='all'));
@@ -751,6 +754,7 @@ function initOutlineControls(signal){
   detailsList.forEach(d=>{if(!d.hidden)d.open=allExpanded;});
   expandBtn.textContent=allExpanded?'收起全部模块':'展开全部模块';
  },{signal});
+ bar.querySelector('[data-export-notes]')?.addEventListener('click',()=>exportStudyMarkdown(),{signal});
  bar.querySelector('[data-open-toolkit]')?.addEventListener('click',()=>openInfraToolkitDialog('ai'),{signal});
  bar.querySelector('[data-open-glossary]')?.addEventListener('click',()=>openGlossaryDialog(''),{signal});
 }
@@ -1002,15 +1006,181 @@ function initProblemsHub(done,inProgress,signal){
  bar.querySelector('[data-open-glossary]')?.addEventListener('click',()=>openGlossaryDialog(''),{signal});
 }
 
+function readBookmarks(){
+ const raw=readStore('infraguide-bookmarks',{});
+ const set=new Set();
+ if(raw&&typeof raw==='object'&&!Array.isArray(raw))for(const [k,v] of Object.entries(raw))if(v)set.add(k);
+ return set;
+}
+function toggleBookmark(chId){
+ const raw=readStore('infraguide-bookmarks',{});
+ const store=(raw&&typeof raw==='object'&&!Array.isArray(raw))?raw:{};
+ const next=!store[chId];
+ if(next)store[chId]=Date.now();else delete store[chId];
+ writeStore('infraguide-bookmarks',store);
+ return next;
+}
+function readStudyNotes(){
+ const raw=readStore('infraguide-notes',{});
+ return (raw&&typeof raw==='object'&&!Array.isArray(raw))?raw:{};
+}
+function saveStudyNote(chId,text){
+ const store=readStudyNotes();
+ if(String(text||'').trim())store[chId]={text:String(text),at:Date.now()};
+ else delete store[chId];
+ writeStore('infraguide-notes',store);
+}
+function collectQuizSummary(){
+ const state=readStore('infraguide-quiz-state',{});
+ const qMap=typeof chapterQuizzes==='object'&&chapterQuizzes?chapterQuizzes:{};
+ let answered=0,correct=0,total=0;
+ for(const [chId,arr] of Object.entries(qMap)){
+  if(!Array.isArray(arr))continue;
+  total+=arr.length;
+  const chAns=state&&typeof state[chId]==='object'?state[chId]:null;
+  if(!chAns)continue;
+  arr.forEach((item,idx)=>{
+   if(typeof chAns[idx]==='number'){
+    answered++;
+    if(chAns[idx]===item.ans)correct++;
+   }
+  });
+ }
+ return {answered,correct,total};
+}
+function exportStudyMarkdown(){
+ const {done}=collectChapterStatus();
+ const bookmarks=readBookmarks();
+ const notesObj=readStudyNotes();
+ const quizSum=collectQuizSummary();
+ const courseRaw=readStore('infraguide-course-progress',null);
+ const courseDone=courseRaw?.done&&typeof courseRaw.done==='object'?Object.keys(courseRaw.done).filter(k=>courseRaw.done[k]).length:0;
+ const checksRaw=readStore('cloudinfra-checks',{});
+ const ivDone=checksRaw&&typeof checksRaw==='object'?Object.entries(checksRaw).filter(([k,v])=>k.startsWith('interview:')&&v).length:0;
+ const totalChapters=typeof articles!=='undefined'&&Array.isArray(articles)?articles.length:82;
+ const ivTotal=12+(typeof interviewBankData==='object'&&Array.isArray(interviewBankData?.questions)?interviewBankData.questions.length:0);
+ const dateStr=new Date().toISOString().slice(0,10);
+ const lines=[
+  '# InfraGuide 个人学习笔记与复习提纲',
+  '',
+  '> 导出日期：'+dateStr+' · 覆盖 Cloud Infra / AI Infra / Agent Infra 全栈机制',
+  '',
+  '## 📊 学习进度总览',
+  '',
+  '- **章节深度阅读**：已读 '+done.size+' / '+totalChapters+' 章',
+  '- **16:9 配音动画课**：已看 '+courseDone+' / 109 幕',
+  '- **实战情境诊断题**：已答对 '+quizSum.correct+' / '+quizSum.answered+' 题（全站题库 '+quizSum.total+' 题）',
+  '- **大厂高频面试题**：已掌握 '+ivDone+' / '+ivTotal+' 题',
+  '- **重点收藏章节**：'+bookmarks.size+' 章 · **随手笔记**：'+Object.keys(notesObj).length+' 篇',
+  ''
+ ];
+ const chMeta=id=>typeof articleById==='function'?articleById(id):null;
+ const chSub=id=>typeof plainChapterGuides==='object'&&plainChapterGuides?.[id]?.subtitle||'';
+ if(bookmarks.size){
+  lines.push('## ⭐ 重点收藏章节','');
+  for(const id of bookmarks){
+   const m=chMeta(id);
+   const title=m?m.number+' '+m.title:id;
+   const sub=chSub(id);
+   lines.push('- **'+title+'**'+(done.has(id)?'（✓ 已读）':'')+(sub?'  \n  💡 一句话重点：'+sub:''));
+  }
+  lines.push('');
+ }
+ const noteKeys=Object.keys(notesObj).filter(k=>notesObj[k]?.text?.trim());
+ if(noteKeys.length){
+  lines.push('## 📝 章节随手笔记','');
+  for(const id of noteKeys){
+   const m=chMeta(id);
+   const title=m?m.number+' '+m.title:id;
+   lines.push('### '+title,'',notesObj[id].text.trim(),'');
+  }
+ }
+ if(!bookmarks.size&&!noteKeys.length){
+  lines.push('## 🧭 推荐起步必读清单（可在任意章节顶部点击「收藏」或「随手笔记」丰富本手册）','');
+  for(const id of ['cloud-overview','linux-resource','vpc-network','database-index-locks','kubernetes-basics','transformer-model','gpu-memory','distributed-training','model-serving','rl-post-training','agent-runtime','agent-recovery']){
+   const m=chMeta(id);
+   if(m)lines.push('- ['+(done.has(id)?'x':' ')+'] **'+m.number+' '+m.title+'** — '+chSub(id));
+  }
+  lines.push('');
+ }
+ try{
+  const blob=new Blob([lines.join('\n')],{type:'text/markdown;charset=utf-8'});
+  const url=URL.createObjectURL(blob);
+  const a=document.createElement('a');
+  a.href=url;
+  a.download='InfraGuide-个人学习笔记-'+dateStr+'.md';
+  document.body.appendChild(a);
+  a.click();
+  a.remove();
+  setTimeout(()=>URL.revokeObjectURL(url),1500);
+  if(typeof toast==='function')toast('已导出个人学习笔记 (.md)');
+ }catch{}
+}
+
 function initInterviewEnhancements(signal){
  const filterBar=document.querySelector('.interview-filter');
  if(!filterBar||filterBar.querySelector('[data-interview-expand]'))return;
+ document.querySelectorAll('.interview-bank-card,.interview-bank-subhead').forEach(el=>el.remove());
+
+ const bankQuestions=typeof interviewBankData==='object'&&Array.isArray(interviewBankData?.questions)?interviewBankData.questions:[];
+ const savedChecks=readStore('cloudinfra-checks',{});
+ if(bankQuestions.length){
+  const byTrack={cloud:[],ai:[],agent:[]};
+  for(const q of bankQuestions)if(byTrack[q.track])byTrack[q.track].push(q);
+  for(const [tKey,items] of Object.entries(byTrack)){
+   const grp=document.querySelector('[data-interview-track="'+tKey+'"]');
+   if(!grp||!items.length)continue;
+   const subHead=document.createElement('div');
+   subHead.className='interview-bank-subhead';
+   subHead.innerHTML='<span class="ibc-badge">🔥 大厂高频深挖真题（+'+items.length+' 题）</span><span>全部配齐“面试官潜台词 + 30秒结论 + 核心机制 + 具象算例 + 生产边界 + 连环追问”</span>';
+   grp.appendChild(subHead);
+   for(const item of items){
+    const card=document.createElement('div');
+    card.className='interview-bank-card';
+    card.dataset.bankCat=item.cat||'';
+    const isChecked=Boolean(savedChecks&&savedChecks['interview:'+item.id]);
+    const scene=chapterAnimatedScenes[item.article];
+    const meta=typeof articleById==='function'?articleById(item.article):null;
+    card.innerHTML='<div class="ibc-top"><span class="ibc-cat-pill">'+escapeHTML(item.cat||'高频追问')+'</span><span class="ibc-id-pill">'+(meta?escapeHTML(meta.number+' 关联'):'实战真题')+'</span></div>'+
+     '<h3>'+escapeHTML(item.q)+'</h3>'+
+     (item.intent?'<div class="ibc-intent"><b>🎯 面试官潜台词：</b><span>'+escapeHTML(item.intent)+'</span></div>':'')+
+     '<details><summary>展开白话四步满分答法（结论 · 机制 · 算例 · 边界）</summary><dl>'+
+     '<dt>30秒结论</dt><dd>'+escapeHTML(item.lead)+'</dd>'+
+     '<dt>核心机制</dt><dd>'+escapeHTML(item.mechanism)+'</dd>'+
+     '<dt>具象算例</dt><dd>'+escapeHTML(item.example)+'</dd>'+
+     '<dt>生产边界</dt><dd>'+escapeHTML(item.boundary)+'</dd>'+
+     '</dl></details>'+
+     '<div class="interview-follow"><strong>继续追问</strong><p>'+escapeHTML(item.follow)+'</p></div>'+
+     '<div class="interview-bottom"><label><input type="checkbox" data-check="interview:'+escapeHTML(item.id)+'"'+(isChecked?' checked':'')+'> 我能独立解释并回答追问</label>'+
+     '<span class="interview-links">'+(scene?'<a href="'+escapeHTML(hostedPath('/courses/?scene='+scene))+'">动画图解 ('+escapeHTML(scene)+') ↗</a> · ':'')+
+     '<a href="'+escapeHTML(hostedPath('/article/'+item.article+'/'))+'">深入章节'+(meta?' ('+escapeHTML(meta.number)+')':'')+' →</a></span></div>';
+    grp.appendChild(card);
+   }
+  }
+ }
+
+ const allCardSelector='.interview-card, .interview-bank-card';
+ const totalCards=document.querySelectorAll(allCardSelector).length;
+ const updateProgressLine=()=>{
+  const progEl=document.getElementById('interview-progress');
+  if(!progEl)return;
+  const cnt=[...document.querySelectorAll('[data-check^="interview:"]')].filter(i=>i.checked).length;
+  progEl.textContent='已自评掌握 '+cnt+' / '+totalCards+(bankQuestions.length?'（含 12 道跨层必背母题 + '+bankQuestions.length+' 道大厂高频真题）':'')+' · 仅存当前浏览器';
+ };
+ updateProgressLine();
+ const eyebrow=document.querySelector('.collection > .eyebrow');
+ if(eyebrow&&bankQuestions.length)eyebrow.textContent='INTERVIEW HUB · '+totalCards+' 道大厂高频真题与白话拆解';
+
  const extra=document.createElement('div');
  extra.className='interview-flashcard-tools';
- extra.innerHTML='<button type="button" class="flashcard-launch-btn" data-interview-flashcard aria-pressed="false">🃏 抽卡盲测模式</button><button type="button" data-interview-unmastered aria-pressed="false">只看未掌握</button><button type="button" data-interview-expand>全部展开核对</button><button type="button" data-open-glossary>白话术语词典</button>';
+ extra.innerHTML='<button type="button" class="flashcard-launch-btn" data-interview-flashcard aria-pressed="false">🃏 抽卡盲测模式 ('+totalCards+'题)</button>'+
+  '<button type="button" data-interview-unmastered aria-pressed="false">只看未掌握</button>'+
+  '<button type="button" data-interview-expand>全部展开核对</button>'+
+  '<button type="button" data-open-glossary>白话术语词典</button>'+
+  '<input type="search" class="outline-search interview-search-input" data-interview-search placeholder="搜真题关键词（如 GRPO、KV Cache、OOM、Raft、幂等）…" aria-label="即时搜索面试题">';
  filterBar.after(extra);
  let onlyUnmastered=false,allOpen=false,deckOpen=false;
- const fcBtn=extra.querySelector('[data-interview-flashcard]'),unBtn=extra.querySelector('[data-interview-unmastered]'),expBtn=extra.querySelector('[data-interview-expand]');
+ const fcBtn=extra.querySelector('[data-interview-flashcard]'),unBtn=extra.querySelector('[data-interview-unmastered]'),expBtn=extra.querySelector('[data-interview-expand]'),searchInp=extra.querySelector('[data-interview-search]');
 
  const deckPanel=document.createElement('section');
  deckPanel.className='flashcard-deck-panel';
@@ -1022,13 +1192,15 @@ function initInterviewEnhancements(signal){
  const trackNames={cloud:'Cloud Infra',ai:'AI Infra',agent:'Agent Infra'};
  function buildDeck(shuffle=false){
   const activeTrack=filterBar.querySelector('[data-interview-filter].active')?.dataset.interviewFilter||'all';
+  const q=(searchInp?.value||'').trim().toLowerCase();
   const pool=[];
   for(const grp of document.querySelectorAll('[data-interview-track]')){
    const t=grp.dataset.interviewTrack||'cloud';
    if(activeTrack!=='all'&&t!==activeTrack)continue;
-   for(const card of grp.querySelectorAll('.interview-card')){
+   for(const card of grp.querySelectorAll(allCardSelector)){
     const inp=card.querySelector('input[data-check]');
     if(onlyUnmastered&&inp?.checked)continue;
+    if(q&&!card.textContent.toLowerCase().includes(q))continue;
     pool.push({card,track:t,inp});
    }
   }
@@ -1042,24 +1214,26 @@ function initInterviewEnhancements(signal){
  function renderDeck(){
   if(!deckOpen)return;
   if(!deckCards.length){
-   deckPanel.innerHTML='<div class="fc-empty"><strong>🎉 当前筛选范围内题目已全部掌握！</strong><button type="button" class="wc-btn" data-fc-reset-filter>查看全部 12 道核心题</button></div>';
+   deckPanel.innerHTML='<div class="fc-empty"><strong>🎉 当前筛选范围内题目已全部掌握或无匹配项！</strong><button type="button" class="wc-btn" data-fc-reset-filter>重置筛选查看全部 '+totalCards+' 题</button></div>';
    return;
   }
   if(deckIdx>=deckCards.length)deckIdx=0;
   if(deckIdx<0)deckIdx=deckCards.length-1;
   const item=deckCards[deckIdx];
   const q=(item.card.querySelector('h3')?.textContent||'').trim();
+  const intent=(item.card.querySelector('.ibc-intent span')?.textContent||'').trim();
   const follow=(item.card.querySelector('.interview-follow p')?.textContent||'').trim();
   const dlHTML=item.card.querySelector('details dl')?.outerHTML||'';
   const linksHTML=item.card.querySelector('.interview-links')?.innerHTML||'';
   const isDone=Boolean(item.inp?.checked);
-  const masteredTotal=[...document.querySelectorAll('.interview-card input[data-check]')].filter(i=>i.checked).length;
+  const masteredTotal=[...document.querySelectorAll('[data-check^="interview:"]')].filter(i=>i.checked).length;
 
   deckPanel.innerHTML='<div class="fc-head">'+
    '<div class="fc-meta"><span class="dt-badge">主动回忆抽卡</span><strong>第 '+(deckIdx+1)+' / '+deckCards.length+' 题</strong><span class="fc-track-pill">'+escapeHTML(trackNames[item.track]||item.track)+'</span>'+(isDone?'<span class="chapter-status-pill is-done">✓ 已掌握</span>':'')+'</div>'+
-   '<div class="fc-actions"><span class="fc-score">总掌握 '+masteredTotal+' / 12</span><button type="button" class="wc-btn" data-fc-shuffle>🔀 随机洗牌</button><button type="button" class="wc-btn" data-fc-close>收起 ×</button></div></div>'+
+   '<div class="fc-actions"><span class="fc-score">总掌握 '+masteredTotal+' / '+totalCards+'</span><button type="button" class="wc-btn" data-fc-shuffle>🔀 随机洗牌</button><button type="button" class="wc-btn" data-fc-close>收起 ×</button></div></div>'+
    '<div class="fc-stage">'+
    '<h3 class="fc-question">'+escapeHTML(q)+'</h3>'+
+   (intent?'<div class="ibc-intent"><b>🎯 面试官潜台词：</b><span>'+escapeHTML(intent)+'</span></div>':'')+
    (follow?'<div class="fc-followup"><b>面试官连环追问：</b><span>'+escapeHTML(follow)+'</span></div>':'')+
    (!revealed
     ?'<button type="button" class="fc-reveal-btn" data-fc-reveal>💡 先在脑中按“结论 → 机制 → 算例 → 边界”默述 30 秒，点击翻转核对参考答案 ↻</button>'
@@ -1076,7 +1250,7 @@ function initInterviewEnhancements(signal){
   if(e.target.closest('[data-fc-shuffle]')){buildDeck(true);renderDeck();return;}
   if(e.target.closest('[data-fc-close]')){deckOpen=false;deckPanel.hidden=true;fcBtn.classList.remove('active');fcBtn.setAttribute('aria-pressed','false');return;}
   if(e.target.closest('[data-fc-reset-filter]')){
-   onlyUnmastered=false;unBtn.classList.remove('active');unBtn.setAttribute('aria-pressed','false');
+   onlyUnmastered=false;if(searchInp)searchInp.value='';unBtn.classList.remove('active');unBtn.setAttribute('aria-pressed','false');
    syncUnmastered();buildDeck(false);renderDeck();return;
   }
   const rate=e.target.closest('[data-fc-rate]')?.dataset.fcRate;
@@ -1104,15 +1278,19 @@ function initInterviewEnhancements(signal){
 
  function syncUnmastered(){
   const activeTrack=filterBar.querySelector('[data-interview-filter].active')?.dataset.interviewFilter||'all';
+  const q=(searchInp?.value||'').trim().toLowerCase();
   for(const grp of document.querySelectorAll('[data-interview-track]')){
    const trackMatch=activeTrack==='all'||grp.dataset.interviewTrack===activeTrack;
-   let vis=0;
-   for(const card of grp.querySelectorAll('.interview-card')){
+   let vis=0,bankVis=0;
+   for(const card of grp.querySelectorAll(allCardSelector)){
     const checked=Boolean(card.querySelector('input[data-check]')?.checked);
-    const show=trackMatch&&(!onlyUnmastered||!checked);
+    const matchQ=!q||card.textContent.toLowerCase().includes(q);
+    const show=trackMatch&&(!onlyUnmastered||!checked)&&matchQ;
     card.hidden=!show;
-    if(show)vis++;
+    if(show){vis++;if(card.classList.contains('interview-bank-card'))bankVis++;}
    }
+   const sub=grp.querySelector('.interview-bank-subhead');
+   if(sub)sub.hidden=bankVis===0;
    grp.hidden=!trackMatch||vis===0;
   }
   if(deckOpen){buildDeck(false);renderDeck();}
@@ -1123,11 +1301,17 @@ function initInterviewEnhancements(signal){
   unBtn.setAttribute('aria-pressed',String(onlyUnmastered));
   syncUnmastered();
  },{signal});
+ searchInp?.addEventListener('input',syncUnmastered,{signal});
  filterBar.addEventListener('click',()=>requestAnimationFrame(syncUnmastered),{signal});
- document.addEventListener('change',e=>{if(e.target?.matches?.('input[data-check^="interview:"]')){if(onlyUnmastered)syncUnmastered();else if(deckOpen)renderDeck();}},{signal});
+ document.addEventListener('change',e=>{
+  if(e.target?.matches?.('input[data-check^="interview:"]')){
+   requestAnimationFrame(updateProgressLine);
+   if(onlyUnmastered)syncUnmastered();else if(deckOpen)renderDeck();
+  }
+ },{signal});
  expBtn.addEventListener('click',()=>{
   allOpen=!allOpen;
-  document.querySelectorAll('.interview-card details').forEach(d=>{d.open=allOpen;});
+  document.querySelectorAll('.interview-card details, .interview-bank-card details').forEach(d=>{d.open=allOpen;});
   expBtn.textContent=allOpen?'全部收起自测':'全部展开核对';
  },{signal});
  extra.querySelector('[data-open-glossary]')?.addEventListener('click',()=>openGlossaryDialog(''),{signal});
@@ -1136,6 +1320,18 @@ function initInterviewEnhancements(signal){
 function initWorkshopCoachBar(signal){
  const nav=document.querySelector('.workshop-nav');
  if(!nav||typeof nav.after!=='function')return;
+ const unitSlug=documentPathname().match(/^\/interview\/([a-z0-9-]+)\/?$/)?.[1]||'';
+ const wg=unitSlug&&typeof interviewBankData==='object'&&interviewBankData?.workshopGuides?interviewBankData.workshopGuides[unitSlug]:null;
+ let guideBox=null;
+ if(wg&&wg.headline){
+  guideBox=document.createElement('section');
+  guideBox.className='workshop-plain-guide';
+  guideBox.setAttribute('aria-label','本页白话面试备战指南');
+  guideBox.innerHTML='<div class="wpg-head"><span class="dt-badge">白话备战导读</span><strong>🧭 '+escapeHTML(wg.headline)+'</strong></div>'+
+   '<p>'+escapeHTML(wg.body)+'</p>'+
+   (wg.tip?'<div class="wpg-tip"><b>💡 考场加分铁律：</b><span>'+escapeHTML(wg.tip)+'</span></div>':'');
+  nav.after(guideBox);
+ }
  const bar=document.createElement('section');
  bar.className='workshop-coach-bar';
  bar.setAttribute('aria-label','模拟面试限时计时与四步表达框架');
@@ -1151,7 +1347,7 @@ function initWorkshopCoachBar(signal){
   '<button type="button" data-wc-step aria-pressed="false">② 拆数据面/控制面机制</button>'+
   '<button type="button" data-wc-step aria-pressed="false">③ 手算一组边界数字</button>'+
   '<button type="button" data-wc-step aria-pressed="false">④ 点明故障退化与兜底</button></div>';
- nav.after(bar);
+ (guideBox||nav).after(bar);
 
  let secs=900,timerId=null,allOpen=false;
  const clockEl=bar.querySelector('[data-wc-clock]'),toggleBtn=bar.querySelector('[data-wc-toggle]'),expBtn=bar.querySelector('[data-wc-expand]');
@@ -1184,7 +1380,7 @@ function initWorkshopCoachBar(signal){
  },{signal});
  bar.querySelector('[data-wc-toolkit]').addEventListener('click',()=>openInfraToolkitDialog('cloud'),{signal});
  bar.querySelector('[data-wc-glossary]').addEventListener('click',()=>openGlossaryDialog(''),{signal});
- signal.addEventListener('abort',()=>{if(timerId)clearInterval(timerId);bar.remove();},{once:true});
+ signal.addEventListener('abort',()=>{if(timerId)clearInterval(timerId);bar.remove();guideBox?.remove();},{once:true});
 }
 
 function initSearchGlossaryHook(){
@@ -1242,7 +1438,7 @@ function initCollectionWorkbench(){
  collectionAbort?.abort();
  collectionAbort=new AbortController();
  const signal=collectionAbort.signal;
- document.querySelectorAll('.learning-workbench,.chapter-meta-badges,.outline-module-progress,.outline-controls,.stage-jump-rail,.labs-starter-shelf,.problem-triage-guide,.problem-meta-row,.interview-flashcard-tools,.flashcard-deck-panel,.decision-tree-hub,.workshop-coach-bar,.role-sprint-banner,.resources-live-bar').forEach(el=>el.remove());
+ document.querySelectorAll('.learning-workbench,.chapter-meta-badges,.outline-module-progress,.outline-controls,.stage-jump-rail,.labs-starter-shelf,.problem-triage-guide,.problem-meta-row,.interview-flashcard-tools,.flashcard-deck-panel,.interview-bank-card,.interview-bank-subhead,.decision-tree-hub,.workshop-coach-bar,.workshop-plain-guide,.role-sprint-banner,.resources-live-bar').forEach(el=>el.remove());
  const path=documentPathname();
  const isHome=path==='/',isOutline=path==='/outline/',isRoadmap=path.startsWith('/roadmap/');
  const isLabs=path==='/labs/',isProblems=path==='/problems/',isInterview=path==='/interview/';
@@ -1261,7 +1457,10 @@ function initCollectionWorkbench(){
  const courseLast=courseRaw?.last?.id?courseRaw.last:null;
  const checksRaw=readStore('cloudinfra-checks',{});
  const checksCount=checksRaw&&typeof checksRaw==='object'?Object.values(checksRaw).filter(Boolean).length:0;
- const hasAnyActivity=done.size>0||inProgress.size>0||courseDone>0||Boolean(courseLast)||checksCount>0;
+ const bookmarks=readBookmarks(),notesObj=readStudyNotes(),quizSum=collectQuizSummary();
+ const noteCount=Object.keys(notesObj).filter(k=>notesObj[k]?.text?.trim()).length;
+ const ivTotal=12+(typeof interviewBankData==='object'&&Array.isArray(interviewBankData?.questions)?interviewBankData.questions.length:0);
+ const hasAnyActivity=done.size>0||inProgress.size>0||courseDone>0||Boolean(courseLast)||checksCount>0||bookmarks.size>0||noteCount>0||quizSum.answered>0;
  const totalChapters=typeof articles!=='undefined'&&Array.isArray(articles)?articles.length:82;
  if(hasAnyActivity||isOutline||isRoadmap){
   const bench=document.createElement('section');
@@ -1287,34 +1486,40 @@ function initCollectionWorkbench(){
   }else{
    resumeActions.push('<button type="button" class="workbench-resume-btn" data-bench-toolkit>速算与延迟尺</button>');
   }
+  resumeActions.push('<button type="button" class="workbench-resume-btn" data-bench-export>📥 导出笔记 (.md)</button>');
   const readPct=Math.min(100,Math.round(done.size/totalChapters*100));
   const coursePct=Math.min(100,Math.round(courseDone/109*100));
   const headCopy=hasAnyActivity
-   ?'<strong>个人学习工作台</strong><span>进度自动保存在当前浏览器</span>'
-   :'<strong>第一次来？先选一种最轻松的切入方式</strong><span>无需注册登录 · 你的阅读小节、动画进度与自检勾选会自动保存在本浏览器</span>';
+   ?'<strong>个人学习工作台</strong><span>进度、收藏（'+bookmarks.size+'）与笔记（'+noteCount+'）自动保存在当前浏览器</span>'
+   :'<strong>第一次来？先选一种最轻松的切入方式</strong><span>无需注册登录 · 阅读进度、随手笔记、诊断题与动画记录自动保存在本浏览器</span>';
   bench.innerHTML='<div class="workbench-head"><div>'+headCopy+'</div><div class="workbench-actions">'+resumeActions.join('')+'</div></div>'+
    '<div class="workbench-metrics">'+
-   '<a class="workbench-metric" href="'+escapeHTML(hostedPath('/outline/'))+'"><div class="metric-top"><span>章节深度阅读</span><b>'+(hasAnyActivity?done.size+' / '+totalChapters+' 章':'含 13 章零基础必修')+'</b></div><div class="metric-bar"><i style="width:'+readPct+'%"></i></div><small>'+(inProgress.size?'进行中 '+inProgress.size+' 章 · 点击查看全局目录':'全站共 '+totalChapters+' 章 · 读到底部或点已读自动点亮')+'</small></a>'+
+   '<a class="workbench-metric" href="'+escapeHTML(hostedPath('/outline/'))+'"><div class="metric-top"><span>章节深度阅读</span><b>'+(hasAnyActivity?done.size+' / '+totalChapters+' 章':'含 13 章零基础必修')+'</b></div><div class="metric-bar"><i style="width:'+readPct+'%"></i></div><small>'+(inProgress.size?'进行中 '+inProgress.size+' 章 · 收藏 '+bookmarks.size+' 章':'全站共 '+totalChapters+' 章 · 支持收藏重点与随手记笔记')+'</small></a>'+
    '<a class="workbench-metric" href="'+escapeHTML(hostedPath('/courses/'))+'"><div class="metric-top"><span>16:9 配音动画剧场</span><b>'+(hasAnyActivity?courseDone+' / 109 幕':'109 幕配音推演')+'</b></div><div class="metric-bar"><i style="width:'+coursePct+'%"></i></div><small>'+(courseLast?'上次停在 '+escapeHTML(courseLast.id)+' · 全站共 109 幕':'100% 覆盖 82 章 · 79 节精讲 + 全景 30 幕')+'</small></a>'+
-   '<a class="workbench-metric" href="'+escapeHTML(hostedPath('/interview/'))+'"><div class="metric-top"><span>自检与面试演练</span><b>'+(hasAnyActivity?'已掌握 '+checksCount+' 项':'12 道跨层核心题')+'</b></div><div class="metric-bar"><i style="width:'+Math.min(100,checksCount*4)+'%"></i></div><small>按“结论 → 机制 → 算例 → 边界”开口复述</small></a>'+
+   '<a class="workbench-metric" href="'+escapeHTML(hostedPath('/interview/'))+'"><div class="metric-top"><span>真题与情境演练</span><b>'+(hasAnyActivity?'已打卡 '+(checksCount+quizSum.correct)+' 项':ivTotal+' 道大厂高频真题')+'</b></div><div class="metric-bar"><i style="width:'+Math.min(100,(checksCount+quizSum.correct)*2)+'%"></i></div><small>'+(quizSum.answered?'章末情境题已答对 '+quizSum.correct+'/'+quizSum.answered+' · ':'')+'共 '+ivTotal+' 道白话拆解面试题与抽卡盲测</small></a>'+
    '</div>';
   const anchor=isHome?document.querySelector('.infra-hero'):document.querySelector('.collection > .description');
   anchor?.after(bench);
   bench.querySelector('[data-bench-toolkit]')?.addEventListener('click',()=>openInfraToolkitDialog('ai'),{signal});
   bench.querySelector('[data-bench-glossary]')?.addEventListener('click',()=>openGlossaryDialog(''),{signal});
+  bench.querySelector('[data-bench-export]')?.addEventListener('click',()=>exportStudyMarkdown(),{signal});
  }
  if(!isOutline&&!isRoadmap)return;
- // Annotate chapter rows on /outline/, /roadmap/, and /roadmap/<role>/ with reading time + status pills.
+ // Annotate chapter rows on /outline/, /roadmap/, and /roadmap/<role>/ with reading time + status + star/note pills.
  const selector=isOutline?'.outline-chapter':'[id^="route-chapter-"], [id^="goal-chapter-"]';
  for(const link of document.querySelectorAll(selector)){
   const id=new URL(link.href,location.href).pathname.match(/\/article\/([a-z0-9-]+)\/?$/)?.[1];
   if(!id)continue;
   const mins=chapterReadingMinutes[id],scene=chapterAnimatedScenes[id];
   const isDone=done.has(id),prog=inProgress.get(id);
+  const isStarred=bookmarks.has(id),hasNote=Boolean(notesObj[id]?.text?.trim());
+  if(isStarred||hasNote)link.dataset.starred='1';else delete link.dataset.starred;
   const wrap=document.createElement('span');
   wrap.className='chapter-meta-badges';
   if(mins){const t=document.createElement('span');t.className='chapter-time-pill';t.textContent='约 '+mins+' 分钟';wrap.appendChild(t);}
   if(scene){const s=document.createElement('span');s.className='chapter-scene-pill';s.textContent='动画 '+scene;wrap.appendChild(s);}
+  if(isStarred){const st=document.createElement('span');st.className='chapter-star-pill';st.textContent='⭐ 收藏';wrap.appendChild(st);}
+  if(hasNote){const nt=document.createElement('span');nt.className='chapter-note-pill';nt.textContent='📝 笔记';wrap.appendChild(nt);}
   if(isDone){
    const b=document.createElement('span');b.className='chapter-status-pill is-done';b.textContent='✓ 已读';wrap.appendChild(b);
    link.dataset.readingState='done';
@@ -3085,7 +3290,7 @@ function initCodeBlockPolish(scope){
 
 function initLectureEnhancements(article,signal){
  if(!article||typeof article.querySelector!=='function')return;
- article.querySelectorAll('.lecture-primer,.infra-insight-note,.chapter-video-card,.deep-walkthrough-section,.chapter-advanced-drawer').forEach(el=>el.remove());
+ article.querySelectorAll('.lecture-primer,.infra-insight-note,.chapter-video-card,.deep-walkthrough-section,.chapter-advanced-drawer,.chapter-quiz-card').forEach(el=>el.remove());
  const chapterId=canonicalChapterFromPath(documentPathname());
  if(!chapterId)return;
  const injected=[];
@@ -3123,6 +3328,7 @@ function initLectureEnhancements(article,signal){
  initChapterVideoTheater(article,chapterId,injected,signal);
  initChapterDeepWalkthrough(article,chapterId,injected,signal);
  initChapterMicroSim(article,chapterId,injected,signal);
+ initChapterQuizCard(article,chapterId,injected,signal);
  initChapterMasteryCard(article,chapterId,injected,signal);
  // Tuck dense industrial deep-walkthrough specs into a clean expandable drawer so main reading flow stays calm
  const dw=article.querySelector(':scope > .deep-walkthrough-section');
@@ -8395,6 +8601,72 @@ function initReaderKeyboardShortcuts(article,signal){
  },{signal});
 }
 
+function initChapterQuizCard(article,chapterId,injected,signal){
+ const anchor=article.querySelector(':scope > .chapter-connection');
+ const qList=chapterId&&typeof chapterQuizzes==='object'&&chapterQuizzes?chapterQuizzes[chapterId]:null;
+ if(!anchor||!Array.isArray(qList)||!qList.length||typeof anchor.before!=='function')return;
+ article.querySelectorAll('.chapter-quiz-card').forEach(el=>el.remove());
+
+ const readState=()=>{
+  const all=readStore('infraguide-quiz-state',{});
+  return (all&&typeof all==='object'&&!Array.isArray(all)&&all[chapterId]&&typeof all[chapterId]==='object')?all[chapterId]:{};
+ };
+ const saveChoice=(qIdx,optIdx)=>{
+  const all=readStore('infraguide-quiz-state',{});
+  const store=(all&&typeof all==='object'&&!Array.isArray(all))?all:{};
+  const ch=(store[chapterId]&&typeof store[chapterId]==='object')?store[chapterId]:{};
+  if(optIdx===null){delete store[chapterId];}
+  else{ch[qIdx]=optIdx;store[chapterId]=ch;}
+  writeStore('infraguide-quiz-state',store);
+ };
+
+ const card=document.createElement('section');
+ card.className='chapter-quiz-card';
+ card.setAttribute('aria-label','本章实战情境诊断小测');
+
+ function render(){
+  const cur=readState();
+  let answered=0,correct=0;
+  qList.forEach((q,qi)=>{
+   if(typeof cur[qi]==='number'){answered++;if(cur[qi]===q.ans)correct++;}
+  });
+  const allRight=answered===qList.length&&correct===qList.length;
+  card.classList.toggle('is-cleared',allRight);
+  const badgeText=answered===0?'共 '+qList.length+' 题 · 点击选项即判分':(allRight?'🎉 全对通关 '+correct+'/'+qList.length:'已答对 '+correct+' / '+qList.length);
+  card.innerHTML='<div class="cqc-head"><div><span class="cqc-eyebrow">SCENARIO DIAGNOSTIC · 现场情境二选一/三选一</span><h2>🧪 实战小测：如果线上今天就遇到这两个问题，你会怎么判？</h2></div>'+
+   '<div class="cqc-head-right"><span class="cqc-score-pill" data-quiz-score>'+escapeHTML(badgeText)+'</span>'+(answered>0?'<button type="button" class="cqc-reset-btn" data-quiz-reset>↺ 重测</button>':'')+'</div></div>'+
+   '<div class="cqc-list">'+qList.map((q,qi)=>{
+    const chosen=typeof cur[qi]==='number'?cur[qi]:null;
+    const isAnswered=chosen!==null;
+    const isRight=chosen===q.ans;
+    return '<div class="quiz-q-block'+(isAnswered?' is-answered':'')+'" data-quiz-block="'+qi+'">'+
+     '<strong class="quiz-q-title"><span class="quiz-q-num">Q'+(qi+1)+'</span>'+escapeHTML(q.q)+'</strong>'+
+     '<div class="quiz-opts" role="group" aria-label="第 '+(qi+1)+' 题选项">'+q.opts.map((opt,oi)=>{
+      let cls='quiz-opt-btn';
+      if(isAnswered){
+       if(oi===q.ans)cls+=' is-answer';
+       if(oi===chosen)cls+=(isRight?' is-correct':' is-wrong');
+      }
+      return '<button type="button" class="'+cls+'" data-quiz-q="'+qi+'" data-quiz-opt="'+oi+'" aria-pressed="'+(oi===chosen)+'"><span class="quiz-opt-letter">'+'ABC'[oi]+'</span><span>'+escapeHTML(opt)+'</span></button>';
+     }).join('')+'</div>'+
+     (isAnswered?'<div class="quiz-explain '+(isRight?'is-right':'is-hint')+'"><strong>'+(isRight?'✅ 判断一针见血！':'💡 差一点，正确选项是 '+'ABC'[q.ans]+'：')+'</strong><span>'+escapeHTML(q.why)+'</span></div>':'')+
+     '</div>';
+   }).join('')+'</div>';
+ }
+
+ render();
+ anchor.before(card);
+ injected.push(card);
+
+ card.addEventListener('click',e=>{
+  if(e.target.closest('[data-quiz-reset]')){saveChoice(0,null);render();return;}
+  const optBtn=e.target.closest('[data-quiz-opt]');
+  if(!optBtn)return;
+  const qi=Number(optBtn.dataset.quizQ),oi=Number(optBtn.dataset.quizOpt);
+  if(Number.isInteger(qi)&&Number.isInteger(oi)){saveChoice(qi,oi);render();}
+ },{signal});
+}
+
 function initChapterMasteryCard(article,chapterId,injected,signal){
  const anchor=article.querySelector(':scope > .chapter-connection');
  const checkLabels=[...article.querySelectorAll('#self-check .checklist label')];
@@ -8505,16 +8777,24 @@ function initUnifiedBookChapter(article,toolbar,signal){
  const sceneId=chapterAnimatedScenes[chapterId];
  const labsEl=article.querySelector('#chapter-experiments');
 
- // 1. Top-of-chapter human lead banner + everyday analogy + optional Web Speech TTS audiobook reader
+ // 1. Top-of-chapter human lead banner + everyday analogy + bookmark + study notes + optional Web Speech TTS audiobook reader
  const hasSpeech=typeof window!=='undefined'&&'speechSynthesis' in window&&typeof SpeechSynthesisUtterance!=='undefined';
+ const initStarred=readBookmarks().has(chapterId);
+ const existingNote=(readStudyNotes()[chapterId]?.text||'');
  const lead=document.createElement('section');
  lead.className='chapter-human-lead';
  lead.setAttribute('aria-label','本章白话导读与生活比喻');
  lead.innerHTML='<div class="chl-top"><span class="chl-badge">📖 全章白话精讲 · 共 '+allSecs.length+' 节连贯图解</span><div class="chl-pills">'+
+  '<button type="button" class="chl-pill chl-star-btn'+(initStarred?' is-starred':'')+'" data-chl-star aria-pressed="'+initStarred+'">'+(initStarred?'⭐ 已收藏':'☆ 收藏本章')+'</button>'+
+  '<button type="button" class="chl-pill chl-note-btn'+(existingNote.trim()?' has-note':'')+'" data-chl-note aria-expanded="false">'+(existingNote.trim()?'📝 已有笔记':'📝 随手笔记')+'</button>'+
   (hasSpeech?'<button type="button" class="chl-pill chl-listen-btn" data-chl-listen>🎧 听本章朗读</button>':'')+
   (sceneId?'<a class="chl-pill" href="'+escapeHTML(hostedPath('/courses/#'+sceneId+'/0'))+'">🎬 3 分钟配音动画课（'+escapeHTML(sceneId)+'） ↗</a>':'')+
   (labsEl?'<a class="chl-pill" href="'+escapeHTML(location.pathname+location.search+'#chapter-experiments')+'" data-chl-labs>🔬 本章可复现实验 ↓</a>':'')+
   '</div></div>'+
+  '<div class="chapter-note-drawer" data-note-drawer hidden>'+
+  '<div class="cnd-head"><strong>📝 本章随手学习笔记</strong><span class="cnd-status" data-note-status>'+(existingNote.trim()?'已保存在当前浏览器':'输入即自动保存在本浏览器')+'</span></div>'+
+  '<textarea class="cnd-textarea" data-note-input rows="3" placeholder="记下你读懂这一章时的顿悟、关键心算式、或者面试前要快速扫一眼的一句话重点…"></textarea>'+
+  '<div class="cnd-foot"><button type="button" class="cnd-btn" data-note-export>📥 导出全站笔记 (.md)</button><button type="button" class="cnd-btn" data-note-close>收起笔记 ▲</button></div></div>'+
   '<div class="chapter-tts-bar" data-tts-bar hidden><span class="tts-status" data-tts-status>准备就绪</span><div class="tts-controls"><button type="button" data-tts-act="toggle">⏸ 暂停</button><button type="button" data-tts-act="next">⏭ 下一段</button><button type="button" data-tts-act="rate">1.0x</button><button type="button" data-tts-act="stop">⏹ 停止</button></div></div>'+
   '<p class="chl-subtitle">💡 <b>一句话读懂本章：</b>'+escapeHTML(guide.subtitle)+'</p>'+
   (guide.analogy?'<div class="chl-analogy"><strong>🏠 '+escapeHTML(guide.analogy.title)+'</strong><p>'+escapeHTML(guide.analogy.body)+'</p></div>':'');
@@ -8522,6 +8802,30 @@ function initUnifiedBookChapter(article,toolbar,signal){
  const leadAnchor=article.querySelector(':scope > .guided-contract')||sec1;
  leadAnchor.before(lead);
  inserted.push(lead);
+
+ const starBtn=lead.querySelector('[data-chl-star]'),noteBtn=lead.querySelector('[data-chl-note]'),noteDrawer=lead.querySelector('[data-note-drawer]'),noteInput=lead.querySelector('[data-note-input]'),noteStatus=lead.querySelector('[data-note-status]');
+ if(noteInput)noteInput.value=existingNote;
+ starBtn?.addEventListener('click',()=>{
+  const on=toggleBookmark(chapterId);
+  starBtn.classList.toggle('is-starred',on);
+  starBtn.setAttribute('aria-pressed',String(on));
+  starBtn.textContent=on?'⭐ 已收藏':'☆ 收藏本章';
+ },{signal});
+ noteBtn?.addEventListener('click',()=>{
+  const open=noteDrawer.hidden;
+  noteDrawer.hidden=!open;
+  noteBtn.setAttribute('aria-expanded',String(open));
+  if(open)noteInput?.focus({preventScroll:true});
+ },{signal});
+ noteInput?.addEventListener('input',()=>{
+  saveStudyNote(chapterId,noteInput.value);
+  const has=Boolean(noteInput.value.trim());
+  noteBtn?.classList.toggle('has-note',has);
+  if(noteBtn)noteBtn.textContent=has?'📝 已有笔记':'📝 随手笔记';
+  if(noteStatus)noteStatus.textContent=has?'✓ 已自动保存到本浏览器':'笔记已清空';
+ },{signal});
+ lead.querySelector('[data-note-export]')?.addEventListener('click',()=>exportStudyMarkdown(),{signal});
+ lead.querySelector('[data-note-close]')?.addEventListener('click',()=>{noteDrawer.hidden=true;noteBtn?.setAttribute('aria-expanded','false');},{signal});
 
  lead.querySelector('[data-chl-labs]')?.addEventListener('click',e=>{
   e.preventDefault();

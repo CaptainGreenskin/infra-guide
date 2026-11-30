@@ -1,0 +1,668 @@
+{
+  "reviewed_on": "2026-11-30",
+  "base_source_commit": "b37c4646a4c8abd2ba240a98bd7cdf72770cd8c0",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_FULL_VIDEO_PARITY_AND_UX_2026-11-30.json": "47ed32673c0130c4899e2bbdc9dcb834a5cd7cbf69782c5a182b3ce425d906f3"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "fb99416f626ece381e09c945cb607a7ec497b5f519606e8aba35c5bef1333f88",
+      "reviewed_sha256": "73da7c8090c04996a19fc99379c2aaa73ec4bc0bb21f1eb2876af2de2e059028",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "50fdde3be9be72e7a30898d4c3fb440e7d7a780cccfbb7235cef693ad7159ca4",
+      "reviewed_sha256": "07882c7668b42e91e9b540741661b810a47f03a8afe12cbcbab09e6d5c8e756e",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "f0a96c4557ca8df702670191edb62e52f841d046533332905726a91e78f740c7",
+      "reviewed_sha256": "659162b9bb2429d760ff6f0bccfad72166edd59195d7937371dca0e349c23488",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "d04045b666d1913a5332ad865b04ab41f8b094b6258747b23e94911fd02351c7",
+      "reviewed_sha256": "36c3dc49a999bd9b263d592515f605085f56a7ecc56c00e33db16599cfef67c5",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "57f8143225f63220b4538b037b5bf299b386592eb58cf55896275ceed4cbd48f",
+      "reviewed_sha256": "c47992797042c43501cc2af348c9769e2eb5d918bbbd5088dd061a185139b6c8",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "79a06a819512116a9163a140a22f307f92e41c05712cb9ecd8696e1aae5ccdd0",
+      "reviewed_sha256": "07c9155d55c38c03e3dc382b0dc7c151f94fc007afbe8f1509574d6a66c9f209",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "73935bbd47aac4cd2bff49905b8a69a55c22ffacce712bea20dfb0ae0a9fcecc",
+      "reviewed_sha256": "f5d9799db9497ac6fec88d613b74a1d172bbf543f76872e91798eabb39ebdb36",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "7accfe20e474a9db574a83e292cbe7270368162110eb721feced4a46961c947d",
+      "reviewed_sha256": "93b7b1d7e151eb860389c989edfd00457dd446e0e5439e4b1edf290029bba3d9",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "d81b2957c387fab373f59f21d96ad53c07a26a14be0a2b3af07292e414062c55",
+      "reviewed_sha256": "18bdd7391f8eb76540009996ad18c26115399825198c967041b091c4892068c2",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "ef94be98c10e24db4e51ea78398eaf086aeddd5df58814c0836685035ce16bff",
+      "reviewed_sha256": "eaf594ec168bc3c845b455f0a5ce5a2db3d12ccbbe11e3aa1dbc149dbf9b3014",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "b454388e2e7a61cc4df0a75ea40db6b3179ad32d131f1cdbe3d51f8fcd86d977",
+      "reviewed_sha256": "89c214da17eac29d5a0b078a359d9a2083d9d2fcde75995bc6e3a8adce839bab",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "3a9e702021335f269c424fe8bcffb642d5aa467c6ffe18e0ec0a1d89b2cd2c7e",
+      "reviewed_sha256": "ca9538eb401dcf435e5410b777ff85fb96b26506122b0c0b8f183d1065a4b66b",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "c4023600b3a96954968ca755571c94af259b80081b80475452b695d5fc017c2d",
+      "reviewed_sha256": "e5a61a39bc57bce44ea98b24eca97a018b68a063780c9cd4c59523c9f2ead784",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "3a6c76ba00a8db9c4687448379346dcb9aa98437925881fe1ff20de0079c7698",
+      "reviewed_sha256": "3baca3091ae368cf09d061b89e2ddd6311e236188122a42310a3b0b82927aaa8",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "505e118e14193b9e8affd9e83c3ebc14b954501f9546e79a7ca963d5b1cecf81",
+      "reviewed_sha256": "40365c11237f9fa8a86750baa316b25a44cc69399e800b87ba5448670d31f84e",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "19f307bb4a98dafa05bdc895544f063bd7d8c6b0f05ccf7d3b7b40faf10354a9",
+      "reviewed_sha256": "c63c73d37eef2b3d88b30a544cfa3f1796fc70adb5697678373d633a4cb30bd6",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "d62e5f0aaece76efefea9aaa157bf99cc8e5e156f098ab63472b17c765dccc16",
+      "reviewed_sha256": "1c5150fc4d71c94981b013934279b0a134ec4fa41e674eef32bc2d9fc72d0788",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "0bbee1bc60dd75b7840ef2cc0a2204b2d32a9e27b93b2c8496a307668607bd7a",
+      "reviewed_sha256": "63ac7e5d7b3166c872ecba1bf1927768cf1f738fc1aa0eb90c5d5a1d4c2b952f",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "c7570b42b226fb3369d3ce3324754e0eb55732b13a690ea236b05c592eb90be5",
+      "reviewed_sha256": "cb9f25460a065f42031d45e792275efb35d3e5652797c3e0b7f1a89ad71f0e96",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "9c2eee7d1fedbbaa4d81496968e9689063d5d47e37373ff75504b1f2aa885f7e",
+      "reviewed_sha256": "2667b6730adae89a4afbb192a32be27e474d94586e97e91dc03fa97bcc128e81",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "7804976e828d5562dad320bae4042e8f69389bb47c9973ec2b9051c0ab6739b9",
+      "reviewed_sha256": "a29bd19111b034a28a0bb9176e771a9a83047bd7ecb838f1b72944fb879a3a79",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "d74b4a8947c2f94121640f6462fc5b8b7fe03d9367483dd61cc68c593b2b24eb",
+      "reviewed_sha256": "d3e76e5406ec653dd0ca9fb0a1d5396bb0d09e2ad420be0352fff2db60f9f9e0",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "d09bf942a85253cb1c6bf14b966b6f7a352e6089b036ad621fddfa0bfc4b295d",
+      "reviewed_sha256": "b19c311588bc2e51bf264d07c9d475f74bced2e26369dc6921ebb7ecda6bdcb7",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "34a43be02f41bb80c0512e0482f6207d71ecc6cf411632307e52c03f818ec2c8",
+      "reviewed_sha256": "e8dc37e5ad02ce0badf1a31b7fdd670529ff4d23f7bb68be22b32e19be117ccd",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "3932706b5c1e197760f61ccf23392d67d4ece6c9bd9b7ca2d48bdc1ec3589a22",
+      "reviewed_sha256": "4f36e121f392827b2ac0b696b8c442655b73742348962f748f5e0e355606b1fe",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "9cc8e5a15e6085fbee8b5ee837f7c1e393c8fed02fa6fcad8c822daeb923f896",
+      "reviewed_sha256": "12132ec75309fb7c09d8af3cdc1c7e0ddcab8aa1b815cd0894ad828253df41d8",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "07caf9348e44e85fc1404797fe1734996dc9d7c766c5827d836bc05b019f92fb",
+      "reviewed_sha256": "87793e3fd16859115d5677d16691269aeab6778f565ab3f635fb46bc59071a81",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "9d25bc59bfe9d8cb91e8c46becdde618c140958fa7765d687325ae26bc821f02",
+      "reviewed_sha256": "80f15167764e999e309fc07381d74608bb1535f90b7ce1bfda5b8ab1706acfea",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "f8dccb59f30d5c9f5a57f38b4de244d51f6762cc09468c29832217bc92c2f5d9",
+      "reviewed_sha256": "33f1d0bab4a6b6ab8ac4d80ca33ac86c23cbe6275c856b5bd52898001d3b1680",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "bd318c5d4ac71cbbf0f00ce4a2f9f29e49001ed54fe860208000346c77ea3983",
+      "reviewed_sha256": "4896dd76146fa9898e3b8d11d30c4f0e38f0f36799c3caef5253892f6e27420b",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "54e144fec8558cd22d120e7fc22bc8c9845f9af310d2f19ac5c1cd4ed6d94b54",
+      "reviewed_sha256": "6fdac485e3c314d72835c78e1f986052bd4dd10c3f5c209b66ec15a67c262e34",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "675c6f7f81634d872dd4a67c7c9511f9d2cd4632fd1b53c0a26e0341be385e00",
+      "reviewed_sha256": "b64aacf60df4c75ef9d998c3bcf09e5a0f78b1efa07f2d99eafed0f63a86a5ee",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "0b3219c0831336ff7254db30070009fcbfb4896b4ab2e2a2f28a325dfe2b1d1f",
+      "reviewed_sha256": "5a0e03d3e9d98cf2f99703731ce877fb78169080da2b70e6e821d7478ac6a87c",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "ef82e43bcbfda9c2938de92ddbcda77276350c35f65e279b3ce856549ca9b44d",
+      "reviewed_sha256": "a722daec7d8b4d9a99e53c72efa3fd26d8f491c435aed74d1127d38773d07a58",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "44ef2b8db69245e481e9f33e4d5ddfb94e466f21f0dc162b6a41d4a425990294",
+      "reviewed_sha256": "7f09784985d841006752f75fbb61d7e74a7fc0d68a31be111735392bcd471c21",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "7bcbb5a4a5c8349a00644b1b137ffd0fd697090efd548ba4554013254ac5d68b",
+      "reviewed_sha256": "ed7072b607e3ffebca7402e1de31ef9837ad22dc2a22d55aab019933232142d8",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "28053577beb0a1fec6195885a1b95ca6fa304c5b90d2dcae05d709c441b43b14",
+      "reviewed_sha256": "d879c34a69728713e2054936739409fb6a223fbefb2e7aae78c97adfa6dadc64",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "4b1341f2de958fd903a047ca39e14beec2e7320d87b7a1143c1f10a12b2701fe",
+      "reviewed_sha256": "e1f18164a3991e6c73d846a1dd8f5087397c80b09ac530a3708e96490ffb9d5f",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "5100808eecb1e73c3801ca78605d18bbaf7ef320b7bcb91f55b8e0609a873df5",
+      "reviewed_sha256": "30c40738a5329e099c8d733b027fbf82fc51bcb97e975edd6fe5f536c64e2124",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "f05903dd56798af6347c120426b7e575960521f7712e9b2431676838baa4dac7",
+      "reviewed_sha256": "a0339bc6a6f4d585e661c42a81738455aabb9eddf65f5f6ed37a603a39389dd9",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "bff5f04392ca3c13189c32b45aced22eadcfe17dbe0c5afb4cbc500963d013ef",
+      "reviewed_sha256": "c32e147570cc370be55fd495fecaa77fa041bab6d4adfb8503f230b590154440",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "975d8ac6c377a69208373c90a8377b6795e138fb3d7a859372c03e77d0734b8c",
+      "reviewed_sha256": "50c22fdcd2056833bb63d9eca62df6af2dba89ce3f7619cbc8017d7c6a3f546c",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "b6b99968c8fe890e50a2bde8a8538fd4bcb15f403236a73d679151e42c322111",
+      "reviewed_sha256": "ab65d078b2d773d58653f8378c42945ed7f4ed5bf814c2fee92e454239ed0ee7",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "6c93f58a8f951d3dcb13794b1c0badd2e2e32a7800dfc8b4e3bfa9b56b0aabac",
+      "reviewed_sha256": "ea7df88f5c59e6d05026338b6214e50edec9eeb47faaeac3a70643c034429633",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "efc62dcfdcfaa67c801a79b90c8b9ecda8d4fce744979a173aa85575dd9ffce9",
+      "reviewed_sha256": "3c9c60142b35b2d971d668c79f5a1688d0b3447b17f1ff1c13e5a292b94ff8f6",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "a5b7e782145759589b0b7b010840842eefddb48803602ffbf4223e63a1442d96",
+      "reviewed_sha256": "75fcd348f5a7a18e3b40fa3f1dc0e38a5f9920bc589a89e493e986f334768141",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "93ace1051b6d90ec5d830e3428df730e2f7d6fc5e0546f8398b0c5ec075f199e",
+      "reviewed_sha256": "205b92df821031e4b94b9ce2a95e17b689737062b0dae869a71cfb813d9e2a1a",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "4ca5c22dbfbab20546aa490b3e171de43bc55dfa5dd15b75c4f90688d83ef9cd",
+      "reviewed_sha256": "424c25d5b3783fb224285b224a5f5ac0e144eb30fcbe2d7c96e66a6cbfd4a927",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "ef07a7ebde7d7a6a59959ec5d8c653702e2146d6b0856af0ad7d0a82d72c6de8",
+      "reviewed_sha256": "01e8165183f8294471a55ce66ff62eadf8c426d602a9a82d19d4b21386892da6",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "1049ae87cb5e6fabd1b5cbf2b7ebce76dad72ceeea3921ea7b80ad5a1f3e86bb",
+      "reviewed_sha256": "f0c6c6412d79b186d8e702da6c48ebaf12c49e77a0548b48c2e602def4e0157a",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "ab4bb4d6175cfbc7c641a8eae3757e122198511eef434e3d4ed3262a03535fc1",
+      "reviewed_sha256": "f2b18ded66236e6b94238071f95c566d7a10886a3c9ad864d26b2e02e19eb345",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "6cdd6fff239ebe33510a5ce2f0aab4981a6014905bec32fa9b91e50bf0a54664",
+      "reviewed_sha256": "e94f9200a6a121f1a8ae27ac6aba6f89f1334df631cfb3d93198ad85dcc800bc",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "82d1bb04c19be6c84e06f4361300ea7bee7a60419bdd8d41c128a954aff12cf8",
+      "reviewed_sha256": "c83db281c25c19d57f606dccf245f915b49bb923e960f1dc75fa1347c47263cc",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "08bd083200278ee93634c346ad264624033e48fef8617eb4e016218bbb20574b",
+      "reviewed_sha256": "096c25ba762a31179b86e7a305ff8ca7b96fd2263fabae79624a284859a0a775",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "7db7a7f1f6a712b708d82b525016b2ba14cc60270f25cc1ee8948086835f5795",
+      "reviewed_sha256": "a4598d8a3784551dfea0ed929545b4c2a3a99d2e6ccc0acf80e8eba20b5b8071",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "e94c64b2af98b017912848416607820eb1590b69f5730ebcc9128926babafdee",
+      "reviewed_sha256": "9c8201f2fb96abfbab76d939776cc045ab39af242cc21a378881b59ca4d05297",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "14dee6181a6fb08e34f43f5437fdf2420fac405b75858eb190c92f1d00812873",
+      "reviewed_sha256": "6ed29724a9b50f7372c44563e40c8e389b7021f92cd422b59ab3db8d9659f6e5",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "f06a4299d3b1443aa23a5dc3c2a1bf30a06246fdc750bfe01ed1754c1976a420",
+      "reviewed_sha256": "6187e6105df4c76827b663cd4e4880695ea675930759ba7c1a6e9eb765da8a8e",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "58fa074bbb3fb7a58c1d659afe6d43cf4d7f049ae27cecf2cfc974b099305ecc",
+      "reviewed_sha256": "298bc57a1322c8c2d2ff7b26d613cf6437aef7cb639091b6f2df79d4dde4e6ed",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "0aa04abf3f1549f8f31704e0f46a2b02dabe44f6bec7ff4bf8306773b8e37a70",
+      "reviewed_sha256": "5373f7ff22daefc0a0ac5a341a7978d8db590b9527038dccb2f19336866cbb17",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "b165f601486efebf0c6ce95ab22bb789b88a625e1ff867e320cd7947133df522",
+      "reviewed_sha256": "2514e0e1ac45c7c80a342392ef331d307a374ba6dd510b52c2ead4d579c82dd8",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "44cd052bdeeedab1c9377b19dad25aa1c94190d8b78689dc93f04eb3ff097ca7",
+      "reviewed_sha256": "0b340a449c7dfdfdf855d97b4be1ed0dd05df646b8a3fb24cc5d9493fab2ddda",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "090387d77218f245da97aa82cb04a1d277d175c3673c486cf256001841458597",
+      "reviewed_sha256": "3b15292ce7fb665dfd814ec9058f452ebad76799e943ec2506744731807d0144",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "bdf95299dffc1ac94985d842ce075c3494c5a2559e6ce1dd83114d49776863e3",
+      "reviewed_sha256": "4299a94e8acee15cf6fcb5ea71a75acb10a669f9e52ca6c775260049531af97a",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "279cf759ac28a8216a9777486b41916d7ce89fd18d0cf20ae4956117ab7c5db3",
+      "reviewed_sha256": "98bc4d575ee5d97d31eaa2451d824f424e199765e80e0e80127bd5584ceaaf2c",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "f3d30cd29263db06988f4db0463ecde962fc631e2c59d44b79e6c72188ff90e2",
+      "reviewed_sha256": "9cd5be0f650964ccb289b097ea7bc125b217af4616f05a458c5f284164d1eb21",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "350abef34aebb8c79634b9e86a9d931af69d1c3b4fdbdfff5cec480617312b46",
+      "reviewed_sha256": "1dff6ba6b6ab081bf9a67e3b3d248d03b5c477578deb0727c9d4b13cd979a4c4",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "637b0a559153972a1e7fafff1249c7f4f4df893ff21f6014754341909f94059a",
+      "reviewed_sha256": "faa9883401fd2ec8bfe6913a04da5fc994f583ec5f861099d9f07c735e65f8eb",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "2a91c1f2735adb16d52af5ad87d8cb8c8ddd8e7cd01ed879b84e4a3b43d99cb0",
+      "reviewed_sha256": "0b8611012b18e671e691b0560281d225a0e44856a09bafb60a0e929e7fe68475",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "1249553d298a8efd67b2c6896870b0bfe9edb3d49db70c6ac4ea18cfb0c9c48b",
+      "reviewed_sha256": "4e55f001814697bb5ca046d6b60944016eb8c4fc5f907d4481a8edbeb29ca9c7",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "581b4354a6fb01d80873fa419c35c696404a7e4df1432a15b28bf38fc09e8e91",
+      "reviewed_sha256": "c3a8f6797bfa816f6dc8ea95b97fdda56d696ab092af3b6d427b953bd4a60228",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "d1e4cda1a02b2e941c4367d637de1ba65381a531f61218785a30b757dd7d3069",
+      "reviewed_sha256": "424dcf29746cb1724103192bdae8bfc095136e3c4bbd78bc460b10f439379aa4",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "06ba333fc9944d51f41a970925f14af427a4e3e2e17ca844e20175ee389fb5de",
+      "reviewed_sha256": "8fdcd2a035ec87dd698165f4435a8ad27e27948553f8977c33f9856a449ac7f7",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "826bcdc21beffb6262e510ad6e4f466d3c2345ab5397d638c949273d2213885e",
+      "reviewed_sha256": "70984e4b231fca35268c5c21912cdd3b7449b73db99c0a74bd4e4b9fa270ec9f",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "638b0523f1dcaf3d7d6da547c369e198f9bdf30dea4574250602d64172dd3e05",
+      "reviewed_sha256": "e2cefab4e4da663bcdd5d6e22940c0041d8ecf95ebfd24bd2ceeaef8b69e86f4",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "f3d0dbe15b3534f3e53f1b297ce54755ef13ff64d7c032b686d48a6f76f7ceae",
+      "reviewed_sha256": "50aebf26fb288158cd28a363b3a33b9b467c5acbdae43d12d0b765b5fffb20a8",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "93e9102726273b27ebee7f27626fa8ef6889f7bd7fd75d40026e19cc3832c1b1",
+      "reviewed_sha256": "6e47072aeec530445144df075cd3b976060eda1b0ae300b18c2d2897ca0d97d2",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "4b73a168b9cfa31fa15506b949653ce8e632d910888685149e3e6e300ae61a22",
+      "reviewed_sha256": "6dd50d8300665c55d5cb23e53f268034736b6d7df02894432f94b55d7ab5dff4",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "034715a18c8325906ca7a78324e08a499fefb4e193eb8e679ddf388d8ca0b715",
+      "reviewed_sha256": "753cfb69568b333a735e05f17627ec11d6d3aeec0a5a351b1a550a804d7d8245",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "c93c1864953a82dbbbcb6a524b6dd94489dd1f96548571991386b0d33b6d003a",
+      "reviewed_sha256": "f578b1843cc2fd84d1a7538e0629c12bfc97f2d9717ee24fcdc77e666d9f4fd6",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "4ad7684c4ee5162fab8d2037436b70a3ea9657b5075b506e341920b3fa3bdbe5",
+      "reviewed_sha256": "d2da96323245a88e23cf6f0e1d5ef493b488b65246cb4e3cf2052dd5c7482546",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "3abda699c2bb541f1e5288c8338a880d4f3ca05f3fedfada3511f592f792f5f5",
+      "reviewed_sha256": "d4b7d2d0a8cacdcc7b6a54d686bcfae9ed274ca02cc1c04dc9ba98260593cabd",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "f24641063f756e2f4713af091dc35908645e2f6883eefbd4216e813a4836a07c",
+      "reviewed_sha256": "35369373e25fd268a269dd4800a6f72791423ba19d4971d8a458a8bc1d57b45a",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/index.html": {
+      "previous_sha256": "f68e5dee957089aa0986e594271931addc5752b24fca30df3bb24225a5c58b0e",
+      "reviewed_sha256": "36398e3e093cc6a46d3cc44b0251066ccdd257ffa498c738d54ec7f94b240d90",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "b507db0e6ebdbeca20f6697d886cb85bd2c75bd68202b16716ce1ae485fc2912",
+      "reviewed_sha256": "aba8b368fc389197f86b00e1abecf263bf91b171e7246c9d57f246206f06a1e7",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "cf4ea4ee20267f67e8248296a6e636887338db21ffe251233dc0eadba0d7b67f",
+      "reviewed_sha256": "9ec07f4da440899f305b61fd08947f1caa36e3238f3fc810fc8bcc3ad06ccb88",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "b8fecf6398e6a750f22343ebd0da51c32e183a6cdcd10d0d527f637a40e0202c",
+      "reviewed_sha256": "2bb8014cd9ad5b2a90decf7d5ea0e3ceb4cdf5f336dceeca003bad3b6d101289",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "c16a94df40a544dadb8b1d3bc3d5a4ffe37a69c401b04e58f6b05d4f1ecefaf4",
+      "reviewed_sha256": "bf30d51681bf009c6b3b2a979ccc93b0249a1ce03aa1c44866014b86e6157117",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "182d16e371a61e6701c03dbd547b7b319f6c66729bc6c98409417a48f1cc53ca",
+      "reviewed_sha256": "f0fa257f5829f49b9a419ee8cc3c9173dc76ee0c320390e83c0d4496e9b7d84f",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "dcbffbb7e310b16cb4a9c9d1f0017dd966839668430021b8af5a5f525da73db3",
+      "reviewed_sha256": "8878beefcf062c9664c7b44e5baf86658f480ae26f128af355d8cc772dc49a90",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "ad946e279f89a0492ad8cd7d04e5cc5f13316a895c891952d1ca41712dccdc75",
+      "reviewed_sha256": "8933fc5bb6391dce3c3df6a30b50bf657891bc0035c904cac1fc0b221b534414",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "fda2c9ab4d2acb34115e4c689137c40b91c209d990b9dd45d09866e2327c188e",
+      "reviewed_sha256": "64ae431c096635af01bb688b2e9ccda18ce0840f57e3e1e5f7784618fb4c8d8e",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "85bf9463d477f490efda335c9a8a70f4198fa22b1210cb20f04b4d22763ee434",
+      "reviewed_sha256": "4dac9099245d4b9c1d7140d7ee330deb852ab93398c57dc7d4750fb6641580e3",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "4914481d263339cee67d37372870bb03b77b044876e387edef32e4e2cf6a8e03",
+      "reviewed_sha256": "a9bd73744920959be8da3a3693eedffe3a592505e481d10e17184bc83c8e8787",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "0467fa478250f671a629be3e9f03f7998b1777c32188a2b854ff30827c299558",
+      "reviewed_sha256": "50ff470bbdfbef57b7d0c87f9e827404e085f49b2bb79de5e81af45577692cc8",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "4167fe1ee4504fcbb807b0a98ae37acbd772d90b958f1412f2ccf3131efff565",
+      "reviewed_sha256": "c54262fdcb53baab4c01eba576db446e22a79e7fd2e2bcefcb14ec5d1d0c6e52",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "8f5c86f2c16de1d2d1e6330578a0f9ecc2a1582e8f51466d57e63eea349417df",
+      "reviewed_sha256": "7b8111c3dadd0c20b1fe76958135e8708e5303d6a3f3397cd948adccd7b5c118",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "fd5349acb949e1125be3286d9ad93258329ba9cc2658b4209921c5091463894c",
+      "reviewed_sha256": "cc834417809aacd62646c5ee610c241c247ea2ae2cd2c43906163a4830735ed0",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "82da9fe8a1e7e23b268c3e9a3d8428af3fd5f06a6362b76194829ba31c693875",
+      "reviewed_sha256": "5cd08c5751cb6eee7ae5f6fcd8af5f2f61bcb79762dbbcd7232596040911cf7d",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "dbeb0536aeb4b72bc826e19b273265688874cfe8ed8b5a474a8c7f82057ad2fc",
+      "reviewed_sha256": "f98e533d263cb991dc0ba3b4ae40aa975f760ae1ed3e314174e9e6749238c2d7",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "3c7c673222807fe62bbce322e763d5d08e6f225cce22d016979fc2c4cbcad850",
+      "reviewed_sha256": "751d720a27aec1558cb54cfbf1a4b05cd2935383bb33151345e4b6c2c79a059e",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "39e9fbd232edb9cd17db75ad0d082983eacf86ac8be1ce62576b003d25226ffc",
+      "reviewed_sha256": "2954c58fda2632f68ecb152293e67f4ee32c091e1abe69df28b246e5c3ec47ce",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "c59d8872862685a4f5e2e0cb01c5770fbdc85b12a6842302359c6f40958748d1",
+      "reviewed_sha256": "f021b7a9989a7247d028cc8d7b47ef3ba64c0cdba701a12af8a05bcee7590c9a",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "79dab63189b4d56277327b8321de9a1b38b023666dc2421362859e944bda079c",
+      "reviewed_sha256": "2b1daf0d5e40ef1d405ad86851ac33f7ba97df51044435cfdbc47f21b6e0119a",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "80b5691be8f9dd86fa8958c562c3df43fa9bfacdd3c22207380af92d12698b6a",
+      "reviewed_sha256": "8a19db2578a892a9a57455a63a352c2c5eda046b9d4861a42a07bd0d9d5b1eec",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "22e2192df3894a828b0b4d22ea80447f6ea10466a28b3a5051dd29e4bb7ad064",
+      "reviewed_sha256": "729ec0398b1d1264d5ed1311cbd95c65ef20e0e09468e23cb55bcf3dcd2ce67f",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "38aa1769560eda36a7d9d24a07223e31d9a3ac2d723eefc23cab4ef102819324",
+      "reviewed_sha256": "b993c031ac7a2078bc53e85e40ebc8992b498f01f958036ea7b60c8633137bb1",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "c6d53757f8e1bc063f097884795c46508ef6c035a1ad8c8112eabb0d8bf50820",
+      "reviewed_sha256": "ead16d9adee188c4192d0ca86e50aeaea9238a737ba1e21001006f2b6d51d29e",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "604b82e93a3807e183ddd7d91aed98540f7d9c4d8bb7351cd2ce082f68c9f5c6",
+      "reviewed_sha256": "1fd0792beeef5770cf25b4f59e6bd083882d7efd32368ed279f5071b20d1e171",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "009a77cd05adf9c05dc60faac7a592dd2db99cae1e1e0c1e48493ddd96bce544",
+      "reviewed_sha256": "b656c15706f9d5f97ae5709558c5a2de768041a9aea74d9d8c6208d908bdb101",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "3d5b0bc95c7401dc6e7d900e621efebd37c2218a3e5507f434f35a3a6bb419d0",
+      "reviewed_sha256": "6ce1b87fafea64426b05d7fa12241bf40b6f7a6e5fb7047cb6e331cc2f0327c1",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "f673892767a360ea04195e9904b9492266f4b8d9145b9e053b31a3844ffca7b5",
+      "reviewed_sha256": "5d7aa530898c08b6374ef1a9ecc94012f0600df5cebacfd0624e832b2565c51c",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/reading-comfort.css": {
+      "previous_sha256": "cd0058758951b66901678b57a158130f82fa96477b68fb46371d6767bc20bf96",
+      "reviewed_sha256": "427f64302f07be4d31ab3262dcfc580441592800e06784da09486f432c9393a2",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "121f5468affc68b7cc593afa27644b2391b04b363386724b834feb3cd44a5fc7",
+      "reviewed_sha256": "596e7355f7e837de46cb05cb1430349bd45f0429ed79eadddbe97456aaf37930",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "8069b1d546a1fc47155e34002d871b84a0d45396d0f6ae0af6103fe33a03e133",
+      "reviewed_sha256": "b8299a0f6f02c2a4eb2762e6566d1b985d9e2269628b47a3d66b1373e5846135",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "738183cee0de96e91cc7e0265c84103d7e4c19377f177309e44b2035b20be760",
+      "reviewed_sha256": "8af5af3f8c5209ca2d57c0095236f50a373012dd673be3f9880fb2aea2ff2e16",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "f5de6cea667b615cb66a9ee4c3b5a4b8a331fd9ed44f6898358c26c0fc73df7b",
+      "reviewed_sha256": "330804a50cf3bca922c95ec1c3366720e128f7923ccb9e0614548a3c2061e8b0",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "db73df7139fb0595dd41fe80226b694a53d33813cb62b9107d25c97bbb815863",
+      "reviewed_sha256": "3103ccedc83d6f48a1b054e8fdd63ac64c9883f07af1b74c9fc79c4fcb5359f7",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "5f69210cad24a7cfa0f9e5d9bbd22b55d71478c0ca7704040ec043e9d01ad804",
+      "reviewed_sha256": "3f0513e9a2f7a1a4a18db300f802b873cd55c8e97653c22b6039f36dd6952d5e",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "624b657e9bd92bd3087ae99c8eaf1e6f474ad17c1b8fd4ec56219332f5c64fbc",
+      "reviewed_sha256": "dcec630edcf40f9898d1e1acce51cc4ba00ed559cf31d57c31cb1a78236dd2c2",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "21484ab38b29643aeea4f1bb7c6bf8416e515144005528d3daaf070b4c27d858",
+      "reviewed_sha256": "c275f777a8f3ac23b913224255490216e2278190b1ec3df9cb102e2642cd4906",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "bc2617c12650b5d493186b7c8447d9cfb260260407ffec8a0ce1e4f218425bac",
+      "reviewed_sha256": "88845d3604b2c31993ad9c125ef22508384dfeb1e255aafbe1c08ee7056121f7",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "0f57de361b761710fd4b621cc5e939859cd2ae9090e149054e1187c7dd282676",
+      "reviewed_sha256": "fbf1ae2199a83e4248941e0bbcde082bb7af9e43d41ca05099ebe2b5171cbf91",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "a58308ac0b9f18159b3aef629a81cc824207dde283eb540176fa3bf38e81f079",
+      "reviewed_sha256": "d473d833b8262f758e74c8de12fed42b40e8a1c023c7e23ac75f5891db71c568",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "403c72160b6203e2ad9027224b03f2ec0ec593de0ed0173ff5737dd9640f6f68",
+      "reviewed_sha256": "6ad2cfcaaf4ed6b7caf9eff20bbf701d2e118fb97bae9845a9fe94c62c5ea432",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "eca593269812dd348aeb3627df0df8df61623a05f83ede2a82eac95cd17a6f6b",
+      "reviewed_sha256": "5e7d02ba7554bf007e9fbf96101564449db75a16e21fd427413cedc13d33bd33",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "08e466cc119d443dfff55df6d5ba319b5f74da3f145a1b1078d70ff4e2b6478c",
+      "reviewed_sha256": "e93970cd5edda9e4d2d26372681e67660f3dd2d52b0995208c65370f634c1659",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "9f36dd2d88fad91502dd416b219340a96deffd4589b4d00255d04d728d95faa3",
+      "reviewed_sha256": "e9fef843e9342021add55a33cd2f49dab11e2cb485ad5dbbe543894412254876",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "efba165e4a625d9e9ad59d4ff239fea30b5ff9353a2a4ed4baa7576d46ba5789",
+      "reviewed_sha256": "0d6790ea74a516c15d17fa00068a7508d99c9e8f9d46fe085a8d92c56785a03c",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    },
+    "scripts/verify-reader-comfort.py": {
+      "previous_sha256": "ffbcd9a896a26850ef369280a81c95f5f10d23bb3e6c9a5034e8220d6653c323",
+      "reviewed_sha256": "e501f0a15ffa892c5ce66f2f211a43d5ff4e54d1d0f7d7c20f90a507e2de1e17",
+      "scope": "164 plain-Chinese scenario diagnostic quizzes across all 82 chapters, 48-question plain-Chinese Big-Tech interview bank + 7 workshop orientation guides, personal chapter bookmarking, auto-saving browser study notes, and one-click Markdown study sheet export."
+    }
+  },
+  "review_scope": {
+    "chapters": 82,
+    "scenario_diagnostic_quizzes": 164,
+    "interview_total_questions": 48,
+    "workshop_plain_guides": 7,
+    "reader_mastery_claims_added": 0
+  }
+}
