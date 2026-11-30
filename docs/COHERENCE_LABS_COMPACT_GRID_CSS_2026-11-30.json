@@ -1,0 +1,635 @@
+{
+  "reviewed_on": "2026-11-30",
+  "base_source_commit": "d4ec4f0d5c115433423229470210372f86f88f25",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_READER_FLOW_AND_INLINE_CODE_2026-11-30.json": "8756645b9344a605914f7ff976e82492c9b8aefb8c5b6525c80ebbf82c7b1d67"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "a842b4ddb9898c807ca387991066602417ef1e2480dfc49bca3ffb34997334ea",
+      "reviewed_sha256": "01232caa793ec6e4cef795f6bc802a46ac19fc01d08d7140f7f4c08d461b0b0a",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "ea673c0654cf0f42fc8c357edd7905ba84c31c96c16110494dde0d5c98b29457",
+      "reviewed_sha256": "ea3487c6e10b1f57bbd6c2784cc8460a7d80eaad8966d5a5d0fee10c66b97a8a",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "4712c027df35b9868b0c6032b478d29113045d7cd5e9266da1db404eb764a0e8",
+      "reviewed_sha256": "40082e84f2acb5934f726dce9dad7a4833d6c2de66ab5415e6da36bbcbf65d5b",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "820860706b9c19c0123ce655b3ae8578b34ea4059343fd66e212a79d07d1c9a5",
+      "reviewed_sha256": "86c794eae50a69a82c69c1b77f69295e40f8d5da4ef11db5de65d32887598e87",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "1111977a5220fc4f82c5f67f1886932fe3ea9956aae283963eb31609f770f998",
+      "reviewed_sha256": "899e0ed76ee748728fd153f9f1202669747275a82a76e72d3867a146d39cca48",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "502302159d8e76109942f2a8cc2b474da35b58055b6827192ba8a75a12bfd4e1",
+      "reviewed_sha256": "7c5e0743f7d73872066682acd08297706700d34a5c6060a07944acd91f5973fa",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "a72f1244d65e7b3dc0be5c1e8ad39331c22ceb138f280b4a63f228238343e0f6",
+      "reviewed_sha256": "b67212b08a0feca7f926aed377b946e138e2b0cc24bdffe7a1e965eaea62148c",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "24129e8bdc14c6a1f50f5a0d28e3502be0c3e7166ba65319ec703dcea8c901fa",
+      "reviewed_sha256": "bbab7a96177aeeb1f868db59a393527499fb54e55b46f94fbf633b40ba50ac79",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "e5a206f68ea82090c828b322c98d2e12d676d61b25c1716b6197bdb5b45c1710",
+      "reviewed_sha256": "c715c9c80fc8fb9c326fdff7e2a029ce684ef0de4af49c3a9301f1fbe5f27db5",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "08427a0a77eb53165271f9609307934890aef72d9718fa0afe617676e79ef574",
+      "reviewed_sha256": "dcbbaba5a89d6574bf5037061c149c66adfc20139c3412ba14231fea4fc0f1b1",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "67c459a731be1cdf2d4228f9499fb77c84e720bee624785802a26f8b8c7907fd",
+      "reviewed_sha256": "8db17886e9db34467056c6dfd5ddeeb9c5dcc3690402d4d7e1227a6f1f8606ac",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "68dfc05e29a463902011e7b951d2b9af6c2f6a11113cc352402e347c3d7c60cb",
+      "reviewed_sha256": "7e2b22c9a32815f23ef926c4872def6050db1d6a7ed4ad43cb3a8751d9a848d6",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "e0046414286d412b67a2b951630041fd93dbb8513b5143be8941c253cff3c832",
+      "reviewed_sha256": "4db604a8ae8cefa25349a1313a56a2dada6a3961b54c46668f094faf910d3e02",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "443d2bc2d6a149b49b09bc8be7a9151e478335d306ceec4dd186c94eb094342c",
+      "reviewed_sha256": "8f193b5d57f5ba63922ea55d29b8f79cf74efca0f7ca21de4065844d8d47e86b",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "a51480bdc6a70b7fe1c65b792162e53ffe238c09c625b34e17b291b4a30b977b",
+      "reviewed_sha256": "827d4b6889fc9d55bcdb9ace2655097813960c226caa0267f1a9201f78eb4075",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "bbbd83e48f8c4e7e83920ca60e96c1c3f29928e4ff7785d35083a6f7d0e1d524",
+      "reviewed_sha256": "6d7a024dab6b57246e4867b157378f7aed57bcc2cf7d57bfde7a4156991aea63",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "44167a8f7984f74672485ae43eee28b9c144a0b39371f25a1a2e333bd9c06447",
+      "reviewed_sha256": "f13857bc8fa16725ba32fdea9e28fe609bca25ebd26da09d2a70479e571132e9",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "8507250c9119edb0adcea9b2bdf6785802ad7bb7978a94409221eceed00fd121",
+      "reviewed_sha256": "c7f986ca0fd04995d8abbf562d7368508334e2e6567d0cca31908e0adb85949d",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "c895eb34fc948bdc3c805c02d25db3c18611ff6ca3d842980a6b1fe5c0983418",
+      "reviewed_sha256": "8ff119fe753252b61254679a120429abb95f95a2e9e5b61bc203a6da9d521cf6",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "015d8831b1f3a2d5bca5b79fe2d95c21631af25b5a5b42141ff930402a137fd5",
+      "reviewed_sha256": "29d04d7b554a372c3a46f8e1f1979273c079a85f87b5ffafaa8916462d5e5115",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "0c3500e3ea988c0523ef23e266ad39323c45ea28e8974636ccc3c3e4cbaa4481",
+      "reviewed_sha256": "ff9d4014bfec01f0e326463c9b868fa883200952c5c8e224115545c810d45c9e",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "f86035f054f4f424bbc524f299ce7432e19afba8a404ef4df3a83c07e428ef0a",
+      "reviewed_sha256": "33d29f97f7796b7da09e3167755be992bdd7ee17db4586a53a6a6f68ad5b24a6",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "c34779b46bfaa2137a734607d93f6b8671a93ec29c80e4f01096d804a6c35c7d",
+      "reviewed_sha256": "2aa605a75545f0ba71cb9ec1974e17f9c28675e84cf75b35b86bce29ca26b1ac",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "45acf6e95be007f481c5c279a126cbc2e9cf52162f4e610c671c1e54b9f2c7bc",
+      "reviewed_sha256": "ecb8c4a343d502f1e62b12a6b2f7a4c0b2e5c3571dda8e4792f87b47227fea6f",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "14a6be9ba651291516cc7b511280209529057f83ef71989c73e791d93d2a8e54",
+      "reviewed_sha256": "aa3c6a06b9ca371e28ca6b9088095d2032bb400743e6e6d60e84229f72820f33",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "ff2f8d2f6b0e8fb0dd00146376688120e011d9170b4cd0a6a16b00df774a89fd",
+      "reviewed_sha256": "ca00d531d45d9638fd21b72f8419715738f0599b68256cbd8e0df7b1f3911167",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "d7b6fc48aafe15755b2bfa2ec5bb4933232b50b0ce077b0493e7fcaca09d3a12",
+      "reviewed_sha256": "7954271380089b4cd6634ac28b219bdcf4ba945a7d8cc98350e9b77a07e71df9",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "17707a18cb2b1b04ba6d42ff8f350eb804f1491a21ea9d7565998b09b45349d8",
+      "reviewed_sha256": "edfa05162205c2f90bd58353792dd2db238cd52595eb31275ab58cc11dfb719a",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "7fb75e76eecbbd8baa741d59d0108738c032fa152ea6ebfd47118bceec91390f",
+      "reviewed_sha256": "1babbbeb4f5d83805c53ca81273af5d522020425c5340894fb814624c8407327",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "6dfe26ec65c2fb7ee751d44d29ff9acf6fa4c1c878de7e00e0fea463bb7ca388",
+      "reviewed_sha256": "05e4a93a42412be1edcee96c21c42fd93f314740b08d66763bf4a6020f07f7df",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "3e6b3b5e450eda05ae098d7b67d51d418bb18b668882105c46023f651dd9d87b",
+      "reviewed_sha256": "c61deda4c1bc8a73533a488e5c6f79fd3e572183ceb8c370aa0756b0d6ef32b8",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "f825b92622a6d9136648350262f3018084b9decc546ffe60319f5c8cab3ff398",
+      "reviewed_sha256": "42ffa2ea36b7f039c419149daedd277945cc8ca615888df65aa6a96634ad3af9",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "01075f62824e569d41cefc6053dd8a69fb41eec550d33c081271e71c73c0cb60",
+      "reviewed_sha256": "7e1187495e7acdb0557a498b1ff9f6a2f5fc3cb3edd6238827c32183cd14a774",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "ddcea0e4e0d33a4ab3d97b8a5b4c454d113dd9544a731f8c1dfa5e7e6189fedc",
+      "reviewed_sha256": "d0f2474f631addc3741e39bd86c38ca4b2d26eef31d21cf3d45229b170420b98",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "a55b8903670e2afef39c82bf2b0e98ff770a0b2418b736930233c02763a95882",
+      "reviewed_sha256": "304fb1ea9b0e58781e6a154ea313c25cb9e1f21a578ffb0ef0ce8ba7636e0e71",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "a4fbbdf75033da18595b636dfbd65fe3bad19c00e11a87932e8bbb7fba50cad2",
+      "reviewed_sha256": "1a0eb75e24483c92bad3d9e956a6473e08de5887ed84099825785f9fba1769f7",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "dbab0b10ec60f1985bfa60eb95757fcbd0a901ce27cc61a518dfce5cdff61e39",
+      "reviewed_sha256": "e50c39e0e694f6d074b0d746fe76abdcb39b103dd365d06bc1b925bbd2c995be",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "2d5949ebd0a60286f4ceb897d3f87411266a39fac1337c127ea3da835cf5b1bd",
+      "reviewed_sha256": "118123bf1f327e75e1e81b883b70548a4e8fac972b483eb5b6dd34b41c7513e2",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "9be6c4ffc8b02eafa0f5ad49e868fe1be5928ec1cfb32f28ae030f4975ddf564",
+      "reviewed_sha256": "9111f2337414269ee6c6207c351255b706864540bbe11358d1bbfe2b9b74fff1",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "18e9a4b4468979aa53db0aee65f886daa0563021f5d0d5919226dfba1d6f5acc",
+      "reviewed_sha256": "c056d8e14f202250474e8420d7597f8b7e1a04a3901500c7eecfc39aea855f55",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "60556d7942b39bccba382e5efce5a1990e4e805ef2880da4620b7a03e06840eb",
+      "reviewed_sha256": "3789d827bc29b11f4842124c223e82ec36826853cc3f375c2827d07345c5fd0d",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "dab95682d0c9a0820a4b0f834b820b3299962aa43f84cc920c12e72d3715f143",
+      "reviewed_sha256": "c9d089dbc5b8d98a3afb49ef5ddd1b52181db9276cfe1c53bd9f09cf56e99196",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "33374bcc27d79780f1f0a1626bb12c8b8798b9c73594a354eb60d8c5a7e02350",
+      "reviewed_sha256": "02f4e42ca44621aed5a615ee3d25be969b1a6352d633e947c9a8d4c7b81ea4ab",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "016efb6e75c6673ed40afe5432a344791b5b4971f33d628341834366d1e2e8d1",
+      "reviewed_sha256": "67404fb9c323b8a60731b28f24a06c02a355a267ab5162d9375040adacda1a5b",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "f2e00d5bb22edb00df4fe421f74f2e2ef789a800acb7605014b3ac9e3f48c8a9",
+      "reviewed_sha256": "17dda9379821a96e669e635f09fd7ab329a00580a232afdaf1d58e050e63eca7",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "16171ce9c8dec4fb46b7a108b328ace233573b460bc4c586c55816516a1f7945",
+      "reviewed_sha256": "abef0bcb3db9e0be8a3adb27d448a792214282884d99416bbf4a2713bcef1373",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "8a6a482992c23c8c53e1098169a380470baded00ec80f4260330f6218ceaa3d3",
+      "reviewed_sha256": "4cd1ece5ab4439c19532df7656abc589c0781fd3d24498cd0adb4af31ee97efd",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "e9f8b30c8308b4add71b37a3b4dfa2ea47af4487f019926594d8c0cda6b1465c",
+      "reviewed_sha256": "406c55308cff63b1136743c2cc3fa8d5b0eca2e0e1cd7a0538aa99e15e8605ae",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "b8bac958e55a9f07dd69b4b070fbeed2c3156c8eadbe09945648bf36d298cb82",
+      "reviewed_sha256": "08770fc840f0139ae5611a4ab1d18da520b4c09872649532ca9defc174f1b9ef",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "eec5ae7febb8275b11d36e357b8b9dcacce09c1ba57f59fb1b1e448cd5dc4633",
+      "reviewed_sha256": "60d499eea1ec2413da5ea8ed09727c746569a47d195e6faa9c32c40432cad901",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "3efd2edf8a50b114cc4e887d13eef8a943c3edb954c672b4cab5408f729f0423",
+      "reviewed_sha256": "13093cfa215b8b93ed7be5dce7a47eb531c666b08bc69d33d29d47d633f9887a",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "3218ceea97af8fa3023ec2bd0baba9118b4d501c8f7c0be8316ce20b9ffca1f8",
+      "reviewed_sha256": "cfe03ee2adb5e63a98f788ce08c32f0689e1658ead45163ad9832633950a0c77",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "8590e6774ca830a0e631b86e27a8f80959ba7270070d759d528ebe488c0b924d",
+      "reviewed_sha256": "725c41eb28d66e4f701400fda13d3b35c2fd26dc49fc297576d268e2d80f9c9d",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "9ff132e1384a4b4b6fea171c4fa0ee453914c1a397e3d6d8a47ad2aac510476c",
+      "reviewed_sha256": "d7bd753152330d10d4fc36d6bb00a2ec84222c1880de9609ae37deb08945f007",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "85c7d46564324644dc81d29363d5dcb59eb441c0a5c01951b0865bd8e4f8bd86",
+      "reviewed_sha256": "185ac06cb4af9bf938d87678dbba335af37c74bdb4b4b399a2652ab5d8e59015",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "9bc4d63e8b088af99d4b1c4682597e69b5422d9c151b97d96b030e3af25e07be",
+      "reviewed_sha256": "843d30ea83b6cc8d0f9be2055b235cf972954bad2c7f6e9d3eb5776989d840b8",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "1fa16fdfd9e8e7b3425135c8bbd663b997b28292e5d63eb2cbd5c532e4ffab7d",
+      "reviewed_sha256": "3a11da000ef56a79f4e864f0132e1f05e2de718376fd9abd28c17fca0da03809",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "a8051df2ea6beb58b10ec2cc6dafb90292273aafe0a70df6018c1fdaa64ec431",
+      "reviewed_sha256": "018eec513d8136f1b2c60abd9f230e0564b6128abf59ef6b750f6850fa772435",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "95c8d06a2faefed99d30fbd97700601a4af6dc7194c31057677b3a14ab3a5c55",
+      "reviewed_sha256": "2e980d03f5982332ab1e3aacb3ffc3e82f74d71e2507c43931d7d2ce6781c616",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "8a31160af01819018228986160b125f108c55d3983edde78a974edb51e5f0144",
+      "reviewed_sha256": "4de592bc0417c90b60e5be05db71ca436dd8b0e5ccc5b28f78d55167e8be436f",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "b1999e5dd128af8d7c52ddda51352282ad63cd37c665dea9428b040c319c91fc",
+      "reviewed_sha256": "7dbc8abea8996829098fd0fe47e1bed637bef74f2d3023d67bd879ae6374a8d1",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "aadc19b9df6e575f15b5797d863b9f922531ab5ab60ef83a1b18649e9e766fd4",
+      "reviewed_sha256": "f9edd03148e75dc6e69eee0306ee29fdee57a52e743f66f3c8970986c3f4734e",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "e21f88603e579d8600dfead614da33445773acf622e72b24f08b7fd7376707df",
+      "reviewed_sha256": "e855186d5c259362211b53548f3e39c9c03ab406a6b25f9e8a3a15c74b6d326a",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "9a42fdfbfa0df7695703c54ddaef9e2d2fc02f8761cc50751b5557db7d396d78",
+      "reviewed_sha256": "92554d4f832ec72a04180ed9e4bae6e3231cd603a2e0b87f2928992936d52eff",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "2c55b176ef44396788eb21c3f7af851de85a2c7a395ab915e4f62395c53cc432",
+      "reviewed_sha256": "006ac603d94ee5d89f1c8636297c978fb97c24c7bb906675a0c07e05188923ad",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "4deef02df5347d3c5016f6788f7d52fab4335c93450892f169f840a40005d81c",
+      "reviewed_sha256": "495a82ed3893956c3167bf6d76831be8126a6965b5a9d40a45713af1fcf42b83",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "4875b8107f434f477574a5ade24a80992de04dbc31c06e8c14232447b3f49864",
+      "reviewed_sha256": "873ce6cc7fdf4f8789497920818c5a2002ea1fcc256e9a31c9688fa4e43ecc22",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "29706b8fc8300e8f29c385bdead91ccef68976a8507eb97ae66e68c1431624f9",
+      "reviewed_sha256": "86ed8934777a3ee27c8afca547c26d0d88fedfd383afda7a8203b9a9ac8ba5e4",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "a039afe631e43cd56093e71a64a824747c66ddc0983861fd3147517ce8a6566c",
+      "reviewed_sha256": "b82f03ea45611a80269a4c0099a847b6724d8c0299ebe23e0c588e8f6d88bc02",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "0f40a28e2b79db7995efe8356b5cb5f090d6a3315887159a287f75772adfd0e1",
+      "reviewed_sha256": "8cd7649183735958357164f8b3f26d51ec2562007378c32f77223f5f8d8de474",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "7a07a1c8a9d5e1748d7a287816fc0c0874538a1b902bd67b630c5bf9b542b657",
+      "reviewed_sha256": "c52a02d5edab293f311701927adec8190e6e4bde36c86fd3fd9cbe0d22f3b991",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "cf6cb3da02cdc3719f5a5159b30abb343f97077c8bdb108764defd8a059f0c09",
+      "reviewed_sha256": "466fe541bd0afefde4070f70c9399457a0c02fb36e8939fe8cf1039f436581b3",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "2f3f37b5621e0313c5064be56a4f2eef0012935c8326550489573a968a4bb9fe",
+      "reviewed_sha256": "e3e7985946bd81623a602ff6ca89525827abf552b6e7b9eb4b28a263c427235a",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "279e919939d7d96965e1f433b0691fcf1349d8250cdb17bd843f593b41a789f5",
+      "reviewed_sha256": "be425e879df3e1a07f501800d14535ddaed3dc2af8ebc090a839bd1a49fee2ed",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "0043e5bdd1991828060a2b71ede66278ef9bd45be8507116f93cd21a6c73fc1f",
+      "reviewed_sha256": "f5039af1ab311ba8f602404ec91b678c03e87465b046fc09acf30cff698d0028",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "7f3900b517e30972ecdd404440a012d69c8604fc56e4a5ba6eecd71ee8fecba9",
+      "reviewed_sha256": "294b452eabf7de2d842012f14ce2537383ce55fd2d885a08b3b46794767136e3",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "b205c37a07f376f3818fa3637aeb90596f8b6fff4a8b2e6f874171ea733309a1",
+      "reviewed_sha256": "16bfc0d467c3b473ceaf952f2ee24a9fbafa9675594d819ce5dd8281bbc01e91",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "d124938d99ae1d316ac5ad75009598f3453284cfbe74728c09757c9ebe685345",
+      "reviewed_sha256": "937a208f99529961556866e047cea8810537c3b4891c6bbfd98e0624002c22c3",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "0c0f5f14bff70a9b4201e560f1b1ecc4650019b47d78a216caa68b3c5a30cc69",
+      "reviewed_sha256": "98a03b6c49700a4c59e0d65a2aa26dbe0008e4efcd816b60287eaa7dfeeeaab5",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "70df5c155e3494f27deffc6914f6a6850f1d7ab6111ceda509414802b4943131",
+      "reviewed_sha256": "caaffa023c7ede0dd2e6e95ca13cb57035e62bafb73e03931bf66d241f6de743",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "8cd9c19092c2aa74e916999d327b1bf13e77a981e368a2fd6d889e657627230b",
+      "reviewed_sha256": "1c0d884e6cea7f0784ef6bcdcfb268db627445403eccfafbd74ef4c7f6bc2d68",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "6683fab1deac83edbdf84b55a2ca3a00eb720c16001840162e0ab137321fcaa3",
+      "reviewed_sha256": "eb3e6a129fa7c00dcd62ffefd3201c1c98e1d66bd36273451121fe4854bbe1fa",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "90e814381a7b65da39848652f45633d161cf5a24ed749fe7df90e6234afd16e6",
+      "reviewed_sha256": "e2c1a7231468feed9e02951093428244eecb5a8017e105db060397fa0f1a85bf",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/index.html": {
+      "previous_sha256": "513d21d7353f35421ebfbe05d53cf85390aa0a32f8b4849f826f5459c377dbbc",
+      "reviewed_sha256": "1555b47527c896808137c03eac9f17b909b19514a02c2c01589f7c4f88394653",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "9af21eeb294073bdbd14ee9a1060a60d4a55025ffa9960146e5830a5df543b89",
+      "reviewed_sha256": "c0b070f9a36188734bb58506667bab35fed1c86f574ac34faafcbccfc50b4500",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "e7cd5705cb81e71a82d1131c36895f50f8ba9ee1e33ed5106504de68eb81dde3",
+      "reviewed_sha256": "f605090a41b080d498cd780a017eddea8db8897e52481e75a42b5b54ea4daa6a",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "daccc45c9e968cb9e8521f2599cde8ff5cde55f2def86841f54afe4ecd31e2fb",
+      "reviewed_sha256": "1ca2a75aff41ec8beda3a7202b529aa62cd4a5b06b658be6beaf3a31d79f1154",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "634b849d9927e2dfbfb92f99cd0a6d483d4e9c1652ffab604b803e08414eeae9",
+      "reviewed_sha256": "9a7cf8dbd176c7b3b1427de49243f12ea06c34d3451700f79e64d3dadf86c84b",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "3821ef4e748ab254a71d54ad40e8ed538862121a12db841c424f6bcd8a8730c8",
+      "reviewed_sha256": "d43809c85c7c7d5e6f45a9bfb7dc257f512f074a4ce099324f97adae296d7b4a",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "e336be3c9c3f84a789103b510950904b7cf4b254bc3dd330ecc40250f170b3dd",
+      "reviewed_sha256": "e23835b5fe657ec3de9986888fd975827ede695f6ed93343aa668527103a7f36",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "bca9bcd980a60c900bfd3045078f93e541a234db0e315201ec2433ec6a1bfc81",
+      "reviewed_sha256": "51ef002b449bd9d4b2f0c7b40d9c6f82f4ecf280b51677f5913d695bf48af78f",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "661897c0af6df48943f3454171faf488a87556a3f3c3164efe58b0f78b3be478",
+      "reviewed_sha256": "62fc2c8ff7fb59bdc94c35fec0ad8e4a3684fb746f7daee0a84ffe909d4c7710",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "33c0de146d91efc4fb3c5cf82b1b80c91f0af1425402ffe3e7aed75f2185489c",
+      "reviewed_sha256": "72b0a05bccf10c7b266ba11d35c5b77b53948ba0362be2ee0f868bc9db4906b0",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "0af5705be45f4355b32d1b3386e252ef5f94d7d939288a208e00f8956b4f19cd",
+      "reviewed_sha256": "69a7fbca24ac058da49bdfa8c91ebed03df5a7c3bfbcc6c6627495d8f0deddac",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "7a6d3e418bf8db125a7715fc7fd07141330b592c2c8ff6b561c6cf78e28384ae",
+      "reviewed_sha256": "8b4128c48030ba0affd1ec24fe8b7bb8a3e91c48ff793944e9b3b4cf7a681ae3",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "4ce9de0ffc5bd3269c50b2b67513e6641adeda27192460a2826e6381b0f7ca21",
+      "reviewed_sha256": "30ebeeb79a5b729b2b1e6824bc19b02a28ca2ecb1b745963f4d8f5ab613250fc",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "ee0999090e083ec898e40332b53e710766d62b307337804cec0840242bca1364",
+      "reviewed_sha256": "20e78ba1ce8f71891b08d37d3c9de3a2e7395ee4635659e3bba90c21766d5e2a",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "fb4204f12da821e52e48adbe7fbe2a4528ec04f46ce2b3a8e4f815e58bd2a5a5",
+      "reviewed_sha256": "797c083112f1399b3e868dff15abe7b83f3af5b0e9cf17773dc3642669788a07",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "142ef32b2b45f244f35b66edb1d50eb7158d6972e792f01be136239eba1051d2",
+      "reviewed_sha256": "eeccabf0d10cd8867d1a406bcc3c373f4017d42c0c616c07c8392c78abec6118",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "5b85df5d22d89c41483250b3594d96721ae070403ca6ba4e0f3e319f35ff92ae",
+      "reviewed_sha256": "0154fb48bc3b134ddf600ea206e14df922a9f720f27ae1e59dc074202de97a15",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "bec62e2b9f46f0104ec61f1e4ab8a80e162dbb7daed28d486fafdd8a6d92c107",
+      "reviewed_sha256": "121805362641d73f3f03be558dc0b3e3b09862fbc1cb53625209f8bfbd15a5e4",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "ae512e1698f39b060996e0ff27773aed48742544757f474e004fe0259d3aa73c",
+      "reviewed_sha256": "944ffa846f6cdb542c722fc0357e3cb0fc7a87629aeed2d0191f191023704351",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "8e3064a204cd5064c3270a4a4b9c0bcacb85e88fe748ca0189487184677ea6d9",
+      "reviewed_sha256": "5978e457b2aae233fb7bdb9d34bd45d9818edeb2aee4a4853e04d5c83a97a4cd",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "dbb95e61062d0c307c265a366c012515d5c5b3dd2a95830e30e794a94a6a369b",
+      "reviewed_sha256": "2ff3ac276778d262a176da19355477280d974cde797a953e89a724462012b266",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "e4915f1e27a1dfedcda8d318d85981c28b25b90a214ab44d191c950a37575538",
+      "reviewed_sha256": "dccc5803fbea31611834bd11aca3497e22f1ed68907cae0a68794a54c81c89ef",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "cf4f734416a34d3c3dcd92b80717088cb1147233525f2928b0a984fe45fc3378",
+      "reviewed_sha256": "d457aad8bfabd8dd6917d1563b2d3f9b8e39a1d485ff405b7896b9b57e984bec",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "80dd886e20794544e0fba0ad0e0b7eb43b1b9e1825b1efdcfd00ba205740fffe",
+      "reviewed_sha256": "e1be2ba2cfd9d67e78b9597989d5756f1da24f79acccd7e40821b384f61952a3",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "8fa9a14306c883b369c3541c86ac95cfd8696dd345ca676dbea67d5c8549827a",
+      "reviewed_sha256": "d4dc1487bb6a07f8fe85646c9673bca0d7544069fdfadcff3fa3ae7bb749e428",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "67e58c81f9cade40c08df98530b2bd0d9012e1babc4d1ba00f4ac837a94b78a0",
+      "reviewed_sha256": "425b6e0b63cca7616f5e3fdc4bc84cc711f709c6d5e671128ccb2dc4d9dcaa7a",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "eeb9f100a3189d73111d192c16127dd0a3d7889047418301e9809709430385eb",
+      "reviewed_sha256": "a34016d0f7ff3951f7f4a992723e445a3a57623830a1467621b1010d51837f14",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/reading-comfort.css": {
+      "previous_sha256": "749c04129948c26fe924a1af5690555f6ba0652c71dc8ed29ea458612755d033",
+      "reviewed_sha256": "f325ded6268ff2eedd5a173ad6a1a68f42b5c292dbdbeed46089b65eeeb9f101",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "42859b8131ece2f0acd5dfdcf543b624bd5d107a20b8263f1072fe6cc8f2e27d",
+      "reviewed_sha256": "596072ee8e886ad92359917e477ffc7dc21d0db125d8b844a14def16212e9205",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "302416a977d042f4cd0de9653d561f7a6be58c83ee00a8f2cc6a28d11c90a875",
+      "reviewed_sha256": "4208d2481ae2e05fb5295cd96960203f3b1d8bc16f21b0a0079523b33a6e2a00",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "5a2f0152e95f84f18afe47715e2985e64b035dd5dcd3c0ee22cf4e9bab8c0bf3",
+      "reviewed_sha256": "5d65968f4aa0ac5df09e7d75a50147082360b0d06de8e18a5f4336519225bd91",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "eb6682f676656f7ed0f2a1d793cd6e34f6f5fb177e7dbb88c4b7c934d728e7ee",
+      "reviewed_sha256": "0e8a0e086d4a5039ceae54a526e713d568e572e384fc0fcc34e81d8d2d2a8a19",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "a6a564f78b1404bea82ce619748d14b6f30654c614cbb1fcb31ebc501a5ad22f",
+      "reviewed_sha256": "dd3abca53606a5b3d3a434fdb2e1bfd15ad1872dfa664c3898f9a093709ab664",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "f2b1082904de7a5bd4a7fa7f0303dabc796d32b68a103e7b35a9c0d54a25d8c6",
+      "reviewed_sha256": "2713a94e17936882c43dd136fc8ab435b15b32a020c612797dd7347048de3caa",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "8fb83c68665f0622eff67e1db61b262396ce3cf271dabe98d7955a602cb17c7e",
+      "reviewed_sha256": "76ffaebd32cc57857b2dc6d647279cf0fa8fd5bd048683b876b98ca43e75acdc",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "c0d2a2396c8e7ac338b601710032d8ae22386a5a0888f254e24104fdd7c27ff7",
+      "reviewed_sha256": "a3b8de474fa199227cb7937771bdf9be3f64b18c13b88f740bb44cc239385177",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "8783e7546f3abd7d6c2b18d1f1f72e9351ac4a79285a4959e82db43a038c4318",
+      "reviewed_sha256": "91f3c0f5a7ff4dd6fc699cf489463987139b460c202b6a69f3fa5ed65138fb0d",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "00ef2603b350bbc955e96d6018fbaa4864338829519c053568df155ea4031d15",
+      "reviewed_sha256": "622da8d35e968188165d2bbfbc845464d2ad040a26836ccbfb4bacf9e01d2942",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "a9b6f97664c9377fe64821f3916548550909338e8b255b326a48fc7d1fc81686",
+      "reviewed_sha256": "23158c8ce12a1b9d01abb741dc9d7530bafec795384b30965d4441c4cb680dc0",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "819aa6dc6c9f0f34838e3a8a1c72285bd569193f1996e3102989fe5d6ea58359",
+      "reviewed_sha256": "44acf0453978ecc2dcf3046156397e735ee78b23205e1d7d76b5a0334ff72056",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "76f833398233eafdc7659d084c7393bad09deec287372347cd1c6b5bb4ff4e49",
+      "reviewed_sha256": "cff2d498f9ffa4f274add0aeec08033ce590e81572d042f9be99fe9bcc64fe1c",
+      "scope": "Align compact 2-column lab catalog CSS selectors with .lab-learning-sequence and .lab-source-list."
+    }
+  },
+  "review_scope": {
+    "chapters": 82,
+    "reader_mastery_claims_added": 0
+  }
+}

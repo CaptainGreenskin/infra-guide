@@ -1303,16 +1303,17 @@ article[data-unified-book="1"] > .chapter-connection{padding:14px 18px;border-ra
 article[data-unified-book="1"] > .chapter-connection .chapter-lab-links{margin:0}
 
 .lab-filter-bar [data-lab-compact].active{background:var(--blue);color:#fff;border-color:var(--blue)}
-.lab-catalog-page.is-compact-labs .lab-task-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.lab-catalog-page.is-compact-labs .lab-learning-unit{margin:0!important;padding:14px 16px!important;display:grid;gap:7px;align-content:start}
-.lab-catalog-page.is-compact-labs .lab-learning-unit dl,
-.lab-catalog-page.is-compact-labs .lab-learning-unit details.lab-source,
-.lab-catalog-page.is-compact-labs .lab-learning-unit .lab-actions a:not([data-lab-run]):not([download]){display:none!important}
-.lab-catalog-page.is-compact-labs .lab-learning-unit h3{font-size:15px!important;margin:0!important}
-.lab-catalog-page.is-compact-labs .lab-learning-unit > p{margin:0!important;font-size:13px!important;line-height:1.55!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.lab-catalog-page.is-compact-labs .lab-learning-sequence{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.lab-catalog-page.is-compact-labs .lab-learning-unit{margin:0!important;padding:13px 15px!important;align-items:flex-start;gap:10px}
+.lab-catalog-page.is-compact-labs .lab-learning-unit .lab-scope,
+.lab-catalog-page.is-compact-labs .lab-learning-unit details.lab-source-list,
+.lab-catalog-page.is-compact-labs .lab-learning-unit .lab-unit-actions a:not([data-lab-run]):not([download]){display:none!important}
+.lab-catalog-page.is-compact-labs .lab-learning-unit h3{font-size:15px!important;margin:2px 0 4px!important}
+.lab-catalog-page.is-compact-labs .lab-learning-unit .lab-unit-body > p:not(.lab-environment){margin:0 0 6px!important;font-size:13px!important;line-height:1.52!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.lab-catalog-page.is-compact-labs .lab-learning-unit .lab-environment{margin:0 0 8px!important;font-size:12px!important}
 
 @media(max-width:860px){
- .ai-grid,.chapter-story-bridge,.csm-grid,.track-subway-grid,.mfc-grid,.lab-catalog-page.is-compact-labs .lab-task-list{grid-template-columns:1fr}
+ .ai-grid,.chapter-story-bridge,.csm-grid,.track-subway-grid,.mfc-grid,.lab-catalog-page.is-compact-labs .lab-learning-sequence{grid-template-columns:1fr}
 }
 @media(max-width:650px){
  .fullstack-atlas{padding:16px}
