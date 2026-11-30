@@ -1434,11 +1434,112 @@ function initSearchGlossaryHook(){
  dialog?.addEventListener?.('close',()=>{box.hidden=true;box.innerHTML='';});
 }
 
+const fullStackAtlasFloors=[
+ {
+  floor:'三楼 · 顶层行动闭环',
+  tone:'agent',
+  title:'Agent Infra · 智能体与安全执行层（11 章 + 实战）',
+  desc:'让大模型从“光会聊天的网友”升级成“能安全查库、调外部工具、断网不重复扣款的靠谱数字员工”',
+  connector:'⇅ 调二楼推理服务拿行动建议 · 借一楼网络与数据库落盘权威回执',
+  blocks:[
+   {id:'ag-core',code:'G1–G3',name:'参谋大脑与安全插座',hook:'模型只提建议，门卫验权调工具',what:'把爱犯迷糊的大模型关在“参谋室”里只准写行动建议单；真正摸数据库密码和调接口的活交给铁面无私的门卫程序（Runtime），配合统一插座（MCP）与断网沙箱挡住恶意骗局。',trap:'最痛的坑：直接拿模型吐出的字符串拼命令或跑代码，网页里藏一句诱导话术就把线上库删了。',start:'agent-runtime',startLabel:'G1 Agent 任务、循环与工具执行',scene:'G01',mod:'/module/agent/',chapters:['agent-runtime','mcp-protocol','agent-security','agent-sandbox']},
+   {id:'ag-state',code:'G4–G6',name:'断网续传与长工作流',hook:'先领唯一小票号，崩溃重启不重扣',what:'调支付或写库接口最怕“其实已成功，回信半路断网”。提前发唯一流水号、把每步进展存盘，并给新接管者发递增代际号（栅栏令牌），跨天任务断电也能无缝接着跑。',trap:'最痛的坑：接口超时就傻乎乎换个新单号重发，或者旧僵尸进程醒来把新状态覆盖掉。',start:'agent-recovery',startLabel:'G4 持久化、幂等与崩溃恢复',scene:'G03',mod:'/module/agent/',chapters:['agent-recovery','durable-workflows','agent-memory']},
+   {id:'ag-eval',code:'G7–G11',name:'带权限检索与真实验收',hook:'翻对最新资料，看真实产物结案',what:'聊太长塞不下时精准摘重点，检索外部知识库时先卡租户权限与最新版本号；结案时不听模型口头吹嘘“已搞定”，而是拿全链路追踪树和数据库真实记录自动打分。',trap:'最痛的坑：把过期旧制度塞进上下文误导模型，或者看模型回了句“保存成功”就直接给用户弹绿勾。',start:'agent-retrieval',startLabel:'G7 检索、证据与上下文拼装',scene:'G09',mod:'/module/agent/',chapters:['agent-retrieval','agent-observability','agent-evaluation','kairo-practice']}
+  ]
+ },
+ {
+  floor:'二楼 · 算力与智能引擎',
+  tone:'ai',
+  title:'AI Infra · 大模型训练、推理与强化层（33 章 + 实战）',
+  desc:'掀开大模型猜词黑盒，算清每一字节显存去向，组织几十张显卡合力训出并秒回大模型',
+  connector:'⇅ 运行在一楼容器集群、高速 RDMA 网络与共享存储底座之上',
+  blocks:[
+   {id:'ai-arch',code:'A1.1–A1.6',name:'看前文猜下一词原理',hook:'切词查卡片 → 注意力抓重点 → 倒推改参数',what:'从“晚饭吃火锅配肥__”讲起：汉字怎么切成数字编号、查表变特征向量、靠注意力回头找上下文线索、过前馈层深加工，再拿猜错的误差反向微调全网参数。',trap:'最痛的坑：被一堆矩阵符号吓退，或者训练时漏遮标准答案导致模型“作弊抄后文”。',start:'transformer-model',startLabel:'A1.1 Transformer 全貌：下一词预测',scene:'A01',mod:'/module/model-foundations/',chapters:['transformer-model','tokenization-embedding','attention-mechanics','transformer-block','position-encoding','autograd-training']},
+   {id:'ai-gpu',code:'A1.7–A1.11',name:'显卡车间与省显存算子',hook:'分清卡算力还是卡搬运，分块免写巨表',what:'显卡算得飞快但“从仓库搬数据上桌”很慢！用屋顶线（Roofline）一眼看穿瓶颈，再用分块在线归一化（FlashAttention）把巨型注意力表留在芯片高速缓存里当场算完。',trap:'最痛的坑：序列一长显存直接原地爆炸，或者主机端异步掐秒表测出虚假的“5 微秒神速”。',start:'gpu-execution',startLabel:'A1.7 GPU 执行与存储层次',scene:'A07',mod:'/module/model-foundations/',chapters:['gpu-execution','roofline-model','flash-attention-io','tensor-parallel-math','operator-profiling']},
+   {id:'ai-train',code:'A2.1–A2.9',name:'多机多卡分工训练',hook:'算清 16 倍显存账，多卡同步与秒级续训',what:'70 亿参数模型光权重 14GB，开训却要 112GB！掰手指算清权重、梯度、优化器底账，搞懂数据并行（DDP）、全分片（FSDP）、高速集合通信与坏卡从存档点无缝续跑。',trap:'最痛的坑：单卡塞不下还盲目加数据并行副本，或者硬盘喂料太慢让百万级显卡饿着肚子干等。',start:'gpu-memory',startLabel:'A2.3 训练显存与混合精度账本',scene:'A04',mod:'/module/training/',chapters:['gpu-cluster','distributed-training','gpu-memory','ddp-code','training-communication','data-pipeline','multinode-lab','checkpoint-recovery','training-performance']},
+   {id:'ai-serve',code:'A3.1–A3.9',name:'高并发快吐字推理',hook:'显存草稿本分页复用 + 量化与投机提速',what:'聊天分“一口气读题（预填充）”和“逐字蹦答案（解码）”两步：用分页键值缓存（PagedAttention）消灭显存碎片，配合权重量化瘦身、混合专家路由与小模型猜词验稿成倍提速。',trap:'最痛的坑：模型权重明明放得下，一接几十个长对话并发就被显存草稿本撑爆崩掉。',start:'model-serving',startLabel:'A3.4 Prefill、Decode 与 KV Cache',scene:'A09',mod:'/module/platform/',chapters:['training-platform','gpu-scheduling','kubernetes-training','model-serving','quantization-serving','inference-performance','ai-lifecycle','moe-routing','speculative-decoding']},
+   {id:'ai-rl',code:'A3.10–A3.13',name:'强化学习与深度后训练',hook:'GRPO 组内比拼 + 训推共卡 + 沙箱防刷分',what:'想让模型学会长思维链推理，光抄标准答案不够：拆解四角色 36 倍显存墙、组相对策略优化（GRPO）砍掉评论家省显存、训推共卡消灭长尾空等，并用无网判题沙箱堵死投机刷分。',trap:'最痛的坑：训练奖励分一路狂飙，结果模型只是学会了写车轱辘套话或篡改测试脚本骗分。',start:'rl-post-training',startLabel:'A3.10 强化后训练系统与显存账本',scene:'A17',mod:'/module/platform/',chapters:['rl-post-training','ppo-dpo-grpo','rl-rollout-engine','rl-verifier-sandbox']}
+  ]
+ },
+ {
+  floor:'一楼 · 坚实地基底座',
+  tone:'cloud',
+  title:'Cloud Infra · 云计算、容器编排与高可用底座（35 章 + 实战）',
+  desc:'管好成百上千台机器、网络寻址、数据库账本与自动容灾防线，让线上服务稳如磐石',
+  connector:'',
+  blocks:[
+   {id:'cl-os',code:'P0 + C1',name:'进程、内存与云主机',hook:'看懂为什么机器很闲，程序却巨卡或被杀',what:'从点外卖等出餐看懂“真正在算”与“排队傻等”的天壤之别；搞懂虚拟内存按需发物理页、容器配额时间券，以及云虚拟机怎么把一台物理机安全切成多份。',trap:'最痛的坑：宿主机 90% 空闲就盲目把线程池调大十倍，结果全卡在锁和配额里互相踩踏。',start:'cloud-overview',startLabel:'C1.1 云的全局图：跟着一笔请求走完一圈',scene:'C01',mod:'/module/compute/',chapters:['linux-resource','virtual-memory-oom','concurrency-pools','distributed-systems','cloud-overview','cloud-compute']},
+   {id:'cl-net',code:'C2',name:'云网络与寻址排障',hook:'查地址 → 过门禁 → 建连接 → 原路回包',what:'跟着一笔 HTTPS 请求走完域名解析、私有子网路由、安全组门禁、内核事件循环与消息解帧，学会用“找最后成功那一跳”在 3 分钟内锁定断网真凶。',trap:'最痛的坑：去程路由放行了却忘了配回程路径，或者把 TCP 字节流误当成天然分好段的消息包。',start:'vpc-network',startLabel:'C2.1 云网络：DNS、路由与返回路径',scene:'C03',mod:'/module/network/',chapters:['vpc-network','network-diagnosis','tcp-event-loop']},
+   {id:'cl-db',code:'C3',name:'数据库、锁与断电不丢账',hook:'索引秒查、防死锁、预写日志保账本',what:'把索引想成字典检字表、行锁想成单人试衣间插销：吃透最左前缀、多版本快照读、缓存防脏回填，以及先写重做日志再改数据页的断电自愈铁律。',trap:'最痛的坑：在数据库事务里夹杂慢接口调用把整表连接池拖死，或者只做备份从不演练时间点恢复。',start:'database-index-locks',startLabel:'C3.2 索引、MVCC 与锁竞争',scene:'C04',mod:'/module/cloud-data/',chapters:['training-storage','database-index-locks','cache-consistency','storage-recovery','mysql-recovery','mysql-replication']},
+   {id:'cl-k8s',code:'C4',name:'容器与 K8s 全自动店长',hook:'只管提期望目标，店长自动排班自愈',what:'把程序连同依赖打成集装箱镜像，交给 Kubernetes 店长按实际空余净额排工位、分清“还在热身 / 暂时忙别派单 / 彻底卡死需重启”三种探针，用多数派账本守住控制面。',trap:'最痛的坑：在存活探针里查下游数据库，结果数据库抖一秒引发全站容器集体自杀重启！',start:'kubernetes-basics',startLabel:'C4.2 Kubernetes 全景与三种探针',scene:'C15',mod:'/module/native/',chapters:['container-runtime','kubernetes-basics','k8s-workloads','scheduling-resources','k8s-networking','k8s-storage','config-secrets','k8s-autoscaling','control-plane-consensus']},
+   {id:'cl-deliv',code:'C5–C7',name:'消息防丢、发布与权限',hook:'异步削峰不丢单，代码合并自动灰度上线',what:'用本地事务发件箱保证“改库与发通知同生共死”，用声明式代码锁住线上环境防手工乱改漂移，并按最小权限签发短时身份令牌。',trap:'最痛的坑：回滚了旧版代码却忘了新旧数据格式不兼容，或者多人同时改云配置把别人刚建的机器冲掉。',start:'delivery',startLabel:'C6.1 CI/CD、制品签名与安全回滚',scene:'C05',mod:'/module/cloud-delivery/',chapters:['serverless-execution','message-delivery','delivery','terraform-state','gitops-reconciliation','iam-security']},
+   {id:'cl-sre',code:'C8–C9',name:'容量弹性与黄金止血',hook:'算清 99.9% 容错账，洪峰限流先止血',what:'告别“绝对不出事”的空口号，把可用性换算成每月允许错几单的错误预算；学会合并多机真实尾延迟，并在故障爆发 15 分钟内先切流止血再深挖根因。',trap:'最痛的坑：把十台机器各自的 p99 直接求算术平均掩盖局部雪崩，或者单可用区断网后剩余机器扛不住全量流量。',start:'slo',startLabel:'C9.1 SLI、SLO 与错误预算账本',scene:'C10',mod:'/module/sre/',chapters:['elasticity','slo','observability','incident','resilience']}
+  ]
+ }
+];
+
+function initFullStackAtlas(beforeEl,done,signal){
+ if(!beforeEl||typeof beforeEl.before!=='function')return;
+ const allBlocks=fullStackAtlasFloors.flatMap(f=>f.blocks.map(b=>({...b,tone:f.tone,floor:f.floor})));
+ let activeId='ai-arch';
+ const sec=document.createElement('section');
+ sec.className='fullstack-atlas';
+ sec.setAttribute('aria-label','Cloud、AI 与 Agent 三层全栈架构一张图全景导览');
+
+ const floorsHTML=fullStackAtlasFloors.map(f=>
+  '<div class="atlas-floor tone-'+f.tone+'">'+
+   '<div class="atlas-floor-head"><div><span class="atlas-floor-tag">'+escapeHTML(f.floor)+'</span><h3>'+escapeHTML(f.title)+'</h3></div><p>'+escapeHTML(f.desc)+'</p></div>'+
+   '<div class="atlas-blocks" role="tablist" aria-label="'+escapeHTML(f.title)+'">'+f.blocks.map(b=>{
+    const readCnt=b.chapters.filter(c=>done.has(c)).length;
+    const isAct=b.id===activeId;
+    return '<button type="button" role="tab" class="atlas-block'+(isAct?' active':'')+'" aria-selected="'+isAct+'" data-atlas-id="'+b.id+'">'+
+     '<div class="ab-top"><span class="ab-code">'+escapeHTML(b.code)+'</span><span class="ab-prog'+(readCnt===b.chapters.length?' is-done':'')+'">'+(readCnt>0?'✓ '+readCnt+'/'+b.chapters.length+' 章':b.chapters.length+' 章')+'</span></div>'+
+     '<strong>'+escapeHTML(b.name)+'</strong>'+
+     '<small>'+escapeHTML(b.hook)+'</small>'+
+    '</button>';
+   }).join('')+'</div>'+
+  '</div>'+
+  (f.connector?'<div class="atlas-connector" aria-hidden="true"><span>'+escapeHTML(f.connector)+'</span></div>':'')
+ ).join('');
+
+ sec.innerHTML='<div class="atlas-header"><div><span class="cfs-eyebrow">ONE-PICTURE FULL-STACK MAP · 一张图看懂全站 82 章</span><h2>🗺️ 1 分钟建立全局观：Cloud、AI 与 Agent 三层大厦是怎么搭起来的？</h2><p>不用被几十个技术名词绕晕——现代基础设施就像一栋三层大楼：<b>一楼 Cloud</b> 管机器网络与防丢账，<b>二楼 AI</b> 管显卡算大模型与快吐字，<b>三楼 Agent</b> 管让 AI 安全调工具把活干完。<b>点击下方任意一块积木</b>，立刻用人话看懂它管什么、从哪章读起：</p></div></div>'+
+  '<div class="atlas-stack">'+floorsHTML+'</div>'+
+  '<div class="atlas-inspector" data-atlas-inspector aria-live="polite"></div>';
+
+ const inspector=sec.querySelector('[data-atlas-inspector]');
+ function renderInspector(id){
+  const b=allBlocks.find(x=>x.id===id)||allBlocks[0];
+  activeId=b.id;
+  sec.querySelectorAll('[data-atlas-id]').forEach(btn=>{
+   const on=btn.dataset.atlasId===b.id;
+   btn.classList.toggle('active',on);
+   btn.setAttribute('aria-selected',String(on));
+  });
+  inspector.innerHTML='<div class="ai-head"><span class="ab-code tone-'+b.tone+'">'+escapeHTML(b.floor+' · '+b.code)+'</span><strong>'+escapeHTML(b.name)+'：'+escapeHTML(b.hook)+'</strong></div>'+
+   '<div class="ai-grid">'+
+    '<div class="ai-box"><b>💡 用人话说，这块到底在干嘛？</b><p>'+escapeHTML(b.what)+'</p></div>'+
+    '<div class="ai-box warn"><b>⚠️ 不懂这块，现实里最容易踩什么坑？</b><p>'+escapeHTML(b.trap)+'</p></div>'+
+   '</div>'+
+   '<div class="ai-actions">'+
+    '<a class="btn" href="'+escapeHTML(hostedPath('/article/'+b.start+'/'))+'">📖 先读白话开篇：'+escapeHTML(b.startLabel)+' →</a>'+
+    '<a class="btn secondary" href="'+escapeHTML(hostedPath('/courses/?scene='+b.scene))+'">🎬 看 3 分钟配音动画（'+escapeHTML(b.scene)+'） ↗</a>'+
+    '<a class="inline-link" href="'+escapeHTML(hostedPath(b.mod))+'">查看本模块全部章节 →</a>'+
+   '</div>';
+ }
+ renderInspector(activeId);
+ sec.addEventListener('click',e=>{
+  const btn=e.target.closest('[data-atlas-id]');
+  if(btn)renderInspector(btn.dataset.atlasId);
+ },{signal});
+ beforeEl.before(sec);
+ signal?.addEventListener?.('abort',()=>sec.remove(),{once:true});
+}
+
 function initCollectionWorkbench(){
  collectionAbort?.abort();
  collectionAbort=new AbortController();
  const signal=collectionAbort.signal;
- document.querySelectorAll('.learning-workbench,.chapter-meta-badges,.outline-module-progress,.outline-controls,.stage-jump-rail,.labs-starter-shelf,.problem-triage-guide,.problem-meta-row,.interview-flashcard-tools,.flashcard-deck-panel,.interview-bank-card,.interview-bank-subhead,.decision-tree-hub,.workshop-coach-bar,.workshop-plain-guide,.role-sprint-banner,.resources-live-bar').forEach(el=>el.remove());
+ document.querySelectorAll('.learning-workbench,.fullstack-atlas,.chapter-meta-badges,.outline-module-progress,.outline-controls,.stage-jump-rail,.labs-starter-shelf,.problem-triage-guide,.problem-meta-row,.interview-flashcard-tools,.flashcard-deck-panel,.interview-bank-card,.interview-bank-subhead,.decision-tree-hub,.workshop-coach-bar,.workshop-plain-guide,.role-sprint-banner,.resources-live-bar').forEach(el=>el.remove());
  const path=documentPathname();
  const isHome=path==='/',isOutline=path==='/outline/',isRoadmap=path.startsWith('/roadmap/');
  const isLabs=path==='/labs/',isProblems=path==='/problems/',isInterview=path==='/interview/';
@@ -1446,6 +1547,8 @@ function initCollectionWorkbench(){
  const isWorkshop=path.startsWith('/interview/')&&!isInterview;
  if(isHome)initHomeInteractive(signal);
  const {done,inProgress,latest}=collectChapterStatus();
+ if(isHome)initFullStackAtlas(document.getElementById('system-panorama'),done,signal);
+ if(isOutline)initFullStackAtlas(document.querySelector('.domain-panorama'),done,signal);
  if(isLabs)initLabsHub(done,inProgress,signal);
  if(isProblems){initProblemsHub(done,inProgress,signal);initDecisionTreeWidget(document.querySelector('.problem-triage-guide'),signal);}
  if(isInterview)initInterviewEnhancements(signal);
@@ -8459,10 +8562,31 @@ function initChapterDeepWalkthrough(article,chapterId,injected,signal){
  injected.push(sec);
 }
 
+const trackSubwayMaps={
+ cloud:[
+  ['第 1 站 · 单机与网络大门','搞懂机器看着很闲程序为什么巨卡，以及网址怎么一步步找到真实服务器','cloud-overview','C1.1 云的全局图',['cloud-overview','linux-resource','virtual-memory-oom','concurrency-pools','distributed-systems','cloud-compute','vpc-network','network-diagnosis','tcp-event-loop']],
+  ['第 2 站 · 数据防丢与抗并发','搞懂数据库索引为什么快百倍、抢同一行怎么防死锁、断电重启怎么不丢账','database-index-locks','C3.2 索引与锁竞争',['training-storage','database-index-locks','cache-consistency','storage-recovery','mysql-recovery','mysql-replication']],
+  ['第 3 站 · 容器与 K8s 自动排班','把程序装进集装箱交给 K8s 全自动排工位、分清三种探针、坏了自动自愈','kubernetes-basics','C4.2 K8s 全景',['container-runtime','kubernetes-basics','k8s-workloads','scheduling-resources','k8s-networking','k8s-storage','config-secrets','k8s-autoscaling','control-plane-consensus']],
+  ['第 4 站 · 自动交付与高可用止血','消息削峰不丢单、合并代码自动灰度上线、算清 99.9% 容错账与 15 分钟止血','slo','C9.1 SLO 错误预算',['serverless-execution','message-delivery','delivery','terraform-state','gitops-reconciliation','iam-security','elasticity','slo','observability','incident','resilience','cloud-service-lab']]
+ ],
+ ai:[
+  ['第 1 站 · 掀开大模型猜词黑盒','用圆桌接龙看懂切词查性格卡片、注意力回头抓重点、算错倒推微调参数','transformer-model','A1.1 Transformer 全貌',['transformer-model','tokenization-embedding','attention-mechanics','transformer-block','position-encoding','autograd-training']],
+  ['第 2 站 · 显卡车间与省显存算子','分清卡在算力还是卡在搬数据，用分块在线归一化把大表留在芯片里算完','gpu-execution','A1.7 GPU 执行层次',['gpu-execution','roofline-model','flash-attention-io','tensor-parallel-math','operator-profiling']],
+  ['第 3 站 · 多机多卡分工训练','掰手指算清 16 倍显存底账，吃透数据并行 / 全分片 / 流水线与断电秒续训','gpu-memory','A2.3 训练显存账本',['gpu-cluster','distributed-training','gpu-memory','ddp-code','training-communication','data-pipeline','multinode-lab','checkpoint-recovery','training-performance','training-lab']],
+  ['第 4 站 · 快吐字推理与强化思考','靠显存草稿本分页复用、量化投机提速，再用 GRPO 强化与判题沙箱训出长推理','model-serving','A3.4 KV Cache 推理',['training-platform','gpu-scheduling','kubernetes-training','model-serving','quantization-serving','inference-performance','ai-lifecycle','moe-routing','speculative-decoding','rl-post-training','ppo-dpo-grpo','rl-rollout-engine','rl-verifier-sandbox']]
+ ],
+ agent:[
+  ['第 1 站 · 参谋大脑与门卫分工','大模型只准动嘴提建议，门卫管统一插座、硬权限拦截与无网沙箱防骗局','agent-runtime','G1 Agent 任务与循环',['agent-runtime','mcp-protocol','agent-security','agent-sandbox']],
+  ['第 2 站 · 断网续传与长工作流','每次写库先领唯一小票号防双倍扣款，跨天任务每步存档、换人接管防旧覆盖','agent-recovery','G4 幂等与崩溃恢复',['agent-recovery','durable-workflows']],
+  ['第 3 站 · 记忆整理与带权限检索','超长对话摘重点，先卡租户权限与最新版本再翻外部资料库，杜绝张冠李戴','agent-retrieval','G7 检索与上下文',['agent-memory','agent-retrieval']],
+  ['第 4 站 · 全链路追踪与真实验收','绝不听模型口头自吹“已办妥”，按完整追踪树与数据库真实落盘产物打分结案','agent-evaluation','G9 任务评估与基准',['agent-observability','agent-evaluation','kairo-practice','production-readiness']]
+ ]
+};
+
 function initTrackEntryCockpit(article,signal){
  const overview=article?.querySelector(':scope > .track-entry-overview');
  if(!overview||typeof overview.appendChild!=='function')return;
- overview.querySelectorAll('.track-cockpit-strip').forEach(el=>el.remove());
+ overview.querySelectorAll('.track-cockpit-strip,.track-subway-grid').forEach(el=>el.remove());
  const trackKey=overview.querySelector('h2[id^="track-overview-"]')?.id.replace('track-overview-','')||'cloud';
  const sceneMap={cloud:'C01',ai:'A01',agent:'G01'};
  const {done}=collectChapterStatus();
@@ -8480,6 +8604,24 @@ function initTrackEntryCockpit(article,signal){
  const nextUnread=chapters.find(c=>!done.has(c.id));
  const pct=chapters.length?Math.round(readCount/chapters.length*100):0;
 
+ const stages=trackSubwayMaps[trackKey];
+ let subwayEl=null;
+ if(Array.isArray(stages)){
+  subwayEl=document.createElement('div');
+  subwayEl.className='track-subway-grid';
+  subwayEl.setAttribute('role','list');
+  subwayEl.setAttribute('aria-label','本方向四站白话通关地铁图');
+  subwayEl.innerHTML=stages.map(([stTitle,stDesc,startId,startLabel,ids])=>{
+   const rCnt=ids.filter(x=>done.has(x)).length;
+   return '<div class="tsg-card" role="listitem">'+
+    '<div class="tsg-top"><strong>'+escapeHTML(stTitle)+'</strong><span class="tsg-count'+(rCnt===ids.length?' is-done':'')+'">'+(rCnt>0?'已读 '+rCnt+'/'+ids.length:'共 '+ids.length+' 章')+'</span></div>'+
+    '<p>'+escapeHTML(stDesc)+'</p>'+
+    '<a class="tsg-link" href="'+escapeHTML(hostedPath('/article/'+startId+'/'))+'">起点：'+escapeHTML(startLabel)+' →</a>'+
+   '</div>';
+  }).join('');
+  overview.appendChild(subwayEl);
+ }
+
  const strip=document.createElement('div');
  strip.className='track-cockpit-strip';
  strip.innerHTML='<div class="tc-top"><strong>本方向学习进度：已掌握 '+readCount+' / '+chapters.length+' 章（'+pct+'%）</strong>'+
@@ -8493,7 +8635,7 @@ function initTrackEntryCockpit(article,signal){
  overview.appendChild(strip);
  strip.querySelector('[data-tc-toolkit]')?.addEventListener('click',()=>openInfraToolkitDialog(trackKey==='cloud'?'cloud':'ai'),{signal});
  strip.querySelector('[data-tc-glossary]')?.addEventListener('click',()=>openGlossaryDialog(''),{signal});
- signal?.addEventListener?.('abort',()=>strip.remove(),{once:true});
+ signal?.addEventListener?.('abort',()=>{strip.remove();subwayEl?.remove();},{once:true});
 }
 
 function initReadableArticleFlow(article,toolbar,signal){
@@ -8588,7 +8730,7 @@ function initReaderKeyboardShortcuts(article,signal){
   if(tag==='input'||tag==='textarea'||tag==='select'||e.target?.isContentEditable)return;
   if(document.querySelector('dialog[open]'))return;
   if(e.key==='['){
-   const prev=article.querySelector('.article-nav a[data-reading-direction="prev"]');
+   const prev=article.querySelector('.article-nav a[data-reading-direction="previous"], .article-nav a[data-reading-direction="prev"]');
    if(prev){e.preventDefault();prev.click();}
   }else if(e.key===']'){
    const next=article.querySelector('.article-nav a[data-reading-direction="next"]');
@@ -8777,7 +8919,42 @@ function initUnifiedBookChapter(article,toolbar,signal){
  const sceneId=chapterAnimatedScenes[chapterId];
  const labsEl=article.querySelector('#chapter-experiments');
 
- // 1. Top-of-chapter human lead banner + everyday analogy + bookmark + study notes + optional Web Speech TTS audiobook reader
+ // 0. 3-Card Chapter Story Bridge: Prev Chapter -> This Chapter Breakthrough -> Next Chapter
+ const prevLink=article.querySelector('.article-nav a[data-reading-direction="previous"], .article-nav a[data-reading-direction="prev"]');
+ const nextLink=article.querySelector('.article-nav a[data-reading-direction="next"]');
+ const prevId=prevLink?new URL(prevLink.href,location.href).pathname.match(/\/article\/([a-z0-9-]+)\/?$/)?.[1]:null;
+ const nextId=nextLink?new URL(nextLink.href,location.href).pathname.match(/\/article\/([a-z0-9-]+)\/?$/)?.[1]:null;
+ const prevMeta=prevId&&typeof articleById==='function'?articleById(prevId):null;
+ const nextMeta=nextId&&typeof articleById==='function'?articleById(nextId):null;
+ const curMeta=typeof articleById==='function'?articleById(chapterId):null;
+ const prevGuide=prevId&&plainChapterGuides[prevId];
+ const nextGuide=nextId&&plainChapterGuides[nextId];
+
+ const bridge=document.createElement('nav');
+ bridge.className='chapter-story-bridge';
+ bridge.setAttribute('aria-label','前后章节来龙去脉导览');
+ const prevCardHTML=prevMeta&&prevLink
+  ?'<a class="csb-card csb-link" href="'+escapeHTML(prevLink.getAttribute('href'))+'"><span class="csb-kicker">⬅️ 上一章解决了什么</span><strong>'+escapeHTML(prevMeta.number+' '+prevMeta.title.split(/[：:]/)[0])+'</strong><p>'+escapeHTML(prevGuide?.subtitle||'铺垫了上一环的基础运行机制')+'</p></a>'
+  :'<div class="csb-card is-origin"><span class="csb-kicker">🌟 本主线起点开篇</span><strong>零先修包袱 · 直接开读</strong><p>从日常点单、排工位与接龙猜词的生活直觉出发，带你一步步推开底层大门。</p></div>';
+ const curWhy=(Array.isArray(guide.pain)&&guide.pain[0])?guide.pain[0]:guide.subtitle;
+ const curCardHTML='<div class="csb-card is-current"><span class="csb-kicker">📍 本章接着破什么局（'+(curMeta?escapeHTML(curMeta.number):'当前章')+'）</span><strong>'+escapeHTML(guide.subtitle)+'</strong><p>'+escapeHTML(curWhy)+'</p></div>';
+ const nextCardHTML=nextMeta&&nextLink
+  ?'<a class="csb-card csb-link" href="'+escapeHTML(nextLink.getAttribute('href'))+'"><span class="csb-kicker">➡️ 读完本章往哪走</span><strong>'+escapeHTML(nextMeta.number+' '+nextMeta.title.split(/[：:]/)[0])+'</strong><p>'+escapeHTML(nextGuide?.subtitle||'继续推进下一环的关键系统机制')+'</p></a>'
+  :'<div class="csb-card is-finale"><span class="csb-kicker">🏁 本主线收官闭环</span><strong>串点成线 · 可进面试台自检</strong><p>读完本章已打通整条链路，可前往面试题库抽卡盲测或跑通综合实验。</p></div>';
+ bridge.innerHTML=prevCardHTML+curCardHTML+nextCardHTML;
+
+ // Build 30-second clickable section roadmap items
+ const secMapItems=allSecs.map((sec,idx)=>{
+  const h2Text=(sec.querySelector(':scope > h2')?.textContent||'').replace(/^\s*0?\d+\s*/,'').trim();
+  const rw=secRewrites[idx]||{};
+  const gist=(rw.gist||'').trim()||(rw.callout||'').split(/[：:；。！]/)[0].trim();
+  const numStr=String(idx+1).padStart(2,'0');
+  return '<a class="csm-item" href="'+escapeHTML(location.pathname+location.search+'#'+sec.id)+'" data-csm-target="'+escapeHTML(sec.id)+'">'+
+   '<span class="csm-num">'+numStr+'</span>'+
+   '<span class="csm-body"><strong>'+escapeHTML(h2Text||('第 '+(idx+1)+' 节'))+'</strong>'+(gist?'<small>'+escapeHTML(gist)+'</small>':'')+'</span></a>';
+ }).join('');
+
+ // 1. Top-of-chapter human lead banner + everyday analogy + 30s section roadmap + bookmark + study notes + TTS
  const hasSpeech=typeof window!=='undefined'&&'speechSynthesis' in window&&typeof SpeechSynthesisUtterance!=='undefined';
  const initStarred=readBookmarks().has(chapterId);
  const existingNote=(readStudyNotes()[chapterId]?.text||'');
@@ -8797,11 +8974,24 @@ function initUnifiedBookChapter(article,toolbar,signal){
   '<div class="cnd-foot"><button type="button" class="cnd-btn" data-note-export>📥 导出全站笔记 (.md)</button><button type="button" class="cnd-btn" data-note-close>收起笔记 ▲</button></div></div>'+
   '<div class="chapter-tts-bar" data-tts-bar hidden><span class="tts-status" data-tts-status>准备就绪</span><div class="tts-controls"><button type="button" data-tts-act="toggle">⏸ 暂停</button><button type="button" data-tts-act="next">⏭ 下一段</button><button type="button" data-tts-act="rate">1.0x</button><button type="button" data-tts-act="stop">⏹ 停止</button></div></div>'+
   '<p class="chl-subtitle">💡 <b>一句话读懂本章：</b>'+escapeHTML(guide.subtitle)+'</p>'+
-  (guide.analogy?'<div class="chl-analogy"><strong>🏠 '+escapeHTML(guide.analogy.title)+'</strong><p>'+escapeHTML(guide.analogy.body)+'</p></div>':'');
+  (guide.analogy?'<div class="chl-analogy"><strong>🏠 '+escapeHTML(guide.analogy.title)+'</strong><p>'+escapeHTML(guide.analogy.body)+'</p></div>':'')+
+  (secMapItems?'<div class="chapter-section-map" aria-label="本章各小节白话脉络速览"><div class="csm-head"><strong>📑 30 秒看清本章 '+allSecs.length+' 节脉络</strong><span>先扫一眼每节大白话主线，点击任意一节可直接跳读</span></div><div class="csm-grid">'+secMapItems+'</div></div>':'');
 
  const leadAnchor=article.querySelector(':scope > .guided-contract')||sec1;
+ leadAnchor.before(bridge);
  leadAnchor.before(lead);
- inserted.push(lead);
+ inserted.push(bridge,lead);
+
+ lead.addEventListener('click',e=>{
+  const csm=e.target.closest('[data-csm-target]');
+  if(!csm)return;
+  const targetEl=document.getElementById(csm.dataset.csmTarget);
+  if(targetEl){
+   e.preventDefault();
+   history.pushState(null,'',csm.getAttribute('href'));
+   targetEl.scrollIntoView({behavior:'smooth',block:'start'});
+  }
+ },{signal});
 
  const starBtn=lead.querySelector('[data-chl-star]'),noteBtn=lead.querySelector('[data-chl-note]'),noteDrawer=lead.querySelector('[data-note-drawer]'),noteInput=lead.querySelector('[data-note-input]'),noteStatus=lead.querySelector('[data-note-status]');
  if(noteInput)noteInput.value=existingNote;
@@ -8854,6 +9044,12 @@ function initUnifiedBookChapter(article,toolbar,signal){
 
   const proseBox=document.createElement('div');
   proseBox.className='sec-human-prose';
+  if(secData.gist){
+   const rib=document.createElement('div');
+   rib.className='sec-gist-ribbon';
+   rib.innerHTML='<b>🎯 本节先抓重点：</b><span>'+escapeHTML(secData.gist)+'</span>';
+   proseBox.appendChild(rib);
+  }
   const appendPara=txt=>{
    if(!txt)return;
    const p=document.createElement('p');

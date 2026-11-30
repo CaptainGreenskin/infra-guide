@@ -44,6 +44,10 @@ def check(page, base: str, article: str, label: str) -> None:
         const tbRect = document.querySelector('.reading-toolbar')?.getBoundingClientRect();
         return {
             unified: document.querySelector('.article')?.dataset.unifiedBook || '',
+            bridgeCards: document.querySelectorAll('.chapter-story-bridge .csb-card').length,
+            secMapItems: document.querySelectorAll('.chapter-section-map .csm-item').length,
+            gistRibbons: document.querySelectorAll('.sec-gist-ribbon').length,
+            callouts: document.querySelectorAll('.sec-human-callout').length,
             leadVisible: Boolean(document.querySelector('.chapter-human-lead')?.getClientRects().length),
             analogyVisible: Boolean(document.querySelector('.chl-analogy')?.getClientRects().length),
             totalSecs: secs.length,
@@ -60,6 +64,10 @@ def check(page, base: str, article: str, label: str) -> None:
     }""")
     assert (
         book_state['unified'] == '1'
+        and book_state['bridgeCards'] == 3
+        and book_state['secMapItems'] == book_state['totalSecs']
+        and book_state['gistRibbons'] == book_state['totalSecs']
+        and book_state['callouts'] == book_state['totalSecs']
         and book_state['leadVisible']
         and book_state['analogyVisible']
         and book_state['totalSecs'] >= 5
@@ -175,6 +183,9 @@ def check_workbench(page, base: str, label: str) -> None:
         })""")
         assert info['bench'] and info['metrics'] == 3 and '继续阅读：' in info['resume'] and not info['overflow'], (label, route, info)
         if route == '/':
+            assert page.locator('.fullstack-atlas .atlas-block').count() == 14, (label, 'fullstack 14-block atlas')
+            page.click('[data-atlas-id="ag-state"]')
+            assert '唯一流水号' in (page.locator('[data-atlas-inspector]').text_content() or ''), (label, 'atlas block inspector switch')
             assert page.locator('.panorama-hop').count() == 6 and page.locator('.persona-tab').count() == 4, (label, route)
             page.click('[data-hop-index="3"]')
             hop_title = page.locator('[data-hop-title]').text_content() or ''
@@ -199,6 +210,10 @@ def check_workbench(page, base: str, label: str) -> None:
         if route == '/roadmap/':
             assert page.locator('.roadmap-mythbuster').is_visible(), (label, 'roadmap mythbuster')
             assert page.locator('.stage-jump-chip').count() >= 5, (label, 'roadmap stage jump rail')
+    # Check Track Entry 4-stage subway map on /track/ai/
+    page.goto(base + '/track/ai/', wait_until='networkidle')
+    assert page.locator('.track-subway-grid .tsg-card').count() == 4, (label, '/track/ai/ 4-stage subway map')
+    assert not page.evaluate('document.documentElement.scrollWidth > innerWidth'), (label, '/track/ai/ overflow')
     # Check Labs zero-install starter shelf & environment filter
     page.goto(base + '/labs/', wait_until='networkidle')
     assert page.locator('.starter-lab-card').count() == 3, (label, 'labs starter shelf')
