@@ -174,8 +174,22 @@ def check(page, base: str, article: str, label: str) -> None:
         adv.click()
         assert page.locator('.deep-walkthrough-section').is_visible(), (label, article, 'industrial deep walkthrough inside drawer')
         adv.click()
+    raw_tick_count = page.evaluate("""() => {
+        const nodes = [...document.querySelectorAll('.sec-human-prose > p, .sec-gist-ribbon, .sec-human-callout, .chapter-qna-recap')];
+        return nodes.filter(n => (n.textContent || '').includes('`')).length;
+    }""")
+    assert raw_tick_count == 0, (label, article, 'zero unformatted raw backticks in human prose', raw_tick_count)
+    if article == 'ddp-code':
+        assert page.locator('.sec-human-prose > .code-block .sec-inline-code-head').count() >= 2, (label, article, 'in-place concise code blocks surfaced in prose')
+        assert '第三季生产精讲课' in (page.locator('.chapter-video-card').text_content() or ''), (label, article, 'A25 season 3 label fixed')
     if label == 'chrome desktop':
         assert page.locator('.toc-read-meter').is_visible(), (label, article, 'toc read meter')
+        assert page.locator('.toc .toc-extra-item').count() >= 3, (label, article, 'toc interactive highlight jump links')
+        cp_link = page.locator('.toc a[href$="#concept-path"]')
+        if cp_link.count() == 1:
+            cp_link.click()
+            page.wait_for_timeout(120)
+            assert page.locator('#concept-path').is_visible(), (label, article, 'clicking TOC #concept-path auto-opens nested details')
     page.evaluate('window.scrollTo(0, 700)')
     page.wait_for_timeout(120)
     assert page.evaluate("document.querySelector('.back-to-top-btn')?.classList.contains('is-visible')"), (label, article, 'back-to-top visible')
@@ -228,9 +242,13 @@ def check_workbench(page, base: str, label: str) -> None:
     page.goto(base + '/track/ai/', wait_until='networkidle')
     assert page.locator('.track-subway-grid .tsg-card').count() == 4, (label, '/track/ai/ 4-stage subway map')
     assert not page.evaluate('document.documentElement.scrollWidth > innerWidth'), (label, '/track/ai/ overflow')
-    # Check Labs zero-install starter shelf & environment filter
+    # Check Labs zero-install starter shelf, compact toggle & environment filter
     page.goto(base + '/labs/', wait_until='networkidle')
     assert page.locator('.starter-lab-card').count() == 3, (label, 'labs starter shelf')
+    page.click('[data-lab-compact]')
+    assert page.evaluate("document.querySelector('.lab-catalog-page')?.classList.contains('is-compact-labs')"), (label, 'labs compact view toggled on')
+    page.click('[data-lab-compact]')
+    assert not page.evaluate("document.querySelector('.lab-catalog-page')?.classList.contains('is-compact-labs')"), (label, 'labs compact view toggled off')
     page.click('[data-lab-filter="stdlib"]')
     stdlib_count = page.evaluate("[...document.querySelectorAll('.lab-learning-unit')].filter(u => !u.hidden).length")
     assert 10 <= stdlib_count < 100, (label, 'labs stdlib filter', stdlib_count)

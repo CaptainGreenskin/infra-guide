@@ -125,6 +125,13 @@ def check_playback(browser_type, base: str, device: dict | None, label: str) -> 
     assert '已完成 1 / ' in course_links['dirProgress'] and '第三季' in course_links['dirProgress'] and '1/18' in course_links['dirTab'], (label, 'directory progress dashboard', course_links)
     assert course_links['labText'].startswith('动手实验：') and '#lab-ai-encoder-decoder' in course_links['labHref'] and course_links['zipHref'].endswith('/labs/encoder-decoder.zip'), (label, 'course lab loop', course_links)
 
+    if not device:
+        press('#dock-directory')
+        page.fill('#directory-search-input', 'DDP')
+        assert page.locator('.dir-hit-btn').count() >= 1, (label, '109-scene directory instant search')
+        press('.dir-hit-btn')
+        wait_for(page, "() => location.hash.startsWith('#A25') || location.hash.startsWith('#A05')")
+
     page.goto(base + '/courses/?deck=overview#S04/0', wait_until='networkidle')
     press('#autoplay')
     wait_for(page, "() => window.__audios[0] && window.__audios[0].currentTime > 100", 12)

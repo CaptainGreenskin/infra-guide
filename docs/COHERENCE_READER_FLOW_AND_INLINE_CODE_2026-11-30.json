@@ -1,0 +1,685 @@
+{
+  "reviewed_on": "2026-11-30",
+  "base_source_commit": "b0cdfe5823b7d8b104cf1743c91f6c6b01d931dd",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_DIAGRAM_GUIDES_AND_MICROSIMS_2026-11-30.json": "a54685eda0e060ea90fe7485cf4731a02fe84678953d62a420e1739b31595f4d"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "541ee894c7220918cf0de791319e601331f3c03bf81fb2d4587fd59254b58229",
+      "reviewed_sha256": "a842b4ddb9898c807ca387991066602417ef1e2480dfc49bca3ffb34997334ea",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "e1766358856bedee85bd22aeba51cfedfbfbf20fa647048fdadf94a3559c7ded",
+      "reviewed_sha256": "ea673c0654cf0f42fc8c357edd7905ba84c31c96c16110494dde0d5c98b29457",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "f1ed8cd5cd80b2275076b67d21927cd2fe51c9ba1f17bd1592a78a8058c1edab",
+      "reviewed_sha256": "4712c027df35b9868b0c6032b478d29113045d7cd5e9266da1db404eb764a0e8",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "035873e64aa92637e5dc56418b6639dce166712269638d245b83d3cbb2bb965c",
+      "reviewed_sha256": "820860706b9c19c0123ce655b3ae8578b34ea4059343fd66e212a79d07d1c9a5",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "4591d8a9b2e6cf0dd2f970d80a21d283ba7f71e19b1b150c1ce3cb9e47703f07",
+      "reviewed_sha256": "1111977a5220fc4f82c5f67f1886932fe3ea9956aae283963eb31609f770f998",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "4e0daf0a2355af675d54abdd3db6213b8a5fe4e31247b459b3657fdb499a1ab1",
+      "reviewed_sha256": "502302159d8e76109942f2a8cc2b474da35b58055b6827192ba8a75a12bfd4e1",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "f91426a04561e6170ea6c970caf787d75147640e989afc41aeab484de648627a",
+      "reviewed_sha256": "a72f1244d65e7b3dc0be5c1e8ad39331c22ceb138f280b4a63f228238343e0f6",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "5c1968cb95ae30b7ffb97ab00da66fdb66dc0f56234806c0499aac831e0d636a",
+      "reviewed_sha256": "24129e8bdc14c6a1f50f5a0d28e3502be0c3e7166ba65319ec703dcea8c901fa",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "e8135f146b84e55915681cbb5b5f0bbf337b2ca95105040a8631439a97cca41d",
+      "reviewed_sha256": "e5a206f68ea82090c828b322c98d2e12d676d61b25c1716b6197bdb5b45c1710",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "0aadf99da48122a8d85601383604d361be2ca4c3ea4a0820c4662e6d9edfa037",
+      "reviewed_sha256": "08427a0a77eb53165271f9609307934890aef72d9718fa0afe617676e79ef574",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "9d2bd2875f98d21994b0444644b231bdf3fd714de2b3d31d472052f2375891d8",
+      "reviewed_sha256": "67c459a731be1cdf2d4228f9499fb77c84e720bee624785802a26f8b8c7907fd",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "c71c671e7a62824755f58b1140396994761ff054ad3867a329ce3fe77eb96691",
+      "reviewed_sha256": "68dfc05e29a463902011e7b951d2b9af6c2f6a11113cc352402e347c3d7c60cb",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "9f92425ceeef0210473db882d5a51846c454b823743f8dc4337ed793a07a6037",
+      "reviewed_sha256": "e0046414286d412b67a2b951630041fd93dbb8513b5143be8941c253cff3c832",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "86bb3162f1b6bb8b9a10ca02c71153d1bff48c5f229f9b48f6fe91133c3f069c",
+      "reviewed_sha256": "443d2bc2d6a149b49b09bc8be7a9151e478335d306ceec4dd186c94eb094342c",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "a6540dbaad26310778d023601e7f01c2568f8876774a192d295f79774a231ab5",
+      "reviewed_sha256": "a51480bdc6a70b7fe1c65b792162e53ffe238c09c625b34e17b291b4a30b977b",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "a29c12eac30b534a7bae77275f33b5c1bd72093219d49f1b66ea91aa9a64e3c8",
+      "reviewed_sha256": "bbbd83e48f8c4e7e83920ca60e96c1c3f29928e4ff7785d35083a6f7d0e1d524",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "2643408fd5293df89fc5270f844c53383655540d5699a71432bc9779c796d820",
+      "reviewed_sha256": "44167a8f7984f74672485ae43eee28b9c144a0b39371f25a1a2e333bd9c06447",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "c6c526b63418c346a7bbd6bf547a444c1db9d388f343c28d639067e0cc1523eb",
+      "reviewed_sha256": "8507250c9119edb0adcea9b2bdf6785802ad7bb7978a94409221eceed00fd121",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "94a4876238dfa3f8c17f5dc238de1a0182cb1610801babd77f8aecad7bc87b6c",
+      "reviewed_sha256": "c895eb34fc948bdc3c805c02d25db3c18611ff6ca3d842980a6b1fe5c0983418",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "3565f3cf77fa168bb051031ba96dfbd055310e9f8fd21d8a5cad9895222ecd71",
+      "reviewed_sha256": "015d8831b1f3a2d5bca5b79fe2d95c21631af25b5a5b42141ff930402a137fd5",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "aa1483e3c1c8bc07dc105593c54b781a265301c0574109e48a2d761e1e3abad9",
+      "reviewed_sha256": "0c3500e3ea988c0523ef23e266ad39323c45ea28e8974636ccc3c3e4cbaa4481",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "c758c1282c7d7a555367cd0f92b6af23d0f5b6a711bc3b9e668decf61b5b1f17",
+      "reviewed_sha256": "f86035f054f4f424bbc524f299ce7432e19afba8a404ef4df3a83c07e428ef0a",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "369d3863026166fb05492e2c1af1a5bd6456fbe647f5a431a6c2fc2473984fc8",
+      "reviewed_sha256": "c34779b46bfaa2137a734607d93f6b8671a93ec29c80e4f01096d804a6c35c7d",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "b1cee66473560dd8685f8249137a8d4cf781cb6193b0784bc116cbe7b2e0e33d",
+      "reviewed_sha256": "45acf6e95be007f481c5c279a126cbc2e9cf52162f4e610c671c1e54b9f2c7bc",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "a22cb440aa17ad109b948195f9f16f7552a5ad22fbf9aa3f68ed2c9ac56507d7",
+      "reviewed_sha256": "14a6be9ba651291516cc7b511280209529057f83ef71989c73e791d93d2a8e54",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "b44894adb6740f1ff448136c30cc70c222b3fe309f95536cdd595b399eb585c0",
+      "reviewed_sha256": "ff2f8d2f6b0e8fb0dd00146376688120e011d9170b4cd0a6a16b00df774a89fd",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "ca80dda03ee4eeab1df5f63dee417d32e4a1fc7f2840646700bb4ec97899781e",
+      "reviewed_sha256": "d7b6fc48aafe15755b2bfa2ec5bb4933232b50b0ce077b0493e7fcaca09d3a12",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "f94eda72cef07f449a985efd62b5bdbf2a8805a630295f788defaa7e5e48968a",
+      "reviewed_sha256": "17707a18cb2b1b04ba6d42ff8f350eb804f1491a21ea9d7565998b09b45349d8",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "5c65654d43d384791a07695b7079bc6a568dd3d606bb319cd65dc73464695c60",
+      "reviewed_sha256": "7fb75e76eecbbd8baa741d59d0108738c032fa152ea6ebfd47118bceec91390f",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "c184186443081ad2bb7323979b47cf31cf1fe8b0a0fb89046ec9d199ecee33b0",
+      "reviewed_sha256": "6dfe26ec65c2fb7ee751d44d29ff9acf6fa4c1c878de7e00e0fea463bb7ca388",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "3b003c02e5ee8d7a6b2bd3f5093b1c202fa784cdfe42b187661146ee0dc68cbc",
+      "reviewed_sha256": "3e6b3b5e450eda05ae098d7b67d51d418bb18b668882105c46023f651dd9d87b",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "8c4f3eb6283747e212192abe58592667648c194d7d68cddde4df66fc632dce88",
+      "reviewed_sha256": "f825b92622a6d9136648350262f3018084b9decc546ffe60319f5c8cab3ff398",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "151159273c023cd3de300b0f169594d79902f09594c46571724b4ae2ff6f243e",
+      "reviewed_sha256": "01075f62824e569d41cefc6053dd8a69fb41eec550d33c081271e71c73c0cb60",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "98ba2daec29922fad2c9665686ad274a4918854d9603b7fb55cc3c50a1693958",
+      "reviewed_sha256": "ddcea0e4e0d33a4ab3d97b8a5b4c454d113dd9544a731f8c1dfa5e7e6189fedc",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "3f619a1036065ea607cd44e76345e6d4dc62eca4454210953484c7239f1a9e6a",
+      "reviewed_sha256": "a55b8903670e2afef39c82bf2b0e98ff770a0b2418b736930233c02763a95882",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "d96b4185ecc5da213774a6da8edeffbc34d035028b1182f8d90c622e3530641b",
+      "reviewed_sha256": "a4fbbdf75033da18595b636dfbd65fe3bad19c00e11a87932e8bbb7fba50cad2",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "9def36708b23798b385d64ed58d4606995b3cb1b71fa9660c8353225c7f67096",
+      "reviewed_sha256": "dbab0b10ec60f1985bfa60eb95757fcbd0a901ce27cc61a518dfce5cdff61e39",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "e511c4688f2997c2b1dedfa48f101fb56b3726aabc9f7d532c70506600dd7d55",
+      "reviewed_sha256": "2d5949ebd0a60286f4ceb897d3f87411266a39fac1337c127ea3da835cf5b1bd",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "b8203f81f6eec3378ba7df936bc496682059ecd40d6404c7416e3e74fc69ac4f",
+      "reviewed_sha256": "9be6c4ffc8b02eafa0f5ad49e868fe1be5928ec1cfb32f28ae030f4975ddf564",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "37bb70891ba16a2643e0146ec5c1cdc01b1d36669be81be46877fde0c2fe1831",
+      "reviewed_sha256": "18e9a4b4468979aa53db0aee65f886daa0563021f5d0d5919226dfba1d6f5acc",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "f78eb0659db0d182d6d4c2da2489687b8dc4f64d35867361f2f7422eaad56c92",
+      "reviewed_sha256": "60556d7942b39bccba382e5efce5a1990e4e805ef2880da4620b7a03e06840eb",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "427f758203b4836e92ba9ef7bd123e6cf87a9ce9fe4219dd38b4a3437731ce7e",
+      "reviewed_sha256": "dab95682d0c9a0820a4b0f834b820b3299962aa43f84cc920c12e72d3715f143",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "c974af9561911f64569614cc1f1ce74741ec033e9cff4656b61f3a633febf91b",
+      "reviewed_sha256": "33374bcc27d79780f1f0a1626bb12c8b8798b9c73594a354eb60d8c5a7e02350",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "69141df05961f785766414c932e784f2f39968f10f82b9800ae604c94d4968cd",
+      "reviewed_sha256": "016efb6e75c6673ed40afe5432a344791b5b4971f33d628341834366d1e2e8d1",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "dfa12ac4ffdf72c6a5efaf257f8eb4c07ca3d039a06781ccf5d4bb2a226745a6",
+      "reviewed_sha256": "f2e00d5bb22edb00df4fe421f74f2e2ef789a800acb7605014b3ac9e3f48c8a9",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "e5fac0d8bf71717ca52752e653f9bcc171e7d73fe25cf0712ef8cab05970f39f",
+      "reviewed_sha256": "16171ce9c8dec4fb46b7a108b328ace233573b460bc4c586c55816516a1f7945",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "9a03b24e02cd85f9c25707c402242375ec4dbdcae8d7b2dc6d62341a0238272a",
+      "reviewed_sha256": "8a6a482992c23c8c53e1098169a380470baded00ec80f4260330f6218ceaa3d3",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "9ea4a4a31b69a109195d8f5c2a74a35c0a93855c8e8d0676fe42c2a8656e76af",
+      "reviewed_sha256": "e9f8b30c8308b4add71b37a3b4dfa2ea47af4487f019926594d8c0cda6b1465c",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "a257f770f7776888ad8e30cf902984f496fb769fb0a9efa8a9298cd0e8ddd012",
+      "reviewed_sha256": "b8bac958e55a9f07dd69b4b070fbeed2c3156c8eadbe09945648bf36d298cb82",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "c9e5277118543a236a939d0a5d86589885d53037aefbf368e95852a5236bd97f",
+      "reviewed_sha256": "eec5ae7febb8275b11d36e357b8b9dcacce09c1ba57f59fb1b1e448cd5dc4633",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "dc6c7114ddded93e1e545361abe5076f659df2bcda23d38c37ac5bf97459ce50",
+      "reviewed_sha256": "3efd2edf8a50b114cc4e887d13eef8a943c3edb954c672b4cab5408f729f0423",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "355b69b8ce0865d7cf7a6aff701d1b5bb0066544b43937a0065ae59f9797c247",
+      "reviewed_sha256": "3218ceea97af8fa3023ec2bd0baba9118b4d501c8f7c0be8316ce20b9ffca1f8",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "d8b60ebb7dc915557ab4df048ebbfaacdb8fb81f7c447937071e3ed490dc031d",
+      "reviewed_sha256": "8590e6774ca830a0e631b86e27a8f80959ba7270070d759d528ebe488c0b924d",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "2ea7c3423d31a5c7dfb05c70c3415d43f7aeb185abea98e828dcea0510366ead",
+      "reviewed_sha256": "9ff132e1384a4b4b6fea171c4fa0ee453914c1a397e3d6d8a47ad2aac510476c",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "476e02f54ec377e54e7604570a4acfd03e03b5343aa188ebb29fb0480ec2fb00",
+      "reviewed_sha256": "85c7d46564324644dc81d29363d5dcb59eb441c0a5c01951b0865bd8e4f8bd86",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "da44c6969d5ddc5dd3546c5689ddfabeab5fc05e84dec1cb0848bcab2e5f420d",
+      "reviewed_sha256": "9bc4d63e8b088af99d4b1c4682597e69b5422d9c151b97d96b030e3af25e07be",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "c97d2bea9a90a8c6985a1efebbbede0c8d34dbfddac3a4689bb429f07311fea6",
+      "reviewed_sha256": "1fa16fdfd9e8e7b3425135c8bbd663b997b28292e5d63eb2cbd5c532e4ffab7d",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "1eaeb43aead17a6b401e6228cc319a4553724c26dfb1a49eafd8aa9cf5bf0581",
+      "reviewed_sha256": "a8051df2ea6beb58b10ec2cc6dafb90292273aafe0a70df6018c1fdaa64ec431",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "f49738f4d67dd98b612d9de875f706f491da0c847fc9710247234a928029f217",
+      "reviewed_sha256": "95c8d06a2faefed99d30fbd97700601a4af6dc7194c31057677b3a14ab3a5c55",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "0abdf3982a988c9fc6694027f32373fdecda84da9b6d0527d357acd80364f703",
+      "reviewed_sha256": "8a31160af01819018228986160b125f108c55d3983edde78a974edb51e5f0144",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "a00a60bae11b13c3c8695fd68f858436e0223eb5366d47eae82430c4497652af",
+      "reviewed_sha256": "b1999e5dd128af8d7c52ddda51352282ad63cd37c665dea9428b040c319c91fc",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "1927f1a6c615bee89d50de34ef44ff90416f65b705655e0f8f4b183485c2e65c",
+      "reviewed_sha256": "aadc19b9df6e575f15b5797d863b9f922531ab5ab60ef83a1b18649e9e766fd4",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "acc1d08893d1e50adc154e41abb8780facf47027e030204a46f90d286f455f8a",
+      "reviewed_sha256": "e21f88603e579d8600dfead614da33445773acf622e72b24f08b7fd7376707df",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "27288a7df783b06c1a5161011525afc56b764b50169c4d3a9de132ac056ccc76",
+      "reviewed_sha256": "9a42fdfbfa0df7695703c54ddaef9e2d2fc02f8761cc50751b5557db7d396d78",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "3e9f3d557fd7ce3764d834bb8444e901626332d95dd2162df5868713a3fefd4a",
+      "reviewed_sha256": "2c55b176ef44396788eb21c3f7af851de85a2c7a395ab915e4f62395c53cc432",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "def5c6b377469edce19a42a11846928eda46b0baccdaa279d3ff071c513561d5",
+      "reviewed_sha256": "4deef02df5347d3c5016f6788f7d52fab4335c93450892f169f840a40005d81c",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "83dc23465ed76c537bb5513cb37732fcb173fddb17a78ef350a12e46bc1ed05d",
+      "reviewed_sha256": "4875b8107f434f477574a5ade24a80992de04dbc31c06e8c14232447b3f49864",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "bda3b7754983c266518cda85c3ee8336cc29fcb199a588b41f83e741b9b65c09",
+      "reviewed_sha256": "29706b8fc8300e8f29c385bdead91ccef68976a8507eb97ae66e68c1431624f9",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "fbe07d884cc2752ccbaf22c9fe6ce8649947694f29ae8b43d48d7b1edb818bb4",
+      "reviewed_sha256": "a039afe631e43cd56093e71a64a824747c66ddc0983861fd3147517ce8a6566c",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "b90de4c05cb1e70f476b8f04f94707e869f3dfdbcf14725cd01a638714f0c717",
+      "reviewed_sha256": "0f40a28e2b79db7995efe8356b5cb5f090d6a3315887159a287f75772adfd0e1",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "1d01ce346e5a3ff1c82741bfd36d65d19fd6d56e97a3c75af42e55d434b7c714",
+      "reviewed_sha256": "7a07a1c8a9d5e1748d7a287816fc0c0874538a1b902bd67b630c5bf9b542b657",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "734b4ef1d9c764dc01b25c0c59f66c858e721ca4242020636eed5a22d198e029",
+      "reviewed_sha256": "cf6cb3da02cdc3719f5a5159b30abb343f97077c8bdb108764defd8a059f0c09",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "c57df7ffa46812998f92909cd5c33d43efe554a50144108a680fada9df76fb5d",
+      "reviewed_sha256": "2f3f37b5621e0313c5064be56a4f2eef0012935c8326550489573a968a4bb9fe",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "3bdfec7c095f5567a28442381d01876c02699cab660415d19f1b1c255449123f",
+      "reviewed_sha256": "279e919939d7d96965e1f433b0691fcf1349d8250cdb17bd843f593b41a789f5",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "3fdbda30a544aa92e4963385ecffac27c045b25d159fd439c05ee351c8caa3a0",
+      "reviewed_sha256": "0043e5bdd1991828060a2b71ede66278ef9bd45be8507116f93cd21a6c73fc1f",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "cf24b7c2695fa6581af840f4b2ae388f15a3c43a4f6a08f8d511636f9990e06f",
+      "reviewed_sha256": "7f3900b517e30972ecdd404440a012d69c8604fc56e4a5ba6eecd71ee8fecba9",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "be9277a9dc5bb42c9baf47e498fb9cfd1bdf27715c6c0cc2ed0bfe78e1a5934d",
+      "reviewed_sha256": "b205c37a07f376f3818fa3637aeb90596f8b6fff4a8b2e6f874171ea733309a1",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "b813dc6dd1c1288d2339fa8b071423c09ff00698a97fb9901ea2a77df97e3cb6",
+      "reviewed_sha256": "d124938d99ae1d316ac5ad75009598f3453284cfbe74728c09757c9ebe685345",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "603a87c002d408ea59a05aeebaa5a093efdbf634357e1e08e4f2b2b9cc6d86c9",
+      "reviewed_sha256": "0c0f5f14bff70a9b4201e560f1b1ecc4650019b47d78a216caa68b3c5a30cc69",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "55270c498a25fffd2c5cf8397a44010ddacf92ca9e90349512f7b4d3fbd2a123",
+      "reviewed_sha256": "70df5c155e3494f27deffc6914f6a6850f1d7ab6111ceda509414802b4943131",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "79832caa0e01fbe1137f2bd8fee7edbfb8f0d6deae93cfdd9155201c670f830e",
+      "reviewed_sha256": "8cd9c19092c2aa74e916999d327b1bf13e77a981e368a2fd6d889e657627230b",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "d4d1c971839201732566603e194b66626d649f4259dcf762ac4d48848093cee4",
+      "reviewed_sha256": "6683fab1deac83edbdf84b55a2ca3a00eb720c16001840162e0ab137321fcaa3",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "4a1e4f7392fb78e8d2107727828703f76c8978e23d5c874c8b1000494b2f6224",
+      "reviewed_sha256": "90e814381a7b65da39848652f45633d161cf5a24ed749fe7df90e6234afd16e6",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/courses/course.css": {
+      "previous_sha256": "2fdc0b6b14ce2e594c6dd5e4e4c4df4f121fff2d8bdb81b82f0e6f35ddcc9721",
+      "reviewed_sha256": "2bdfe2beec52efd13751e59ce4d72b5122c93d36664c9ff0076ddd97165c5063",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/courses/player.js": {
+      "previous_sha256": "345ae229f21e9d39d09f50c9fec6a39d662a8b267034c7c8b31a48e29705d76b",
+      "reviewed_sha256": "89353c4782388998bd08f2dc16121df49323a6badb1f3248fe2a3947918ae753",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/index.html": {
+      "previous_sha256": "aa57c4b44c9fd38a388074f07c8a855ab8c82e7fd75000fffffb97331b5e8228",
+      "reviewed_sha256": "513d21d7353f35421ebfbe05d53cf85390aa0a32f8b4849f826f5459c377dbbc",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "50dcb93eebc5526a22851af98ae16b562461362d31f61be77b4f57fd12753abe",
+      "reviewed_sha256": "9af21eeb294073bdbd14ee9a1060a60d4a55025ffa9960146e5830a5df543b89",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "5c6d7de3d6b6196b19809e75415eb0cdafd31b08616f6e9a6139d043e318c7d6",
+      "reviewed_sha256": "e7cd5705cb81e71a82d1131c36895f50f8ba9ee1e33ed5106504de68eb81dde3",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "0e7199d6f094920c5d96a24d43f23dc6418d75a6fadb52a0a7abb450837ee1ae",
+      "reviewed_sha256": "daccc45c9e968cb9e8521f2599cde8ff5cde55f2def86841f54afe4ecd31e2fb",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "18fdfc8c68448a305f25478e9b5bf4ae64502e1874dcfd91ffb6491c3d9de3b7",
+      "reviewed_sha256": "634b849d9927e2dfbfb92f99cd0a6d483d4e9c1652ffab604b803e08414eeae9",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "25c645a34ad3f3f1455a9e36eefa4512b8571d18cc2e5c7244bcefa1f5ee5355",
+      "reviewed_sha256": "3821ef4e748ab254a71d54ad40e8ed538862121a12db841c424f6bcd8a8730c8",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "13f46618250b7d4a99ec668bc1b37625ae1c0e40508755135da4acfaa5b731e9",
+      "reviewed_sha256": "e336be3c9c3f84a789103b510950904b7cf4b254bc3dd330ecc40250f170b3dd",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "9f665ad54fc08af5cf37d3b7ff4140d7d759b51376d498b04ebfa61b98a52b7f",
+      "reviewed_sha256": "bca9bcd980a60c900bfd3045078f93e541a234db0e315201ec2433ec6a1bfc81",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "aae7181da3469d2fdc052e43edf20f90c6e2eafbf5bd550a3587fea4951062c9",
+      "reviewed_sha256": "661897c0af6df48943f3454171faf488a87556a3f3c3164efe58b0f78b3be478",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "653259e95662b48070b2d90fd00d66840e80b4203dd8e6c4e6c6bda565599d3a",
+      "reviewed_sha256": "33c0de146d91efc4fb3c5cf82b1b80c91f0af1425402ffe3e7aed75f2185489c",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "89dc477db1d63342a65669a615265965ff03b8cf245e8ea55241e3a82a5c967c",
+      "reviewed_sha256": "0af5705be45f4355b32d1b3386e252ef5f94d7d939288a208e00f8956b4f19cd",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "15a56bf47baf299aaf427a19e715f471696c629394662566e2998bf3ade59528",
+      "reviewed_sha256": "7a6d3e418bf8db125a7715fc7fd07141330b592c2c8ff6b561c6cf78e28384ae",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "ff6316d228f71a3e6968d1ab83b223d27708bec376d78337ab098c08e10c73ec",
+      "reviewed_sha256": "4ce9de0ffc5bd3269c50b2b67513e6641adeda27192460a2826e6381b0f7ca21",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "3f794bccb1530f050fe41d46caac1beb4aaf38121bddaa3b772848c544a7939b",
+      "reviewed_sha256": "ee0999090e083ec898e40332b53e710766d62b307337804cec0840242bca1364",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "9fd25abd6e937e6ed824f14086e90642c15ef3c0ef4d4ce97a1eabefcd354daf",
+      "reviewed_sha256": "fb4204f12da821e52e48adbe7fbe2a4528ec04f46ce2b3a8e4f815e58bd2a5a5",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "d8dbc8cc9d01f9d5f88c8b45e593150c0b0e980d78209e733ca341562c5e4396",
+      "reviewed_sha256": "142ef32b2b45f244f35b66edb1d50eb7158d6972e792f01be136239eba1051d2",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "d75220b2fad562fa32bf03f9d3af6f6cfb0e909c8f974b3937a6c6d50b9c9b46",
+      "reviewed_sha256": "5b85df5d22d89c41483250b3594d96721ae070403ca6ba4e0f3e319f35ff92ae",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "18c9ce4c34ff7487fe4d76bd0beab20f7b02df234b53c26b9acd4be84ae6fa33",
+      "reviewed_sha256": "bec62e2b9f46f0104ec61f1e4ab8a80e162dbb7daed28d486fafdd8a6d92c107",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "a1d15b5024d23505eb3f8cf0dae737a958af62cd6986bb62707c5db6c09e3d5f",
+      "reviewed_sha256": "ae512e1698f39b060996e0ff27773aed48742544757f474e004fe0259d3aa73c",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "a990e9bd0f80842af92fe3e285b2f7caa2ce1aa99df139bd9444c3c29b43f706",
+      "reviewed_sha256": "8e3064a204cd5064c3270a4a4b9c0bcacb85e88fe748ca0189487184677ea6d9",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "763cc28217f6654ae55436d3ba9dac2967974e99906bd109be7d6f406eda1cd5",
+      "reviewed_sha256": "dbb95e61062d0c307c265a366c012515d5c5b3dd2a95830e30e794a94a6a369b",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "46b4e17fd95bd24d15663de83fe8cfc1bae570d552705553399981f6c79e57cc",
+      "reviewed_sha256": "e4915f1e27a1dfedcda8d318d85981c28b25b90a214ab44d191c950a37575538",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "aebb10dabf5dfdc323f80d5a45a330ec731b72b627add2276af2e1595fd83c94",
+      "reviewed_sha256": "cf4f734416a34d3c3dcd92b80717088cb1147233525f2928b0a984fe45fc3378",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "66ae8ac7f753434cdd8553f3f5aee47559e583e057e91e2dd2302078d2683f8b",
+      "reviewed_sha256": "80dd886e20794544e0fba0ad0e0b7eb43b1b9e1825b1efdcfd00ba205740fffe",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "71dc528bdc02a882b9552954151383d9c6ed60d62a71ba9c99a19da0f7f50aea",
+      "reviewed_sha256": "8fa9a14306c883b369c3541c86ac95cfd8696dd345ca676dbea67d5c8549827a",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "617e9b369c54535d1dadc181195540421362b68ddd865976018d0ded585e0f14",
+      "reviewed_sha256": "67e58c81f9cade40c08df98530b2bd0d9012e1babc4d1ba00f4ac837a94b78a0",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "4a5037d63badbb2e57b9dcd5951b001e8a92657c40241dcdef88950dd25d7830",
+      "reviewed_sha256": "eeb9f100a3189d73111d192c16127dd0a3d7889047418301e9809709430385eb",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "76aa1fe76cfb74044a940536eb6ce36d585e8adf6481b2d754bb39f93fec24f9",
+      "reviewed_sha256": "7b70a3206f404a2fac033cec7028ad9113cd798ee956f8f92d96620c38324e3b",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/reading-comfort.css": {
+      "previous_sha256": "adcfb8e7e502d20b96327fd30b36f478e7f497b7719057ba158a01686199e48f",
+      "reviewed_sha256": "749c04129948c26fe924a1af5690555f6ba0652c71dc8ed29ea458612755d033",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "308e121de67950b778081e40f0d59e68736cae67ffd9227e21b842ab2e3894eb",
+      "reviewed_sha256": "5cd64162f1df95fca545c573f1e56179d0bb95e7baa2b184df86dd2a5bfcdf55",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "2e70948a5945533fd56707615ac886d335a18f61dbfe4cbe26d93e7d190a534c",
+      "reviewed_sha256": "42859b8131ece2f0acd5dfdcf543b624bd5d107a20b8263f1072fe6cc8f2e27d",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "fc632bab49a594ca5454e160c91ca5e44edbf2651a5142ce28d9fcd17c926fd2",
+      "reviewed_sha256": "302416a977d042f4cd0de9653d561f7a6be58c83ee00a8f2cc6a28d11c90a875",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "505998290d91b809f424374b7e34f2c5b50fdf2c74e02d823e0cc904cabd0227",
+      "reviewed_sha256": "5a2f0152e95f84f18afe47715e2985e64b035dd5dcd3c0ee22cf4e9bab8c0bf3",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "80a0261adb6eaae7a1b0a3b0be9e62fd3bab1338030c134ebbdb52a929eee45d",
+      "reviewed_sha256": "eb6682f676656f7ed0f2a1d793cd6e34f6f5fb177e7dbb88c4b7c934d728e7ee",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "842644fb4307ba6b137d42fbcaff3f14dd06b2cff5771ca5e42c6b6982ac9e77",
+      "reviewed_sha256": "a6a564f78b1404bea82ce619748d14b6f30654c614cbb1fcb31ebc501a5ad22f",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "7a0bf9d6d112e7afba3206e6106c789801b23325ae2febc177ce39a4b5995ea5",
+      "reviewed_sha256": "f2b1082904de7a5bd4a7fa7f0303dabc796d32b68a103e7b35a9c0d54a25d8c6",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "15767eac32ac303d073a1af4c02b621cbfac835e2ffaf233eeb321ce7b657b8c",
+      "reviewed_sha256": "8fb83c68665f0622eff67e1db61b262396ce3cf271dabe98d7955a602cb17c7e",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "fbbc05b90d5e84999d000fefd738939f36c60150be916e399057ed48a29f8e8c",
+      "reviewed_sha256": "c0d2a2396c8e7ac338b601710032d8ae22386a5a0888f254e24104fdd7c27ff7",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "0123b6453c7cce82bf8faf89cfe66d227c525b2daae1fc7f82b41f9ba5cc19e7",
+      "reviewed_sha256": "8783e7546f3abd7d6c2b18d1f1f72e9351ac4a79285a4959e82db43a038c4318",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "453aeb3b0de53e27d0c87b2b64f2511eaadf16739f07b722262b7e5cd43c8f00",
+      "reviewed_sha256": "c2ecd6677668845a3309d802b4e6317bef65761efcb1b161032a9998453e451e",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "6a5c92ad0affb070e9dfbbb5d8eee403f0aa26ac1ff9be3aa0d088df5d3f9b24",
+      "reviewed_sha256": "00ef2603b350bbc955e96d6018fbaa4864338829519c053568df155ea4031d15",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "5c53325f0c0e78b384d69023a499d1b8a6fb074b72008a6792f366ade3bc7a36",
+      "reviewed_sha256": "03a857c525fa03cb30d5eb17c2afb60797f83e1259eb28a3f69d0ae52692066a",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "abd8e2aca6f2f0d39be04fa5852717d8b9bf3288bd8803d0b9fdfa84177891ea",
+      "reviewed_sha256": "a9b6f97664c9377fe64821f3916548550909338e8b255b326a48fc7d1fc81686",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "0aefaa42dafaca2bfd2552734bb1b985164430564cf9ecf4d8a04d80aee614fa",
+      "reviewed_sha256": "819aa6dc6c9f0f34838e3a8a1c72285bd569193f1996e3102989fe5d6ea58359",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "32b14ca3ee9793b2f4b390b9a634d5520f15f98a0d11d90a2b4b7c9d27439606",
+      "reviewed_sha256": "76f833398233eafdc7659d084c7393bad09deec287372347cd1c6b5bb4ff4e49",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "scripts/verify-course-playback.py": {
+      "previous_sha256": "e5ab8eb6b6ed7459628fc19de82611ed704161797aff99985d20f46c110ff529",
+      "reviewed_sha256": "5c51524e9571cdf8ef787cdbeb847e8469ceaf5b28ab7e1f93b940ee40272409",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "scripts/verify-reader-comfort.py": {
+      "previous_sha256": "105b7c6a721cd383eef161ff4515e01a9bb4155a22522b46b6b3954608043358",
+      "reviewed_sha256": "5371912d3093a5b17e580d958c935a68bd26f98aebbcea0d2b7bbafce8a22de6",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "src/course/course.css": {
+      "previous_sha256": "2fdc0b6b14ce2e594c6dd5e4e4c4df4f121fff2d8bdb81b82f0e6f35ddcc9721",
+      "reviewed_sha256": "2bdfe2beec52efd13751e59ce4d72b5122c93d36664c9ff0076ddd97165c5063",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    },
+    "src/course/player.js": {
+      "previous_sha256": "345ae229f21e9d39d09f50c9fec6a39d662a8b267034c7c8b31a48e29705d76b",
+      "reviewed_sha256": "89353c4782388998bd08f2dc16121df49323a6badb1f3248fe2a3947918ae753",
+      "scope": "Polish end-to-end reader flow: format 457 inline code pills, surface concise primary code blocks in-place, place interactive sandboxes mid-chapter, fix closed-details anchor jumps with enriched TOC, and add compact lab view + 109-scene course search."
+    }
+  },
+  "review_scope": {
+    "chapters": 82,
+    "reader_mastery_claims_added": 0
+  }
+}

@@ -2995,14 +2995,64 @@
   }
 
   function switchDirTab(tabName) {
+    const searchHits = $('directory-search-hits');
+    const q = ($('directory-search-input')?.value || '').trim();
     $('dir-tab-lessons')?.setAttribute('aria-selected', String(tabName === 'lessons'));
     $('dir-tab-season2')?.setAttribute('aria-selected', String(tabName === 'season2'));
     $('dir-tab-season3')?.setAttribute('aria-selected', String(tabName === 'season3'));
     $('dir-tab-overview')?.setAttribute('aria-selected', String(tabName === 'overview'));
+    if (q && searchHits) {
+      $('directory-groups-lessons').hidden = true;
+      $('directory-groups-season2').hidden = true;
+      if ($('directory-groups-season3')) $('directory-groups-season3').hidden = true;
+      $('directory-groups-overview').hidden = true;
+      searchHits.hidden = false;
+      return;
+    }
+    if (searchHits) searchHits.hidden = true;
     $('directory-groups-lessons').hidden = tabName !== 'lessons';
     $('directory-groups-season2').hidden = tabName !== 'season2';
     if ($('directory-groups-season3')) $('directory-groups-season3').hidden = tabName !== 'season3';
     $('directory-groups-overview').hidden = tabName !== 'overview';
+  }
+
+  function ensureDirectorySearch() {
+    if (!dialog || $('directory-search-bar')) return;
+    const prog = $('directory-progress');
+    if (!prog) return;
+    const bar = document.createElement('div');
+    bar.id = 'directory-search-bar';
+    bar.className = 'directory-search-bar';
+    bar.innerHTML = `<input type="search" id="directory-search-input" class="directory-search-input" placeholder="🔍 跨季搜索全部 109 幕配音动画课（输入如 Transformer / KV Cache / DDP / GRPO / K8s / Raft / 幂等 / C25…）" aria-label="搜索全部课程剧集"><span id="directory-search-count" class="directory-search-count">共 109 幕</span>`;
+    const hits = document.createElement('div');
+    hits.id = 'directory-search-hits';
+    hits.className = 'directory-search-hits';
+    hits.hidden = true;
+    prog.after(bar, hits);
+    const input = $('directory-search-input');
+    const countEl = $('directory-search-count');
+    input?.addEventListener('input', () => {
+      const q = input.value.trim().toLowerCase();
+      if (!q) {
+        countEl.textContent = '共 109 幕';
+        switchDirTab(activeDeck);
+        return;
+      }
+      const all = [
+        ...decks.lessons.map(s => ({ s, tag: '第一季' })),
+        ...decks.season2.map(s => ({ s, tag: '第二季' })),
+        ...decks.season3.map(s => ({ s, tag: '第三季' })),
+        ...decks.overview.map(s => ({ s, tag: '全景课' }))
+      ];
+      const matched = all.filter(({ s }) =>
+        `${s.id} ${s.title} ${s.lead || ''} ${s.groupLabel || ''} ${s.reading?.href || ''} ${s.reading?.label || ''} ${(s.steps || []).map(st => (st.label || '') + ' ' + (st.note || '')).join(' ')}`.toLowerCase().includes(q)
+      );
+      countEl.textContent = `匹配 ${matched.length} / ${all.length} 幕`;
+      hits.innerHTML = matched.length
+        ? matched.map(({ s, tag }) => `<button type="button" class="dir-hit-btn" data-resume-scene="${esc(s.id)}" data-resume-step="0"${progress.done[s.id] ? ' data-done="true"' : ''}><span class="dir-hit-id">${esc(s.id)} · ${esc(tag)}</span><strong>${esc(s.title)}</strong><small>${esc((s.lead || '').slice(0, 68))}</small></button>`).join('')
+        : `<p class="dir-hit-empty">未找到含「${esc(input.value.trim())}」的课程剧集，试试搜 K8s、KV、DDP、Raft、GRPO 或场景编号（如 A25 / C19）。</p>`;
+      switchDirTab(activeDeck);
+    });
   }
 
   function renderDirectoryProgress() {
@@ -3029,6 +3079,7 @@
   }
 
   function openDirectory() {
+    ensureDirectorySearch();
     renderDirectoryProgress();
     switchDirTab(activeDeck);
     dialog.showModal();

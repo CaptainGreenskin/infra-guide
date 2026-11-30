@@ -1287,8 +1287,32 @@
 .mfc-step strong{font-size:13.6px;line-height:1.42;color:var(--text)}
 .mfc-step small{font-size:12.2px;line-height:1.52;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 
+/* Wave 19: Crisp Inline Code Pills, In-Place Primary Code Header, TOC Highlights & Compact Labs */
+.human-inline-code{padding:1.5px 6px;margin:0 1.5px;border-radius:5px;border:1px solid color-mix(in srgb,var(--blue) 22%,var(--line));background:color-mix(in srgb,var(--blue-soft) 45%,var(--surface));color:var(--text);font:600 .89em/1.45 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;word-break:break-word}
+.sec-human-prose > .code-block{margin:6px 0 4px;border-radius:11px;overflow:hidden;border:1px solid color-mix(in srgb,var(--blue) 26%,var(--line))}
+.sec-inline-code-head{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:7px 13px;background:color-mix(in srgb,var(--blue-soft) 52%,var(--surface));border-bottom:1px solid var(--line);font-size:12.2px}
+.sec-inline-code-head span{font-weight:700;color:var(--blue)}
+.sec-inline-code-head small{font-size:11.5px;color:var(--muted)}
+
+.toc .toc-extra-item{display:block;padding:5px 10px;margin:2px 0;border-radius:7px;font-size:12.6px;font-weight:600;color:var(--text);text-decoration:none;background:color-mix(in srgb,var(--blue-soft) 28%,transparent)}
+.toc .toc-extra-item:hover{background:color-mix(in srgb,var(--blue-soft) 62%,var(--surface));color:var(--blue)}
+
+article[data-unified-book="1"] > .chapter-connection > h2,
+article[data-unified-book="1"] > .chapter-connection > p{display:none!important}
+article[data-unified-book="1"] > .chapter-connection{padding:14px 18px;border-radius:12px;display:grid;gap:10px}
+article[data-unified-book="1"] > .chapter-connection .chapter-lab-links{margin:0}
+
+.lab-filter-bar [data-lab-compact].active{background:var(--blue);color:#fff;border-color:var(--blue)}
+.lab-catalog-page.is-compact-labs .lab-task-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.lab-catalog-page.is-compact-labs .lab-learning-unit{margin:0!important;padding:14px 16px!important;display:grid;gap:7px;align-content:start}
+.lab-catalog-page.is-compact-labs .lab-learning-unit dl,
+.lab-catalog-page.is-compact-labs .lab-learning-unit details.lab-source,
+.lab-catalog-page.is-compact-labs .lab-learning-unit .lab-actions a:not([data-lab-run]):not([download]){display:none!important}
+.lab-catalog-page.is-compact-labs .lab-learning-unit h3{font-size:15px!important;margin:0!important}
+.lab-catalog-page.is-compact-labs .lab-learning-unit > p{margin:0!important;font-size:13px!important;line-height:1.55!important;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
 @media(max-width:860px){
- .ai-grid,.chapter-story-bridge,.csm-grid,.track-subway-grid,.mfc-grid{grid-template-columns:1fr}
+ .ai-grid,.chapter-story-bridge,.csm-grid,.track-subway-grid,.mfc-grid,.lab-catalog-page.is-compact-labs .lab-task-list{grid-template-columns:1fr}
 }
 @media(max-width:650px){
  .fullstack-atlas{padding:16px}
