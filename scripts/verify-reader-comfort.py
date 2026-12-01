@@ -54,6 +54,7 @@ def check(page, base: str, article: str, label: str) -> None:
             totalSecs: secs.length,
             visSecs: visSecs.length,
             minParasPerSec: proseBoxes.length ? Math.min(...proseBoxes) : 0,
+            actKickers: document.querySelectorAll('.sec-human-prose .act-kicker').length,
             proseChars,
             flowSteps: document.querySelectorAll('.chapter-flow-strip .pg-flow-step').length,
             calcVisible: Boolean(document.querySelector('.chapter-calc-card')?.getClientRects().length),
@@ -74,8 +75,9 @@ def check(page, base: str, article: str, label: str) -> None:
         and book_state['analogyVisible']
         and book_state['totalSecs'] >= 5
         and book_state['visSecs'] == book_state['totalSecs']
-        and book_state['minParasPerSec'] >= 3
-        and book_state['proseChars'] >= 1800
+        and book_state['minParasPerSec'] >= 5
+        and book_state['actKickers'] == book_state['totalSecs'] * 5
+        and book_state['proseChars'] >= 5000
         and book_state['flowSteps'] == 4
         and book_state['calcVisible']
         and book_state['qnas'] == 3

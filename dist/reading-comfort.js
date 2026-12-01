@@ -529,10 +529,12 @@ function initModuleCompass(article,toolbar,signal){
   const chainHTML=modChapters.map((a,idx)=>{
    const shortTitle=typeof chapterDirectoryTitle==='function'?chapterDirectoryTitle(a):a.title.split(/[：:]/)[0];
    const chSub=typeof plainChapterGuides==='object'&&plainChapterGuides&&plainChapterGuides[a.id]?plainChapterGuides[a.id].subtitle:'';
+   const genConcept=typeof conceptGenealogyCards==='object'&&conceptGenealogyCards&&conceptGenealogyCards[a.id]?conceptGenealogyCards[a.id].concept:'';
    const isDone=doneSet.has(a.id);
    return '<a class="mfc-step'+(isDone?' is-done':'')+'" href="'+escapeHTML(hostedPath('/article/'+a.id+'/'))+'">'+
     '<span class="mfc-idx">第 '+(idx+1)+' 步 · '+escapeHTML(a.number)+(isDone?' ✓':'')+'</span>'+
     '<strong>'+escapeHTML(shortTitle)+'</strong>'+
+    (genConcept?'<em class="mfc-concept">🧬 '+escapeHTML(genConcept)+'</em>':'')+
     (chSub?'<small>'+escapeHTML(chSub)+'</small>':'')+
    '</a>';
   }).join('');
@@ -21811,10 +21813,11 @@ function initUnifiedBookChapter(article,toolbar,signal){
  const hasSpeech=typeof window!=='undefined'&&'speechSynthesis' in window&&typeof SpeechSynthesisUtterance!=='undefined';
  const initStarred=readBookmarks().has(chapterId);
  const existingNote=(readStudyNotes()[chapterId]?.text||'');
+ const approxChars=Math.max(2000,Math.round(secRewrites.reduce((s,r)=>s+(Array.isArray(r?.paras)?r.paras.join('').length:0),0)/100)*100);
  const lead=document.createElement('section');
  lead.className='chapter-human-lead';
  lead.setAttribute('aria-label','本章白话导读与生活比喻');
- lead.innerHTML='<div class="chl-top"><span class="chl-badge">📖 全章白话精讲 · 共 '+allSecs.length+' 节连贯图解</span><div class="chl-pills">'+
+ lead.innerHTML='<div class="chl-top"><span class="chl-badge">📖 全章深度精讲 · 共 '+allSecs.length+' 节 · 约 '+approxChars.toLocaleString('zh-CN')+' 字来龙去脉推演</span><div class="chl-pills">'+
   '<button type="button" class="chl-pill chl-star-btn'+(initStarred?' is-starred':'')+'" data-chl-star aria-pressed="'+initStarred+'">'+(initStarred?'⭐ 已收藏':'☆ 收藏本章')+'</button>'+
   '<button type="button" class="chl-pill chl-note-btn'+(existingNote.trim()?' has-note':'')+'" data-chl-note aria-expanded="false">'+(existingNote.trim()?'📝 已有笔记':'📝 随手笔记')+'</button>'+
   (hasSpeech?'<button type="button" class="chl-pill chl-listen-btn" data-chl-listen>🎧 听本章朗读</button>':'')+
@@ -21947,14 +21950,23 @@ function initUnifiedBookChapter(article,toolbar,signal){
    rib.innerHTML='<b>🎯 本节先抓重点：</b><span>'+formatLectureInline(secData.gist)+'</span>';
    proseBox.appendChild(rib);
   }
-  const appendPara=txt=>{
+  const isFiveAct=secData.paras.length>=5;
+  const actMeta=[
+   ['来龙 · 痛点','origin'],
+   ['破局 · 原理','core'],
+   ['手算 · 实例','math'],
+   ['排障 · 暗礁','trap'],
+   ['去脉 · 演进','next']
+  ];
+  const appendPara=(txt,pIdx)=>{
    if(!txt)return;
    const p=document.createElement('p');
-   p.innerHTML=formatLectureInline(txt);
+   const tag=(isFiveAct&&pIdx<5)?'<span class="act-kicker tone-'+actMeta[pIdx][1]+'">'+actMeta[pIdx][0]+'</span>':'';
+   p.innerHTML=tag+formatLectureInline(txt);
    proseBox.appendChild(p);
   };
-  appendPara(secData.paras[0]);
-  if(secData.paras.length>1)appendPara(secData.paras[1]);
+  appendPara(secData.paras[0],0);
+  if(secData.paras.length>1)appendPara(secData.paras[1],1);
 
   for(const vEl of visualEls){
    if(vEl.tagName==='FIGURE'&&!vEl.querySelector('.fig-human-guide')){
@@ -21993,7 +22005,7 @@ function initUnifiedBookChapter(article,toolbar,signal){
    proseBox.appendChild(primaryTableWrap);
   }
 
-  for(let k=2;k<secData.paras.length;k++)appendPara(secData.paras[k]);
+  for(let k=2;k<secData.paras.length;k++)appendPara(secData.paras[k],k);
 
   if(primaryCodeBlock){
    if(!primaryCodeBlock.querySelector('.sec-inline-code-head')){

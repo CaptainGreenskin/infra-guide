@@ -1,0 +1,665 @@
+{
+  "reviewed_on": "2026-12-01",
+  "base_source_commit": "00f82781c042aa10909365eb52355b89743e851f",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_GENEALOGY_AND_DEEP_PROSE_WAVE1_2026-12-01.json": "7f90691b2dfa922cd751550aadae739be56cdbcc0c6487da0c130454088e3e2c"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "9a5ab6017ed5dd36f619c9b9798b23ffdd416b200bc98c8251db64c39cdc29f7",
+      "reviewed_sha256": "b9cc4ce394972d773edcee83ec86b704cedea9f78880f652e482999b07ef5a4a",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "72465e68482bbed409577029ac7d6be3c60cae6cb09eaf4f65a5478a254a7375",
+      "reviewed_sha256": "7015cca0d325c4f2f145300fcfd46e6ac5a603f21ac7491b8c02133ae3e62d70",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "4e2ce27ecea9fcfb7b729cedb14a3524bb48dbad0fa03579f5e78e15fe1cb406",
+      "reviewed_sha256": "cb53a1978e393bf5067d9fbc7891c132874eaf32234aeb3a3645961cdd506d04",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "28a023490d765487bdd93adf6716e4c2dd4c0118a696130e17855e8383f15be2",
+      "reviewed_sha256": "30361b3d05a9cdddbcb05dd54db99bc9a1a1d532793865b13c9279bfa4e3db58",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "f60630497c4319ecca447825c9ec682b904b8c526ec4ffa1a5f0505474ac0512",
+      "reviewed_sha256": "02915fe9590295e0d9f893d723da6f80ef154f12f5cf652eb6e5291f6c766c80",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "bf18a68a689db2e7327fc66884f6b200b8df5737e5bbb6c956ccd91b11605361",
+      "reviewed_sha256": "dee3dddd05ff80eb0e7c0316106ea0bcc5f1c706998470b51ca372ea985eacea",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "f47ba91a1eafaba73b6288cea64943ca21e7d7396b816be6b150cfaf8f7dcfc1",
+      "reviewed_sha256": "6e60fe3b78b8668c477ebf88b812ef48ebcced9459b31bc50af57b7ca248c3d6",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "cfaa7d15ec95115b8bd106f0cff08b10bf7d5d96462a7d6a83061958e2b784ab",
+      "reviewed_sha256": "d6a292a0ecaf5826fe2d8123f0989bb9a70111cabdd4b52902423a9e38bf4d6c",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "ec8c6c4774d07688993887a513cfdba8370c701aa9163aa8e8c0c29842f0ddfa",
+      "reviewed_sha256": "7a4d418c3e1c4697c3050d3da5bfc4f05ab97c1b9bcdf381c81b8da057eb58cf",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "3891f2eca22a7e996cf19c7414a2f81dac8bf5e1f2f9a4a05e2b3d4f74237fa7",
+      "reviewed_sha256": "9709baa1fe130d348e562cb63335b1084d32d942c713309d32d2861d762083af",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "11ab9d16b37a619455f1150f5c3e4c2b6d09e1c438f13739aba08ca93502d22c",
+      "reviewed_sha256": "19ebb3fe94e1e097464d4e08953623805d1451a8b0b299151443ab792daf9a49",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "15a9325c661c17261d73cd63f92a3237353cf76e6d593413d33763e787b6f73d",
+      "reviewed_sha256": "5ccb878c7046560730560649fa70b48f4388bce49cc74b629404540cba984d56",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "a4dee7ed4091c812c21f5ff792e3ed8f607ab7dfa0e71827705426120b9c4b34",
+      "reviewed_sha256": "3a550bec258820ef9ac80ed8c1797128938ffb5db2f48d47c0ba2e4e90998860",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "e5ff8e5986fd8bd451d23311075df2c74617cc03dcda8eebad4879a58bb0b349",
+      "reviewed_sha256": "caa6dd216f0b68c8fef7688db6fd087f5622860425fa2cdccdb21e7a17d01543",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "a7fdca6501d80c9333aa1177f12dbbd007079aa24095dace19f9adc37e90d5dd",
+      "reviewed_sha256": "212121fffb7c28bbcc544868f970353d99e8f84bac4a66f88b39b1f256081e04",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "419f69d3b5e0b35aef85a9a4b9bc64798e8fd935178912f412ff6fb5f4d89461",
+      "reviewed_sha256": "82ee90e6d434d2bf2638851c64a84bc47c33723874eff75d8ea194d976d6adf7",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "13ff58139710fd3cb874d67a4a8806fb32393828bef5579cb29ea938e6d64bb1",
+      "reviewed_sha256": "a09701dc0b77b70c18c1c4525032c7886aaa578d258c74738cb6b72897f17dea",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "908053bb830ddc3a6c14ed0e785eec7e57343b2dfebc29e5864661187a8aa104",
+      "reviewed_sha256": "746c192a0f80188c744829387f652746d11e5443fe531b4fa7201c571b6a8857",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "f35d6c83577f9ecf7f7bbf8da8aa656f1b5f9145796de236f0d8673c13c54745",
+      "reviewed_sha256": "63d35721ed2aad7d92dda3cec332a154a3fd973e13de47f81b6400928f0186d1",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "7b37a11d62ec40abf555ae29047550f7d7b6566b8a0b1ec2e8301bc0e0407b19",
+      "reviewed_sha256": "80ddc55f8c7c6d433bbd501de913521524c1b7609649008b13856df452f87436",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "fc41108b06af7e4eae0013027d9b29144e4d2475020630ff2f4b15332ab3f66b",
+      "reviewed_sha256": "6324e88b734b8b708e6d1f048ff7b966178c5dfa6fa93b206d1cb27620cfd89c",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "a4a9a295868b0343fe26e25bb46b25bdef97aee32c90845cb98d619c3642af05",
+      "reviewed_sha256": "a7c97e1f852b229b62655a1279da41d3c91baa7e8f44e5b91c3df1c1783b8f1e",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "3291a60dfd9e5fff171a13867c050843fc82fbb32a9d0b3e654657a32c0bbf98",
+      "reviewed_sha256": "a081e7790dc80af348ee9e27e34b5f05c15428e7f3f9496e9726b91898a9bc7c",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "bb99d845cdb52e2bb0a34e4f4258f4fd6d81ce356546f9717f459c364b71f622",
+      "reviewed_sha256": "f744e507ea5831ddadaa2b0ff549a070742a0dfe0916718ffe8c96fcbe2167b1",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "3fcdbfc593057bca1d75778aa969db47966c830a83999d317fb7090729885563",
+      "reviewed_sha256": "71dcffdb899028922054ed30cdee900d085db12f1aa0d3b317f3673db8b95caa",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "1d37000f73ffdd34df7fc00fc2aed8162d38976343c11542eed31bdd4bfb5c44",
+      "reviewed_sha256": "4dc2fb5b97fdff218994135100f8326db8ed80ad36d7fda37296dcf803007f16",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "a5a29a8002572a71dd32d350b9ad1552be7de5da063ec273892f8b34b6a3ce82",
+      "reviewed_sha256": "2c66a1790796f0c53dbe6306853321f3a2e4708617b90215848fe741f56b4174",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "2c1185e7a2264a4b9fc6f015cbc26bf61e8296c3801000714fc75fee4c9d5085",
+      "reviewed_sha256": "bd89b41990a297511168a814afd2b67dd9adc0e5bf729c3316e0b533928bc8d8",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "b46726040f53fca5a66ca6e271c37a1b6e70965610273c255f85179f561aeb08",
+      "reviewed_sha256": "5fd8c44e8a601e89afb19b46d245140deaf5d0192beea4b2921c430711b68e39",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "dbf577ce0dc8f336ab23858ffec96e92e1616d7bfcb9ad868bc4464b822ac184",
+      "reviewed_sha256": "91d60f73117deb32ace9a15bd119bc64b28d7fb37574e9dde32b429789826fca",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "1607d0b048022304b6556144e44bca5fec52dfad8a043bb9a6e8c972f5e28fc9",
+      "reviewed_sha256": "cd9632b065622b209ad8cabff2540958ac061d6b36894a2b0d0466049a9d7c87",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "7bdf8075171a7263a55e2be13aaab2f1b933d0c5a4db9cd9e6f6b7387f0e5f12",
+      "reviewed_sha256": "77ad60183b1fb932df8a9fe12e7e8dc53f34e001ff28452df88ca13c441c3b8e",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "c88e99687d8a5a3abcc7f2b0e67f126d147840d2b1ef766efed762081429af22",
+      "reviewed_sha256": "0d229d38b676ac03ea0f565bd12351a0862b26c7a9f62c7d366d233fa50db312",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "9cbc6e981bf4b5ae7afcc071c89e73f7d4ed5113ed6f0efdf655f53af018be0d",
+      "reviewed_sha256": "bc96a993492fec36055e1d0b40ac5f60a4236db550f887f3d76c5fb0fc295df0",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "64be983c16c881a65e0ae48c1af124537bc863a31d0aa993947c6eff02d32204",
+      "reviewed_sha256": "0874d24cd6356222c48f2ec8fc17355478c0edfb3767fa0566e218d4310a8a4e",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "d7a2a44f12580218be6c67432ea9a5798f4987f1503a478465d75acfbc7c0996",
+      "reviewed_sha256": "d524007917d4e27fb520293fae34d81c689a5a30bf6fd36c4a5502f2d8146eef",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "505153212ef290230d05fc6521ad7fa4ebf1edfdd9b15b063949ade4b3490b17",
+      "reviewed_sha256": "a20bdbd83f61703fa1f1c67084d800780e0ead2d6326f7455f00b0307fe45607",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "ba87a9cb9a529b1fc6e4de94e46ce297e95b80dac6180c08b2b55500a4baf257",
+      "reviewed_sha256": "784752110d9e64f7be19c7777ad61c6c418c4aeaf54f8f76973401fd87a56947",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "14b1627456ba58b8198ff224925212b1c4da5df6ede7c6a87a0166f7eef7644f",
+      "reviewed_sha256": "d416b3ad5419a21a6291253e818c04d6022a7047ea8071cd8ca18e8a1cd8ea17",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "6f88c2fedd992fd621fdef69fc5bb002332b9149992d5ba97818de197929eddf",
+      "reviewed_sha256": "44539a45b5308b6a4794cc9e499d96aca4172af776b0925a9ec1c6b6ea3bebad",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "278f172ebe8137a56be438e9031c7b79c609fdd819fd1d2833016be3c6b5144a",
+      "reviewed_sha256": "5242d2d9228b49e1d156cdad7c8e7dbe745814de33777310258e2f8d82eb3e11",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "e7d8fdfc5a909b34e1ef58e9cda8e0386e47a972bb82b3af22530059277b67a7",
+      "reviewed_sha256": "4b1dedc6eb0b814d7864e2a85de26ac68f02e276630130333ebae6a7a0d3a920",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "ecbb5e0c5d8f29653d0b9e052c6c4b343c6f510c547d6f8838ca47323f2ff8fc",
+      "reviewed_sha256": "35e5742e5a0503377c71f3c8914d1aa630251d26a14fd0c427e49ba776b7750f",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "a60b84213a1836a59d40c04201b2e882c0dc36af07d12d2d524f514ad04cbc40",
+      "reviewed_sha256": "cb5551db6f6e933dd2488eae53b74586d4d7fae3f47aec5920545e92382c5211",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "e268c2938ec56cb0cb67e9483e3f2626526a1722702bcdb774cf15a70c0dce2c",
+      "reviewed_sha256": "9506bea0e8a2a575bf8803eac3c0216ae4e432113672ff5ab0d928514b5f5624",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "64b2e62d6f75af43c0929e6649fedfed366057b15dfca7eec8c915a68d27b2f7",
+      "reviewed_sha256": "bba42bad424588fefe023f762f64f6911684fa8e17ff830e786a991a5e79a0d6",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "e5bd28fa27b8b16cd74dcc76fdadf50be314defd1fed88bad70e8cd9fa29e599",
+      "reviewed_sha256": "d258760400da33b890f36a92375db31bb95825cad9e2aaaae2a5778049e8c0cd",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "7e7a1f0b3663d2ea973f533a551ad3e7be38918d3f10d672c4133f68c89c4386",
+      "reviewed_sha256": "3dc8b27cc8af88621119a9ce2c746cc59c20133d3d7e0a8e7a82387a61b62903",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "4b1fe328c4e94abfac0cb9861bcf24a45015a7d3801f9add7bbb9497e97aeb19",
+      "reviewed_sha256": "764c9b72300a5c3e17977f23370d964e56f0025cadb2a761676f81f9712a08d1",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "b710db913ddcd042f1ba9b4be8a78d9961de265927faabb97215c9776389b4f3",
+      "reviewed_sha256": "518b77b767017cb74e565165c83be95bf16cfd508148d4e9fdcb924e7bcfe59d",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "ba6b536d79ae371e69cc1b133949a223a977673f8ffd610489a08fcfb0ccf105",
+      "reviewed_sha256": "6b641f48ffe1e83463c7ff2789b5727783571be41d9f6d64f5ae6a6f5656cd91",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "76e65477fa1b268c5754ad219d676fa47a0ea7af2e4a472ac2bfca431bd54f89",
+      "reviewed_sha256": "821753b4da346db477c33da0e0efea56a46fe48041833b7234c0694b54cdd498",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "3832a8f7a8fed65ca0e25cd46fe63cc1a372e596783cb978079b1a502093b12c",
+      "reviewed_sha256": "09b823791d5304340e97b976a34a83a54b05ccf38ed03a3526d647dba938d00d",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "cd9904e7fc27a24463debfdc8adf80f4c61d82f6df18c61cac17e0363c6c733c",
+      "reviewed_sha256": "17bf61e79b0732e8e45df02c2b0aa19bd4ddb39b8e59e4e15f767af8aa5bc8d1",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "2fe9e0897dfe5f23ef59615e5c64724864c0b98c48618156b228b06bbf95e7f2",
+      "reviewed_sha256": "14f9f88741389d2e344b5b3cb16e67fac48b055dd37843378e176dfc1f1c2de0",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "c86d57de7b17e62f8cb09e58f9e81166be8c6e314260a5fee33c9b2286ed602b",
+      "reviewed_sha256": "3254464ee001e613e6d2cf4c935846a78a0ed69e4f57f97176d71c0f5ea97d1f",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "889aa3a69dad8349ef375f38f76bd3e45f201d8356d1a2e470845ea737a37f2c",
+      "reviewed_sha256": "5ff90ed48b3ffbe15c9d6ac300fd79b3890b75bf5f6fd35398740416bbdd97d5",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "ac32444b7b89a6f1fb7db9a473a85a0bd95d18b63e7c20a8aa49275f10ccc131",
+      "reviewed_sha256": "eefeb2a14c5499cd369fecc815edca9631b6a6688c35a023d5ea49a983f6b718",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "c566ab73323d9e169e510aa8f2bfac50cd047a8e86fbbbb8dead9b49cc510cc2",
+      "reviewed_sha256": "6149bd8f6a7101d546ed5a2e8d361e1bbc419aaeb0986e05601227083c256eb0",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "c3217dbb214f5c0d47996bab66262a21fa53224a15a342d5653171ad8165aee8",
+      "reviewed_sha256": "9b6a5f415912e12854d968da0050195f7a364d760a40058c430f027d89916311",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "abfd298112bb88cc86d3e3d77fcf0d8e76134824071e8dbe16064fba90b4449e",
+      "reviewed_sha256": "fe45137023d1bfb0f451f373bd0c9496983b858de08b1794f895b209a1d120ee",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "c3845f6518531b8fa14cf2023aab3f9858b1c2732fe13249dbc397c6495e3a26",
+      "reviewed_sha256": "b8a97a8803fd82918cf1e381144db2fd15907c331dbdd8c92994b23df353d31b",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "d0423d00d738ad92224ea5ee060a1554c3c7dcfa987b624cd94b4b3abf4a23e7",
+      "reviewed_sha256": "0e46752c44541237c27e342a82370f2cbc70d368b3056023dae6f459f468fc2f",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "1fbf9a06dbe57eb48797a912f15be8d4b5311773881ff4565548a12bb7f5f481",
+      "reviewed_sha256": "f725cba219df866d7cc0876f8db0088b19c58ec1f35d3c079498734a63adb9d2",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "21d2fc1a60ee7184dda7a285c2c0ee6f1fcf70c3059d6ba195e477839f826955",
+      "reviewed_sha256": "98c50c536315754a5c1218086a932e8657d993d4ca1db01a44c97c5631a9c6ed",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "dd818dbfa6523c02d082136c935646feb5b36c54bd5693191c98b4902240a7c0",
+      "reviewed_sha256": "4d4fbf0a00e5789d161bffa4afa9331de1231aea3683f30d94fd28cba27d42ac",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "f36d445f9d186818249d161af79e5cca22977e42cdd8b56363b262d05dcd12d0",
+      "reviewed_sha256": "cebb2c846a82e5b024dac29a21f9726aea03f704058e88362c27f1fcac6a9b38",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "c051db3f623f2a1c2561906cbbf6e498b930958feea0b86afc7cc1c7cc278004",
+      "reviewed_sha256": "27aa7577ecd4b01a0918eb08d8e611ca3ebd1ed859683d5791b2282b5ba17e18",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "7627be6e79213e8dc43a0ff9544658edf62ac55d0675071b2bc73001b4046ade",
+      "reviewed_sha256": "c6a3c18c82d345d5f4e3f9ecbe17276c92a00c52268c36a61ffa5a4c3056d948",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "0f0db95051d4c7c205dd6037447a8ef0929aa8b6b7e581c626ed2e90485a880f",
+      "reviewed_sha256": "1f5f03b8993704e3b75300effd89d4ffb3f40a8a49178f4dec2139bbd491a06d",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "a8da89cd8add42eee2122cb8f6bf0be2e0007eb4274bbb62e81e8eb02627599e",
+      "reviewed_sha256": "14f3062b996f0877dc4e37abf2d3cc1c2b3d9200506d6c3736de94cd751e07d0",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "0527f4baa506915cbda2ddc5dca9161ff1fe53ec7bdd874f6f5114c2c662eeff",
+      "reviewed_sha256": "e2bf5a54c0a6d89ab020a6b7a77cb5e5559b52e639bf4aaf04d099d0021063bb",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "7e46fc40be49c1e56982ba9a86d467f600458f9bbb5a243516401a3805aae73c",
+      "reviewed_sha256": "a6f188cf89b1874b04f161d9960527d815ce5b17253dd1ff487b9bcf2946cfcc",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "5033d9d8a8185a7bb71cf092df38b05e61e85c0341e52420ea9fa4027228a006",
+      "reviewed_sha256": "e332068309d900c19530bff62c127e82f2aa6eb6f3b4dbbba7e72aa5af6aa13c",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "08b63badf3c1581d943470906f8c34e0cfe9cad9049ec1b17e7d70ee9ba6cabf",
+      "reviewed_sha256": "d6ca6179a728c09b2e83f741f1777c8dd6e2b2b3c119b25f50b08182f7b13fb9",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "b062759d10d0b82765139a464ad6310b57028e802c05e13b5efca936908de865",
+      "reviewed_sha256": "368172d5486552cbc49eda990962715f16732928b44a6598fd71b7b7dbf5ce73",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "7c46188a8134302f67af9439df142906cd1a3aba7e1cd5fae69a161f3330d0b1",
+      "reviewed_sha256": "d0587304bf4bcdd233ec82f5c78e7951f166df422c0356a32fd2e88e243ed0c3",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "309bd36e5e8f50a5e03a4c92678415cd40f888082a605ad0ab6e0a1069966f99",
+      "reviewed_sha256": "a3969370697ceedf9cdd732b04a990634f9edecbb34aeb3f88592da2a199f80b",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "07204c4977c748e2729498b0eb352b2974d08c70a6f2e320a8e6c75f34b95eba",
+      "reviewed_sha256": "16874657db795f0a7ee9237a31d54ea1b6bbca2ef646e680289330b2edd65db6",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "63f39e75cc5cf01245b321e2596387b86f20e4a7af66d0dbaf742bb6ee9d0647",
+      "reviewed_sha256": "d85fba9566da9b4d3039b1d35b3ea1809cd0d85fd57f63d6c28344a35e432b65",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "998cbb596c40a654418dbecca0b7bb47807e7b90c107c28d04ce1b9c5a210531",
+      "reviewed_sha256": "87c92e3185893f243bf748ef0c63aad2e0cd809fd119579d0324e56b83cfead5",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "c6f6bdb79afc44f381b277c23c16665654fc19f4d2d69478c80b09df0c4cceff",
+      "reviewed_sha256": "2b152c6ee19ad449dc221f7ae11fcc790066d29b90389f20ce2c684f32550fd1",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "629b995a1bde172c23d70381ef8b423888a704aa112e526f3a952af19c0117cb",
+      "reviewed_sha256": "6e8a62b1a4964ebc291aff6d70b6f19580542ba66307140956e6d6ff1330b073",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/index.html": {
+      "previous_sha256": "93f162d271e2c1bb628e9252bbf264c4a0976804b169acb05dc280c00a9c5d81",
+      "reviewed_sha256": "a30ddf9017cf410f22808dcab86b08e333f3010b08b65709c9c6b5125742c7c7",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "f85229b426c7c3416472278c9804a6959f0575e698c2168b2b84e3fafebaaae3",
+      "reviewed_sha256": "3fd5883081476fa2cf0c8d10239b3bff0e201e761d99f1856b7f9130301c2b64",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "2c8a3575d50dd2b71a6740b551cd75bfb1fc54499e61e5ca0902988a0abfe613",
+      "reviewed_sha256": "b67df09f1d1228a4ee5eba99eb24398dee8dbd8d21df403f6f448d1a164136be",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "ff4c91dc76aeae0e926a9648e424cab1712fffa5991b22d9643dabd442619f28",
+      "reviewed_sha256": "7ade44bd8b7a68232649208509eb40b8098827635b373367466bee59b3e22ff8",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "d5961dd24868f6151966023be5b6453cb02494597a58a7c638bf584a362f4dff",
+      "reviewed_sha256": "e4c8481c20649203aa457fe07598e2f0933c601dbbf903461dbf8b987db78833",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "332624ca4fe5f5130de3939b46a6a994a25270fedf80696898468eb98d2c7216",
+      "reviewed_sha256": "7d32914a5ae08ca8ce53122ba3d87539fbd056ba66188e7d56dd5c507e27b8ce",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "043dd281d4838a2e24aec4bea9df5a98b28cd7873a4750e9b83acaf518350b35",
+      "reviewed_sha256": "195e13623b9d79e4ed44ad8d0a5229a96f1917e9de748f789900c1203bf558a3",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "cdc0e8924bbb0732b3710bbf0bb3312d368d9e0cc12d39c5bcf7811d0e513a63",
+      "reviewed_sha256": "3099b7c611d32f67deca30073451a8b22a0cbc0da9d0c1be4593399c82b2c882",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "2b6daba6b68d00092cfbfefe7abefcdb269a6149184a1e70bc406f3f0813eec2",
+      "reviewed_sha256": "7583bd948fb280cc3dd5ecde771f0bae1810da8131bdc2d15a7e8d8338052a91",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "95bdd36c698c4d94ede4239ac2d2b806e2bcb984dfd5a862fdb58ab477292547",
+      "reviewed_sha256": "b62a833329501a7540f097676ea28f8c1c95b2e2c9c12a59ad5a6eb2a36a20cc",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "1055370c6fe7b46504d518342a0f27bbf9baf473bc2c3ef787d3753bae5b8e70",
+      "reviewed_sha256": "481a25b69d303ab2b812b70c161083aa54f83acd4c9a34e56bdcfd00a415613b",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "0fcba2b70a582fc527bef32c0c2e9f451f516de0447205164e0b347704428d5b",
+      "reviewed_sha256": "34756cc343bf7c0f4ae8d2a1c755253e9a1394b4f944cea7b36ead755d81f552",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "cc61da5310d378fad26e6c08272d5638fe848e39ed8fe16e2c0e6d73e405cbf6",
+      "reviewed_sha256": "14bc0e7597b3b53e941a688c4388e918886914a474fb37a014dda15fb1672ad3",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "37f0eaa6cbc1bf5b2ca4b8836558c924bf6179dd7dcc3727bd1bca398cb02a04",
+      "reviewed_sha256": "58d12effa49d46c54cea902c7b2a71543d194f781bcca219e9cb4cbf8206e338",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "56900a23d1c3055ced6ac9a82ac35b387971f5d7a5dccfd6cb7582c406fa042c",
+      "reviewed_sha256": "cdd62712e8071ac89b8b7fb0ef60321b8516f24c5e3be164ad6c679fcee60295",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "696d9c125b75af0cde8e4964dc437a6e6579c166dc8502bc7a649a9aeafd2cf4",
+      "reviewed_sha256": "98402dc68c23af41fae264519aee39385a36c7375a91a8a8bae9852555d71994",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "e0a3510949de693e1b7298e725091625c3437d68d8c141e2af7423db54d116e9",
+      "reviewed_sha256": "8680f57ac6c72601480a3089b14a43d95d24164c60d5246ad07b8e23a0be2493",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "82c9a4934556b01bea7d14e7903e5e4f73578c76d3b78b159eb6074aace16a17",
+      "reviewed_sha256": "7cb7c95da38b09b37ea7dc369eeb4cf1087516487a2460c3e4c2d66856cc9bc9",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "2e35691ec2800c796d1f79c1b7cd2f1370b467f4b818824632085af39dd12830",
+      "reviewed_sha256": "9e607bde25ba8d80881679e4463696721a54b918aeb2cbe8861c2b22176868d5",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "4106ed082d03b520ff74603005d3b306bd13123a8adb9b61caf6f4207842b20f",
+      "reviewed_sha256": "c3187a09e60b095a533ab39e00b37c104c12658da9e62b0c7ad5274b5138d0f6",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "ef2755fa1dae8b1234c39a4dbc5d4da702a5b30f42252a34f100988db3f79392",
+      "reviewed_sha256": "1ffae8f6db24c35ee9a129e6427cb335dc0113a962ac6afc4292940a4c8f85d9",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "67a50ac2d2f96067bee0282e873e03895a20ef3166871f9caaf8a0e7ca25a8af",
+      "reviewed_sha256": "8010b5e5588004ab9a79997734841a1e6a571cb758145e4a62f81d3ad76bf89f",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "54aa329b3db48f5aa85448c3540360404f342fc7a6514b76d3afad0af53fa4e1",
+      "reviewed_sha256": "18877974ab076a04695841311dabcc60f670c2686722eeb3af5a237e702438e3",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "6f72667ab9d9305f6457c05b6c295a116ea7ce4769b4f67aaed8a1798c797177",
+      "reviewed_sha256": "8fcd25dc73d260c4fb85c8bc1b954791069039ecd86cf84311eb378dafca3220",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "6acf0b43b0ee85b48772b955d4769610b7695ad6f85977806ef6a0c895ec216f",
+      "reviewed_sha256": "df24fc15803b69f6d1bcad11bfd8fc1851eebb0b575907b72de3d35889c821f3",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "3a010e2e1a15eeb8a787b7f5f40cfb1dc9d62b7e66689052f148355dd649087d",
+      "reviewed_sha256": "6d3a9368edfa47ba65701e3ae67c627a8507ee3ba7e2ef49da1b5167567db00f",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "5d850d2351757a9464022355e4136eecdd303352ab37886ba576cc8e80899285",
+      "reviewed_sha256": "1a1662e50f0e534e1d10f18dbb84700a649b07c5167f08c700a5771da49cd615",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "caa6fda3da6431f2da8d671ab9776ca96624f5b3eba6c595caf3d1de10f80474",
+      "reviewed_sha256": "2e79e6d53d059519176c8ffe234ea8f9eec7d32e448506f23356908e3a7fa2e2",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "a7579b318f8e954e9059cd46d7e4ff74481a6af6ede33a49a513fff230705334",
+      "reviewed_sha256": "40e36d7d9f5b78011a8ed5d35ea303d5fecac68183a6dab4ac1e234ac7866f94",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/reading-comfort.css": {
+      "previous_sha256": "dae3f83d31d2937355222191fb2a7432433f0d3d8c13f5e4ffc1b9ac6c26727e",
+      "reviewed_sha256": "920b1a59d2df026aeb05ee58c95c3c6e5d00d5636fb5bd7becdada32b41b03d3",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "c0fcd1eba181645a66552727c91a39d4f3312ff9622bec60b7aa9732a40a6eb4",
+      "reviewed_sha256": "46c749823bcbcaf37051fc0ddf80dccc69da8a9d6c7d189be746ba5ea9ffe8b8",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "d94828a46a6e9c5ce973406a4266f5d829ad5daf6c84f9e32a017a70ba6b8033",
+      "reviewed_sha256": "820c4d2a0a7082591fa987d37c8957c08e966bb171aa01894f733626119c2c4d",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "89c367402e3cb733b7e829b453d0caac1bba796ff8fbf8643497f612377f9e3a",
+      "reviewed_sha256": "fd4a5d6e66fdaa08722e446f40acd978687ac86e86126504fd677afc01d16cd2",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "108c6aa16e8f85e151abd61638539529d8bdfce12ba5cee18c5551bd3cde1526",
+      "reviewed_sha256": "2fd479f114d6bb177b40fd19efa0a349556dd26f31946dff3dc4d4e07184cdbd",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "e10411381e95a099bacf84946400ca0374376c3d95ad278ffb0ca93e4ff3b545",
+      "reviewed_sha256": "c08f1d25364379b1a2f25c2816c6945cbc6c661119e3ed70d6efd6623036789c",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "037f40ef87226a331e27a7668bce018a692f96235184aed437e7b7c405563d28",
+      "reviewed_sha256": "bfc9c7b2cff15167f48e28bee6bce133cd9d193ace21e3f311c121cb5980650f",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "3949476f36bb4f60f777defa900180cc315a0a2c73f84f0745579d3d0cfc981b",
+      "reviewed_sha256": "ef2fd63369d96a527d648e12fa2183c8971e06252ad5374ce023b559cabefcc5",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "3144fcdbe46e6ecc4ed6c90826c6c729933cc2a590da6c51499d77ce0ea2501f",
+      "reviewed_sha256": "90ea4590c21063bc0172008708eca993ed0be0308f9a9ce5ead2682ad06005bf",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "b1e900a80b3fc4e2a4c3be573b60beb27148569b89b435667763a4cdc265b83b",
+      "reviewed_sha256": "a2ace9b0f1a0b472be027a560be620daaab915d6a76a9156988db8ae456d2108",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "24b523ee02d55778681d19d5ffbb41850ec5c1e4552ee1c90286e7d46bbd809a",
+      "reviewed_sha256": "fb24526f1b7c6aa9166fbed6c6748bfb9052d246fbc57f08a869b57bb9bb4b41",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "ac15982a237432f5ac11cac609a607b5e529676ed4bb0f21fd2dda12a77426a5",
+      "reviewed_sha256": "2f61c837de91ea916cc73668732ff80eeb72ed5f240fc609e91133be802ec3a7",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "792e3a32a806cda8ac382439a0da09766f69ad7f0c01f5860b3a623e20343337",
+      "reviewed_sha256": "b5d26f8dd1e62080f056457719ed13010251e4275b4e0a6c33332e672e70dd35",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "683a495d4a5cf0804e5b8b82f75bf7c94576d75a57b541ace25ad4323e460957",
+      "reviewed_sha256": "1807367002426c504d20a12bf87fbfb760052056f2a36484cce93327e0fe7c8a",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "7e1225462c45dcaa4c850fc45105bed9980acf3f485f2123f75b519bdbedd60d",
+      "reviewed_sha256": "59aaf85bba18ec9d3e42f96d3e50779f1bdcc901ca0197945af35f4b9787d7f9",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "460167e7277f93ebd75c5d8eda2a05295f93300cc10298b01c9949197c9f787f",
+      "reviewed_sha256": "8ccdad95727d90fd8ac6db25583fc2217a1553ed87f0542102c210d660e6e736",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "359432e1e1e0864e18df4982bfa9e59a3d0057b7842015e32e3605449435892a",
+      "reviewed_sha256": "79a14092dc34ff276f028a1d5722dd3f93693571b9cb461572fdef3c3337b930",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    },
+    "scripts/verify-reader-comfort.py": {
+      "previous_sha256": "06ed4d5cbc2f6b5fe67b88b07a60d4f49d1112656da42e976c0780ee69a357d9",
+      "reviewed_sha256": "0a5cd63de3bcc54b679e3eb5a6a6b0cb43e6d2598e1e02d6c9e43e2b4a26b264",
+      "scope": "Complete 100% full-book 5-act prose expansion across all 82 chapters and 702 sections (739,911 Chinese characters, 3,510 paragraphs), add 5-act paragraph micro-signposts, dynamic chapter word-count badges, and 14-module genealogy labels."
+    }
+  },
+  "review_scope": {
+    "chapters": 82,
+    "reader_mastery_claims_added": 0
+  }
+}
