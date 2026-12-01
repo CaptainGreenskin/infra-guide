@@ -1,0 +1,660 @@
+{
+  "reviewed_on": "2026-12-01",
+  "base_source_commit": "25399913ea807b351bad18abae74555e544bbe81",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_DARK_DIAGRAMS_AND_HUB_FLOW_2026-12-01.json": "c971da4b91511c546bbab85586313ab853ec4be46e2cc33e5df33265bfdc5cd4"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "b615217c49497bfce78dc009825105d434a9b7b1c1c32057262fb29ef58759ab",
+      "reviewed_sha256": "4fc5bf4e7d401afd1503471db3223c7c918ea76d9fa952b70dd2fb2eecf4b15f",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "f891530e791efde4a38249709fc570847864dfdeb985c7b6de83e411f8fc4cdc",
+      "reviewed_sha256": "16ff5d3b1b228a44edccd13487b19ffc948c600076bb71c07b72d7b262ad0315",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "a9ae61b03aad3cda3f10166bceefa5961a5e54c9207413249d161e9e138aa9b6",
+      "reviewed_sha256": "b69e786455e241045ad1f12d73e86a44924f81a97396529941cd951cc0459736",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "13b852225c628838065d7a9b258b3db4e1045dec6b095587d4675f9f5d80fd7f",
+      "reviewed_sha256": "51e10d9242dab55d6e53300e564cbaa2755fe44e5458cd190fb3426dfa490e2d",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "64e3c8043523c030b0c7bdb0078ddb47758e4501276bbea8184a12618ae6a5ef",
+      "reviewed_sha256": "ef12f1cc44601e2ce96862327ad1ef47da4b161f9abc3f32c8a07f238b7e47ce",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "c34b67e3a46f86c6db90a4287473e5ac2559a1a91a7a82e839c0bd9dd348edac",
+      "reviewed_sha256": "6bc6b6034f6351a00e8e1a2b62157bec09065d24ca80f41923374d80a9854b5f",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "0a849ecfce1bf8ea9e1c4e80fff1d2ee5955fb83eefabebf20761bd3e65fd4e1",
+      "reviewed_sha256": "a9d23721f2212d528dc192af127e962ce9900fc7e99e735d7ade480b2fd0f342",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "cd220a96bb7351dfcfbe9949c639c08aa6df7eadaf88c7aa8cf37015e69c3607",
+      "reviewed_sha256": "9bec26730c244835ca64afae23c9a43cf6a8c16e9699204d080808117e2b8999",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "dfe94488881ce51945db8874552494252d805bd0cdc3f2be0fdf18062bb6e63a",
+      "reviewed_sha256": "5e7aa5b23316ae619d64cf4e762824ea2d154902b3fb77b70f6e07ce394d6bce",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "0d70fa8a62ef98782c8f8d99976889e4542d46ee6ee50c4886f10a1f40d3718f",
+      "reviewed_sha256": "3c60525fce94b1bda40ff2657a137e47e473ff0271a9d8b682af87da00b7d182",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "2606329b015586498c8602911015c2474a7a721bb9c3ebe0dbf4dfa59dace4c3",
+      "reviewed_sha256": "f28a0a2d95df978ae254a4d77d46ddab05cfe4555777cef633f7e8b51edcc515",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "c59c1f67552da3ffd18845f462d635d686f48f1831e52b4748c0451cd88cf29f",
+      "reviewed_sha256": "29bc1b7f50d203e00d67f9b1bb5c2d1fcdc86d4e1ca6a0291c90942107bb3e19",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "7d641dbd84662d472920b603ae791f5b0b7f7be8b91b8b85b9b38eac1ef59cdc",
+      "reviewed_sha256": "29408dc6aa98d0f06dae0b01df6fdf8dcb67fb59068d4160cbc804797431322a",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "69b61506e294092b0756be9d8e033a513d20b9ef7a2459b0f4caae9cafae3de7",
+      "reviewed_sha256": "046a04db36cd3e52c9f6efc3a43232ce5a3373cc3557139b79c185caa8fcc838",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "4f6712b717e211f3e327884c2a722c8ae096ed4a6cd44687ce22850f6fb6226d",
+      "reviewed_sha256": "aeac77a86644c623d6c48cc8f2038bc37a6af4d5b67317fc3f12e91a6d4b11fe",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "c759da843d51ca3b61fccbed40cb04023c482ca2a14cc0c3ef6fa8c5740ba749",
+      "reviewed_sha256": "fc49c8c3a30bfde8607af18174f32623164a2038b2d8880ec8f75ce2a7d52291",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "3f5843fba7e8756e0c5761109594acbd5a08d3d9ffc3338ecf605af244c8168c",
+      "reviewed_sha256": "0bc888b4b76cd3fa781c7bb324ecfac16cdf4ebceac1bab4e770cb5d3b2f00cb",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "f6c6d43f41e9dec213351ae1bd30200ad9618773d2ac79b2f400b6036c674d45",
+      "reviewed_sha256": "6d302427d22a2048819c4476da5862da6ec837d8790a515cb6fcd4b289ec21fb",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "de853d9431d7612f8bc2f0c7acf8ce81cb5a80c99160975d0999080ef82299cb",
+      "reviewed_sha256": "6abc7dd3d9af40dfea5fd393d9d042498e398bb5ae1e0fc68efba4d0e59dec82",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "0f837d94fd2d51ef4607d766231450aa75cbab00141e89b3bbe146df0159b0ca",
+      "reviewed_sha256": "9d32298b52412ff73a604a63fda4caafc601d9a631bc33afccf339e3c05d03f8",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "4f9a61e0b9915c6baee736ad9220fd9d6e6079c4432c6aedf37daefe0025403c",
+      "reviewed_sha256": "89ed52bf646c017d345cc4a992b339ae02f185e090e610e20f66784dc0ef76f5",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "d4d5b954f23f46af66de6a5ac8a6306f7934e6fbabc8b67595dd038c79e05ba8",
+      "reviewed_sha256": "52f652d64de741506403ecb05ddea3248393e3fb657066b8be398f8fbb704eea",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "580858930ccbe07cdfea241843edd5615974e81ae1fe7191a1e6b33c90a330cd",
+      "reviewed_sha256": "14ac67b27deeeb20d18b2f036a5efd569d71bfbd9c3ed5958847b137503bda68",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "4b930e062dc7e71a50c8d780e5a6b3262e78858b3061c10ef67ea573f7faa834",
+      "reviewed_sha256": "f9a9124094816955622ca3d16551f4cf95a4921f7dc77a36d46c13b5a9591fd6",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "44faec3d127cb483b1dd644eb6fbac347b19eaada40fce13332f8d0316adcf2f",
+      "reviewed_sha256": "e700bc6d0dc1e4f3fd78f3e82e416e866d85808ddb1b6b5af45c2bdb54f8e540",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "39b9b17f05b19451de8cd416576c6f67b11e82e2b92d89489a28ce39ff9fce75",
+      "reviewed_sha256": "70b5901f466af1e99948107e1a10fa0fbe78a3ac59908d60f648f06094ffe5b9",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "aaa9cd1cc9b180002d7c0211344bc0a074305193c72c2b321ecd418efad5f53f",
+      "reviewed_sha256": "0bdb14aca8f227034bb1726560ed04d8fd97dcf0e9d8c4223caff6f240251616",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "f15b07ac1c5c2b9d13d72cacaf87d87a44ca0fb0e10664bfd4b50ebbff4b62b3",
+      "reviewed_sha256": "1766df69c325be85374cfa7df1f4d92e3d9d72b91fef57685ffe59ca167f6922",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "66b851752918e8a7a2dc6e2b8e24beb2e423fe1bd002e1f138d11c947431a365",
+      "reviewed_sha256": "cecb866800743408045f6fb111a27315dc9cb1aca0290cdf90eb7ea797b0c81c",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "fca779f120c711dcf94fc12c0d1c3a2fdb3eda01d23c933d318932bffa7c7202",
+      "reviewed_sha256": "97f7f38800a87f611df0727e7acb3784d96ed1e69ba4d16554a9a91601d3296a",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "185affd1ad2b21e241f5255608ec0e8353ca69fe3338679ab3e9be0c946cc09c",
+      "reviewed_sha256": "2a4f859b652ea7dfd63ec6c8815aa96113d9c96e3226da3759d4535b8d2a9458",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "c8db6dba886edafc250062e3aef4ad391caf9dfad01c500a4896a0238649bdd4",
+      "reviewed_sha256": "f8cd1c32a3b66df0466b0df42570ecc36d8f6b252a5f96a0aaf8d5925dcd54b4",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "d641b7f3541ec65de55ac515f0fde0aed5dc13db7f03883e68795ec800ad8025",
+      "reviewed_sha256": "d70793dca029eef381ac7a62d861e2462a6b7f6f31cdcdc586a930b0e12b1d0b",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "350c4babcbe6deb821339beeee4328e30b8fcdf977efbb84ee33a9a730ac3f96",
+      "reviewed_sha256": "6187372b9302892e229a43e95812d7b48fcac56c00162810debab41bf1d9a851",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "ddae9ae1bd7d121505a5fd15f0449458b49e132931a73506a5821229f634fde6",
+      "reviewed_sha256": "5add1ea44e049ed46bbb990097b28eb8e4fa84a52c6135e70a104cc09d614908",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "52a2d5c1788b41e845f04a4ef46070845b5b04994a24de96bbb35450505a054e",
+      "reviewed_sha256": "1df50afcf1659fedb4a42afa40a72db56100a3c5ceabde6dd4fab45002bf9fac",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "bef08193f1bbc90fcfba72f0ffbf6d7af5a9aa31f7c58093920f0e49a1781b96",
+      "reviewed_sha256": "88799917521c690700945942cd2cf18e87b10cdce7505da58b967ea52611757c",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "9c555649cec5bc8757b05054c4ae5d419c7f04b84af9c60b66ebb943809426c7",
+      "reviewed_sha256": "31f0ec16bb162ef943625acef27631209f288f3b766d8f48a9d36fda737f7c0a",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "224e5d0d5858f7b952c297ce74b98d84bc91753304824994ef5ceedf7f7ceb13",
+      "reviewed_sha256": "35984c29c35212de85a08bf17a04ba76b360fac95154b69c61de71e5fbb9604c",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "d3fb6745d3bf1d73dd5ca55ac38215e45dc2e76c8ca2b069e7680b02984ffb79",
+      "reviewed_sha256": "4220aacfc9ecdc3c4beae2fbafe05a5886371ab88e86decf193183f57efed942",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "f9d270a8ab9459ea24446ad969d9b8d4bc966ec43cc1122351e93a6727504da2",
+      "reviewed_sha256": "06311807132190db60a6b664fec902c99296cfe442e3ad59c2cd35ed574d4d04",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "615c14e910e76e4f3f27b18fa6e861e2d794b349621f9898ed7544eb0c328c14",
+      "reviewed_sha256": "628212a61ff8d0335a87b7dcf179161a7c6d2ed8362466281ce6ee3124394145",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "870d4274da50acf028d79b53076294166341802409201565c56c452e32587bd0",
+      "reviewed_sha256": "fcceaaff74e4eb997b7366d92abc7e3932c107549ee639189c5567fe0f689fe4",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "9853b4864dde24f2c9ca85e5e9ffd829cdc7555ac3d7848db6ebd656a364d53f",
+      "reviewed_sha256": "c121622a5ddab6b262e6ee048232a17852c726985962aa10f20e90fd724c5ea6",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "1836b48e456e822080788204bf51c8adb821dac5523bd543fa0e42898d52cd65",
+      "reviewed_sha256": "f8d1665c40c1265bbbb4472b7ac1827c9ce6bd71412cebb551976ec2123249a9",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "b147ade1832c8d985caeb7b907e9892d4557f55160b0fedb1643acb45276d7bb",
+      "reviewed_sha256": "346d86f8e94ca4b3276a27c140b5ed4b3b70717de412867b406d7946de1a66cd",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "cda10d52c600d774fdb5793242180b3ccdc9a7b7aae5fc8a4abb91b323f114a5",
+      "reviewed_sha256": "1ccfe93919c59d1a3becc1301e52501df944477138b36f4d9ff2cfc52bb5c5f4",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "c746826c9302642d10da7897687cd9ee24fabe1b78e5c109b411cc0676c2aa9c",
+      "reviewed_sha256": "1afbcce9e0dd5e71a48736464fe17e5858cf7d95d7c376645295eb6f827d2cf0",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "8903ea7f69d4626d674a89855ee3cee3ef5b3a9538bb8660cd292ed3e9dce557",
+      "reviewed_sha256": "6110511bda9f0da20009e68c1b0dad1600e3ec2ac5d4285673bd06828ea090f3",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "d5c4d9f948e08b596d1a9af0f192b4e0fb04ac0dd5313952fc00310916514ef1",
+      "reviewed_sha256": "c5cc7899e4f8cef3055063d904f9ac857b7c9a5d787ff8cb6b7a18cef12a0740",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "fe31ce3b2f3501141b218bd66a18ec6e399a0b15ec45a11cbefdc170adc255fb",
+      "reviewed_sha256": "b83509d3a942c90e3d82e771a07e32a36c29b95a54b3a8061fed9e1c58c5f2fe",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "d840d90291c16b1c8a9261a966d7603da221ecf6f4bf746c7cbcb233bd16fc48",
+      "reviewed_sha256": "9b09d83c89e3057ece060622258458fa9541d67ae0665560a2e8d83608ea77ac",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "2a6f7b345082d32ecabe5535d4240bd22ed6f04d843ad2622617b9120c4d9db6",
+      "reviewed_sha256": "1a9b41f06a8cfbef1ab3c2bc1c6de08786e436b98fe749b6bb33dadb59427267",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "468fe1f1b01241c83e0abcfcedb0a8b679073968edd03731a9046f48a5427528",
+      "reviewed_sha256": "3964e051d535a3acec72d63ef2df988e887ff082f72003bb03d42903ed45db89",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "71acd15f35208f39efb61e2215bbf9c6e8d77ed94b51d70a7a70dab79a8fd108",
+      "reviewed_sha256": "19c834ef742aa2e7a15591acdb8b805355150633e6b43a2838009575b9bac4eb",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "998e11d5a29b147fa751d23966ffd843aed89344db673fdd554a53749df793e5",
+      "reviewed_sha256": "e808c1752936397784c46e56afd39104367fc1ef3e00457935aa241220922738",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "cc4149da59ed9eabf6411e392044b8264d7771e8dda34ae6f4b8e07be1760802",
+      "reviewed_sha256": "9ec92acda89bb77e07eceecbf70b8a7698f0c52c66e3c9c030affff16dc9843a",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "120ef6c4dfbb396e0536f52a49e411ba3ae8ddb4fc020f0419ba1e617ebbf66b",
+      "reviewed_sha256": "a3dc2fa52d9686e6d7b479724e94e1fbd4e2fda78d08eff927bd11c559fa8ffb",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "1d6fd94b56418406db7c6b0d8868142ec1ba8a0a288f11ea99de891af9a179f6",
+      "reviewed_sha256": "075d8bfd749333cb8a0c7d1dc33e2b39bee60e709f8c783ee47f645333650b0b",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "ede52f2caf47d9e0cee7f9e5f6a79c9f99b17cd090162cd1ac9bf293d4c97bd2",
+      "reviewed_sha256": "6deb5c527c8be30b4c910cf05d0c9bd5ea5065206187639fe9f5b955da6d04e2",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "6cdb4966edb4c9033e9d775778a6841126f951a41ab733cfdc7f70e9b9e99c22",
+      "reviewed_sha256": "15029a0ddcdd0d6ef7ecf9d43603835763d5656b24d6086f47e0697696a0eb12",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "42ad744fead2905a34170597d54bf0881726a1e118d64408caaa7b568c772fad",
+      "reviewed_sha256": "5d595bba0f119e5cbb2f956216abdba7a8841e7f8a32f279355932cd4b3b214a",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "91c124ef3c605e66cb411edd0beed0beef5e783b4d5524c35bbfe5873625a020",
+      "reviewed_sha256": "2503741924e5bb85344fc63897c48bbf5d8067177177106aa77983556c51d0e1",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "cde420432387686752bd21c741ad62093edb48aac0f24de18f79944c76c48374",
+      "reviewed_sha256": "6944b15633b22e24a225be128cdce2e7548fe0a5e02d88ea2d53973c78323e23",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "660e929cd68bf8f729f61c5074795665652bcbb6049e19311008a07f697e3baa",
+      "reviewed_sha256": "c14138219fd733491d9f343d760bcd8b641c8cd5c217c607c6b072e55f3260d0",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "00687e3c21ccdb442b81a89c01f7c2846ed7123afeee95b24bd2678659ff8ca5",
+      "reviewed_sha256": "69ad362a826b74151efb7b3659602f0b8449dc2ca4c1289b8f86ab5db7e60c19",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "ac588e2bcf1d9446ae2fa402d00f29adc6ab1ead49d7fea73dc5497f4ad728e8",
+      "reviewed_sha256": "929dcb5b809e09f713d709d7ab78f78ebcabff23c441eed3f97f1971535fbf90",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "18ea0abe9604efbad09c80a1e931c8b6e8fa0ec05702b83d9f392f3a6afcb1e8",
+      "reviewed_sha256": "7380735c4a5c9227655e965f035573419d490a83e50c89bed4d20eb7dff701b5",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "c540005d2534472609d576a26ad5bf40ceb4fc96481ec8e4eac017eaafce765b",
+      "reviewed_sha256": "17524e9440961634278674934b71e0c0b14892dfc14e5ee9becc2091fe8f80b9",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "fa68e97406a387ebe20da69cbcdc414986a9b5610c0c0e312627306a9fb42937",
+      "reviewed_sha256": "3ec74a9a608790cf0cbddcfa0997e50767268625681e3171e04f3f5e70619bef",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "4b4407ed45d61117e0d2b09e3719db5bdd540029c583eae1383d575b723ac6f8",
+      "reviewed_sha256": "cb89ecc45a6963446a34b53bfb1cb60762aea1350ee67334c759203e91990b1b",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "b1bb037522f71bf49ff60a0cd2a9e2c22beba576516040abcab233e98650d2d9",
+      "reviewed_sha256": "6cc20106ac2d85178e0591537f55846730c79fc5b158ddec9fbf2c439e77a475",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "32a103f2d6453eb317a468488a7eb774bd24103f652c9bd671fc8a3fc577ad5f",
+      "reviewed_sha256": "c419d0c51774538f161b73c99e11744bcab6ba3b17a6d01ca708d116e974c231",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "25a64259e1670edd0e128aff48012918538f47877fa19ecaa2c541e923d6397a",
+      "reviewed_sha256": "e8e35245757481e3cb3207a08713b0ba15127f2304491a8771b774136b828e3d",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "7922a3a819294e65a0235125f84a3885392f3647bda0b8bc13f47fd0a7822b83",
+      "reviewed_sha256": "7e9cf0ca9f6f7d46beb7cda5626815d7546dd5946fa1e7f3045d7fefc0e5a8f8",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "30a70fbb89f2161be8a502907e1f1f5f43e2f6157f2bda1fad8ddf876d794679",
+      "reviewed_sha256": "7af010aaae52c3bdaff56f8e1b6812b58c99c84f0366889b059f9ae94e2864ee",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "1cf66e4913b10f74ce5d9abcc2613d0238bbb01e7744e6b693f2b991dea1eb1f",
+      "reviewed_sha256": "486cedd6b02da984611779b2214ada0f3e7dc30b6ea9f8ea78b8aa5ef7099b13",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "ba430b8c3c1ca1ac0f3a2261e987cfa383f620177bad51b0ec61795264d49f17",
+      "reviewed_sha256": "dd348d1d0d623d6278ca956f702143a858d0e649520365fe6231d1c5485f1f9e",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "b1cf497ea274a9de7ec922f87125e969e1eb8936f21fcbbd2007d17ebbc2f0b1",
+      "reviewed_sha256": "7abe56856e1637b41704c4cc91f2c72e09e5060f6e5f9cd9fc9968986dd86c77",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "32d67ffa80adaf5c09c292c13d6268d78f92c11b9d025c6a73a4e62d2944dacc",
+      "reviewed_sha256": "653f387326dc4d037b9e242521328b5a7ce28be30d9f51bb08e7011ffc9b4438",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "401d7a009f945307061666c5efa19764d8186ca454ec62304a8dbc97c1a633fd",
+      "reviewed_sha256": "912941ca89d81ea0d6af80cfc2b102b87303e3e5f318068b940cbc6120cad438",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "34890bfd5055fcc138f4b32dba5bc6f9ed309f54eb3e9fe8a8dfcdc45d3334b3",
+      "reviewed_sha256": "a5d1afe132e4549d429c5bec0f83e53a44e1bf99240ba1501a87d22d0e64fd13",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "bced139c0b796821c33125b865767fa7554cc84f9519090acf13d36c14d47d2d",
+      "reviewed_sha256": "da19702b7d2fc66850ba9ce325c816bf6a45ea096eb08b07ab026ba3aba8e156",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/index.html": {
+      "previous_sha256": "777023c1dda8b227405e1729b90b0c42de335b8f56a7cbf8d989e736ff6959c7",
+      "reviewed_sha256": "dc6c1c0defb59d9277f765808e30a88e38e2bec8f331bba6ae3027e30f58a03c",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "9ac6f8b66d3bba464c2c161a0f71ddbf5895fa40934bf95bb52784700ca8145a",
+      "reviewed_sha256": "43f2a4d1e0bc17ea984641145ef48269def9bc3b43a43d520acfb44f09dbe34e",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "e933b527f215976a4a8724877da6de78cf8ff1963f14ff16e67d163a5692cea8",
+      "reviewed_sha256": "10caf5b9f899bd296cfa8197ff572e163da263ae412db3c42d489e74255dc369",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "edd6503bcdcb05506b49eccc8389d38a522b9dacb85c31576c9273a4670b157e",
+      "reviewed_sha256": "c79ddb5310dbd31fcfee239b62c6409c2796a46bc0b7af6b4bbae582b7dc1408",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "ae4111ee883c8f7e633b0dd8668f1905ce3bacc1d7d1507a73faa535d9b7ce53",
+      "reviewed_sha256": "94d77f4862d316fc82465bb9c493f004d9752e56375c255194f0892fe448ca45",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "0fd421b0c1cf9b0ef4b6e18e66272765fae34d6f524bf5c17c492750faf130ce",
+      "reviewed_sha256": "397ac2d3524a89e64d17e5510f7b1bbf05ee04df19247cad8a78231621f8de23",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "69562c1a79609e482984bd43dee6a034d5c4078b3e96b62eb509a4dab081f708",
+      "reviewed_sha256": "bfc42b9645d783a1029d249cbd2ae38aa36e789fd35d8936226a86f95f5fc72f",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "396799a23914e6795c0fdb507e8fab735d7d5d800ba9541b724cca910f105c00",
+      "reviewed_sha256": "adacf5e78c1d13e6fbb0dc0e79ba5a27860a915395d7fbb34efe1fb8f85fd7ee",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "2e08926005feebeceda44166520543b8db4afbcdb0381c7cfe485da53d958c1f",
+      "reviewed_sha256": "671bbb4159b85db9cfb9e356ca9fc4badd9e143fb057653cf22744f033414f53",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "46956af52c7be63118e854cb0b55f11178f4c1e3c80cb897ef3eddaf30ea5b85",
+      "reviewed_sha256": "0ed8728f2fcd20e3c7e3dbf3c2ebdc545b29b1738ae491b0dc9af2e0be2cc3e1",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "f1dedc3baac98750654ef073c3c92ec44a06b2e8268c0800513536a1fb0ec0e2",
+      "reviewed_sha256": "1aba246caaec83364b872aa4cbe2347056c9fe168f7b34a2cd41e780e5e3e42c",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "48033b28916e5873efe8ea8d7d12b44be89c5fb3a226cb693f51ed7f4462db84",
+      "reviewed_sha256": "fe8205dbf4400c840f34c07c029035937e7f10917049e7e138b3739122188de5",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "e24db21266c192722a4b15356302a4a04cc5781069c708bf0a071523d85aaeaf",
+      "reviewed_sha256": "86e03196d86f36504c7975d369760114a2d5e94c81935b29e6f608c7d3ca822a",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "a03837f79333c6fb3b34b45fd2a3e0a6f8c94504e21db297fc5e24d34850936a",
+      "reviewed_sha256": "abe978d83faeb5bfc60b39635d03cfd72566bb23eb9fdca4c464282fe6ddd7b9",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "b9c64c47043138f468d51ca20278b88739ec19c1f69007a1d5971ae41ef23408",
+      "reviewed_sha256": "5b3dfb5e5817a66147f71ce54dafbdb8479c11ba424605d1ac21308b1aad2a8b",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "92a0aa380eb12b5bf0149b04f6be16b7f5ea7fd39e9ea5d50ae6f6ede41a13ab",
+      "reviewed_sha256": "0e207cf1f7e01bf30377ccc780f6f6155ac48b8db416ff9d4d2464fc024daaf0",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "4bd3c28794715fc1bd969d9fa592dc92f5095735c26bf64cd8b2c0ccfae37e76",
+      "reviewed_sha256": "b151c7cdcdee1c25c3261266b2171dc7d6d8a055de8a0062e11a9991313e5919",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "fe8cf8c638ba4b3a8f9266827ebadf090eb623f5c4f1ff8c742a684a15df6a71",
+      "reviewed_sha256": "3eafd490ab933edccc9b468e76a1ac49225fc0eb7da00803bb1fb7d284876b39",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "4194aedb2301e850b42332a0e8e3f485d62d94e8b57f2faa28a02139be7d5b1e",
+      "reviewed_sha256": "dc35db77308e3aacaaf79ff7df9cda9381d4de837db558ae9f9980657d6a1348",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "87ba63819b3ef8d200bd333179b85dc9259ab25352af80427cb86b6bc7ac0c7f",
+      "reviewed_sha256": "c1aa7955f14ee9d2ec21c8e0d4b41bc58d1229d3c830ff543fbb9cb66bcb7ab6",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "0694cc130f0ca2403f25d147fe118feff50eb900b735e6a509fda6fcb86a560c",
+      "reviewed_sha256": "df3fcfb07d9a746a1f9712f797a7f0e9de45992ef94ff751aee3ff413d8cd3a9",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "406b8fde0bf0ad54421d0d6b01bcacdb8130bfcc5602dfbb9580476a9f97b7b4",
+      "reviewed_sha256": "546b7b42936f5bbb2373e22883db95afeee63901359ed210185fe1b8e2c6d715",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "890e89363613c4b972c2b5bd84b38372a36f5f66b4a23aab389ad7b127565720",
+      "reviewed_sha256": "3e265f59caa0e2fc2826953c02b88d5994d024bb8ed0ef82afb30f0c7c1ef9cc",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "341660523124e384993d248c047f7e56354e38c64455068a55292f34a83c37f9",
+      "reviewed_sha256": "06aaf87ff3698e59f357df41317d01262059072516163cf11ff7a861f39bb9d8",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "8b4ad8c942a7c75568def80bbfd70887c9bd954fbd211e5a30e2d310535d11d7",
+      "reviewed_sha256": "a9cc7ccd39dc814d8b93af2a2157de351f5ae0f76153d6f690eff28ca9b4ea60",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "0de47e8ba5c9c378c2f61d382446241ce9ff32cc7c906839126e4c9055324786",
+      "reviewed_sha256": "e7e3490fe9b5891d178de46a8a914d1966dbbda88ec54cb0c88d88fe84866bf9",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "2f336c6d3d002d2094483901f605fd4bf60f2c77ba3c6a903edf04ca2c4df309",
+      "reviewed_sha256": "848bfb44b5eedbfba4f890d79480983d7056901af4dc6fda096e51bb01a4a055",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "5b2a982b404ebce40484cb1f2fbc0c321854ba0ec41e336064b7a0c1b28d57fd",
+      "reviewed_sha256": "5f2226efc5cd9abb358afbb96b61cd38017ba1f0babc7adfc38cca3c69234af0",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/reading-comfort.css": {
+      "previous_sha256": "4d588df25ecf97e7f76122160b93dc39586220b46518d0a703bdfd816755f479",
+      "reviewed_sha256": "57517fb6313ed549bc56889a15fadc10790c71f6e80e17c5a51eb5a19fdc45b2",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "c7032f10c997872504bfb20d1d4531eb06c4c52cc28fe8e1636ade4262aef739",
+      "reviewed_sha256": "fc66e3446fcfb036b373bf99892c717c484c4adc84beaac47957fc59b55cc4e9",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "18f9fd5e919a43f7453a12fb35c3ed86cdb412b5ca0a15e26c4c89d66e76da7b",
+      "reviewed_sha256": "51ff49058e98a644af4b13d8ed7d3d064fa2a30c39810f852854c2ad46c0ca35",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "f61662cf9ede1a8094eafdc87026e69610121e32391ce7c77ab5519be3c4704f",
+      "reviewed_sha256": "c93621a618f3dd0b6913db8b1f67a4d27322ecb5ce9c20481abbf3c54e10f847",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "63a8a38d693fb6e4ccf1a56cf8db445c276a41b072b916eef4564288cbfde01b",
+      "reviewed_sha256": "e5fa166c6fc8b1af0713009e9a41a542c83305e1aeb10381bab6d1654bbfb91e",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "d3babe886b8b6e05b3db696c5f89a9613d50325d6d7380d02a9994743d236845",
+      "reviewed_sha256": "b8944352ef6722a75a9fb4f2ded43335aa0768608fdf814d4a513bb3dcc39251",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "3e0659e6893bbf8ae6cc0a060e100d899d0eae878d50a0b3fdc815afa7e47178",
+      "reviewed_sha256": "95add3638ca01dfc780b845215d30c896557b64f033d10ccced988ed51b54a11",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "be96d4c555e0d00b0efe642645c9729dc7873c335cf3c41f2d7b284bf0296b5a",
+      "reviewed_sha256": "965b4e479656bf1d62b672f858eb6e7919d0a95d49f32267e5857b9bc07715f8",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "67bf33447286fdf676e8a5da1b42c75332725893b38afe62d89c0c3780aeaf30",
+      "reviewed_sha256": "a1f59ce3427d33abd460a6e902ef046231060a53ef1d6cb6e7d1fc35978e93f1",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "950000f77875e321aec0a6892233727144f9b9fead6cd12073a4576058af28e8",
+      "reviewed_sha256": "f40cbdf84d5bd61dd3aeff66761bcb3ea66a6b942d87bdc3ced056b72118a29a",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "0942a9dd749c96c21973f44c01f5ba4a46bc3cfba56cb7ece35f672334900328",
+      "reviewed_sha256": "c252b394b289710e6286e2d3a212c0d05fd8e5b63c3fb3f93feca740fc02ebd5",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "5f1ad52a3ef4526ade4454fd8ecbf5ba561646573d3168bcb772083dfbc9bcf2",
+      "reviewed_sha256": "be6e6c6a505fc11d4a92b2335a285e3b99baf54a6d57b68d8b9a0e59f727312c",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "e5aeff6aec6b2d4aedef3e6acd94166acbb6d45f3a7a37cf22f851e4e223d731",
+      "reviewed_sha256": "00ba5732f909814d3300af05f197e44f9f48812f5f81a51a1bfe2d405701f025",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "d1e4c776169ab78b1fcec0f312c11638827050deedb357e287b6658fb7add17c",
+      "reviewed_sha256": "4fbe4348f3eaa8edb70464c2496f03dd415acece6ad52d3b28a6b0381a9ade7f",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "5a8663926fd6e0f53a1a4a0513087f33af22520a9c2dacce86e548f887ed077f",
+      "reviewed_sha256": "03298922ff6c374f8480e9d92439adc135b0418fb732936ca834cd0cc409058e",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "6032d01c15834972e6ae0ac7e8401f8daa008d0615a1c9ac7488398a53a4cd3a",
+      "reviewed_sha256": "92c2d7c200079d1caf1da1855afd08578451778c3c61d2ae257d1bd29ae48c36",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "9e7233516c57f0d761ec709565a97685a12f3752e211574a04569c522d6d662f",
+      "reviewed_sha256": "9ca1a94bc53e9d26fb3fb0eb1daf3c94686492c6dc88f7d55704ccc204ef2343",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    },
+    "scripts/verify-reader-comfort.py": {
+      "previous_sha256": "ab5bf37f631c935bffbc43a29eec4f48bee5ac5f03bdf6ded54358a1bbca7504",
+      "reviewed_sha256": "4d92d631951a68d30fa9c2ad5b9f2835a2c061444ecae6ffd51b12df3c59c4a5",
+      "scope": "Author 46 bespoke 4-step interactive mechanism sandboxes to achieve 100% 1-to-1 coverage across all 82 chapters, add sandbox slot legend and stepper footer, and add direct 16:9 cinema pills to global search."
+    }
+  },
+  "review_scope": {
+    "chapters": 82,
+    "reader_mastery_claims_added": 0
+  }
+}

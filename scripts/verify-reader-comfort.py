@@ -155,10 +155,13 @@ def check(page, base: str, article: str, label: str) -> None:
         assert not old_cap_vis, (label, article, 'old cryptic figcaption hidden when fig-human-guide present')
     if article in ('transformer-model', 'k8s-workloads', 'agent-runtime', 'rl-post-training', 'linux-resource', 'vpc-network', 'transformer-block'):
         assert page.locator('.micro-sim-card').is_visible(), (label, article, 'micro-sim visible')
-        page.click('[data-msim-step="1"]')
-        assert page.locator('[data-msim-step="1"].active').count() == 1, (label, article, 'micro-sim step switch')
+        assert page.locator('.micro-sim-card .msim-legend').is_visible(), (label, article, 'micro-sim legend visible')
+        page.click('[data-msim-nav="1"]')
+        assert page.locator('[data-msim-step="1"].active').count() == 1, (label, article, 'micro-sim stepper next switch')
         msim_title = page.locator('.micro-sim-card h3, .micro-sim-head strong, .micro-sim-card').first.text_content() or ''
-        if article == 'k8s-workloads':
+        if article == 'transformer-model':
+            assert '接龙' in msim_title or '打分' in msim_title, (label, article, 'bespoke transformer-model microsim', msim_title)
+        elif article == 'k8s-workloads':
             assert '三种探针' in msim_title, (label, article, 'topic-exact k8s probes microsim', msim_title)
         elif article == 'linux-resource':
             assert 'CFS 配额消费券' in msim_title, (label, article, 'topic-exact cfs microsim', msim_title)
@@ -307,6 +310,7 @@ def check_workbench(page, base: str, label: str) -> None:
     assert page.locator('#search-glossary-hit').is_visible(), (label, 'search glossary hit')
     page.fill('#search-input', '扣两次钱')
     assert page.locator('#search-glossary-hit .spc-item').count() >= 1, (label, 'search plain-Chinese symptom direct chapter hit')
+    assert page.locator('#search-glossary-hit .spc-video-pill').count() >= 1, (label, 'search direct 16:9 cinema pill')
     page.click('#search-close')
     # Check Interview practice workshop plain guide, coach bar & 15-min timer controls
     page.goto(base + '/interview/design/', wait_until='networkidle')

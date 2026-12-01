@@ -1368,3 +1368,26 @@ details.interview-guide-fold > .igf-body > .interview-entry{margin:0}
  .resources-live-bar .res-search-input,
  .interview-flashcard-tools .interview-search-input{min-width:0;flex:1 1 100%;max-width:100%!important}
 }
+
+/* Wave 22: Micro-Sim Legend & Stepper Footer + Search Direct Cinema Pill */
+.msim-foot{display:flex;justify-content:space-between;align-items:center;gap:10px 14px;flex-wrap:wrap;margin-top:12px;padding-top:11px;border-top:1px dashed var(--line)}
+.msim-legend{display:flex;flex-wrap:wrap;gap:10px;font-size:11.5px;color:var(--muted)}
+.msim-legend span{display:inline-flex;align-items:center;gap:5px}
+.msim-legend i{width:8px;height:8px;border-radius:999px;display:inline-block}
+.msim-legend .dot-new{background:var(--blue)}
+.msim-legend .dot-read{background:#d97706}
+.msim-legend .dot-shared{background:var(--green)}
+.msim-legend .dot-err{background:#dc2626}
+.msim-stepper{display:inline-flex;align-items:center;gap:7px;margin-left:auto}
+.msim-stepper em{font:700 11.5px/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted);padding:0 3px}
+.msim-stepper button{padding:5px 11px;border-radius:7px;border:1px solid var(--line);background:var(--surface);color:var(--text);font-size:12px;font-weight:600;cursor:pointer;transition:all .15s}
+.msim-stepper button:hover:not(:disabled){border-color:var(--blue);color:var(--blue)}
+.msim-stepper button:disabled{opacity:.42;cursor:default}
+.msim-stepper button.primary{background:var(--blue)!important;border-color:var(--blue)!important;color:#fff!important}
+:root.dark .msim-stepper button.primary{color:#0f172a!important}
+
+.spc-row{display:flex;align-items:center;gap:8px}
+.spc-row .spc-item{flex:1;min-width:0}
+.spc-video-pill{flex-shrink:0;padding:5px 10px;border-radius:999px;border:1px solid color-mix(in srgb,var(--blue) 38%,var(--line));background:var(--blue-soft);color:var(--blue);font-size:11.8px;font-weight:700;text-decoration:none!important;white-space:nowrap}
+.spc-video-pill:hover{background:var(--blue);color:#fff}
+:root.dark .spc-video-pill:hover{color:#0f172a}
