@@ -266,7 +266,32 @@ const beginnerGlossary=[
  ['nDCG',7,'归一化折损累计增益：评估检索排序质量的指标，高相关文档排在越靠前得分越高。','agent-retrieval',1],
  ['trace',7,'分布式追踪：用同一个 trace_id 把一次用户请求或 Agent 任务跨网关、模型和多个工具的完整调用树串起来。','agent-observability',0],
  ['span',7,'追踪跨度：一条 trace 里的单个工作片段（如一次模型调用或一次数据库写入），记录起止时间、父子关系与属性。','agent-observability',0],
- ['SSE',7,'Server-Sent Events：基于单向 HTTP 长连接按行推送文本事件流的标准协议，常用于流式返回大模型词元与进度。','agent-runtime',1]
+ ['SSE',7,'Server-Sent Events：基于单向 HTTP 长连接按行推送文本事件流的标准协议，常用于流式返回大模型词元与进度。','agent-runtime',1],
+ ['MLA',4,'多头潜在注意力（Multi-head Latent Attention）：将多头 Key 与 Value 联合投影压缩进低维潜在向量缓存，在几乎不损精度的前提下节省约 90% 推理 KV 显存。','attention-mechanics',1],
+ ['PD分离',6,'预填充-解码分离部署（Prefill-Decode Disaggregation）：把算力密集的首字预填充与显存带宽密集的逐词解码拆到两组独立显卡池，经高速 RDMA 传 KV 缓存，彻底消除长提示词卡死在线吐字。','model-serving',1],
+ ['Chunked Prefill',6,'分块预填充：把超长提示词切成固定词元小块（如每次 512 词），与正在逐字生成的解码请求拼在同一批次交替跑，防止单条万字输入独占显卡造成全局停顿。','model-serving',1],
+ ['RadixAttention',6,'基数树前缀缓存：用前缀树（Radix Tree）管理历史请求的物理 KV 缓存块并按 LRU 自动淘汰，让多轮对话、少样本提示与分支搜索零拷贝共享公共前缀。','model-serving',1],
+ ['Context Parallelism',5,'上下文并行（CP）：沿序列长度维度把几十万词元的超长文本切分到多张显卡上协同算注意力（如 Ring Attention 或 Ulysses All-to-All），突破单卡激活与 KV 显存极限。','distributed-training',1],
+ ['Ring Attention',5,'环形上下文并行注意力：各卡持有长序列的一段 Query，同时让 Key/Value 分块沿多卡高速环网接力流转并与计算完全重叠，实现百万词元级无损注意力训练。','distributed-training',1],
+ ['LoRA',5,'低秩自适应微调（Low-Rank Adaptation）：冻结原模型百亿参数，仅在权重旁并联两个极窄的低秩小矩阵 B·A 训练，省去 99% 梯度与 12Ψ 优化器状态显存。','autograd-training',1],
+ ['QLoRA',5,'量化低秩微调：将冻结底座模型压成 4-bit NF4 格式常驻显存，仅用 BF16 训练旁路 LoRA 小矩阵，让单张消费级显卡也能微调百亿大模型。','autograd-training',1],
+ ['CUDA Graph',5,'显卡计算图录制重放：把成百上千次琐碎算子启动一次性录制成静态整图，后续每步由 CPU 发一条指令让 GPU 自主重放全图，彻底消灭解码期 CPU 启动墙。','operator-profiling',1],
+ ['torch.compile',5,'PyTorch 2 编译栈：由 TorchDynamo 捕获计算图、TorchInductor 自动生成融合 Triton/C++ 算子，零改业务代码减少显存往返；需警惕动态分支引发图断裂（Graph Break）。','operator-profiling',1],
+ ['Triton',5,'块级 GPU 编程语言与编译器：以张量分块（Tile）而非单个线程为单位编写自定义融合算子，自动包办共享内存排布与合并访存优化。','operator-profiling',1],
+ ['InfiniBand',5,'专为超算与千卡大模型集群设计的原生无损高速互连网络，具备链路层信用流控（Credit-Based Flow Control）、超低微秒延迟与硬件集合通信卸载。','gpu-cluster',1],
+ ['RoCEv2',5,'基于融合以太网的 RDMA 协议：在标准 UDP/IP 以太网上跑零拷贝远程内存直读，性价比高，但强依赖 PFC 优先级流控与 ECN 显式拥塞通知防丢包死锁。','gpu-cluster',1],
+ ['PFC',5,'基于优先级的流量控制（Priority Flow Control）：RoCE 无损网络中下游缓冲快满时向上游发暂停帧防丢包；配置不当易引发跨交换机环形暂停风暴死锁。','gpu-cluster',1],
+ ['ECN',5,'显式拥塞通知（Explicit Congestion Notification）：交换机队列刚抬头时在数据包头打拥塞标记通知发送端提前温柔降速，避免动用粗暴的 PFC 急刹车。','gpu-cluster',1],
+ ['ViT',4,'视觉 Transformer（Vision Transformer）：把一张图片切成 14×14 或 16×16 像素小方块（Patch）线性映射成视觉词元，与文本词元拼进同一序列统一建模。','tokenization-embedding',1],
+ ['eBPF',1,'内核扩展伯克利包过滤器：无需重编内核即可在内核态安全挂载沙箱字节码，实现零拷贝套接字直通转发、超低开销网络策略与系统调用级可观测。','k8s-networking',1],
+ ['Cilium',2,'基于 eBPF 的新一代云原生容器网络与安全方案：用内核哈希表与套接字直通取代冗长的千条 iptables 链表扫描，大幅降低大规模集群转发延迟。','k8s-networking',1],
+ ['Service Mesh',2,'服务网格（如 Istio / Envoy）：将超时重试、mTLS 双向加密、金丝雀切流下沉到基础设施代理层（Sidecar 边车或 Ambient 节点无边车模式），对业务代码零侵入。','k8s-networking',1],
+ ['LSM-Tree',1,'日志结构合并树（如 RocksDB）：把随机写全部转为内存跳表（MemTable）+ 磁盘顺序追加不可变 SSTable，后台分层归并（Compaction），专为超高写入吞吐设计。','database-index-locks',1],
+ ['列式存储',1,'按列而非按行连续存放数据的分析型引擎（如 ClickHouse / Parquet）：聚合统计只读目标几列且同类数据压缩率极高，配合 SIMD 向量化扫描快百倍。','database-index-locks',1],
+ ['Kafka',3,'基于分区顺序追加日志（Partitioned Log）的高吞吐流平台：消息落盘不随消费即删，支持多消费者组按位点（Offset）独立并发读取与历史重放。','message-delivery',1],
+ ['约束解码',7,'结构化输出硬护栏（Constrained Decoding / XGrammar）：每步解码前用有限状态机（FSM）按 JSON Schema 动态掩码屏蔽违规词元，100% 保证工具参数语法合法。','agent-runtime',1],
+ ['Subagent',7,'子智能体上下文隔离：主智能体遇到海量文件检索或独立子任务时派生拥有干净独立上下文窗口的子代理执行，只把精炼结论传回主对话防窗口污染。','agent-runtime',1],
+ ['Computer Use',7,'视觉与图形界面操控智能体：在受控虚拟桌面或无头浏览器沙箱中通过“截图感知 → 坐标点击/键入 → 状态校验”闭环操作无 API 的传统软件与网页。','agent-runtime',1]
 ];
 const beginnerGlossaryMap=new Map(beginnerGlossary.map(([term,cat,def,ch,inline])=>[term,{term,cat,category:beginnerGlossaryCategories[cat],def,ch,inline}]));
 const inlineGlossaryTerms=beginnerGlossary.filter(x=>x[4]).map(x=>x[0]).sort((a,b)=>b.length-a.length);
@@ -21803,6 +21828,18 @@ function initUnifiedBookChapter(article,toolbar,signal){
   '<div class="chapter-tts-bar" data-tts-bar hidden><span class="tts-status" data-tts-status>准备就绪</span><div class="tts-controls"><button type="button" data-tts-act="toggle">⏸ 暂停</button><button type="button" data-tts-act="next">⏭ 下一段</button><button type="button" data-tts-act="rate">1.0x</button><button type="button" data-tts-act="stop">⏹ 停止</button></div></div>'+
   '<p class="chl-subtitle">💡 <b>一句话读懂本章：</b>'+formatLectureInline(guide.subtitle)+'</p>'+
   (guide.analogy?'<div class="chl-analogy"><strong>🏠 '+escapeHTML(guide.analogy.title)+'</strong><p>'+formatLectureInline(guide.analogy.body)+'</p></div>':'')+
+  ((()=>{
+   const gen=typeof conceptGenealogyCards==='object'&&conceptGenealogyCards?conceptGenealogyCards[chapterId]:null;
+   if(!gen||!gen.before||!gen.breakthrough)return '';
+   return '<div class="concept-genealogy-card" aria-label="核心概念来龙去脉与前沿演进">'+
+    '<div class="cgc-head"><span class="cgc-badge">🧬 概念来龙去脉谱</span><strong>'+escapeHTML(gen.concept||'本章核心机制演进坐标')+'</strong></div>'+
+    '<div class="cgc-grid">'+
+     '<div class="cgc-step tone-old"><span>① 前身为何撞墙</span><p>'+formatLectureInline(gen.before)+'</p></div>'+
+     '<div class="cgc-step tone-trap"><span>② 拍脑袋修补陷阱</span><p>'+formatLectureInline(gen.trap||'')+'</p></div>'+
+     '<div class="cgc-step tone-win"><span>③ 本章破局精髓</span><p>'+formatLectureInline(gen.breakthrough)+'</p></div>'+
+     '<div class="cgc-step tone-next"><span>④ 边界与 2026 前沿</span><p>'+formatLectureInline(gen.frontier||'')+'</p></div>'+
+    '</div></div>';
+  })())+
   (secMapItems?'<div class="chapter-section-map" aria-label="本章各小节白话脉络速览"><div class="csm-head"><strong>📑 30 秒看清本章 '+allSecs.length+' 节脉络</strong><span>先扫一眼每节大白话主线，点击任意一节可直接跳读</span></div><div class="csm-grid">'+secMapItems+'</div></div>':'');
 
  const gcEl=article.querySelector(':scope > .guided-contract');
@@ -21895,6 +21932,11 @@ function initUnifiedBookChapter(article,toolbar,signal){
    if(lines.length<2||lines.length>28)return false;
    return raw.length/lines.length<=95;
   });
+  const primaryTableWrap=!secData.table?[...sec.querySelectorAll('.table-wrap, table')].map(el=>el.closest('.table-wrap')||el).find((tw,i,arr)=>{
+   if(arr.indexOf(tw)!==i||tw.closest('details:not(.article-case)')||visualEls.some(v=>v.contains(tw)))return false;
+   const rows=tw.querySelectorAll('tbody tr, tr');
+   return rows.length>=2&&rows.length<=10&&(tw.textContent||'').length<=1800;
+  }):null;
   const hasCode=Boolean(sec.querySelector('pre code'));
 
   const proseBox=document.createElement('div');
@@ -21935,9 +21977,20 @@ function initUnifiedBookChapter(article,toolbar,signal){
   if(secData.table&&Array.isArray(secData.table.headers)&&Array.isArray(secData.table.rows)){
    const tw=document.createElement('div');
    tw.className='table-wrap sec-human-table';
-   tw.innerHTML='<table><thead><tr>'+secData.table.headers.map(h=>'<th>'+formatLectureInline(h)+'</th>').join('')+'</tr></thead><tbody>'+
+   tw.innerHTML='<div class="sec-inline-table-head"><span>📊 本节核心数据 / 机制对照</span><small>结合正文的阿拉伯数字一步步对账</small></div><table><thead><tr>'+secData.table.headers.map(h=>'<th>'+formatLectureInline(h)+'</th>').join('')+'</tr></thead><tbody>'+
     secData.table.rows.map(r=>'<tr>'+r.map(c=>'<td>'+formatLectureInline(c)+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
    proseBox.appendChild(tw);
+  }else if(primaryTableWrap){
+   if(!primaryTableWrap.querySelector('.sec-inline-table-head')){
+    const tHead=document.createElement('div');
+    tHead.className='sec-inline-table-head';
+    tHead.innerHTML='<span>📊 本节核心算例 / 对比表</span><small>无需翻找抽屉 · 直接对照上方正文验算</small>';
+    primaryTableWrap.prepend(tHead);
+    restores.push(()=>tHead.remove());
+   }
+   primaryTableWrap.classList.add('sec-surfaced-table');
+   restores.push(()=>primaryTableWrap.classList.remove('sec-surfaced-table'));
+   proseBox.appendChild(primaryTableWrap);
   }
 
   for(let k=2;k<secData.paras.length;k++)appendPara(secData.paras[k]);

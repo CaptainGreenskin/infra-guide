@@ -1391,3 +1391,35 @@ details.interview-guide-fold > .igf-body > .interview-entry{margin:0}
 .spc-video-pill{flex-shrink:0;padding:5px 10px;border-radius:999px;border:1px solid color-mix(in srgb,var(--blue) 38%,var(--line));background:var(--blue-soft);color:var(--blue);font-size:11.8px;font-weight:700;text-decoration:none!important;white-space:nowrap}
 .spc-video-pill:hover{background:var(--blue);color:#fff}
 :root.dark .spc-video-pill:hover{color:#0f172a}
+
+/* Wave 23: Concept Genealogy Evolution Card & Surfaced In-Place Worked Tables */
+.concept-genealogy-card{margin:12px 0 4px;padding:14px 16px;border-radius:12px;border:1px solid color-mix(in srgb,var(--blue) 26%,var(--line));background:var(--bg);display:grid;gap:11px}
+.cgc-head{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.cgc-badge{padding:2px 9px;border-radius:999px;background:var(--blue-soft);color:var(--blue);font-size:11.5px;font-weight:700}
+.cgc-head strong{font-size:14.2px;color:var(--text)}
+.cgc-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px}
+.cgc-step{padding:10px 12px;border-radius:9px;border:1px solid var(--line);background:var(--surface);display:grid;align-content:start;gap:5px}
+.cgc-step span{font-size:11.5px;font-weight:700;display:inline-block}
+.cgc-step p{margin:0!important;font-size:12.6px!important;line-height:1.58!important;color:var(--text)!important}
+.cgc-step.tone-old{border-top:3px solid #94a3b8}
+.cgc-step.tone-old span{color:var(--muted)}
+.cgc-step.tone-trap{border-top:3px solid #ef4444}
+.cgc-step.tone-trap span{color:#dc2626}
+:root.dark .cgc-step.tone-trap span{color:#f87171}
+.cgc-step.tone-win{border-top:3px solid var(--green);background:color-mix(in srgb,var(--green) 6%,var(--surface))}
+.cgc-step.tone-win span{color:var(--green)}
+.cgc-step.tone-next{border-top:3px solid var(--blue);background:color-mix(in srgb,var(--blue-soft) 28%,var(--surface))}
+.cgc-step.tone-next span{color:var(--blue)}
+
+.sec-human-prose > .sec-surfaced-table,
+.sec-human-prose > .sec-human-table{margin:10px 0 8px;border:1px solid color-mix(in srgb,var(--blue) 22%,var(--line));border-radius:11px;overflow-x:auto;background:var(--surface)}
+.sec-inline-table-head{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:7px 13px;background:color-mix(in srgb,var(--blue-soft) 45%,var(--surface));border-bottom:1px solid var(--line);font-size:12.2px}
+.sec-inline-table-head span{font-weight:700;color:var(--blue)}
+.sec-inline-table-head small{font-size:11.5px;color:var(--muted)}
+
+@media(max-width:960px){
+ .cgc-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:600px){
+ .cgc-grid{grid-template-columns:1fr}
+}

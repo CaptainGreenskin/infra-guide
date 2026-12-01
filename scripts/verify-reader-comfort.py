@@ -45,6 +45,7 @@ def check(page, base: str, article: str, label: str) -> None:
         return {
             unified: document.querySelector('.article')?.dataset.unifiedBook || '',
             bridgeCards: document.querySelectorAll('.chapter-story-bridge .csb-card').length,
+            genealogySteps: document.querySelectorAll('.concept-genealogy-card .cgc-step').length,
             secMapItems: document.querySelectorAll('.chapter-section-map .csm-item').length,
             gistRibbons: document.querySelectorAll('.sec-gist-ribbon').length,
             callouts: document.querySelectorAll('.sec-human-callout').length,
@@ -65,6 +66,7 @@ def check(page, base: str, article: str, label: str) -> None:
     assert (
         book_state['unified'] == '1'
         and book_state['bridgeCards'] == 3
+        and book_state['genealogySteps'] == 4
         and book_state['secMapItems'] == book_state['totalSecs']
         and book_state['gistRibbons'] == book_state['totalSecs']
         and book_state['callouts'] == book_state['totalSecs']
@@ -82,6 +84,8 @@ def check(page, base: str, article: str, label: str) -> None:
         and book_state['terms'] >= 1
     ), (label, article, 'unified book chapter state', book_state)
 
+    if article in ('transformer-model', 'agent-runtime'):
+        assert book_state['minParasPerSec'] >= 5 and book_state['proseChars'] >= 6500, (label, article, 'deep 5-act book prose thickness', book_state)
     top = page.evaluate(STATE)
     assert re.fullmatch(r'约 \d+ 分钟', top['remaining']) and top['ratio'] < 0.05 and not top['overflow'], (label, article, top)
     total = int(re.search(r'\d+', top['remaining']).group())
@@ -123,8 +127,8 @@ def check(page, base: str, article: str, label: str) -> None:
     assert page.locator('.glossary-popover').count() == 0, (label, article, 'glossary popover closed')
     page.click('[data-open-glossary]')
     assert page.locator('dialog.glossary-dialog[open]').is_visible(), (label, article, 'glossary dialog open')
-    page.fill('.glossary-dialog-search', 'KV Cache')
-    assert page.locator('.glossary-card').count() >= 1, (label, article, 'glossary search results')
+    page.fill('.glossary-dialog-search', 'MLA')
+    assert page.locator('.glossary-card').count() >= 1, (label, article, '2026 frontier glossary MLA search results')
     page.click('[data-glossary-close]')
     if page.locator('.code-block pre').count() >= 1:
         polished = page.evaluate("document.querySelectorAll('.code-block pre[data-code-polished=\"1\"]').length")

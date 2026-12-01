@@ -1,0 +1,665 @@
+{
+  "reviewed_on": "2026-12-01",
+  "base_source_commit": "e28eac47b10be115b38a53d7e269f310fc07dcb0",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_82_BESPOKE_SANDBOXES_2026-12-01.json": "2cdcb11c843124d7433b4be631fb3bf6dc783045077155bb4648accc64595004"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "4fc5bf4e7d401afd1503471db3223c7c918ea76d9fa952b70dd2fb2eecf4b15f",
+      "reviewed_sha256": "9a5ab6017ed5dd36f619c9b9798b23ffdd416b200bc98c8251db64c39cdc29f7",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "16ff5d3b1b228a44edccd13487b19ffc948c600076bb71c07b72d7b262ad0315",
+      "reviewed_sha256": "72465e68482bbed409577029ac7d6be3c60cae6cb09eaf4f65a5478a254a7375",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "b69e786455e241045ad1f12d73e86a44924f81a97396529941cd951cc0459736",
+      "reviewed_sha256": "4e2ce27ecea9fcfb7b729cedb14a3524bb48dbad0fa03579f5e78e15fe1cb406",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "51e10d9242dab55d6e53300e564cbaa2755fe44e5458cd190fb3426dfa490e2d",
+      "reviewed_sha256": "28a023490d765487bdd93adf6716e4c2dd4c0118a696130e17855e8383f15be2",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "ef12f1cc44601e2ce96862327ad1ef47da4b161f9abc3f32c8a07f238b7e47ce",
+      "reviewed_sha256": "f60630497c4319ecca447825c9ec682b904b8c526ec4ffa1a5f0505474ac0512",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "6bc6b6034f6351a00e8e1a2b62157bec09065d24ca80f41923374d80a9854b5f",
+      "reviewed_sha256": "bf18a68a689db2e7327fc66884f6b200b8df5737e5bbb6c956ccd91b11605361",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "a9d23721f2212d528dc192af127e962ce9900fc7e99e735d7ade480b2fd0f342",
+      "reviewed_sha256": "f47ba91a1eafaba73b6288cea64943ca21e7d7396b816be6b150cfaf8f7dcfc1",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "9bec26730c244835ca64afae23c9a43cf6a8c16e9699204d080808117e2b8999",
+      "reviewed_sha256": "cfaa7d15ec95115b8bd106f0cff08b10bf7d5d96462a7d6a83061958e2b784ab",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "5e7aa5b23316ae619d64cf4e762824ea2d154902b3fb77b70f6e07ce394d6bce",
+      "reviewed_sha256": "ec8c6c4774d07688993887a513cfdba8370c701aa9163aa8e8c0c29842f0ddfa",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "3c60525fce94b1bda40ff2657a137e47e473ff0271a9d8b682af87da00b7d182",
+      "reviewed_sha256": "3891f2eca22a7e996cf19c7414a2f81dac8bf5e1f2f9a4a05e2b3d4f74237fa7",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "f28a0a2d95df978ae254a4d77d46ddab05cfe4555777cef633f7e8b51edcc515",
+      "reviewed_sha256": "11ab9d16b37a619455f1150f5c3e4c2b6d09e1c438f13739aba08ca93502d22c",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "29bc1b7f50d203e00d67f9b1bb5c2d1fcdc86d4e1ca6a0291c90942107bb3e19",
+      "reviewed_sha256": "15a9325c661c17261d73cd63f92a3237353cf76e6d593413d33763e787b6f73d",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "29408dc6aa98d0f06dae0b01df6fdf8dcb67fb59068d4160cbc804797431322a",
+      "reviewed_sha256": "a4dee7ed4091c812c21f5ff792e3ed8f607ab7dfa0e71827705426120b9c4b34",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "046a04db36cd3e52c9f6efc3a43232ce5a3373cc3557139b79c185caa8fcc838",
+      "reviewed_sha256": "e5ff8e5986fd8bd451d23311075df2c74617cc03dcda8eebad4879a58bb0b349",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "aeac77a86644c623d6c48cc8f2038bc37a6af4d5b67317fc3f12e91a6d4b11fe",
+      "reviewed_sha256": "a7fdca6501d80c9333aa1177f12dbbd007079aa24095dace19f9adc37e90d5dd",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "fc49c8c3a30bfde8607af18174f32623164a2038b2d8880ec8f75ce2a7d52291",
+      "reviewed_sha256": "419f69d3b5e0b35aef85a9a4b9bc64798e8fd935178912f412ff6fb5f4d89461",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "0bc888b4b76cd3fa781c7bb324ecfac16cdf4ebceac1bab4e770cb5d3b2f00cb",
+      "reviewed_sha256": "13ff58139710fd3cb874d67a4a8806fb32393828bef5579cb29ea938e6d64bb1",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "6d302427d22a2048819c4476da5862da6ec837d8790a515cb6fcd4b289ec21fb",
+      "reviewed_sha256": "908053bb830ddc3a6c14ed0e785eec7e57343b2dfebc29e5864661187a8aa104",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "6abc7dd3d9af40dfea5fd393d9d042498e398bb5ae1e0fc68efba4d0e59dec82",
+      "reviewed_sha256": "f35d6c83577f9ecf7f7bbf8da8aa656f1b5f9145796de236f0d8673c13c54745",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "9d32298b52412ff73a604a63fda4caafc601d9a631bc33afccf339e3c05d03f8",
+      "reviewed_sha256": "7b37a11d62ec40abf555ae29047550f7d7b6566b8a0b1ec2e8301bc0e0407b19",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "89ed52bf646c017d345cc4a992b339ae02f185e090e610e20f66784dc0ef76f5",
+      "reviewed_sha256": "fc41108b06af7e4eae0013027d9b29144e4d2475020630ff2f4b15332ab3f66b",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "52f652d64de741506403ecb05ddea3248393e3fb657066b8be398f8fbb704eea",
+      "reviewed_sha256": "a4a9a295868b0343fe26e25bb46b25bdef97aee32c90845cb98d619c3642af05",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "14ac67b27deeeb20d18b2f036a5efd569d71bfbd9c3ed5958847b137503bda68",
+      "reviewed_sha256": "3291a60dfd9e5fff171a13867c050843fc82fbb32a9d0b3e654657a32c0bbf98",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "f9a9124094816955622ca3d16551f4cf95a4921f7dc77a36d46c13b5a9591fd6",
+      "reviewed_sha256": "bb99d845cdb52e2bb0a34e4f4258f4fd6d81ce356546f9717f459c364b71f622",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "e700bc6d0dc1e4f3fd78f3e82e416e866d85808ddb1b6b5af45c2bdb54f8e540",
+      "reviewed_sha256": "3fcdbfc593057bca1d75778aa969db47966c830a83999d317fb7090729885563",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "70b5901f466af1e99948107e1a10fa0fbe78a3ac59908d60f648f06094ffe5b9",
+      "reviewed_sha256": "1d37000f73ffdd34df7fc00fc2aed8162d38976343c11542eed31bdd4bfb5c44",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "0bdb14aca8f227034bb1726560ed04d8fd97dcf0e9d8c4223caff6f240251616",
+      "reviewed_sha256": "a5a29a8002572a71dd32d350b9ad1552be7de5da063ec273892f8b34b6a3ce82",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "1766df69c325be85374cfa7df1f4d92e3d9d72b91fef57685ffe59ca167f6922",
+      "reviewed_sha256": "2c1185e7a2264a4b9fc6f015cbc26bf61e8296c3801000714fc75fee4c9d5085",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "cecb866800743408045f6fb111a27315dc9cb1aca0290cdf90eb7ea797b0c81c",
+      "reviewed_sha256": "b46726040f53fca5a66ca6e271c37a1b6e70965610273c255f85179f561aeb08",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "97f7f38800a87f611df0727e7acb3784d96ed1e69ba4d16554a9a91601d3296a",
+      "reviewed_sha256": "dbf577ce0dc8f336ab23858ffec96e92e1616d7bfcb9ad868bc4464b822ac184",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "2a4f859b652ea7dfd63ec6c8815aa96113d9c96e3226da3759d4535b8d2a9458",
+      "reviewed_sha256": "1607d0b048022304b6556144e44bca5fec52dfad8a043bb9a6e8c972f5e28fc9",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "f8cd1c32a3b66df0466b0df42570ecc36d8f6b252a5f96a0aaf8d5925dcd54b4",
+      "reviewed_sha256": "7bdf8075171a7263a55e2be13aaab2f1b933d0c5a4db9cd9e6f6b7387f0e5f12",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "d70793dca029eef381ac7a62d861e2462a6b7f6f31cdcdc586a930b0e12b1d0b",
+      "reviewed_sha256": "c88e99687d8a5a3abcc7f2b0e67f126d147840d2b1ef766efed762081429af22",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "6187372b9302892e229a43e95812d7b48fcac56c00162810debab41bf1d9a851",
+      "reviewed_sha256": "9cbc6e981bf4b5ae7afcc071c89e73f7d4ed5113ed6f0efdf655f53af018be0d",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "5add1ea44e049ed46bbb990097b28eb8e4fa84a52c6135e70a104cc09d614908",
+      "reviewed_sha256": "64be983c16c881a65e0ae48c1af124537bc863a31d0aa993947c6eff02d32204",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "1df50afcf1659fedb4a42afa40a72db56100a3c5ceabde6dd4fab45002bf9fac",
+      "reviewed_sha256": "d7a2a44f12580218be6c67432ea9a5798f4987f1503a478465d75acfbc7c0996",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "88799917521c690700945942cd2cf18e87b10cdce7505da58b967ea52611757c",
+      "reviewed_sha256": "505153212ef290230d05fc6521ad7fa4ebf1edfdd9b15b063949ade4b3490b17",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "31f0ec16bb162ef943625acef27631209f288f3b766d8f48a9d36fda737f7c0a",
+      "reviewed_sha256": "ba87a9cb9a529b1fc6e4de94e46ce297e95b80dac6180c08b2b55500a4baf257",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "35984c29c35212de85a08bf17a04ba76b360fac95154b69c61de71e5fbb9604c",
+      "reviewed_sha256": "14b1627456ba58b8198ff224925212b1c4da5df6ede7c6a87a0166f7eef7644f",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "4220aacfc9ecdc3c4beae2fbafe05a5886371ab88e86decf193183f57efed942",
+      "reviewed_sha256": "6f88c2fedd992fd621fdef69fc5bb002332b9149992d5ba97818de197929eddf",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "06311807132190db60a6b664fec902c99296cfe442e3ad59c2cd35ed574d4d04",
+      "reviewed_sha256": "278f172ebe8137a56be438e9031c7b79c609fdd819fd1d2833016be3c6b5144a",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "628212a61ff8d0335a87b7dcf179161a7c6d2ed8362466281ce6ee3124394145",
+      "reviewed_sha256": "e7d8fdfc5a909b34e1ef58e9cda8e0386e47a972bb82b3af22530059277b67a7",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "fcceaaff74e4eb997b7366d92abc7e3932c107549ee639189c5567fe0f689fe4",
+      "reviewed_sha256": "ecbb5e0c5d8f29653d0b9e052c6c4b343c6f510c547d6f8838ca47323f2ff8fc",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "c121622a5ddab6b262e6ee048232a17852c726985962aa10f20e90fd724c5ea6",
+      "reviewed_sha256": "a60b84213a1836a59d40c04201b2e882c0dc36af07d12d2d524f514ad04cbc40",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "f8d1665c40c1265bbbb4472b7ac1827c9ce6bd71412cebb551976ec2123249a9",
+      "reviewed_sha256": "e268c2938ec56cb0cb67e9483e3f2626526a1722702bcdb774cf15a70c0dce2c",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "346d86f8e94ca4b3276a27c140b5ed4b3b70717de412867b406d7946de1a66cd",
+      "reviewed_sha256": "64b2e62d6f75af43c0929e6649fedfed366057b15dfca7eec8c915a68d27b2f7",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "1ccfe93919c59d1a3becc1301e52501df944477138b36f4d9ff2cfc52bb5c5f4",
+      "reviewed_sha256": "e5bd28fa27b8b16cd74dcc76fdadf50be314defd1fed88bad70e8cd9fa29e599",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "1afbcce9e0dd5e71a48736464fe17e5858cf7d95d7c376645295eb6f827d2cf0",
+      "reviewed_sha256": "7e7a1f0b3663d2ea973f533a551ad3e7be38918d3f10d672c4133f68c89c4386",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "6110511bda9f0da20009e68c1b0dad1600e3ec2ac5d4285673bd06828ea090f3",
+      "reviewed_sha256": "4b1fe328c4e94abfac0cb9861bcf24a45015a7d3801f9add7bbb9497e97aeb19",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "c5cc7899e4f8cef3055063d904f9ac857b7c9a5d787ff8cb6b7a18cef12a0740",
+      "reviewed_sha256": "b710db913ddcd042f1ba9b4be8a78d9961de265927faabb97215c9776389b4f3",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "b83509d3a942c90e3d82e771a07e32a36c29b95a54b3a8061fed9e1c58c5f2fe",
+      "reviewed_sha256": "ba6b536d79ae371e69cc1b133949a223a977673f8ffd610489a08fcfb0ccf105",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "9b09d83c89e3057ece060622258458fa9541d67ae0665560a2e8d83608ea77ac",
+      "reviewed_sha256": "76e65477fa1b268c5754ad219d676fa47a0ea7af2e4a472ac2bfca431bd54f89",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "1a9b41f06a8cfbef1ab3c2bc1c6de08786e436b98fe749b6bb33dadb59427267",
+      "reviewed_sha256": "3832a8f7a8fed65ca0e25cd46fe63cc1a372e596783cb978079b1a502093b12c",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "3964e051d535a3acec72d63ef2df988e887ff082f72003bb03d42903ed45db89",
+      "reviewed_sha256": "cd9904e7fc27a24463debfdc8adf80f4c61d82f6df18c61cac17e0363c6c733c",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "19c834ef742aa2e7a15591acdb8b805355150633e6b43a2838009575b9bac4eb",
+      "reviewed_sha256": "2fe9e0897dfe5f23ef59615e5c64724864c0b98c48618156b228b06bbf95e7f2",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "e808c1752936397784c46e56afd39104367fc1ef3e00457935aa241220922738",
+      "reviewed_sha256": "c86d57de7b17e62f8cb09e58f9e81166be8c6e314260a5fee33c9b2286ed602b",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "9ec92acda89bb77e07eceecbf70b8a7698f0c52c66e3c9c030affff16dc9843a",
+      "reviewed_sha256": "889aa3a69dad8349ef375f38f76bd3e45f201d8356d1a2e470845ea737a37f2c",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "a3dc2fa52d9686e6d7b479724e94e1fbd4e2fda78d08eff927bd11c559fa8ffb",
+      "reviewed_sha256": "ac32444b7b89a6f1fb7db9a473a85a0bd95d18b63e7c20a8aa49275f10ccc131",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "075d8bfd749333cb8a0c7d1dc33e2b39bee60e709f8c783ee47f645333650b0b",
+      "reviewed_sha256": "c566ab73323d9e169e510aa8f2bfac50cd047a8e86fbbbb8dead9b49cc510cc2",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "6deb5c527c8be30b4c910cf05d0c9bd5ea5065206187639fe9f5b955da6d04e2",
+      "reviewed_sha256": "c3217dbb214f5c0d47996bab66262a21fa53224a15a342d5653171ad8165aee8",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "15029a0ddcdd0d6ef7ecf9d43603835763d5656b24d6086f47e0697696a0eb12",
+      "reviewed_sha256": "abfd298112bb88cc86d3e3d77fcf0d8e76134824071e8dbe16064fba90b4449e",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "5d595bba0f119e5cbb2f956216abdba7a8841e7f8a32f279355932cd4b3b214a",
+      "reviewed_sha256": "c3845f6518531b8fa14cf2023aab3f9858b1c2732fe13249dbc397c6495e3a26",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "2503741924e5bb85344fc63897c48bbf5d8067177177106aa77983556c51d0e1",
+      "reviewed_sha256": "d0423d00d738ad92224ea5ee060a1554c3c7dcfa987b624cd94b4b3abf4a23e7",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "6944b15633b22e24a225be128cdce2e7548fe0a5e02d88ea2d53973c78323e23",
+      "reviewed_sha256": "1fbf9a06dbe57eb48797a912f15be8d4b5311773881ff4565548a12bb7f5f481",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "c14138219fd733491d9f343d760bcd8b641c8cd5c217c607c6b072e55f3260d0",
+      "reviewed_sha256": "21d2fc1a60ee7184dda7a285c2c0ee6f1fcf70c3059d6ba195e477839f826955",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "69ad362a826b74151efb7b3659602f0b8449dc2ca4c1289b8f86ab5db7e60c19",
+      "reviewed_sha256": "dd818dbfa6523c02d082136c935646feb5b36c54bd5693191c98b4902240a7c0",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "929dcb5b809e09f713d709d7ab78f78ebcabff23c441eed3f97f1971535fbf90",
+      "reviewed_sha256": "f36d445f9d186818249d161af79e5cca22977e42cdd8b56363b262d05dcd12d0",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "7380735c4a5c9227655e965f035573419d490a83e50c89bed4d20eb7dff701b5",
+      "reviewed_sha256": "c051db3f623f2a1c2561906cbbf6e498b930958feea0b86afc7cc1c7cc278004",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "17524e9440961634278674934b71e0c0b14892dfc14e5ee9becc2091fe8f80b9",
+      "reviewed_sha256": "7627be6e79213e8dc43a0ff9544658edf62ac55d0675071b2bc73001b4046ade",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "3ec74a9a608790cf0cbddcfa0997e50767268625681e3171e04f3f5e70619bef",
+      "reviewed_sha256": "0f0db95051d4c7c205dd6037447a8ef0929aa8b6b7e581c626ed2e90485a880f",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "cb89ecc45a6963446a34b53bfb1cb60762aea1350ee67334c759203e91990b1b",
+      "reviewed_sha256": "a8da89cd8add42eee2122cb8f6bf0be2e0007eb4274bbb62e81e8eb02627599e",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "6cc20106ac2d85178e0591537f55846730c79fc5b158ddec9fbf2c439e77a475",
+      "reviewed_sha256": "0527f4baa506915cbda2ddc5dca9161ff1fe53ec7bdd874f6f5114c2c662eeff",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "c419d0c51774538f161b73c99e11744bcab6ba3b17a6d01ca708d116e974c231",
+      "reviewed_sha256": "7e46fc40be49c1e56982ba9a86d467f600458f9bbb5a243516401a3805aae73c",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "e8e35245757481e3cb3207a08713b0ba15127f2304491a8771b774136b828e3d",
+      "reviewed_sha256": "5033d9d8a8185a7bb71cf092df38b05e61e85c0341e52420ea9fa4027228a006",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "7e9cf0ca9f6f7d46beb7cda5626815d7546dd5946fa1e7f3045d7fefc0e5a8f8",
+      "reviewed_sha256": "08b63badf3c1581d943470906f8c34e0cfe9cad9049ec1b17e7d70ee9ba6cabf",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "7af010aaae52c3bdaff56f8e1b6812b58c99c84f0366889b059f9ae94e2864ee",
+      "reviewed_sha256": "b062759d10d0b82765139a464ad6310b57028e802c05e13b5efca936908de865",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "486cedd6b02da984611779b2214ada0f3e7dc30b6ea9f8ea78b8aa5ef7099b13",
+      "reviewed_sha256": "7c46188a8134302f67af9439df142906cd1a3aba7e1cd5fae69a161f3330d0b1",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "dd348d1d0d623d6278ca956f702143a858d0e649520365fe6231d1c5485f1f9e",
+      "reviewed_sha256": "309bd36e5e8f50a5e03a4c92678415cd40f888082a605ad0ab6e0a1069966f99",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "7abe56856e1637b41704c4cc91f2c72e09e5060f6e5f9cd9fc9968986dd86c77",
+      "reviewed_sha256": "07204c4977c748e2729498b0eb352b2974d08c70a6f2e320a8e6c75f34b95eba",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "653f387326dc4d037b9e242521328b5a7ce28be30d9f51bb08e7011ffc9b4438",
+      "reviewed_sha256": "63f39e75cc5cf01245b321e2596387b86f20e4a7af66d0dbaf742bb6ee9d0647",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "912941ca89d81ea0d6af80cfc2b102b87303e3e5f318068b940cbc6120cad438",
+      "reviewed_sha256": "998cbb596c40a654418dbecca0b7bb47807e7b90c107c28d04ce1b9c5a210531",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "a5d1afe132e4549d429c5bec0f83e53a44e1bf99240ba1501a87d22d0e64fd13",
+      "reviewed_sha256": "c6f6bdb79afc44f381b277c23c16665654fc19f4d2d69478c80b09df0c4cceff",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "da19702b7d2fc66850ba9ce325c816bf6a45ea096eb08b07ab026ba3aba8e156",
+      "reviewed_sha256": "629b995a1bde172c23d70381ef8b423888a704aa112e526f3a952af19c0117cb",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/index.html": {
+      "previous_sha256": "dc6c1c0defb59d9277f765808e30a88e38e2bec8f331bba6ae3027e30f58a03c",
+      "reviewed_sha256": "93f162d271e2c1bb628e9252bbf264c4a0976804b169acb05dc280c00a9c5d81",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "43f2a4d1e0bc17ea984641145ef48269def9bc3b43a43d520acfb44f09dbe34e",
+      "reviewed_sha256": "f85229b426c7c3416472278c9804a6959f0575e698c2168b2b84e3fafebaaae3",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "10caf5b9f899bd296cfa8197ff572e163da263ae412db3c42d489e74255dc369",
+      "reviewed_sha256": "2c8a3575d50dd2b71a6740b551cd75bfb1fc54499e61e5ca0902988a0abfe613",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "c79ddb5310dbd31fcfee239b62c6409c2796a46bc0b7af6b4bbae582b7dc1408",
+      "reviewed_sha256": "ff4c91dc76aeae0e926a9648e424cab1712fffa5991b22d9643dabd442619f28",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "94d77f4862d316fc82465bb9c493f004d9752e56375c255194f0892fe448ca45",
+      "reviewed_sha256": "d5961dd24868f6151966023be5b6453cb02494597a58a7c638bf584a362f4dff",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "397ac2d3524a89e64d17e5510f7b1bbf05ee04df19247cad8a78231621f8de23",
+      "reviewed_sha256": "332624ca4fe5f5130de3939b46a6a994a25270fedf80696898468eb98d2c7216",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "bfc42b9645d783a1029d249cbd2ae38aa36e789fd35d8936226a86f95f5fc72f",
+      "reviewed_sha256": "043dd281d4838a2e24aec4bea9df5a98b28cd7873a4750e9b83acaf518350b35",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "adacf5e78c1d13e6fbb0dc0e79ba5a27860a915395d7fbb34efe1fb8f85fd7ee",
+      "reviewed_sha256": "cdc0e8924bbb0732b3710bbf0bb3312d368d9e0cc12d39c5bcf7811d0e513a63",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "671bbb4159b85db9cfb9e356ca9fc4badd9e143fb057653cf22744f033414f53",
+      "reviewed_sha256": "2b6daba6b68d00092cfbfefe7abefcdb269a6149184a1e70bc406f3f0813eec2",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "0ed8728f2fcd20e3c7e3dbf3c2ebdc545b29b1738ae491b0dc9af2e0be2cc3e1",
+      "reviewed_sha256": "95bdd36c698c4d94ede4239ac2d2b806e2bcb984dfd5a862fdb58ab477292547",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "1aba246caaec83364b872aa4cbe2347056c9fe168f7b34a2cd41e780e5e3e42c",
+      "reviewed_sha256": "1055370c6fe7b46504d518342a0f27bbf9baf473bc2c3ef787d3753bae5b8e70",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "fe8205dbf4400c840f34c07c029035937e7f10917049e7e138b3739122188de5",
+      "reviewed_sha256": "0fcba2b70a582fc527bef32c0c2e9f451f516de0447205164e0b347704428d5b",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "86e03196d86f36504c7975d369760114a2d5e94c81935b29e6f608c7d3ca822a",
+      "reviewed_sha256": "cc61da5310d378fad26e6c08272d5638fe848e39ed8fe16e2c0e6d73e405cbf6",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "abe978d83faeb5bfc60b39635d03cfd72566bb23eb9fdca4c464282fe6ddd7b9",
+      "reviewed_sha256": "37f0eaa6cbc1bf5b2ca4b8836558c924bf6179dd7dcc3727bd1bca398cb02a04",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "5b3dfb5e5817a66147f71ce54dafbdb8479c11ba424605d1ac21308b1aad2a8b",
+      "reviewed_sha256": "56900a23d1c3055ced6ac9a82ac35b387971f5d7a5dccfd6cb7582c406fa042c",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "0e207cf1f7e01bf30377ccc780f6f6155ac48b8db416ff9d4d2464fc024daaf0",
+      "reviewed_sha256": "696d9c125b75af0cde8e4964dc437a6e6579c166dc8502bc7a649a9aeafd2cf4",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "b151c7cdcdee1c25c3261266b2171dc7d6d8a055de8a0062e11a9991313e5919",
+      "reviewed_sha256": "e0a3510949de693e1b7298e725091625c3437d68d8c141e2af7423db54d116e9",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "3eafd490ab933edccc9b468e76a1ac49225fc0eb7da00803bb1fb7d284876b39",
+      "reviewed_sha256": "82c9a4934556b01bea7d14e7903e5e4f73578c76d3b78b159eb6074aace16a17",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "dc35db77308e3aacaaf79ff7df9cda9381d4de837db558ae9f9980657d6a1348",
+      "reviewed_sha256": "2e35691ec2800c796d1f79c1b7cd2f1370b467f4b818824632085af39dd12830",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "c1aa7955f14ee9d2ec21c8e0d4b41bc58d1229d3c830ff543fbb9cb66bcb7ab6",
+      "reviewed_sha256": "4106ed082d03b520ff74603005d3b306bd13123a8adb9b61caf6f4207842b20f",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "df3fcfb07d9a746a1f9712f797a7f0e9de45992ef94ff751aee3ff413d8cd3a9",
+      "reviewed_sha256": "ef2755fa1dae8b1234c39a4dbc5d4da702a5b30f42252a34f100988db3f79392",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "546b7b42936f5bbb2373e22883db95afeee63901359ed210185fe1b8e2c6d715",
+      "reviewed_sha256": "67a50ac2d2f96067bee0282e873e03895a20ef3166871f9caaf8a0e7ca25a8af",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "3e265f59caa0e2fc2826953c02b88d5994d024bb8ed0ef82afb30f0c7c1ef9cc",
+      "reviewed_sha256": "54aa329b3db48f5aa85448c3540360404f342fc7a6514b76d3afad0af53fa4e1",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "06aaf87ff3698e59f357df41317d01262059072516163cf11ff7a861f39bb9d8",
+      "reviewed_sha256": "6f72667ab9d9305f6457c05b6c295a116ea7ce4769b4f67aaed8a1798c797177",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "a9cc7ccd39dc814d8b93af2a2157de351f5ae0f76153d6f690eff28ca9b4ea60",
+      "reviewed_sha256": "6acf0b43b0ee85b48772b955d4769610b7695ad6f85977806ef6a0c895ec216f",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "e7e3490fe9b5891d178de46a8a914d1966dbbda88ec54cb0c88d88fe84866bf9",
+      "reviewed_sha256": "3a010e2e1a15eeb8a787b7f5f40cfb1dc9d62b7e66689052f148355dd649087d",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "11de4e822ecd6e4c5586c38412b3dc9cc0960ed0b687f8d65d62027b538edfb7",
+      "reviewed_sha256": "5d850d2351757a9464022355e4136eecdd303352ab37886ba576cc8e80899285",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "848bfb44b5eedbfba4f890d79480983d7056901af4dc6fda096e51bb01a4a055",
+      "reviewed_sha256": "caa6fda3da6431f2da8d671ab9776ca96624f5b3eba6c595caf3d1de10f80474",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "5f2226efc5cd9abb358afbb96b61cd38017ba1f0babc7adfc38cca3c69234af0",
+      "reviewed_sha256": "a7579b318f8e954e9059cd46d7e4ff74481a6af6ede33a49a513fff230705334",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/reading-comfort.css": {
+      "previous_sha256": "57517fb6313ed549bc56889a15fadc10790c71f6e80e17c5a51eb5a19fdc45b2",
+      "reviewed_sha256": "dae3f83d31d2937355222191fb2a7432433f0d3d8c13f5e4ffc1b9ac6c26727e",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "fc66e3446fcfb036b373bf99892c717c484c4adc84beaac47957fc59b55cc4e9",
+      "reviewed_sha256": "c0fcd1eba181645a66552727c91a39d4f3312ff9622bec60b7aa9732a40a6eb4",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "51ff49058e98a644af4b13d8ed7d3d064fa2a30c39810f852854c2ad46c0ca35",
+      "reviewed_sha256": "d94828a46a6e9c5ce973406a4266f5d829ad5daf6c84f9e32a017a70ba6b8033",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "c93621a618f3dd0b6913db8b1f67a4d27322ecb5ce9c20481abbf3c54e10f847",
+      "reviewed_sha256": "89c367402e3cb733b7e829b453d0caac1bba796ff8fbf8643497f612377f9e3a",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "e5fa166c6fc8b1af0713009e9a41a542c83305e1aeb10381bab6d1654bbfb91e",
+      "reviewed_sha256": "108c6aa16e8f85e151abd61638539529d8bdfce12ba5cee18c5551bd3cde1526",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "b8944352ef6722a75a9fb4f2ded43335aa0768608fdf814d4a513bb3dcc39251",
+      "reviewed_sha256": "e10411381e95a099bacf84946400ca0374376c3d95ad278ffb0ca93e4ff3b545",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "95add3638ca01dfc780b845215d30c896557b64f033d10ccced988ed51b54a11",
+      "reviewed_sha256": "037f40ef87226a331e27a7668bce018a692f96235184aed437e7b7c405563d28",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "965b4e479656bf1d62b672f858eb6e7919d0a95d49f32267e5857b9bc07715f8",
+      "reviewed_sha256": "3949476f36bb4f60f777defa900180cc315a0a2c73f84f0745579d3d0cfc981b",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "a1f59ce3427d33abd460a6e902ef046231060a53ef1d6cb6e7d1fc35978e93f1",
+      "reviewed_sha256": "3144fcdbe46e6ecc4ed6c90826c6c729933cc2a590da6c51499d77ce0ea2501f",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "f40cbdf84d5bd61dd3aeff66761bcb3ea66a6b942d87bdc3ced056b72118a29a",
+      "reviewed_sha256": "b1e900a80b3fc4e2a4c3be573b60beb27148569b89b435667763a4cdc265b83b",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "c252b394b289710e6286e2d3a212c0d05fd8e5b63c3fb3f93feca740fc02ebd5",
+      "reviewed_sha256": "24b523ee02d55778681d19d5ffbb41850ec5c1e4552ee1c90286e7d46bbd809a",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "be6e6c6a505fc11d4a92b2335a285e3b99baf54a6d57b68d8b9a0e59f727312c",
+      "reviewed_sha256": "ac15982a237432f5ac11cac609a607b5e529676ed4bb0f21fd2dda12a77426a5",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "00ba5732f909814d3300af05f197e44f9f48812f5f81a51a1bfe2d405701f025",
+      "reviewed_sha256": "792e3a32a806cda8ac382439a0da09766f69ad7f0c01f5860b3a623e20343337",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "4fbe4348f3eaa8edb70464c2496f03dd415acece6ad52d3b28a6b0381a9ade7f",
+      "reviewed_sha256": "683a495d4a5cf0804e5b8b82f75bf7c94576d75a57b541ace25ad4323e460957",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "03298922ff6c374f8480e9d92439adc135b0418fb732936ca834cd0cc409058e",
+      "reviewed_sha256": "7e1225462c45dcaa4c850fc45105bed9980acf3f485f2123f75b519bdbedd60d",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "92c2d7c200079d1caf1da1855afd08578451778c3c61d2ae257d1bd29ae48c36",
+      "reviewed_sha256": "460167e7277f93ebd75c5d8eda2a05295f93300cc10298b01c9949197c9f787f",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "9ca1a94bc53e9d26fb3fb0eb1daf3c94686492c6dc88f7d55704ccc204ef2343",
+      "reviewed_sha256": "359432e1e1e0864e18df4982bfa9e59a3d0057b7842015e32e3605449435892a",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    },
+    "scripts/verify-reader-comfort.py": {
+      "previous_sha256": "4d92d631951a68d30fa9c2ad5b9f2835a2c061444ecae6ffd51b12df3c59c4a5",
+      "reviewed_sha256": "06ed4d5cbc2f6b5fe67b88b07a60d4f49d1112656da42e976c0780ee69a357d9",
+      "scope": "Add 82/82 4-stage Concept Genealogy & Frontier Evolution Cards, surface concise worked tables out of drawers, add 25 modern 2026 frontier glossary entries (202 total), and expand 20 flagship chapters (167 sections) by 2.49x into 5-act book-grade prose."
+    }
+  },
+  "review_scope": {
+    "chapters": 82,
+    "reader_mastery_claims_added": 0
+  }
+}
