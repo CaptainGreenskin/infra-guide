@@ -1,0 +1,670 @@
+{
+  "reviewed_on": "2026-12-01",
+  "base_source_commit": "196b571564d3411f97934045c918625e7445a459",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_CINEMA_COURSE_OVERHAUL_2026-11-30.json": "908bbc2220bdc8a46f94fb7dea680e10f831daf1c7dcffee182678774f1e3805"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "01232caa793ec6e4cef795f6bc802a46ac19fc01d08d7140f7f4c08d461b0b0a",
+      "reviewed_sha256": "b615217c49497bfce78dc009825105d434a9b7b1c1c32057262fb29ef58759ab",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "ea3487c6e10b1f57bbd6c2784cc8460a7d80eaad8966d5a5d0fee10c66b97a8a",
+      "reviewed_sha256": "f891530e791efde4a38249709fc570847864dfdeb985c7b6de83e411f8fc4cdc",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "40082e84f2acb5934f726dce9dad7a4833d6c2de66ab5415e6da36bbcbf65d5b",
+      "reviewed_sha256": "a9ae61b03aad3cda3f10166bceefa5961a5e54c9207413249d161e9e138aa9b6",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "86c794eae50a69a82c69c1b77f69295e40f8d5da4ef11db5de65d32887598e87",
+      "reviewed_sha256": "13b852225c628838065d7a9b258b3db4e1045dec6b095587d4675f9f5d80fd7f",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "899e0ed76ee748728fd153f9f1202669747275a82a76e72d3867a146d39cca48",
+      "reviewed_sha256": "64e3c8043523c030b0c7bdb0078ddb47758e4501276bbea8184a12618ae6a5ef",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "7c5e0743f7d73872066682acd08297706700d34a5c6060a07944acd91f5973fa",
+      "reviewed_sha256": "c34b67e3a46f86c6db90a4287473e5ac2559a1a91a7a82e839c0bd9dd348edac",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "b67212b08a0feca7f926aed377b946e138e2b0cc24bdffe7a1e965eaea62148c",
+      "reviewed_sha256": "0a849ecfce1bf8ea9e1c4e80fff1d2ee5955fb83eefabebf20761bd3e65fd4e1",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "bbab7a96177aeeb1f868db59a393527499fb54e55b46f94fbf633b40ba50ac79",
+      "reviewed_sha256": "cd220a96bb7351dfcfbe9949c639c08aa6df7eadaf88c7aa8cf37015e69c3607",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "c715c9c80fc8fb9c326fdff7e2a029ce684ef0de4af49c3a9301f1fbe5f27db5",
+      "reviewed_sha256": "dfe94488881ce51945db8874552494252d805bd0cdc3f2be0fdf18062bb6e63a",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "dcbbaba5a89d6574bf5037061c149c66adfc20139c3412ba14231fea4fc0f1b1",
+      "reviewed_sha256": "0d70fa8a62ef98782c8f8d99976889e4542d46ee6ee50c4886f10a1f40d3718f",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "8db17886e9db34467056c6dfd5ddeeb9c5dcc3690402d4d7e1227a6f1f8606ac",
+      "reviewed_sha256": "2606329b015586498c8602911015c2474a7a721bb9c3ebe0dbf4dfa59dace4c3",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "7e2b22c9a32815f23ef926c4872def6050db1d6a7ed4ad43cb3a8751d9a848d6",
+      "reviewed_sha256": "c59c1f67552da3ffd18845f462d635d686f48f1831e52b4748c0451cd88cf29f",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "4db604a8ae8cefa25349a1313a56a2dada6a3961b54c46668f094faf910d3e02",
+      "reviewed_sha256": "7d641dbd84662d472920b603ae791f5b0b7f7be8b91b8b85b9b38eac1ef59cdc",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "8f193b5d57f5ba63922ea55d29b8f79cf74efca0f7ca21de4065844d8d47e86b",
+      "reviewed_sha256": "69b61506e294092b0756be9d8e033a513d20b9ef7a2459b0f4caae9cafae3de7",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "827d4b6889fc9d55bcdb9ace2655097813960c226caa0267f1a9201f78eb4075",
+      "reviewed_sha256": "4f6712b717e211f3e327884c2a722c8ae096ed4a6cd44687ce22850f6fb6226d",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "6d7a024dab6b57246e4867b157378f7aed57bcc2cf7d57bfde7a4156991aea63",
+      "reviewed_sha256": "c759da843d51ca3b61fccbed40cb04023c482ca2a14cc0c3ef6fa8c5740ba749",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "f13857bc8fa16725ba32fdea9e28fe609bca25ebd26da09d2a70479e571132e9",
+      "reviewed_sha256": "3f5843fba7e8756e0c5761109594acbd5a08d3d9ffc3338ecf605af244c8168c",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "c7f986ca0fd04995d8abbf562d7368508334e2e6567d0cca31908e0adb85949d",
+      "reviewed_sha256": "f6c6d43f41e9dec213351ae1bd30200ad9618773d2ac79b2f400b6036c674d45",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "8ff119fe753252b61254679a120429abb95f95a2e9e5b61bc203a6da9d521cf6",
+      "reviewed_sha256": "de853d9431d7612f8bc2f0c7acf8ce81cb5a80c99160975d0999080ef82299cb",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "29d04d7b554a372c3a46f8e1f1979273c079a85f87b5ffafaa8916462d5e5115",
+      "reviewed_sha256": "0f837d94fd2d51ef4607d766231450aa75cbab00141e89b3bbe146df0159b0ca",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "ff9d4014bfec01f0e326463c9b868fa883200952c5c8e224115545c810d45c9e",
+      "reviewed_sha256": "4f9a61e0b9915c6baee736ad9220fd9d6e6079c4432c6aedf37daefe0025403c",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "33d29f97f7796b7da09e3167755be992bdd7ee17db4586a53a6a6f68ad5b24a6",
+      "reviewed_sha256": "d4d5b954f23f46af66de6a5ac8a6306f7934e6fbabc8b67595dd038c79e05ba8",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "2aa605a75545f0ba71cb9ec1974e17f9c28675e84cf75b35b86bce29ca26b1ac",
+      "reviewed_sha256": "580858930ccbe07cdfea241843edd5615974e81ae1fe7191a1e6b33c90a330cd",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "ecb8c4a343d502f1e62b12a6b2f7a4c0b2e5c3571dda8e4792f87b47227fea6f",
+      "reviewed_sha256": "4b930e062dc7e71a50c8d780e5a6b3262e78858b3061c10ef67ea573f7faa834",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "aa3c6a06b9ca371e28ca6b9088095d2032bb400743e6e6d60e84229f72820f33",
+      "reviewed_sha256": "44faec3d127cb483b1dd644eb6fbac347b19eaada40fce13332f8d0316adcf2f",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "ca00d531d45d9638fd21b72f8419715738f0599b68256cbd8e0df7b1f3911167",
+      "reviewed_sha256": "39b9b17f05b19451de8cd416576c6f67b11e82e2b92d89489a28ce39ff9fce75",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "7954271380089b4cd6634ac28b219bdcf4ba945a7d8cc98350e9b77a07e71df9",
+      "reviewed_sha256": "aaa9cd1cc9b180002d7c0211344bc0a074305193c72c2b321ecd418efad5f53f",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "edfa05162205c2f90bd58353792dd2db238cd52595eb31275ab58cc11dfb719a",
+      "reviewed_sha256": "f15b07ac1c5c2b9d13d72cacaf87d87a44ca0fb0e10664bfd4b50ebbff4b62b3",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "1babbbeb4f5d83805c53ca81273af5d522020425c5340894fb814624c8407327",
+      "reviewed_sha256": "66b851752918e8a7a2dc6e2b8e24beb2e423fe1bd002e1f138d11c947431a365",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "05e4a93a42412be1edcee96c21c42fd93f314740b08d66763bf4a6020f07f7df",
+      "reviewed_sha256": "fca779f120c711dcf94fc12c0d1c3a2fdb3eda01d23c933d318932bffa7c7202",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "c61deda4c1bc8a73533a488e5c6f79fd3e572183ceb8c370aa0756b0d6ef32b8",
+      "reviewed_sha256": "185affd1ad2b21e241f5255608ec0e8353ca69fe3338679ab3e9be0c946cc09c",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "42ffa2ea36b7f039c419149daedd277945cc8ca615888df65aa6a96634ad3af9",
+      "reviewed_sha256": "c8db6dba886edafc250062e3aef4ad391caf9dfad01c500a4896a0238649bdd4",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "7e1187495e7acdb0557a498b1ff9f6a2f5fc3cb3edd6238827c32183cd14a774",
+      "reviewed_sha256": "d641b7f3541ec65de55ac515f0fde0aed5dc13db7f03883e68795ec800ad8025",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "d0f2474f631addc3741e39bd86c38ca4b2d26eef31d21cf3d45229b170420b98",
+      "reviewed_sha256": "350c4babcbe6deb821339beeee4328e30b8fcdf977efbb84ee33a9a730ac3f96",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "304fb1ea9b0e58781e6a154ea313c25cb9e1f21a578ffb0ef0ce8ba7636e0e71",
+      "reviewed_sha256": "ddae9ae1bd7d121505a5fd15f0449458b49e132931a73506a5821229f634fde6",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "1a0eb75e24483c92bad3d9e956a6473e08de5887ed84099825785f9fba1769f7",
+      "reviewed_sha256": "52a2d5c1788b41e845f04a4ef46070845b5b04994a24de96bbb35450505a054e",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "e50c39e0e694f6d074b0d746fe76abdcb39b103dd365d06bc1b925bbd2c995be",
+      "reviewed_sha256": "bef08193f1bbc90fcfba72f0ffbf6d7af5a9aa31f7c58093920f0e49a1781b96",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "118123bf1f327e75e1e81b883b70548a4e8fac972b483eb5b6dd34b41c7513e2",
+      "reviewed_sha256": "9c555649cec5bc8757b05054c4ae5d419c7f04b84af9c60b66ebb943809426c7",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "9111f2337414269ee6c6207c351255b706864540bbe11358d1bbfe2b9b74fff1",
+      "reviewed_sha256": "224e5d0d5858f7b952c297ce74b98d84bc91753304824994ef5ceedf7f7ceb13",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "c056d8e14f202250474e8420d7597f8b7e1a04a3901500c7eecfc39aea855f55",
+      "reviewed_sha256": "d3fb6745d3bf1d73dd5ca55ac38215e45dc2e76c8ca2b069e7680b02984ffb79",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "3789d827bc29b11f4842124c223e82ec36826853cc3f375c2827d07345c5fd0d",
+      "reviewed_sha256": "f9d270a8ab9459ea24446ad969d9b8d4bc966ec43cc1122351e93a6727504da2",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "c9d089dbc5b8d98a3afb49ef5ddd1b52181db9276cfe1c53bd9f09cf56e99196",
+      "reviewed_sha256": "615c14e910e76e4f3f27b18fa6e861e2d794b349621f9898ed7544eb0c328c14",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "02f4e42ca44621aed5a615ee3d25be969b1a6352d633e947c9a8d4c7b81ea4ab",
+      "reviewed_sha256": "870d4274da50acf028d79b53076294166341802409201565c56c452e32587bd0",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "67404fb9c323b8a60731b28f24a06c02a355a267ab5162d9375040adacda1a5b",
+      "reviewed_sha256": "9853b4864dde24f2c9ca85e5e9ffd829cdc7555ac3d7848db6ebd656a364d53f",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "17dda9379821a96e669e635f09fd7ab329a00580a232afdaf1d58e050e63eca7",
+      "reviewed_sha256": "1836b48e456e822080788204bf51c8adb821dac5523bd543fa0e42898d52cd65",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "abef0bcb3db9e0be8a3adb27d448a792214282884d99416bbf4a2713bcef1373",
+      "reviewed_sha256": "b147ade1832c8d985caeb7b907e9892d4557f55160b0fedb1643acb45276d7bb",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "4cd1ece5ab4439c19532df7656abc589c0781fd3d24498cd0adb4af31ee97efd",
+      "reviewed_sha256": "cda10d52c600d774fdb5793242180b3ccdc9a7b7aae5fc8a4abb91b323f114a5",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "406c55308cff63b1136743c2cc3fa8d5b0eca2e0e1cd7a0538aa99e15e8605ae",
+      "reviewed_sha256": "c746826c9302642d10da7897687cd9ee24fabe1b78e5c109b411cc0676c2aa9c",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "08770fc840f0139ae5611a4ab1d18da520b4c09872649532ca9defc174f1b9ef",
+      "reviewed_sha256": "8903ea7f69d4626d674a89855ee3cee3ef5b3a9538bb8660cd292ed3e9dce557",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "60d499eea1ec2413da5ea8ed09727c746569a47d195e6faa9c32c40432cad901",
+      "reviewed_sha256": "d5c4d9f948e08b596d1a9af0f192b4e0fb04ac0dd5313952fc00310916514ef1",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "13093cfa215b8b93ed7be5dce7a47eb531c666b08bc69d33d29d47d633f9887a",
+      "reviewed_sha256": "fe31ce3b2f3501141b218bd66a18ec6e399a0b15ec45a11cbefdc170adc255fb",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "cfe03ee2adb5e63a98f788ce08c32f0689e1658ead45163ad9832633950a0c77",
+      "reviewed_sha256": "d840d90291c16b1c8a9261a966d7603da221ecf6f4bf746c7cbcb233bd16fc48",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "725c41eb28d66e4f701400fda13d3b35c2fd26dc49fc297576d268e2d80f9c9d",
+      "reviewed_sha256": "2a6f7b345082d32ecabe5535d4240bd22ed6f04d843ad2622617b9120c4d9db6",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "d7bd753152330d10d4fc36d6bb00a2ec84222c1880de9609ae37deb08945f007",
+      "reviewed_sha256": "468fe1f1b01241c83e0abcfcedb0a8b679073968edd03731a9046f48a5427528",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "185ac06cb4af9bf938d87678dbba335af37c74bdb4b4b399a2652ab5d8e59015",
+      "reviewed_sha256": "71acd15f35208f39efb61e2215bbf9c6e8d77ed94b51d70a7a70dab79a8fd108",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "843d30ea83b6cc8d0f9be2055b235cf972954bad2c7f6e9d3eb5776989d840b8",
+      "reviewed_sha256": "998e11d5a29b147fa751d23966ffd843aed89344db673fdd554a53749df793e5",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "3a11da000ef56a79f4e864f0132e1f05e2de718376fd9abd28c17fca0da03809",
+      "reviewed_sha256": "cc4149da59ed9eabf6411e392044b8264d7771e8dda34ae6f4b8e07be1760802",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "018eec513d8136f1b2c60abd9f230e0564b6128abf59ef6b750f6850fa772435",
+      "reviewed_sha256": "120ef6c4dfbb396e0536f52a49e411ba3ae8ddb4fc020f0419ba1e617ebbf66b",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "2e980d03f5982332ab1e3aacb3ffc3e82f74d71e2507c43931d7d2ce6781c616",
+      "reviewed_sha256": "1d6fd94b56418406db7c6b0d8868142ec1ba8a0a288f11ea99de891af9a179f6",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "4de592bc0417c90b60e5be05db71ca436dd8b0e5ccc5b28f78d55167e8be436f",
+      "reviewed_sha256": "ede52f2caf47d9e0cee7f9e5f6a79c9f99b17cd090162cd1ac9bf293d4c97bd2",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "7dbc8abea8996829098fd0fe47e1bed637bef74f2d3023d67bd879ae6374a8d1",
+      "reviewed_sha256": "6cdb4966edb4c9033e9d775778a6841126f951a41ab733cfdc7f70e9b9e99c22",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "f9edd03148e75dc6e69eee0306ee29fdee57a52e743f66f3c8970986c3f4734e",
+      "reviewed_sha256": "42ad744fead2905a34170597d54bf0881726a1e118d64408caaa7b568c772fad",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "e855186d5c259362211b53548f3e39c9c03ab406a6b25f9e8a3a15c74b6d326a",
+      "reviewed_sha256": "91c124ef3c605e66cb411edd0beed0beef5e783b4d5524c35bbfe5873625a020",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "92554d4f832ec72a04180ed9e4bae6e3231cd603a2e0b87f2928992936d52eff",
+      "reviewed_sha256": "cde420432387686752bd21c741ad62093edb48aac0f24de18f79944c76c48374",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "006ac603d94ee5d89f1c8636297c978fb97c24c7bb906675a0c07e05188923ad",
+      "reviewed_sha256": "660e929cd68bf8f729f61c5074795665652bcbb6049e19311008a07f697e3baa",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "495a82ed3893956c3167bf6d76831be8126a6965b5a9d40a45713af1fcf42b83",
+      "reviewed_sha256": "00687e3c21ccdb442b81a89c01f7c2846ed7123afeee95b24bd2678659ff8ca5",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "873ce6cc7fdf4f8789497920818c5a2002ea1fcc256e9a31c9688fa4e43ecc22",
+      "reviewed_sha256": "ac588e2bcf1d9446ae2fa402d00f29adc6ab1ead49d7fea73dc5497f4ad728e8",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "86ed8934777a3ee27c8afca547c26d0d88fedfd383afda7a8203b9a9ac8ba5e4",
+      "reviewed_sha256": "18ea0abe9604efbad09c80a1e931c8b6e8fa0ec05702b83d9f392f3a6afcb1e8",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "b82f03ea45611a80269a4c0099a847b6724d8c0299ebe23e0c588e8f6d88bc02",
+      "reviewed_sha256": "c540005d2534472609d576a26ad5bf40ceb4fc96481ec8e4eac017eaafce765b",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "8cd7649183735958357164f8b3f26d51ec2562007378c32f77223f5f8d8de474",
+      "reviewed_sha256": "fa68e97406a387ebe20da69cbcdc414986a9b5610c0c0e312627306a9fb42937",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "c52a02d5edab293f311701927adec8190e6e4bde36c86fd3fd9cbe0d22f3b991",
+      "reviewed_sha256": "4b4407ed45d61117e0d2b09e3719db5bdd540029c583eae1383d575b723ac6f8",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "466fe541bd0afefde4070f70c9399457a0c02fb36e8939fe8cf1039f436581b3",
+      "reviewed_sha256": "b1bb037522f71bf49ff60a0cd2a9e2c22beba576516040abcab233e98650d2d9",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "e3e7985946bd81623a602ff6ca89525827abf552b6e7b9eb4b28a263c427235a",
+      "reviewed_sha256": "32a103f2d6453eb317a468488a7eb774bd24103f652c9bd671fc8a3fc577ad5f",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "be425e879df3e1a07f501800d14535ddaed3dc2af8ebc090a839bd1a49fee2ed",
+      "reviewed_sha256": "25a64259e1670edd0e128aff48012918538f47877fa19ecaa2c541e923d6397a",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "f5039af1ab311ba8f602404ec91b678c03e87465b046fc09acf30cff698d0028",
+      "reviewed_sha256": "7922a3a819294e65a0235125f84a3885392f3647bda0b8bc13f47fd0a7822b83",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "294b452eabf7de2d842012f14ce2537383ce55fd2d885a08b3b46794767136e3",
+      "reviewed_sha256": "30a70fbb89f2161be8a502907e1f1f5f43e2f6157f2bda1fad8ddf876d794679",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "16bfc0d467c3b473ceaf952f2ee24a9fbafa9675594d819ce5dd8281bbc01e91",
+      "reviewed_sha256": "1cf66e4913b10f74ce5d9abcc2613d0238bbb01e7744e6b693f2b991dea1eb1f",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "937a208f99529961556866e047cea8810537c3b4891c6bbfd98e0624002c22c3",
+      "reviewed_sha256": "ba430b8c3c1ca1ac0f3a2261e987cfa383f620177bad51b0ec61795264d49f17",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "98a03b6c49700a4c59e0d65a2aa26dbe0008e4efcd816b60287eaa7dfeeeaab5",
+      "reviewed_sha256": "b1cf497ea274a9de7ec922f87125e969e1eb8936f21fcbbd2007d17ebbc2f0b1",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "caaffa023c7ede0dd2e6e95ca13cb57035e62bafb73e03931bf66d241f6de743",
+      "reviewed_sha256": "32d67ffa80adaf5c09c292c13d6268d78f92c11b9d025c6a73a4e62d2944dacc",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "1c0d884e6cea7f0784ef6bcdcfb268db627445403eccfafbd74ef4c7f6bc2d68",
+      "reviewed_sha256": "401d7a009f945307061666c5efa19764d8186ca454ec62304a8dbc97c1a633fd",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "eb3e6a129fa7c00dcd62ffefd3201c1c98e1d66bd36273451121fe4854bbe1fa",
+      "reviewed_sha256": "34890bfd5055fcc138f4b32dba5bc6f9ed309f54eb3e9fe8a8dfcdc45d3334b3",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "e2c1a7231468feed9e02951093428244eecb5a8017e105db060397fa0f1a85bf",
+      "reviewed_sha256": "bced139c0b796821c33125b865767fa7554cc84f9519090acf13d36c14d47d2d",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/courses/course.css": {
+      "previous_sha256": "8036ae5821f458bca0c84c6f9cb3a90fe0ae2880e4fdf5aeefd35bc47a7e9336",
+      "reviewed_sha256": "5fe9305d1d0c05945f5e9b63b8e9dab5ec77aa946c191f6d38cf4427da4ba257",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/index.html": {
+      "previous_sha256": "1555b47527c896808137c03eac9f17b909b19514a02c2c01589f7c4f88394653",
+      "reviewed_sha256": "777023c1dda8b227405e1729b90b0c42de335b8f56a7cbf8d989e736ff6959c7",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "c0b070f9a36188734bb58506667bab35fed1c86f574ac34faafcbccfc50b4500",
+      "reviewed_sha256": "9ac6f8b66d3bba464c2c161a0f71ddbf5895fa40934bf95bb52784700ca8145a",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "f605090a41b080d498cd780a017eddea8db8897e52481e75a42b5b54ea4daa6a",
+      "reviewed_sha256": "e933b527f215976a4a8724877da6de78cf8ff1963f14ff16e67d163a5692cea8",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "1ca2a75aff41ec8beda3a7202b529aa62cd4a5b06b658be6beaf3a31d79f1154",
+      "reviewed_sha256": "edd6503bcdcb05506b49eccc8389d38a522b9dacb85c31576c9273a4670b157e",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "9a7cf8dbd176c7b3b1427de49243f12ea06c34d3451700f79e64d3dadf86c84b",
+      "reviewed_sha256": "ae4111ee883c8f7e633b0dd8668f1905ce3bacc1d7d1507a73faa535d9b7ce53",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "d43809c85c7c7d5e6f45a9bfb7dc257f512f074a4ce099324f97adae296d7b4a",
+      "reviewed_sha256": "0fd421b0c1cf9b0ef4b6e18e66272765fae34d6f524bf5c17c492750faf130ce",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "e23835b5fe657ec3de9986888fd975827ede695f6ed93343aa668527103a7f36",
+      "reviewed_sha256": "69562c1a79609e482984bd43dee6a034d5c4078b3e96b62eb509a4dab081f708",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "51ef002b449bd9d4b2f0c7b40d9c6f82f4ecf280b51677f5913d695bf48af78f",
+      "reviewed_sha256": "396799a23914e6795c0fdb507e8fab735d7d5d800ba9541b724cca910f105c00",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "62fc2c8ff7fb59bdc94c35fec0ad8e4a3684fb746f7daee0a84ffe909d4c7710",
+      "reviewed_sha256": "2e08926005feebeceda44166520543b8db4afbcdb0381c7cfe485da53d958c1f",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "72b0a05bccf10c7b266ba11d35c5b77b53948ba0362be2ee0f868bc9db4906b0",
+      "reviewed_sha256": "46956af52c7be63118e854cb0b55f11178f4c1e3c80cb897ef3eddaf30ea5b85",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "69a7fbca24ac058da49bdfa8c91ebed03df5a7c3bfbcc6c6627495d8f0deddac",
+      "reviewed_sha256": "f1dedc3baac98750654ef073c3c92ec44a06b2e8268c0800513536a1fb0ec0e2",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "8b4128c48030ba0affd1ec24fe8b7bb8a3e91c48ff793944e9b3b4cf7a681ae3",
+      "reviewed_sha256": "48033b28916e5873efe8ea8d7d12b44be89c5fb3a226cb693f51ed7f4462db84",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "30ebeeb79a5b729b2b1e6824bc19b02a28ca2ecb1b745963f4d8f5ab613250fc",
+      "reviewed_sha256": "e24db21266c192722a4b15356302a4a04cc5781069c708bf0a071523d85aaeaf",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "20e78ba1ce8f71891b08d37d3c9de3a2e7395ee4635659e3bba90c21766d5e2a",
+      "reviewed_sha256": "a03837f79333c6fb3b34b45fd2a3e0a6f8c94504e21db297fc5e24d34850936a",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "797c083112f1399b3e868dff15abe7b83f3af5b0e9cf17773dc3642669788a07",
+      "reviewed_sha256": "b9c64c47043138f468d51ca20278b88739ec19c1f69007a1d5971ae41ef23408",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "eeccabf0d10cd8867d1a406bcc3c373f4017d42c0c616c07c8392c78abec6118",
+      "reviewed_sha256": "92a0aa380eb12b5bf0149b04f6be16b7f5ea7fd39e9ea5d50ae6f6ede41a13ab",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "0154fb48bc3b134ddf600ea206e14df922a9f720f27ae1e59dc074202de97a15",
+      "reviewed_sha256": "4bd3c28794715fc1bd969d9fa592dc92f5095735c26bf64cd8b2c0ccfae37e76",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "121805362641d73f3f03be558dc0b3e3b09862fbc1cb53625209f8bfbd15a5e4",
+      "reviewed_sha256": "fe8cf8c638ba4b3a8f9266827ebadf090eb623f5c4f1ff8c742a684a15df6a71",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "944ffa846f6cdb542c722fc0357e3cb0fc7a87629aeed2d0191f191023704351",
+      "reviewed_sha256": "4194aedb2301e850b42332a0e8e3f485d62d94e8b57f2faa28a02139be7d5b1e",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "5978e457b2aae233fb7bdb9d34bd45d9818edeb2aee4a4853e04d5c83a97a4cd",
+      "reviewed_sha256": "87ba63819b3ef8d200bd333179b85dc9259ab25352af80427cb86b6bc7ac0c7f",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "2ff3ac276778d262a176da19355477280d974cde797a953e89a724462012b266",
+      "reviewed_sha256": "0694cc130f0ca2403f25d147fe118feff50eb900b735e6a509fda6fcb86a560c",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "dccc5803fbea31611834bd11aca3497e22f1ed68907cae0a68794a54c81c89ef",
+      "reviewed_sha256": "406b8fde0bf0ad54421d0d6b01bcacdb8130bfcc5602dfbb9580476a9f97b7b4",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "d457aad8bfabd8dd6917d1563b2d3f9b8e39a1d485ff405b7896b9b57e984bec",
+      "reviewed_sha256": "890e89363613c4b972c2b5bd84b38372a36f5f66b4a23aab389ad7b127565720",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "e1be2ba2cfd9d67e78b9597989d5756f1da24f79acccd7e40821b384f61952a3",
+      "reviewed_sha256": "341660523124e384993d248c047f7e56354e38c64455068a55292f34a83c37f9",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "d4dc1487bb6a07f8fe85646c9673bca0d7544069fdfadcff3fa3ae7bb749e428",
+      "reviewed_sha256": "8b4ad8c942a7c75568def80bbfd70887c9bd954fbd211e5a30e2d310535d11d7",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "425b6e0b63cca7616f5e3fdc4bc84cc711f709c6d5e671128ccb2dc4d9dcaa7a",
+      "reviewed_sha256": "0de47e8ba5c9c378c2f61d382446241ce9ff32cc7c906839126e4c9055324786",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "a34016d0f7ff3951f7f4a992723e445a3a57623830a1467621b1010d51837f14",
+      "reviewed_sha256": "2f336c6d3d002d2094483901f605fd4bf60f2c77ba3c6a903edf04ca2c4df309",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "7b70a3206f404a2fac033cec7028ad9113cd798ee956f8f92d96620c38324e3b",
+      "reviewed_sha256": "5b2a982b404ebce40484cb1f2fbc0c321854ba0ec41e336064b7a0c1b28d57fd",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/reading-comfort.css": {
+      "previous_sha256": "f325ded6268ff2eedd5a173ad6a1a68f42b5c292dbdbeed46089b65eeeb9f101",
+      "reviewed_sha256": "4d588df25ecf97e7f76122160b93dc39586220b46518d0a703bdfd816755f479",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "5cd64162f1df95fca545c573f1e56179d0bb95e7baa2b184df86dd2a5bfcdf55",
+      "reviewed_sha256": "c7032f10c997872504bfb20d1d4531eb06c4c52cc28fe8e1636ade4262aef739",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "596072ee8e886ad92359917e477ffc7dc21d0db125d8b844a14def16212e9205",
+      "reviewed_sha256": "18f9fd5e919a43f7453a12fb35c3ed86cdb412b5ca0a15e26c4c89d66e76da7b",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "4208d2481ae2e05fb5295cd96960203f3b1d8bc16f21b0a0079523b33a6e2a00",
+      "reviewed_sha256": "f61662cf9ede1a8094eafdc87026e69610121e32391ce7c77ab5519be3c4704f",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "5d65968f4aa0ac5df09e7d75a50147082360b0d06de8e18a5f4336519225bd91",
+      "reviewed_sha256": "63a8a38d693fb6e4ccf1a56cf8db445c276a41b072b916eef4564288cbfde01b",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "0e8a0e086d4a5039ceae54a526e713d568e572e384fc0fcc34e81d8d2d2a8a19",
+      "reviewed_sha256": "d3babe886b8b6e05b3db696c5f89a9613d50325d6d7380d02a9994743d236845",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "dd3abca53606a5b3d3a434fdb2e1bfd15ad1872dfa664c3898f9a093709ab664",
+      "reviewed_sha256": "3e0659e6893bbf8ae6cc0a060e100d899d0eae878d50a0b3fdc815afa7e47178",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "2713a94e17936882c43dd136fc8ab435b15b32a020c612797dd7347048de3caa",
+      "reviewed_sha256": "be96d4c555e0d00b0efe642645c9729dc7873c335cf3c41f2d7b284bf0296b5a",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "76ffaebd32cc57857b2dc6d647279cf0fa8fd5bd048683b876b98ca43e75acdc",
+      "reviewed_sha256": "67bf33447286fdf676e8a5da1b42c75332725893b38afe62d89c0c3780aeaf30",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "a3b8de474fa199227cb7937771bdf9be3f64b18c13b88f740bb44cc239385177",
+      "reviewed_sha256": "950000f77875e321aec0a6892233727144f9b9fead6cd12073a4576058af28e8",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "91f3c0f5a7ff4dd6fc699cf489463987139b460c202b6a69f3fa5ed65138fb0d",
+      "reviewed_sha256": "0942a9dd749c96c21973f44c01f5ba4a46bc3cfba56cb7ece35f672334900328",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "c2ecd6677668845a3309d802b4e6317bef65761efcb1b161032a9998453e451e",
+      "reviewed_sha256": "5f1ad52a3ef4526ade4454fd8ecbf5ba561646573d3168bcb772083dfbc9bcf2",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "622da8d35e968188165d2bbfbc845464d2ad040a26836ccbfb4bacf9e01d2942",
+      "reviewed_sha256": "e5aeff6aec6b2d4aedef3e6acd94166acbb6d45f3a7a37cf22f851e4e223d731",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "03a857c525fa03cb30d5eb17c2afb60797f83e1259eb28a3f69d0ae52692066a",
+      "reviewed_sha256": "d1e4c776169ab78b1fcec0f312c11638827050deedb357e287b6658fb7add17c",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "23158c8ce12a1b9d01abb741dc9d7530bafec795384b30965d4441c4cb680dc0",
+      "reviewed_sha256": "5a8663926fd6e0f53a1a4a0513087f33af22520a9c2dacce86e548f887ed077f",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "44acf0453978ecc2dcf3046156397e735ee78b23205e1d7d76b5a0334ff72056",
+      "reviewed_sha256": "6032d01c15834972e6ae0ac7e8401f8daa008d0615a1c9ac7488398a53a4cd3a",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "cff2d498f9ffa4f274add0aeec08033ce590e81572d042f9be99fe9bcc64fe1c",
+      "reviewed_sha256": "9e7233516c57f0d761ec709565a97685a12f3752e211574a04569c522d6d662f",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "scripts/verify-reader-comfort.py": {
+      "previous_sha256": "5371912d3093a5b17e580d958c935a68bd26f98aebbcea0d2b7bbafce8a22de6",
+      "reviewed_sha256": "ab5bf37f631c935bffbc43a29eec4f48bee5ac5f03bdf6ded54358a1bbca7504",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    },
+    "src/course/course.css": {
+      "previous_sha256": "8036ae5821f458bca0c84c6f9cb3a90fe0ae2880e4fdf5aeefd35bc47a7e9336",
+      "reviewed_sha256": "5fe9305d1d0c05945f5e9b63b8e9dab5ec77aa946c191f6d38cf4427da4ba257",
+      "scope": "Add dark-mode eye-comfort diagram rendering across 257 SVGs, upgrade embedded in-chapter cinema player, promote 30s persona starter on homepage, unify resources filter with 6 featured episodes, and declutter interview hub with 10s oral openers."
+    }
+  },
+  "review_scope": {
+    "chapters": 82,
+    "reader_mastery_claims_added": 0
+  }
+}

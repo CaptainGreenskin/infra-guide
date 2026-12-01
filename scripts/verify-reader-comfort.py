@@ -168,6 +168,16 @@ def check(page, base: str, article: str, label: str) -> None:
             assert 'Pre-Norm 残差高速公路' in msim_title, (label, article, 'topic-exact decoder microsim', msim_title)
     if article in ('transformer-model', 'agent-runtime', 'rl-post-training'):
         assert page.locator('.chapter-video-card').is_visible(), (label, article, 'inline chapter video card')
+        assert page.locator('.chapter-video-card .cvc-poster-hook').count() == 1, (label, article, 'chapter video card plain hook preview')
+    if article == 'transformer-model':
+        dark_svg_filter = page.evaluate("""() => {
+            document.documentElement.classList.add('dark');
+            const el = document.querySelector('.doc-layout .article figure:not(.dw-figure) img[src*=".svg"]');
+            const flt = el ? getComputedStyle(el).filter : '';
+            document.documentElement.classList.remove('dark');
+            return flt;
+        }""")
+        assert 'invert' in dark_svg_filter, (label, article, 'dark-mode eye-comfort filter on SVG diagrams', dark_svg_filter)
     if article in ('transformer-model', 'agent-runtime'):
         adv = page.locator('.chapter-advanced-drawer > summary')
         assert adv.is_visible(), (label, article, 'advanced drawer summary visible')
@@ -275,6 +285,8 @@ def check_workbench(page, base: str, label: str) -> None:
     assert not page.evaluate('document.documentElement.scrollWidth > innerWidth'), (label, '/module/model-foundations/ overflow')
     # Check Interview 48-question bank, keyword search, flashcard controls & Search instant glossary hit
     page.goto(base + '/interview/', wait_until='networkidle')
+    assert page.locator('details.interview-guide-fold').count() == 1, (label, 'interview guide folded above the fold')
+    assert page.locator('.interview-core-lead').count() == 12, (label, '12 core interview cards have 10s oral opener')
     assert page.locator('.interview-bank-card').count() == 36, (label, '36 plain-Chinese interview bank cards')
     page.fill('[data-interview-search]', 'GRPO')
     grpo_hits = page.evaluate("[...document.querySelectorAll('.interview-card, .interview-bank-card')].filter(c => !c.hidden).length")
@@ -314,6 +326,7 @@ def check_workbench(page, base: str, label: str) -> None:
     assert not page.evaluate('document.documentElement.scrollWidth > innerWidth'), (label, '/roadmap/ai-training/ overflow')
     # Check Resources instant direction & search filter bar
     page.goto(base + '/resources/', wait_until='networkidle')
+    assert page.locator('.featured-episodes-strip .fes-card').count() == 6, (label, 'resources 6 featured must-watch episodes')
     assert page.locator('.resources-live-bar').is_visible(), (label, 'resources live bar')
     page.fill('.res-search-input', 'Transformer')
     tf_vis = page.evaluate("[...document.querySelectorAll('.resource-row')].filter(r => r.style.display !== 'none' && !r.hidden).length")

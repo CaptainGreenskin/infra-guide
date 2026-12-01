@@ -1163,7 +1163,40 @@ function exportStudyMarkdown(){
 function initInterviewEnhancements(signal){
  const filterBar=document.querySelector('.interview-filter');
  if(!filterBar||filterBar.querySelector('[data-interview-expand]'))return;
- document.querySelectorAll('.interview-bank-card,.interview-bank-subhead').forEach(el=>el.remove());
+ document.querySelectorAll('.interview-bank-card,.interview-bank-subhead,.interview-core-lead').forEach(el=>el.remove());
+
+ // Collapse tall meta-instructions above the fold into a sleek 1-line expandable guide while keeping all DOM links intact
+ const entrySec=document.querySelector('.interview-entry');
+ if(entrySec&&!entrySec.closest('details.interview-guide-fold')&&entrySec.parentNode){
+  const fold=document.createElement('details');
+  fold.className='interview-guide-fold';
+  const sum=document.createElement('summary');
+  sum.innerHTML='<span>🧭 <b>第一次准备面试？</b>点此展开「六步复习路线 · 腾讯/阿里/字节岗位重点 · 岗位覆盖对照表 · 模拟面试入口」</span><em>展开指南 ▾</em>';
+  const body=document.createElement('div');
+  body.className='igf-body';
+  entrySec.before(fold);
+  fold.append(sum,body);
+  const extras=[...document.querySelectorAll('main > details.interview-extra')];
+  body.append(entrySec,...extras);
+  signal?.addEventListener?.('abort',()=>{
+   if(fold.parentNode){
+    fold.before(entrySec,...extras);
+    fold.remove();
+   }
+  },{once:true});
+ }
+
+ // Surface a scannable 10-second oral opener on the 12 core interview cards
+ for(const coreCard of document.querySelectorAll('.interview-card')){
+  const firstDd=(coreCard.querySelector('details dd')?.textContent||'').trim();
+  const h3=coreCard.querySelector('h3');
+  if(firstDd&&h3&&!coreCard.querySelector('.interview-core-lead')){
+   const leadDiv=document.createElement('div');
+   leadDiv.className='ibc-intent interview-core-lead';
+   leadDiv.innerHTML='<b>⚡ 10 秒破题结论：</b><span>'+escapeHTML(firstDd)+'</span>';
+   h3.after(leadDiv);
+  }
+ }
 
  const bankQuestions=typeof interviewBankData==='object'&&Array.isArray(interviewBankData?.questions)?interviewBankData.questions:[];
  const savedChecks=readStore('cloudinfra-checks',{});
@@ -1582,7 +1615,7 @@ function initCollectionWorkbench(){
  collectionAbort?.abort();
  collectionAbort=new AbortController();
  const signal=collectionAbort.signal;
- document.querySelectorAll('.learning-workbench,.fullstack-atlas,.chapter-meta-badges,.outline-module-progress,.outline-controls,.stage-jump-rail,.labs-starter-shelf,.problem-triage-guide,.problem-meta-row,.interview-flashcard-tools,.flashcard-deck-panel,.interview-bank-card,.interview-bank-subhead,.decision-tree-hub,.workshop-coach-bar,.workshop-plain-guide,.role-sprint-banner,.resources-live-bar').forEach(el=>el.remove());
+ document.querySelectorAll('.learning-workbench,.fullstack-atlas,.chapter-meta-badges,.outline-module-progress,.outline-controls,.stage-jump-rail,.labs-starter-shelf,.problem-triage-guide,.problem-meta-row,.interview-flashcard-tools,.flashcard-deck-panel,.interview-bank-card,.interview-bank-subhead,.interview-core-lead,.decision-tree-hub,.workshop-coach-bar,.workshop-plain-guide,.role-sprint-banner,.resources-live-bar,.featured-episodes-strip').forEach(el=>el.remove());
  const path=documentPathname();
  const isHome=path==='/',isOutline=path==='/outline/',isRoadmap=path.startsWith('/roadmap/');
  const isLabs=path==='/labs/',isProblems=path==='/problems/',isInterview=path==='/interview/';
@@ -1590,7 +1623,15 @@ function initCollectionWorkbench(){
  const isWorkshop=path.startsWith('/interview/')&&!isInterview;
  if(isHome)initHomeInteractive(signal);
  const {done,inProgress,latest}=collectChapterStatus();
- if(isHome)initFullStackAtlas(document.getElementById('system-panorama'),done,signal);
+ if(isHome){
+  initFullStackAtlas(document.getElementById('system-panorama'),done,signal);
+  const atlasEl=document.querySelector('.fullstack-atlas'),finderEl=document.querySelector('.persona-finder');
+  if(atlasEl&&finderEl&&finderEl.parentNode){
+   const origParent=finderEl.parentNode,origNext=finderEl.nextSibling;
+   atlasEl.after(finderEl);
+   signal?.addEventListener?.('abort',()=>{if(origParent.isConnected)origParent.insertBefore(finderEl,origNext);},{once:true});
+  }
+ }
  if(isOutline)initFullStackAtlas(document.querySelector('.domain-panorama'),done,signal);
  if(isLabs)initLabsHub(done,inProgress,signal);
  if(isProblems){initProblemsHub(done,inProgress,signal);initDecisionTreeWidget(document.querySelector('.problem-triage-guide'),signal);}
@@ -1760,6 +1801,28 @@ function initResourcesHub(done,inProgress,signal){
  const rows=[...document.querySelectorAll('.resource-row')];
  if(!jumps||!rows.length||typeof jumps.after!=='function')return;
 
+ const collectionEl=document.querySelector('.collection');
+ collectionEl?.classList.add('has-live-resources-bar');
+ signal?.addEventListener?.('abort',()=>collectionEl?.classList.remove('has-live-resources-bar'),{once:true});
+
+ const banner=document.querySelector('.course-theater-banner');
+ if(banner&&!banner.querySelector('.featured-episodes-strip')){
+  const strip=document.createElement('div');
+  strip.className='featured-episodes-strip';
+  const picks=[
+   ['A01','AI 入门','一句话怎样变成模型输入','拿「吃·火锅」看懂词表编号与特征向量'],
+   ['A08','GPU 算子','FlashAttention 与分块省显存','留在芯片高速缓存当场算完免写巨表'],
+   ['A25','分布式训练','DDP 免同步梯度累积与跳步','拆 4 小锅前 3 锅本地攒梯度省 75% 通信'],
+   ['A18','强化学习','PPO 裁剪与 GRPO 组内比拼','砍掉评论家模型立省一半显存'],
+   ['C12','云原生共识','多数派提交与防双主脑裂','三台记账机断网凑满两票才落槌'],
+   ['G03','Agent 韧性','工具调用超时与唯一单号幂等','网络断联重发绝不重复扣第二次钱']
+  ];
+  strip.innerHTML='<div class="fes-label">🎬 <b>不知道先看哪一集？点开这 6 幕王牌动画立竿见影：</b></div><div class="fes-grid">'+picks.map(([id,tag,t,sub])=>
+   '<a class="fes-card" href="'+escapeHTML(hostedPath('/courses/#'+id+'/0'))+'"><div class="fes-top"><span>▶ '+escapeHTML(id)+'</span><em>'+escapeHTML(tag)+'</em></div><strong>'+escapeHTML(t)+'</strong><small>'+escapeHTML(sub)+'</small></a>'
+  ).join('')+'</div>';
+  banner.appendChild(strip);
+ }
+
  const rowMeta=rows.map(row=>{
   const chLinks=[...row.querySelectorAll('.path-links a[href*="/article/"]')];
   let readPrereq=0;
@@ -1776,7 +1839,10 @@ function initResourcesHub(done,inProgress,signal){
    }
   }
   const track=row.closest('.resource-track')?.id||'';
-  return {row,track,text:row.textContent.toLowerCase(),ready:chLinks.length>0&&readPrereq>0};
+  const metaText=(row.querySelector('.resource-meta')?.textContent||'');
+  const isZh=/中文|译文/.test(metaText);
+  const hasVideo=/视频|公开课|录像/.test(row.textContent);
+  return {row,track,isZh,hasVideo,text:row.textContent.toLowerCase(),ready:chLinks.length>0&&readPrereq>0};
  });
 
  const bar=document.createElement('div');
@@ -1784,12 +1850,16 @@ function initResourcesHub(done,inProgress,signal){
  bar.setAttribute('role','region');
  bar.setAttribute('aria-label','外部延伸资料按方向与关键词即时检索');
  const readyCount=rowMeta.filter(r=>r.ready).length;
+ const zhCount=rowMeta.filter(r=>r.isZh).length;
+ const vidCount=rowMeta.filter(r=>r.hasVideo).length;
  const countTrack=t=>rowMeta.filter(r=>r.track===t).length;
  bar.innerHTML='<div class="outline-filter-pills" role="group" aria-label="按技术方向与先修状态筛选">'+
-  '<button type="button" class="active" data-res-filter="all">全部方向 ('+rowMeta.length+')</button>'+
+  '<button type="button" class="active" data-res-filter="all">全部资料 ('+rowMeta.length+')</button>'+
   '<button type="button" data-res-filter="cloud">Cloud ('+countTrack('cloud')+')</button>'+
   '<button type="button" data-res-filter="ai">AI ('+countTrack('ai')+')</button>'+
   '<button type="button" data-res-filter="agent">Agent ('+countTrack('agent')+')</button>'+
+  '<button type="button" data-res-filter="zh">🇨🇳 中文友好 ('+zhCount+')</button>'+
+  '<button type="button" data-res-filter="video">🎥 含视频 ('+vidCount+')</button>'+
   (readyCount?'<button type="button" data-res-filter="ready">✓ 先修章已读 ('+readyCount+')</button>':'')+
   '</div>'+
   '<div class="outline-tools-right"><input type="search" class="outline-search res-search-input" placeholder="搜论文、公开课或技术词（如 Transformer、DDP、MCP）…" aria-label="即时搜索资料与视频"><button type="button" data-res-toolkit>🧮 速算尺</button><button type="button" data-open-glossary>术语词典</button></div>'+
@@ -1803,7 +1873,7 @@ function initResourcesHub(done,inProgress,signal){
   const filtering=mode!=='all'||q.length>0;
   let shown=0;
   for(const item of rowMeta){
-   const matchMode=mode==='all'||(mode==='ready'?item.ready:item.track===mode);
+   const matchMode=mode==='all'||(mode==='ready'?item.ready:mode==='zh'?item.isZh:mode==='video'?item.hasVideo:item.track===mode);
    const vis=matchMode&&(!q||item.text.includes(q));
    item.row.style.display=vis?'':'none';
    if(vis&&!item.row.hidden)shown++;
@@ -8880,10 +8950,11 @@ function initChapterVideoTheater(article,chapterId,injected,signal){
  article.querySelectorAll('.chapter-video-card').forEach(el=>el.remove());
 
  const isOv=/^S\d{2}$/.test(sceneId),isS3=/^[ACG](?:1[1-9]|[23]\d)$/.test(sceneId),isS2=/^[ACG](?:0[7-9]|10)$/.test(sceneId);
- const seasonLabel=isOv?'全景架构图解课':isS3?'第三季生产精讲课':isS2?'第二季进阶图解课':'第一季核心图解课';
+ const seasonLabel=isOv?'全景串讲动画课':isS3?'第三季生产精讲课':isS2?'第二季系统进阶课':'第一季入门核心课';
  const fullUrl=hostedPath('/courses/#'+sceneId+'/0');
  const embedUrl=hostedPath('/courses/?embed=1&autostart=1#'+sceneId+'/0');
  const h1Text=(article.querySelector('h1')?.textContent||'本章核心机制').trim();
+ const plainSub=(typeof plainChapterGuides==='object'&&plainChapterGuides?.[chapterId]?.subtitle||'').replace(/`/g,'').trim();
 
  const card=document.createElement('section');
  card.className='chapter-video-card';
@@ -8896,7 +8967,8 @@ function initChapterVideoTheater(article,chapterId,injected,signal){
   '<button type="button" class="cvc-poster" data-cvc-play aria-label="在本页直接播放 '+escapeHTML(sceneId)+' 配音动画视频课">'+
   '<span class="cvc-play-ring" aria-hidden="true">▶</span>'+
   '<span class="cvc-poster-title">'+escapeHTML(h1Text)+'</span>'+
-  '<span class="cvc-poster-sub">点击免跳转直接播放 · 真人感中文语音导讲 + 16:9 分步矢量动画 + 逐句同步字幕</span>'+
+  (plainSub?'<span class="cvc-poster-hook">💡 一眼看懂：'+escapeHTML(plainSub)+'</span>':'')+
+  '<span class="cvc-poster-sub">点击在当前页免跳转直接播放 · 真人感中文配音 + 16:9 流光动态图解 + 逐句大字幕</span>'+
   '</button></div>';
 
  card.querySelector('[data-cvc-play]')?.addEventListener('click',()=>{
@@ -9339,7 +9411,7 @@ function initUnifiedBookChapter(article,toolbar,signal){
   '<button type="button" class="chl-pill chl-star-btn'+(initStarred?' is-starred':'')+'" data-chl-star aria-pressed="'+initStarred+'">'+(initStarred?'⭐ 已收藏':'☆ 收藏本章')+'</button>'+
   '<button type="button" class="chl-pill chl-note-btn'+(existingNote.trim()?' has-note':'')+'" data-chl-note aria-expanded="false">'+(existingNote.trim()?'📝 已有笔记':'📝 随手笔记')+'</button>'+
   (hasSpeech?'<button type="button" class="chl-pill chl-listen-btn" data-chl-listen>🎧 听本章朗读</button>':'')+
-  (sceneId?'<a class="chl-pill" href="'+escapeHTML(hostedPath('/courses/#'+sceneId+'/0'))+'">🎬 3 分钟配音动画课（'+escapeHTML(sceneId)+'） ↗</a>':'')+
+  (sceneId?'<a class="chl-pill" href="'+escapeHTML(hostedPath('/courses/#'+sceneId+'/0'))+'" data-chl-video>🎬 3 分钟配音动画课（'+escapeHTML(sceneId)+'）</a>':'')+
   (labsEl?'<a class="chl-pill" href="'+escapeHTML(location.pathname+location.search+'#chapter-experiments')+'" data-chl-labs>🔬 本章可复现实验 ↓</a>':'')+
   '</div></div>'+
   '<div class="chapter-note-drawer" data-note-drawer hidden>'+
@@ -9370,6 +9442,16 @@ function initUnifiedBookChapter(article,toolbar,signal){
  inserted.push(bridge,lead);
 
  lead.addEventListener('click',e=>{
+  const vidLink=e.target.closest('[data-chl-video]');
+  if(vidLink&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey){
+   const vc=document.getElementById('chapter-video-lesson');
+   if(vc){
+    e.preventDefault();
+    vc.scrollIntoView({behavior:'smooth',block:'center'});
+    vc.querySelector('[data-cvc-play]')?.click();
+    return;
+   }
+  }
   const csm=e.target.closest('[data-csm-target]');
   if(!csm)return;
   const targetEl=document.getElementById(csm.dataset.csmTarget);

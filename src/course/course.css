@@ -1384,10 +1384,26 @@ body.recording .mobile-companion { display: none !important; }
 }
 
 html.is-embed body { height: 100vh; height: 100dvh; min-height: 0; overflow: hidden; }
-html.is-embed .course-header, html.is-embed .course-footer, html.is-embed #pilots, html.is-embed #record-mode, html.is-embed #visual-only, html.is-embed #notes-toggle { display: none !important; }
+html.is-embed .course-header,
+html.is-embed .course-footer,
+html.is-embed .stage-masthead,
+html.is-embed .stage-links,
+html.is-embed #step-nav,
+html.is-embed .player-dock .page-controls,
+html.is-embed .player-dock .dock-group:has(> #chapter-select),
+html.is-embed #dock-directory,
+html.is-embed #pilots,
+html.is-embed #record-mode,
+html.is-embed #visual-only,
+html.is-embed #notes-toggle { display: none !important; }
 html.is-embed .dock-group:has(> #pilots) { display: none !important; }
-html.is-embed .course-layout { padding: 6px 8px 50px; flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; }
-html.is-embed .player-dock { bottom: 5px; padding: 3px 8px; gap: 5px; }
+html.is-embed .stage-grid { top: 28px; bottom: 148px; left: 48px; right: 48px; gap: 14px; }
+html.is-embed .stage-left { padding: 14px 24px; gap: 10px; }
+html.is-embed .stage-title { font-size: 36px; grid-column: 1 / -1; }
+html.is-embed .cinema-plain-hook { font-size: 22.5px; padding: 8px 16px; }
+html.is-embed .narration-caption { font-size: 34px; padding: 11px 28px; }
+html.is-embed .course-layout { padding: 4px 6px 46px; flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: center; }
+html.is-embed .player-dock { bottom: 5px; padding: 3px 10px; gap: 6px; }
 html.is-embed .player-dock kbd { display: none; }
 
 @media print {
