@@ -2083,6 +2083,244 @@
         s += svgTxt(683, 174, '② 新节点持 epoch=2 读 Checkpoint#2 与幂等回执 → 从第 3 步无损接力 ✓', { size: 13, fill: C.sage, anchor: 'middle' });
         return s;
       }
+      if (key.startsWith('s3-ckpt-')) {
+        let s = svgBox(54, 64, 932, 156, { fill: '#131715', stroke: C.border, r: 14, sw: 1.6 });
+        s += svgBox(72, 84, 266, 116, { fill: '#171d1b', stroke: C.sky, r: 11, sw: 2 });
+        s += svgTxt(205, 110, '阶段 1: 亚秒级 D2H 快照 (<1s)', { size: 13.5, fill: C.sky, anchor: 'middle', weight: 700 });
+        s += svgTxt(205, 142, '五位一体: 权重+Adam+RNG+游标', { size: 12.5, fill: C.ink, anchor: 'middle' });
+        s += svgTxt(205, 172, '拷入锁页内存后 GPU 立即跑 k+1 步', { size: 12, fill: C.sage, anchor: 'middle' });
+        s += svgArrow(342, 142, 388, 142, C.sky, 2.5);
+        s += svgBox(392, 84, 276, 116, { fill: '#1a1d18', stroke: C.terracotta, r: 11, sw: 2 });
+        s += svgTxt(530, 110, '阶段 2: DCP 分片并行写临时目录', { size: 13.5, fill: C.terracotta, anchor: 'middle', weight: 700 });
+        s += svgTxt(530, 142, '各卡直写 ckpt-5000.tmp/shard_i', { size: 12.5, fill: C.ink, anchor: 'middle', mono: true });
+        s += svgTxt(530, 172, '消除 Rank 0 汇聚 OOM 与停工空转', { size: 12, fill: C.muted, anchor: 'middle' });
+        s += svgArrow(672, 142, 718, 142, C.sage, 2.5);
+        s += svgBox(722, 84, 244, 116, { fill: '#172119', stroke: C.sage, r: 11, sw: 2 });
+        s += svgTxt(844, 110, '全员 fsync + 原子切指针', { size: 13.5, fill: C.sage, anchor: 'middle', weight: 700 });
+        s += svgTxt(844, 142, '屏障收齐分片 → 1ms 切 latest', { size: 12.5, fill: C.ink, anchor: 'middle', mono: true });
+        s += svgTxt(844, 172, '任意时刻掉电永不损坏旧好档 ✓', { size: 12, fill: C.sage, anchor: 'middle' });
+        return s;
+      }
+      if (key.startsWith('s3-sched-')) {
+        let s = svgBox(54, 64, 932, 156, { fill: '#131715', stroke: C.border, r: 14, sw: 1.6 });
+        const isDead = key === 's3-sched-deadlock';
+        s += svgBox(74, 84, 280, 116, { fill: isDead ? '#261615' : '#17201b', stroke: isDead ? C.danger : C.sky, r: 11, sw: 2 });
+        s += svgTxt(214, 110, isDead ? '逐 Pod 零散调度死锁 ❌' : 'Kueue 整组原子准入 (Gang)', { size: 14, fill: isDead ? C.danger : C.sky, anchor: 'middle', weight: 700 });
+        s += svgTxt(214, 142, isDead ? 'Job A 抢 4 卡 · Job B 抢 4 卡' : 'minAvailable=8 凑齐才原子下发', { size: 12.5, fill: C.ink, anchor: 'middle', mono: !isDead });
+        s += svgTxt(214, 172, isDead ? '双双卡死在 NCCL 握手吞吐归零!' : '零半截占坑死锁 · 全员秒级会合 ✓', { size: 12, fill: isDead ? C.danger : C.sage, anchor: 'middle' });
+        s += svgArrow(358, 142, 404, 142, C.terracotta, 2.5);
+        s += svgBox(408, 84, 272, 116, { fill: '#191d1a', stroke: C.terracotta, r: 11, sw: 2 });
+        s += svgTxt(544, 110, 'MostAllocated 拓扑紧凑装箱', { size: 13.5, fill: C.terracotta, anchor: 'middle', weight: 700 });
+        s += svgTxt(544, 142, '碎任务集中填满前 2 台机', { size: 12.5, fill: C.ink, anchor: 'middle' });
+        s += svgTxt(544, 172, '保卫纯净 8 卡 NVLink 整机与同机架', { size: 12, fill: C.sage, anchor: 'middle' });
+        s += svgArrow(684, 142, 728, 142, C.sage, 2.5);
+        s += svgBox(732, 84, 234, 116, { fill: '#172119', stroke: C.sage, r: 11, sw: 2 });
+        s += svgTxt(849, 110, '夜间潮汐借卡 + 优雅抢占', { size: 13.5, fill: C.sage, anchor: 'middle', weight: 700 });
+        s += svgTxt(849, 142, 'SIGTERM 60s 宽限秒刷 DCP', { size: 12.5, fill: C.ink, anchor: 'middle', mono: true });
+        s += svgTxt(849, 172, '归还推理高峰 · 零损失续训 ✓', { size: 12, fill: C.sage, anchor: 'middle' });
+        return s;
+      }
+      if (key.startsWith('s3-ai21-')) {
+        let s = svgBox(54, 64, 932, 156, { fill: '#131715', stroke: C.border, r: 14, sw: 1.6 });
+        s += svgBox(74, 84, 276, 116, { fill: '#171d1b', stroke: C.sky, r: 11, sw: 2 });
+        s += svgTxt(212, 110, '字节级 BPE 子词词表', { size: 14, fill: C.sky, anchor: 'middle', weight: 700 });
+        s += svgTxt(212, 142, '高频词合并省序列 · 生僻字字节兜底', { size: 12.5, fill: C.ink, anchor: 'middle' });
+        s += svgTxt(212, 172, '按行号 O(1) 查表 · 同词梯度同位累加', { size: 12, fill: C.sage, anchor: 'middle' });
+        s += svgArrow(354, 142, 398, 142, C.terracotta, 2.5);
+        s += svgBox(402, 84, 268, 116, { fill: '#1c1916', stroke: C.terracotta, r: 11, sw: 2 });
+        s += svgTxt(536, 110, '首尾权重绑定 (Weight Tying)', { size: 13.5, fill: C.terracotta, anchor: 'middle', weight: 700 });
+        s += svgTxt(536, 142, '入口 Embedding 与出口 LM Head', { size: 12.5, fill: C.ink, anchor: 'middle' });
+        s += svgTxt(536, 172, '共用同一矩阵 W_e · 总梯度两端相加', { size: 12, fill: C.terracotta, anchor: 'middle', mono: true });
+        s += svgArrow(674, 142, 718, 142, C.sage, 2.5);
+        s += svgBox(722, 84, 244, 116, { fill: '#172119', stroke: C.sage, r: 11, sw: 2 });
+        s += svgTxt(844, 110, '错位一格对齐 + 补零掩码', { size: 13.5, fill: C.sage, anchor: 'middle', weight: 700 });
+        s += svgTxt(844, 142, 'x[0..T−2] 预测 y[1..T−1]', { size: 12.5, fill: C.ink, anchor: 'middle', mono: true });
+        s += svgTxt(844, 172, '补零位不计交叉熵分母 ✓', { size: 12, fill: C.sage, anchor: 'middle' });
+        return s;
+      }
+      if (key.startsWith('s3-ai22-')) {
+        let s = svgBox(54, 64, 932, 156, { fill: '#131715', stroke: C.border, r: 14, sw: 1.6 });
+        s += `<line x1="88" y1="94" x2="948" y2="94" stroke="${C.sage}" stroke-width="3"/>`;
+        s += svgTxt(520, 80, '残差恒等主干高速路 x + Δx（反向恒保 1.0× 保底梯度直通底层零衰减）', { size: 13, fill: C.sage, anchor: 'middle', weight: 700 });
+        s += svgBox(114, 116, 356, 86, { fill: '#171d1b', stroke: C.sky, r: 10, sw: 2 });
+        s += svgTxt(292, 142, '上半拍：Pre-RMSNorm → 因果注意力 → +', { size: 13.5, fill: C.sky, anchor: 'middle', weight: 700 });
+        s += svgTxt(292, 174, '仅沿单词元隐藏维归一化 · 跨位置零串扰', { size: 12.5, fill: C.ink, anchor: 'middle' });
+        s += svgArrow(474, 159, 538, 159, C.terracotta, 2.5);
+        s += svgBox(542, 116, 386, 86, { fill: '#1b1916', stroke: C.terracotta, r: 10, sw: 2 });
+        s += svgTxt(735, 142, '下半拍：Pre-RMSNorm → SwiGLU 门控前馈 → +', { size: 13.5, fill: C.terracotta, anchor: 'middle', weight: 700 });
+        s += svgTxt(735, 174, '(SiLU(xW_g) ⊙ xW_u) W_d 精细筛选单位置知识 ✓', { size: 12.5, fill: C.ink, anchor: 'middle', mono: true });
+        return s;
+      }
+      if (key.startsWith('s3-ai23-')) {
+        let s = svgBox(54, 64, 932, 156, { fill: '#131715', stroke: C.border, r: 14, sw: 1.6 });
+        s += svgBox(74, 84, 272, 116, { fill: '#221716', stroke: C.danger, r: 11, sw: 1.8 });
+        s += svgTxt(210, 110, '未融合碎算子链 (访存墙 ❌)', { size: 13.5, fill: C.danger, anchor: 'middle', weight: 700 });
+        s += svgTxt(210, 142, '乘 → 落 HBM → 激活 → 再读 HBM', { size: 12.5, fill: C.ink, anchor: 'middle' });
+        s += svgTxt(210, 172, 'CPU 启动间隙密布 · Tensor Core 空闲', { size: 12, fill: C.muted, anchor: 'middle' });
+        s += svgArrow(350, 142, 398, 142, C.sage, 2.8);
+        s += svgBox(402, 84, 564, 116, { fill: 'rgba(190,214,174,0.10)', stroke: C.sage, r: 11, sw: 2.2 });
+        s += svgTxt(684, 110, '片上 SRAM/寄存器算子融合 + CUDA Graph 连续整图派发', { size: 14.5, fill: C.sage, anchor: 'middle', weight: 700 });
+        s += svgTxt(684, 144, '1 次读入片上连续算完多步 → 推高算术强度 (FLOP/Byte) 爬上算力屋顶', { size: 13, fill: C.ink, anchor: 'middle' });
+        s += svgTxt(684, 174, '测量前必预热同步流 · 尾块加 mask 掩码填 0 / −∞ 严防越界 ✓', { size: 12.5, fill: C.terracotta, anchor: 'middle' });
+        return s;
+      }
+      if (key.startsWith('s3-ai24-')) {
+        let s = svgBox(54, 64, 932, 156, { fill: '#131715', stroke: C.border, r: 14, sw: 1.6 });
+        const tiers = [
+          ['① 机内 NVSwitch', '900 GB/s 全通', '锁死 TP≤8', C.sage],
+          ['② 同侧 PCIe/NUMA', '64 GB/s 就近', '禁跨槽绕行 QPI', C.sky],
+          ['③ GPUDirect RDMA', '400Gb 零拷贝', '绕过主机内存', C.terracotta],
+          ['④ 1:1 胖树交换网', '叶脊等价多路径', '跑 PP/DP 归约', C.lavender]
+        ];
+        tiers.forEach(([t1, t2, t3, col], idx) => {
+          const tx = 72 + idx * 228;
+          s += svgBox(tx, 84, 212, 116, { fill: '#171c19', stroke: col, r: 10, sw: 2 });
+          s += svgTxt(tx + 106, 110, t1, { size: 13.5, fill: col, anchor: 'middle', weight: 700 });
+          s += svgTxt(tx + 106, 142, t2, { size: 13, fill: C.ink, anchor: 'middle', mono: true });
+          s += svgTxt(tx + 106, 172, t3, { size: 12, fill: C.muted, anchor: 'middle' });
+          if (idx < 3) s += svgArrow(tx + 214, 142, tx + 226, 142, col, 2.2);
+        });
+        return s;
+      }
+      if (key.startsWith('s3-ai25-')) {
+        let s = svgBox(54, 64, 932, 156, { fill: '#131715', stroke: C.border, r: 14, sw: 1.6 });
+        s += svgTxt(520, 86, 'DDP 梯度累积 4 微批闭环：前 3 拍 no_sync 本地静默累加（省 75% 跨网通信）', { size: 14, fill: C.sky, anchor: 'middle', weight: 700 });
+        [['微批 1 · no_sync 🔒', '仅本地累加梯度', C.sky], ['微批 2 · no_sync 🔒', '仅本地累加梯度', C.sky], ['微批 3 · no_sync 🔒', '仅本地累加梯度', C.sky], ['微批 4 · 开闸归约 ✓', 'AllReduce + 验 Inf 更新', C.sage]].forEach(([m1, m2, col], idx) => {
+          const mx = 74 + idx * 228;
+          s += svgBox(mx, 106, 210, 94, { fill: idx === 3 ? '#172219' : '#161b19', stroke: col, r: 10, sw: idx === 3 ? 2.4 : 1.7 });
+          s += svgTxt(mx + 105, 136, m1, { size: 13, fill: col, anchor: 'middle', mono: true });
+          s += svgTxt(mx + 105, 168, m2, { size: 12, fill: C.ink, anchor: 'middle' });
+          if (idx < 3) s += svgArrow(mx + 212, 153, mx + 226, 153, idx === 2 ? C.sage : C.subtle, 2.2);
+        });
+        return s;
+      }
+      if (key.startsWith('s3-ai26-')) {
+        let s = svgBox(54, 64, 932, 156, { fill: '#131715', stroke: C.border, r: 14, sw: 1.6 });
+        [['① 多进程异步预取', '后台分词填满队列', C.sky], ['② 锁页内存双缓冲', 'Pinned DMA 重叠计算', C.terracotta], ['③ 序列紧凑打包', '块对角掩码防跨篇串味', C.lavender], ['④ 前台提交游标落盘', '断电精准续读零漏训 ✓', C.sage]].forEach(([p1, p2, col], idx) => {
+          const px = 72 + idx * 228;
+          s += svgBox(px, 84, 212, 116, { fill: '#171c19', stroke: col, r: 10, sw: 2 });
+          s += svgTxt(px + 106, 118, p1, { size: 13.5, fill: col, anchor: 'middle', weight: 700 });
+          s += svgTxt(px + 106, 158, p2, { size: 12.5, fill: C.ink, anchor: 'middle' });
+          if (idx < 3) s += svgArrow(px + 214, 142, px + 226, 142, col, 2.2);
+        });
+        return s;
+      }
+      if (key.startsWith('s3-ai27-')) {
+        let s = svgBox(54, 64, 932, 156, { fill: '#131715', stroke: C.border, r: 14, sw: 1.6 });
+        s += svgBox(74, 86, 218, 112, { fill: '#171e1b', stroke: C.sky, r: 11, sw: 2 });
+        s += svgTxt(183, 114, 'Node-0 (Rank 0, 1)', { size: 14, fill: C.sky, anchor: 'middle', mono: true });
+        s += svgTxt(183, 146, '3秒四整数探针握手', { size: 12.5, fill: C.ink, anchor: 'middle' });
+        s += svgTxt(183, 174, '共享盘写唯一运行口令', { size: 12, fill: C.sage, anchor: 'middle' });
+        s += svgArrow(296, 142, 366, 142, C.sage, 2.8);
+        s += svgBox(370, 86, 274, 112, { fill: '#1b1916', stroke: C.terracotta, r: 11, sw: 2 });
+        s += svgTxt(507, 114, '显式绑定高速物理网卡', { size: 14, fill: C.terracotta, anchor: 'middle', weight: 700 });
+        s += svgTxt(507, 146, 'NCCL_SOCKET_IFNAME=eth-rdma0', { size: 12, fill: C.ink, anchor: 'middle', mono: true });
+        s += svgTxt(507, 174, '避开 docker0/lo 死锁与慢网退化', { size: 12, fill: C.danger, anchor: 'middle' });
+        s += svgArrow(648, 142, 718, 142, C.sage, 2.8);
+        s += svgBox(722, 86, 244, 112, { fill: '#172119', stroke: C.sage, r: 11, sw: 2 });
+        s += svgTxt(844, 114, 'Node-1 (Rank 2, 3) 对拍', { size: 14, fill: C.sage, anchor: 'middle', mono: true });
+        s += svgTxt(844, 146, '回读共享口令 + 核对权重哈希', { size: 12.5, fill: C.ink, anchor: 'middle' });
+        s += svgTxt(844, 174, '异常联锁清场零残留进程 ✓', { size: 12, fill: C.sage, anchor: 'middle' });
+        return s;
+      }
+      if (key.startsWith('s3-ai28-')) {
+        let s = svgBox(54, 64, 932, 156, { fill: '#131715', stroke: C.border, r: 14, sw: 1.6 });
+        s += svgBox(74, 84, 284, 116, { fill: '#171d1b', stroke: C.sky, r: 11, sw: 2 });
+        s += svgTxt(216, 110, '诚实指标: 有效监督词元/秒', { size: 14, fill: C.sky, anchor: 'middle', weight: 700 });
+        s += svgTxt(216, 142, '剔除 Padding 补零泡沫与首步编译', { size: 12.5, fill: C.ink, anchor: 'middle' });
+        s += svgTxt(216, 172, '按全组最慢卡同步墙钟计时', { size: 12, fill: C.sage, anchor: 'middle' });
+        s += svgArrow(362, 142, 404, 142, C.terracotta, 2.5);
+        s += svgBox(408, 84, 276, 116, { fill: '#1b1916', stroke: C.terracotta, r: 11, sw: 2 });
+        s += svgTxt(546, 110, '单变量剥离三段瓶颈', { size: 14, fill: C.terracotta, anchor: 'middle', weight: 700 });
+        s += svgTxt(546, 142, '合成批查读盘 · 免同步查通信尾巴', { size: 12.5, fill: C.ink, anchor: 'middle' });
+        s += svgTxt(546, 172, '反向分桶重叠率 ≥ 85%', { size: 12, fill: C.terracotta, anchor: 'middle', mono: true });
+        s += svgArrow(688, 142, 728, 142, C.sage, 2.5);
+        s += svgBox(732, 84, 234, 116, { fill: '#172119', stroke: C.sage, r: 11, sw: 2 });
+        s += svgTxt(849, 110, '强扩展性价比拐点', { size: 14, fill: C.sage, anchor: 'middle', weight: 700 });
+        s += svgTxt(849, 142, '守住 ≥ 80% 扩展效率甜点', { size: 12.5, fill: C.ink, anchor: 'middle' });
+        s += svgTxt(849, 172, '计入存档与恢复总卡时账单 ✓', { size: 12, fill: C.sage, anchor: 'middle' });
+        return s;
+      }
+      if (key.startsWith('s3-ai29-') || key.startsWith('s3-ai30-') || key.startsWith('s3-cap-')) {
+        let s = svgBox(54, 64, 932, 156, { fill: '#131715', stroke: C.border, r: 14, sw: 1.6 });
+        const steps4 = key.startsWith('s3-ai30-')
+          ? [['① Indexed Job 成组', '设备插件独占整卡', C.sky], ['② Headless 无头寻址', '直连 pod-0 会合端口', C.terracotta], ['③ /dev/shm 内存卷', '突破 64MB 防总线崩', C.lavender], ['④ 联锁换机续训', '自动挂最新存档恢复 ✓', C.sage]]
+          : key.startsWith('s3-cap-')
+          ? [['① 5s 拓扑冒烟探针', '验 RDMA 与 16Ψ 预算', C.sky], ['② 零饥饿预取流水', '跨卡对齐全局词元分母', C.terracotta], ['③ 猎杀 12 号降频慢卡', '按集合序号破超时假象', C.danger], ['④ 强杀重拉对拍签收', 'Loss 偏差 < 1e-6 ✓', C.sage]]
+          : [['① 不可变三元组预检', '锁镜像数据摘要与幂等键', C.sky], ['② 递增轮次 Attempt', '先围栏清旧再拉新轮', C.terracotta], ['③ 故障自动分诊台', '配置错秒停 · 坏卡封锁', C.lavender], ['④ 原子存档全血缘', '绑定评测卡直通上线 ✓', C.sage]];
+        steps4.forEach(([h1, h2, col], idx) => {
+          const bx = 72 + idx * 228;
+          s += svgBox(bx, 84, 212, 116, { fill: '#171c19', stroke: col, r: 10, sw: 2 });
+          s += svgTxt(bx + 106, 118, h1, { size: 13.5, fill: col, anchor: 'middle', weight: 700 });
+          s += svgTxt(bx + 106, 158, h2, { size: 12.5, fill: C.ink, anchor: 'middle' });
+          if (idx < 3) s += svgArrow(bx + 214, 142, bx + 226, 142, col, 2.2);
+        });
+        return s;
+      }
+      if (key.startsWith('s3-k8s-')) {
+        let s = svgBox(54, 64, 932, 156, { fill: '#131715', stroke: C.border, r: 14, sw: 1.6 });
+        [['① API Server 唯一大门', 'AuthN/RBAC/Admission', C.sky], ['② etcd Raft 权威账本', '落盘推进 resourceVersion', C.terracotta], ['③ Informer + Scheduler', '水平触发调谐 & 过滤打分', C.lavender], ['④ Kubelet 节点落地', 'CRI/CNI/CSI + 就绪接流 ✓', C.sage]].forEach(([k1, k2, col], idx) => {
+          const kx = 72 + idx * 228;
+          s += svgBox(kx, 84, 212, 116, { fill: '#171c19', stroke: col, r: 10, sw: 2 });
+          s += svgTxt(kx + 106, 118, k1, { size: 13.5, fill: col, anchor: 'middle', weight: 700 });
+          s += svgTxt(kx + 106, 158, k2, { size: 12, fill: C.ink, anchor: 'middle', mono: idx === 3 });
+          if (idx < 3) s += svgArrow(kx + 214, 142, kx + 226, 142, col, 2.2);
+        });
+        return s;
+      }
+      if (key.startsWith('s3-obs-')) {
+        let s = svgBox(54, 64, 932, 156, { fill: '#131715', stroke: C.border, r: 14, sw: 1.6 });
+        s += svgBox(74, 84, 274, 116, { fill: '#231716', stroke: C.danger, r: 11, sw: 1.8 });
+        s += svgTxt(211, 110, '两大致命监控反模式 ❌', { size: 13.5, fill: C.danger, anchor: 'middle', weight: 700 });
+        s += svgTxt(211, 142, '1. 对单机 P99 再次求 avg 漏报灾难', { size: 12, fill: C.ink, anchor: 'middle' });
+        s += svgTxt(211, 172, '2. 把 user_id 塞标签炸穿内存基数', { size: 12, fill: C.danger, anchor: 'middle' });
+        s += svgArrow(352, 142, 398, 142, C.sage, 2.6);
+        s += svgBox(402, 84, 564, 116, { fill: 'rgba(190,214,174,0.10)', stroke: C.sage, r: 11, sw: 2.2 });
+        s += svgTxt(684, 110, '生产标准：Histogram 分桶聚合 P99 + Exemplar 直跳慢 Trace', { size: 14, fill: C.sage, anchor: 'middle', weight: 700 });
+        s += svgTxt(684, 144, 'sum(rate(bucket)) 重算真实全站尾延迟 · 标签严守有界枚举集', { size: 13, fill: C.ink, anchor: 'middle', mono: true });
+        s += svgTxt(684, 174, 'Collector 尾部智能采样：100% 留存报错与慢跨度，常规流量抽 1% ✓', { size: 12.5, fill: C.terracotta, anchor: 'middle' });
+        return s;
+      }
+      if (key.startsWith('s3-iac-')) {
+        let s = svgBox(54, 64, 932, 156, { fill: '#131715', stroke: C.border, r: 14, sw: 1.6 });
+        [['① Git 唯一声明源', 'Diff Plan 双人预审', C.sky], ['② 远端加密 tfstate', '强一致互斥锁防并发踩坏', C.terracotta], ['③ GitOps 拉取巡检', '秒抓手工漂移自动自愈', C.lavender], ['④ git revert 时光机', '一键确定性全栈回滚 ✓', C.sage]].forEach(([g1, g2, col], idx) => {
+          const gx = 72 + idx * 228;
+          s += svgBox(gx, 84, 212, 116, { fill: '#171c19', stroke: col, r: 10, sw: 2 });
+          s += svgTxt(gx + 106, 118, g1, { size: 13.5, fill: col, anchor: 'middle', weight: 700 });
+          s += svgTxt(gx + 106, 158, g2, { size: 12.5, fill: C.ink, anchor: 'middle' });
+          if (idx < 3) s += svgArrow(gx + 214, 142, gx + 226, 142, col, 2.2);
+        });
+        return s;
+      }
+      if (key.startsWith('s3-dr-') || key.startsWith('s3-srv-')) {
+        let s = svgBox(54, 64, 932, 156, { fill: '#131715', stroke: C.border, r: 14, sw: 1.6 });
+        s += svgBox(74, 84, 214, 116, { fill: '#261615', stroke: C.danger, r: 11, sw: 2 });
+        s += svgTxt(181, 112, 'AZ-1 光纤断网演练 ⚡', { size: 13.5, fill: C.danger, anchor: 'middle', weight: 700 });
+        s += svgTxt(181, 144, '流量秒级摘除切走', { size: 12.5, fill: C.ink, anchor: 'middle' });
+        s += svgTxt(181, 172, '平时严守水位 ≤ 55%', { size: 12, fill: C.sage, anchor: 'middle', mono: true });
+        s += svgArrow(292, 142, 342, 142, C.sage, 2.6);
+        s += svgBox(346, 84, 304, 116, { fill: '#17211a', stroke: C.sage, r: 11, sw: 2 });
+        s += svgTxt(498, 112, 'AZ-2 + AZ-3 双区稳接 100% 流量 ✓', { size: 13.5, fill: C.sage, anchor: 'middle', weight: 700 });
+        s += svgTxt(498, 144, '网关 Deadline + 舱壁连接池 + 10%重试帽', { size: 12.5, fill: C.ink, anchor: 'middle' });
+        s += svgTxt(498, 172, 'preStop 优雅摘流零 502 · 非核心柔性降级', { size: 12, fill: C.terracotta, anchor: 'middle' });
+        s += svgArrow(654, 142, 700, 142, C.terracotta, 2.5);
+        s += svgBox(704, 84, 262, 116, { fill: '#191c18', stroke: C.terracotta, r: 11, sw: 2 });
+        s += svgTxt(835, 112, 'RPO / RTO 与 5 分钟止血', { size: 13.5, fill: C.terracotta, anchor: 'middle', weight: 700 });
+        s += svgTxt(835, 144, '14.4× 燃烧率告警 → 先回滚止血', { size: 12.5, fill: C.ink, anchor: 'middle' });
+        s += svgTxt(835, 172, '常态化备份还原与断网演练 ✓', { size: 12, fill: C.sage, anchor: 'middle' });
+        return s;
+      }
+      if (key.startsWith('s3-eval-')) {
+        let s = svgBox(54, 64, 932, 156, { fill: '#131715', stroke: C.border, r: 14, sw: 1.6 });
+        [['① 确定性桩黄金考卷', '百道真实故障场景回归', C.sky], ['② 中间过程轨迹断言', '必经核验步 + 零越权乱调', C.terracotta], ['③ 逐句反向核验引用', '[doc#sec] 真存在且现行有效', C.lavender], ['④ 四维帕累托门禁', '准确·安全·P95·Token成本 ✓', C.sage]].forEach(([e1, e2, col], idx) => {
+          const ex = 72 + idx * 228;
+          s += svgBox(ex, 84, 212, 116, { fill: '#171c19', stroke: col, r: 10, sw: 2 });
+          s += svgTxt(ex + 106, 118, e1, { size: 13.5, fill: col, anchor: 'middle', weight: 700 });
+          s += svgTxt(ex + 106, 158, e2, { size: 12, fill: C.ink, anchor: 'middle' });
+          if (idx < 3) s += svgArrow(ex + 214, 142, ex + 226, 142, col, 2.2);
+        });
+        return s;
+      }
       return '';
     };
     const bespokeStage = renderBespokeS3Stage();

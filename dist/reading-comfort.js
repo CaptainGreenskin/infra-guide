@@ -291,7 +291,19 @@ const beginnerGlossary=[
  ['Kafka',3,'基于分区顺序追加日志（Partitioned Log）的高吞吐流平台：消息落盘不随消费即删，支持多消费者组按位点（Offset）独立并发读取与历史重放。','message-delivery',1],
  ['约束解码',7,'结构化输出硬护栏（Constrained Decoding / XGrammar）：每步解码前用有限状态机（FSM）按 JSON Schema 动态掩码屏蔽违规词元，100% 保证工具参数语法合法。','agent-runtime',1],
  ['Subagent',7,'子智能体上下文隔离：主智能体遇到海量文件检索或独立子任务时派生拥有干净独立上下文窗口的子代理执行，只把精炼结论传回主对话防窗口污染。','agent-runtime',1],
- ['Computer Use',7,'视觉与图形界面操控智能体：在受控虚拟桌面或无头浏览器沙箱中通过“截图感知 → 坐标点击/键入 → 状态校验”闭环操作无 API 的传统软件与网页。','agent-runtime',1]
+ ['Computer Use',7,'视觉与图形界面操控智能体：在受控虚拟桌面或无头浏览器沙箱中通过“截图感知 → 坐标点击/键入 → 状态校验”闭环操作无 API 的传统软件与网页。','agent-runtime',1],
+ ['延迟工具双网关',7,'规模化工具暴露范式（search_tools + execute_tool）：顶层仅常驻少数核心工具与统一执行网关，按需检索完整参数说明书而不动态改写顶层声明，稳守推理前缀 KV 缓存命中率。','mcp-protocol',1],
+ ['工具可见性投影',7,'将工具箱严格拆分为“已注册、本轮可见、顶层常驻、获准执行”四态：搜到工具说明书只代表信息披露，每次调用仍须回到统一执行器重判权限。','mcp-protocol',1],
+ ['多阶段上下文压缩',7,'长程会话瘦身机制：先定点折叠超长旧工具输出，再归档早期轮次；严格区分可回落的“当前窗口占用”与单调递增的“任务累计消耗”双账本。','agent-memory',1],
+ ['成对调用裁剪',7,'压缩或裁剪对话历史时，强制将工具调用请求（tool_use）与工具返回结果（tool_result）成对同留或同裁，严防半截孤儿块引发下游模型接口报 400 协议错。','agent-memory',1],
+ ['原话证据提取',7,'自动沉淀跨会话长期记忆时，强制绑定用户原话片段而非保存模型的猜测总结，检索前先过租户与未撤回硬资格过滤，杜绝脑补幻觉滚雪球自证。','agent-memory',1],
+ ['陈旧证据失效',7,'测试或构建绿灯证据必须绑定当时的精确工作树哈希；一旦后续发生哪怕一行代码或配置改动，旧验证证据立即自动标为陈旧（Stale）强制重验。','agent-runtime',1],
+ ['完成门禁',7,'宿主在将模型最终完工回复推送用户前执行的硬核拦截检查：核验无挂起子任务、无陈旧测试证据、无偷勾计划项，并严格区分完成、停止与预算耗尽终态。','agent-runtime',1],
+ ['滚动滑窗脱敏',7,'流式输出隐私保护机制：维护略长于敏感模式前缀的保留窗口（Holdback Buffer），防止手机号或密钥被流式分块从中间劈开导致逐块正则漏检泄密。','agent-runtime',1],
+ ['子智能体权限衰减',7,'派生子智能体时遵循窄上下文契约（禁复制全量父历史）与权限求交单调衰减（父有效权限 ∩ 子角色上限），父级中途降权时实时联动吊销在途子代理权限。','durable-workflows',1],
+ ['迟到句柄回收',7,'异步取消竞态防护（Late Handle Reaper）：在子进程或沙箱创建完成瞬间原子检查任务取消墓碑位，当场销毁取消后才诞生的迟到句柄，消灭孤儿泄漏进程。','agent-sandbox',1],
+ ['跨域授权隔离',7,'按执行通道、目标域名与动作类别隔离授权：终端联网、带登录态无头浏览器与外部 MCP 绝不互相借用联网批条，且只读模式硬上限压倒一切局部放行规则。','agent-security',1],
+ ['快照游标重连',7,'流式长任务断线重连协议：下发带精确事件水位序号（snapshot_seq）的状态快照，再无缝推送大于该水位的增量事件流，实现刷新与跨端漫游不重不漏。','agent-recovery',1]
 ];
 const beginnerGlossaryMap=new Map(beginnerGlossary.map(([term,cat,def,ch,inline])=>[term,{term,cat,category:beginnerGlossaryCategories[cat],def,ch,inline}]));
 const inlineGlossaryTerms=beginnerGlossary.filter(x=>x[4]).map(x=>x[0]).sort((a,b)=>b.length-a.length);
@@ -21743,6 +21755,182 @@ function initChapterMasteryCard(article,chapterId,injected,signal){
 }
 
 let sharedBackToTopBtn=null;
+function mountLiveChapterCalculator(slot,profile,signal){
+ if(!slot)return;
+ const specs={
+  'agent-gateway':{
+   title:'⚡ 亲手拨动参数算账：工具暴露策略 vs 前缀 KV 缓存（Prefix Cache）真实成本',
+   groups:[
+    ['tools','接入工具总数',[['30','30 个工具'],['150','150 个工具'],['400','400 个企业 MCP 工具']],'400'],
+    ['turns','任务对话轮数',[['8','8 轮短排障'],['20','20 轮常规任务'],['40','40 轮长程编码']],'20'],
+    ['mode','工具投影架构',[['all','❌ 全量塞进顶层 tools'],['dynamic','⚠️ 搜后动态改写顶层 tools'],['gateway','✅ 核心常驻 + search/execute 双网关']],'gateway']
+   ],
+   compute(st){
+    const nTools=Number(st.tools),turns=Number(st.turns),mode=st.mode;
+    const histAvg=14000; // average growing conversation tokens per turn
+    const fullSchema=nTools*240;
+    let topSchema=fullSchema,cacheHit=0.88,extraLookup=0;
+    if(mode==='all'){topSchema=fullSchema;cacheHit=0.85;}
+    else if(mode==='dynamic'){topSchema=Math.min(fullSchema,3200+Math.round(nTools*28));cacheHit=0.26;extraLookup=1800;}
+    else{topSchema=2400;cacheHit=0.92;extraLookup=2200;}
+    // Cached prefix tokens typically bill/compute at ~10% effective cost vs uncached prefill
+    const perTurnRaw=topSchema+histAvg;
+    const effPerTurn=Math.round(perTurnRaw*(1-cacheHit*0.9))+Math.round(extraLookup/Math.max(1,turns/3));
+    const totalEffK=Math.round((effPerTurn*turns)/1000);
+    const baselineAllK=Math.round(((fullSchema+histAvg)*(1-0.85*0.9)*turns+fullSchema*1.2)/1000);
+    const dynamicBreakK=Math.round(((Math.min(fullSchema,6000)+histAvg)*(1-0.26*0.9)*turns)/1000);
+    const verdict=mode==='gateway'
+     ?'🟢 架构最优：顶层声明恒定仅 '+topSchema.toLocaleString()+' 词元，跨 '+turns+' 轮稳守 '+Math.round(cacheHit*100)+'% 前缀 KV 缓存命中，且经统一网关重验权限！'
+     :mode==='dynamic'
+     ?'🟠 隐形踩坑：每搜到新工具就动态改写顶层 tools，直接击穿前缀缓存（命中跌至 '+Math.round(cacheHit*100)+'%），'+turns+' 轮被迫反复重算历史上下文！'
+     :'🔴 严重超支：每轮携带 '+fullSchema.toLocaleString()+' 声明词元挤占窗口、稀释注意力，首轮预填充极慢且误调工具率飙升！';
+    return {
+     metrics:[
+      ['每轮顶层声明体积',topSchema.toLocaleString()+' 词元'],
+      ['前缀 KV 缓存命中率',Math.round(cacheHit*100)+'%'],
+      [turns+' 轮折算有效预填充账单',totalEffK.toLocaleString()+' K 词元'],
+      ['对照：动态改写击穿缓存账单',dynamicBreakK.toLocaleString()+' K 词元']
+     ],
+     pct:Math.min(100,Math.max(8,Math.round((totalEffK/Math.max(baselineAllK,dynamicBreakK,1))*100))),
+     tone:mode==='gateway'?'good':mode==='dynamic'?'warn':'bad',
+     verdict
+    };
+   }
+  },
+  'vram-train':{
+   title:'⚡ 亲手拨动参数算账：大模型训练 / 分片 / 强化学习（PPO vs GRPO）单卡显存账本',
+   groups:[
+    ['b','模型参数规模',[['7','7B 模型'],['14','14B 模型'],['32','32B 模型'],['70','70B 模型']],'7'],
+    ['mode','并行与训练范式',[['infer','推理 FP16 (2Ψ)'],['adam','全参预训练 (16Ψ)'],['zero3','8卡 ZeRO-3 / FSDP'],['ppo','经典 PPO 四模型 (36Ψ)'],['grpo','GRPO 去价值网 (18Ψ)']],'ppo']
+   ],
+   compute(st){
+    const psi=Number(st.b),m=st.mode;
+    let steady=2*psi,act=Math.round(psi*0.35*10)/10,note='';
+    if(m==='infer'){steady=2*psi;act=Math.max(2,Math.round(psi*0.25));note='仅权重 + 基础键值缓存';}
+    else if(m==='adam'){steady=16*psi;act=Math.max(4,Math.round(psi*0.6));note='权重2Ψ + 梯度2Ψ + FP32主权重与动量12Ψ';}
+    else if(m==='zero3'){steady=Math.round((16*psi/8)*10)/10;act=Math.max(4,Math.round(psi*0.55));note='8 卡均摊 16Ψ 稳态，保留单卡前向激活缓冲';}
+    else if(m==='ppo'){steady=36*psi;act=Math.max(8,Math.round(psi*0.8));note='Actor(16Ψ) + Critic(16Ψ) + Ref(2Ψ) + Reward(2Ψ)';}
+    else{steady=18*psi;act=Math.max(8,Math.round(psi*0.85));note='砍掉 16Ψ Critic 与 2Ψ Reward，同题组采样自构优势';}
+    const total=Math.round((steady+act)*10)/10;
+    const min80=Math.max(1,Math.ceil(total/72));
+    const verdict=total<=22
+     ?'🟢 单张消费级 24GB 显卡即可装下（'+note+'）。'
+     :total<=74
+     ?'🟢 单张数据中心 80GB 显卡可稳跑（'+note+'）。'
+     :'🔴 单卡峰值达 '+total+' GB 超出 80GB 上限！至少需 '+min80+' 张 80GB 显卡开启分片/卸载（'+note+'）。';
+    return {
+     metrics:[
+      ['稳态模型与优化器占用',steady+' GB'],
+      ['激活与运行缓冲预留',act+' GB'],
+      ['单卡若不切分总峰值',total+' GB'],
+      ['建议 80GB 显卡最少张数',min80+' 张']
+     ],
+     pct:Math.min(100,Math.round((total/80)*100)),
+     tone:total<=74?'good':total<=160?'warn':'bad',
+     verdict
+    };
+   }
+  },
+  'kv-serving':{
+   title:'⚡ 亲手拨动参数算账：注意力架构（MHA / GQA / MLA）与在线并发容量对比',
+   groups:[
+    ['arch','模型与注意力架构',[['mha','70B 传统 MHA'],['gqa','70B GQA (8×压缩)'],['mla','70B 级 MLA (潜在压缩)']],'gqa'],
+    ['ctx','单请求上下文长度',[['4','4K 词元'],['32','32K 长文档'],['128','128K 超长窗口']],'32'],
+    ['prec','KV 缓存精度',[['2','FP16 / BF16 (2B)'],['1','FP8 量化 (1B)']],'2']
+   ],
+   compute(st){
+    const ctxK=Number(st.ctx),bytes=Number(st.prec),arch=st.arch;
+    // 70B: 80 layers, d=8192 -> MHA 2*80*8192 = 1.31MB/tok @2B; GQA 8x = 0.164MB/tok @2B; MLA ~ 0.045MB/tok @2B
+    const perTokMB2B=arch==='mha'?2.5:arch==='gqa'?0.3125:0.09;
+    const singleGB=Math.round((ctxK*1024*perTokMB2B*(bytes/2)/1024)*100)/100;
+    const poolGB=96; // 4x80G=320G minus ~140G weights & runtime = ~160G, take 2x80G FP8/4x80G BF16 usable 96GB KV pool
+    const pagedConc=Math.max(1,Math.floor((poolGB*0.95)/Math.max(0.05,singleGB)));
+    const naiveConc=Math.max(1,Math.floor((poolGB*0.38)/Math.max(0.05,singleGB)));
+    const verdict=singleGB>32
+     ?'🔴 单条请求 KV 就吞掉 '+singleGB+' GB！必须升级 GQA / MLA 压缩或开启 FP8 KV 量化。'
+     :'🟢 单条请求仅占 '+singleGB+' GB：配合 PagedAttention 零碎片分页，96GB 缓存池可同时服务约 '+pagedConc+' 路长请求（传统连续预留仅 '+naiveConc+' 路）！';
+    return {
+     metrics:[
+      ['单请求 KV 缓存体积',singleGB+' GB'],
+      ['PagedAttention 并发上限',pagedConc+' 路并发'],
+      ['传统连续预留并发上限',naiveConc+' 路并发'],
+      ['分页 + 架构吞吐增益',Math.max(1,Math.round((pagedConc/naiveConc)*10)/10)+'×']
+     ],
+     pct:Math.min(100,Math.max(6,Math.round((singleGB/48)*100))),
+     tone:singleGB<=8?'good':singleGB<=24?'warn':'bad',
+     verdict
+    };
+   }
+  },
+  'cloud-capacity':{
+   title:'⚡ 亲手拨动参数算账：突发洪峰排队积压、扩容冷启动与跨可用区安全水位',
+   groups:[
+    ['qps','突发到达流量 (旧容量 120/s)',[['180','180 QPS'],['300','300 QPS'],['480','480 QPS']],'180'],
+    ['boot','新副本冷启动就绪耗时',[['20','20s 极速轻量镜像'],['60','60s 常规预热'],['120','120s 重型加载']],'120'],
+    ['az','同城可用区数量',[['2','双可用区 (2 AZ)'],['3','三可用区 (3 AZ)'],['4','四可用区 (4 AZ)']],'3']
+   ],
+   compute(st){
+    const qIn=Number(st.qps),tBoot=Number(st.boot),nAz=Number(st.az);
+    const backlog=(qIn-120)*tBoot;
+    const newCap=Math.round(qIn*1.25);
+    const drainSec=Math.ceil(backlog/Math.max(1,newCap-qIn));
+    const safeWater=Math.round(((nAz-1)/nAz)*0.85*100);
+    const verdict=backlog>10000
+     ?'🔴 冷启动 '+tBoot+'s 期间攒下 '+backlog.toLocaleString()+' 笔巨量积压！必须缩短镜像启动耗时、提前预热并配队列上限防超时雪崩。'
+     :'🟢 峰值积压控制在 '+backlog.toLocaleString()+' 笔，扩容至 '+newCap+' QPS 后约 '+drainSec+'s 清空积压；'+nAz+' 可用区日常 CPU 水位请严控 ≤ '+safeWater+'% 以防单区断电过载。';
+    return {
+     metrics:[
+      ['冷启动空窗期峰值积压',backlog.toLocaleString()+' 笔请求'],
+      ['扩至 '+newCap+'/s 后排空耗时',drainSec+' 秒'],
+      [nAz+' 区容灾日常安全水位','≤ '+safeWater+'%'],
+      ['99.95% 月度故障预算','21.6 分钟']
+     ],
+     pct:Math.min(100,Math.max(10,Math.round((backlog/20000)*100))),
+     tone:backlog<=4000?'good':backlog<=12000?'warn':'bad',
+     verdict
+    };
+   }
+  }
+ };
+ const cfg=specs[profile];
+ if(!cfg)return;
+ const state={};
+ for(const [gk,,opts,def] of cfg.groups)state[gk]=def||opts[0][0];
+ const box=document.createElement('div');
+ box.className='live-calc-box';
+ box.innerHTML='<div class="lcb-title">'+escapeHTML(cfg.title)+'</div>'+
+  '<div class="lcb-controls">'+cfg.groups.map(([gk,gLabel,opts])=>
+   '<div class="lcb-group"><span>'+escapeHTML(gLabel)+'</span><div class="lcb-pills">'+
+   opts.map(([val,lbl])=>'<button type="button" data-lcb-k="'+escapeHTML(gk)+'" data-lcb-v="'+escapeHTML(val)+'">'+escapeHTML(lbl)+'</button>').join('')+
+   '</div></div>'
+  ).join('')+'</div>'+
+  '<div class="lcb-meter"><i data-lcb-bar></i></div>'+
+  '<div class="lcb-metrics" data-lcb-metrics></div>'+
+  '<p class="lcb-verdict" data-lcb-verdict></p>';
+ function renderCalc(){
+  box.querySelectorAll('[data-lcb-k]').forEach(btn=>{
+   const on=state[btn.dataset.lcbK]===btn.dataset.lcbV;
+   btn.classList.toggle('is-on',on);
+   btn.setAttribute('aria-pressed',String(on));
+  });
+  const res=cfg.compute(state);
+  const bar=box.querySelector('[data-lcb-bar]');
+  if(bar){bar.style.width=res.pct+'%';bar.dataset.tone=res.tone;}
+  const met=box.querySelector('[data-lcb-metrics]');
+  if(met)met.innerHTML=res.metrics.map(([k,v])=>'<div class="lcb-stat"><small>'+escapeHTML(k)+'</small><strong>'+escapeHTML(v)+'</strong></div>').join('');
+  const vd=box.querySelector('[data-lcb-verdict]');
+  if(vd){vd.textContent=res.verdict;vd.dataset.tone=res.tone;}
+ }
+ box.addEventListener('click',e=>{
+  const btn=e.target.closest('[data-lcb-k]');
+  if(!btn)return;
+  state[btn.dataset.lcbK]=btn.dataset.lcbV;
+  renderCalc();
+ },{signal});
+ renderCalc();
+ slot.replaceChildren(box);
+}
+
 function initUnifiedBookChapter(article,toolbar,signal){
  const chapterId=canonicalChapterFromPath(documentPathname());
  const guide=chapterId&&typeof plainChapterGuides==='object'&&plainChapterGuides?plainChapterGuides[chapterId]:null;
@@ -22059,7 +22247,28 @@ function initUnifiedBookChapter(article,toolbar,signal){
 
  const endAnchor=article.querySelector(':scope > details.article-case')||[...article.querySelectorAll(':scope > .article-section')].pop();
 
- // 3a. End-of-chapter finger-math comparison ledger
+ // 3a. End-of-chapter finger-math comparison ledger + live interactive parameter calculator
+ const calcProfile=(()=>{
+  const agentSet=new Set(['mcp-protocol','agent-runtime','agent-memory','agent-retrieval','agent-observability','agent-evaluation','durable-workflows','agent-security','agent-sandbox','agent-recovery','kairo-practice']);
+  const vramSet=new Set(['gpu-memory','distributed-training','ddp-code','tensor-parallel-math','checkpoint-recovery','rl-post-training','ppo-dpo-grpo','rl-rollout-engine','rl-verifier-sandbox','training-lab','training-performance','training-platform','kubernetes-training','gpu-scheduling','autograd-training']);
+  const kvSet=new Set(['model-serving','inference-performance','quantization-serving','speculative-decoding','attention-mechanics','position-encoding','moe-routing','transformer-model','transformer-block','tokenization-embedding','ai-lifecycle','gpu-execution','roofline-model','flash-attention-io','operator-profiling','gpu-cluster']);
+  const cloudSet=new Set(['k8s-autoscaling','elasticity','scheduling-resources','k8s-workloads','resilience','slo','cloud-compute','serverless-execution','cloud-service-lab','production-readiness','virtual-memory-oom','concurrency-pools','distributed-systems']);
+  if(agentSet.has(chapterId))return 'agent-gateway';
+  if(vramSet.has(chapterId))return 'vram-train';
+  if(kvSet.has(chapterId))return 'kv-serving';
+  if(cloudSet.has(chapterId))return 'cloud-capacity';
+  return '';
+ })();
+ if(calcProfile){
+  const pillsWrap=lead.querySelector('.chl-pills');
+  if(pillsWrap){
+   const calcPill=document.createElement('a');
+   calcPill.className='chl-pill chl-calc-pill';
+   calcPill.href=location.pathname+location.search+'#chapter-mental-math';
+   calcPill.textContent='🧮 交互算账器 ↓';
+   pillsWrap.appendChild(calcPill);
+  }
+ }
  if(guide.calcTitle&&Array.isArray(guide.calcHeaders)&&Array.isArray(guide.calcRows)&&endAnchor?.after){
   const calcCard=document.createElement('section');
   calcCard.className='chapter-calc-card';
@@ -22068,10 +22277,15 @@ function initUnifiedBookChapter(article,toolbar,signal){
   const thead='<thead><tr>'+guide.calcHeaders.map(h=>'<th>'+formatLectureInline(h)+'</th>').join('')+'</tr></thead>';
   const tbody='<tbody>'+guide.calcRows.map(r=>'<tr>'+r.map(c=>'<td>'+formatLectureInline(c)+'</td>').join('')+'</tr>').join('')+'</tbody>';
   calcCard.innerHTML='<div class="ccc-head"><span class="cfs-eyebrow">MENTAL MATH · 算笔明白账</span><h2>🧮 '+escapeHTML(guide.calcTitle)+'</h2>'+(guide.calcIntro?'<p>'+formatLectureInline(guide.calcIntro)+'</p>':'')+'</div>'+
+   '<div class="live-calc-slot" data-live-calc-slot></div>'+
    '<div class="table-wrap">'+('<table>'+thead+tbody+'</table>')+'</div>'+
    (guide.calcTakeaway?'<div class="pg-takeaway"><b>🎯 一句话抓住本质：</b>'+formatLectureInline(guide.calcTakeaway)+'</div>':'');
   endAnchor.after(calcCard);
   inserted.push(calcCard);
+  if(calcProfile){
+   const slot=calcCard.querySelector('[data-live-calc-slot]');
+   mountLiveChapterCalculator(slot,calcProfile,signal);
+  }
  }
 
  // 3b. End-of-chapter 3 Q&A recap with optional active-recall answer masking

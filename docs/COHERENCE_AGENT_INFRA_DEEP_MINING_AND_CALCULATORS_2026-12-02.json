@@ -1,0 +1,675 @@
+{
+  "reviewed_on": "2026-12-02",
+  "base_source_commit": "67af4e913c7766fb72c1aaaf526e2087d885e9c8",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_SEASON3_BESPOKE_CINEMA_STAGE_2026-12-02.json": "32bf1fff58448e1dd2fdbe13979c75eb5fde59a19d537d21d80de43c85dbee46"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "b9cc4ce394972d773edcee83ec86b704cedea9f78880f652e482999b07ef5a4a",
+      "reviewed_sha256": "9d51b2cbbd5eda342238a37c1a60392143c1906d1e7166796397b6748c4a0046",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "7015cca0d325c4f2f145300fcfd46e6ac5a603f21ac7491b8c02133ae3e62d70",
+      "reviewed_sha256": "24a842e136a15e90b65f5889383babe57e7d331ca575187ad2eb3a724c550b91",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "cb53a1978e393bf5067d9fbc7891c132874eaf32234aeb3a3645961cdd506d04",
+      "reviewed_sha256": "635776299623103b5a473780a1febac8385335d3d18c304ff9aea5bbcc7c832e",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "30361b3d05a9cdddbcb05dd54db99bc9a1a1d532793865b13c9279bfa4e3db58",
+      "reviewed_sha256": "dee8b5ec7345965bbf8eba9146f3f69823e8785b9b68d332182d056dcc1f61a3",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "02915fe9590295e0d9f893d723da6f80ef154f12f5cf652eb6e5291f6c766c80",
+      "reviewed_sha256": "ef9f672a039fb99e42fe1249d23e589b3bd71f64456bdb64448e2c51c8a7fe0b",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "dee3dddd05ff80eb0e7c0316106ea0bcc5f1c706998470b51ca372ea985eacea",
+      "reviewed_sha256": "f9c692a4b560389a03322bc5aeb67896e2cb8bc6cb22fa271ae04a3be6db61f3",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "6e60fe3b78b8668c477ebf88b812ef48ebcced9459b31bc50af57b7ca248c3d6",
+      "reviewed_sha256": "deb63a3b1b2f0fed87fff545f3e31d034683b0d481cc11c9939b8904ca498577",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "d6a292a0ecaf5826fe2d8123f0989bb9a70111cabdd4b52902423a9e38bf4d6c",
+      "reviewed_sha256": "686e5ce65cd25ca4a57f2389f32b2dde7afffa7637cef3e057cb459803b38c5e",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "7a4d418c3e1c4697c3050d3da5bfc4f05ab97c1b9bcdf381c81b8da057eb58cf",
+      "reviewed_sha256": "58ed7167916d965253a4992bc611789dc0fc021a259c0a9168a860321ead5e96",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "9709baa1fe130d348e562cb63335b1084d32d942c713309d32d2861d762083af",
+      "reviewed_sha256": "915fe8be9c0d4a9fa95da495e44812b25051449eb0cb78f11a751f294dc05ea2",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "19ebb3fe94e1e097464d4e08953623805d1451a8b0b299151443ab792daf9a49",
+      "reviewed_sha256": "334aa0a70fa22272e9e18c8c39e490866549ee50669b6eb651e0d730a1ffb5fe",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "5ccb878c7046560730560649fa70b48f4388bce49cc74b629404540cba984d56",
+      "reviewed_sha256": "ec0d8bdf704ff91184d4b010d0d4a730bc29252bd1dd0a55e2b101293a2acd39",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "3a550bec258820ef9ac80ed8c1797128938ffb5db2f48d47c0ba2e4e90998860",
+      "reviewed_sha256": "98a7c0358999a0dc1c8a5c8aae681ac484afbe111a281208cbed57079fb23f2c",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "caa6dd216f0b68c8fef7688db6fd087f5622860425fa2cdccdb21e7a17d01543",
+      "reviewed_sha256": "8fba9c6e201acc25dcc483db868038876c7d34a061a89087cfe9247f1f850d70",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "212121fffb7c28bbcc544868f970353d99e8f84bac4a66f88b39b1f256081e04",
+      "reviewed_sha256": "ab340257f41cae33b6262461cf45f3f1120e15ae7c6be1c85dbb96fdd2bfd868",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "82ee90e6d434d2bf2638851c64a84bc47c33723874eff75d8ea194d976d6adf7",
+      "reviewed_sha256": "3cd867f9cf0d81a5ae7313bf766e8ddfab01f7f1d81b955285714579db05bd1c",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "a09701dc0b77b70c18c1c4525032c7886aaa578d258c74738cb6b72897f17dea",
+      "reviewed_sha256": "843f122a328658008c3c742b36c236923ad761f0e95406292fc0ff1286bdf469",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "746c192a0f80188c744829387f652746d11e5443fe531b4fa7201c571b6a8857",
+      "reviewed_sha256": "4e1b8f04a9a29f8743620b618650af044d999d63939c1a0ce03068e6fba8f587",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "63d35721ed2aad7d92dda3cec332a154a3fd973e13de47f81b6400928f0186d1",
+      "reviewed_sha256": "6e121a94a3a8fbe3d85107e386ff8cccacd9c5c8336554f7c7d214799a87942c",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "80ddc55f8c7c6d433bbd501de913521524c1b7609649008b13856df452f87436",
+      "reviewed_sha256": "ab921b07be5a049f1e1a76b2c294bf99add9384a0526d2a6fb6eb9ed53b0eee7",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "6324e88b734b8b708e6d1f048ff7b966178c5dfa6fa93b206d1cb27620cfd89c",
+      "reviewed_sha256": "f8a65f5cfbbe647d195ad8c668954d829fe97dd8b12d9c2103da930c5f7f7cd8",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "a7c97e1f852b229b62655a1279da41d3c91baa7e8f44e5b91c3df1c1783b8f1e",
+      "reviewed_sha256": "374b318dc88571dace0f1ee2040aafbd9b1c30e0639b7f865b46cbcd1f1e59fe",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "a081e7790dc80af348ee9e27e34b5f05c15428e7f3f9496e9726b91898a9bc7c",
+      "reviewed_sha256": "cda19721bdabaf495ff39a89ffd69f652e93aae13734aa262ebaf2e0a4e2b6e5",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "f744e507ea5831ddadaa2b0ff549a070742a0dfe0916718ffe8c96fcbe2167b1",
+      "reviewed_sha256": "73aa8179cdd0d03e366598fdbf79d6bd470637af7b1542694c7a5ed55c0034fe",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "71dcffdb899028922054ed30cdee900d085db12f1aa0d3b317f3673db8b95caa",
+      "reviewed_sha256": "247fda1f1e14cf1c2d15522e102180c3925c5dffe898e6f66846399168f91a69",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "4dc2fb5b97fdff218994135100f8326db8ed80ad36d7fda37296dcf803007f16",
+      "reviewed_sha256": "621baf845546f6ca139e092896f3e572f2a87e6fd4d3ba9d7ca006562c53f102",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "2c66a1790796f0c53dbe6306853321f3a2e4708617b90215848fe741f56b4174",
+      "reviewed_sha256": "31c5e5113a55ff67c0689e7012f3f9dc69e700a7449bfa70a81ddd6d992511e6",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "bd89b41990a297511168a814afd2b67dd9adc0e5bf729c3316e0b533928bc8d8",
+      "reviewed_sha256": "3ca158d4ddee66fce58c2a38da94bedd812ff8caf4a84866b880c7eb27007acc",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "5fd8c44e8a601e89afb19b46d245140deaf5d0192beea4b2921c430711b68e39",
+      "reviewed_sha256": "022be1d240fca69967934acfbc525c08c0efe15980e89a74ece755a5efb8aa2c",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "91d60f73117deb32ace9a15bd119bc64b28d7fb37574e9dde32b429789826fca",
+      "reviewed_sha256": "c39e704884615d561d6c298b2313feeb7c33a1cbf917fa95f4f3c7c278955024",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "cd9632b065622b209ad8cabff2540958ac061d6b36894a2b0d0466049a9d7c87",
+      "reviewed_sha256": "167b672854be86d0983ad1f3c73109e9f1969e69c5c65932dabf29b03a678662",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "77ad60183b1fb932df8a9fe12e7e8dc53f34e001ff28452df88ca13c441c3b8e",
+      "reviewed_sha256": "ccafbea5e56382cbf0532bc310d59a3925905dccf6430c7ef0a56b39716ae210",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "0d229d38b676ac03ea0f565bd12351a0862b26c7a9f62c7d366d233fa50db312",
+      "reviewed_sha256": "52988ccfe171401698a99c1f3b1882d173decf387d2ca98ee5cea768fc932b31",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "bc96a993492fec36055e1d0b40ac5f60a4236db550f887f3d76c5fb0fc295df0",
+      "reviewed_sha256": "213c1f72a7d3d4a1af6759c3d281bc1e17f0a156c90824e3807719a94592d131",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "0874d24cd6356222c48f2ec8fc17355478c0edfb3767fa0566e218d4310a8a4e",
+      "reviewed_sha256": "61f610c06c474a65bfd3167c9f2ea1ac8365fc937448351590797f67d6a911a8",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "d524007917d4e27fb520293fae34d81c689a5a30bf6fd36c4a5502f2d8146eef",
+      "reviewed_sha256": "3c72d027d5743801b51f84500a29f61c0e63a066e6846a5fc8d4285b5fd88a0b",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "a20bdbd83f61703fa1f1c67084d800780e0ead2d6326f7455f00b0307fe45607",
+      "reviewed_sha256": "8f163d6ce8058b0915ce8a88a8c09d52ca775b2f2c8bacc145d11a394b55d516",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "784752110d9e64f7be19c7777ad61c6c418c4aeaf54f8f76973401fd87a56947",
+      "reviewed_sha256": "0cd88bb75e05d2f8fba4021376bf3388de1395e45f53cd4f74c3ad34c401b92d",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "d416b3ad5419a21a6291253e818c04d6022a7047ea8071cd8ca18e8a1cd8ea17",
+      "reviewed_sha256": "ea27c0075b8c260a9d44bacd22d0393f06a3dfc9dd3e4d0c1ac4b4057b7e4a05",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "44539a45b5308b6a4794cc9e499d96aca4172af776b0925a9ec1c6b6ea3bebad",
+      "reviewed_sha256": "dec9ea7d1ad608a50aef0819cf2d446b30417e877d3ea4ee58e5eff972c7c350",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "5242d2d9228b49e1d156cdad7c8e7dbe745814de33777310258e2f8d82eb3e11",
+      "reviewed_sha256": "c9909b47924656224bad0637f659b4c4d664362b364b6a147b5a3acfdff55cc0",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "4b1dedc6eb0b814d7864e2a85de26ac68f02e276630130333ebae6a7a0d3a920",
+      "reviewed_sha256": "da85b35fd674d2976364881755af5cdb9bdac87a0a08520a5cea85c4af819e7b",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "35e5742e5a0503377c71f3c8914d1aa630251d26a14fd0c427e49ba776b7750f",
+      "reviewed_sha256": "dde56600228e8aad316bf7532f2aa64848d44815199ef602019ad5403bbcdcc0",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "cb5551db6f6e933dd2488eae53b74586d4d7fae3f47aec5920545e92382c5211",
+      "reviewed_sha256": "5ae6db7ac04f9be38bc3ea5ce34773baec2d99da08b92d3a5c25b1e01ad41182",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "9506bea0e8a2a575bf8803eac3c0216ae4e432113672ff5ab0d928514b5f5624",
+      "reviewed_sha256": "baa0a3681bd474ee98e753b45cbb6ab3b35c2b8961353079e7c626282ec48b8d",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "bba42bad424588fefe023f762f64f6911684fa8e17ff830e786a991a5e79a0d6",
+      "reviewed_sha256": "b35084533b4f521a6723ad5fb71ff65f2529de3ba256699d938f74fefa1e9608",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "d258760400da33b890f36a92375db31bb95825cad9e2aaaae2a5778049e8c0cd",
+      "reviewed_sha256": "bfd9d69191d87f23bfc9e2d86b151d1a82236401339c7a846fd8db337c4d096d",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "3dc8b27cc8af88621119a9ce2c746cc59c20133d3d7e0a8e7a82387a61b62903",
+      "reviewed_sha256": "835ca27cdf798907daf1209f4cfdbe037f66a77b58a14a2c518a9ce9ba01203d",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "764c9b72300a5c3e17977f23370d964e56f0025cadb2a761676f81f9712a08d1",
+      "reviewed_sha256": "54f1b7a759fbb71b110f9148e9caf26afe4bcb5245775e637632a663a8962e65",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "518b77b767017cb74e565165c83be95bf16cfd508148d4e9fdcb924e7bcfe59d",
+      "reviewed_sha256": "d9dbd51904e387d1505601939629cb98a3d124d97417f7c003c0286213eee8d3",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "6b641f48ffe1e83463c7ff2789b5727783571be41d9f6d64f5ae6a6f5656cd91",
+      "reviewed_sha256": "bc30e1bff4efe91238eba9297c1de256aaa67e57998c9310d58fc247842cc950",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "821753b4da346db477c33da0e0efea56a46fe48041833b7234c0694b54cdd498",
+      "reviewed_sha256": "2b81a47c91e33e48c95867778efa8e4dc525db018be0a1257ca506b7cfe829eb",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "09b823791d5304340e97b976a34a83a54b05ccf38ed03a3526d647dba938d00d",
+      "reviewed_sha256": "d6d347ecfb4eee794d2dd01ea1b406ef937e167600e55e63ce23b4e3745c89a9",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "17bf61e79b0732e8e45df02c2b0aa19bd4ddb39b8e59e4e15f767af8aa5bc8d1",
+      "reviewed_sha256": "154d06a512cbd077ca56ca240971e5ac49ab403881a0d129221dd7cc321c858a",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "14f9f88741389d2e344b5b3cb16e67fac48b055dd37843378e176dfc1f1c2de0",
+      "reviewed_sha256": "1d1eb2129dfff48370f88f1cc1c7092f38f12c2e10afcf4e164ddd9e28c9d43d",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "3254464ee001e613e6d2cf4c935846a78a0ed69e4f57f97176d71c0f5ea97d1f",
+      "reviewed_sha256": "c8b5b8e0abc76984d4558b2d11ac43c4f795086c273762e4bdee9afcef474b3a",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "5ff90ed48b3ffbe15c9d6ac300fd79b3890b75bf5f6fd35398740416bbdd97d5",
+      "reviewed_sha256": "e5f3050ae2a686983a17aa18a9bb9cb6ae4272220cf741d19f04c3c5e2cb2deb",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "eefeb2a14c5499cd369fecc815edca9631b6a6688c35a023d5ea49a983f6b718",
+      "reviewed_sha256": "e09ea858b34cc21ce46e77c307bb23b1bb8a03e85165106dc96a4904a498fe9e",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "6149bd8f6a7101d546ed5a2e8d361e1bbc419aaeb0986e05601227083c256eb0",
+      "reviewed_sha256": "fe4ffbb2b0b09da82eee0640eb88daadc0aa5ed2e1d2c6e6ef916874e0446763",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "9b6a5f415912e12854d968da0050195f7a364d760a40058c430f027d89916311",
+      "reviewed_sha256": "9b27f1633482e7319d44bdc1d4a9e779ecd3cf93cb42fe264a6a3dd47dff01ba",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "fe45137023d1bfb0f451f373bd0c9496983b858de08b1794f895b209a1d120ee",
+      "reviewed_sha256": "c11d72b8c07324da2ac872c4ef855ba8a0e051bde78d1f1fe88e83560f46ca7c",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "b8a97a8803fd82918cf1e381144db2fd15907c331dbdd8c92994b23df353d31b",
+      "reviewed_sha256": "6064720e3e247012a289f544b452a62e139009dbc1be5a39e4bcbd151894800d",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "0e46752c44541237c27e342a82370f2cbc70d368b3056023dae6f459f468fc2f",
+      "reviewed_sha256": "1bf4a6e817ae83f664d471fb7e1cbcaee5cc160a715cc94188d2b871c5184b3c",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "f725cba219df866d7cc0876f8db0088b19c58ec1f35d3c079498734a63adb9d2",
+      "reviewed_sha256": "561d24a5f6db0b3ed6306db02ed6411f22710ef820435b94ffeb305a862497ef",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "98c50c536315754a5c1218086a932e8657d993d4ca1db01a44c97c5631a9c6ed",
+      "reviewed_sha256": "166ad1dd4bca985b00a77131996279366c665d161e291ff0426a920c5eb208ff",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "4d4fbf0a00e5789d161bffa4afa9331de1231aea3683f30d94fd28cba27d42ac",
+      "reviewed_sha256": "51a8392fe348b53adb7dba08d4e6ff812316ff0458fa4adb3a0d09eca1e9818d",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "cebb2c846a82e5b024dac29a21f9726aea03f704058e88362c27f1fcac6a9b38",
+      "reviewed_sha256": "fe45faf77e754290e73a3964ee957125414aff90ab492439f9d4d7a1affd7c14",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "27aa7577ecd4b01a0918eb08d8e611ca3ebd1ed859683d5791b2282b5ba17e18",
+      "reviewed_sha256": "8fd869ebedcf6ba5496ba0388e988805c55b9beca6953a9233196c11716dd898",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "c6a3c18c82d345d5f4e3f9ecbe17276c92a00c52268c36a61ffa5a4c3056d948",
+      "reviewed_sha256": "de42f80b9536d01919fc4f0a2d660e9055d653dcf8a6df44d2f26ba7a1a577c5",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "1f5f03b8993704e3b75300effd89d4ffb3f40a8a49178f4dec2139bbd491a06d",
+      "reviewed_sha256": "8470fb4b868c67433927180b7f885b7d149f11bfe324324a23dea854fd73e5e4",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "14f3062b996f0877dc4e37abf2d3cc1c2b3d9200506d6c3736de94cd751e07d0",
+      "reviewed_sha256": "46a4b2e588046367f28b0928b03cfb76b292e6f0db3b78f980be8a3b5778a402",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "e2bf5a54c0a6d89ab020a6b7a77cb5e5559b52e639bf4aaf04d099d0021063bb",
+      "reviewed_sha256": "bb8057d9f1f987793d58912276151c3afe5eb1c62d92bc89019b114ef7f492d9",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "a6f188cf89b1874b04f161d9960527d815ce5b17253dd1ff487b9bcf2946cfcc",
+      "reviewed_sha256": "7a89ae0c14c628f86ce1a0abcfc6ca5d06217c88858ada9b2d341c5108d5eec6",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "e332068309d900c19530bff62c127e82f2aa6eb6f3b4dbbba7e72aa5af6aa13c",
+      "reviewed_sha256": "5250bc0d0df262d756798b4c82476815907acb807fc09fc4c2b33f22fe8e7f67",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "d6ca6179a728c09b2e83f741f1777c8dd6e2b2b3c119b25f50b08182f7b13fb9",
+      "reviewed_sha256": "1ba36aa6213aada6e545d78ea572308452fe8f2906ce6f8cb5ca6f6c318fbe71",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "368172d5486552cbc49eda990962715f16732928b44a6598fd71b7b7dbf5ce73",
+      "reviewed_sha256": "ff8fc634382380dfc0102d0b9192c67c5f68ce24afd58fd614c9f018c4368842",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "d0587304bf4bcdd233ec82f5c78e7951f166df422c0356a32fd2e88e243ed0c3",
+      "reviewed_sha256": "562486451ba043bd2a0aec2aae4979c43665f85e92baba910a6f8ced5d49e720",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "a3969370697ceedf9cdd732b04a990634f9edecbb34aeb3f88592da2a199f80b",
+      "reviewed_sha256": "e0ca200cfa47ab1e84fd58e621fce26ca3e621c9b9f9078c9259d8c3d7e1155a",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "16874657db795f0a7ee9237a31d54ea1b6bbca2ef646e680289330b2edd65db6",
+      "reviewed_sha256": "55a49599c58d16c1076e805881dda9b3dc13a9cfef3ba2fce6c6627280eeeb09",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "d85fba9566da9b4d3039b1d35b3ea1809cd0d85fd57f63d6c28344a35e432b65",
+      "reviewed_sha256": "bf125bab62f87c0a40d2a8353d70558e0f058b15ce600ab470c60ca08b029ccb",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "87c92e3185893f243bf748ef0c63aad2e0cd809fd119579d0324e56b83cfead5",
+      "reviewed_sha256": "d52cd81a6880aa673e12c2febd462bf999a4c532fb8f729fc8d427afe865930d",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "2b152c6ee19ad449dc221f7ae11fcc790066d29b90389f20ce2c684f32550fd1",
+      "reviewed_sha256": "c2b333b2123330b9ac909f0c1b27ec302c63f3a4adeec760e3c613ca856bc060",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "6e8a62b1a4964ebc291aff6d70b6f19580542ba66307140956e6d6ff1330b073",
+      "reviewed_sha256": "c89991c24b6161fb9f8c09522750f5e4dd21039b1ec2c21bd9ae6a2d4db2df51",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/courses/player.js": {
+      "previous_sha256": "d9255cc983f08017968517a53eb3d8cb2abfba037e95277a8591355569a8fb59",
+      "reviewed_sha256": "ece310167083eb1747d2994e9633e15410e34016104dbb8370f7f6fa56ee4c32",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/index.html": {
+      "previous_sha256": "a30ddf9017cf410f22808dcab86b08e333f3010b08b65709c9c6b5125742c7c7",
+      "reviewed_sha256": "42bce56bae7abe416c51994ffef67ed6d1f0290e17f1e1cc2add56661edeafec",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "3fd5883081476fa2cf0c8d10239b3bff0e201e761d99f1856b7f9130301c2b64",
+      "reviewed_sha256": "9ae488657b464a4ca3b95c48d7c4eb48f53474b77e0f6e199564293f1ab5b0b3",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "b67df09f1d1228a4ee5eba99eb24398dee8dbd8d21df403f6f448d1a164136be",
+      "reviewed_sha256": "1f5f6ec187e5ec9675326fdf8db0d700ff4e100bafd03ad476d34cb16279c544",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "7ade44bd8b7a68232649208509eb40b8098827635b373367466bee59b3e22ff8",
+      "reviewed_sha256": "4b0aa4c733b7f1ccb3afeb95ae423cf9b14073336d85552c4c8ad5bcb90763e9",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "e4c8481c20649203aa457fe07598e2f0933c601dbbf903461dbf8b987db78833",
+      "reviewed_sha256": "585825a0f11b1a78f154e1e6da59f39ad034abc77956f8013b9ded62185e386f",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "7d32914a5ae08ca8ce53122ba3d87539fbd056ba66188e7d56dd5c507e27b8ce",
+      "reviewed_sha256": "30b8f6b079ba1c62422527f72cbff8f1ce7873aac46636e82ee9fd6416c32e85",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "195e13623b9d79e4ed44ad8d0a5229a96f1917e9de748f789900c1203bf558a3",
+      "reviewed_sha256": "9c345529e4dd97811d7ebdfd241cfa29376907d2700f88739ccf6905f40e9d19",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "3099b7c611d32f67deca30073451a8b22a0cbc0da9d0c1be4593399c82b2c882",
+      "reviewed_sha256": "9c3f0d3c5629fc2b8cd816a686ab9245b04aa6434df47f833e12498fa0ac9517",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "7583bd948fb280cc3dd5ecde771f0bae1810da8131bdc2d15a7e8d8338052a91",
+      "reviewed_sha256": "3c7b0d2464494736e0bd0c32d26ef4f6e9659e5a01c00c0a67d84b03e0c5ceed",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "b62a833329501a7540f097676ea28f8c1c95b2e2c9c12a59ad5a6eb2a36a20cc",
+      "reviewed_sha256": "7d892878ab259e162b8bef2362609de0b6024a0af19b497a947c33e01adf90a0",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "481a25b69d303ab2b812b70c161083aa54f83acd4c9a34e56bdcfd00a415613b",
+      "reviewed_sha256": "aa3f3e22b477b01be85e85e527dd611f4841a1a5f9c6596630221835047f2088",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "34756cc343bf7c0f4ae8d2a1c755253e9a1394b4f944cea7b36ead755d81f552",
+      "reviewed_sha256": "4a57c704dd452e7392ddb854f4e605bfc83007acd2f7922a7809035720829617",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "14bc0e7597b3b53e941a688c4388e918886914a474fb37a014dda15fb1672ad3",
+      "reviewed_sha256": "ffcf39521af8b609e2e5db525eaa87ee7ea3ec53bea7e8b9fef47950d235e51c",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "58d12effa49d46c54cea902c7b2a71543d194f781bcca219e9cb4cbf8206e338",
+      "reviewed_sha256": "7161f86222dc74fb09a2a0d3abacc4dd8f379aa5c9954ca8675691e11a089952",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "cdd62712e8071ac89b8b7fb0ef60321b8516f24c5e3be164ad6c679fcee60295",
+      "reviewed_sha256": "a107230a455cf27f930c481440f36ac609ec4cc30b0de760f6e14623a0f65b29",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "98402dc68c23af41fae264519aee39385a36c7375a91a8a8bae9852555d71994",
+      "reviewed_sha256": "20f97059045135c5c602e49d3a6da9fc529c40af847a283248733e6a9296b796",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "8680f57ac6c72601480a3089b14a43d95d24164c60d5246ad07b8e23a0be2493",
+      "reviewed_sha256": "f83c90ec4c7ab502ee0ec6ce2981be815c203320c6f18406265f12b56f810581",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "7cb7c95da38b09b37ea7dc369eeb4cf1087516487a2460c3e4c2d66856cc9bc9",
+      "reviewed_sha256": "3055a912f5d38bb46edf182d404a9ff710502223eb316ac35e41e5ff66704b02",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "9e607bde25ba8d80881679e4463696721a54b918aeb2cbe8861c2b22176868d5",
+      "reviewed_sha256": "9a3008558f18faa9963a96c78b7c38aa73fec232a7dd722090405f8496007727",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "c3187a09e60b095a533ab39e00b37c104c12658da9e62b0c7ad5274b5138d0f6",
+      "reviewed_sha256": "9f2764bcc901dc1ed0bca70841051d8ba1c1c42ef136fb2f7b878620f3eefe97",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "1ffae8f6db24c35ee9a129e6427cb335dc0113a962ac6afc4292940a4c8f85d9",
+      "reviewed_sha256": "d752f21a432f1bb37bb343cd6a3561d199a65e1c555926020057cd5c95bb7951",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "8010b5e5588004ab9a79997734841a1e6a571cb758145e4a62f81d3ad76bf89f",
+      "reviewed_sha256": "9155089e598e71acb6d60fd679c2a63fa3cdc4b87539a84be8276f20e31870a5",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "18877974ab076a04695841311dabcc60f670c2686722eeb3af5a237e702438e3",
+      "reviewed_sha256": "d5e24644a4b37e391ce3cb6e5e4beee3e0c3a0507d833f42b38915864b6f2a6a",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "8fcd25dc73d260c4fb85c8bc1b954791069039ecd86cf84311eb378dafca3220",
+      "reviewed_sha256": "d8ec88f37e94473feea2e42375294e0a7028513f52c4af15f828f599f54bb910",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "df24fc15803b69f6d1bcad11bfd8fc1851eebb0b575907b72de3d35889c821f3",
+      "reviewed_sha256": "16bfb232436e1585e14c8c6d3a2d6174c6dcf61b210212fd5bce9c3fa10c0626",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "6d3a9368edfa47ba65701e3ae67c627a8507ee3ba7e2ef49da1b5167567db00f",
+      "reviewed_sha256": "1e2d3d40a7a1e8f0ee97db57e8981154abd0c213f63f8cbacc2872fcb3ff314a",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "1a1662e50f0e534e1d10f18dbb84700a649b07c5167f08c700a5771da49cd615",
+      "reviewed_sha256": "099a1730efdc753056fa220bf146766cf7ccfa63d19bac4d7d2305db2a7251fc",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "2e79e6d53d059519176c8ffe234ea8f9eec7d32e448506f23356908e3a7fa2e2",
+      "reviewed_sha256": "723ed8f10f5898d1038f73b4eb5ab81a2b5af61aa002c422f5365748c86b4231",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "40e36d7d9f5b78011a8ed5d35ea303d5fecac68183a6dab4ac1e234ac7866f94",
+      "reviewed_sha256": "a82116ccbd2a20e38a8b55958e13b984216ee71a26e17699fc272ac067da8de1",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/reading-comfort.css": {
+      "previous_sha256": "920b1a59d2df026aeb05ee58c95c3c6e5d00d5636fb5bd7becdada32b41b03d3",
+      "reviewed_sha256": "754377833463d07d00174f007f2a73c2c6fb1c991aab08f564273b33e423844e",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "46c749823bcbcaf37051fc0ddf80dccc69da8a9d6c7d189be746ba5ea9ffe8b8",
+      "reviewed_sha256": "8a6351b592047d700ebde8e458b0bf6c474434d1a08e3c452d08cf481e23ae51",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "820c4d2a0a7082591fa987d37c8957c08e966bb171aa01894f733626119c2c4d",
+      "reviewed_sha256": "736428cf1e1e178b5fb27a10079c642ce7fcd71e65bff7d968074ef3d7803ddd",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "fd4a5d6e66fdaa08722e446f40acd978687ac86e86126504fd677afc01d16cd2",
+      "reviewed_sha256": "bb70d75beb28c62ec16a5cefccbbdf9166d95e83655601ae4e6c5e86b20308b6",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "2fd479f114d6bb177b40fd19efa0a349556dd26f31946dff3dc4d4e07184cdbd",
+      "reviewed_sha256": "0e0fa226ab89648c188997369b8ea33c412d25956e2b1d32e939a1ebf4c28e45",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "c08f1d25364379b1a2f25c2816c6945cbc6c661119e3ed70d6efd6623036789c",
+      "reviewed_sha256": "d46cec8b3e81906147f4ca2e268c82c0fd828699fcce2e90188e3a3a28e02c59",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "bfc9c7b2cff15167f48e28bee6bce133cd9d193ace21e3f311c121cb5980650f",
+      "reviewed_sha256": "d0b295104f71935e6acf826ca0c6d149c39755e7d263bc4fc7842287ffba4997",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "ef2fd63369d96a527d648e12fa2183c8971e06252ad5374ce023b559cabefcc5",
+      "reviewed_sha256": "56ccd85f846eeef08e07310870a4d7c56379b73fabf989ab516de5d56608462c",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "90ea4590c21063bc0172008708eca993ed0be0308f9a9ce5ead2682ad06005bf",
+      "reviewed_sha256": "3f24dafaeef33717a5c2bceac96a12ce48e546072bcd27e9470f8a13bdba745e",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "a2ace9b0f1a0b472be027a560be620daaab915d6a76a9156988db8ae456d2108",
+      "reviewed_sha256": "17d28e1e0708736d1790f1c5a963e0ca5ac0b6fb4aad38b68909508a5277a8f7",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "fb24526f1b7c6aa9166fbed6c6748bfb9052d246fbc57f08a869b57bb9bb4b41",
+      "reviewed_sha256": "2b1b78e5bef070b3b95aaa58e2b8ed1dc9158809489dcfbb53c6b4c75afb697e",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "2f61c837de91ea916cc73668732ff80eeb72ed5f240fc609e91133be802ec3a7",
+      "reviewed_sha256": "4361d8260fd7797614c8bb99e67ceae1ebbd895c8f98cabc8f22e28e0e16f680",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "b5d26f8dd1e62080f056457719ed13010251e4275b4e0a6c33332e672e70dd35",
+      "reviewed_sha256": "5e264f8e13709fc7595c1e29046b67378c6b07edd1f3bac3ada959cd8d89cccc",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "1807367002426c504d20a12bf87fbfb760052056f2a36484cce93327e0fe7c8a",
+      "reviewed_sha256": "9d65a2d3f5e00d7e05497135d6b05d4d70f4d9f133a78e571ea2cb39a8a8e201",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "59aaf85bba18ec9d3e42f96d3e50779f1bdcc901ca0197945af35f4b9787d7f9",
+      "reviewed_sha256": "96d64758bf0b0ce49d434251f0e55f55f9a8c03307aac7c227b70b03a62f5233",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "8ccdad95727d90fd8ac6db25583fc2217a1553ed87f0542102c210d660e6e736",
+      "reviewed_sha256": "4b46dea6ef2adde3e2b3ad8d536c5802a4a372b54eb392ebcb64f02731083247",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "79a14092dc34ff276f028a1d5722dd3f93693571b9cb461572fdef3c3337b930",
+      "reviewed_sha256": "931b73ace5e405e10d931139cb648eaf852196e2188e7eb63fe95c1ea94d3e3e",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "scripts/verify-reader-comfort.py": {
+      "previous_sha256": "0a5cd63de3bcc54b679e3eb5a6a6b0cb43e6d2598e1e02d6c9e43e2b4a26b264",
+      "reviewed_sha256": "27c279fefd63bb32eb1cf285becf262e7d2ad7071fd3be41aed661cf3f050cbe",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    },
+    "src/course/player.js": {
+      "previous_sha256": "d9255cc983f08017968517a53eb3d8cb2abfba037e95277a8591355569a8fb59",
+      "reviewed_sha256": "ece310167083eb1747d2994e9633e15410e34016104dbb8370f7f6fa56ee4c32",
+      "scope": "Integrate 8 deep Production Agent Infra patterns (deferred tool dual-gateway #D11, staged context compaction, stale evidence invalidation, subagent attenuation, late handle reaping, rolling PII redaction, snapshot+cursor reconnect, 4D evaluation), add 16 Agent interview Q&As, 12 glossary terms, 4 live calculators across 55 chapters, and 76 bespoke Season 3 cinema SVG steps."
+    }
+  },
+  "review_scope": {
+    "chapters": 82,
+    "reader_mastery_claims_added": 0
+  }
+}
