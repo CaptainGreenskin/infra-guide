@@ -4707,6 +4707,62 @@
     if (zLink && !zLink.hidden && isEn) zLink.textContent = 'Lab ZIP ↓';
     const beatEl = $('stage-beat-counter');
     if (beatEl && isEn) beatEl.textContent = beatEl.textContent.replace('节拍', 'Beat');
+    const scene = current();
+    const enData = isEn && scene && globalThis.InfraCourseEnglishData ? globalThis.InfraCourseEnglishData[scene.id] : null;
+    if (enData) {
+      document.title = enData.titleEn + ' · InfraAtlas Studio';
+      const stEn = enData.stepsEn && enData.stepsEn[stepIndex];
+      if ($('scene-title')) $('scene-title').textContent = enData.titleEn;
+      if ($('scene-plain-hook')) $('scene-plain-hook').innerHTML = '<b>💡 Key Takeaway: </b>' + esc(enData.hookEn);
+      if ($('scene-lead')) $('scene-lead').textContent = enData.leadEn;
+      if ($('diagram-kind')) $('diagram-kind').textContent = 'ARCHITECTURE';
+      if ($('check-question')) $('check-question').textContent = enData.questionEn;
+      if ($('check-answer')) $('check-answer').textContent = enData.answerEn;
+      if (stEn) {
+        if ($('step-kicker')) $('step-kicker').textContent = stEn.kickerEn;
+        if ($('step-label')) $('step-label').textContent = stEn.labelEn;
+        if ($('visual-caption')) $('visual-caption').textContent = stEn.captionEn;
+        const clList = Array.isArray(stEn.clausesEn) && stEn.clausesEn.length ? stEn.clausesEn : [enData.hookEn];
+        const safeIdx = Math.min(clauseIndex, clList.length - 1);
+        if ($('narration')) {
+          $('narration').innerHTML = clList.map((c, i) =>
+            '<span class="summary-clause' + (i === safeIdx ? ' active' : i < safeIdx ? ' done' : '') + '" data-clause="' + i + '">' + esc(c) + '</span>'
+          ).join(' ');
+        }
+        if ($('narration-caption')) $('narration-caption').textContent = clList[safeIdx] || '';
+        if ($('mobile-step')) $('mobile-step').textContent = scene.id + ' · ' + stEn.labelEn;
+        if ($('mobile-hook')) $('mobile-hook').textContent = '💡 ' + enData.hookEn;
+        if ($('mobile-caption')) $('mobile-caption').textContent = clList[safeIdx] || '';
+        if ($('speaker-text')) $('speaker-text').textContent = clList.join(' ');
+        if ($('speaker-note')) $('speaker-note').textContent = stEn.captionEn;
+      }
+      if ($('step-nav') && Array.isArray(enData.stepsEn)) {
+        $('step-nav').querySelectorAll('button[data-step]').forEach((b, idx) => {
+          const sItem = enData.stepsEn[idx];
+          if (!sItem) return;
+          b.innerHTML = '<span class="step-index">' + String(idx + 1).padStart(2, '0') + '</span>' + esc(sItem.labelEn.replace(/^\d+\s*·\s*/, ''));
+        });
+      }
+    }
+    if ($('track-nav')) {
+      const trEnMap = { ai: 'AI & LLM Systems', cloud: 'Hardware, Kernel & Cloud', agent: 'Agent Systems' };
+      $('track-nav').querySelectorAll('button[data-track]').forEach(tb => {
+        rememberCourseZh(tb, false);
+        const tid = tb.dataset.track;
+        if (isEn && trEnMap[tid]) tb.textContent = trEnMap[tid];
+        else if (!isEn && tb.dataset.zhText) tb.textContent = tb.dataset.zhText;
+      });
+    }
+    if ($('chapter-select') && globalThis.InfraCourseEnglishData) {
+      [...$('chapter-select').options].forEach(opt => {
+        rememberCourseZh(opt, false);
+        const sid = (opt.dataset.zhText || opt.textContent || '').split('·')[0].trim();
+        const edOpt = globalThis.InfraCourseEnglishData[sid];
+        if (isEn && edOpt) opt.textContent = sid + ' · ' + edOpt.titleEn;
+        else if (!isEn && opt.dataset.zhText) opt.textContent = opt.dataset.zhText;
+      });
+    }
+
   }
 
   document.querySelectorAll('[data-course-lang]').forEach(btn => {
