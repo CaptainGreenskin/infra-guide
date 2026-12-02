@@ -1,0 +1,57 @@
+{
+  "lab": "ai-data-engine",
+  "status": "passed",
+  "scope": "Deterministic local verification of 128-hash MinHash LSH S-curve deduplication + benchmark decontamination, BFD sequence packing + cu_seqlens cross-doc isolation, model-collapse entropy vs sandbox rejection sampling, and Ray Data CPU/GPU balancing + hard-case flywheel",
+  "source_sha256": {
+    "ai_data_engine_lab.py": "166aed0a13870c93661689b03689f201608c2da4c563e3683cc60701dd317445",
+    "README.md": "b8e3f6eb5801f69b5ee93577d5b4c9aef9648d0e777c5cde88481de7e5192c42"
+  },
+  "result": {
+    "python": "3.9.6",
+    "status": "passed",
+    "minhash_and_decontam": {
+      "num_hashes": 128,
+      "bands": 16,
+      "rows_per_band": 8,
+      "s_curve_prob_at_j0_5": 0.0607,
+      "s_curve_prob_at_j0_85": 0.9938,
+      "s_curve_threshold_approx": 0.7071,
+      "raw_docs": 6,
+      "unique_clean_docs": 3,
+      "contaminated_eval_leaks_blocked": 1
+    },
+    "packing_and_mixing": {
+      "seq_cap": 4096,
+      "sample_lengths": [
+        1500,
+        2400,
+        900,
+        3100,
+        1600,
+        2100
+      ],
+      "naive_padded_bins": 6,
+      "naive_pad_waste_ratio": 0.528,
+      "bfd_packed_bins": 3,
+      "bfd_pad_waste_ratio": 0.056,
+      "cross_doc_leak_edges_blocked": 100
+    },
+    "synthetic_and_rejection": {
+      "recursive_self_gen_entropy_gen0": 3.15,
+      "recursive_self_gen_entropy_gen5": 1.16,
+      "diverse_seeded_entropy_gen5": 3.14,
+      "raw_cot_candidates": 8,
+      "sandbox_verified_kept": 3,
+      "hard_negative_dpo_pairs": 2
+    },
+    "ray_pipeline_and_flywheel": {
+      "cpu_decode_fps": 120.0,
+      "gpu_train_need_fps": 480.0,
+      "unbalanced_gpu_util": 0.25,
+      "autoscaled_cpu_stages": 4,
+      "balanced_gpu_util": 0.96,
+      "streaming_mem_cap_gb": 16.0,
+      "hard_cases_mined": 4
+    }
+  }
+}

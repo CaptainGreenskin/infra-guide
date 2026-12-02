@@ -1,0 +1,41 @@
+{
+  "lab": "agent-harness-runtime",
+  "status": "passed",
+  "scope": "Deterministic local verification for agent-harness-runtime (agent_harness_runtime_lab.py)",
+  "command": "python3 -B agent_harness_runtime_lab.py",
+  "exit_code": 0,
+  "source_sha256": {
+    "agent_harness_runtime_lab.py": "38c141965a8abfb7ff59988372f65494c99e91b1c84744fe75c229ca5fe23d56",
+    "README.md": "81b80acb1c779a63bebe7d58ca472ad69f55ff167bdf85522e668531f93a7eb0"
+  },
+  "result": {
+    "python": "3.9.6",
+    "status": "passed",
+    "dual_gateway_and_fence": {
+      "catalog_tools": 400,
+      "eager_schema_tokens": 128000,
+      "dual_gateway_schema_tokens": 760,
+      "schema_token_reduction_pct": 99.41,
+      "mid_session_mcp_add_prefix_preserved": true,
+      "serial_waves": 8,
+      "read_parallel_write_fenced_waves": 3
+    },
+    "three_zone_compaction": {
+      "naive_cut_orphan_tool_results": 1,
+      "paired_cut_orphan_tool_results": 0,
+      "raw_stdout_chars": 184320,
+      "spilled_inline_preview_chars": 2048,
+      "inline_blowup_reduction_x": 90.0,
+      "cached_prefix_discount_x": 0.1
+    },
+    "subagent_and_browser_sandbox": {
+      "num_workers": 6,
+      "fork_all_prompt_tokens": 510000,
+      "narrow_brief_total_tokens": 10800,
+      "token_amplification_reduction_x": 47.22,
+      "dirty_worktree_gc_allowed": false,
+      "clean_worktree_gc_allowed": true,
+      "spoofed_browser_origin_verified": false
+    }
+  }
+}

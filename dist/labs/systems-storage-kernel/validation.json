@@ -1,0 +1,51 @@
+{
+  "lab": "systems-storage-kernel",
+  "status": "passed",
+  "scope": "Deterministic local verification for systems-storage-kernel (systems_storage_lab.py)",
+  "command": "python3 -B systems_storage_lab.py",
+  "exit_code": 0,
+  "source_sha256": {
+    "systems_storage_lab.py": "d3a27d4a1471641088f3c6c2ed52cfe073965551074398001627af49bf768639",
+    "README.md": "b4eeaef13af1305856f22822a6a49fab1fe4bbf31e695e6e875713cae859315f"
+  },
+  "result": {
+    "python": "3.9.6",
+    "status": "passed",
+    "io_uring_and_ebpf": {
+      "total_ios": 65536,
+      "syscall_mode_switches": 131072,
+      "uring_batched_switches": 2048,
+      "uring_sqpoll_switches": 0,
+      "switch_reduction_batched_x": 64.0,
+      "tcp_netfilter_us": 14.4,
+      "ebpf_sockmap_us": 1.8,
+      "ebpf_latency_speedup_x": 8.0
+    },
+    "lsm_and_columnar": {
+      "lsm_fanout": 10,
+      "lsm_levels": 4,
+      "bloom_bits_per_key": 10,
+      "bloom_fpr": 0.0082,
+      "point_lookup_expected_io": 1.0246,
+      "leveled_compaction_waf": 11.4,
+      "columnar_scan_reduction_x": 68.27
+    },
+    "hnsw_and_hybrid_rrf": {
+      "hnsw_fp16_mb": 2082.8,
+      "ivfpq_64x8_mb": 68.7,
+      "memory_compression_x": 30.32,
+      "rrf_k": 60,
+      "tenant_isolated_top_doc": "doc-C",
+      "cross_tenant_leak_count": 0
+    },
+    "microvm_and_snapshot": {
+      "legacy_vm_boot_ms": 3800.0,
+      "microvm_cold_boot_ms": 125.0,
+      "uffd_snapshot_restore_ms": 9.5,
+      "snapshot_vs_cold_speedup_x": 13.16,
+      "microvm_vmm_overhead_mb": 4.8,
+      "seccomp_allowed_syscalls": 37,
+      "syscall_surface_reduction_pct": 89.3
+    }
+  }
+}

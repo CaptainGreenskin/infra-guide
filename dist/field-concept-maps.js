@@ -293,7 +293,7 @@ const fieldConceptReadings={
  platform:{main:[0,1,2,3,4],lead:'先区分作业申请资源与模型进入推理两条路径，再把生成、缓存、调度和计时连起来。优化与发布围绕这两条路径展开。'},
  agent:{main:[5,6,0,9,11,8],lead:'沿一份订单报告看完整过程。资料进入上下文，运行时调用工具。发现缺项就修订计划，保存审批和进度，最后读回实际报告。权限、沙箱和追踪约束这条主线。'}
 };
-const chapterConceptSupplements={'virtual-memory-oom':['foundation','prerequisite-1'],'training-lab':['training','tr-recovery'],'cloud-service-lab':['native','health-rollout'],'production-readiness':['agent','ag-evaluation'],'mysql-replication':['cloud-data','replication-failover']};
+const chapterConceptSupplements={'virtual-memory-oom':['foundation','prerequisite-1'],'training-lab':['training','tr-recovery'],'cloud-service-lab':['native','health-rollout'],'production-readiness':['agent','ag-evaluation'],'mysql-replication':['cloud-data','replication-failover'],'cpu-cache-numa-cxl':['foundation','prerequisite-1'],'pcie-nvme-media':['compute','cpu-memory-placement'],'nvlink-rdma-fabric':['network','route-overlay'],'tpu-npu-accelerators':['model-foundations','mf-gpu'],'ai-data-curation-dedup':['training','tr-input'],'ai-data-mixing-packing':['training','tr-input'],'ai-synthetic-data':['platform','sv-release'],'ai-multimodal-flywheel':['platform','sv-contract'],'firecracker-microvm':['compute','vm-runtime'],'io-uring-ebpf':['network','io-model'],'lsm-columnar-storage':['cloud-data','storage-performance'],'vector-hybrid-search':['cloud-data','database-service'],'megascale-goodput':['training','tr-recovery'],'llm-gateway-routing':['platform','sv-admission'],'tool-gateway-discovery':['agent','ag-tools'],'context-cache-compaction':['agent','ag-context'],'subagent-browser-harness':['agent','ag-sandbox']};
 
 // Reviewed primary focus; the remaining associated concepts remain available.
 const chapterFieldPrimaryConcepts={

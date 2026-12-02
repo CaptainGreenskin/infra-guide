@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><base href="/"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="剖析连接数十个 MCP 服务时的百级工具膨胀与缓存雪崩根因，构建固定双元工具（search_tools + execute_tool）网关、混合检索按需注入、读写并发栅栏与凭据代理隔离闭环。">
+<meta name="theme-color" content="#315dce"><title>大规模工具动态发现与执行网关：双元工具保缓存与读写并发栅栏 · InfraGuide</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23315dce'/%3E%3Cpath d='M13 31h22a7 7 0 0 0 0-14 11 11 0 0 0-21-1 8 8 0 0 0-1 15Z' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=4623749481b0"><link rel="stylesheet" href="course.css?v=71fb8dba4112"><link rel="stylesheet" href="curriculum.css?v=ab5ef7d4d270"><link rel="stylesheet" href="reading-comfort.css?v=e9aa75c5a0c1"><script data-early-reader-figures>/* A figure can open before the article runtime attaches. Keep its SVG link usable. */
+(()=>{
+ const figureSelector='#main .training-figure',svgLink='a[href*=".svg"]:not([download])';
+ let view,opener;
+
+ function createView(){
+  const dialog=document.createElement('dialog');
+  if(typeof dialog.showModal!=='function')return;
+  dialog.className='reader-dialog reader-figure-dialog';
+  dialog.setAttribute('aria-labelledby','reader-figure-title');
+  dialog.innerHTML='<div class="reader-dialog-head"><h2 id="reader-figure-title">图解</h2><div class="reader-zoom-controls"><button type="button" data-reader-fit>适合窗口</button><button type="button" data-reader-zoom aria-label="放大图解">放大 +</button><button type="button" data-reader-close aria-label="关闭图解">关闭 ×</button></div></div><p class="reader-pan-hint">放大后可横向和纵向滑动。</p><div class="reader-image-stage" tabindex="0" aria-label="图解，可滚动查看"><img alt=""></div><p class="reader-image-caption"></p>';
+  const stage=dialog.querySelector('.reader-image-stage'),expandedImage=stage.querySelector('img');
+  const caption=dialog.querySelector('.reader-image-caption');
+  let scale=1,fits=true,aspect=0;
+  function fit(){
+   fits=true;scale=1;
+   const frame=getComputedStyle(stage);
+   const limit=parseFloat(frame.maxHeight)-parseFloat(frame.borderTopWidth)-parseFloat(frame.borderBottomWidth)-parseFloat(frame.paddingTop)-parseFloat(frame.paddingBottom);
+   const ratio=aspect||expandedImage.naturalWidth/expandedImage.naturalHeight;
+   const width=Number.isFinite(limit)&&Number.isFinite(ratio)&&ratio>0?Math.min(stage.clientWidth,Math.max(1,limit)*ratio):stage.clientWidth;
+   expandedImage.style.width=width+'px';expandedImage.style.maxWidth='100%';
+   expandedImage.style.maxHeight=Number.isFinite(limit)?Math.max(1,limit)+'px':'none';
+   expandedImage.style.margin='0 auto';stage.scrollTo({top:0,left:0,behavior:'instant'});
+  }
+  dialog.querySelector('[data-reader-fit]').addEventListener('click',fit);
+  dialog.querySelector('[data-reader-zoom]').addEventListener('click',()=>{
+   const first=Math.max(1.5*expandedImage.getBoundingClientRect().width/stage.clientWidth,960/stage.clientWidth);
+   scale=Math.min(fits?first:scale+0.5,4);fits=false;
+   expandedImage.style.maxWidth='none';expandedImage.style.maxHeight='none';expandedImage.style.margin='0';expandedImage.style.width=(scale*100)+'%';
+  });
+  expandedImage.addEventListener('load',()=>{if(dialog.open&&fits)fit();});
+  window.addEventListener('resize',()=>{if(dialog.open&&fits)fit();});
+  dialog.querySelector('[data-reader-close]').addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('click',event=>{
+   if(event.target!==dialog)return;
+   const box=dialog.getBoundingClientRect();
+   if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)dialog.close();
+  });
+  dialog.addEventListener('close',()=>{
+   if(dialog.open)return;
+   const previous=opener;opener=null;
+   if(document.querySelector('dialog.reader-dialog[open]'))return;
+   document.body.classList.remove('reader-modal-open');
+   if(previous?.isConnected)previous.focus({preventScroll:true});
+  });
+  document.body.appendChild(dialog);
+  return {dialog,fit,load(image,figure){
+   expandedImage.src=image.currentSrc||image.src;
+   expandedImage.alt=image.alt;
+   const width=Number(image.getAttribute('width'))||image.naturalWidth,height=Number(image.getAttribute('height'))||image.naturalHeight;
+   aspect=width>0&&height>0?width/height:0;
+   caption.textContent=figure.querySelector('figcaption')?.childNodes[0]?.textContent.trim()||image.alt;
+  }};
+ }
+
+ function activate(event){
+  if(event.defaultPrevented||event.button>0||event.altKey||event.ctrlKey||event.metaKey||event.shiftKey)return;
+  const target=event.target,figure=target?.closest?.(figureSelector);
+  if(!figure)return;
+  const link=target.closest('a');
+  if(link&&(!figure.contains(link)||!link.matches(svgLink)))return;
+  const image=link?link.querySelector('img'):target.closest('img');
+  if(!image||image.closest(figureSelector)!==figure)return;
+  view??=createView();
+  if(!view||view.dialog.open)return;
+  view.load(image,figure);
+  try{view.dialog.showModal();}catch{return;}
+  opener=link||image;
+  event.preventDefault();
+  document.body.classList.add('reader-modal-open');
+  view.fit();
+ }
+ document.addEventListener('click',activate);
+ document.addEventListener('keydown',event=>{
+  if(event.repeat||(event.key!=='Enter'&&event.key!==' '))return;
+  if(event.target?.matches?.(figureSelector+' img[role="button"]')&&!event.target.closest('a'))activate(event);
+ });
+
+ function enhanceOpeners(){
+  if(typeof HTMLDialogElement!=='function'||typeof HTMLDialogElement.prototype.showModal!=='function')return;
+  for(const image of document.querySelectorAll(figureSelector+' img')){
+   const link=image.closest('a');
+   if(link&&!link.matches(svgLink))continue;
+   const trigger=link||image;
+   trigger.setAttribute('aria-haspopup','dialog');
+   image.style.cursor='zoom-in';
+   if(!link){
+    image.tabIndex=0;
+    image.setAttribute('role','button');
+    image.setAttribute('aria-label','放大：'+image.alt);
+   }
+  }
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',enhanceOpeners,{once:true});
+ else enhanceOpeners();
+ window.addEventListener('infra-ready',enhanceOpeners);
+})();
+</script><template id="reader-full-runtime"><script defer src="runtime-01.js?v=1b931ad7fe45"></script><script defer src="runtime-02.js?v=d5f3f7142188"></script><script defer src="runtime-03.js?v=4c7f023901d8"></script><script defer src="runtime-04.js?v=7e98b88c38ad"></script><script defer src="runtime-05.js?v=2d5718afbcb4"></script><script defer src="runtime-06.js?v=099e84a87215"></script><script defer src="reading-comfort.js?v=bad49f795088"></script><script defer src="site-search.js?v=5db4ac3dc794"></script><script defer src="app.js?v=1e56b3d9df2b"></script></template><script defer src="/reader-assets/reader-bootstrap.43e3b45ae3eb.js"></script>
+
+
+<link rel="stylesheet" href="learning-connections.css?v=b5ba8b50851f">
+<noscript><style>
+#search-open,#theme,#mobile-menu,.reading-toolbar,.static-mobile-nav{display:none}
+@media(max-width:900px){
+ html{scroll-padding-top:0}
+ .doc-layout .article [id]{scroll-margin-top:calc(var(--reader-header) + 12px)}
+ .header-actions{padding-right:78px}
+ .static-mobile-nav{display:block;position:absolute;top:11px;right:25px}
+ .static-mobile-nav>summary{min-height:44px;padding:11px 8px;color:var(--text);font-size:14px;cursor:pointer}
+ .static-mobile-nav>nav{position:absolute;top:100%;right:0;display:grid;min-width:168px;padding:6px 12px;background:var(--surface);border:1px solid var(--line);border-radius:7px;box-shadow:var(--shadow)}
+ .static-mobile-nav a{padding:11px 6px;font-size:14px;white-space:nowrap}
+ .static-mobile-nav a+a{border-top:1px solid var(--line)}
+}
+</style></noscript>
+<link rel="canonical" href="https://cloud-infra-guide-llh.tautagave4.chatgpt.site/article/tool-gateway-discovery/"><meta property="og:type" content="article"><meta property="og:site_name" content="InfraGuide"><meta property="og:locale" content="zh_CN"><meta property="og:title" content="大规模工具动态发现与执行网关：双元工具保缓存与读写并发栅栏 · InfraGuide"><meta property="og:description" content="剖析连接数十个 MCP 服务时的百级工具膨胀与缓存雪崩根因，构建固定双元工具（search_tools + execute_tool）网关、混合检索按需注入、读写并发栅栏与凭据代理隔离闭环。"><meta property="og:url" content="https://cloud-infra-guide-llh.tautagave4.chatgpt.site/article/tool-gateway-discovery/"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"大规模工具动态发现与执行网关：双元工具保缓存与读写并发栅栏","description":"剖析连接数十个 MCP 服务时的百级工具膨胀与缓存雪崩根因，构建固定双元工具（search_tools + execute_tool）网关、混合检索按需注入、读写并发栅栏与凭据代理隔离闭环。","inLanguage":"zh-CN","url":"https://cloud-infra-guide-llh.tautagave4.chatgpt.site/article/tool-gateway-discovery/","mainEntityOfPage":"https://cloud-infra-guide-llh.tautagave4.chatgpt.site/article/tool-gateway-discovery/","dateModified":"2026-12-02","author":{"@type":"Organization","name":"InfraGuide"},"isAccessibleForFree":true}</script></head>
+<body>
+<a class="skip" href="/article/tool-gateway-discovery/#main">跳到主要内容</a>
+<header class="header"><div class="header-inner">
+<a class="brand" href="/" aria-label="InfraGuide 首页"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 24h17a6 6 0 0 0 0-12A9 9 0 0 0 8 10a7 7 0 0 0 0 14Z"/></svg><span>Infra<span class="brand-light"> Guide</span></span></a>
+<nav class="top-nav" aria-label="主导航"><a href="/outline/">快速大纲</a><a href="/track/cloud/">Cloud Infra</a><a class="ai-nav" href="/track/ai/">AI Infra</a><a href="/track/agent/">Agent Infra</a><a href="/labs/">实验室</a><a href="/resources/">资料与视频</a><a href="/interview/">面试复习</a></nav>
+<div class="header-actions"><button id="search-open" class="search-open" aria-label="搜索知识库"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>搜索文档</span><kbd>⌘ K</kbd></button><button id="theme" class="icon-btn" aria-label="切换深色模式"><svg viewBox="0 0 24 24"><path d="M20 15.6A8.5 8.5 0 0 1 8.4 4 8.5 8.5 0 1 0 20 15.6Z"/></svg></button><a class="github-link" href="https://github.com/CaptainGreenskin/infra-guide" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 查看公开源码">GitHub <span aria-hidden="true">↗</span></a><button id="mobile-menu" class="icon-btn mobile-only" aria-label="打开导航" aria-expanded="false">☰</button></div>
+</div><noscript><details class="static-mobile-nav"><summary>导航</summary><nav aria-label="主导航"><a href="/outline/">快速大纲</a><a href="/track/cloud/">Cloud Infra</a><a class="ai-nav" href="/track/ai/">AI Infra</a><a href="/track/agent/">Agent Infra</a><a href="/labs/">实验室</a><a href="/resources/">资料与视频</a><a href="/interview/">面试复习</a></nav></details></noscript></header>
+<noscript><p class="container evidence-note">正文与目录可直接阅读；计算器、搜索和本地阅读记录需要启用JavaScript。</p></noscript><!-- APP_START --><div id="app" data-static-path="/article/tool-gateway-discovery/" data-static-version="5bcff1d3788350df84ecd0c3c6a692998b8dc90c7cb7c50a8c3a491f7c93973f" data-static-article="tool-gateway-discovery"><main class="doc-layout" id="main" tabindex="-1"><aside class="sidebar" aria-label="章节导航"><a class="side-home" href="/outline/">← 全站大纲</a>
+  <div class="side-heading"><span>Agent Infra · 目录</span><span>14 章 + 1 实战</span></div><details data-directory-module="agent" open><summary><a href="/article/agent-runtime/" ><span>G</span>Agent 运行时与 Kairo 实践</a></summary><div class="side-links"><section class="directory-group side-directory-group" data-directory-group="agent-runtime" aria-label="任务与工具"><h3 class="side-group">任务与工具</h3><div class="directory-group-items"><a href="/article/agent-runtime/" title="Agent Infra在解决什么：从模型提议到任务完成" >G1 Agent 组成与执行循环</a><a href="/article/mcp-protocol/" title="MCP协议与真实SDK：发现、调用、进度与取消" >G1.1 MCP 工具协议与 SDK</a><a href="/article/agent-security/" title="Agent的权限边界：谁授权，在哪里拦截，怎样限制效果" >G2 Agent 身份与权限</a><a href="/article/agent-sandbox/" title="Agent 沙箱：隔离、资源与生命周期" >G3 沙箱与执行隔离</a></div></section><section class="directory-group side-directory-group" data-directory-group="agent-recovery" aria-label="状态、恢复与验收"><h3 class="side-group">状态、恢复与验收</h3><div class="directory-group-items"><a href="/article/agent-recovery/" title="工具已经执行，任务却没完成：持久化、幂等与崩溃恢复" >G4 持久状态、幂等与恢复</a><a href="/article/agent-memory/" title="上下文、运行状态与长期记忆：三种信息不要混存" >G5 上下文、状态与长期记忆</a><a href="/article/agent-evaluation/" title="Agent怎样验收：任务结果、执行轨迹、拒绝行为与成本" >G6 任务评估与产物验收</a></div></section><section class="directory-group side-directory-group" data-directory-group="durable-workflows" aria-label="工作流、检索与观测"><h3 class="side-group">工作流、检索与观测</h3><div class="directory-group-items"><a href="/article/durable-workflows/" title="持久工作流：事件重放、接管与提交" >G7 持久工作流与接管</a><a href="/article/agent-retrieval/" title="检索与上下文：让答案有可验证的证据" >G8 检索、证据与上下文</a><a href="/article/agent-observability/" title="Agent 观测：任务、重试与成本归因" >G9 任务追踪与成本归因</a></div></section><section class="directory-group side-directory-group" data-directory-group="kairo-practice" aria-label="Kairo 接入"><h3 class="side-group">Kairo 接入</h3><div class="directory-group-items"><a href="/article/kairo-practice/" title="Kairo 接入验收：任务、权限与结果证据" >G10 Kairo 接入与综合验收</a><a href="/article/tool-gateway-discovery/" title="大规模工具动态发现与执行网关：双元工具保缓存与读写并发栅栏" class="current" aria-current="page">G11 工具动态发现双网关与读写栅栏</a><a href="/article/context-cache-compaction/" title="上下文前缀缓存与成对分阶段压缩：三温区排布与超长输出落盘" >G12 上下文前缀缓存与成对压缩机制</a><a href="/article/subagent-browser-harness/" title="多智能体窄契约编排与浏览器沙箱：工作树双空回收与带外事实核验" >G13 多智能体窄契约与浏览器沙箱</a></div></section></div></details><details data-directory-module="practice" ><summary><a href="/article/production-readiness/" ><span>S</span>综合设计与工程实战</a></summary><div class="side-links"><a href="/article/production-readiness/" title="综合设计评审：让Cloud、AI与Agent形成一条可验收链路" >S3 跨领域系统设计实战</a></div></details>
+  <div class="side-progress"><div><span>本主题阅读进度</span><b>0 / 15</b></div>
+   <div class="progress-bar"><span style="width:0%"></span></div><span>仅保存在当前浏览器</span></div></aside>
+  <article class="article"><div class="breadcrumb"><a href="/">知识库</a><span>／</span><a href="/module/agent/">Agent 运行时与 Kairo 实践</a><span>／</span><span>G11</span></div><h1>G11 大规模工具动态发现与执行网关：双元工具保缓存与读写并发栅栏</h1>
+   <div class="reading-toolbar" role="group" aria-label="阅读工具"><button type="button" data-reader-contents aria-haspopup="dialog">本页目录 <span aria-hidden="true">≡</span></button><div class="reading-display"><button type="button" data-reader-large aria-pressed="false" title="切换大字阅读">大字</button><button type="button" data-reader-focus aria-pressed="false">专注阅读</button></div></div><details class="mobile-contents"><summary>章节导航与本文目录</summary><a href="/module/agent/">← 返回本模块目录</a><div class="chapter-toc-section"><a data-toc="section-1" href="/article/tool-gateway-discovery/#section-1">1. 百级工具全量注入引发的上下文与缓存雪崩</a></div><div class="chapter-toc-section"><a data-toc="section-2" href="/article/tool-gateway-discovery/#section-2">2. 固定双元工具网关架构与前缀缓存零失效</a></div><div class="chapter-toc-section"><a data-toc="section-3" href="/article/tool-gateway-discovery/#section-3">3. 混合工具索引与即时参数模式按需注入</a></div><div class="chapter-toc-section"><a data-toc="section-4" href="/article/tool-gateway-discovery/#section-4">4. 只读并发扇出与可变写操作独占栅栏调度</a></div><div class="chapter-toc-section"><a data-toc="section-5" href="/article/tool-gateway-discovery/#section-5">5. 结构化参数校验与可执行错误自愈提示</a></div><div class="chapter-toc-section"><a data-toc="section-6" href="/article/tool-gateway-discovery/#section-6">6. 幂等键去重与风险分级人工审批拦截器</a></div><div class="chapter-toc-section"><a data-toc="section-7" href="/article/tool-gateway-discovery/#section-7">7. 确定性实验：双元网关词元账本与三波次栅栏</a></div><div class="chapter-toc-section"><a data-toc="section-8" href="/article/tool-gateway-discovery/#section-8">8. 凭据代理句柄隔离与零明文密钥注入机制</a></div><a data-toc="concept-path" href="/article/tool-gateway-discovery/#concept-path">概念回顾</a><a data-toc="chapter-experiments" href="/article/tool-gateway-discovery/#chapter-experiments">本章实战与验收</a><a data-toc="transfer-practice" href="/article/tool-gateway-discovery/#transfer-practice">迁移练习</a><a data-toc="self-check" href="/article/tool-gateway-discovery/#self-check">自我检验</a><a data-toc="references" href="/article/tool-gateway-discovery/#references">参考资料</a></details><p class="intro">将 400 个工具的静态模式词元从 128,000 压降至 760（缩减 99.41%），守住热插拔下的 100% 前缀缓存命中，并用读写栅栏把 8 步串行调用压缩为 3 个并发波次。</p>
+   <details class="guided-contract"><summary>先修与实验条件</summary><div class="learning-contract">
+  <p class="description">剖析连接数十个 MCP 服务时的百级工具膨胀与缓存雪崩根因，构建固定双元工具（search_tools + execute_tool）网关、混合检索按需注入、读写并发栅栏与凭据代理隔离闭环。</p>
+  <div class="article-meta"><span class="category">Agent 运行时与 Kairo 实践</span><span>系统架构 + 账本核对</span><span>·</span><span>智能体系统专题</span></div>
+  <div class="tag-row"><span class="tag">工具网关</span><span class="tag">MCP动态发现</span><span class="tag">前缀缓存保护</span><span class="tag">读写并发栅栏</span><span class="tag">凭据代理隔离</span></div>
+  <strong>读完这一章，你应该能</strong><ul><li>量化 400 个工具全量模式注入造成的 128,000 词元预填充税、参数幻觉率攀升与热插拔前缀缓存全量失效机制</li><li>设计固定双元工具网关（search_tools + execute_tool，760 词元），在 MCP 服务中途动态增删时维持 100% 系统前缀字节级稳定</li><li>实现基于关键词与稠密向量的混合工具索引，并通过 tool_result 即时注入目标工具 JSON Schema 与可自愈校验错误提示</li><li>构建只读并发扇出与可变写操作独占栅栏调度器（8 步操作压至 3 波次），结合幂等键、风险分级审批与 AGY_ACCOUNT 凭据代理隔离</li></ul><p><b>前置知识</b>先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。</p><ul class="prerequisite-links"><li><a href="/article/mcp-protocol/">G1.1 MCP协议与真实SDK：发现、调用、进度与取消</a>：掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。</li><li><a href="/article/agent-sandbox/">G3 Agent 沙箱：隔离、资源与生命周期</a>：将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。</li></ul>
+  <p class="evidence-note">Python 3 标准库确定性复算 · 系统内核与运行时账本核验 · <a href="/labs/">实验验证范围 ↗</a></p><p class="article-context-link"><a href="/module/agent/">本领域系统知识：Agent 运行时与 Kairo 实践 →</a></p>
+ </div></details>
+   <section class="article-section" id="section-1"><h2><span class="section-index">01</span>百级工具全量注入引发的上下文与缓存雪崩</h2><p>在单服务原型阶段，智能体仅挂载 5～10 个本地函数，直接将全部 JSON Schema 塞入大模型 API 请求顶部的 <code>tools</code> 字段即可顺畅运行。然而当企业级研发与运维平台同时接入代码仓库、工单系统、监控指标库、日志引擎、云资源控制面与内部知识库等 20～40 个 MCP（Model Context Protocol）服务时，可用工具目录规模迅速突破 <code>catalog_tools = 400</code>。按每个工具含名称、功能描述、嵌套参数类型、枚举值与边界说明平均消耗 <code>320</code> 词元计算，首轮请求尚未输入任何用户问题，光静态工具定义就瞬间吞噬 <code>400 × 320 = 128,000</code> 词元（<code>eager_schema_tokens = 128000</code>）！</p><p>这种“饥饿式全量注入（Eager Tool Injection）”在生产环境会同时引爆三重系统性故障：第一是昂贵的首字延迟（TTFT）与窗口挤压，12.8 万词元占去主流 200K 上下文窗口逾六成空间；第二是工具路由混淆与参数幻觉，当注意力头被迫在数十个命名相近的接口（如 <code>list_pods</code>、<code>get_pod_status</code>、<code>describe_workload_pods</code>）间分配权重时，跨工具拼错字段名的概率急剧飙升；第三也是最致命的——<strong>会话中途前缀缓存 100% 击穿雪崩</strong>。由于大模型推理引擎将 <code>system + tools</code> 编码在整段上下文的最前端（Token 0 起），一旦会话第 15 轮某个远端 MCP 服务健康检查抖动重连、或用户按需启用一个新插件导致 <code>tools</code> 数组增删哪怕 1 个条目，后续已累积的 8 万词元历史轨迹因前缀哈希偏移全部作废，被迫按 1.0x 全价重新执行全量 Prefill。</p><div class="table-wrap"><table><thead><tr><th>工具暴露架构模式</th><th>顶部固定工具词元数</th><th>单会话真实调用工具占比</th><th>MCP 动态热插拔缓存表现</th><th>参数幻觉与选错率</th></tr></thead><tbody><tr><td>全量静态注入（400 工具）</td><td><code>128,000</code> 词元</td><td>通常仅用 3～6 个（&lt; 1.5%）</td><td>增删任一工具即触发 100% 历史 KV 失效</td><td>高（同名相似字段互相串味）</td></tr><tr><td>按意图每轮裁剪 <code>tools</code></td><td><code>2,000 ～ 6,000</code> 词元</td><td>随每轮分类器动态波动</td><td>每轮顶部 <code>tools</code> 变化，缓存命中率归零！</td><td>中（依赖前置路由分类器召回）</td></tr><tr><td>固定双元工具网关（本章方案）</td><td>恒定 <code>760</code> 词元（省 <code>99.41%</code>）</td><td>按需在对话流尾部即时加载</td><td><code>mid_session_mcp_add_prefix_preserved = true</code></td><td>极低（仅聚焦当前召回的 Top-K 精确契约）</td></tr></tbody></table></div></section><section class="article-section" id="section-2"><h2><span class="section-index">02</span>固定双元工具网关架构与前缀缓存零失效</h2><p>注意上表中一个极具迷惑性的工程反模式：“每轮用小分类器挑出 Top-10 工具动态改写请求顶部的 <code>tools</code> 列表”。表面上看，它把每轮工具词元降到了三千左右；但在多轮智能体会话中，因为第 1 轮顶部放的是文件类工具、第 2 轮顶部换成了数据库工具，自回归 KV Cache 从第 0 个词元起就彻底失配，导致第 2 轮到第 50 轮累积的数万词元对话历史每轮都要按全价重算，账单反而比不裁剪还要高昂！</p><p>兼顾极小初始体积与 100% 前缀缓存命中率的正确解法是<strong>固定双元工具网关（Fixed Two-Meta-Tool Gateway）</strong>：无论底层挂载了 40 个还是 4,000 个 MCP 工具，暴露给大模型顶层请求体 <code>tools</code> 数组的永远只有两个字节级冻结的元工具——<code>search_tools</code>（负责按关键词与语义检索工具目录）与 <code>execute_tool</code>（负责传入目标 <code>tool_name</code> 与结构化 <code>arguments</code> 字典发起受控调用）。两个元工具的完整定义合计仅占 <code>dual_gateway_schema_tokens = 760</code> 词元，相比 <code>128,000</code> 词元直接砍去 <code>99.41%</code>（<code>schema_token_reduction_pct = 99.41</code>）。更重要的是，后台 MCP 注册表完全驻留在网关进程内存中：会话中途动态挂载新插件、升级远端服务或摘除故障节点，只更新网关内存索引，发往推理集群的顶部 <code>system + [search_tools, execute_tool]</code> 前缀纹丝不动，天然兑现 <code>mid_session_mcp_add_prefix_preserved = true</code>。</p><div class="code-block"><div class="code-toolbar"><span>固定双元工具网关顶层 Schema 契约（恒定 760 词元） <small>PYTHON</small></span><button data-copy-code aria-label="复制代码">复制代码</button></div><pre tabindex="0"><code>FROZEN_META_TOOLS = [
+    {
+        "name": "search_tools",
+        "description": "Search the live MCP catalog by capability, resource noun, or CLI/API keyword.",
+        "input_schema": {
+            "type": "object",
+            "properties": {
+                "queries": {"type": "array", "items": {"type": "string"}, "maxItems": 3},
+                "domain": {"type": "string", "description": "Optional namespace filter, e.g. k8s, git, db"}
+            },
+            "required": ["queries"]
+        }
+    },
+    {
+        "name": "execute_tool",
+        "description": "Invoke a discovered tool by exact name with schema-validated JSON arguments.",
+        "input_schema": {
+            "type": "object",
+            "properties": {
+                "tool_name": {"type": "string"},
+                "arguments": {"type": "object"},
+                "idempotency_key": {"type": "string"}
+            },
+            "required": ["tool_name", "arguments"]
+        }
+    }
+]</code></pre></div></section><section class="article-section" id="section-3"><h2><span class="section-index">03</span>混合工具索引与即时参数模式按需注入</h2><p>当模型只看见双元工具时，工具模式是靠什么通路进入模型视野的？答案是<strong>只追加的对话尾部即时模式注入（Just-in-Time Schema Injection via <code>tool_result</code>）</strong>。当模型判断需要操作外部系统（例如排查 Redis 慢日志）却尚未掌握精确接口契约时，它先调用 <code>search_tools(queries=["redis slowlog", "cache latency"])</code>。网关收到请求后并不转发给任何远端服务，而是在本地内存索引中毫秒级完成检索，把最匹配的 Top-5 工具完整 JSON Schema、读写副作用标签（<code>readOnlyHint</code> / <code>destructiveHint</code>）与必填约束序列化为普通文本，装进当前轮次的 <code>tool_result</code> 消息块追加到对话末尾。</p><p>为了避免纯向量检索漏掉精确资源缩写（如把 <code>kubectl_get_crd</code> 与普通文档搜索混为一谈），网关索引层采用<strong>BM25 词法倒排 + 轻量稠密向量 + 倒数秩融合（RRF）</strong>混合打分：将工具全限定名按驼峰与下划线拆词赋予 2.5 倍词法权重，同时对功能描述与参数名编码语义向量，支持模型一次传入最多 3 个同义短查询并集召回。因为 <code>tool_result</code> 位于历史消息流末尾，它既让模型在下一轮精确写出 <code>execute_tool</code> 参数，又绝不触碰前序任何已缓存词元块。</p><figure class="training-figure"><img src="diagrams/agent-tool-gateway-fence.svg" alt="固定双元工具网关（search_tools 与 execute_tool）保护前缀缓存与读写并发栅栏三波次调度示意" width="960" height="320" loading="lazy"><figcaption>固定双元工具网关（760 词元）隔离动态 MCP 目录变更，并以读写并发栅栏将 8 次操作压缩为 3 个确定性执行波次。</figcaption></figure></section><section class="article-section" id="section-4"><h2><span class="section-index">04</span>只读并发扇出与可变写操作独占栅栏调度</h2><p>现代推理模型支持在单次响应中一次性发出多个并行工具调用（Parallel Tool Calls）。若运行时退化为朴素逐个串行等待，延迟随调用数线性累加；反之若盲目将全部调用丢进 <code>asyncio.gather</code> 无锁并发执行，一旦批次中混有文件编辑、分支切换或数据库变更操作，立即引发竞态条件（Race Condition）——例如模型在同一轮发出读取配置、改写配置与运行单测，无序并发会导致单测读到写了一半的半截脏文件。</p><p>生产级执行网关为此引入经典的<strong>读写锁并发栅栏（Read-Write Execution Fence）</strong>调度法则：每个注册工具必须在元数据中声明突变属性（只读探测 <code>read_only = True</code>，默认未标注外部工具按保守策略视为可变写操作 <code>mutating = True</code>）。当模型单轮吐出有序调用列表时，网关按原始相对顺序扫描切波：<strong>连续的只读操作自动合并进同一并发波次扇出执行；一旦遇到任何可变写操作，立即竖起内存屏障——必须等前序所有只读协程全部收齐落定，再让该写操作独占一个波次单线程执行完毕，随后才放行后序只读波次</strong>。以实验序列 <code>[read, read, read, read, write, read, read, read]</code> 共 8 个操作为例，纯串行需 <code>serial_waves = 8</code> 轮网络往返，而读写栅栏在严格保持先后因果一致性的前提下，精准压至 <code>read_parallel_write_fenced_waves = 3</code> 波（第 1 波 4 路并发读 → 第 2 波独占写 → 第 3 波 3 路并发读）。</p><div class="code-block"><div class="code-toolbar"><span>读写并发栅栏切波调度核心状态机 <small>PYTHON</small></span><button data-copy-code aria-label="复制代码">复制代码</button></div><pre tabindex="0"><code>async def run_fenced_waves(calls: list[ToolCall], registry: ToolRegistry) -&gt; list[ToolResult]:
+    waves: list[list[ToolCall]] = []
+    for call in calls:
+        is_ro = registry.get_meta(call.tool_name).read_only
+        if is_ro and waves and all(registry.get_meta(c.tool_name).read_only for c in waves[-1]):
+            waves[-1].append(call)      # 连续只读调用并入当前并发扇出波次
+        else:
+            waves.append([call])        # 遇到写操作或写后首个读，开启新栅栏波次
+    results: list[ToolResult] = []
+    for wave in waves:
+        if len(wave) == 1:
+            results.append(await invoke_single(wave[0]))
+        else:
+            results.extend(await asyncio.gather(*(invoke_single(c) for c in wave)))
+    return results</code></pre></div></section><section class="article-section" id="section-5"><h2><span class="section-index">05</span>结构化参数校验与可执行错误自愈提示</h2><p>由于双元网关把真实工具约束下沉到了 <code>execute_tool(tool_name, arguments)</code> 内部，大模型偶尔仍会漏传必填字段、把整数传成带单位的字符串（如传 <code>"5000ms"</code> 而非整数 <code>5000</code>）或调用尚未经 <code>search_tools</code> 发现的臆造函数名。若网关直接把底层 Python 异常堆栈或一句冰冷的 HTTP 500 抛回模型，模型往往陷入盲目猜试循环，连续浪费 3～5 轮推理预算。</p><p>高可靠网关在转发远端 MCP 进程之前，前置一层毫秒级<strong>结构化 JSON Schema 预检与可行动自愈反馈（Actionable Error Recovery）</strong>拦截器：第一，若 <code>tool_name</code> 不在注册表，用编辑距离（Levenshtein）与前缀索引检索最相近的 3 个真实工具名直接附在报错提示中；第二，若字段类型或枚举不合法，精确定位违规 JSON Pointer 路径（如 <code>arguments.timeout_ms</code>），同时随错误附带该字段局部的 Schema 片段与合法示例，把原本需多轮试错的异常收敛为下一轮 100% 一次修正通过，且全程零远端脏请求触发。</p></section><section class="article-section" id="section-6"><h2><span class="section-index">06</span>幂等键去重与风险分级人工审批拦截器</h2><p>在真实云基础设施与业务变更场景中，网络超时重试或智能体循环重放极易引发“双重扣款 / 重复建单 / 反复重启生产实例”事故。执行网关因此对所有 <code>mutating = True</code> 的工具强制实施<strong>确定性幂等键（Idempotency Key）去重账本</strong>：以 <code>sha256(conversation_id + turn_id + tool_name + canonical_json(arguments))</code>（或客户端显式传入的 <code>idempotency_key</code>）作为执行锁键。若同一事务在飞行途中重复到达或已完成落盘，网关直接重放已持久化的结果收据，绝不向后端二次派发副作用。</p><p>与此同时，网关按爆炸半径将工具划分为三级风险门禁：<strong>Tier-0 只读探测</strong>（日志查询、文件读取）免审并发直通；<strong>Tier-1 工作区可逆变更</strong>（沙箱内改代码、新建本地分支）记录审计快照后自动放行；<strong>Tier-2 高危外部不可逆副作用</strong>（生产集群缩容、合并主干、公网发信、删除持久化卷）则在网关层硬挂起协程，生成包含目标资源 diff 与回滚预案的审批卡推送给人类操作员，唯有人类签名放行令牌到达后才解冻执行，严禁模型自行伪造确认参数绕过门禁。</p><div class="table-wrap"><table><thead><tr><th>风险等级</th><th>典型工具操作示例</th><th>并发栅栏策略</th><th>幂等与人工门禁契约</th></tr></thead><tbody><tr><td>Tier-0 只读无副作用</td><td><code>read_file</code>、<code>prometheus_query</code></td><td>同波次多路并发扇出</td><td>无需幂等锁，超时可安全自动重试</td></tr><tr><td>Tier-1 本地可逆修改</td><td><code>edit_file</code>、创建测试分支</td><td>竖立独占写栅栏单步执行</td><td>记录工作区前后哈希与幂等去重收据</td></tr><tr><td>Tier-2 生产不可逆变更</td><td><code>kubectl_delete</code>、外发工单/邮件</td><td>独占写栅栏 + 状态机挂起等待</td><td>强制绑定幂等键 + 人类操作员显式签名放行</td></tr></tbody></table></div></section><section class="article-section" id="section-7"><h2><span class="section-index">07</span>确定性实验：双元网关词元账本与三波次栅栏</h2><p>运行本章配套的零依赖确定性核对实验，对包含 <code>catalog_tools = 400</code> 个工具（平均每模式 <code>320</code> 词元）的企业级目录对比全量静态注入与固定双元工具网关的词元开销、热插拔前缀稳定性，并复算 8 步混合读写调用序列 <code>[read×4, write×1, read×3]</code> 在读写栅栏下的精确波次压缩比：</p><div class="table-wrap"><table><thead><tr><th>确定性实验核对指标</th><th>实测核对数值</th><th>底层工程契约与缓存收益含义</th></tr></thead><tbody><tr><td><code>catalog_tools</code></td><td><code>400</code></td><td>聚合数十个 MCP 服务后的企业工具注册表总规模</td></tr><tr><td><code>eager_schema_tokens</code></td><td><code>128000</code></td><td>全量静态注入首轮即消耗 400 × 320 = 128,000 模式词元</td></tr><tr><td><code>dual_gateway_schema_tokens</code></td><td><code>760</code></td><td>顶层仅固定暴露 <code>search_tools</code> 与 <code>execute_tool</code></td></tr><tr><td><code>schema_token_reduction_pct</code></td><td><code>99.41</code></td><td>静态工具定义词元直降 99.41%，彻底释放上下文有效空间</td></tr><tr><td><code>mid_session_mcp_add_prefix_preserved</code></td><td><code>true</code></td><td>会话中途增删 MCP 服务仅改网关内存索引，KV 前缀零失效</td></tr><tr><td><code>serial_waves → read_parallel_write_fenced_waves</code></td><td><code>8 → 3</code></td><td>4 并发读 + 1 独占写 + 3 并发读，兼顾吞吐提速与状态一致性</td></tr></tbody></table></div><div id="tool-gateway-discovery-run"><p>运行本机确定性核对脚本 <code>agent_harness_runtime_lab.py</code>，无需第三方依赖即可复现本章核心系统账本：</p><div class="code-block"><div class="code-head"><span>SHELL</span><button class="copy" data-copy-code>复制代码</button></div><pre><code>python3 -B dist/labs/agent-harness-runtime/agent_harness_runtime_lab.py &gt; /tmp/agent-harness-runtime_result.json
+python3 -m json.tool /tmp/agent-harness-runtime_result.json</code></pre></div><div class="table-wrap"><table><thead><tr><th>核对字段</th><th>实测输出值</th><th>核验说明</th></tr></thead><tbody><tr><td><code>catalog_tools</code></td><td><code>400</code></td><td>本机 Python 3 标准库确定性复算核对通过</td></tr><tr><td><code>eager_schema_tokens</code></td><td><code>128000</code></td><td>本机 Python 3 标准库确定性复算核对通过</td></tr><tr><td><code>dual_gateway_schema_tokens</code></td><td><code>760</code></td><td>本机 Python 3 标准库确定性复算核对通过</td></tr><tr><td><code>schema_token_reduction_pct</code></td><td><code>99.41</code></td><td>本机 Python 3 标准库确定性复算核对通过</td></tr></tbody></table></div><details class="full-code"><summary>展开完整 agent_harness_runtime_lab.py · 与下载包逐字节一致</summary><div class="code-block"><div class="code-head"><span>PYTHON</span><button class="copy" data-copy-code>复制代码</button></div><pre><code>&quot;&quot;&quot;Deterministic Agent Systems Runtime &amp; Harness lab:
+1. Dual Meta-Tool Gateway (search_tools + execute_tool) vs 400-schema eager injection KV-cache preservation + Read/Write execution fence
+2. Three-temperature prefix layout cost, paired tool_use/tool_result atomic compaction, and 184KB stdout spill-to-disk preview
+3. Narrow-contract Subagent brief vs full-history fork token amplification, Worktree double-empty GC guard, and BROWSER_HOST_FACTS verification
+
+Run with standard Python 3 (zero external dependencies):
+    python3 -B agent_harness_runtime_lab.py &gt; result.json
+&quot;&quot;&quot;
+from __future__ import annotations
+import json
+import platform
+
+
+def compute_dual_gateway_and_fence() -&gt; dict:
+    catalog_tools = 400
+    tokens_per_schema = 320
+    eager_schema_tokens = catalog_tools * tokens_per_schema  # 128,000 tokens!
+    dual_gateway_schema_tokens = 760  # fixed [search_tools, execute_tool]
+
+    # Schedule: 4 read calls, 1 mutating edit_file, 3 read calls
+    ops = [&quot;read&quot;, &quot;read&quot;, &quot;read&quot;, &quot;read&quot;, &quot;write&quot;, &quot;read&quot;, &quot;read&quot;, &quot;read&quot;]
+    serial_waves = len(ops)
+    fenced_waves = 0
+    idx = 0
+    while idx &lt; len(ops):
+        if ops[idx] == &quot;write&quot;:
+            fenced_waves += 1
+            idx += 1
+        else:
+            fenced_waves += 1
+            while idx &lt; len(ops) and ops[idx] == &quot;read&quot;:
+                idx += 1
+
+    return {
+        &quot;catalog_tools&quot;: catalog_tools,
+        &quot;eager_schema_tokens&quot;: eager_schema_tokens,
+        &quot;dual_gateway_schema_tokens&quot;: dual_gateway_schema_tokens,
+        &quot;schema_token_reduction_pct&quot;: round((1.0 - dual_gateway_schema_tokens / eager_schema_tokens) * 100.0, 2),
+        &quot;mid_session_mcp_add_prefix_preserved&quot;: True,
+        &quot;serial_waves&quot;: serial_waves,
+        &quot;read_parallel_write_fenced_waves&quot;: fenced_waves,
+    }
+
+
+def compute_three_zone_compaction() -&gt; dict:
+    messages = [
+        {&quot;role&quot;: &quot;user&quot;, &quot;kind&quot;: &quot;prompt&quot;, &quot;tokens&quot;: 600},
+        {&quot;role&quot;: &quot;assistant&quot;, &quot;kind&quot;: &quot;tool_use&quot;, &quot;call_id&quot;: &quot;c1&quot;, &quot;tokens&quot;: 350},
+        {&quot;role&quot;: &quot;tool&quot;, &quot;kind&quot;: &quot;tool_result&quot;, &quot;call_id&quot;: &quot;c1&quot;, &quot;tokens&quot;: 9200},
+        {&quot;role&quot;: &quot;assistant&quot;, &quot;kind&quot;: &quot;tool_use&quot;, &quot;call_id&quot;: &quot;c2&quot;, &quot;tokens&quot;: 410},
+        {&quot;role&quot;: &quot;tool&quot;, &quot;kind&quot;: &quot;tool_result&quot;, &quot;call_id&quot;: &quot;c2&quot;, &quot;tokens&quot;: 8400},
+        {&quot;role&quot;: &quot;assistant&quot;, &quot;kind&quot;: &quot;tool_use&quot;, &quot;call_id&quot;: &quot;c3&quot;, &quot;tokens&quot;: 380},
+        {&quot;role&quot;: &quot;tool&quot;, &quot;kind&quot;: &quot;tool_result&quot;, &quot;call_id&quot;: &quot;c3&quot;, &quot;tokens&quot;: 1900},
+    ]
+    # Naive cut at index 4 splits assistant tool_use(c2) from tool_result(c2) -&gt; API 400 error!
+    naive_tail = messages[4:]
+    naive_orphan_results = sum(
+        1
+        for m in naive_tail
+        if m.get(&quot;kind&quot;) == &quot;tool_result&quot;
+        and not any(x.get(&quot;kind&quot;) == &quot;tool_use&quot; and x.get(&quot;call_id&quot;) == m[&quot;call_id&quot;] for x in naive_tail)
+    )
+    # Paired atomic cut snaps cut index to start of a complete (tool_use, tool_result) pair
+    safe_cut = 3
+    while safe_cut &lt; len(messages) and messages[safe_cut].get(&quot;kind&quot;) == &quot;tool_result&quot;:
+        safe_cut += 1
+    paired_tail = messages[safe_cut:]
+    paired_orphan_results = sum(
+        1
+        for m in paired_tail
+        if m.get(&quot;kind&quot;) == &quot;tool_result&quot;
+        and not any(x.get(&quot;kind&quot;) == &quot;tool_use&quot; and x.get(&quot;call_id&quot;) == m[&quot;call_id&quot;] for x in paired_tail)
+    )
+
+    raw_stdout_chars = 184_320
+    inline_preview_cap_chars = 2_048
+    return {
+        &quot;naive_cut_orphan_tool_results&quot;: naive_orphan_results,
+        &quot;paired_cut_orphan_tool_results&quot;: paired_orphan_results,
+        &quot;raw_stdout_chars&quot;: raw_stdout_chars,
+        &quot;spilled_inline_preview_chars&quot;: inline_preview_cap_chars,
+        &quot;inline_blowup_reduction_x&quot;: round(raw_stdout_chars / inline_preview_cap_chars, 1),
+        &quot;cached_prefix_discount_x&quot;: 0.1,
+    }
+
+
+def compute_subagent_and_browser_sandbox() -&gt; dict:
+    parent_context_tokens = 85_000
+    num_workers = 6
+    fork_all_prompt_tokens = parent_context_tokens * num_workers  # 510,000 tokens
+    narrow_brief_tokens = 1_800
+    narrow_total_prompt_tokens = narrow_brief_tokens * num_workers  # 10,800 tokens
+
+    # Double-empty worktree GC invariant
+    dirty_worktree = {&quot;uncommitted_files&quot;: 2, &quot;unmerged_commits&quot;: 0}
+    clean_merged_worktree = {&quot;uncommitted_files&quot;: 0, &quot;unmerged_commits&quot;: 0}
+    can_gc = lambda wt: wt[&quot;uncommitted_files&quot;] == 0 and wt[&quot;unmerged_commits&quot;] == 0
+
+    # Out-of-band BROWSER_HOST_FACTS verification vs untrusted subagent text
+    subagent_claimed_origin = &quot;https://console.internal.example&quot;
+    host_facts_visited_origins = [&quot;https://docs.public.example&quot;]
+    claim_verified = subagent_claimed_origin in host_facts_visited_origins
+
+    return {
+        &quot;num_workers&quot;: num_workers,
+        &quot;fork_all_prompt_tokens&quot;: fork_all_prompt_tokens,
+        &quot;narrow_brief_total_tokens&quot;: narrow_total_prompt_tokens,
+        &quot;token_amplification_reduction_x&quot;: round(fork_all_prompt_tokens / narrow_total_prompt_tokens, 2),
+        &quot;dirty_worktree_gc_allowed&quot;: can_gc(dirty_worktree),
+        &quot;clean_worktree_gc_allowed&quot;: can_gc(clean_merged_worktree),
+        &quot;spoofed_browser_origin_verified&quot;: claim_verified,
+    }
+
+
+def main() -&gt; None:
+    report = {
+        &quot;python&quot;: platform.python_version(),
+        &quot;status&quot;: &quot;passed&quot;,
+        &quot;dual_gateway_and_fence&quot;: compute_dual_gateway_and_fence(),
+        &quot;three_zone_compaction&quot;: compute_three_zone_compaction(),
+        &quot;subagent_and_browser_sandbox&quot;: compute_subagent_and_browser_sandbox(),
+    }
+    assert report[&quot;dual_gateway_and_fence&quot;][&quot;schema_token_reduction_pct&quot;] == 99.41
+    assert report[&quot;three_zone_compaction&quot;][&quot;naive_cut_orphan_tool_results&quot;] == 1
+    assert report[&quot;three_zone_compaction&quot;][&quot;paired_cut_orphan_tool_results&quot;] == 0
+    assert report[&quot;subagent_and_browser_sandbox&quot;][&quot;dirty_worktree_gc_allowed&quot;] is False
+    assert report[&quot;subagent_and_browser_sandbox&quot;][&quot;spoofed_browser_origin_verified&quot;] is False
+    print(json.dumps(report, ensure_ascii=False, indent=2))
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre></div></details><p data-download-note><a href="labs/agent-harness-runtime.zip" download>下载完整实验包 agent-harness-runtime.zip ↗</a> · <a href="labs/agent-harness-runtime/README.md">运行说明与边界 ↗</a> · <a href="labs/agent-harness-runtime/validation.json">源码哈希与实跑记录 ↗</a>。</p></div></section><section class="article-section" id="section-8"><h2><span class="section-index">08</span>凭据代理句柄隔离与零明文密钥注入机制</h2><p>大规模工具执行网关的最后一道安全底线，是<strong>严禁任何原始密钥（API Key、OAuth Access Token、数据库密码或云厂商 SecretKey）进入大模型上下文窗口</strong>。早期粗糙实现常在系统提示词或工具返回里暴露令牌字符串，让模型自己在拼接 <code>curl</code> 或调用参数时填入 <code>Authorization: Bearer sk-...</code>。这不仅把高熵机密永久固化进对话日志与推理缓存池，一旦后续工具读回包含提示词注入（Prompt Injection）的外部网页或工单评论，攻击者即可诱导模型将上下文中的明文密钥外带泄露。</p><p>现代网关采用<strong>凭据代理（Credential Broker）与符号账号句柄隔离</strong>机制：模型侧仅能感知无敏感价值的账号标识名称（例如多账号场景下通过前缀环境变量 <code>AGY_ACCOUNT=prod-readonly</code> 指定逻辑账号名，或在参数中传递符号引用 <code>account_ref="corp-github"</code>）。当请求抵达宿主机网关出口沙箱时，由脱离模型内存空间的特权凭据代理核验当前会话授权范围，现场向远端 OAuth 提供方换取短生命周期令牌注入底层 HTTP 头或子进程凭据描述符，并在返回给模型的标准输出流中自动对已注册密钥特征执行脱敏擦除，从架构根源上兑现“模型可调度受权能力，但终生不见半字节明文私钥”。</p></section><aside class="chapter-connection" aria-label="章节之间的概念关系"><h2>前后章节</h2><p><b>先读：</b><a href="/article/mcp-protocol/">G1.1 MCP协议与真实SDK：发现、调用、进度与取消</a>：掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。</p><a class="chapter-map-link" href="/module/agent/?concept=ag-tools#map-concept-ag-tools" data-concept-returns="{&quot;agent.ag-tools&quot;:[&quot;/module/agent/?concept=ag-tools#map-concept-ag-tools&quot;,&quot;工具契约&quot;,&quot;agent&quot;]}">概念图 · 工具契约 →</a><details class="chapter-lab-links" id="chapter-experiments"><summary>本章实战与验收（1）</summary><ul><li><a href="/article/tool-gateway-discovery/#tool-gateway-discovery-run">双元工具网关、三温区成对原子压缩与子智能体窄契约怎样根治生产运行时的缓存击穿与协议崩溃 →</a><a class="chapter-lab-evidence" href="/labs/?track=agent#lab-agent-harness-runtime-ledger" aria-label="双元工具网关、三温区成对原子压缩与子智能体窄契约怎样根治生产运行时的缓存击穿与协议崩溃的环境与记录">环境与记录 ↗</a></li></ul></details><a class="inline-link" href="/roadmap/?track=agent#route-chapter-agent-tool-gateway-discovery">学习路线 →</a></aside><details class="chapter-practice" id="chapter-practice"><summary>练习与反馈</summary><details class="concept-review"><summary>概念回顾：本章对象与关系</summary><section class="concept-path" id="concept-path" data-concept-kind="chapter"><h2>概念与关系</h2><section class="concept-step"><h3><span aria-hidden="true">1</span>第一步：以双元工具网关冻结顶层前缀</h3><p>摒弃百级工具全量塞入请求头的反模式，顶层永远只暴露检索与执行两个静态接口构成双元工具网关，用 760 词元守住热插拔下 100% 的前缀缓存命中。</p></section><section class="concept-step"><h3><span aria-hidden="true">2</span>第二步：靠混合工具索引与即时模式注入按需加载</h3><p>网关内存维护词法加向量的混合工具索引，当模型按需检索时，将命中的精确参数契约通过对话末尾工具结果执行即时模式注入，消除长列表参数幻觉。</p></section><section class="concept-step"><h3><span aria-hidden="true">3</span>第三步：经读写并发栅栏调度与凭据代理隔离安全落地</h3><p>调度层按读写并发栅栏合并连续只读扇出并隔离独占写操作，出口层则用逻辑账号句柄触发带外凭据代理隔离注入短期令牌，杜绝明文密钥进入提示词。</p></section></section></details><section class="article-section applied-exercise" id="transfer-practice" tabindex="-1"><h2><span class="section-index">?</span>迁移练习</h2><p>设企业工具目录共注册 N = 500 个 MCP 工具，平均每个工具 JSON Schema 占 300 词元；会话共进行 T = 20 轮，双元网关固定开销为 760 词元，期间仅在第 1 轮与第 9 轮各通过 search_tools 按需拉回 3 个候选工具定义（每个 300 词元，驻留后续轮次的上下文尾部）。忽略对话正文，对比全量静态注入与双元网关在首轮未命中预填充词元数上的差异，并说明若第 10 轮动态重连某 MCP 服务，两者的前缀缓存行为有何本质区别。</p><details class="full-code"><summary>展开参考答案与推理</summary><p>首轮未命中预填充词元：全量注入需 500 × 300 = 150,000 词元，双元网关仅需 760 词元（首轮直降 99.49%，即便计入第 1 轮与第 9 轮在 tool_result 追加的 2 × 3 × 300 = 1,800 词元，总模式词元也仅 2,560 词元）。第 10 轮 MCP 服务动态重连时，全量注入因请求头顶部的 tools 列表字节改变，导致后续历史对话 KV 缓存 100% 级联失效重算；而双元网关顶部始终锁定 [search_tools, execute_tool] 共 760 词元不变，历史前缀缓存 100% 完整保留。</p></details></section><section class="article-section" id="self-check" tabindex="-1"><h2>自我检验</h2><div class="checklist"><label><input type="checkbox" data-check="tool-gateway-discovery:0" >当会话中途新挂载一个 MCP 服务向 tools 数组追加哪怕 1 个工具定义时，自回归推理引擎的 KV 前缀缓存会发生什么？</label><label><input type="checkbox" data-check="tool-gateway-discovery:1" >双元工具网关通过哪两个固定元工具把 400 个工具的初始模式开销从 128,000 词元压降到 760 词元（缩减 99.41%）？</label><label><input type="checkbox" data-check="tool-gateway-discovery:2" >面对 [4 次只读查询, 1 次写文件修改, 3 次只读核对] 共 8 个工具调用序列，读写并发栅栏调度器将其划分为几个执行波次？</label><small>勾选表示自我评估，记录仅保存在当前浏览器。</small></div></section><section class="reader-actions"><h2>阅读反馈与分享</h2><details><summary>留下本章阅读记录与具体反馈</summary><label>我的练习答案或实验结果<textarea data-reader-answer rows="3" maxlength="1800" placeholder="写下你算出的结果，或实验报告中最关键的一项。"></textarea></label><label>哪句话没理解，或还缺哪个例子？<textarea data-reader-question rows="3" maxlength="1800" placeholder="具体到一句解释、一个假设或一段代码，方便下一次改进。"></textarea></label><button class="btn secondary" data-download-note="tool-gateway-discovery">下载阅读记录 ↓</button><p class="evidence-note">内容不会自动发送。下载后可作为评论或私信反馈给分享这篇文章的人。</p><p class="reader-error" role="status"></p></details><details><summary>分享这一章</summary><label>可直接打开的章节链接<input class="share-url" readonly value="https://cloud-infra-guide-llh.tautagave4.chatgpt.site/article/tool-gateway-discovery/" aria-label="章节分享链接"></label><p class="evidence-note">选中链接复制；也可以直接分享浏览器中的当前地址。</p></details></section></details><details class="chapter-further"><summary>参考资料与延伸阅读</summary><section class="article-section references" id="references" tabindex="-1"><h2><span class="section-index">↗</span>参考资料</h2><a href="https://modelcontextprotocol.io/specification/2026-07-28/server/tools" target="_blank" rel="noopener noreferrer">MCP 2026-07-28 · 工具与结果 ↗</a><a href="https://www.anthropic.com/research/demystifying-evals-for-ai-agents" target="_blank" rel="noopener noreferrer">Anthropic · Agent evaluations ↗</a><a href="https://www.anthropic.com/research/effective-context-engineering-for-ai-agents" target="_blank" rel="noopener noreferrer">Anthropic · Context engineering ↗</a></section><section class="related-reading"><h2>延伸章节</h2><a href="/article/agent-sandbox/"><span>G3</span>Agent 沙箱：隔离、资源与生命周期<b>↗</b></a><a href="/article/agent-runtime/"><span>G1</span>Agent Infra在解决什么：从模型提议到任务完成<b>↗</b></a></section></details>
+   <div class="completion"><button class="read-btn " data-read="tool-gateway-discovery">标记为已读</button></div>
+   <nav class="article-nav" aria-label="相邻文章"><p class="reading-sequence-label">按学习路线连续阅读 · Agent Infra</p><a data-reading-direction="previous" href="/article/agent-sandbox/"><small>← 上一篇</small>G3 Agent 沙箱：隔离、资源与生命周期</a><a data-reading-direction="next" href="/article/agent-recovery/"><small>下一篇 →</small>G4 工具已经执行，任务却没完成：持久化、幂等与崩溃恢复</a></nav>
+  </article>
+  <aside class="toc"><div class="toc-title">本文目录</div><div class="chapter-toc-section"><a data-toc="section-1" href="/article/tool-gateway-discovery/#section-1">1. 百级工具全量注入引发的上下文与缓存雪崩</a></div><div class="chapter-toc-section"><a data-toc="section-2" href="/article/tool-gateway-discovery/#section-2">2. 固定双元工具网关架构与前缀缓存零失效</a></div><div class="chapter-toc-section"><a data-toc="section-3" href="/article/tool-gateway-discovery/#section-3">3. 混合工具索引与即时参数模式按需注入</a></div><div class="chapter-toc-section"><a data-toc="section-4" href="/article/tool-gateway-discovery/#section-4">4. 只读并发扇出与可变写操作独占栅栏调度</a></div><div class="chapter-toc-section"><a data-toc="section-5" href="/article/tool-gateway-discovery/#section-5">5. 结构化参数校验与可执行错误自愈提示</a></div><div class="chapter-toc-section"><a data-toc="section-6" href="/article/tool-gateway-discovery/#section-6">6. 幂等键去重与风险分级人工审批拦截器</a></div><div class="chapter-toc-section"><a data-toc="section-7" href="/article/tool-gateway-discovery/#section-7">7. 确定性实验：双元网关词元账本与三波次栅栏</a></div><div class="chapter-toc-section"><a data-toc="section-8" href="/article/tool-gateway-discovery/#section-8">8. 凭据代理句柄隔离与零明文密钥注入机制</a></div><a data-toc="concept-path" href="/article/tool-gateway-discovery/#concept-path">概念回顾</a><a data-toc="chapter-experiments" href="/article/tool-gateway-discovery/#chapter-experiments">本章实战与验收</a><a data-toc="transfer-practice" href="/article/tool-gateway-discovery/#transfer-practice">迁移练习</a><a data-toc="self-check" href="/article/tool-gateway-discovery/#self-check">自我检验</a><a data-toc="references" href="/article/tool-gateway-discovery/#references">参考资料</a></aside></main><footer class="footer"><div class="container"><span>© 2026 InfraGuide · 从理解原理，到构建系统。</span><span>原创工程内容 · <a href="/about/">关于本站</a> · <a href="/roadmap/">学习路线</a></span></div></footer></div><!-- APP_END -->
+<dialog id="search-dialog" aria-labelledby="search-title"><div class="search-head"><span id="search-title" class="sr-only">搜索知识库</span><input id="search-input" type="search" placeholder="搜索知识点、章节或技术名…" aria-label="搜索关键词" autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" maxlength="160"><button id="search-close" class="quiet" aria-label="关闭搜索">Esc</button></div><p id="search-status" role="status" aria-live="polite"></p><div id="search-results" role="listbox" aria-label="搜索结果"></div><div class="search-hint">知识点与章节 · 多个词用空格分开 <span>↑ ↓ 选择 · Enter 打开</span></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body></html>

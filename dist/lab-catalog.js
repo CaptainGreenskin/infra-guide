@@ -54,6 +54,11 @@ const labArchiveCatalog={
  'int8-batch-quality':{folder:'int8-batch-quality',title:'动态 INT8 合批、分类门槛与前向计时'},
  'kubernetes-pdb-rollout':{folder:'kubernetes-pdb-rollout',title:'Kubernetes 驱逐、直接删除与滚动更新'},
  'rl-post-training':{folder:'rl-post-training',title:'强化学习显存账本、PPO/GRPO 与多轮掩码验证'},
+ 'hardware-fabric':{folder:'hardware-fabric',title:'硬件体系缓存伪共享、脉动阵列、PCIe/NVMe 与超节点光网核对'},
+ 'ai-data-engine':{folder:'ai-data-engine',title:'AI Data 语料 MinHash 去重、BFD 装箱掩码、防坍缩合成与异构飞轮核对'},
+ 'systems-storage-kernel':{folder:'systems-storage-kernel',title:'系统内核 io_uring/eBPF、LSM 列存、HNSW 混合检索与微虚机快照核对'},
+ 'ai-cluster-gateway':{folder:'ai-cluster-gateway',title:'万卡训练集群异步快照 Goodput 与多租户推理网关前缀亲和路由核对'},
+ 'agent-harness-runtime':{folder:'agent-harness-runtime',title:'智能体双元工具网关保缓存、三温区成对压缩与多智能体沙箱核对'},
  'ddp-uneven-join':{folder:'ddp-uneven-join',title:'DDP 输入耗尽、归约分母与动量恢复'},
  'mcp-catalog-refresh':{folder:'mcp-catalog-refresh',title:'MCP 工具目录变化、批准与写入边界'},
  'tls-proxy-hops':{folder:'tls-proxy-hops',title:'HTTPS 代理两段身份与连接复用'},
@@ -547,6 +552,15 @@ labLearningCatalog.push({
  observe:'逐项复算 7B 模型 36Ψ 与 18Ψ 静态账本、4 步 GAE 裁剪、DPO 隐式奖励差值、GRPO 防刷分判题与多轮工具掩码清零。',
  scope:'本机标准库确定性核对；跨机 NCCL 权重热重分片与容器内核隔离压测另见分布式训练与沙箱实验。'
 });
+labLearningCatalog.push(
+  {id:'hw-fabric-ledger',track:'cloud',stage:1,title:'64B 缓存伪共享、脉动阵列访存与 NAND 写放大是怎样对上硬件物理账本的',chapter:'cpu-cache-numa-cxl',anchor:'cpu-cache-numa-run',pack:'hardware-fabric',files:['hardware_fabric_lab.py','README.md'],env:'Python 3 标准库 · 零外部依赖',kind:'确定性硬件体系与互连物理账本核对',observe:'逐项复算 64B 伪共享百万次失效 vs 对齐填充、128x128 脉动阵列 85.33x SRAM 减负、NAND WAF=3.2 与 NVLink5/RoCE 36x 带宽阶梯。',scope:'本机标准库确定性物理公式与状态机核对；真实硬件计数器采样需目标裸金属服务器 perf/nvidia-smi 验证。'},
+  {id:'ai-data-pipeline-ledger',track:'ai',stage:2,title:'MinHash S-曲线去重防污染、BFD 序列装箱掩码与拒绝采样怎样守住训练语料质量',chapter:'ai-data-curation-dedup',anchor:'ai-data-dedup-run',pack:'ai-data-engine',files:['ai_data_engine_lab.py','README.md'],env:'Python 3 标准库 · 零外部依赖',kind:'确定性 AI Data 管线与防坍缩核对记录',observe:'复算 16x8 LSH 碰撞曲线与评测泄漏拦截、BFD 装箱将 Padding 空算从 52.8% 压至 5.6% 并阻断 100 条跨篇注意力边、以及 Ray Data 异构均衡。',scope:'本机标准库确定性小样本管线验证；PB 级分布式对象存储吞吐需目标集群实测。'}
+);
+labLearningCatalog.push(
+  {id:'sys-storage-kernel-ledger',track:'cloud',stage:2,title:'io_uring 批提交、LSM 布隆剪枝、HNSW 租户前置过滤与微虚机快照怎样协同兑现系统确定性',chapter:'io-uring-ebpf',anchor:'io-uring-ebpf-run',pack:'systems-storage-kernel',files:['systems_storage_lab.py','README.md'],env:'Python 3 标准库 · 零外部依赖',kind:'确定性系统内核、存储与微虚机账本核对',observe:'复算 64-SQE 减少 64x 切换、10-bit 布隆把点查压至 1.0246 次读、IVF-PQ 30.32x 显存压缩与 UFFD 快照 9.5ms 极速恢复。',scope:'本机标准库确定性核对；内核态 ring/KVM 真实微秒延迟需 Linux 6.x 宿主机实测。'},
+  {id:'ai-cluster-gateway-ledger',track:'ai',stage:3,title:'万卡 2.88h 高频故障下的异步快照 Goodput 与 16 副本前缀亲和网关怎样挽回算力损耗',chapter:'megascale-goodput',anchor:'megascale-goodput-run',pack:'ai-cluster-gateway',files:['ai_cluster_gateway_lab.py','README.md'],env:'Python 3 标准库 · 零外部依赖',kind:'确定性万卡容错与推理网关账本核对',observe:'复算异步快照把 Goodput 从 37.85% 抬升至 52.43%（日省 6.48 万卡时），负载有界前缀哈希将命中率从 20% 拉至 95%（TTFT 提速 6.83x）。',scope:'本机标准库确定性模型与路由复算；多机 RDMA 带宽与尾延迟需集群压测验收。'},
+  {id:'agent-harness-runtime-ledger',track:'agent',stage:2,title:'双元工具网关、三温区成对原子压缩与子智能体窄契约怎样根治生产运行时的缓存击穿与协议崩溃',chapter:'tool-gateway-discovery',anchor:'tool-gateway-discovery-run',pack:'agent-harness-runtime',files:['agent_harness_runtime_lab.py','README.md'],env:'Python 3 标准库 · 零外部依赖',kind:'确定性智能体运行时账本核对',observe:'复算双元网关省去 99.41% 工具定义词元、成对切分实现 0 孤儿工具块报错、184KB 输出 90x 落盘压缩与 6 子智能体 47.22x 词元减负。',scope:'本机标准库确定性状态机核验；真实多模态浏览器隔离需带外宿主通道配合。'}
+);
 labLearningCatalog.sort((a,b)=>['cloud','ai','agent'].indexOf(a.track)-['cloud','ai','agent'].indexOf(b.track)||a.stage-b.stage);
 function labCatalogRecordPath(unit){const pack=labArchiveCatalog[unit.pack];return 'labs/'+(pack?.folder||unit.folder)+'/'+(pack?.record||'validation.json');}
 function labCatalogSourcePath(unit,file){const pack=labArchiveCatalog[unit.pack];return 'labs/'+(unit.folder||pack.folder)+'/'+file;}

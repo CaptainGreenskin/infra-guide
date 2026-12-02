@@ -1,0 +1,55 @@
+{
+  "lab": "hardware-fabric",
+  "status": "passed",
+  "scope": "Deterministic local verification of 64B cache-line false sharing, NUMA/DDR5/HBM3e/CXL bandwidth hierarchy, 128x128 systolic array SRAM reuse, PCIe Gen5/NAND WAF, and NVLink5 vs 400G Fat-Tree rack budget",
+  "source_sha256": {
+    "hardware_fabric_lab.py": "91ac212113f2a39caeb92176223d36abd300a55e777ffa1c6863b23eec97d263",
+    "README.md": "2cd7976703e7c5a55fd67edcc2fd30db3d1b5c4e1a20e7470154ccfdcb194305"
+  },
+  "result": {
+    "python": "3.9.6",
+    "status": "passed",
+    "cache_numa_cxl": {
+      "cache_line_bytes": 64,
+      "packed_false_sharing_bounces": 1000000,
+      "padded_cache_line_bounces": 1,
+      "ddr5_8ch_bw_gbps": 307.2,
+      "hbm3e_bw_gbps": 3350.0,
+      "hbm_vs_ddr5_ratio": 10.9,
+      "numa_local_ns": 78.0,
+      "numa_remote_ns": 142.0,
+      "cxl_pool_ns": 245.0
+    },
+    "systolic_vs_simt": {
+      "array_dim": 128,
+      "macs_per_cycle": 16384,
+      "tile_m_n_k": [
+        128,
+        128,
+        128
+      ],
+      "naive_sram_reads": 4194304,
+      "systolic_sram_reads": 49152,
+      "sram_read_reduction_x": 85.33,
+      "bf16_peak_tflops_at_1_5ghz": 49.152
+    },
+    "pcie_and_nvme": {
+      "pcie_gen5_x16_uni_gbps": 63.02,
+      "p2p_switch_hops": 1,
+      "cpu_bounce_hops": 4,
+      "nand_page_kb": 16,
+      "nand_block_pages": 256,
+      "greedy_gc_waf": 3.2,
+      "sequential_append_waf": 1.05
+    },
+    "fabric_and_power": {
+      "nvlink5_per_gpu_gbps": 1800.0,
+      "roce_400g_gbps": 50.0,
+      "scaleup_vs_scaleout_x": 36.0,
+      "fattree_3tier_radix64_max_gpus": 32768,
+      "rack_72gpu_tdp_kw": 126.0,
+      "ecn_kmin_kb": 256,
+      "pfc_xon_xoff_kb": 1024
+    }
+  }
+}

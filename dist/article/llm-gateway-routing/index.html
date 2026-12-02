@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><base href="/"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="重构大模型有状态推理七层控制面：负载有界前缀亲和路由（6.83× 首字提速）、预填充解码分离协同、非对称 1:4 加权令牌桶、流式重试边界与租户盐值隔离。">
+<meta name="theme-color" content="#315dce"><title>多租户大模型推理网关：前缀亲和路由、加权令牌桶与跨池容灾 · InfraGuide</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23315dce'/%3E%3Cpath d='M13 31h22a7 7 0 0 0 0-14 11 11 0 0 0-21-1 8 8 0 0 0-1 15Z' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=4623749481b0"><link rel="stylesheet" href="course.css?v=71fb8dba4112"><link rel="stylesheet" href="curriculum.css?v=ab5ef7d4d270"><link rel="stylesheet" href="reading-comfort.css?v=e9aa75c5a0c1"><script data-early-reader-figures>/* A figure can open before the article runtime attaches. Keep its SVG link usable. */
+(()=>{
+ const figureSelector='#main .training-figure',svgLink='a[href*=".svg"]:not([download])';
+ let view,opener;
+
+ function createView(){
+  const dialog=document.createElement('dialog');
+  if(typeof dialog.showModal!=='function')return;
+  dialog.className='reader-dialog reader-figure-dialog';
+  dialog.setAttribute('aria-labelledby','reader-figure-title');
+  dialog.innerHTML='<div class="reader-dialog-head"><h2 id="reader-figure-title">图解</h2><div class="reader-zoom-controls"><button type="button" data-reader-fit>适合窗口</button><button type="button" data-reader-zoom aria-label="放大图解">放大 +</button><button type="button" data-reader-close aria-label="关闭图解">关闭 ×</button></div></div><p class="reader-pan-hint">放大后可横向和纵向滑动。</p><div class="reader-image-stage" tabindex="0" aria-label="图解，可滚动查看"><img alt=""></div><p class="reader-image-caption"></p>';
+  const stage=dialog.querySelector('.reader-image-stage'),expandedImage=stage.querySelector('img');
+  const caption=dialog.querySelector('.reader-image-caption');
+  let scale=1,fits=true,aspect=0;
+  function fit(){
+   fits=true;scale=1;
+   const frame=getComputedStyle(stage);
+   const limit=parseFloat(frame.maxHeight)-parseFloat(frame.borderTopWidth)-parseFloat(frame.borderBottomWidth)-parseFloat(frame.paddingTop)-parseFloat(frame.paddingBottom);
+   const ratio=aspect||expandedImage.naturalWidth/expandedImage.naturalHeight;
+   const width=Number.isFinite(limit)&&Number.isFinite(ratio)&&ratio>0?Math.min(stage.clientWidth,Math.max(1,limit)*ratio):stage.clientWidth;
+   expandedImage.style.width=width+'px';expandedImage.style.maxWidth='100%';
+   expandedImage.style.maxHeight=Number.isFinite(limit)?Math.max(1,limit)+'px':'none';
+   expandedImage.style.margin='0 auto';stage.scrollTo({top:0,left:0,behavior:'instant'});
+  }
+  dialog.querySelector('[data-reader-fit]').addEventListener('click',fit);
+  dialog.querySelector('[data-reader-zoom]').addEventListener('click',()=>{
+   const first=Math.max(1.5*expandedImage.getBoundingClientRect().width/stage.clientWidth,960/stage.clientWidth);
+   scale=Math.min(fits?first:scale+0.5,4);fits=false;
+   expandedImage.style.maxWidth='none';expandedImage.style.maxHeight='none';expandedImage.style.margin='0';expandedImage.style.width=(scale*100)+'%';
+  });
+  expandedImage.addEventListener('load',()=>{if(dialog.open&&fits)fit();});
+  window.addEventListener('resize',()=>{if(dialog.open&&fits)fit();});
+  dialog.querySelector('[data-reader-close]').addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('click',event=>{
+   if(event.target!==dialog)return;
+   const box=dialog.getBoundingClientRect();
+   if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)dialog.close();
+  });
+  dialog.addEventListener('close',()=>{
+   if(dialog.open)return;
+   const previous=opener;opener=null;
+   if(document.querySelector('dialog.reader-dialog[open]'))return;
+   document.body.classList.remove('reader-modal-open');
+   if(previous?.isConnected)previous.focus({preventScroll:true});
+  });
+  document.body.appendChild(dialog);
+  return {dialog,fit,load(image,figure){
+   expandedImage.src=image.currentSrc||image.src;
+   expandedImage.alt=image.alt;
+   const width=Number(image.getAttribute('width'))||image.naturalWidth,height=Number(image.getAttribute('height'))||image.naturalHeight;
+   aspect=width>0&&height>0?width/height:0;
+   caption.textContent=figure.querySelector('figcaption')?.childNodes[0]?.textContent.trim()||image.alt;
+  }};
+ }
+
+ function activate(event){
+  if(event.defaultPrevented||event.button>0||event.altKey||event.ctrlKey||event.metaKey||event.shiftKey)return;
+  const target=event.target,figure=target?.closest?.(figureSelector);
+  if(!figure)return;
+  const link=target.closest('a');
+  if(link&&(!figure.contains(link)||!link.matches(svgLink)))return;
+  const image=link?link.querySelector('img'):target.closest('img');
+  if(!image||image.closest(figureSelector)!==figure)return;
+  view??=createView();
+  if(!view||view.dialog.open)return;
+  view.load(image,figure);
+  try{view.dialog.showModal();}catch{return;}
+  opener=link||image;
+  event.preventDefault();
+  document.body.classList.add('reader-modal-open');
+  view.fit();
+ }
+ document.addEventListener('click',activate);
+ document.addEventListener('keydown',event=>{
+  if(event.repeat||(event.key!=='Enter'&&event.key!==' '))return;
+  if(event.target?.matches?.(figureSelector+' img[role="button"]')&&!event.target.closest('a'))activate(event);
+ });
+
+ function enhanceOpeners(){
+  if(typeof HTMLDialogElement!=='function'||typeof HTMLDialogElement.prototype.showModal!=='function')return;
+  for(const image of document.querySelectorAll(figureSelector+' img')){
+   const link=image.closest('a');
+   if(link&&!link.matches(svgLink))continue;
+   const trigger=link||image;
+   trigger.setAttribute('aria-haspopup','dialog');
+   image.style.cursor='zoom-in';
+   if(!link){
+    image.tabIndex=0;
+    image.setAttribute('role','button');
+    image.setAttribute('aria-label','放大：'+image.alt);
+   }
+  }
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',enhanceOpeners,{once:true});
+ else enhanceOpeners();
+ window.addEventListener('infra-ready',enhanceOpeners);
+})();
+</script><template id="reader-full-runtime"><script defer src="runtime-01.js?v=1b931ad7fe45"></script><script defer src="runtime-02.js?v=d5f3f7142188"></script><script defer src="runtime-03.js?v=4c7f023901d8"></script><script defer src="runtime-04.js?v=7e98b88c38ad"></script><script defer src="runtime-05.js?v=2d5718afbcb4"></script><script defer src="runtime-06.js?v=099e84a87215"></script><script defer src="reading-comfort.js?v=bad49f795088"></script><script defer src="site-search.js?v=5db4ac3dc794"></script><script defer src="app.js?v=1e56b3d9df2b"></script></template><script defer src="/reader-assets/reader-bootstrap.43e3b45ae3eb.js"></script>
+
+
+<link rel="stylesheet" href="learning-connections.css?v=b5ba8b50851f">
+<noscript><style>
+#search-open,#theme,#mobile-menu,.reading-toolbar,.static-mobile-nav{display:none}
+@media(max-width:900px){
+ html{scroll-padding-top:0}
+ .doc-layout .article [id]{scroll-margin-top:calc(var(--reader-header) + 12px)}
+ .header-actions{padding-right:78px}
+ .static-mobile-nav{display:block;position:absolute;top:11px;right:25px}
+ .static-mobile-nav>summary{min-height:44px;padding:11px 8px;color:var(--text);font-size:14px;cursor:pointer}
+ .static-mobile-nav>nav{position:absolute;top:100%;right:0;display:grid;min-width:168px;padding:6px 12px;background:var(--surface);border:1px solid var(--line);border-radius:7px;box-shadow:var(--shadow)}
+ .static-mobile-nav a{padding:11px 6px;font-size:14px;white-space:nowrap}
+ .static-mobile-nav a+a{border-top:1px solid var(--line)}
+}
+</style></noscript>
+<link rel="canonical" href="https://cloud-infra-guide-llh.tautagave4.chatgpt.site/article/llm-gateway-routing/"><meta property="og:type" content="article"><meta property="og:site_name" content="InfraGuide"><meta property="og:locale" content="zh_CN"><meta property="og:title" content="多租户大模型推理网关：前缀亲和路由、加权令牌桶与跨池容灾 · InfraGuide"><meta property="og:description" content="重构大模型有状态推理七层控制面：负载有界前缀亲和路由（6.83× 首字提速）、预填充解码分离协同、非对称 1:4 加权令牌桶、流式重试边界与租户盐值隔离。"><meta property="og:url" content="https://cloud-infra-guide-llh.tautagave4.chatgpt.site/article/llm-gateway-routing/"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"多租户大模型推理网关：前缀亲和路由、加权令牌桶与跨池容灾","description":"重构大模型有状态推理七层控制面：负载有界前缀亲和路由（6.83× 首字提速）、预填充解码分离协同、非对称 1:4 加权令牌桶、流式重试边界与租户盐值隔离。","inLanguage":"zh-CN","url":"https://cloud-infra-guide-llh.tautagave4.chatgpt.site/article/llm-gateway-routing/","mainEntityOfPage":"https://cloud-infra-guide-llh.tautagave4.chatgpt.site/article/llm-gateway-routing/","dateModified":"2026-12-02","author":{"@type":"Organization","name":"InfraGuide"},"isAccessibleForFree":true}</script></head>
+<body>
+<a class="skip" href="/article/llm-gateway-routing/#main">跳到主要内容</a>
+<header class="header"><div class="header-inner">
+<a class="brand" href="/" aria-label="InfraGuide 首页"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 24h17a6 6 0 0 0 0-12A9 9 0 0 0 8 10a7 7 0 0 0 0 14Z"/></svg><span>Infra<span class="brand-light"> Guide</span></span></a>
+<nav class="top-nav" aria-label="主导航"><a href="/outline/">快速大纲</a><a href="/track/cloud/">Cloud Infra</a><a class="ai-nav" href="/track/ai/">AI Infra</a><a href="/track/agent/">Agent Infra</a><a href="/labs/">实验室</a><a href="/resources/">资料与视频</a><a href="/interview/">面试复习</a></nav>
+<div class="header-actions"><button id="search-open" class="search-open" aria-label="搜索知识库"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>搜索文档</span><kbd>⌘ K</kbd></button><button id="theme" class="icon-btn" aria-label="切换深色模式"><svg viewBox="0 0 24 24"><path d="M20 15.6A8.5 8.5 0 0 1 8.4 4 8.5 8.5 0 1 0 20 15.6Z"/></svg></button><a class="github-link" href="https://github.com/CaptainGreenskin/infra-guide" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 查看公开源码">GitHub <span aria-hidden="true">↗</span></a><button id="mobile-menu" class="icon-btn mobile-only" aria-label="打开导航" aria-expanded="false">☰</button></div>
+</div><noscript><details class="static-mobile-nav"><summary>导航</summary><nav aria-label="主导航"><a href="/outline/">快速大纲</a><a href="/track/cloud/">Cloud Infra</a><a class="ai-nav" href="/track/ai/">AI Infra</a><a href="/track/agent/">Agent Infra</a><a href="/labs/">实验室</a><a href="/resources/">资料与视频</a><a href="/interview/">面试复习</a></nav></details></noscript></header>
+<noscript><p class="container evidence-note">正文与目录可直接阅读；计算器、搜索和本地阅读记录需要启用JavaScript。</p></noscript><!-- APP_START --><div id="app" data-static-path="/article/llm-gateway-routing/" data-static-version="5bcff1d3788350df84ecd0c3c6a692998b8dc90c7cb7c50a8c3a491f7c93973f" data-static-article="llm-gateway-routing"><main class="doc-layout" id="main" tabindex="-1"><aside class="sidebar" aria-label="章节导航"><a class="side-home" data-track-overview href="/article/transformer-model/#ai-infra-map">AI Infra 全貌</a><a class="side-home" href="/outline/">← 全站大纲</a>
+  <div class="side-heading"><span>AI Infra · 目录</span><span>40 章 + 1 实战</span></div><details data-directory-module="model-foundations" ><summary><a href="/article/transformer-model/" ><span>A1</span>模型计算与 GPU 原理</a></summary><div class="side-links"><section class="directory-group side-directory-group" data-directory-group="transformer-model" aria-label="模型结构与计算"><h3 class="side-group">模型结构与计算</h3><div class="directory-group-items"><a href="/article/transformer-model/" title="Transformer 全貌：下一个词是怎么预测出来的" >A1.1 Transformer 整体结构</a><a href="/article/tokenization-embedding/" title="Token、词表与 Embedding：标签如何对齐" >A1.2 Token、词表与 Embedding</a><a href="/article/attention-mechanics/" title="Attention 深入推导：QKV、掩码与多头" >A1.3 Attention、QKV 与多头</a><a href="/article/transformer-block/" title="Decoder Block：前馈、残差与归一化" >A1.4 FFN、残差与归一化</a><a href="/article/position-encoding/" title="位置编码与 RoPE：相对位置怎样进入点积" >A1.5 位置编码与 RoPE</a><a href="/article/autograd-training/" title="交叉熵与自动求导：完成一次真实更新" >A1.6 损失、梯度与参数更新</a></div></section><section class="directory-group side-directory-group" data-directory-group="gpu-execution" aria-label="GPU 与算子"><h3 class="side-group">GPU 与算子</h3><div class="directory-group-items"><a href="/article/gpu-execution/" title="GPU 执行与存储：线程如何处理张量" >A1.7 GPU 执行与存储层次</a><a href="/article/roofline-model/" title="Roofline：从计算量与字节判断瓶颈" >A1.8 Roofline 与性能瓶颈</a><a href="/article/flash-attention-io/" title="FlashAttention：分块如何保持全局 Softmax" >A1.9 FlashAttention 与分块</a><a href="/article/tensor-parallel-math/" title="张量与流水线并行：切分后的计算与通信" >A1.10 张量并行与流水线并行</a><a href="/article/operator-profiling/" title="动手算子与性能分析：从数值正确到执行证据" >A1.11 算子实现与性能分析</a><a href="/article/tpu-npu-accelerators/" title="异构加速芯片对比：GPU SIMT、TPU 脉动阵列与专用 NPU 微架构" >A1.12 GPU、TPU 脉动阵列与 NPU 架构</a></div></section></div></details><details data-directory-module="training" ><summary><a href="/article/gpu-cluster/" ><span>A2</span>云上 AI 训练</a></summary><div class="side-links"><section class="directory-group side-directory-group" data-directory-group="gpu-cluster" aria-label="训练状态与资源"><h3 class="side-group">训练状态与资源</h3><div class="directory-group-items"><a href="/article/gpu-cluster/" title="云上训练全景：从任务提交到首个更新" >A2.1 云上训练的完整流程</a><a href="/article/distributed-training/" title="并行策略：DDP、FSDP、TP 与 PP 的取舍" >A2.2 DDP、FSDP 与并行策略</a><a href="/article/gpu-memory/" title="GPU 显存与混合精度：建立可检查的预算" >A2.3 训练显存与混合精度</a></div></section><section class="directory-group side-directory-group" data-directory-group="ddp-code" aria-label="分布式执行与数据供给"><h3 class="side-group">分布式执行与数据供给</h3><div class="directory-group-items"><a href="/article/ddp-code/" title="写对一份 DDP 训练程序" >A2.4 DDP 程序与全局目标</a><a href="/article/training-communication/" title="NCCL 与集合通信：定位等待发生在哪里" >A2.5 NCCL 与集合通信</a><a href="/article/data-pipeline/" title="数据管道：让 GPU 持续获得有效输入" >A2.6 数据读取、分片与组批</a></div></section><section class="directory-group side-directory-group" data-directory-group="multinode-lab" aria-label="多机训练、恢复与性能"><h3 class="side-group">多机训练、恢复与性能</h3><div class="directory-group-items"><a href="/article/multinode-lab/" title="两机四卡 DDP：从环境检查到训练验收" >A2.7 两机四卡 DDP 实战</a><a href="/article/checkpoint-recovery/" title="检查点与恢复：证明训练能从中断继续" >A2.8 检查点与训练恢复</a><a href="/article/training-performance/" title="性能与成本：建立公平的扩展实验" >A2.9 训练性能、扩展与成本</a><a href="/article/megascale-goodput/" title="万卡训练集群容错与有效算力：故障自愈、异步快照与静默损坏检测" >A2.10 万卡集群容错自愈与有效算力</a></div></section></div></details><details data-directory-module="platform" open><summary><a href="/article/training-platform/" ><span>A3</span>AI 作业平台与推理服务</a></summary><div class="side-links"><section class="directory-group side-directory-group" data-directory-group="training-platform" aria-label="训练作业平台"><h3 class="side-group">训练作业平台</h3><div class="directory-group-items"><a href="/article/training-platform/" title="AI平台在管理什么：从提交契约到可信训练产物" >A3.1 训练作业与平台契约</a><a href="/article/gpu-scheduling/" title="GPU队列与调度：从配额准入到拓扑可行性" >A3.2 GPU 队列、配额与调度</a><a href="/article/kubernetes-training/" title="走向 Kubernetes：把训练程序变成可管理的作业" >A3.3 Kubernetes 训练作业</a></div></section><section class="directory-group side-directory-group" data-directory-group="model-serving" aria-label="推理服务"><h3 class="side-group">推理服务</h3><div class="directory-group-items"><a href="/article/model-serving/" title="模型推理为什么不同：Prefill、Decode与KV Cache" >A3.4 Prefill、Decode 与 KV Cache</a><a href="/article/quantization-serving/" title="模型量化：从比例尺到打包、校准与执行" >A3.5 量化、打包与校准</a><a href="/article/inference-performance/" title="推理性能怎样测：统一TTFT、TPOT、吞吐与质量口径" >A3.6 TTFT、TPOT 与服务吞吐</a><a href="/article/ai-lifecycle/" title="模型怎样进入生产：完整产物、评估、发布与回退" >A3.7 模型产物、评估与发布</a></div></section><section class="directory-group side-directory-group" data-directory-group="moe-routing" aria-label="专家模型与生成优化"><h3 class="side-group">专家模型与生成优化</h3><div class="directory-group-items"><a href="/article/moe-routing/" title="MoE路由与专家执行：从Top-k到分发、容量与合并" >A3.8 MoE 路由与专家执行</a><a href="/article/speculative-decoding/" title="推测解码：从接受概率到批量验证与缓存回退" >A3.9 推测解码与缓存回退</a></div></section><section class="directory-group side-directory-group" data-directory-group="rl-post-training" aria-label="强化学习与推理后训练"><h3 class="side-group">强化学习与推理后训练</h3><div class="directory-group-items"><a href="/article/rl-post-training/" title="强化学习后训练系统：从 SFT、奖励信号到四模型显存与数据流" >A3.10 强化后训练与四模型账本</a><a href="/article/ppo-dpo-grpo/" title="对齐与推理强化算法：PPO、DPO 与 GRPO 的目标、梯度与组采样" >A3.11 PPO、DPO 与 GRPO 算法</a><a href="/article/rl-rollout-engine/" title="训推一体与异构调度：Rollout 长尾气泡、共卡切换与权重热同步" >A3.12 训推共卡与采样调度</a><a href="/article/rl-verifier-sandbox/" title="可验证奖励与多轮环境：规则判题、沙箱执行与奖励黑客防御" >A3.13 可验证奖励与判题沙箱</a></div></section><section class="directory-group side-directory-group" data-directory-group="ai-data-curation-dedup" aria-label="AI Data 与大模型语料工程"><h3 class="side-group">AI Data 与大模型语料工程</h3><div class="directory-group-items"><a href="/article/ai-data-curation-dedup/" title="PB 级预训练语料工程：高保真抽取、MinHash 大规模去重与评测防污染" >A3.14 PB 级语料清洗、去重与评测防污染</a><a href="/article/ai-data-mixing-packing/" title="AI 数据湖物理格式与配比：Lance/Parquet、退火课程与无损装箱掩码" >A3.15 数据湖格式、配比退火与装箱掩码</a><a href="/article/ai-synthetic-data/" title="合成数据与轨迹提纯：指令演化、防坍缩多样性采样与执行拒绝采样" >A3.16 合成数据、防坍缩采样与拒绝采样</a><a href="/article/ai-multimodal-flywheel/" title="异构流式预处理与数据飞轮：Ray Data 流水线、多模态解码与难例回流" >A3.17 异构流式预处理、多模态管线与数据飞轮</a><a href="/article/llm-gateway-routing/" title="多租户大模型推理网关：前缀亲和路由、加权令牌桶与跨池容灾" class="current" aria-current="page">A3.18 多租户推理网关与前缀亲和路由</a></div></section></div></details><details data-directory-module="practice" ><summary><a href="/article/training-lab/" ><span>S</span>综合设计与工程实战</a></summary><div class="side-links"><a href="/article/training-lab/" title="综合实战：两进程训练、完整恢复与三个失败对照" >S1 训练与恢复综合实战</a></div></details>
+  <div class="side-progress"><div><span>本主题阅读进度</span><b>0 / 41</b></div>
+   <div class="progress-bar"><span style="width:0%"></span></div><span>仅保存在当前浏览器</span></div></aside>
+  <article class="article"><div class="breadcrumb"><a href="/">知识库</a><span>／</span><a href="/module/platform/">AI 作业平台与推理服务</a><span>／</span><span>A3.18</span></div><h1>A3.18 多租户大模型推理网关：前缀亲和路由、加权令牌桶与跨池容灾</h1>
+   <div class="reading-toolbar" role="group" aria-label="阅读工具"><button type="button" data-reader-contents aria-haspopup="dialog">本页目录 <span aria-hidden="true">≡</span></button><div class="reading-display"><button type="button" data-reader-large aria-pressed="false" title="切换大字阅读">大字</button><button type="button" data-reader-focus aria-pressed="false">专注阅读</button></div></div><details class="mobile-contents"><summary>章节导航与本文目录</summary><a href="/module/platform/">← 返回本模块目录</a><div class="chapter-toc-section"><a data-toc="section-1" href="/article/llm-gateway-routing/#section-1">1. 传统七层轮询失效与重算雪崩困局</a></div><div class="chapter-toc-section"><a data-toc="section-2" href="/article/llm-gateway-routing/#section-2">2. 负载有界前缀亲和与块哈希路由机制</a></div><div class="chapter-toc-section"><a data-toc="section-3" href="/article/llm-gateway-routing/#section-3">3. 预填充与解码分离架构下的网关协同</a></div><div class="chapter-toc-section"><a data-toc="section-4" href="/article/llm-gateway-routing/#section-4">4. 非对称加权令牌桶与预扣退补限流</a></div><div class="chapter-toc-section"><a data-toc="section-5" href="/article/llm-gateway-routing/#section-5">5. 流式首字超时重试与中途断连边界</a></div><div class="chapter-toc-section"><a data-toc="section-6" href="/article/llm-gateway-routing/#section-6">6. 跨地域多池健康熔断与分级削峰降级</a></div><div class="chapter-toc-section"><a data-toc="section-7" href="/article/llm-gateway-routing/#section-7">7. 确定性实验：复算前缀亲和与首字提速</a></div><div class="chapter-toc-section"><a data-toc="section-8" href="/article/llm-gateway-routing/#section-8">8. 多租户缓存盐值隔离与网关安全边界</a></div><a data-toc="concept-path" href="/article/llm-gateway-routing/#concept-path">概念回顾</a><a data-toc="transfer-practice" href="/article/llm-gateway-routing/#transfer-practice">迁移练习</a><a data-toc="self-check" href="/article/llm-gateway-routing/#self-check">自我检验</a><a data-toc="references" href="/article/llm-gateway-routing/#references">参考资料</a></details><p class="intro">打破传统无状态轮询击穿 KV 缓存的困局，在 16 副本推理集群上将前缀命中率从 20% 推升至 95%、平均首字延迟从 1564 ms 压至 229 ms。</p>
+   <details class="guided-contract"><summary>先修与实验条件</summary><div class="learning-contract">
+  <p class="description">重构大模型有状态推理七层控制面：负载有界前缀亲和路由（6.83× 首字提速）、预填充解码分离协同、非对称 1:4 加权令牌桶、流式重试边界与租户盐值隔离。</p>
+  <div class="article-meta"><span class="category">AI 作业平台与推理服务</span><span>系统架构 + 账本核对</span><span>·</span><span>大模型集群与网关专题</span></div>
+  <div class="tag-row"><span class="tag">推理网关</span><span class="tag">前缀亲和路由</span><span class="tag">KV缓存命中</span><span class="tag">加权令牌桶</span><span class="tag">PD分离协同</span></div>
+  <strong>读完这一章，你应该能</strong><ul><li>剖析传统七层无状态轮询（Round-Robin）与最少连接策略在长上下文 RAG/Agent 场景下击穿跨副本 KV Cache 并诱发预填充雪崩的物理根源</li><li>设计负载有界一致性前缀亲和路由（Load-Bounded Prefix Affinity / Block-Hash Radix Tree），在保持 95% 缓存命中率的同时防止热点前缀打爆单副本队列</li><li>实现输入预填充 1× 与自回归输出解码 4× 的非对称加权令牌桶（Weighted Token Bucket），掌握流式生成 max_tokens 预扣冻结与完工退补对账契约</li><li>划清 SSE 流式响应在首字吐出前（TTFT 超时可无感跨池重试）与中途断连（已吐出部分词元严禁盲目透明重放）的状态边界，并用租户盐值封堵跨租户侧信道泄漏</li></ul><p><b>前置知识</b>先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。</p><ul class="prerequisite-links"><li><a href="/article/model-serving/">A3.4 模型推理为什么不同：Prefill、Decode与KV Cache</a>：理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。</li></ul>
+  <p class="evidence-note">Python 3 标准库确定性复算 · 系统内核与运行时账本核验 · <a href="/labs/">实验验证范围 ↗</a></p><p class="article-context-link"><a href="/module/platform/">本领域系统知识：AI 作业平台与推理服务 →</a></p>
+ </div></details>
+   <section class="article-section" id="section-1"><h2><span class="section-index">01</span>传统七层轮询失效与重算雪崩困局</h2><p>在传统云原生微服务架构中，Nginx、Envoy 等七层反向代理默认将后端实例视作彼此等价的“无状态执行器”，依靠轮询（Round-Robin）或最少活跃连接数（Least-Connections）即可获得理想的吞吐均衡。然而在大语言模型在线推理场景下，这套沿用二十年的黄金法则却直接酿成性能灾难：现代推理引擎（vLLM、SGLang 等）虽然在单机内部实现了自动前缀缓存（Automatic Prefix Caching），能将多轮对话历史、<code>32K</code> 超长系统提示词、RAG 知识库共享文档块与多智能体固定工具定义的 KV 张量驻留在 GPU HBM 乃至主机 DRAM 中免除重复计算，但这份昂贵的中间状态是高度绑定具体物理副本的“有状态显存资产”。</p><p>当上游网关采用无状态轮询把共享同一套长前缀的连续请求均匀撒向 <code>16</code> 台推理副本时，灾难链式爆发：第一，同一会话或同模板请求被随机打散，导致每台副本都不得不从头执行计算密集型的全量预填充（Cold Prefill，单次耗时高达 <code>1,920 ms</code>，而命中缓存仅需 <code>140 ms</code>），在典型批次下跨副本缓存命中率跌至可怜的 <code>20.0%</code>，平均首字延迟（<code>TTFT</code>）恶化至 <code>1,564.0 ms</code>；第二，<code>16</code> 台机器各自在显存中冗余缓存同一份长提示词副本，将集群有效全局缓存容量硬生生缩水 <code>16 倍</code>，高频触发 LRU 缓存驱逐抖动；第三，传统“最少连接数”同样失灵——一条携带 <code>64K</code> 输入词元的单连接预填充请求对算力的压榨，远超十条仅剩短解码步的轻量连接，按连接条数均衡只会把重请求持续塞进已经算力饱和的实例。</p><div class="table-wrap"><table><thead><tr><th>网关路由范式</th><th>16 副本共享前缀命中率</th><th>平均首字延迟（TTFT）</th><th>显存全局有效缓存容量与隐患</th></tr></thead><tbody><tr><td>传统七层无状态轮询（Round-Robin）</td><td>0.20（20.0%）</td><td>1,564.0 ms</td><td>同前缀在 16 台机器重复占坑，频繁重算拖垮 GPU</td></tr><tr><td>纯静态哈希亲和（无排队负载上限）</td><td>~0.98（理论极高）</td><td>平峰快、遇爆款模板瞬间雪崩</td><td>单一热门系统提示把单台副本排队打爆，其余 15 台空转</td></tr><tr><td>负载有界前缀亲和（Prefix + Load Cap）</td><td>0.95（95.0%）</td><td>229.0 ms（6.83× 提速）</td><td>稳态高命中复用，热点超阈值平滑溢出至确定性次优副本</td></tr></tbody></table></div></section><section class="article-section" id="section-2"><h2><span class="section-index">02</span>负载有界前缀亲和与块哈希路由机制</h2><p>为了同时拿到高缓存命中率与防热点过载，生产级大模型推理网关采用“负载有界一致性前缀亲和路由（Load-Bounded Prefix Affinity Routing）”。其核心思想是将请求提示词按底层引擎 PagedAttention 完全一致的块粒度（如每 <code>64</code> 个词元或定长规范化字节块）切分，计算链式滚动块哈希（Rolling Block Hash，每块哈希融合父块指纹以确保前缀顺序严格匹配），在网关内存维护一棵轻量级全局近似前缀基数树（Approximate Prefix Radix Tree）或带虚拟节点的一致性哈希环，记录各前缀块当前驻留在哪几台副本上。</p><p>当新请求到达网关时，路由器先沿前缀块序列自顶向下做最长前缀匹配（Longest Prefix Match），定位持有最长已缓存前缀的主亲和副本 <code>Primary</code>；紧接着执行至关重要的“负载有界门禁（Load-Bounded Guard）”检查——实时核对该副本当前的待处理预填充词元积压量（<code>pending_prefill_tokens</code>）与显存 KV 块水位（<code>kv_cache_usage</code>）。只要负载未突破安全阈值 <code>Cap</code>，请求直达 <code>Primary</code> 享受 <code>140 ms</code> 极速热命中；一旦某爆款应用使 <code>Primary</code> 排队触顶，网关绝不死磕单点，也不盲目全网乱撒，而是沿着一致性哈希顺时针探针固定溢出到确定性的次优副本 <code>Secondary = (Primary + 1) mod N</code>，在第二台副本上迅速暖起第二个缓存锚点承接洪峰。如此既消除了单点排队爆炸，又把全集群缓存命中率稳稳锁在 <code>95.0%</code>，实现平均首字延迟从 <code>1,564.0 ms</code> 到 <code>229.0 ms</code> 的 <code>6.83 倍</code>飞跃。</p><div class="code-block"><div class="code-toolbar"><span>负载有界一致性前缀亲和与确定性溢出路由核心逻辑 <small>PYTHON</small></span><button data-copy-code aria-label="复制 负载有界一致性前缀亲和与确定性溢出路由核心逻辑">复制代码</button></div><pre tabindex="0"><code>def select_replica_bounded_affinity(tenant_id: str, token_blocks: list[bytes], replicas: list) -&gt; int:
+    # 1. 注入租户盐值计算前缀块链式哈希，杜绝跨租户缓存碰撞
+    h = hashlib.blake2b(f"{tenant_id}:".encode(), digest_size=8).digest()
+    for blk in token_blocks[:8]:  # 取核心公共长前缀锚点块
+        h = hashlib.blake2b(h + blk, digest_size=8).digest()
+    n = len(replicas)
+    primary = int.from_bytes(h[:2], "little") % n
+    # 2. 负载有界门禁：主副本未超排队词元与 KV 显存水位时优先直达
+    if replicas[primary].pending_tokens &lt; LOAD_CAP and replicas[primary].kv_usage &lt; 0.90:
+        return primary
+    # 3. 热点受控溢出：仅向固定次优副本链探测，快速凝聚第二热缓存点
+    for step in range(1, MAX_SPILLOVER_FANOUT + 1):
+        cand = (primary + step) % n
+        if replicas[cand].pending_tokens &lt; LOAD_CAP:
+            return cand
+    return min(range(n), key=lambda i: replicas[i].pending_tokens)</code></pre></div></section><section class="article-section" id="section-3"><h2><span class="section-index">03</span>预填充与解码分离架构下的网关协同</h2><p>当集群演进至前沿的预填充-解码分离（Prefill-Decode Disaggregation，简称 PD 分离，如 Mooncake、DistServe 与 Dynamo 生产范式）架构时，推理网关的角色从单一转发器升级为双池状态编排器。PD 分离的物理动因在于两阶段截然相反的硬件瓶颈：Prefill 阶段并行扫过数万输入词元，属于典型的计算受限（Compute-Bound），塞进同一批次会剧烈拉长正在逐词生成的在线请求尾延迟（TPOT 抖动）；而 Decode 阶段每步仅喂入 1 个词元却要遍历整段历史 KV 张量，属于极度的显存带宽受限（Memory-Bandwidth-Bound）。将两者拆入独立的 Prefill 实例池（P 池）与 Decode 实例池（D 池）后，可分别针对性配置并行策略与批大小以同时达成严苛的 <code>TTFT</code> 与 <code>TPOT</code> 服务等级目标。</p><p>在 PD 分离拓扑下，网关必须完成精细的两阶段握手编排：请求抵达时，网关先按前缀亲和与全局分布式 KV 池（如基于主机内存/NVMe 的跨机 KV 缓存池）位置信息，挑选持有最长缓存前缀且算力充裕的 <code>Prefill Worker</code>，同时根据剩余显存槽位与解码带宽负载预先拍板目标 <code>Decode Worker</code>，将配对路由票据一并下发；P 节点算完增量预填充吐出首个词元后，无需经由七层网关中转庞大的千兆字节级 KV 张量，而是通过底层 GPU/CPU RDMA 网络（NIXL / Mooncake Transfer Engine）在数据面点对点零拷贝推送（或由 D 节点主动拉取）KV 块至目标 D 节点显存，网关则在控制面无缝缝合首词元与后续自回归 SSE 词元流对客户端透明输出。</p><figure class="training-figure"><img src="diagrams/ai-llm-gateway-routing.svg" alt="多租户大模型推理网关：负载有界前缀亲和路由、加权配额与跨池熔断架构图" width="960" height="320" loading="lazy"><figcaption>多租户大模型推理网关控制面：负载有界前缀哈希（95% 命中率、6.83× 首字提速）、1:4 非对称加权令牌桶与流式跨池熔断闭环。</figcaption></figure></section><section class="article-section" id="section-4"><h2><span class="section-index">04</span>非对称加权令牌桶与预扣退补限流</h2><p>在多租户共享推理平台上，若照搬传统 API 网关按每秒请求数（<code>RPS/QPS</code>）限流，一个发送 <code>100K</code> 长文档总结的租户每秒仅发 2 个请求就能打满整组机器，把每秒发 50 个百词短分类请求的守规矩租户活活饿死；即便升级为每分钟词元数（<code>TPM</code>）限流，若将输入词元（Input Tokens）与输出词元（Output Tokens）按 <code>1 : 1</code> 等权混算，依然会引发严重的成本倒挂与算力穿透。原因在于：输入词元可高度并行矩阵化且大概率命中前缀缓存，单词元边际算力极低；而自回归输出每吐出 1 个词元都必须串行搬运一次全量模型权重与历史 KV Cache，占用宝贵显存槽位直至流结束，真实硬件成本与云厂商定价普遍达到输入词元的 <code>3× ～ 5×</code>（典型工程基准权重 <code>output_vs_input_cost_weight = 4.0</code>）。</p><p>因此工业级推理网关必须实施“非对称加权令牌桶 + 流式预扣退补（Speculative Reservation &amp; Post-Stream Reconciliation）”双阶段准入协议：设输入词元权重 <code>w_in = 1.0</code>、输出词元权重 <code>w_out = 4.0</code>（对命中前缀缓存的输入词元还可折算更低计算权重）。由于请求刚进门时无人预知模型最终会生成多少个词元，网关在准入瞬间先统计精确的 <code>prompt_tokens</code>，并按客户端声明的 <code>max_tokens</code>（若未声明则赋予租户等级默认安全上限 <code>default_cap</code>，防止恶意传入百万上限锁死配额）执行悲观预扣：<code>reserve = w_in × prompt_tokens + w_out × min(max_tokens, cap)</code>；待 SSE 流正常结束或提前中断拿到引擎回传的真实输出词元数 <code>actual_out</code> 后，网关立即异步计算差额 <code>refund = w_out × (reserved_out - actual_out)</code> 原子退回租户分布式令牌桶，做到既不因并发突发打崩后端显存，又不冤扣租户半个词元配额。</p><div class="table-wrap"><table><thead><tr><th>记账阶段与参数场景</th><th>计算公式（w_in=1.0, w_out=4.0）</th><th>示例（Prompt=2000, max=1000, 实出=200）</th><th>防御的系统级风险</th></tr></thead><tbody><tr><td>准入瞬间悲观预扣（Reserve）</td><td><code>1.0 × P + 4.0 × min(max_tok, cap)</code></td><td>预冻结 <code>2000 + 4000 = 6,000</code> 加权令牌</td><td>防单租户并发百路长生成瞬间穿透配额打爆显存</td></tr><tr><td>流结束真实结算（Actual）</td><td><code>1.0 × P + 4.0 × actual_out</code></td><td>实际核销 <code>2000 + 800 = 2,800</code> 加权令牌</td><td>对齐 Decode 真实显存带宽占用（输出权重 4.0×）</td></tr><tr><td>差额原子退补（Refund）</td><td><code>reserve - actual</code>（上封顶桶容量）</td><td>即刻归还 <code>3,200</code> 加权令牌回租户桶</td><td>消除提前遇到 EOS 停止符导致的配额虚耗误伤</td></tr></tbody></table></div></section><section class="article-section" id="section-5"><h2><span class="section-index">05</span>流式首字超时重试与中途断连边界</h2><p>大模型推理普遍采用基于 HTTP 分块传输的 Server-Sent Events（<code>SSE</code>，<code>text/event-stream</code>）长连接流式交付，一条请求动辄持续数十秒。这彻底颠覆了传统网关的重试状态机：在请求生命周期内，存在着一条不可逾越的“首包分水岭（First-Byte Commit Boundary）”。在网关尚未向客户端写出任何有效生成词元之前（处于上游建连、排队或 Prefill 阶段），若探测到目标副本返回 <code>503 Overload</code>、连接重置或超过 <code>TTFT SLO</code> 首字超时阈值（如 <code>3,000 ms</code> 仍无响应），网关可以在后台安全地取消原上游流，透明重路由至次优亲和副本或跨可用区备份池，客户端对此完全无感知。</p><p>然而一旦首个词元块（<code>HTTP 200 OK</code> 连同头几个 <code>data: {...}</code> 事件帧）已经刷入客户端套接字，网关就绝对禁止在发生中途断连（Mid-Stream Disconnect，比如输出到第 150 个词元时后端实例 OOM 重启）后静默重发原始提示词并把新生成的流直接拼接到旧连接尾部！原因有二：第一，哪怕温度 <code>temperature = 0</code>，跨卡浮点归约顺序与批内组合差异仍可能导致新副本生成出不同的前半截措辞，更不用说采样温度大于零时重跑第 1 个词就彻底分叉，硬拼只会吐出前后撕裂或半截重复的乱码文本，甚至让下游智能体的工具调用 JSON 语法直接损毁；第二，已发出的 HTTP 200 状态码无法撤回。正确契约是向客户端显式发送结构化流内错误事件帧（携带已生成词元偏移与 <code>incomplete_stream</code> 原因码）并干净关闭连接，仅当客户端携带幂等恢复游标或将已收前缀显式拼回续写提示词重调时，才在新事务中接力完成。</p></section><section class="article-section" id="section-6"><h2><span class="section-index">06</span>跨地域多池健康熔断与分级削峰降级</h2><p>在支撑企业核心生产流量时，单可用区 GPU 池常面临突发营销洪峰、机房光纤割接或云厂商区域配额耗尽。高可用推理网关在后端维护“主力自建专属池 → 同城弹性算力池 → 跨地域异构多云备份池”的分级容灾拓扑，并彻底抛弃传统只看端口存活（<code>TCP/HTTP /healthz 200</code>）的迟钝健康检查——因为当 GPU 陷入显存碎片交换风暴或 NCCL 死锁时，推理服务的辅助 Web 协程往往还能秒回 <code>200 OK</code>，真实生成请求却全部卡死超时。网关必须基于实时业务遥测执行多维熔断：连续统计滑动窗口内的首字超时率（<code>TTFT Timeout Rate</code>）、流中途断连率与引擎显存排队深度，一旦异常率越过熔断水位立即将该池摘流隔离，并定期放行单笔影子探测请求验证真实解码能力后再渐进恢复权重。</p><p>当全网总流量超越所有健康池承载极限时，一视同仁的随机丢包会让付费核心业务与后台离线任务同归于尽。网关为此内建基于业务等级（QoS Tier）的主动分级削峰（Priority Load Shedding）与有界降级矩阵：将流量划分为 <code>P0 实时交互在线链</code>、<code>P1 普通会话查询</code> 与 <code>P2 异步批处理/评测回归</code> 三档。当集群排队深度突破 <code>75%</code> 警戒线时，先行对 <code>P2</code> 返回带精确 <code>Retry-After</code> 退避秒数的 <code>429 Too Many Requests</code>；突破 <code>90%</code> 红线时，按租户事先签署的降级策略契约，将允许弹性路由的请求平滑切换至同架构量化高速版或高吞吐轻量备选模型（并在响应头与审计日志显式回写实际履约模型标识 <code>x-routed-model</code>，严禁暗中偷换模型欺骗调用方）。</p></section><section class="article-section" id="section-7"><h2><span class="section-index">07</span>确定性实验：复算前缀亲和与首字提速</h2><p>运行本章配套的确定性核对实验，模拟一座挂载 <code>16</code> 台推理副本的多租户网关，面对 <code>12</code> 组典型长前缀业务组（每组连续发起 <code>20</code> 笔共享 32K 系统/知识库前缀的请求，共计 <code>240</code> 笔请求；冷预填充耗时 <code>1,920.0 ms</code>，缓存命中热预填充耗时 <code>140.0 ms</code>），现场对比传统无状态轮询与负载有界一致性前缀亲和路由（单副本并发上限 <code>cap = 20</code>，超限确定性溢出至次优节点）的精确缓存命中率与首字延迟账本：</p><div class="table-wrap"><table><thead><tr><th>确定性实验核对指标</th><th>实测核对数值</th><th>网关路由与多租户记账物理含义</th></tr></thead><tbody><tr><td><code>num_replicas</code></td><td><code>16</code></td><td>网关后方挂载的同构 GPU 推理服务副本总数（240 笔分组请求）</td></tr><tr><td><code>round_robin_hit_rate</code></td><td><code>0.2</code></td><td>无状态轮询将同组前缀打散至 16 台机器，命中率跌至 20.0%</td></tr><tr><td><code>prefix_affinity_hit_rate</code></td><td><code>0.95</code></td><td>负载有界前缀亲和（含热点溢出次优节点）将命中率推升至 95.0%</td></tr><tr><td><code>round_robin_ttft_ms</code></td><td><code>1564.0</code></td><td>八成请求被迫重跑 1920ms 冷预填充，平均首字延迟高达 1.564 秒</td></tr><tr><td><code>prefix_affinity_ttft_ms</code></td><td><code>229.0</code></td><td>九成五请求直享 140ms 缓存快道，平均首字延迟压降至 229.0 毫秒</td></tr><tr><td><code>ttft_speedup_x / output_vs_input_cost_weight</code></td><td><code>6.83 / 4.0</code></td><td>首字响应实现 6.83 倍提速；解码输出词元按输入词元 4.0 倍权重扣桶</td></tr></tbody></table></div><div id="llm-gateway-routing-run"><p>运行本机确定性核对脚本 <code>ai_cluster_gateway_lab.py</code>，无需第三方依赖即可复现本章核心系统账本：</p><div class="code-block"><div class="code-head"><span>SHELL</span><button class="copy" data-copy-code>复制代码</button></div><pre><code>python3 -B dist/labs/ai-cluster-gateway/ai_cluster_gateway_lab.py &gt; /tmp/ai-cluster-gateway_result.json
+python3 -m json.tool /tmp/ai-cluster-gateway_result.json</code></pre></div><div class="table-wrap"><table><thead><tr><th>核对字段</th><th>实测输出值</th><th>核验说明</th></tr></thead><tbody><tr><td><code>num_replicas</code></td><td><code>16</code></td><td>本机 Python 3 标准库确定性复算核对通过</td></tr><tr><td><code>round_robin_hit_rate</code></td><td><code>0.2</code></td><td>本机 Python 3 标准库确定性复算核对通过</td></tr><tr><td><code>prefix_affinity_hit_rate</code></td><td><code>0.95</code></td><td>本机 Python 3 标准库确定性复算核对通过</td></tr><tr><td><code>round_robin_ttft_ms</code></td><td><code>1564</code></td><td>本机 Python 3 标准库确定性复算核对通过</td></tr></tbody></table></div><details class="full-code"><summary>展开完整 ai_cluster_gateway_lab.py · 与下载包逐字节一致</summary><div class="code-block"><div class="code-head"><span>PYTHON</span><button class="copy" data-copy-code>复制代码</button></div><pre><code>&quot;&quot;&quot;Deterministic 万卡集群 Goodput &amp; 多租户推理网关实验:
+1. 10,000-GPU MTBF failure rate, sync S3 vs async Host-RAM/RDMA checkpointing, and Effective Goodput accounting
+2. Multi-tenant LLM Gateway Load-Bounded Prefix Affinity routing vs Round-Robin KV hit rate, TTFT, and weighted TPM token bucket
+
+Run with standard Python 3 (zero external dependencies):
+    python3 -B ai_cluster_gateway_lab.py &gt; result.json
+&quot;&quot;&quot;
+from __future__ import annotations
+import hashlib
+import json
+import platform
+
+
+def compute_megascale_goodput() -&gt; dict:
+    total_gpus = 10_000
+    gpus_per_node = 8
+    num_nodes = total_gpus // gpus_per_node  # 1,250 nodes
+    node_mtbf_hours = 3600.0  # ~150 days per 8-GPU node including optics/HBM/PSU
+    cluster_mtbf_hours = round(node_mtbf_hours / num_nodes, 2)  # 2.88 hours!
+
+    raw_mfu = 0.54
+    ckpt_interval_sec = 1800.0  # every 30 min
+    # Naive synchronous object-store checkpoint + manual/slow gang restart
+    sync_save_sec = 300.0
+    slow_restart_sec = 720.0
+    lost_progress_sec = ckpt_interval_sec * 0.5  # average half-interval lost on crash
+    naive_ckpt_overhead = sync_save_sec / (ckpt_interval_sec + sync_save_sec)
+    naive_crash_loss = (slow_restart_sec + lost_progress_sec) / (cluster_mtbf_hours * 3600.0)
+    naive_availability = max(0.0, 1.0 - naive_ckpt_overhead - naive_crash_loss)
+    naive_goodput = round(raw_mfu * naive_availability, 4)
+
+    # Async pinned-DRAM copy (3.2s GPU stall every 5 min = 300s) + spare-node warm reconfiguration (42s)
+    fast_interval_sec = 300.0
+    async_stall_sec = 3.2
+    fast_reconfig_sec = 42.0
+    fast_lost_sec = fast_interval_sec * 0.5
+    fast_ckpt_overhead = async_stall_sec / (fast_interval_sec + async_stall_sec)
+    fast_crash_loss = (fast_reconfig_sec + fast_lost_sec) / (cluster_mtbf_hours * 3600.0)
+    fast_availability = max(0.0, 1.0 - fast_ckpt_overhead - fast_crash_loss)
+    fast_goodput = round(raw_mfu * fast_availability, 4)
+
+    saved_gpu_hours_per_day = round(total_gpus * 24.0 * (fast_goodput - naive_goodput) / raw_mfu, 1)
+    return {
+        &quot;total_gpus&quot;: total_gpus,
+        &quot;cluster_mtbf_hours&quot;: cluster_mtbf_hours,
+        &quot;raw_mfu&quot;: raw_mfu,
+        &quot;naive_goodput&quot;: naive_goodput,
+        &quot;async_self_heal_goodput&quot;: fast_goodput,
+        &quot;goodput_gain_pct_pts&quot;: round((fast_goodput - naive_goodput) * 100.0, 2),
+        &quot;saved_effective_gpu_hours_per_day&quot;: saved_gpu_hours_per_day,
+    }
+
+
+def compute_prefix_affinity_gateway() -&gt; dict:
+    num_replicas = 16
+    shared_prefix_groups = 12
+    requests_per_group = 20
+    total_requests = shared_prefix_groups * requests_per_group  # 240 requests
+
+    # Round-Robin scatters identical prefixes across all 16 replicas
+    rr_cache_entries: list[set[int]] = [set() for _ in range(num_replicas)]
+    rr_hits = 0
+    req_idx = 0
+    for g in range(shared_prefix_groups):
+        for _ in range(requests_per_group):
+            target = req_idx % num_replicas
+            req_idx += 1
+            if g in rr_cache_entries[target]:
+                rr_hits += 1
+            else:
+                rr_cache_entries[target].add(g)
+
+    # Load-bounded Consistent Prefix Affinity (primary + bounded spillover if load &gt; cap)
+    cap_per_replica = 20
+    aff_loads = [0] * num_replicas
+    aff_cache: list[set[int]] = [set() for _ in range(num_replicas)]
+    aff_hits = 0
+    for g in range(shared_prefix_groups):
+        primary = int.from_bytes(hashlib.blake2b(f&quot;prefix-{g}&quot;.encode(), digest_size=2).digest(), &quot;little&quot;) % num_replicas
+        secondary = (primary + 1) % num_replicas
+        for _ in range(requests_per_group):
+            target = primary if aff_loads[primary] &lt; cap_per_replica else secondary
+            aff_loads[target] += 1
+            if g in aff_cache[target]:
+                aff_hits += 1
+            else:
+                aff_cache[target].add(g)
+
+    rr_hit_rate = round(rr_hits / total_requests, 4)
+    aff_hit_rate = round(aff_hits / total_requests, 4)
+    cold_prefill_ms = 1920.0
+    cached_prefill_ms = 140.0
+    rr_avg_ttft_ms = round(rr_hit_rate * cached_prefill_ms + (1.0 - rr_hit_rate) * cold_prefill_ms, 1)
+    aff_avg_ttft_ms = round(aff_hit_rate * cached_prefill_ms + (1.0 - aff_hit_rate) * cold_prefill_ms, 1)
+    return {
+        &quot;num_replicas&quot;: num_replicas,
+        &quot;round_robin_hit_rate&quot;: rr_hit_rate,
+        &quot;prefix_affinity_hit_rate&quot;: aff_hit_rate,
+        &quot;round_robin_ttft_ms&quot;: rr_avg_ttft_ms,
+        &quot;prefix_affinity_ttft_ms&quot;: aff_avg_ttft_ms,
+        &quot;ttft_speedup_x&quot;: round(rr_avg_ttft_ms / aff_avg_ttft_ms, 2),
+        &quot;output_vs_input_cost_weight&quot;: 4.0,
+    }
+
+
+def main() -&gt; None:
+    report = {
+        &quot;python&quot;: platform.python_version(),
+        &quot;status&quot;: &quot;passed&quot;,
+        &quot;megascale_goodput&quot;: compute_megascale_goodput(),
+        &quot;prefix_affinity_gateway&quot;: compute_prefix_affinity_gateway(),
+    }
+    assert report[&quot;megascale_goodput&quot;][&quot;cluster_mtbf_hours&quot;] == 2.88
+    assert report[&quot;megascale_goodput&quot;][&quot;async_self_heal_goodput&quot;] &gt; report[&quot;megascale_goodput&quot;][&quot;naive_goodput&quot;] + 0.1
+    assert report[&quot;prefix_affinity_gateway&quot;][&quot;prefix_affinity_hit_rate&quot;] &gt; 0.9
+    print(json.dumps(report, ensure_ascii=False, indent=2))
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre></div></details><p data-download-note><a href="labs/ai-cluster-gateway.zip" download>下载完整实验包 ai-cluster-gateway.zip ↗</a> · <a href="labs/ai-cluster-gateway/README.md">运行说明与边界 ↗</a> · <a href="labs/ai-cluster-gateway/validation.json">源码哈希与实跑记录 ↗</a>。</p></div></section><section class="article-section" id="section-8"><h2><span class="section-index">08</span>多租户缓存盐值隔离与网关安全边界</h2><p>当跨请求前缀缓存在网关与底层推理引擎全面开启后，一个极易被忽视的高危安全漏洞随之浮出水面——跨租户提示词缓存侧信道探测（Prompt-Cache Timing Side-Channel Attack）。如果网关与推理引擎仅对纯提示词元序列计算无盐哈希作为全局共享缓存键，恶意租户 <code>Attacker</code> 便可精心构造包含竞争对手商业机密片段、内部系统指令猜测词或特定患者姓名的探测前缀发起请求，并高精度测量返回的 <code>TTFT</code>：一旦首字延迟从正常的 <code>1,900 ms</code> 骤降到 <code>140 ms</code>（甚至观察响应账单中的 <code>cached_tokens</code> 计数字段），攻击者就能以近乎百分之百的把握反推出“另一家企业租户刚刚在共享集群里输入过这段私密文本”！</p><p>封死这一侧信道及多租户越权风险必须在网关入口筑牢三道安全铁闸：第一，强制执行租户命名空间盐值隔离（Tenant-Salted Prefix Hashing），无论是在网关层计算亲和路由块哈希，还是向后端引擎传递缓存分区键，都必须将经过鉴权签名的 <code>tenant_id</code>（或客户显式授权的组织内共享空间 <code>workspace_id</code>）作为不可绕过的根哈希盐值前置拼入第 0 块（<code>H_0 = HMAC(secret, tenant_id)</code>），仅允许官方公开基础模板库走全局只读公共池；第二，在网关输出侧对未授权开启细粒度缓存明细的场景做首包微抖动平滑或严格绑定本租户缓存命中计数；第三，实施客户端凭据到后端模型池的身份脱钩、PII 敏感词条流式脱敏审计与全链路词元成本归因账单，构筑性能与合规兼备的生产级 AI 流量入口。</p></section><aside class="chapter-connection" aria-label="章节之间的概念关系"><h2>前后章节</h2><p><b>先读：</b><a href="/article/model-serving/">A3.4 模型推理为什么不同：Prefill、Decode与KV Cache</a>：理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。</p><a class="chapter-map-link" href="/module/platform/?concept=sv-admission#map-concept-sv-admission" data-concept-returns="{&quot;platform.sv-admission&quot;:[&quot;/module/platform/?concept=sv-admission#map-concept-sv-admission&quot;,&quot;资源准入&quot;,&quot;ai&quot;]}">概念图 · 资源准入 →</a><a class="inline-link" href="/roadmap/?track=ai#route-chapter-ai-llm-gateway-routing">学习路线 →</a></aside><details class="chapter-practice" id="chapter-practice"><summary>练习与反馈</summary><details class="concept-review"><summary>概念回顾：本章对象与关系</summary><section class="concept-path" id="concept-path" data-concept-kind="chapter"><h2>概念与关系</h2><section class="concept-step"><h3><span aria-hidden="true">1</span>第一步：用负载有界前缀亲和与分离编排唤醒显存局部性</h3><p>摒弃打散会话的无状态轮询，按前缀块滚动哈希执行负载有界前缀亲和路由，在热点排队触顶时受控溢出至次优副本；并在预填充与解码分离架构下统筹调度计算池与显存带宽池。</p></section><section class="concept-step"><h3><span aria-hidden="true">2</span>第二步：靠非对称加权令牌桶对齐真实硬件消耗防透支</h3><p>针对自回归解码远贵于并行输入的物理特性部署非对称加权令牌桶（输入 1 倍、输出 4 倍权重），在请求准入瞬间按最大生成上限悲观预扣配额，待流结束后按真实输出词元原子退补。</p></section><section class="concept-step"><h3><span aria-hidden="true">3</span>第三步：划清流式首字超时重试红线与租户盐值隔离围栏</h3><p>严格以首个词元吐出为界：首包前支持无感跨池首字超时重试与分级熔断，中途断连严禁静默重放拼接；同时在哈希根部注入租户盐值隔离，彻底阻断跨租户缓存时序侧信道探测。</p></section></section></details><section class="article-section applied-exercise" id="transfer-practice" tabindex="-1"><h2><span class="section-index">?</span>迁移练习</h2><p>设网关后方挂载 16 台推理副本，冷启动全量预填充耗时 cold_prefill_ms = 1,920 ms，命中本地显存前缀缓存后增量预填充耗时 cached_prefill_ms = 140 ms。现有一批热点活动流量使主亲和副本达到并发上限，网关按负载有界溢出策略将其中 25% 的溢出请求固定导向次优亲和副本（其余 75% 仍留主副本），使得整体跨副本缓存命中率稳定在 88%：请计算此时的平均首字延迟 TTFT（保留一位小数），并求网关对一笔 prompt_tokens = 4,000、请求声明 max_tokens = 1,000、实际提前结束输出 actual_output_tokens = 250 的请求（输出权重 w_out = 4.0，输入权重 w_in = 1.0）在准入预扣与流结束结算两个时刻的令牌账本。</p><details class="full-code"><summary>展开参考答案与推理</summary><p>在命中率 88% 下，平均首字延迟 TTFT = 0.88 × 140 + 0.12 × 1920 = 123.2 + 230.4 = 353.6 ms（相比无状态轮询 20% 命中率下的 1,564.0 ms 仍提速 4.42 倍）。加权令牌桶账本：准入时刻按最坏上限预扣 reserve = 4000 × 1.0 + 1000 × 4.0 = 8,000 加权词元；流结束拿到精确 usage 后，实际消耗 actual = 4000 × 1.0 + 250 × 4.0 = 5,000 加权词元，网关立即向该租户桶异步退补 refund = 8000 - 5000 = 3,000 加权词元。</p></details></section><section class="article-section" id="self-check" tabindex="-1"><h2>自我检验</h2><div class="checklist"><label><input type="checkbox" data-check="llm-gateway-routing:0" >在 16 副本推理池中，针对共享 32K 系统提示词与工具库的多轮智能体流量，无状态轮询相比负载有界前缀亲和路由为何会让平均 TTFT 相差近 7 倍？</label><label><input type="checkbox" data-check="llm-gateway-routing:1" >多租户配额网关为什么不能把 1 个输入提示词元与 1 个输出解码词元按 1:1 等价扣减每分钟词元限额（TPM），且流式输出未知长度时怎样防并发透支？</label><label><input type="checkbox" data-check="llm-gateway-routing:2" >当客户端通过 SSE 接收流式回答已读到第 180 个词元时上游实例突然崩溃，网关为什么绝对不能像重试普通静态网页那样在后台静默重发原请求并续拼字节流？</label><small>勾选表示自我评估，记录仅保存在当前浏览器。</small></div></section><section class="reader-actions"><h2>阅读反馈与分享</h2><details><summary>留下本章阅读记录与具体反馈</summary><label>我的练习答案或实验结果<textarea data-reader-answer rows="3" maxlength="1800" placeholder="写下你算出的结果，或实验报告中最关键的一项。"></textarea></label><label>哪句话没理解，或还缺哪个例子？<textarea data-reader-question rows="3" maxlength="1800" placeholder="具体到一句解释、一个假设或一段代码，方便下一次改进。"></textarea></label><button class="btn secondary" data-download-note="llm-gateway-routing">下载阅读记录 ↓</button><p class="evidence-note">内容不会自动发送。下载后可作为评论或私信反馈给分享这篇文章的人。</p><p class="reader-error" role="status"></p></details><details><summary>分享这一章</summary><label>可直接打开的章节链接<input class="share-url" readonly value="https://cloud-infra-guide-llh.tautagave4.chatgpt.site/article/llm-gateway-routing/" aria-label="章节分享链接"></label><p class="evidence-note">选中链接复制；也可以直接分享浏览器中的当前地址。</p></details></section></details><details class="chapter-further"><summary>参考资料与延伸阅读</summary><section class="article-section references" id="references" tabindex="-1"><h2><span class="section-index">↗</span>参考资料</h2><a href="https://docs.vllm.ai/en/stable/design/paged_attention/" target="_blank" rel="noopener noreferrer">vLLM · Paged attention ↗</a><a href="https://docs.vllm.ai/en/stable/configuration/optimization/" target="_blank" rel="noopener noreferrer">vLLM · 优化与调度 ↗</a><a href="https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Route_Tables.html" target="_blank" rel="noopener noreferrer">AWS · VPC 路由表 ↗</a></section><section class="related-reading"><h2>延伸章节</h2><a href="/article/inference-performance/"><span>A3.6</span>推理性能怎样测：统一TTFT、TPOT、吞吐与质量口径<b>↗</b></a><a href="/article/vpc-network/"><span>C2.1</span>云网络：DNS、路由、访问控制与返回路径<b>↗</b></a></section></details>
+   <div class="completion"><button class="read-btn " data-read="llm-gateway-routing">标记为已读</button></div>
+   <nav class="article-nav" aria-label="相邻文章"><p class="reading-sequence-label">按学习路线连续阅读 · AI Infra</p><a data-reading-direction="previous" href="/article/ai-multimodal-flywheel/"><small>← 上一篇</small>A3.17 异构流式预处理与数据飞轮：Ray Data 流水线、多模态解码与难例回流</a><a href="/roadmap/?track=ai#synthesis-ai"><small>串起整条主线 →</small>完成跨章推演</a></nav>
+  </article>
+  <aside class="toc"><div class="toc-title">本文目录</div><div class="chapter-toc-section"><a data-toc="section-1" href="/article/llm-gateway-routing/#section-1">1. 传统七层轮询失效与重算雪崩困局</a></div><div class="chapter-toc-section"><a data-toc="section-2" href="/article/llm-gateway-routing/#section-2">2. 负载有界前缀亲和与块哈希路由机制</a></div><div class="chapter-toc-section"><a data-toc="section-3" href="/article/llm-gateway-routing/#section-3">3. 预填充与解码分离架构下的网关协同</a></div><div class="chapter-toc-section"><a data-toc="section-4" href="/article/llm-gateway-routing/#section-4">4. 非对称加权令牌桶与预扣退补限流</a></div><div class="chapter-toc-section"><a data-toc="section-5" href="/article/llm-gateway-routing/#section-5">5. 流式首字超时重试与中途断连边界</a></div><div class="chapter-toc-section"><a data-toc="section-6" href="/article/llm-gateway-routing/#section-6">6. 跨地域多池健康熔断与分级削峰降级</a></div><div class="chapter-toc-section"><a data-toc="section-7" href="/article/llm-gateway-routing/#section-7">7. 确定性实验：复算前缀亲和与首字提速</a></div><div class="chapter-toc-section"><a data-toc="section-8" href="/article/llm-gateway-routing/#section-8">8. 多租户缓存盐值隔离与网关安全边界</a></div><a data-toc="concept-path" href="/article/llm-gateway-routing/#concept-path">概念回顾</a><a data-toc="transfer-practice" href="/article/llm-gateway-routing/#transfer-practice">迁移练习</a><a data-toc="self-check" href="/article/llm-gateway-routing/#self-check">自我检验</a><a data-toc="references" href="/article/llm-gateway-routing/#references">参考资料</a></aside></main><footer class="footer"><div class="container"><span>© 2026 InfraGuide · 从理解原理，到构建系统。</span><span>原创工程内容 · <a href="/about/">关于本站</a> · <a href="/roadmap/">学习路线</a></span></div></footer></div><!-- APP_END -->
+<dialog id="search-dialog" aria-labelledby="search-title"><div class="search-head"><span id="search-title" class="sr-only">搜索知识库</span><input id="search-input" type="search" placeholder="搜索知识点、章节或技术名…" aria-label="搜索关键词" autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" maxlength="160"><button id="search-close" class="quiet" aria-label="关闭搜索">Esc</button></div><p id="search-status" role="status" aria-live="polite"></p><div id="search-results" role="listbox" aria-label="搜索结果"></div><div class="search-hint">知识点与章节 · 多个词用空格分开 <span>↑ ↓ 选择 · Enter 打开</span></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body></html>

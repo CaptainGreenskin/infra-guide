@@ -6,10 +6,10 @@
    Agent 按“任务与执行边界 → 恢复与上下文 → 工作流与检索 → 观测与验收”排列。 */
 const courseDomainPlan=[
  ...cloudModulePlan.map(row=>[row[0],row[1],[...row[7]]]),
- ['model-foundations','A1',['transformer-model','tokenization-embedding','attention-mechanics','transformer-block','position-encoding','autograd-training','gpu-execution','roofline-model','flash-attention-io','tensor-parallel-math','operator-profiling']],
- ['training','A2',['gpu-cluster','distributed-training','gpu-memory','ddp-code','training-communication','data-pipeline','multinode-lab','checkpoint-recovery','training-performance']],
- ['platform','A3',['training-platform','gpu-scheduling','kubernetes-training','model-serving','quantization-serving','inference-performance','ai-lifecycle','moe-routing','speculative-decoding','rl-post-training','ppo-dpo-grpo','rl-rollout-engine','rl-verifier-sandbox']],
- ['agent','G',['agent-runtime','mcp-protocol','agent-security','agent-sandbox','agent-recovery','agent-memory','agent-evaluation','durable-workflows','agent-retrieval','agent-observability','kairo-practice']],
+ ['model-foundations','A1',['transformer-model','tokenization-embedding','attention-mechanics','transformer-block','position-encoding','autograd-training','gpu-execution','roofline-model','flash-attention-io','tensor-parallel-math','operator-profiling','tpu-npu-accelerators']],
+ ['training','A2',['gpu-cluster','distributed-training','gpu-memory','ddp-code','training-communication','data-pipeline','multinode-lab','checkpoint-recovery','training-performance','megascale-goodput']],
+ ['platform','A3',['training-platform','gpu-scheduling','kubernetes-training','model-serving','quantization-serving','inference-performance','ai-lifecycle','moe-routing','speculative-decoding','rl-post-training','ppo-dpo-grpo','rl-rollout-engine','rl-verifier-sandbox','ai-data-curation-dedup','ai-data-mixing-packing','ai-synthetic-data','ai-multimodal-flywheel','llm-gateway-routing']],
+ ['agent','G',['agent-runtime','mcp-protocol','agent-security','agent-sandbox','agent-recovery','agent-memory','agent-evaluation','durable-workflows','agent-retrieval','agent-observability','kairo-practice','tool-gateway-discovery','context-cache-compaction','subagent-browser-harness']],
  ['practice','S',['training-lab','cloud-service-lab','production-readiness']]
 ];
 const courseChapterById=id=>{const a=articles.find(x=>x.id===id);if(!a)throw Error('course-map: unknown chapter '+id);return a};
@@ -45,15 +45,15 @@ const courseReadingStages={
  cloud:cloudLearningStages,
  ai:[
   ['模型与计算原理',['transformer-model','tokenization-embedding','attention-mechanics','transformer-block','position-encoding','autograd-training']],
-  ['GPU 执行、IO 与层内并行',['gpu-execution','roofline-model','flash-attention-io','tensor-parallel-math','operator-profiling']],
+  ['GPU 执行、IO 与层内并行',['gpu-execution','roofline-model','flash-attention-io','tensor-parallel-math','operator-profiling','tpu-npu-accelerators']],
   ['训练系统与资源模型',['gpu-cluster','distributed-training','gpu-memory']],
-  ['执行、恢复与作业平台',['ddp-code','training-communication','data-pipeline','multinode-lab','checkpoint-recovery','training-performance','training-platform','gpu-scheduling','kubernetes-training','training-lab']],
-  ['推理、量化与模型发布',['model-serving','quantization-serving','inference-performance','ai-lifecycle','moe-routing','speculative-decoding','rl-post-training','ppo-dpo-grpo','rl-rollout-engine','rl-verifier-sandbox']]
+  ['执行、恢复与作业平台',['ddp-code','training-communication','data-pipeline','multinode-lab','checkpoint-recovery','training-performance','training-platform','gpu-scheduling','kubernetes-training','megascale-goodput','training-lab']],
+  ['推理、量化与模型发布',['model-serving','quantization-serving','inference-performance','ai-lifecycle','moe-routing','speculative-decoding','rl-post-training','ppo-dpo-grpo','rl-rollout-engine','rl-verifier-sandbox','ai-data-curation-dedup','ai-data-mixing-packing','ai-synthetic-data','ai-multimodal-flywheel','llm-gateway-routing']]
  ],
  agent:[
-  ['任务与执行边界',['agent-runtime','mcp-protocol','agent-security','agent-sandbox']],
-  ['恢复、上下文与评估',['agent-recovery','agent-memory','agent-evaluation']],
-  ['持久工作流与知识检索',['durable-workflows','agent-retrieval']],
+  ['任务与执行边界',['agent-runtime','mcp-protocol','agent-security','agent-sandbox','tool-gateway-discovery']],
+  ['恢复、上下文与评估',['agent-recovery','agent-memory','context-cache-compaction','agent-evaluation']],
+  ['持久工作流与知识检索',['durable-workflows','agent-retrieval','subagent-browser-harness']],
   ['观测、接入与综合验收',['agent-observability','kairo-practice','production-readiness']]
  ]
 };

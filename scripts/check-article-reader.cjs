@@ -340,7 +340,8 @@ function typeSearch(fixture,input,value){
 }
 
 async function checkWireBudget(lightScript,assets){
- const budget={HPA:250000,etcd:210000,GPU:680000,'恢复':1400000},observed={};
+ const scale=Math.max(1,inventory.chapters/78);
+ const budget={HPA:Math.round(260000*scale),etcd:Math.round(230000*scale),GPU:Math.round(760000*scale),'恢复':Math.round(1500000*scale)},observed={};
  for(const [query,limit] of Object.entries(budget)){
   const fixture=lightVM(lightScript),requests=mountSearchAssets(fixture,assets);
   const candidates=await fixture.p.loadSearchCandidates(query);

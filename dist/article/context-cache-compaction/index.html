@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><base href="/"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="拆解自回归 KV 前缀精确匹配经济学与三温区只追加排布，构建 184KB 超长输出 90 倍落盘缩减、tool_use/tool_result 成对原子切分、高低水位迟滞压缩与无损锚点账本。">
+<meta name="theme-color" content="#315dce"><title>上下文前缀缓存与成对分阶段压缩：三温区排布与超长输出落盘 · InfraGuide</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23315dce'/%3E%3Cpath d='M13 31h22a7 7 0 0 0 0-14 11 11 0 0 0-21-1 8 8 0 0 0-1 15Z' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=4623749481b0"><link rel="stylesheet" href="course.css?v=71fb8dba4112"><link rel="stylesheet" href="curriculum.css?v=ab5ef7d4d270"><link rel="stylesheet" href="reading-comfort.css?v=e9aa75c5a0c1"><script data-early-reader-figures>/* A figure can open before the article runtime attaches. Keep its SVG link usable. */
+(()=>{
+ const figureSelector='#main .training-figure',svgLink='a[href*=".svg"]:not([download])';
+ let view,opener;
+
+ function createView(){
+  const dialog=document.createElement('dialog');
+  if(typeof dialog.showModal!=='function')return;
+  dialog.className='reader-dialog reader-figure-dialog';
+  dialog.setAttribute('aria-labelledby','reader-figure-title');
+  dialog.innerHTML='<div class="reader-dialog-head"><h2 id="reader-figure-title">图解</h2><div class="reader-zoom-controls"><button type="button" data-reader-fit>适合窗口</button><button type="button" data-reader-zoom aria-label="放大图解">放大 +</button><button type="button" data-reader-close aria-label="关闭图解">关闭 ×</button></div></div><p class="reader-pan-hint">放大后可横向和纵向滑动。</p><div class="reader-image-stage" tabindex="0" aria-label="图解，可滚动查看"><img alt=""></div><p class="reader-image-caption"></p>';
+  const stage=dialog.querySelector('.reader-image-stage'),expandedImage=stage.querySelector('img');
+  const caption=dialog.querySelector('.reader-image-caption');
+  let scale=1,fits=true,aspect=0;
+  function fit(){
+   fits=true;scale=1;
+   const frame=getComputedStyle(stage);
+   const limit=parseFloat(frame.maxHeight)-parseFloat(frame.borderTopWidth)-parseFloat(frame.borderBottomWidth)-parseFloat(frame.paddingTop)-parseFloat(frame.paddingBottom);
+   const ratio=aspect||expandedImage.naturalWidth/expandedImage.naturalHeight;
+   const width=Number.isFinite(limit)&&Number.isFinite(ratio)&&ratio>0?Math.min(stage.clientWidth,Math.max(1,limit)*ratio):stage.clientWidth;
+   expandedImage.style.width=width+'px';expandedImage.style.maxWidth='100%';
+   expandedImage.style.maxHeight=Number.isFinite(limit)?Math.max(1,limit)+'px':'none';
+   expandedImage.style.margin='0 auto';stage.scrollTo({top:0,left:0,behavior:'instant'});
+  }
+  dialog.querySelector('[data-reader-fit]').addEventListener('click',fit);
+  dialog.querySelector('[data-reader-zoom]').addEventListener('click',()=>{
+   const first=Math.max(1.5*expandedImage.getBoundingClientRect().width/stage.clientWidth,960/stage.clientWidth);
+   scale=Math.min(fits?first:scale+0.5,4);fits=false;
+   expandedImage.style.maxWidth='none';expandedImage.style.maxHeight='none';expandedImage.style.margin='0';expandedImage.style.width=(scale*100)+'%';
+  });
+  expandedImage.addEventListener('load',()=>{if(dialog.open&&fits)fit();});
+  window.addEventListener('resize',()=>{if(dialog.open&&fits)fit();});
+  dialog.querySelector('[data-reader-close]').addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('click',event=>{
+   if(event.target!==dialog)return;
+   const box=dialog.getBoundingClientRect();
+   if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)dialog.close();
+  });
+  dialog.addEventListener('close',()=>{
+   if(dialog.open)return;
+   const previous=opener;opener=null;
+   if(document.querySelector('dialog.reader-dialog[open]'))return;
+   document.body.classList.remove('reader-modal-open');
+   if(previous?.isConnected)previous.focus({preventScroll:true});
+  });
+  document.body.appendChild(dialog);
+  return {dialog,fit,load(image,figure){
+   expandedImage.src=image.currentSrc||image.src;
+   expandedImage.alt=image.alt;
+   const width=Number(image.getAttribute('width'))||image.naturalWidth,height=Number(image.getAttribute('height'))||image.naturalHeight;
+   aspect=width>0&&height>0?width/height:0;
+   caption.textContent=figure.querySelector('figcaption')?.childNodes[0]?.textContent.trim()||image.alt;
+  }};
+ }
+
+ function activate(event){
+  if(event.defaultPrevented||event.button>0||event.altKey||event.ctrlKey||event.metaKey||event.shiftKey)return;
+  const target=event.target,figure=target?.closest?.(figureSelector);
+  if(!figure)return;
+  const link=target.closest('a');
+  if(link&&(!figure.contains(link)||!link.matches(svgLink)))return;
+  const image=link?link.querySelector('img'):target.closest('img');
+  if(!image||image.closest(figureSelector)!==figure)return;
+  view??=createView();
+  if(!view||view.dialog.open)return;
+  view.load(image,figure);
+  try{view.dialog.showModal();}catch{return;}
+  opener=link||image;
+  event.preventDefault();
+  document.body.classList.add('reader-modal-open');
+  view.fit();
+ }
+ document.addEventListener('click',activate);
+ document.addEventListener('keydown',event=>{
+  if(event.repeat||(event.key!=='Enter'&&event.key!==' '))return;
+  if(event.target?.matches?.(figureSelector+' img[role="button"]')&&!event.target.closest('a'))activate(event);
+ });
+
+ function enhanceOpeners(){
+  if(typeof HTMLDialogElement!=='function'||typeof HTMLDialogElement.prototype.showModal!=='function')return;
+  for(const image of document.querySelectorAll(figureSelector+' img')){
+   const link=image.closest('a');
+   if(link&&!link.matches(svgLink))continue;
+   const trigger=link||image;
+   trigger.setAttribute('aria-haspopup','dialog');
+   image.style.cursor='zoom-in';
+   if(!link){
+    image.tabIndex=0;
+    image.setAttribute('role','button');
+    image.setAttribute('aria-label','放大：'+image.alt);
+   }
+  }
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',enhanceOpeners,{once:true});
+ else enhanceOpeners();
+ window.addEventListener('infra-ready',enhanceOpeners);
+})();
+</script><template id="reader-full-runtime"><script defer src="runtime-01.js?v=1b931ad7fe45"></script><script defer src="runtime-02.js?v=d5f3f7142188"></script><script defer src="runtime-03.js?v=4c7f023901d8"></script><script defer src="runtime-04.js?v=7e98b88c38ad"></script><script defer src="runtime-05.js?v=2d5718afbcb4"></script><script defer src="runtime-06.js?v=099e84a87215"></script><script defer src="reading-comfort.js?v=bad49f795088"></script><script defer src="site-search.js?v=5db4ac3dc794"></script><script defer src="app.js?v=1e56b3d9df2b"></script></template><script defer src="/reader-assets/reader-bootstrap.43e3b45ae3eb.js"></script>
+
+
+<link rel="stylesheet" href="learning-connections.css?v=b5ba8b50851f">
+<noscript><style>
+#search-open,#theme,#mobile-menu,.reading-toolbar,.static-mobile-nav{display:none}
+@media(max-width:900px){
+ html{scroll-padding-top:0}
+ .doc-layout .article [id]{scroll-margin-top:calc(var(--reader-header) + 12px)}
+ .header-actions{padding-right:78px}
+ .static-mobile-nav{display:block;position:absolute;top:11px;right:25px}
+ .static-mobile-nav>summary{min-height:44px;padding:11px 8px;color:var(--text);font-size:14px;cursor:pointer}
+ .static-mobile-nav>nav{position:absolute;top:100%;right:0;display:grid;min-width:168px;padding:6px 12px;background:var(--surface);border:1px solid var(--line);border-radius:7px;box-shadow:var(--shadow)}
+ .static-mobile-nav a{padding:11px 6px;font-size:14px;white-space:nowrap}
+ .static-mobile-nav a+a{border-top:1px solid var(--line)}
+}
+</style></noscript>
+<link rel="canonical" href="https://cloud-infra-guide-llh.tautagave4.chatgpt.site/article/context-cache-compaction/"><meta property="og:type" content="article"><meta property="og:site_name" content="InfraGuide"><meta property="og:locale" content="zh_CN"><meta property="og:title" content="上下文前缀缓存与成对分阶段压缩：三温区排布与超长输出落盘 · InfraGuide"><meta property="og:description" content="拆解自回归 KV 前缀精确匹配经济学与三温区只追加排布，构建 184KB 超长输出 90 倍落盘缩减、tool_use/tool_result 成对原子切分、高低水位迟滞压缩与无损锚点账本。"><meta property="og:url" content="https://cloud-infra-guide-llh.tautagave4.chatgpt.site/article/context-cache-compaction/"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"上下文前缀缓存与成对分阶段压缩：三温区排布与超长输出落盘","description":"拆解自回归 KV 前缀精确匹配经济学与三温区只追加排布，构建 184KB 超长输出 90 倍落盘缩减、tool_use/tool_result 成对原子切分、高低水位迟滞压缩与无损锚点账本。","inLanguage":"zh-CN","url":"https://cloud-infra-guide-llh.tautagave4.chatgpt.site/article/context-cache-compaction/","mainEntityOfPage":"https://cloud-infra-guide-llh.tautagave4.chatgpt.site/article/context-cache-compaction/","dateModified":"2026-12-02","author":{"@type":"Organization","name":"InfraGuide"},"isAccessibleForFree":true}</script></head>
+<body>
+<a class="skip" href="/article/context-cache-compaction/#main">跳到主要内容</a>
+<header class="header"><div class="header-inner">
+<a class="brand" href="/" aria-label="InfraGuide 首页"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 24h17a6 6 0 0 0 0-12A9 9 0 0 0 8 10a7 7 0 0 0 0 14Z"/></svg><span>Infra<span class="brand-light"> Guide</span></span></a>
+<nav class="top-nav" aria-label="主导航"><a href="/outline/">快速大纲</a><a href="/track/cloud/">Cloud Infra</a><a class="ai-nav" href="/track/ai/">AI Infra</a><a href="/track/agent/">Agent Infra</a><a href="/labs/">实验室</a><a href="/resources/">资料与视频</a><a href="/interview/">面试复习</a></nav>
+<div class="header-actions"><button id="search-open" class="search-open" aria-label="搜索知识库"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>搜索文档</span><kbd>⌘ K</kbd></button><button id="theme" class="icon-btn" aria-label="切换深色模式"><svg viewBox="0 0 24 24"><path d="M20 15.6A8.5 8.5 0 0 1 8.4 4 8.5 8.5 0 1 0 20 15.6Z"/></svg></button><a class="github-link" href="https://github.com/CaptainGreenskin/infra-guide" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 查看公开源码">GitHub <span aria-hidden="true">↗</span></a><button id="mobile-menu" class="icon-btn mobile-only" aria-label="打开导航" aria-expanded="false">☰</button></div>
+</div><noscript><details class="static-mobile-nav"><summary>导航</summary><nav aria-label="主导航"><a href="/outline/">快速大纲</a><a href="/track/cloud/">Cloud Infra</a><a class="ai-nav" href="/track/ai/">AI Infra</a><a href="/track/agent/">Agent Infra</a><a href="/labs/">实验室</a><a href="/resources/">资料与视频</a><a href="/interview/">面试复习</a></nav></details></noscript></header>
+<noscript><p class="container evidence-note">正文与目录可直接阅读；计算器、搜索和本地阅读记录需要启用JavaScript。</p></noscript><!-- APP_START --><div id="app" data-static-path="/article/context-cache-compaction/" data-static-version="5bcff1d3788350df84ecd0c3c6a692998b8dc90c7cb7c50a8c3a491f7c93973f" data-static-article="context-cache-compaction"><main class="doc-layout" id="main" tabindex="-1"><aside class="sidebar" aria-label="章节导航"><a class="side-home" href="/outline/">← 全站大纲</a>
+  <div class="side-heading"><span>Agent Infra · 目录</span><span>14 章 + 1 实战</span></div><details data-directory-module="agent" open><summary><a href="/article/agent-runtime/" ><span>G</span>Agent 运行时与 Kairo 实践</a></summary><div class="side-links"><section class="directory-group side-directory-group" data-directory-group="agent-runtime" aria-label="任务与工具"><h3 class="side-group">任务与工具</h3><div class="directory-group-items"><a href="/article/agent-runtime/" title="Agent Infra在解决什么：从模型提议到任务完成" >G1 Agent 组成与执行循环</a><a href="/article/mcp-protocol/" title="MCP协议与真实SDK：发现、调用、进度与取消" >G1.1 MCP 工具协议与 SDK</a><a href="/article/agent-security/" title="Agent的权限边界：谁授权，在哪里拦截，怎样限制效果" >G2 Agent 身份与权限</a><a href="/article/agent-sandbox/" title="Agent 沙箱：隔离、资源与生命周期" >G3 沙箱与执行隔离</a></div></section><section class="directory-group side-directory-group" data-directory-group="agent-recovery" aria-label="状态、恢复与验收"><h3 class="side-group">状态、恢复与验收</h3><div class="directory-group-items"><a href="/article/agent-recovery/" title="工具已经执行，任务却没完成：持久化、幂等与崩溃恢复" >G4 持久状态、幂等与恢复</a><a href="/article/agent-memory/" title="上下文、运行状态与长期记忆：三种信息不要混存" >G5 上下文、状态与长期记忆</a><a href="/article/agent-evaluation/" title="Agent怎样验收：任务结果、执行轨迹、拒绝行为与成本" >G6 任务评估与产物验收</a></div></section><section class="directory-group side-directory-group" data-directory-group="durable-workflows" aria-label="工作流、检索与观测"><h3 class="side-group">工作流、检索与观测</h3><div class="directory-group-items"><a href="/article/durable-workflows/" title="持久工作流：事件重放、接管与提交" >G7 持久工作流与接管</a><a href="/article/agent-retrieval/" title="检索与上下文：让答案有可验证的证据" >G8 检索、证据与上下文</a><a href="/article/agent-observability/" title="Agent 观测：任务、重试与成本归因" >G9 任务追踪与成本归因</a></div></section><section class="directory-group side-directory-group" data-directory-group="kairo-practice" aria-label="Kairo 接入"><h3 class="side-group">Kairo 接入</h3><div class="directory-group-items"><a href="/article/kairo-practice/" title="Kairo 接入验收：任务、权限与结果证据" >G10 Kairo 接入与综合验收</a><a href="/article/tool-gateway-discovery/" title="大规模工具动态发现与执行网关：双元工具保缓存与读写并发栅栏" >G11 工具动态发现双网关与读写栅栏</a><a href="/article/context-cache-compaction/" title="上下文前缀缓存与成对分阶段压缩：三温区排布与超长输出落盘" class="current" aria-current="page">G12 上下文前缀缓存与成对压缩机制</a><a href="/article/subagent-browser-harness/" title="多智能体窄契约编排与浏览器沙箱：工作树双空回收与带外事实核验" >G13 多智能体窄契约与浏览器沙箱</a></div></section></div></details><details data-directory-module="practice" ><summary><a href="/article/production-readiness/" ><span>S</span>综合设计与工程实战</a></summary><div class="side-links"><a href="/article/production-readiness/" title="综合设计评审：让Cloud、AI与Agent形成一条可验收链路" >S3 跨领域系统设计实战</a></div></details>
+  <div class="side-progress"><div><span>本主题阅读进度</span><b>0 / 15</b></div>
+   <div class="progress-bar"><span style="width:0%"></span></div><span>仅保存在当前浏览器</span></div></aside>
+  <article class="article"><div class="breadcrumb"><a href="/">知识库</a><span>／</span><a href="/module/agent/">Agent 运行时与 Kairo 实践</a><span>／</span><span>G12</span></div><h1>G12 上下文前缀缓存与成对分阶段压缩：三温区排布与超长输出落盘</h1>
+   <div class="reading-toolbar" role="group" aria-label="阅读工具"><button type="button" data-reader-contents aria-haspopup="dialog">本页目录 <span aria-hidden="true">≡</span></button><div class="reading-display"><button type="button" data-reader-large aria-pressed="false" title="切换大字阅读">大字</button><button type="button" data-reader-focus aria-pressed="false">专注阅读</button></div></div><details class="mobile-contents"><summary>章节导航与本文目录</summary><a href="/module/agent/">← 返回本模块目录</a><div class="chapter-toc-section"><a data-toc="section-1" href="/article/context-cache-compaction/#section-1">1. 自回归前缀精确匹配与缓存折扣经济学</a></div><div class="chapter-toc-section"><a data-toc="section-2" href="/article/context-cache-compaction/#section-2">2. 冻结区、温摘要区与热尾部三温区排布</a></div><div class="chapter-toc-section"><a data-toc="section-3" href="/article/context-cache-compaction/#section-3">3. 超长工具输出落盘转储与首尾预览句柄</a></div><div class="chapter-toc-section"><a data-toc="section-4" href="/article/context-cache-compaction/#section-4">4. 调用与结果成对原子切分防协议崩溃契约</a></div><div class="chapter-toc-section"><a data-toc="section-5" href="/article/context-cache-compaction/#section-5">5. 高低水位线迟滞触发与分阶段滚动压缩</a></div><div class="chapter-toc-section"><a data-toc="section-6" href="/article/context-cache-compaction/#section-6">6. 无损锚点账本：路径行号与退出码保真</a></div><div class="chapter-toc-section"><a data-toc="section-7" href="/article/context-cache-compaction/#section-7">7. 确定性实验：三温区成对切分与落盘核对</a></div><div class="chapter-toc-section"><a data-toc="section-8" href="/article/context-cache-compaction/#section-8">8. 百轮自治排障会话的上下文腐化治理体系</a></div><a data-toc="concept-path" href="/article/context-cache-compaction/#concept-path">概念回顾</a><a data-toc="transfer-practice" href="/article/context-cache-compaction/#transfer-practice">迁移练习</a><a data-toc="self-check" href="/article/context-cache-compaction/#self-check">自我检验</a><a data-toc="references" href="/article/context-cache-compaction/#references">参考资料</a></details><p class="intro">兑现 0.1x 前缀缓存读取折扣，将 184,320 字符巨型日志按 90.0 倍压缩为 2,048 字符首尾预览句柄，并以成对原子切分实现零孤儿工具块（HTTP 400 崩溃归零）。</p>
+   <details class="guided-contract"><summary>先修与实验条件</summary><div class="learning-contract">
+  <p class="description">拆解自回归 KV 前缀精确匹配经济学与三温区只追加排布，构建 184KB 超长输出 90 倍落盘缩减、tool_use/tool_result 成对原子切分、高低水位迟滞压缩与无损锚点账本。</p>
+  <div class="article-meta"><span class="category">Agent 运行时与 Kairo 实践</span><span>系统架构 + 账本核对</span><span>·</span><span>智能体系统专题</span></div>
+  <div class="tag-row"><span class="tag">前缀缓存</span><span class="tag">三温区排布</span><span class="tag">成对原子压缩</span><span class="tag">输出落盘预览</span><span class="tag">上下文腐化治理</span></div>
+  <strong>读完这一章，你应该能</strong><ul><li>推算 0.1x 缓存读、1.0x 未命中与 1.25x 缓存写的成本梯度，定位第 50 个词元动态时间戳毁掉 9 万词元缓存的物理根因</li><li>设计冻结系统区（Zone 1）、温滚动摘要区（Zone 2）与热近期尾部（Zone 3）三温区只追加上下文布局</li><li>实现 184,320 字符超长终端输出落盘转储与 2,048 字符首尾预览句柄（90.0 倍膨胀缩减），杜绝单条抓包日志挤爆窗口</li><li>构建基于 call_id 绑定的成对原子切分边界（孤儿工具结果从 1 归 0）、高低水位迟滞触发器与保留精确路径行号的无损锚点账本</li></ul><p><b>前置知识</b>先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。</p><ul class="prerequisite-links"><li><a href="/article/agent-memory/">G5 上下文、运行状态与长期记忆：三种信息不要混存</a>：在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。</li></ul>
+  <p class="evidence-note">Python 3 标准库确定性复算 · 系统内核与运行时账本核验 · <a href="/labs/">实验验证范围 ↗</a></p><p class="article-context-link"><a href="/module/agent/">本领域系统知识：Agent 运行时与 Kairo 实践 →</a></p>
+ </div></details>
+   <section class="article-section" id="section-1"><h2><span class="section-index">01</span>自回归前缀精确匹配与缓存折扣经济学</h2><p>与单轮问答不同，自治编码与运维智能体单次任务普遍跨越 30～120 个工具往返轮次，输入词元总量与输出词元总量之比往往高达 <code>50 : 1</code> 乃至 <code>100 : 1</code>。之所以百轮智能体在商业上算得过账，完全仰仗现代大模型推理集群提供的<strong>自回归前缀键值缓存（Prefix KV Cache）</strong>机制：当本轮输入序列从第 <code>0</code> 个词元起与上一轮缓存块逐词元精确一致时，GPU 无需重算庞大的多头自注意力矩阵，缓存命中读取单价低至未命中基准价的十分之一（<code>cached_prefix_discount_x = 0.1</code>，即便算上首次写入缓存块约 <code>1.25x</code> 的建表成本，只要跨两轮以上复用即刻净赚），同时首字生成延迟（TTFT）缩短 70%～85%。</p><p>然而 Transformer 因果掩码决定了第 <code>t</code> 个位置的 Key/Value 张量严格依赖前序 <code>0..t-1</code> 全部词元的精确排布。这意味着前缀缓存是一套<strong>脆弱的字节级前缀树精确匹配系统</strong>：哪怕工程师在系统提示词第 <code>50</code> 个词元处随手拼入了一句 <code>Current time: 2026-12-02 17:30:05</code>（每秒变动），或用无序字典序列化 JSON 导致字段键顺序漂移，从第 <code>50</code> 号词元往后的整整 <code>90,000</code> 词元历史轨迹便会在每一轮全部缓存失配！一行看似无害的时间戳代码，足以让生产集群账单凭空暴涨近十倍。</p><div class="table-wrap"><table><thead><tr><th>词元计费与延迟档位</th><th>典型相对费率倍率</th><th>物理 GPU 执行动作</th><th>破坏命中率的常见代码反模式</th></tr></thead><tbody><tr><td>缓存前缀命中读取（Cache Read）</td><td><code>0.1x</code>（九折减免！）</td><td>直接从显存/主机池挂载历史 KV 块</td><td>无（严守只追加前缀不变量）</td></tr><tr><td>常规未命中预填充（Uncached）</td><td><code>1.0x</code>（基准全价）</td><td>全量执行 QKV 投影与因果注意力算子</td><td>顶部插入秒级时间戳、每轮裁剪 <code>tools</code></td></tr><tr><td>新缓存检查点写入（Cache Write）</td><td><code>1.25x</code>（一次性建索引）</td><td>计算 KV 并持久化分布式前缀哈希块</td><td>每轮微调摘要区导致频繁重建写块</td></tr></tbody></table></div></section><section class="article-section" id="section-2"><h2><span class="section-index">02</span>冻结区、温摘要区与热尾部三温区排布</h2><p>为了让前缀缓存命中率逼近理论极限，生产级智能体运行时必须将整条上下文严格塑造为按突变频率单调递增的<strong>三温区只追加布局（Three-Temperature Append-Only Layout）</strong>，把越稳定的字节排在越靠前的位置：</p><p><strong>第一温区：绝对冻结区（Zone 1 · Frozen Prefix）</strong>——包含字节级锁定的系统指令、安全护栏、项目静态规范文档以及上一章所述的固定双元工具定义。该区在整场会话生命周期内一个字符都不允许修改（若需告知日期，仅保留天级静态日期，绝不塞入秒级时钟）。<strong>第二温区：温滚动摘要区（Zone 2 · Warm Rolling Summary）</strong>——承接早已被移出活跃窗口的远古轮次结构化压缩归档；它在连续十几轮内保持完全静止，与冻结区共同构成长周期缓存前缀，仅当上下文总长撞上高水位线时才做一次批量更替。<strong>第三温区：热近期尾部（Zone 3 · Hot Recent Tail）</strong>——以严格只追加（Append-only）方式存放最近若干轮原汁原味的 <code>user / assistant / tool_result</code> 交互流；任何动态环境提醒（如后台任务完成通知、用户工作区变更提示）一律包装成尾部增量消息追加在 Zone 3 末端，绝不回改前两个温区。</p></section><section class="article-section" id="section-3"><h2><span class="section-index">03</span>超长工具输出落盘转储与首尾预览句柄</h2><p>即使排好了三温区，自治排障中仍潜伏着一头瞬间吞干窗口的巨兽——<strong>单次超长工具标准输出爆炸</strong>。当智能体运行全量测试套件、抓取详细核心转储或不小心执行了未加行数限制的日志扫描命令时，单条 <code>tool_result</code> 动辄吐回几十万字符（如本章实测基准 <code>raw_stdout_chars = 184320</code>，约合 5 万余词元）。若原样塞入 Zone 3，仅这一条脏日志就会吃光四分之一个上下文窗口，并在后续每一轮持续收取缓存驻留费，还会淹没前序关键推理线索。</p><p>工程根治手段是在执行网关与上下文组装器之间设置<strong>落盘溢写阀门（Large Output Spill-to-Disk Valve）</strong>：一旦检测到单条工具返回长度超过内联上限（<code>spilled_inline_preview_chars = 2048</code> 字符），运行时立即将完整的 <code>184,320</code> 字符无损写入会话专属临时归档文件（如 <code>scratch/tool_outputs/call_9f2a.log</code>），而真正进入模型提示词 <code>tool_result</code> 的仅有一份精炼的 <code>2,048</code> 字符结构化存根——包含头部前 <code>900</code> 字符、尾部最后 <code>900</code> 字符（因为编译器与 pytest 致命报错几乎总在最末尾！）、总行数统计以及一行精确的分页按行读取句柄说明（如使用 <code>read_file(Path, StartLine, EndLine)</code> 或正则检索定点查看）。这一刀直接兑现 <code>184320 / 2048 = 90.0</code> 倍内联膨胀缩减（<code>inline_blowup_reduction_x = 90.0</code>），既零信息丢失，又守住了窗口轻盈。</p><figure class="training-figure"><img src="diagrams/agent-context-cache-compaction.svg" alt="三温区只追加上下文布局、成对原子切分边界与 184KB 超长输出落盘预览架构图" width="960" height="320" loading="lazy"><figcaption>冻结系统区、温滚动摘要区与热活跃尾部三温区排布，配合成对原子切分（零孤儿工具结果）与 90.0 倍落盘缩减。</figcaption></figure></section><section class="article-section" id="section-4"><h2><span class="section-index">04</span>调用与结果成对原子切分防协议崩溃契约</h2><p>当多轮累积最终逼近窗口上限必须裁剪历史消息时，新手最常踩中的线上 P0 事故是<strong>朴素按词元数滑窗截断引发的 HTTP 400 协议崩溃</strong>。所有主流大模型工具调用协议（无论是 Anthropic Messages、OpenAI Responses 还是通用 MCP 适配层）均强制执行一条双向拓扑不变量：每一条携带 <code>call_id</code> 的助手消息 <code>assistant(tool_use)</code>，其后必须紧跟精确匹配的 <code>tool(tool_result, call_id)</code>；反之，任何脱离了前序配对 <code>tool_use</code> 而孤立存在的 <code>tool_result</code>（孤儿工具结果，Orphan Tool Result），都会被推理 API 当场拒收并抛出 <code>400 Bad Request: unexpected tool_use_id in tool_result</code>，导致正在排障的智能体直接当场猝死！</p><p>如实验序列所示，若按固定词元预算生硬在消息数组下标 <code>4</code> 处一刀切开，正好把下标 <code>3</code> 的 <code>assistant tool_use(c2)</code> 切进了待压缩旧段，却把下标 <code>4</code> 的 <code>tool_result(c2)</code> 留在了热尾部，瞬间制造出 <code>naive_cut_orphan_tool_results = 1</code> 个孤儿块。<strong>成对原子切分边界（Paired Atomic Cut Boundary）</strong>算法将同一个 <code>assistant</code> 轮次发出的全部 <code>tool_use</code> 及其对应的全部 <code>tool_result</code> 封装为不可分割的<strong>原子事务组（Atomic Turn Span）</strong>：当候选切分点落入任一 <code>tool_result</code> 或悬空 <code>tool_use</code> 内部时，切分指针自动向两侧合法消息组边界对齐吸附，从数学上保证热尾部 <code>paired_cut_orphan_tool_results = 0</code>。</p><div class="code-block"><div class="code-toolbar"><span>成对原子切分边界吸附算法（杜绝孤儿 tool_result） <small>PYTHON</small></span><button data-copy-code aria-label="复制代码">复制代码</button></div><pre tabindex="0"><code>def snap_to_paired_atomic_boundary(messages: list[dict], raw_cut: int) -&gt; int:
+    cut = max(0, min(raw_cut, len(messages)))
+    # 若切分点正好落在 tool_result 上，向前或向后吸附至完整 (tool_use, tool_result) 事务组边界
+    while cut &lt; len(messages) and messages[cut].get("kind") == "tool_result":
+        cut += 1
+    # 二次核验：确保保留尾部中不存在任何缺失前序同 call_id tool_use 的孤儿块
+    tail = messages[cut:]
+    seen_uses = {m["call_id"] for m in tail if m.get("kind") == "tool_use"}
+    assert all(m["call_id"] in seen_uses for m in tail if m.get("kind") == "tool_result")
+    return cut</code></pre></div></section><section class="article-section" id="section-5"><h2><span class="section-index">05</span>高低水位线迟滞触发与分阶段滚动压缩</h2><p>解决了“切在哪里不报错”，下一个关键工程问题是“何时触发压缩”。假设窗口预算为 160K 词元，如果把压缩器写成“只要总词元超过 120K，每轮就摘掉最老的 1 轮塞进 Zone 2 温摘要”，就会坠入<strong>缓存抖动泥潭（Compaction Cache Thrashing）</strong>：因为 Zone 2 紧挨在 Zone 1 后面、排在整段 100K 热历史的前方，一旦每轮都改写 Zone 2 摘要文本，排在 Zone 2 后面的全部 100K 热尾部词元就会在每一轮都因前缀改变而 100% 丧失缓存折扣！</p><p>工业级运行时借鉴操作系统内存页回收（kswapd）机制，引入<strong>高低水位线迟滞控制（High/Low Watermark Hysteresis）</strong>：设定高水位线 <code>HWM = 85%</code>（如 136K 词元）与低水位线 <code>LWM = 50%</code>（如 80K 词元）。日常轮次在 50%～85% 宽阔走廊内纯粹只做尾部追加，Zone 1 + Zone 2 + 已累积的 Zone 3 连续十几轮享受 <code>0.1x</code> 极致缓存读取；唯有当总长度首次触碰 85% 高水位线时，才集中触发一次分阶段成对压缩——将前半程约 56K 词元的完整工具事务组批量归并进新的 Zone 2 摘要，一次性把水位压回 50% 低水位线，为接下来十几轮重新腾出免压缩的纯净缓存跑道。</p><div class="table-wrap"><table><thead><tr><th>压缩触发策略</th><th>Zone 2 摘要改写频率</th><th>Zone 3 热历史缓存命中率</th><th>综合算力成本与延迟表现</th></tr></thead><tbody><tr><td>每轮滑动微压缩（无迟滞）</td><td>超标后每轮均改写 Zone 2</td><td>0%（后继数万词元每轮被迫重算）</td><td>调用摘要模型频繁 + 主模型全价重算，极慢且极贵</td></tr><tr><td>85% → 50% 高低水位迟滞压缩</td><td>每 15～25 轮才批量触发 1 次</td><td>非压缩轮次高达 94% ～ 98%</td><td>摊薄单次重建成本，全程稳享 0.1x 缓存红利</td></tr></tbody></table></div></section><section class="article-section" id="section-6"><h2><span class="section-index">06</span>无损锚点账本：路径行号与退出码保真</h2><p>通用文本摘要提示词（如“请用三段话总结上述对话”）是工程智能体的毒药：它会把 <code>src/auth/token_refresh.go:142</code> 模糊成“认证模块某文件”，把精确报错码 <code>SQLSTATE 40001 serialization_failure</code> 概括成“数据库并发报错”，导致压缩后智能体不得不把刚才读过的十几个文件全部重搜重读一遍，陷入原地打转的失忆怪圈。</p><p>因此 Zone 2 温滚动摘要严禁采用散文式自由发挥，而必须遵循<strong>结构化无损锚点账本（Lossless Anchor Ledger）</strong>模板强制保真提取六类硬核事实：① 用户原始验收目标与硬性禁止约束；② 已探明或已修改的<strong>精确文件绝对路径与起止行号</strong>；③ 关键函数/类名与配置键名；④ 最近执行的测试命令、<strong>精确退出码（Exit Code）与核心断言失败原文</strong>；⑤ 已证伪排除了的死胡同假设（防重蹈覆辙）；⑥ 落盘全量会话转录本路径指针（如 <code>transcript_full.jsonl</code> 行号），允许智能体在极少数需要逐字回溯远古细节时按需定点调阅。</p></section><section class="article-section" id="section-7"><h2><span class="section-index">07</span>确定性实验：三温区成对切分与落盘核对</h2><p>运行本章配套的确定性核对实验（<code>agent_harness_runtime_lab.py</code> 中的 <code>compute_three_zone_compaction</code>），在含多组嵌套 <code>call_id</code> 工具交互的真实消息序列上对比朴素截断与成对原子切分的孤儿消息数，并复算 <code>184,320</code> 字符大输出落盘预览缩减比与缓存前缀费率折扣：</p><div class="table-wrap"><table><thead><tr><th>确定性实验核对指标</th><th>实测核对数值</th><th>底层协议不变量与经济学含义</th></tr></thead><tbody><tr><td><code>naive_cut_orphan_tool_results</code></td><td><code>1</code></td><td>朴素截断拆散 <code>c2</code> 的调用与结果，直接触发 API HTTP 400 崩溃</td></tr><tr><td><code>paired_cut_orphan_tool_results</code></td><td><code>0</code></td><td>成对原子边界吸附保留完整 <code>(tool_use, tool_result)</code> 事务组</td></tr><tr><td><code>raw_stdout_chars</code></td><td><code>184320</code></td><td>单次全量测试或日志命令吐回的原始标准输出字符规模</td></tr><tr><td><code>spilled_inline_preview_chars</code></td><td><code>2048</code></td><td>原样落盘归档后，内联注入上下文的首尾摘要加读取句柄上限</td></tr><tr><td><code>inline_blowup_reduction_x</code></td><td><code>90.0</code></td><td>单条巨型输出内联体积压缩达 90.0 倍，彻底阻断窗口瞬时撑爆</td></tr><tr><td><code>cached_prefix_discount_x</code></td><td><code>0.1</code></td><td>守住三温区只追加前缀后，历史词元按 0.1 倍超低折扣计费读取</td></tr></tbody></table></div><div id="context-cache-compaction-run"><p>运行本机确定性核对脚本 <code>agent_harness_runtime_lab.py</code>，无需第三方依赖即可复现本章核心系统账本：</p><div class="code-block"><div class="code-head"><span>SHELL</span><button class="copy" data-copy-code>复制代码</button></div><pre><code>python3 -B dist/labs/agent-harness-runtime/agent_harness_runtime_lab.py &gt; /tmp/agent-harness-runtime_result.json
+python3 -m json.tool /tmp/agent-harness-runtime_result.json</code></pre></div><div class="table-wrap"><table><thead><tr><th>核对字段</th><th>实测输出值</th><th>核验说明</th></tr></thead><tbody><tr><td><code>naive_cut_orphan_tool_results</code></td><td><code>1</code></td><td>本机 Python 3 标准库确定性复算核对通过</td></tr><tr><td><code>paired_cut_orphan_tool_results</code></td><td><code>0</code></td><td>本机 Python 3 标准库确定性复算核对通过</td></tr><tr><td><code>raw_stdout_chars</code></td><td><code>184320</code></td><td>本机 Python 3 标准库确定性复算核对通过</td></tr><tr><td><code>spilled_inline_preview_chars</code></td><td><code>2048</code></td><td>本机 Python 3 标准库确定性复算核对通过</td></tr></tbody></table></div><details class="full-code"><summary>展开完整 agent_harness_runtime_lab.py · 与下载包逐字节一致</summary><div class="code-block"><div class="code-head"><span>PYTHON</span><button class="copy" data-copy-code>复制代码</button></div><pre><code>&quot;&quot;&quot;Deterministic Agent Systems Runtime &amp; Harness lab:
+1. Dual Meta-Tool Gateway (search_tools + execute_tool) vs 400-schema eager injection KV-cache preservation + Read/Write execution fence
+2. Three-temperature prefix layout cost, paired tool_use/tool_result atomic compaction, and 184KB stdout spill-to-disk preview
+3. Narrow-contract Subagent brief vs full-history fork token amplification, Worktree double-empty GC guard, and BROWSER_HOST_FACTS verification
+
+Run with standard Python 3 (zero external dependencies):
+    python3 -B agent_harness_runtime_lab.py &gt; result.json
+&quot;&quot;&quot;
+from __future__ import annotations
+import json
+import platform
+
+
+def compute_dual_gateway_and_fence() -&gt; dict:
+    catalog_tools = 400
+    tokens_per_schema = 320
+    eager_schema_tokens = catalog_tools * tokens_per_schema  # 128,000 tokens!
+    dual_gateway_schema_tokens = 760  # fixed [search_tools, execute_tool]
+
+    # Schedule: 4 read calls, 1 mutating edit_file, 3 read calls
+    ops = [&quot;read&quot;, &quot;read&quot;, &quot;read&quot;, &quot;read&quot;, &quot;write&quot;, &quot;read&quot;, &quot;read&quot;, &quot;read&quot;]
+    serial_waves = len(ops)
+    fenced_waves = 0
+    idx = 0
+    while idx &lt; len(ops):
+        if ops[idx] == &quot;write&quot;:
+            fenced_waves += 1
+            idx += 1
+        else:
+            fenced_waves += 1
+            while idx &lt; len(ops) and ops[idx] == &quot;read&quot;:
+                idx += 1
+
+    return {
+        &quot;catalog_tools&quot;: catalog_tools,
+        &quot;eager_schema_tokens&quot;: eager_schema_tokens,
+        &quot;dual_gateway_schema_tokens&quot;: dual_gateway_schema_tokens,
+        &quot;schema_token_reduction_pct&quot;: round((1.0 - dual_gateway_schema_tokens / eager_schema_tokens) * 100.0, 2),
+        &quot;mid_session_mcp_add_prefix_preserved&quot;: True,
+        &quot;serial_waves&quot;: serial_waves,
+        &quot;read_parallel_write_fenced_waves&quot;: fenced_waves,
+    }
+
+
+def compute_three_zone_compaction() -&gt; dict:
+    messages = [
+        {&quot;role&quot;: &quot;user&quot;, &quot;kind&quot;: &quot;prompt&quot;, &quot;tokens&quot;: 600},
+        {&quot;role&quot;: &quot;assistant&quot;, &quot;kind&quot;: &quot;tool_use&quot;, &quot;call_id&quot;: &quot;c1&quot;, &quot;tokens&quot;: 350},
+        {&quot;role&quot;: &quot;tool&quot;, &quot;kind&quot;: &quot;tool_result&quot;, &quot;call_id&quot;: &quot;c1&quot;, &quot;tokens&quot;: 9200},
+        {&quot;role&quot;: &quot;assistant&quot;, &quot;kind&quot;: &quot;tool_use&quot;, &quot;call_id&quot;: &quot;c2&quot;, &quot;tokens&quot;: 410},
+        {&quot;role&quot;: &quot;tool&quot;, &quot;kind&quot;: &quot;tool_result&quot;, &quot;call_id&quot;: &quot;c2&quot;, &quot;tokens&quot;: 8400},
+        {&quot;role&quot;: &quot;assistant&quot;, &quot;kind&quot;: &quot;tool_use&quot;, &quot;call_id&quot;: &quot;c3&quot;, &quot;tokens&quot;: 380},
+        {&quot;role&quot;: &quot;tool&quot;, &quot;kind&quot;: &quot;tool_result&quot;, &quot;call_id&quot;: &quot;c3&quot;, &quot;tokens&quot;: 1900},
+    ]
+    # Naive cut at index 4 splits assistant tool_use(c2) from tool_result(c2) -&gt; API 400 error!
+    naive_tail = messages[4:]
+    naive_orphan_results = sum(
+        1
+        for m in naive_tail
+        if m.get(&quot;kind&quot;) == &quot;tool_result&quot;
+        and not any(x.get(&quot;kind&quot;) == &quot;tool_use&quot; and x.get(&quot;call_id&quot;) == m[&quot;call_id&quot;] for x in naive_tail)
+    )
+    # Paired atomic cut snaps cut index to start of a complete (tool_use, tool_result) pair
+    safe_cut = 3
+    while safe_cut &lt; len(messages) and messages[safe_cut].get(&quot;kind&quot;) == &quot;tool_result&quot;:
+        safe_cut += 1
+    paired_tail = messages[safe_cut:]
+    paired_orphan_results = sum(
+        1
+        for m in paired_tail
+        if m.get(&quot;kind&quot;) == &quot;tool_result&quot;
+        and not any(x.get(&quot;kind&quot;) == &quot;tool_use&quot; and x.get(&quot;call_id&quot;) == m[&quot;call_id&quot;] for x in paired_tail)
+    )
+
+    raw_stdout_chars = 184_320
+    inline_preview_cap_chars = 2_048
+    return {
+        &quot;naive_cut_orphan_tool_results&quot;: naive_orphan_results,
+        &quot;paired_cut_orphan_tool_results&quot;: paired_orphan_results,
+        &quot;raw_stdout_chars&quot;: raw_stdout_chars,
+        &quot;spilled_inline_preview_chars&quot;: inline_preview_cap_chars,
+        &quot;inline_blowup_reduction_x&quot;: round(raw_stdout_chars / inline_preview_cap_chars, 1),
+        &quot;cached_prefix_discount_x&quot;: 0.1,
+    }
+
+
+def compute_subagent_and_browser_sandbox() -&gt; dict:
+    parent_context_tokens = 85_000
+    num_workers = 6
+    fork_all_prompt_tokens = parent_context_tokens * num_workers  # 510,000 tokens
+    narrow_brief_tokens = 1_800
+    narrow_total_prompt_tokens = narrow_brief_tokens * num_workers  # 10,800 tokens
+
+    # Double-empty worktree GC invariant
+    dirty_worktree = {&quot;uncommitted_files&quot;: 2, &quot;unmerged_commits&quot;: 0}
+    clean_merged_worktree = {&quot;uncommitted_files&quot;: 0, &quot;unmerged_commits&quot;: 0}
+    can_gc = lambda wt: wt[&quot;uncommitted_files&quot;] == 0 and wt[&quot;unmerged_commits&quot;] == 0
+
+    # Out-of-band BROWSER_HOST_FACTS verification vs untrusted subagent text
+    subagent_claimed_origin = &quot;https://console.internal.example&quot;
+    host_facts_visited_origins = [&quot;https://docs.public.example&quot;]
+    claim_verified = subagent_claimed_origin in host_facts_visited_origins
+
+    return {
+        &quot;num_workers&quot;: num_workers,
+        &quot;fork_all_prompt_tokens&quot;: fork_all_prompt_tokens,
+        &quot;narrow_brief_total_tokens&quot;: narrow_total_prompt_tokens,
+        &quot;token_amplification_reduction_x&quot;: round(fork_all_prompt_tokens / narrow_total_prompt_tokens, 2),
+        &quot;dirty_worktree_gc_allowed&quot;: can_gc(dirty_worktree),
+        &quot;clean_worktree_gc_allowed&quot;: can_gc(clean_merged_worktree),
+        &quot;spoofed_browser_origin_verified&quot;: claim_verified,
+    }
+
+
+def main() -&gt; None:
+    report = {
+        &quot;python&quot;: platform.python_version(),
+        &quot;status&quot;: &quot;passed&quot;,
+        &quot;dual_gateway_and_fence&quot;: compute_dual_gateway_and_fence(),
+        &quot;three_zone_compaction&quot;: compute_three_zone_compaction(),
+        &quot;subagent_and_browser_sandbox&quot;: compute_subagent_and_browser_sandbox(),
+    }
+    assert report[&quot;dual_gateway_and_fence&quot;][&quot;schema_token_reduction_pct&quot;] == 99.41
+    assert report[&quot;three_zone_compaction&quot;][&quot;naive_cut_orphan_tool_results&quot;] == 1
+    assert report[&quot;three_zone_compaction&quot;][&quot;paired_cut_orphan_tool_results&quot;] == 0
+    assert report[&quot;subagent_and_browser_sandbox&quot;][&quot;dirty_worktree_gc_allowed&quot;] is False
+    assert report[&quot;subagent_and_browser_sandbox&quot;][&quot;spoofed_browser_origin_verified&quot;] is False
+    print(json.dumps(report, ensure_ascii=False, indent=2))
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre></div></details><p data-download-note><a href="labs/agent-harness-runtime.zip" download>下载完整实验包 agent-harness-runtime.zip ↗</a> · <a href="labs/agent-harness-runtime/README.md">运行说明与边界 ↗</a> · <a href="labs/agent-harness-runtime/validation.json">源码哈希与实跑记录 ↗</a>。</p></div></section><section class="article-section" id="section-8"><h2><span class="section-index">08</span>百轮自治排障会话的上下文腐化治理体系</h2><p>当自治研发会话拉长到 80～100 轮时，即便窗口没满，模型推理质量也会因<strong>上下文腐化（Context Rot / Lost-in-the-Middle）</strong>显著衰退：第 10 轮已经编辑覆盖掉的旧版坏代码片段、第 25 轮误入歧途的错误报错堆栈、以及对同一文件前前后后 6 次重复读取的冗余文本块堆积在上下文中部，严重干扰注意力头对当前真实文件状态的判断。</p><p>面向百轮长程任务的现代上下文引擎叠加三层主动保鲜治理：第一是<strong>两阶段就地瘦身先于全量摘要（Two-Stage Micro-Compaction before Summarization）</strong>——在触发昂贵的 LLM 生成摘要前，先对脱离最近 5 轮热区的陈旧巨型 <code>tool_result</code> 做确定性折叠，例如把已过期的旧版 <code>read_file</code> 全文替换为单行存根“已于第 12 轮读取该文件旧快照，当前最新内容见第 48 轮”；第二是<strong>工作集状态锚定</strong>，在热尾部维护轻量级当前任务清单状态（已完成步骤与进行中焦点），抵抗百轮后的目标漂移；第三是提供主动上下文整洁入口（如当阶段性里程碑合入测试全绿后，将完整排障过程收拢为高信噪比阶段结案卡），让智能体在第 100 轮依然保持第 1 轮般的敏锐注意力。</p></section><aside class="chapter-connection" aria-label="章节之间的概念关系"><h2>前后章节</h2><p><b>先读：</b><a href="/article/agent-memory/">G5 上下文、运行状态与长期记忆：三种信息不要混存</a>：在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。</p><a class="chapter-map-link" href="/module/agent/?concept=ag-context#map-concept-ag-context" data-concept-returns="{&quot;agent.ag-context&quot;:[&quot;/module/agent/?concept=ag-context#map-concept-ag-context&quot;,&quot;模型可见信息&quot;,&quot;agent&quot;]}">概念图 · 模型可见信息 →</a><a class="inline-link" href="/roadmap/?track=agent#route-chapter-agent-context-cache-compaction">学习路线 →</a></aside><details class="chapter-practice" id="chapter-practice"><summary>练习与反馈</summary><details class="concept-review"><summary>概念回顾：本章对象与关系</summary><section class="concept-path" id="concept-path" data-concept-kind="chapter"><h2>概念与关系</h2><section class="concept-step"><h3><span aria-hidden="true">1</span>第一步：构建顺应缓存物理规律的三温区排布</h3><p>围绕 0.1 倍前缀缓存折扣消除头部动态噪声，按冻结系统工具区、温滚动摘要区与热近期尾部组织只追加的三温区排布。</p></section><section class="concept-step"><h3><span aria-hidden="true">2</span>第二步：在入口通过落盘预览句柄阻断巨型输出</h3><p>拦截 18.4 万字符级超长标准输出写入本地文件，上下文内仅注入 2,048 字符首尾摘要与按行调阅的落盘预览句柄，实现 90 倍减负。</p></section><section class="concept-step"><h3><span aria-hidden="true">3</span>第三步：执行成对原子切分、迟滞水位压缩与无损锚点账本</h3><p>按高低水位执行迟滞水位压缩防缓存抖动，强制遵守调用与结果绑定的成对原子切分消除 400 报错，并用无损锚点账本锁住路径行号与退出码。</p></section></section></details><section class="article-section applied-exercise" id="transfer-practice" tabindex="-1"><h2><span class="section-index">?</span>迁移练习</h2><p>设单次 30 轮自治代码修复会话平均上下文长度为 100,000 词元（每轮新增尾部 2,000 词元）。基准未缓存单价为 1.0 单位/千词元，缓存命中读取单价为 cached_prefix_discount_x = 0.1 单位/千词元，忽略首轮冷启动写溢价。对比：（A）系统提示词第 50 词元含动态秒表导致每轮 0% 缓存命中；（B）移除动态时间戳采用只追加前缀使每轮前 98,000 词元 100% 命中缓存、仅末尾 2,000 词元按 1.0 全价计费。求单轮（第 30 轮）输入计费词元折合成本之比。</p><details class="full-code"><summary>展开参考答案与推理</summary><p>方案（A）0% 命中：100,000 词元全部按 1.0 全价计费，折合 100 × 1.0 = 100.0 成本单位；方案（B）前缀命中：98,000 词元按 0.1 折扣计费（98 × 0.1 = 9.8 单位）加上末尾新增 2,000 词元全价（2 × 1.0 = 2.0 单位），合计仅 11.8 成本单位！两者单轮成本相差 100.0 / 11.8 ≈ 8.47 倍，可见前端 1 个动态时间戳词元就能让整场会话账单暴涨逾 8 倍。</p></details></section><section class="article-section" id="self-check" tabindex="-1"><h2>自我检验</h2><div class="checklist"><label><input type="checkbox" data-check="context-cache-compaction:0" >如果在系统提示词第 50 个词元处塞入每轮刷新的当前秒级时间戳，后面 90,000 词元的对话历史还能命中 KV 前缀缓存吗？</label><label><input type="checkbox" data-check="context-cache-compaction:1" >朴素按词元数滑窗截断历史消息时，拆散同属一个 call_id 的 assistant tool_use 与 tool_result 会引发什么线上故障？</label><label><input type="checkbox" data-check="context-cache-compaction:2" >为什么上下文压缩必须采用“高水位触发（如 85%）、一次性压回低水位（如 50%）”的迟滞策略，而不是每轮超标一点就微压一点？</label><small>勾选表示自我评估，记录仅保存在当前浏览器。</small></div></section><section class="reader-actions"><h2>阅读反馈与分享</h2><details><summary>留下本章阅读记录与具体反馈</summary><label>我的练习答案或实验结果<textarea data-reader-answer rows="3" maxlength="1800" placeholder="写下你算出的结果，或实验报告中最关键的一项。"></textarea></label><label>哪句话没理解，或还缺哪个例子？<textarea data-reader-question rows="3" maxlength="1800" placeholder="具体到一句解释、一个假设或一段代码，方便下一次改进。"></textarea></label><button class="btn secondary" data-download-note="context-cache-compaction">下载阅读记录 ↓</button><p class="evidence-note">内容不会自动发送。下载后可作为评论或私信反馈给分享这篇文章的人。</p><p class="reader-error" role="status"></p></details><details><summary>分享这一章</summary><label>可直接打开的章节链接<input class="share-url" readonly value="https://cloud-infra-guide-llh.tautagave4.chatgpt.site/article/context-cache-compaction/" aria-label="章节分享链接"></label><p class="evidence-note">选中链接复制；也可以直接分享浏览器中的当前地址。</p></details></section></details><details class="chapter-further"><summary>参考资料与延伸阅读</summary><section class="article-section references" id="references" tabindex="-1"><h2><span class="section-index">↗</span>参考资料</h2><a href="https://www.anthropic.com/research/effective-context-engineering-for-ai-agents" target="_blank" rel="noopener noreferrer">Anthropic · Context engineering ↗</a><a href="https://docs.vllm.ai/en/stable/design/paged_attention/" target="_blank" rel="noopener noreferrer">vLLM · Paged attention ↗</a><a href="https://www.anthropic.com/research/demystifying-evals-for-ai-agents" target="_blank" rel="noopener noreferrer">Anthropic · Agent evaluations ↗</a></section><section class="related-reading"><h2>延伸章节</h2><a href="/article/agent-retrieval/"><span>G8</span>检索与上下文：让答案有可验证的证据<b>↗</b></a><a href="/article/agent-runtime/"><span>G1</span>Agent Infra在解决什么：从模型提议到任务完成<b>↗</b></a></section></details>
+   <div class="completion"><button class="read-btn " data-read="context-cache-compaction">标记为已读</button></div>
+   <nav class="article-nav" aria-label="相邻文章"><p class="reading-sequence-label">按学习路线连续阅读 · Agent Infra</p><a data-reading-direction="previous" href="/article/agent-memory/"><small>← 上一篇</small>G5 上下文、运行状态与长期记忆：三种信息不要混存</a><a data-reading-direction="next" href="/article/agent-evaluation/"><small>下一篇 →</small>G6 Agent怎样验收：任务结果、执行轨迹、拒绝行为与成本</a></nav>
+  </article>
+  <aside class="toc"><div class="toc-title">本文目录</div><div class="chapter-toc-section"><a data-toc="section-1" href="/article/context-cache-compaction/#section-1">1. 自回归前缀精确匹配与缓存折扣经济学</a></div><div class="chapter-toc-section"><a data-toc="section-2" href="/article/context-cache-compaction/#section-2">2. 冻结区、温摘要区与热尾部三温区排布</a></div><div class="chapter-toc-section"><a data-toc="section-3" href="/article/context-cache-compaction/#section-3">3. 超长工具输出落盘转储与首尾预览句柄</a></div><div class="chapter-toc-section"><a data-toc="section-4" href="/article/context-cache-compaction/#section-4">4. 调用与结果成对原子切分防协议崩溃契约</a></div><div class="chapter-toc-section"><a data-toc="section-5" href="/article/context-cache-compaction/#section-5">5. 高低水位线迟滞触发与分阶段滚动压缩</a></div><div class="chapter-toc-section"><a data-toc="section-6" href="/article/context-cache-compaction/#section-6">6. 无损锚点账本：路径行号与退出码保真</a></div><div class="chapter-toc-section"><a data-toc="section-7" href="/article/context-cache-compaction/#section-7">7. 确定性实验：三温区成对切分与落盘核对</a></div><div class="chapter-toc-section"><a data-toc="section-8" href="/article/context-cache-compaction/#section-8">8. 百轮自治排障会话的上下文腐化治理体系</a></div><a data-toc="concept-path" href="/article/context-cache-compaction/#concept-path">概念回顾</a><a data-toc="transfer-practice" href="/article/context-cache-compaction/#transfer-practice">迁移练习</a><a data-toc="self-check" href="/article/context-cache-compaction/#self-check">自我检验</a><a data-toc="references" href="/article/context-cache-compaction/#references">参考资料</a></aside></main><footer class="footer"><div class="container"><span>© 2026 InfraGuide · 从理解原理，到构建系统。</span><span>原创工程内容 · <a href="/about/">关于本站</a> · <a href="/roadmap/">学习路线</a></span></div></footer></div><!-- APP_END -->
+<dialog id="search-dialog" aria-labelledby="search-title"><div class="search-head"><span id="search-title" class="sr-only">搜索知识库</span><input id="search-input" type="search" placeholder="搜索知识点、章节或技术名…" aria-label="搜索关键词" autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" maxlength="160"><button id="search-close" class="quiet" aria-label="关闭搜索">Esc</button></div><p id="search-status" role="status" aria-live="polite"></p><div id="search-results" role="listbox" aria-label="搜索结果"></div><div class="search-hint">知识点与章节 · 多个词用空格分开 <span>↑ ↓ 选择 · Enter 打开</span></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body></html>

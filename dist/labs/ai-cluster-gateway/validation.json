@@ -1,0 +1,33 @@
+{
+  "lab": "ai-cluster-gateway",
+  "status": "passed",
+  "scope": "Deterministic local verification for ai-cluster-gateway (ai_cluster_gateway_lab.py)",
+  "command": "python3 -B ai_cluster_gateway_lab.py",
+  "exit_code": 0,
+  "source_sha256": {
+    "ai_cluster_gateway_lab.py": "ca86664417e471462a85f44f865638446a6ec74853c490be055948138bd503f0",
+    "README.md": "6256bfa80850eb677db74f7d2374c97d4f31163b7104484b7a7e7d8839d91c3c"
+  },
+  "result": {
+    "python": "3.9.6",
+    "status": "passed",
+    "megascale_goodput": {
+      "total_gpus": 10000,
+      "cluster_mtbf_hours": 2.88,
+      "raw_mfu": 0.54,
+      "naive_goodput": 0.3785,
+      "async_self_heal_goodput": 0.5243,
+      "goodput_gain_pct_pts": 14.58,
+      "saved_effective_gpu_hours_per_day": 64800.0
+    },
+    "prefix_affinity_gateway": {
+      "num_replicas": 16,
+      "round_robin_hit_rate": 0.2,
+      "prefix_affinity_hit_rate": 0.95,
+      "round_robin_ttft_ms": 1564.0,
+      "prefix_affinity_ttft_ms": 229.0,
+      "ttft_speedup_x": 6.83,
+      "output_vs_input_cost_weight": 4.0
+    }
+  }
+}

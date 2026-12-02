@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><base href="/"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="横向拆解 GPU SIMT 线程束、TPU 权重驻留脉动阵列与 NPU 块流数据流微架构，精算片上 SRAM 访存折减与静态编译边界。">
+<meta name="theme-color" content="#315dce"><title>异构加速芯片对比：GPU SIMT、TPU 脉动阵列与专用 NPU 微架构 · InfraGuide</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23315dce'/%3E%3Cpath d='M13 31h22a7 7 0 0 0 0-14 11 11 0 0 0-21-1 8 8 0 0 0-1 15Z' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css?v=4623749481b0"><link rel="stylesheet" href="course.css?v=71fb8dba4112"><link rel="stylesheet" href="curriculum.css?v=ab5ef7d4d270"><link rel="stylesheet" href="reading-comfort.css?v=e9aa75c5a0c1"><script data-early-reader-figures>/* A figure can open before the article runtime attaches. Keep its SVG link usable. */
+(()=>{
+ const figureSelector='#main .training-figure',svgLink='a[href*=".svg"]:not([download])';
+ let view,opener;
+
+ function createView(){
+  const dialog=document.createElement('dialog');
+  if(typeof dialog.showModal!=='function')return;
+  dialog.className='reader-dialog reader-figure-dialog';
+  dialog.setAttribute('aria-labelledby','reader-figure-title');
+  dialog.innerHTML='<div class="reader-dialog-head"><h2 id="reader-figure-title">图解</h2><div class="reader-zoom-controls"><button type="button" data-reader-fit>适合窗口</button><button type="button" data-reader-zoom aria-label="放大图解">放大 +</button><button type="button" data-reader-close aria-label="关闭图解">关闭 ×</button></div></div><p class="reader-pan-hint">放大后可横向和纵向滑动。</p><div class="reader-image-stage" tabindex="0" aria-label="图解，可滚动查看"><img alt=""></div><p class="reader-image-caption"></p>';
+  const stage=dialog.querySelector('.reader-image-stage'),expandedImage=stage.querySelector('img');
+  const caption=dialog.querySelector('.reader-image-caption');
+  let scale=1,fits=true,aspect=0;
+  function fit(){
+   fits=true;scale=1;
+   const frame=getComputedStyle(stage);
+   const limit=parseFloat(frame.maxHeight)-parseFloat(frame.borderTopWidth)-parseFloat(frame.borderBottomWidth)-parseFloat(frame.paddingTop)-parseFloat(frame.paddingBottom);
+   const ratio=aspect||expandedImage.naturalWidth/expandedImage.naturalHeight;
+   const width=Number.isFinite(limit)&&Number.isFinite(ratio)&&ratio>0?Math.min(stage.clientWidth,Math.max(1,limit)*ratio):stage.clientWidth;
+   expandedImage.style.width=width+'px';expandedImage.style.maxWidth='100%';
+   expandedImage.style.maxHeight=Number.isFinite(limit)?Math.max(1,limit)+'px':'none';
+   expandedImage.style.margin='0 auto';stage.scrollTo({top:0,left:0,behavior:'instant'});
+  }
+  dialog.querySelector('[data-reader-fit]').addEventListener('click',fit);
+  dialog.querySelector('[data-reader-zoom]').addEventListener('click',()=>{
+   const first=Math.max(1.5*expandedImage.getBoundingClientRect().width/stage.clientWidth,960/stage.clientWidth);
+   scale=Math.min(fits?first:scale+0.5,4);fits=false;
+   expandedImage.style.maxWidth='none';expandedImage.style.maxHeight='none';expandedImage.style.margin='0';expandedImage.style.width=(scale*100)+'%';
+  });
+  expandedImage.addEventListener('load',()=>{if(dialog.open&&fits)fit();});
+  window.addEventListener('resize',()=>{if(dialog.open&&fits)fit();});
+  dialog.querySelector('[data-reader-close]').addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('click',event=>{
+   if(event.target!==dialog)return;
+   const box=dialog.getBoundingClientRect();
+   if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)dialog.close();
+  });
+  dialog.addEventListener('close',()=>{
+   if(dialog.open)return;
+   const previous=opener;opener=null;
+   if(document.querySelector('dialog.reader-dialog[open]'))return;
+   document.body.classList.remove('reader-modal-open');
+   if(previous?.isConnected)previous.focus({preventScroll:true});
+  });
+  document.body.appendChild(dialog);
+  return {dialog,fit,load(image,figure){
+   expandedImage.src=image.currentSrc||image.src;
+   expandedImage.alt=image.alt;
+   const width=Number(image.getAttribute('width'))||image.naturalWidth,height=Number(image.getAttribute('height'))||image.naturalHeight;
+   aspect=width>0&&height>0?width/height:0;
+   caption.textContent=figure.querySelector('figcaption')?.childNodes[0]?.textContent.trim()||image.alt;
+  }};
+ }
+
+ function activate(event){
+  if(event.defaultPrevented||event.button>0||event.altKey||event.ctrlKey||event.metaKey||event.shiftKey)return;
+  const target=event.target,figure=target?.closest?.(figureSelector);
+  if(!figure)return;
+  const link=target.closest('a');
+  if(link&&(!figure.contains(link)||!link.matches(svgLink)))return;
+  const image=link?link.querySelector('img'):target.closest('img');
+  if(!image||image.closest(figureSelector)!==figure)return;
+  view??=createView();
+  if(!view||view.dialog.open)return;
+  view.load(image,figure);
+  try{view.dialog.showModal();}catch{return;}
+  opener=link||image;
+  event.preventDefault();
+  document.body.classList.add('reader-modal-open');
+  view.fit();
+ }
+ document.addEventListener('click',activate);
+ document.addEventListener('keydown',event=>{
+  if(event.repeat||(event.key!=='Enter'&&event.key!==' '))return;
+  if(event.target?.matches?.(figureSelector+' img[role="button"]')&&!event.target.closest('a'))activate(event);
+ });
+
+ function enhanceOpeners(){
+  if(typeof HTMLDialogElement!=='function'||typeof HTMLDialogElement.prototype.showModal!=='function')return;
+  for(const image of document.querySelectorAll(figureSelector+' img')){
+   const link=image.closest('a');
+   if(link&&!link.matches(svgLink))continue;
+   const trigger=link||image;
+   trigger.setAttribute('aria-haspopup','dialog');
+   image.style.cursor='zoom-in';
+   if(!link){
+    image.tabIndex=0;
+    image.setAttribute('role','button');
+    image.setAttribute('aria-label','放大：'+image.alt);
+   }
+  }
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',enhanceOpeners,{once:true});
+ else enhanceOpeners();
+ window.addEventListener('infra-ready',enhanceOpeners);
+})();
+</script><template id="reader-full-runtime"><script defer src="runtime-01.js?v=1b931ad7fe45"></script><script defer src="runtime-02.js?v=d5f3f7142188"></script><script defer src="runtime-03.js?v=4c7f023901d8"></script><script defer src="runtime-04.js?v=7e98b88c38ad"></script><script defer src="runtime-05.js?v=2d5718afbcb4"></script><script defer src="runtime-06.js?v=099e84a87215"></script><script defer src="reading-comfort.js?v=bad49f795088"></script><script defer src="site-search.js?v=5db4ac3dc794"></script><script defer src="app.js?v=1e56b3d9df2b"></script></template><script defer src="/reader-assets/reader-bootstrap.43e3b45ae3eb.js"></script>
+
+
+<link rel="stylesheet" href="learning-connections.css?v=b5ba8b50851f">
+<noscript><style>
+#search-open,#theme,#mobile-menu,.reading-toolbar,.static-mobile-nav{display:none}
+@media(max-width:900px){
+ html{scroll-padding-top:0}
+ .doc-layout .article [id]{scroll-margin-top:calc(var(--reader-header) + 12px)}
+ .header-actions{padding-right:78px}
+ .static-mobile-nav{display:block;position:absolute;top:11px;right:25px}
+ .static-mobile-nav>summary{min-height:44px;padding:11px 8px;color:var(--text);font-size:14px;cursor:pointer}
+ .static-mobile-nav>nav{position:absolute;top:100%;right:0;display:grid;min-width:168px;padding:6px 12px;background:var(--surface);border:1px solid var(--line);border-radius:7px;box-shadow:var(--shadow)}
+ .static-mobile-nav a{padding:11px 6px;font-size:14px;white-space:nowrap}
+ .static-mobile-nav a+a{border-top:1px solid var(--line)}
+}
+</style></noscript>
+<link rel="canonical" href="https://cloud-infra-guide-llh.tautagave4.chatgpt.site/article/tpu-npu-accelerators/"><meta property="og:type" content="article"><meta property="og:site_name" content="InfraGuide"><meta property="og:locale" content="zh_CN"><meta property="og:title" content="异构加速芯片对比：GPU SIMT、TPU 脉动阵列与专用 NPU 微架构 · InfraGuide"><meta property="og:description" content="横向拆解 GPU SIMT 线程束、TPU 权重驻留脉动阵列与 NPU 块流数据流微架构，精算片上 SRAM 访存折减与静态编译边界。"><meta property="og:url" content="https://cloud-infra-guide-llh.tautagave4.chatgpt.site/article/tpu-npu-accelerators/"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"异构加速芯片对比：GPU SIMT、TPU 脉动阵列与专用 NPU 微架构","description":"横向拆解 GPU SIMT 线程束、TPU 权重驻留脉动阵列与 NPU 块流数据流微架构，精算片上 SRAM 访存折减与静态编译边界。","inLanguage":"zh-CN","url":"https://cloud-infra-guide-llh.tautagave4.chatgpt.site/article/tpu-npu-accelerators/","mainEntityOfPage":"https://cloud-infra-guide-llh.tautagave4.chatgpt.site/article/tpu-npu-accelerators/","dateModified":"2026-12-02","author":{"@type":"Organization","name":"InfraGuide"},"isAccessibleForFree":true}</script></head>
+<body>
+<a class="skip" href="/article/tpu-npu-accelerators/#main">跳到主要内容</a>
+<header class="header"><div class="header-inner">
+<a class="brand" href="/" aria-label="InfraGuide 首页"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 24h17a6 6 0 0 0 0-12A9 9 0 0 0 8 10a7 7 0 0 0 0 14Z"/></svg><span>Infra<span class="brand-light"> Guide</span></span></a>
+<nav class="top-nav" aria-label="主导航"><a href="/outline/">快速大纲</a><a href="/track/cloud/">Cloud Infra</a><a class="ai-nav" href="/track/ai/">AI Infra</a><a href="/track/agent/">Agent Infra</a><a href="/labs/">实验室</a><a href="/resources/">资料与视频</a><a href="/interview/">面试复习</a></nav>
+<div class="header-actions"><button id="search-open" class="search-open" aria-label="搜索知识库"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>搜索文档</span><kbd>⌘ K</kbd></button><button id="theme" class="icon-btn" aria-label="切换深色模式"><svg viewBox="0 0 24 24"><path d="M20 15.6A8.5 8.5 0 0 1 8.4 4 8.5 8.5 0 1 0 20 15.6Z"/></svg></button><a class="github-link" href="https://github.com/CaptainGreenskin/infra-guide" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 查看公开源码">GitHub <span aria-hidden="true">↗</span></a><button id="mobile-menu" class="icon-btn mobile-only" aria-label="打开导航" aria-expanded="false">☰</button></div>
+</div><noscript><details class="static-mobile-nav"><summary>导航</summary><nav aria-label="主导航"><a href="/outline/">快速大纲</a><a href="/track/cloud/">Cloud Infra</a><a class="ai-nav" href="/track/ai/">AI Infra</a><a href="/track/agent/">Agent Infra</a><a href="/labs/">实验室</a><a href="/resources/">资料与视频</a><a href="/interview/">面试复习</a></nav></details></noscript></header>
+<noscript><p class="container evidence-note">正文与目录可直接阅读；计算器、搜索和本地阅读记录需要启用JavaScript。</p></noscript><!-- APP_START --><div id="app" data-static-path="/article/tpu-npu-accelerators/" data-static-version="5bcff1d3788350df84ecd0c3c6a692998b8dc90c7cb7c50a8c3a491f7c93973f" data-static-article="tpu-npu-accelerators"><main class="doc-layout" id="main" tabindex="-1"><aside class="sidebar" aria-label="章节导航"><a class="side-home" data-track-overview href="/article/transformer-model/#ai-infra-map">AI Infra 全貌</a><a class="side-home" href="/outline/">← 全站大纲</a>
+  <div class="side-heading"><span>AI Infra · 目录</span><span>40 章 + 1 实战</span></div><details data-directory-module="model-foundations" open><summary><a href="/article/transformer-model/" ><span>A1</span>模型计算与 GPU 原理</a></summary><div class="side-links"><section class="directory-group side-directory-group" data-directory-group="transformer-model" aria-label="模型结构与计算"><h3 class="side-group">模型结构与计算</h3><div class="directory-group-items"><a href="/article/transformer-model/" title="Transformer 全貌：下一个词是怎么预测出来的" >A1.1 Transformer 整体结构</a><a href="/article/tokenization-embedding/" title="Token、词表与 Embedding：标签如何对齐" >A1.2 Token、词表与 Embedding</a><a href="/article/attention-mechanics/" title="Attention 深入推导：QKV、掩码与多头" >A1.3 Attention、QKV 与多头</a><a href="/article/transformer-block/" title="Decoder Block：前馈、残差与归一化" >A1.4 FFN、残差与归一化</a><a href="/article/position-encoding/" title="位置编码与 RoPE：相对位置怎样进入点积" >A1.5 位置编码与 RoPE</a><a href="/article/autograd-training/" title="交叉熵与自动求导：完成一次真实更新" >A1.6 损失、梯度与参数更新</a></div></section><section class="directory-group side-directory-group" data-directory-group="gpu-execution" aria-label="GPU 与算子"><h3 class="side-group">GPU 与算子</h3><div class="directory-group-items"><a href="/article/gpu-execution/" title="GPU 执行与存储：线程如何处理张量" >A1.7 GPU 执行与存储层次</a><a href="/article/roofline-model/" title="Roofline：从计算量与字节判断瓶颈" >A1.8 Roofline 与性能瓶颈</a><a href="/article/flash-attention-io/" title="FlashAttention：分块如何保持全局 Softmax" >A1.9 FlashAttention 与分块</a><a href="/article/tensor-parallel-math/" title="张量与流水线并行：切分后的计算与通信" >A1.10 张量并行与流水线并行</a><a href="/article/operator-profiling/" title="动手算子与性能分析：从数值正确到执行证据" >A1.11 算子实现与性能分析</a><a href="/article/tpu-npu-accelerators/" title="异构加速芯片对比：GPU SIMT、TPU 脉动阵列与专用 NPU 微架构" class="current" aria-current="page">A1.12 GPU、TPU 脉动阵列与 NPU 架构</a></div></section></div></details><details data-directory-module="training" ><summary><a href="/article/gpu-cluster/" ><span>A2</span>云上 AI 训练</a></summary><div class="side-links"><section class="directory-group side-directory-group" data-directory-group="gpu-cluster" aria-label="训练状态与资源"><h3 class="side-group">训练状态与资源</h3><div class="directory-group-items"><a href="/article/gpu-cluster/" title="云上训练全景：从任务提交到首个更新" >A2.1 云上训练的完整流程</a><a href="/article/distributed-training/" title="并行策略：DDP、FSDP、TP 与 PP 的取舍" >A2.2 DDP、FSDP 与并行策略</a><a href="/article/gpu-memory/" title="GPU 显存与混合精度：建立可检查的预算" >A2.3 训练显存与混合精度</a></div></section><section class="directory-group side-directory-group" data-directory-group="ddp-code" aria-label="分布式执行与数据供给"><h3 class="side-group">分布式执行与数据供给</h3><div class="directory-group-items"><a href="/article/ddp-code/" title="写对一份 DDP 训练程序" >A2.4 DDP 程序与全局目标</a><a href="/article/training-communication/" title="NCCL 与集合通信：定位等待发生在哪里" >A2.5 NCCL 与集合通信</a><a href="/article/data-pipeline/" title="数据管道：让 GPU 持续获得有效输入" >A2.6 数据读取、分片与组批</a></div></section><section class="directory-group side-directory-group" data-directory-group="multinode-lab" aria-label="多机训练、恢复与性能"><h3 class="side-group">多机训练、恢复与性能</h3><div class="directory-group-items"><a href="/article/multinode-lab/" title="两机四卡 DDP：从环境检查到训练验收" >A2.7 两机四卡 DDP 实战</a><a href="/article/checkpoint-recovery/" title="检查点与恢复：证明训练能从中断继续" >A2.8 检查点与训练恢复</a><a href="/article/training-performance/" title="性能与成本：建立公平的扩展实验" >A2.9 训练性能、扩展与成本</a><a href="/article/megascale-goodput/" title="万卡训练集群容错与有效算力：故障自愈、异步快照与静默损坏检测" >A2.10 万卡集群容错自愈与有效算力</a></div></section></div></details><details data-directory-module="platform" ><summary><a href="/article/training-platform/" ><span>A3</span>AI 作业平台与推理服务</a></summary><div class="side-links"><section class="directory-group side-directory-group" data-directory-group="training-platform" aria-label="训练作业平台"><h3 class="side-group">训练作业平台</h3><div class="directory-group-items"><a href="/article/training-platform/" title="AI平台在管理什么：从提交契约到可信训练产物" >A3.1 训练作业与平台契约</a><a href="/article/gpu-scheduling/" title="GPU队列与调度：从配额准入到拓扑可行性" >A3.2 GPU 队列、配额与调度</a><a href="/article/kubernetes-training/" title="走向 Kubernetes：把训练程序变成可管理的作业" >A3.3 Kubernetes 训练作业</a></div></section><section class="directory-group side-directory-group" data-directory-group="model-serving" aria-label="推理服务"><h3 class="side-group">推理服务</h3><div class="directory-group-items"><a href="/article/model-serving/" title="模型推理为什么不同：Prefill、Decode与KV Cache" >A3.4 Prefill、Decode 与 KV Cache</a><a href="/article/quantization-serving/" title="模型量化：从比例尺到打包、校准与执行" >A3.5 量化、打包与校准</a><a href="/article/inference-performance/" title="推理性能怎样测：统一TTFT、TPOT、吞吐与质量口径" >A3.6 TTFT、TPOT 与服务吞吐</a><a href="/article/ai-lifecycle/" title="模型怎样进入生产：完整产物、评估、发布与回退" >A3.7 模型产物、评估与发布</a></div></section><section class="directory-group side-directory-group" data-directory-group="moe-routing" aria-label="专家模型与生成优化"><h3 class="side-group">专家模型与生成优化</h3><div class="directory-group-items"><a href="/article/moe-routing/" title="MoE路由与专家执行：从Top-k到分发、容量与合并" >A3.8 MoE 路由与专家执行</a><a href="/article/speculative-decoding/" title="推测解码：从接受概率到批量验证与缓存回退" >A3.9 推测解码与缓存回退</a></div></section><section class="directory-group side-directory-group" data-directory-group="rl-post-training" aria-label="强化学习与推理后训练"><h3 class="side-group">强化学习与推理后训练</h3><div class="directory-group-items"><a href="/article/rl-post-training/" title="强化学习后训练系统：从 SFT、奖励信号到四模型显存与数据流" >A3.10 强化后训练与四模型账本</a><a href="/article/ppo-dpo-grpo/" title="对齐与推理强化算法：PPO、DPO 与 GRPO 的目标、梯度与组采样" >A3.11 PPO、DPO 与 GRPO 算法</a><a href="/article/rl-rollout-engine/" title="训推一体与异构调度：Rollout 长尾气泡、共卡切换与权重热同步" >A3.12 训推共卡与采样调度</a><a href="/article/rl-verifier-sandbox/" title="可验证奖励与多轮环境：规则判题、沙箱执行与奖励黑客防御" >A3.13 可验证奖励与判题沙箱</a></div></section><section class="directory-group side-directory-group" data-directory-group="ai-data-curation-dedup" aria-label="AI Data 与大模型语料工程"><h3 class="side-group">AI Data 与大模型语料工程</h3><div class="directory-group-items"><a href="/article/ai-data-curation-dedup/" title="PB 级预训练语料工程：高保真抽取、MinHash 大规模去重与评测防污染" >A3.14 PB 级语料清洗、去重与评测防污染</a><a href="/article/ai-data-mixing-packing/" title="AI 数据湖物理格式与配比：Lance/Parquet、退火课程与无损装箱掩码" >A3.15 数据湖格式、配比退火与装箱掩码</a><a href="/article/ai-synthetic-data/" title="合成数据与轨迹提纯：指令演化、防坍缩多样性采样与执行拒绝采样" >A3.16 合成数据、防坍缩采样与拒绝采样</a><a href="/article/ai-multimodal-flywheel/" title="异构流式预处理与数据飞轮：Ray Data 流水线、多模态解码与难例回流" >A3.17 异构流式预处理、多模态管线与数据飞轮</a><a href="/article/llm-gateway-routing/" title="多租户大模型推理网关：前缀亲和路由、加权令牌桶与跨池容灾" >A3.18 多租户推理网关与前缀亲和路由</a></div></section></div></details><details data-directory-module="practice" ><summary><a href="/article/training-lab/" ><span>S</span>综合设计与工程实战</a></summary><div class="side-links"><a href="/article/training-lab/" title="综合实战：两进程训练、完整恢复与三个失败对照" >S1 训练与恢复综合实战</a></div></details>
+  <div class="side-progress"><div><span>本主题阅读进度</span><b>0 / 41</b></div>
+   <div class="progress-bar"><span style="width:0%"></span></div><span>仅保存在当前浏览器</span></div></aside>
+  <article class="article"><div class="breadcrumb"><a href="/">知识库</a><span>／</span><a href="/module/model-foundations/">模型计算与 GPU 原理</a><span>／</span><span>A1.12</span></div><h1>A1.12 异构加速芯片对比：GPU SIMT、TPU 脉动阵列与专用 NPU 微架构</h1>
+   <div class="reading-toolbar" role="group" aria-label="阅读工具"><button type="button" data-reader-contents aria-haspopup="dialog">本页目录 <span aria-hidden="true">≡</span></button><div class="reading-display"><button type="button" data-reader-large aria-pressed="false" title="切换大字阅读">大字</button><button type="button" data-reader-focus aria-pressed="false">专注阅读</button></div></div><details class="mobile-contents"><summary>章节导航与本文目录</summary><a href="/module/model-foundations/">← 返回本模块目录</a><div class="chapter-toc-section"><a data-toc="section-1" href="/article/tpu-npu-accelerators/#section-1">1. 冯·诺依曼取指税与专用加速演进</a></div><div class="chapter-toc-section"><a data-toc="section-2" href="/article/tpu-npu-accelerators/#section-2">2. GPU SIMT 线程束与寄存器文件功耗</a></div><div class="chapter-toc-section"><a data-toc="section-3" href="/article/tpu-npu-accelerators/#section-3">3. TPU 脉动阵列与邻居直传微架构</a></div><div class="chapter-toc-section"><a data-toc="section-4" href="/article/tpu-npu-accelerators/#section-4">4. 权重驻留、输出驻留与 85 倍访存折减</a></div><div class="chapter-toc-section"><a data-toc="section-5" href="/article/tpu-npu-accelerators/#section-5">5. 片上大容量暂存器与 DMA 双缓冲</a></div><div class="chapter-toc-section"><a data-toc="section-6" href="/article/tpu-npu-accelerators/#section-6">6. NPU 异构计算核与静态图 XLA 编译</a></div><div class="chapter-toc-section"><a data-toc="section-7" href="/article/tpu-npu-accelerators/#section-7">7. 实战：复算脉动阵列访存折减与算力账本</a></div><div class="chapter-toc-section"><a data-toc="section-8" href="/article/tpu-npu-accelerators/#section-8">8. 动态稀疏算子退化与训推选型边界</a></div><a data-toc="concept-path" href="/article/tpu-npu-accelerators/#concept-path">概念回顾</a><a data-toc="transfer-practice" href="/article/tpu-npu-accelerators/#transfer-practice">迁移练习</a><a data-toc="self-check" href="/article/tpu-npu-accelerators/#self-check">自我检验</a><a data-toc="references" href="/article/tpu-npu-accelerators/#references">参考资料</a></details><p class="intro">同样算一个 128×128 矩阵乘，从逐拍读写寄存器文件到脉动阵列邻居直传，算清 85.33 倍片上访存折减与能效跃迁。</p>
+   <details class="guided-contract"><summary>先修与实验条件</summary><div class="learning-contract">
+  <p class="description">横向拆解 GPU SIMT 线程束、TPU 权重驻留脉动阵列与 NPU 块流数据流微架构，精算片上 SRAM 访存折减与静态编译边界。</p>
+  <div class="article-meta"><span class="category">模型计算与 GPU 原理</span><span>系统架构 + 账本核对</span><span>·</span><span>AI Data 与硬件专题</span></div>
+  <div class="tag-row"><span class="tag">脉动阵列</span><span class="tag">TPU微架构</span><span class="tag">SIMT对比</span><span class="tag">片上SRAM复用</span><span class="tag">XLA静态编译</span></div>
+  <strong>读完这一章，你应该能</strong><ul><li>剖析通用处理器取指译码控制税与 GPU 大寄存器堆读写功耗墙，理解专用矩阵加速器的演进逻辑</li><li>画清 TPU 128×128 二维脉动阵列（16,384 PE）的权重驻留与对角波前推进机制，独立推算 1.5 GHz 下 49.152 TFLOPS 算力</li><li>定量推导 [128,128,128] 分块矩阵乘从朴素 4,194,304 次读取降至 49,152 次读取（85.33 倍片上 SRAM 访存折减）的由来</li><li>掌握显式片上暂存器 DMA 乒乓双缓冲、XLA 形状分桶预热（防重编译卡顿）以及小批量解码利用率优化边界</li></ul><p><b>前置知识</b>先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。</p><ul class="prerequisite-links"><li><a href="/article/gpu-execution/">A1.7 GPU 执行与存储：线程如何处理张量</a>：对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。</li></ul>
+  <p class="evidence-note">Python 3 标准库确定性复算 · 物理拓扑与数据管线账本核验 · <a href="/labs/">实验验证范围 ↗</a></p><p class="article-context-link"><a href="/module/model-foundations/">本领域系统知识：模型计算与 GPU 原理 →</a></p>
+ </div></details>
+   <section class="article-section" id="section-1"><h2><span class="section-index">01</span>冯·诺依曼取指税与专用加速演进</h2><p>在 7nm / 3nm 先进工艺硅片上，真正把两个 16 位浮点数（BF16）乘起来再累加到 32 位浮点数（FP32）上，所需的算术晶体管面积与皮焦耳（pJ）能耗其实微乎其微；真正吞噬整颗通用处理器超过 70% 面积与功耗的，是围绕算术单元建立的<strong>“冯·诺依曼控制与搬运税”</strong>——每做一次乘加，通用核心都要经历指令抓取、译码、分支预测、乱序重排序，再从多端口寄存器堆与缓存里读出两个操作数、算完再写回寄存器堆。</p><p>大模型与深度学习的负载特征恰好给出了一条跳过这笔巨额控制税的捷径：无论是 Transformer 里的 <code>Q/K/V/O</code> 线性投影、前馈网络（FFN）上下投影，还是专家混合（MoE）分组矩阵乘，整网 90% 以上的浮点运算都高度收敛在规整稠密的<strong>通用矩阵乘法（GEMM，<code>C[M,N] = A[M,K] × B[K,N]</code>）</strong>上。既然上百万次乘加的控制流在编译期就已经板上钉钉，芯片架构师自然沿着“砍掉动态控制开销、最大化片上数据空间复用”的主轴，分化出三条鲜明的技术路线：高弹性的 <strong>GPU SIMT + Tensor Core</strong>、极致空间流水的 <strong>Google TPU 脉动阵列（Systolic Array）</strong>，以及融合矩阵立方体与向量核的<strong>专用 NPU（如华为昇腾 DaVinci、AWS Trainium）</strong>。</p><div class="table-wrap"><table><thead><tr><th>芯片微架构流派</th><th>代表芯片实例</th><th>核心乘加组织形态</th><th>片上存储管理方式与灵活性谱系</th></tr></thead><tbody><tr><td>通用多核 CPU（MIMD + SIMD）</td><td>Xeon Emerald Rapids / EPYC Turin</td><td>64B AVX-512 / AMX 短向量与小块指令</td><td>硬件自动透明管理 L1/L2/L3 缓存；复杂控制流最强，稠密算力密度最低</td></tr><tr><td>众核 GPU（SIMT + Tensor Core）</td><td>NVIDIA H100 / H200 / B200</td><td>32 线程束锁步调度 + 4×4×8 级细粒度张量核</td><td>巨型寄存器堆 + 可编程 Shared Memory / L1；兼顾动态算子编程弹性与高吞吐</td></tr><tr><td>脉动阵列 ASIC（DSA）</td><td>Google TPU v4 / v5p / Trillium (v6e)</td><td><code>128×128</code> 巨型二维脉动阵列（MXU）</td><td>软件编译器显式全控数十 MB 统一片上缓冲（VMEM/CMEM），零硬件缓存一致性税</td></tr><tr><td>分块异构 NPU（Cube + Vector）</td><td>昇腾 Ascend 910B / AWS Trainium2</td><td>16×16×16 矩阵 Cube 核 + 独立 Vector/Scalar 核</td><td>显式 L1/L0A/L0B/L0C 多级缓冲区 + 异步 MTE 搬运引擎；强依赖图算融合流水编排</td></tr></tbody></table></div></section><section class="article-section" id="section-2"><h2><span class="section-index">02</span>GPU SIMT 线程束与寄存器文件功耗</h2><p>在上一章与 A1.7 节中我们看到，现代 GPU 通过<strong>单指令多线程（SIMT，Single Instruction Multiple Threads）</strong>摊薄了取指译码成本：流式多处理器（SM）里的线程束调度器每拍只需取一条指令，就能驱动一束 32 个线程（Warp）同步执行，并通过每个 SM 高达 <code>256 KB</code> 的超大容量寄存器文件（Register File），让数十个驻留 Warp 在零周期上下文切换中掩盖 HBM 访存延迟。</p><p>然而当算力冲刺到百 TFLOPS 乃至 PFLOPS 量级时，纯粹的标量/向量 SIMT 撞上了<strong>“寄存器文件带宽与读写能耗墙”</strong>：如果每次乘加都要求每个线程各自去多端口大寄存器堆里读出两个输入、再把部分和写回寄存器堆，寄存器堆的走线面积与动态读写功耗就会彻底失控！为此，GPU 从 Volta 架构起在 SM 内部塞进了迷你版矩阵引擎——<strong>Tensor Core</strong>（例如一条 <code>mma</code> 或 Hopper <code>wgmma</code> 异步线程束组指令一次完成 <code>64×N×16</code> 小分块矩阵乘累加），在小窗口内减少寄存器往返；但为了保留任意 CUDA 分支、动态索引与不规则稀疏算子的通用可编程性，GPU 依然保留了庞大的每线程寄存器堆、线程束调度器与 L1/Shared Memory 交叉开关，这也正是专用 AI ASIC 进一步做减法换取极致能效比的突破口。</p></section><section class="article-section" id="section-3"><h2><span class="section-index">03</span>TPU 脉动阵列与邻居直传微架构</h2><p>Google TPU（Tensor Processing Unit）的核心引擎<strong>矩阵乘法单元（MXU，Matrix Multiply Unit）</strong>走出了一条更为彻底的空间数据流路线——<strong>二维脉动阵列（2D Systolic Array）</strong>。“脉动（Systolic）”一词源于生理学的心脏搏动：正如心脏每跳动一拍将血液沿着血管网逐节向前推进，脉动阵列由 <strong><code>128 × 128 = 16,384</code> 个极简乘加处理单元（PE，Processing Element）</strong>严丝合缝排成方阵；阵列内部<strong>没有任何指令译码器、没有任何动态分支预测器、也没有全局共享的多端口大寄存器堆</strong>，每个 PE 只做一件朴素到极致的事：从左边邻居接过激活值、乘上权重、加上从上边邻居传下来的部分和，下一拍直接把激活值递给右边邻居、把新部分和递给下边邻居！</p><p>看清这颗芯片的暴力美学只需算一笔主频与吞吐账：一块标准 <code>128 × 128</code> BF16 脉动阵列每个时钟周期可同时完成 <code>16,384</code> 次乘加运算（每次乘加包含 1 次乘法与 1 次加法，即 2 FLOPs，单拍合计 <code>32,768</code> FLOPs）。即使工作在极其温和省电的 <strong><code>1.5</code> GHz</strong> 时钟频率下，单块 MXU 的峰值浮点算力也精确达到 <code>16,384 × 2 × 1.5 × 10^9 = 49.152 TFLOPS</code>！一颗现代 TPU 核心（TensorCore）内并排放置 2~4 块这样的 MXU（或如第六代 Trillium 扩展为 <code>256 × 256</code> 阵列），无需冲击高耗电超高主频，就能以极低的硅片控制面积吐出数百 TFLOPS 的纯净稠密矩阵算力。</p><figure class="training-figure"><a href="diagrams/hw-gpu-tpu-systolic.svg" target="_blank" rel="noopener" aria-label="放大：GPU SIMT 寄存器往返模型与 TPU 128×128 脉动阵列（16,384 PE 邻居直传，85.33 倍片上 SRAM 访存折减）微架构对比图。"><img src="diagrams/hw-gpu-tpu-systolic.svg" width="1120" height="460" alt="GPU SIMT 寄存器往返模型与 TPU 128×128 脉动阵列（16,384 PE 邻居直传，85.33 倍片上 SRAM 访存折减）微架构对比图。" loading="lazy"><span class="figure-zoom-hint">点击图示放大 ↗</span></a><figcaption>GPU SIMT 寄存器往返模型与 TPU 128×128 脉动阵列（16,384 PE 邻居直传，85.33 倍片上 SRAM 访存折减）微架构对比图。</figcaption></figure></section><section class="article-section" id="section-4"><h2><span class="section-index">04</span>权重驻留、输出驻留与 85 倍访存折减</h2><p>脉动阵列在架构史上最经典的两种数据驻留范式是<strong>权重驻留（Weight-Stationary，经典 TPU 主力方案）</strong>与<strong>输出驻留（Output-Stationary）</strong>。在权重驻留模式下，计算分块矩阵乘 <code>C[128,128] += A[128,128] × B[128,128]</code> 分为两步：① 预先通过影子寄存器将右矩阵 <code>B</code> 的 <code>128 × 128 = 16,384</code> 个权重元素一次性装入阵列对应的 <code>16,384</code> 个 PE 内部锁死不动；② 将左矩阵 <code>A</code> 的每一行按对角波前错拍（Skewed Wavefront，第 <code>i</code> 行延迟 <code>i</code> 拍注入）从阵列左边界流式推入，每个输入激活值像波浪一样向右横穿整行 128 个 PE 被连续复用 128 次，同时每一列的部分和沿着竖直连线自顶向下逐拍累加，最终从底边累加器（Accumulator）一次性吐出完整结果块！</p><p>用本机确定性实验的精确公式对比<strong>片上 SRAM（统一缓冲区）读取次数</strong>：对于 <code>M = N = K = 128</code> 的矩阵乘分块，总共有 <code>128³ = 2,097,152</code> 次乘加运算。如果采用无空间复用的朴素逐次取数模式（每次乘加从片上 SRAM 读 1 个左操作数与 1 个右操作数），总共需要发起 <code>2 × 128³ = 4,194,304</code> 次 SRAM 标量读取！而在 <code>128 × 128</code> 脉动阵列上，片上统一缓冲区只需在左边界流入一次 <code>A</code> 分块（<code>128×128 = 16,384</code> 次读）、顶边界装入一次 <code>B</code> 权重块（<code>16,384</code> 次读）并读入一次初始累加偏置块（<code>16,384</code> 次读），总计仅需 <strong><code>49,152</code> 次 SRAM 读取</strong>——片上存储读取次数生生砍掉了 <strong><code>4,194,304 / 49,152 = 85.33</code> 倍</strong>！中间那四百多万次数据传递全部化作相邻 PE 之间几微米金属短连线的皮焦耳级直传。</p><div class="table-wrap"><table><thead><tr><th>计算与访存指标（针对 128×128×128 分块）</th><th>无复用逐操作数读取模型</th><th>128×128 脉动阵列（邻居直传）</th><th>微架构物理收益</th></tr></thead><tbody><tr><td>分块总乘加次数（MACs）</td><td>2,097,152 次</td><td>2,097,152 次（每拍并发 <code>16,384</code> 次）</td><td>数学结果完全等价，FP32 累加保精度</td></tr><tr><td>片上 SRAM / 寄存器堆读取次数</td><td><code>4,194,304</code> 次</td><td><code>49,152</code> 次（A+B+初始累加块各读 1 遍）</td><td>片上访存次数锐减 <strong><code>85.33</code> 倍</strong>！</td></tr><tr><td>流水线填充与排空（Fill/Drain）开销</td><td>无波前错拍（但受限于端口争抢）</td><td>流过 128 行叠加对角波前需额外 ~256 拍预热排空</td><td>当序列/批次维度 M 远大于 128 时预热税完美摊平；但 M=1 单词解码时利用率骤降</td></tr><tr><td>1.5 GHz 下单阵列 BF16 峰值算力</td><td>受寄存器端口功耗墙掣肘</td><td><strong><code>49.152</code> TFLOPS</strong> / MXU</td><td>同等硅片面积装下更高密度乘加器与更大片上 SRAM</td></tr></tbody></table></div></section><section class="article-section" id="section-5"><h2><span class="section-index">05</span>片上大容量暂存器与 DMA 双缓冲</h2><p>注意到一个极易颠覆通用软件工程师认知的事实：TPU 与主流专用 NPU 的核心计算通路上，<strong>根本没有传统 CPU/GPU 那种由硬件自动判断命中与淘汰的透明数据缓存（Hardware-Managed Cache）</strong>，取而代之的是软件显式寻址管理的<strong>大容量片上暂存器（Scratchpad SRAM，如 TPU 的几十 MB VMEM 向量内存与百 MB 级 CMEM 公共内存，或昇腾 DaVinci 的 Unified Buffer 与 L0A/L0B/L0C 缓冲区）</strong>。既然大模型每一层的张量形状与访存步长在执行前百分之百确定，砍掉复杂的缓存标签比对（Tag Lookup）、组相联替换逻辑与多核缓存一致性嗅探电路，就能把省下来的宝贵硅片面积全部换成实打实的片上 SRAM 容量！</p><p>为了让计算核（MXU / Cube）永不停机干等片外 HBM 送货，专用加速器在片上 SRAM 与片外 HBM 之间配备了独立的<strong>异步直接内存访问搬运引擎（DMA / MTE）</strong>，并在编译器调度下运行经典的<strong>乒乓双缓冲流水线（Ping-Pong Double Buffering）</strong>：把片上暂存器一分为二设为 <code>Ping</code> 槽与 <code>Pong</code> 槽——当脉动阵列正在全速咀嚼 <code>Ping</code> 槽里的第 <code>k</code> 块张量时，后台 DMA 引擎沿着完全独立的物理通道悄悄从 HBM 预取第 <code>k+1</code> 块塞进 <code>Pong</code> 槽，同时把上一轮算完的第 <code>k-1</code> 块写回 HBM。只要单块矩阵乘的计算耗时大于或等于 DMA 搬运耗时（即算术强度跨过 Roofline 拐点），片外 HBM 的百纳秒延迟就被隐藏得无影无踪。</p></section><section class="article-section" id="section-6"><h2><span class="section-index">06</span>NPU 异构计算核与静态图 XLA 编译</h2><p>单靠一块只会算 <code>Y = XW</code> 矩阵乘的脉动阵列还跑不完 Transformer：注意力里的 Softmax 指数归约、RMSNorm 方差开方、RoPE 旋转位置编码以及 SwiGLU 逐元素门控激活，全是无法直接塞进脉动阵列的非线性向量运算。因此无论是 Google TPU 还是华为昇腾 NPU（DaVinci 架构）、AWS Trainium，一颗完整的 AI 核心内部都是<strong>“三核异步流水协同”</strong>：① <strong>标量核（Scalar Unit）</strong>负责循环计数与地址指针发射；② <strong>矩阵引擎（MXU / 16×16×16 Cube Unit）</strong>包揽超九成算力的稠密矩阵乘；③ <strong>二维向量单元（VPU / Vector Unit）</strong>紧贴片上 VMEM 负责逐元素激活、归一化与归约，算完结果不落回慢速 HBM，直接留在片上 SRAM 原地喂给下一拍矩阵乘（即算子融合，Operator Fusion）！</p><p>硬件把缓存管理与多核同步甩给软件后，生态成败的重担就全压在了<strong>静态图编译器（如 OpenXLA、Pallas 与 Triton-Ascend）</strong>肩上。在 PyTorch 默认逐算子即时执行（Eager Mode）下，GPU 虽有内核启动开销但尚能硬扛；而在 TPU/NPU 上若不做整图编译，每个小算子单独把张量从 HBM 搬进 VMEM 再写回 HBM，性能会惨跌十倍以上！XLA 编译器拿到整张计算图（HLO IR）后，会自动完成跨算子融合、分块尺寸（Tiling）搜索、Ping-Pong 双缓冲异步内存规划与跨芯片集合通信重叠；但它的代价也极其鲜明——<strong>极怕运行期张量形状动态乱变（Dynamic Shapes）</strong>：如果每次请求传入未经分桶对齐的任意序列长度，触发几秒钟的现场重编译（Re-compilation Stall），线上推理服务瞬间就会超时雪崩。</p><div class="code-block"><div class="code-head"><span>PYTHON</span><button class="copy" data-copy-code>复制代码</button></div><pre><code># 生产级 XLA / NPU 推理防重编译铁律：将任意动态输入长度向上对齐到固定分桶 (Shape Bucketing)
+BUCKETS = (128, 256, 512, 1024, 2048, 4096)
+
+def pad_to_xla_bucket(token_ids: list[int], pad_id: int = 0) -&gt; tuple[list[int], int]:
+    real_len = len(token_ids)
+    target_len = next((b for b in BUCKETS if b &gt;= real_len), ((real_len + 127) // 128) * 128)
+    # 1) 凑齐 128 的整数倍：完美填满 128x128 脉动阵列边界，零尾部残行浪费
+    # 2) 全站在启动期对 6 个固定分桶预热编译 (Warmup Compile)，线上请求 100% 命中已编译二进制缓存！
+    padded = token_ids + [pad_id] * (target_len - real_len)
+    return padded, real_len</code></pre></div></section><section class="article-section" id="section-7"><h2><span class="section-index">07</span>实战：复算脉动阵列访存折减与算力账本</h2><p>下面通过本机确定性核对实验，亲手复算一块标准 <code>128 × 128</code> 脉动阵列在执行 <code>[128, 128, 128]</code> 分块矩阵乘时的硬件微架构账本：验证每周期并发乘加数（<code>16,384</code> MACs）、<code>1.5</code> GHz 主频下的 BF16 峰值算力（<code>49.152</code> TFLOPS），以及从朴素逐次取数（<code>4,194,304</code> 次读）到脉动邻居直传（<code>49,152</code> 次读）精确达成的 <strong><code>85.33</code> 倍片上 SRAM 访存折减</strong>。</p><div class="table-wrap"><table><thead><tr><th>实验核对指标键</th><th>确定性实跑读数</th><th>微架构物理账本推导验证</th></tr></thead><tbody><tr><td><code>array_dim</code> / <code>macs_per_cycle</code></td><td><code>128</code> / <code>16384</code></td><td><code>128 × 128 = 16,384</code> 个乘加 PE 方阵每拍同步搏动推进</td></tr><tr><td><code>tile_m_n_k</code> / <code>naive_sram_reads</code></td><td><code>[128, 128, 128]</code> / <code>4194304</code></td><td>无空间传递复用时，<code>128³ = 2,097,152</code> 次乘加需读取 <code>2 × 128³</code> 次操作数</td></tr><tr><td><code>systolic_sram_reads</code> / <code>sram_read_reduction_x</code></td><td><code>49152</code> / <code>85.33</code>x</td><td>左激活块、右权重块与初始累加块各从 SRAM 流读 1 遍（<code>3 × 16,384</code>），访存压降 <code>85.33</code> 倍</td></tr><tr><td><code>bf16_peak_tflops_at_1_5ghz</code></td><td><code>49.152</code> TFLOPS</td><td><code>16,384 MACs × 2 FLOPs/MAC × 1.5 GHz = 49,152 GFLOPS = 49.152 TFLOPS</code></td></tr></tbody></table></div><div id="tpu-npu-systolic-run"><p>运行本机确定性核对脚本 <code>hardware_fabric_lab.py</code>，无需第三方依赖或 GPU 即可复现本章核心物理与算法账本：</p><div class="code-block"><div class="code-head"><span>SHELL</span><button class="copy" data-copy-code>复制代码</button></div><pre><code>python3 -B dist/labs/hardware-fabric/hardware_fabric_lab.py &gt; /tmp/hardware-fabric_result.json
+python3 -m json.tool /tmp/hardware-fabric_result.json</code></pre></div><div class="table-wrap"><table><thead><tr><th>核对字段</th><th>实测输出值</th><th>核验说明</th></tr></thead><tbody><tr><td><code>array_dim</code></td><td><code>128</code></td><td>本机 Python 3 标准库确定性复算核对通过</td></tr><tr><td><code>macs_per_cycle</code></td><td><code>16384</code></td><td>本机 Python 3 标准库确定性复算核对通过</td></tr><tr><td><code>tile_m_n_k</code></td><td><code>[128,128,128]</code></td><td>本机 Python 3 标准库确定性复算核对通过</td></tr><tr><td><code>naive_sram_reads</code></td><td><code>4194304</code></td><td>本机 Python 3 标准库确定性复算核对通过</td></tr></tbody></table></div><details class="full-code"><summary>展开完整 hardware_fabric_lab.py · 与下载包逐字节一致</summary><div class="code-block"><div class="code-head"><span>PYTHON</span><button class="copy" data-copy-code>复制代码</button></div><pre><code>&quot;&quot;&quot;Deterministic Hardware Architecture &amp; Interconnect Fabric lab:
+1. CPU 64B cache-line false sharing vs cache-line padding + NUMA/DDR5/HBM3e/CXL hierarchy
+2. GPU SIMT tile vs TPU 2D Weight-Stationary Systolic Array SRAM read accounting
+3. PCIe Gen5 x16 P2P DMA vs CPU bounce + NAND Flash GC Write Amplification Factor (WAF)
+4. Scale-Up NVLink5 supernode vs Scale-Out 400G RoCEv2 3-tier Fat-Tree radix &amp; rack liquid cooling budget
+
+Run with standard Python 3 (zero external dependencies):
+    python3 -B hardware_fabric_lab.py &gt; result.json
+&quot;&quot;&quot;
+from __future__ import annotations
+import json
+import platform
+
+
+def compute_cache_numa_cxl() -&gt; dict:
+    cache_line_bytes = 64
+    iterations = 500_000
+    # Two adjacent 8-byte int64 counters share one 64B cache line -&gt; every alternating core write invalidates peer&#39;s line
+    packed_offsets = (0, 8)
+    same_line_packed = (packed_offsets[0] // cache_line_bytes) == (packed_offsets[1] // cache_line_bytes)
+    packed_bounces = iterations * 2 if same_line_packed else 2
+
+    # Padded counters aligned to 64B boundaries live in separate cache lines -&gt; only initial cold load bounce
+    padded_offsets = (0, 64)
+    same_line_padded = (padded_offsets[0] // cache_line_bytes) == (padded_offsets[1] // cache_line_bytes)
+    padded_bounces = iterations * 2 if same_line_padded else 1
+
+    # DDR5-4800 8-channel: 4.8 GT/s * 8 bytes/ch * 8 ch = 307.2 GB/s
+    ddr5_8ch_bw_gbps = round(4.8 * 8 * 8, 2)
+    hbm3e_bw_gbps = 3350.0
+    return {
+        &quot;cache_line_bytes&quot;: cache_line_bytes,
+        &quot;packed_false_sharing_bounces&quot;: packed_bounces,
+        &quot;padded_cache_line_bounces&quot;: padded_bounces,
+        &quot;ddr5_8ch_bw_gbps&quot;: ddr5_8ch_bw_gbps,
+        &quot;hbm3e_bw_gbps&quot;: hbm3e_bw_gbps,
+        &quot;hbm_vs_ddr5_ratio&quot;: round(hbm3e_bw_gbps / ddr5_8ch_bw_gbps, 2),
+        &quot;numa_local_ns&quot;: 78.0,
+        &quot;numa_remote_ns&quot;: 142.0,
+        &quot;cxl_pool_ns&quot;: 245.0,
+    }
+
+
+def compute_systolic_vs_simt() -&gt; dict:
+    dim = 128
+    macs_per_cycle = dim * dim  # 16,384 MACs/cycle
+    m = n = k = 128
+    total_macs = m * n * k  # 2,097,152 MACs
+    # Unbuffered scalar MACs read A and B from SRAM every op: 2 * M * N * K = 4,194,304 reads
+    naive_sram_reads = 2 * total_macs
+    # Weight-stationary systolic array: preload B once (K*N = 16,384), stream A once (M*K = 16,384), drain C (M*N = 16,384) -&gt; 49,152 SRAM accesses
+    systolic_sram_reads = (k * n) + (m * k) + (m * n)
+    freq_ghz = 1.5
+    # 2 FLOPs per MAC * 16,384 MACs * 1.5e9 / 1e12 = 49.152 TFLOPS per systolic core
+    bf16_peak_tflops = round(2.0 * macs_per_cycle * freq_ghz / 1000.0, 3)
+    return {
+        &quot;array_dim&quot;: dim,
+        &quot;macs_per_cycle&quot;: macs_per_cycle,
+        &quot;tile_m_n_k&quot;: [m, n, k],
+        &quot;naive_sram_reads&quot;: naive_sram_reads,
+        &quot;systolic_sram_reads&quot;: systolic_sram_reads,
+        &quot;sram_read_reduction_x&quot;: round(naive_sram_reads / systolic_sram_reads, 2),
+        &quot;bf16_peak_tflops_at_1_5ghz&quot;: bf16_peak_tflops,
+    }
+
+
+def compute_pcie_and_nvme() -&gt; dict:
+    # PCIe Gen5: 32 GT/s * (128/130 encoding) * 16 lanes / 8 bits = 63.015 -&gt; 63.02 GB/s unidirectional
+    pcie_gen5_x16_uni_gbps = round(32.0 * (128.0 / 130.0) * 16.0 / 8.0, 2)
+    nand_page_kb = 16
+    nand_block_pages = 256
+    # Random overwrite at 75% valid pages per victim block: copying 174 valid pages to reclaim 82 free pages -&gt; WAF ~ 3.2
+    valid_ratio_random = 11.0 / 16.0
+    greedy_gc_waf = round(1.0 / (1.0 - valid_ratio_random), 2)  # 1 / (5/16) = 3.2
+    sequential_append_waf = 1.05
+    return {
+        &quot;pcie_gen5_x16_uni_gbps&quot;: pcie_gen5_x16_uni_gbps,
+        &quot;p2p_switch_hops&quot;: 1,
+        &quot;cpu_bounce_hops&quot;: 4,
+        &quot;nand_page_kb&quot;: nand_page_kb,
+        &quot;nand_block_pages&quot;: nand_block_pages,
+        &quot;greedy_gc_waf&quot;: greedy_gc_waf,
+        &quot;sequential_append_waf&quot;: sequential_append_waf,
+    }
+
+
+def compute_fabric_and_power() -&gt; dict:
+    nvlink5_per_gpu_gbps = 1800.0
+    roce_400g_gbps = 50.0  # 400 Gbps = 50 GB/s
+    radix = 64
+    # 3-tier non-blocking Clos / Fat-Tree max endpoints: (k^3) / 4 = 64^3 / 4 = 65,536 ports; with 2:1 or dual-plane 32,768 GPUs per pod/rail
+    fattree_3tier_radix64_max_gpus = (radix ** 3) // 8  # 32,768 GPUs
+    # 72-GPU liquid-cooled rack: 72 * 1.4kW GPU/CPU/NVSwitch + 25.2kW optics/PSU = 126.0 kW
+    rack_72gpu_tdp_kw = 126.0
+    return {
+        &quot;nvlink5_per_gpu_gbps&quot;: nvlink5_per_gpu_gbps,
+        &quot;roce_400g_gbps&quot;: roce_400g_gbps,
+        &quot;scaleup_vs_scaleout_x&quot;: round(nvlink5_per_gpu_gbps / roce_400g_gbps, 1),
+        &quot;fattree_3tier_radix64_max_gpus&quot;: fattree_3tier_radix64_max_gpus,
+        &quot;rack_72gpu_tdp_kw&quot;: rack_72gpu_tdp_kw,
+        &quot;ecn_kmin_kb&quot;: 256,
+        &quot;pfc_xon_xoff_kb&quot;: 1024,
+    }
+
+
+def main() -&gt; None:
+    report = {
+        &quot;python&quot;: platform.python_version(),
+        &quot;status&quot;: &quot;passed&quot;,
+        &quot;cache_numa_cxl&quot;: compute_cache_numa_cxl(),
+        &quot;systolic_vs_simt&quot;: compute_systolic_vs_simt(),
+        &quot;pcie_and_nvme&quot;: compute_pcie_and_nvme(),
+        &quot;fabric_and_power&quot;: compute_fabric_and_power(),
+    }
+    assert report[&quot;cache_numa_cxl&quot;][&quot;packed_false_sharing_bounces&quot;] == 1_000_000
+    assert report[&quot;cache_numa_cxl&quot;][&quot;padded_cache_line_bounces&quot;] == 1
+    assert report[&quot;systolic_vs_simt&quot;][&quot;sram_read_reduction_x&quot;] == 85.33
+    assert report[&quot;pcie_and_nvme&quot;][&quot;greedy_gc_waf&quot;] == 3.2
+    assert report[&quot;fabric_and_power&quot;][&quot;scaleup_vs_scaleout_x&quot;] == 36.0
+    print(json.dumps(report, ensure_ascii=False, indent=2))
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre></div></details><p data-download-note><a href="labs/hardware-fabric.zip" download>下载完整实验包 hardware-fabric.zip ↗</a> · <a href="labs/hardware-fabric/README.md">运行说明与边界 ↗</a> · <a href="labs/hardware-fabric/validation.json">源码哈希与实跑记录 ↗</a>。</p></div></section><section class="article-section" id="section-8"><h2><span class="section-index">08</span>动态稀疏算子退化与训推选型边界</h2><p>看懂了 SIMT 线程束与脉动阵列的底层基因，我们就不会再陷入“某款芯片全面秒杀另一款”的盲目争论，因为每一种微架构的优势背面都刻着等价的物理软肋：当批次与序列维度整齐划一且远大于 <code>128</code>（例如万卡稠密预训练、大批量离线批推理与超长上下文 Prefill）时，TPU 与专用 NPU 的 <code>128 × 128</code> 大脉动阵列吃得饱饱的，凭借 <code>85.33</code> 倍片上访存折减与大容量显式 SRAM 跑出傲视群雄的每瓦特算力性价比（TFLOPS/Watt）。</p><p>反过来，一旦负载落入三大“不规则深水区”，巨型脉动阵列的刚性短板就会瞬间暴露：① <strong>极小批量自回归解码（Batch = 1~4 的 Decode）</strong>：左矩阵行数 <code>M = 4</code> 塞进 <code>128 × 128</code> 方阵，其余 124 行全部陪跑乘零，有效阵列利用率当场跌剩 <code>4 / 128 = 3.125%</code>，必须靠连续批处理（Continuous Batching）或多查询分组（GQA）把有效行数拼厚；② <strong>高度动态路由的细粒度稀疏 MoE 与图网络</strong>：每个专家在运行期分到的词元数忽多忽少，既触发分桶补零浪费，又挑战静态图编译边界；③ <strong>前沿新算子快速试错研发</strong>：GPU 凭借灵活的 SIMT 线程束、Warp 级同步原语与成熟的 CUDA/Triton 生态，仍是算法探索与动态不规则负载最顺手的瑞士军刀，而新一代 GPU（如 Blackwell 大张量核配 TMEM 张量内存）与新一代 TPU/NPU（增强稀疏核心与 Pallas 核函数编程）也正在彼此借鉴中双向奔赴。</p></section><aside class="chapter-connection" aria-label="章节之间的概念关系"><h2>前后章节</h2><p><b>先读：</b><a href="/article/gpu-execution/">A1.7 GPU 执行与存储：线程如何处理张量</a>：对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。</p><a class="chapter-map-link" href="/module/model-foundations/?concept=mf-gpu#map-concept-mf-gpu" data-concept-returns="{&quot;model-foundations.mf-gpu&quot;:[&quot;/module/model-foundations/?concept=mf-gpu#map-concept-mf-gpu&quot;,&quot;执行与搬运&quot;,&quot;ai&quot;]}">概念图 · 执行与搬运 →</a><a class="inline-link" href="/roadmap/?track=ai#route-chapter-ai-tpu-npu-accelerators">学习路线 →</a></aside><details class="chapter-practice" id="chapter-practice"><summary>练习与反馈</summary><details class="concept-review"><summary>概念回顾：本章对象与关系</summary><section class="concept-path" id="concept-path" data-concept-kind="chapter"><h2>概念与关系</h2><section class="concept-step"><h3><span aria-hidden="true">1</span>第一步：从SIMT线程束看清通用寄存器堆的读写能耗墙</h3><p>GPU依靠SIMT线程束摊薄取指开销并用大寄存器堆掩盖访存延迟，但百万次乘加若频繁往返多端口寄存器堆仍会产生高昂搬运功耗，催生了砍掉动态控制流的专用矩阵硬件。</p></section><section class="concept-step"><h3><span aria-hidden="true">2</span>第二步：用脉动阵列与权重驻留实现85倍片上SRAM复用</h3><p>TPU将16384个极简乘加单元排成128×128脉动阵列，采用权重驻留让激活值与部分和沿相邻单元接力直传，把单分块片上SRAM复用推向极致，读取次数锐减85.33倍。</p></section><section class="concept-step"><h3><span aria-hidden="true">3</span>第三步：靠显式双缓冲与XLA静态编译驾驭异构加速核</h3><p>专用NPU与TPU取消透明硬件缓存，依赖XLA静态编译统筹矩阵核、向量核与DMA乒乓双缓冲，并通过输入分桶对齐规避动态形状重编译与小批量阵列空转。</p></section></section></details><section class="article-section applied-exercise" id="transfer-practice" tabindex="-1"><h2><span class="section-index">?</span>迁移练习</h2><p>新一代云端加速芯片（如 TPU Trillium 思路）将单块脉动阵列尺寸从 128×128 翻倍扩展至 256×256，工作主频提升至 1.6 GHz。请计算：(1) 单块 256×256 阵列每周期并发乘加数（MACs）及 1.6 GHz 下的 BF16 峰值算力（TFLOPS）；(2) 对齐 [256, 256, 256] 分块时，朴素无复用读取数（2×256³）与脉动边缘读取数（3×256²）的折减倍数提升到了多少倍？(3) 若线上低并发解码实际有效行数仅有 M=8，该 256×256 阵列的行有效利用率跌剩百分之几？</p><details class="full-code"><summary>展开参考答案与推理</summary><p>(1) 每周期并发乘加数 = 256 × 256 = 65,536 MACs（即 131,072 FLOPs/cycle），在 1.6 GHz 下单阵列 BF16 峰值算力 = 65,536 × 2 × 1.6 × 10^9 = 209.7152 TFLOPS（单块即顶老款四块！）；(2) 朴素读取 = 2 × 256³ = 33,554,432 次，脉动边缘读取 = 3 × 256² = 196,608 次，片上 SRAM 读取折减倍数翻倍至 33,554,432 / 196,608 = 170.67 倍；(3) 当解码有效行数仅 M=8 时，行填充有效利用率仅为 8 / 256 = 3.125%，印证了阵列越大、对大并发拼批（Continuous Batching + GQA）喂饱 M 维的要求越严苛。</p></details></section><section class="article-section" id="self-check" tabindex="-1"><h2>自我检验</h2><div class="checklist"><label><input type="checkbox" data-check="tpu-npu-accelerators:0" >计算 128×128×128 分块矩阵乘时，128×128 脉动阵列的 49,152 次片上 SRAM 读取是由哪三部分组成的，相对朴素 4,194,304 次折减了多少倍？</label><label><input type="checkbox" data-check="tpu-npu-accelerators:1" >TPU 与专用 NPU 砍掉硬件自动缓存改用显式片上暂存器后，是如何靠异步 DMA 乒乓双缓冲隐藏片外 HBM 延迟的？</label><label><input type="checkbox" data-check="tpu-npu-accelerators:2" >在线服务迁移到静态图编译（OpenXLA）加速器时，直接放行任意变长输入与 Batch=1 解码分别会引发什么严重故障？</label><small>勾选表示自我评估，记录仅保存在当前浏览器。</small></div></section><section class="reader-actions"><h2>阅读反馈与分享</h2><details><summary>留下本章阅读记录与具体反馈</summary><label>我的练习答案或实验结果<textarea data-reader-answer rows="3" maxlength="1800" placeholder="写下你算出的结果，或实验报告中最关键的一项。"></textarea></label><label>哪句话没理解，或还缺哪个例子？<textarea data-reader-question rows="3" maxlength="1800" placeholder="具体到一句解释、一个假设或一段代码，方便下一次改进。"></textarea></label><button class="btn secondary" data-download-note="tpu-npu-accelerators">下载阅读记录 ↓</button><p class="evidence-note">内容不会自动发送。下载后可作为评论或私信反馈给分享这篇文章的人。</p><p class="reader-error" role="status"></p></details><details><summary>分享这一章</summary><label>可直接打开的章节链接<input class="share-url" readonly value="https://cloud-infra-guide-llh.tautagave4.chatgpt.site/article/tpu-npu-accelerators/" aria-label="章节分享链接"></label><p class="evidence-note">选中链接复制；也可以直接分享浏览器中的当前地址。</p></details></section></details><details class="chapter-further"><summary>参考资料与延伸阅读</summary><section class="article-section references" id="references" tabindex="-1"><h2><span class="section-index">↗</span>参考资料</h2><a href="https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/overview.html" target="_blank" rel="noopener noreferrer">NVIDIA · NCCL 概览 ↗</a><a href="https://kubernetes.io/docs/tasks/manage-gpus/scheduling-gpus/" target="_blank" rel="noopener noreferrer">Kubernetes · GPU 调度 ↗</a><a href="https://docs.pytorch.org/docs/2.15/distributed.fsdp.fully_shard.html" target="_blank" rel="noopener noreferrer">PyTorch · FSDP 分片训练 ↗</a></section><section class="related-reading"><h2>延伸章节</h2><a href="/article/roofline-model/"><span>A1.8</span>Roofline：从计算量与字节判断瓶颈<b>↗</b></a><a href="/article/flash-attention-io/"><span>A1.9</span>FlashAttention：分块如何保持全局 Softmax<b>↗</b></a></section></details>
+   <div class="completion"><button class="read-btn " data-read="tpu-npu-accelerators">标记为已读</button></div>
+   <nav class="article-nav" aria-label="相邻文章"><p class="reading-sequence-label">按学习路线连续阅读 · AI Infra</p><a data-reading-direction="previous" href="/article/operator-profiling/"><small>← 上一篇</small>A1.11 动手算子与性能分析：从数值正确到执行证据</a><a data-reading-direction="next" href="/article/gpu-cluster/"><small>下一篇 →</small>A2.1 云上训练全景：从任务提交到首个更新</a></nav>
+  </article>
+  <aside class="toc"><div class="toc-title">本文目录</div><div class="chapter-toc-section"><a data-toc="section-1" href="/article/tpu-npu-accelerators/#section-1">1. 冯·诺依曼取指税与专用加速演进</a></div><div class="chapter-toc-section"><a data-toc="section-2" href="/article/tpu-npu-accelerators/#section-2">2. GPU SIMT 线程束与寄存器文件功耗</a></div><div class="chapter-toc-section"><a data-toc="section-3" href="/article/tpu-npu-accelerators/#section-3">3. TPU 脉动阵列与邻居直传微架构</a></div><div class="chapter-toc-section"><a data-toc="section-4" href="/article/tpu-npu-accelerators/#section-4">4. 权重驻留、输出驻留与 85 倍访存折减</a></div><div class="chapter-toc-section"><a data-toc="section-5" href="/article/tpu-npu-accelerators/#section-5">5. 片上大容量暂存器与 DMA 双缓冲</a></div><div class="chapter-toc-section"><a data-toc="section-6" href="/article/tpu-npu-accelerators/#section-6">6. NPU 异构计算核与静态图 XLA 编译</a></div><div class="chapter-toc-section"><a data-toc="section-7" href="/article/tpu-npu-accelerators/#section-7">7. 实战：复算脉动阵列访存折减与算力账本</a></div><div class="chapter-toc-section"><a data-toc="section-8" href="/article/tpu-npu-accelerators/#section-8">8. 动态稀疏算子退化与训推选型边界</a></div><a data-toc="concept-path" href="/article/tpu-npu-accelerators/#concept-path">概念回顾</a><a data-toc="transfer-practice" href="/article/tpu-npu-accelerators/#transfer-practice">迁移练习</a><a data-toc="self-check" href="/article/tpu-npu-accelerators/#self-check">自我检验</a><a data-toc="references" href="/article/tpu-npu-accelerators/#references">参考资料</a></aside></main><footer class="footer"><div class="container"><span>© 2026 InfraGuide · 从理解原理，到构建系统。</span><span>原创工程内容 · <a href="/about/">关于本站</a> · <a href="/roadmap/">学习路线</a></span></div></footer></div><!-- APP_END -->
+<dialog id="search-dialog" aria-labelledby="search-title"><div class="search-head"><span id="search-title" class="sr-only">搜索知识库</span><input id="search-input" type="search" placeholder="搜索知识点、章节或技术名…" aria-label="搜索关键词" autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" maxlength="160"><button id="search-close" class="quiet" aria-label="关闭搜索">Esc</button></div><p id="search-status" role="status" aria-live="polite"></p><div id="search-results" role="listbox" aria-label="搜索结果"></div><div class="search-hint">知识点与章节 · 多个词用空格分开 <span>↑ ↓ 选择 · Enter 打开</span></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body></html>

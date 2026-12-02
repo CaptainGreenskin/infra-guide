@@ -1,0 +1,160 @@
+{
+  "reviewed_on": "2026-12-02",
+  "base_source_commit": "d9862b06138b3f2c4d444f0c8f3c5b40bcfa54b6",
+  "status": "reviewed",
+  "historical_eight_hour_counts_unchanged": true,
+  "preserved_previous_records": {
+    "docs/CONTENT_RL_POST_TRAINING_INFRA_2026-11-30.json": "14e3ff605f0b1161a45043daf5000b4d813ffd7be8529a981f5bae55d0ac9600"
+  },
+  "new_chapter_reviews": [
+    {
+      "id": "cpu-cache-numa-cxl",
+      "module": "foundation",
+      "title": "计算芯片与内存墙：CPU 流水线、多级 Cache、NUMA 与 HBM/CXL",
+      "track": "cloud",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-12-02",
+      "review_scope": "Eight native Hardware Architecture & AI Data Engineering chapters (cpu-cache-numa-cxl, tpu-npu-accelerators, pcie-nvme-media, nvlink-rdma-fabric, ai-data-curation-dedup, ai-data-mixing-packing, ai-synthetic-data, ai-multimodal-flywheel): physical/algorithmic ledgers, deterministic Python 3 stdlib verification labs, failure counterexamples and scope boundaries.",
+      "observation": "Verified against deterministic Python 3 stdlib labs (hardware_fabric_lab.py and ai_data_engine_lab.py): 64B false-sharing vs cache padding, 128x128 systolic array 85.33x SRAM reuse, PCIe Gen5/NAND WAF=3.2, NVLink5 vs 400G Fat-Tree 36x ratio, 16x8 MinHash LSH S-curve + benchmark decontamination, BFD packing 52.8%->5.6% waste + cu_seqlens isolation, entropy collapse vs sandbox rejection sampling, and Ray Data CPU/GPU balancing.",
+      "reviewed_content_sha256": "c6d92d1153d1097916053b5eb8f5aa00cd99673557041c506d2653130338e935"
+    },
+    {
+      "id": "tpu-npu-accelerators",
+      "module": "model-foundations",
+      "title": "异构加速芯片对比：GPU SIMT、TPU 脉动阵列与专用 NPU 微架构",
+      "track": "ai",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-12-02",
+      "review_scope": "Eight native Hardware Architecture & AI Data Engineering chapters (cpu-cache-numa-cxl, tpu-npu-accelerators, pcie-nvme-media, nvlink-rdma-fabric, ai-data-curation-dedup, ai-data-mixing-packing, ai-synthetic-data, ai-multimodal-flywheel): physical/algorithmic ledgers, deterministic Python 3 stdlib verification labs, failure counterexamples and scope boundaries.",
+      "observation": "Verified against deterministic Python 3 stdlib labs (hardware_fabric_lab.py and ai_data_engine_lab.py): 64B false-sharing vs cache padding, 128x128 systolic array 85.33x SRAM reuse, PCIe Gen5/NAND WAF=3.2, NVLink5 vs 400G Fat-Tree 36x ratio, 16x8 MinHash LSH S-curve + benchmark decontamination, BFD packing 52.8%->5.6% waste + cu_seqlens isolation, entropy collapse vs sandbox rejection sampling, and Ray Data CPU/GPU balancing.",
+      "reviewed_content_sha256": "f59d2bbbda175b496177acae1b15ca9fd1fa88df5489442323bb3eda2f29becf"
+    },
+    {
+      "id": "pcie-nvme-media",
+      "module": "compute",
+      "title": "机内总线与闪存介质：PCIe 拓扑、P2P DMA 与 NVMe SSD 物理层",
+      "track": "cloud",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-12-02",
+      "review_scope": "Eight native Hardware Architecture & AI Data Engineering chapters (cpu-cache-numa-cxl, tpu-npu-accelerators, pcie-nvme-media, nvlink-rdma-fabric, ai-data-curation-dedup, ai-data-mixing-packing, ai-synthetic-data, ai-multimodal-flywheel): physical/algorithmic ledgers, deterministic Python 3 stdlib verification labs, failure counterexamples and scope boundaries.",
+      "observation": "Verified against deterministic Python 3 stdlib labs (hardware_fabric_lab.py and ai_data_engine_lab.py): 64B false-sharing vs cache padding, 128x128 systolic array 85.33x SRAM reuse, PCIe Gen5/NAND WAF=3.2, NVLink5 vs 400G Fat-Tree 36x ratio, 16x8 MinHash LSH S-curve + benchmark decontamination, BFD packing 52.8%->5.6% waste + cu_seqlens isolation, entropy collapse vs sandbox rejection sampling, and Ray Data CPU/GPU balancing.",
+      "reviewed_content_sha256": "7cdb517cb84ff45f7dbaac38c3912fa6437319cbeff12a81f2fbc338f50fbc5f"
+    },
+    {
+      "id": "nvlink-rdma-fabric",
+      "module": "network",
+      "title": "超节点互连与智算中心：NVLink 机柜背板、IB/RoCE 胖树拓扑与液冷供电",
+      "track": "cloud",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-12-02",
+      "review_scope": "Eight native Hardware Architecture & AI Data Engineering chapters (cpu-cache-numa-cxl, tpu-npu-accelerators, pcie-nvme-media, nvlink-rdma-fabric, ai-data-curation-dedup, ai-data-mixing-packing, ai-synthetic-data, ai-multimodal-flywheel): physical/algorithmic ledgers, deterministic Python 3 stdlib verification labs, failure counterexamples and scope boundaries.",
+      "observation": "Verified against deterministic Python 3 stdlib labs (hardware_fabric_lab.py and ai_data_engine_lab.py): 64B false-sharing vs cache padding, 128x128 systolic array 85.33x SRAM reuse, PCIe Gen5/NAND WAF=3.2, NVLink5 vs 400G Fat-Tree 36x ratio, 16x8 MinHash LSH S-curve + benchmark decontamination, BFD packing 52.8%->5.6% waste + cu_seqlens isolation, entropy collapse vs sandbox rejection sampling, and Ray Data CPU/GPU balancing.",
+      "reviewed_content_sha256": "6cef64ac43c724f30b6868b31edc294c1ab295cabf5e19c095a37653a0ec9f45"
+    },
+    {
+      "id": "ai-data-curation-dedup",
+      "module": "platform",
+      "title": "PB 级预训练语料工程：高保真抽取、MinHash 大规模去重与评测防污染",
+      "track": "ai",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-12-02",
+      "review_scope": "Eight native Hardware Architecture & AI Data Engineering chapters (cpu-cache-numa-cxl, tpu-npu-accelerators, pcie-nvme-media, nvlink-rdma-fabric, ai-data-curation-dedup, ai-data-mixing-packing, ai-synthetic-data, ai-multimodal-flywheel): physical/algorithmic ledgers, deterministic Python 3 stdlib verification labs, failure counterexamples and scope boundaries.",
+      "observation": "Verified against deterministic Python 3 stdlib labs (hardware_fabric_lab.py and ai_data_engine_lab.py): 64B false-sharing vs cache padding, 128x128 systolic array 85.33x SRAM reuse, PCIe Gen5/NAND WAF=3.2, NVLink5 vs 400G Fat-Tree 36x ratio, 16x8 MinHash LSH S-curve + benchmark decontamination, BFD packing 52.8%->5.6% waste + cu_seqlens isolation, entropy collapse vs sandbox rejection sampling, and Ray Data CPU/GPU balancing.",
+      "reviewed_content_sha256": "4dd98fc3f894d82c7ac59776561a034e2a901898a80e7e96be4b55977aabb9ee"
+    },
+    {
+      "id": "ai-data-mixing-packing",
+      "module": "platform",
+      "title": "AI 数据湖物理格式与配比：Lance/Parquet、退火课程与无损装箱掩码",
+      "track": "ai",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-12-02",
+      "review_scope": "Eight native Hardware Architecture & AI Data Engineering chapters (cpu-cache-numa-cxl, tpu-npu-accelerators, pcie-nvme-media, nvlink-rdma-fabric, ai-data-curation-dedup, ai-data-mixing-packing, ai-synthetic-data, ai-multimodal-flywheel): physical/algorithmic ledgers, deterministic Python 3 stdlib verification labs, failure counterexamples and scope boundaries.",
+      "observation": "Verified against deterministic Python 3 stdlib labs (hardware_fabric_lab.py and ai_data_engine_lab.py): 64B false-sharing vs cache padding, 128x128 systolic array 85.33x SRAM reuse, PCIe Gen5/NAND WAF=3.2, NVLink5 vs 400G Fat-Tree 36x ratio, 16x8 MinHash LSH S-curve + benchmark decontamination, BFD packing 52.8%->5.6% waste + cu_seqlens isolation, entropy collapse vs sandbox rejection sampling, and Ray Data CPU/GPU balancing.",
+      "reviewed_content_sha256": "0ba028eaf068c068f2dcb1f4a2452ada5c90eaa8176851d029a104593c475415"
+    },
+    {
+      "id": "ai-synthetic-data",
+      "module": "platform",
+      "title": "合成数据与轨迹提纯：指令演化、防坍缩多样性采样与执行拒绝采样",
+      "track": "ai",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-12-02",
+      "review_scope": "Eight native Hardware Architecture & AI Data Engineering chapters (cpu-cache-numa-cxl, tpu-npu-accelerators, pcie-nvme-media, nvlink-rdma-fabric, ai-data-curation-dedup, ai-data-mixing-packing, ai-synthetic-data, ai-multimodal-flywheel): physical/algorithmic ledgers, deterministic Python 3 stdlib verification labs, failure counterexamples and scope boundaries.",
+      "observation": "Verified against deterministic Python 3 stdlib labs (hardware_fabric_lab.py and ai_data_engine_lab.py): 64B false-sharing vs cache padding, 128x128 systolic array 85.33x SRAM reuse, PCIe Gen5/NAND WAF=3.2, NVLink5 vs 400G Fat-Tree 36x ratio, 16x8 MinHash LSH S-curve + benchmark decontamination, BFD packing 52.8%->5.6% waste + cu_seqlens isolation, entropy collapse vs sandbox rejection sampling, and Ray Data CPU/GPU balancing.",
+      "reviewed_content_sha256": "6c3c69e783d749eca40c422af0f2ee6a9f77dfc019b63c1eaf908226eb153097"
+    },
+    {
+      "id": "ai-multimodal-flywheel",
+      "module": "platform",
+      "title": "异构流式预处理与数据飞轮：Ray Data 流水线、多模态解码与难例回流",
+      "track": "ai",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-12-02",
+      "review_scope": "Eight native Hardware Architecture & AI Data Engineering chapters (cpu-cache-numa-cxl, tpu-npu-accelerators, pcie-nvme-media, nvlink-rdma-fabric, ai-data-curation-dedup, ai-data-mixing-packing, ai-synthetic-data, ai-multimodal-flywheel): physical/algorithmic ledgers, deterministic Python 3 stdlib verification labs, failure counterexamples and scope boundaries.",
+      "observation": "Verified against deterministic Python 3 stdlib labs (hardware_fabric_lab.py and ai_data_engine_lab.py): 64B false-sharing vs cache padding, 128x128 systolic array 85.33x SRAM reuse, PCIe Gen5/NAND WAF=3.2, NVLink5 vs 400G Fat-Tree 36x ratio, 16x8 MinHash LSH S-curve + benchmark decontamination, BFD packing 52.8%->5.6% waste + cu_seqlens isolation, entropy collapse vs sandbox rejection sampling, and Ray Data CPU/GPU balancing.",
+      "reviewed_content_sha256": "83259b89904439260068562fd9958dd5f3c104bebc44d11817f928e9b337c669"
+    }
+  ],
+  "new_concept_reviews": [
+    {
+      "id": "cpu-cache-numa-cxl",
+      "reviewed_at": "2026-12-02",
+      "scope": "Three staged concept relationships precede each Hardware & AI Data chapter; body explains the same physical/data objects, invariants and verification boundaries.",
+      "observation": "Each declared term is introduced in sequence; prior 82 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "098706bde1d4136fa98a316800ecc566bdc05b4bd7d65b08407c1c1fc2319a4e"
+    },
+    {
+      "id": "tpu-npu-accelerators",
+      "reviewed_at": "2026-12-02",
+      "scope": "Three staged concept relationships precede each Hardware & AI Data chapter; body explains the same physical/data objects, invariants and verification boundaries.",
+      "observation": "Each declared term is introduced in sequence; prior 82 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "136d86997f09af615126c52dcd63442289feb49c88eb7f1a7880d7539c5c216d"
+    },
+    {
+      "id": "pcie-nvme-media",
+      "reviewed_at": "2026-12-02",
+      "scope": "Three staged concept relationships precede each Hardware & AI Data chapter; body explains the same physical/data objects, invariants and verification boundaries.",
+      "observation": "Each declared term is introduced in sequence; prior 82 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "eaa5e55b95a13fb1d0c18bd4b8cd6c1a050030787ac738ae574c7929ba844e92"
+    },
+    {
+      "id": "nvlink-rdma-fabric",
+      "reviewed_at": "2026-12-02",
+      "scope": "Three staged concept relationships precede each Hardware & AI Data chapter; body explains the same physical/data objects, invariants and verification boundaries.",
+      "observation": "Each declared term is introduced in sequence; prior 82 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "9d7734c60c3db57fe973e1eecd88dc169289abd3c79b340867a21c9e4973468b"
+    },
+    {
+      "id": "ai-data-curation-dedup",
+      "reviewed_at": "2026-12-02",
+      "scope": "Three staged concept relationships precede each Hardware & AI Data chapter; body explains the same physical/data objects, invariants and verification boundaries.",
+      "observation": "Each declared term is introduced in sequence; prior 82 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "7c975f4e6734f7afeb664a63b1737e2039b719e3a3fbf1e80063ca78e6cb7fcd"
+    },
+    {
+      "id": "ai-data-mixing-packing",
+      "reviewed_at": "2026-12-02",
+      "scope": "Three staged concept relationships precede each Hardware & AI Data chapter; body explains the same physical/data objects, invariants and verification boundaries.",
+      "observation": "Each declared term is introduced in sequence; prior 82 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "57be2e000bf6b4431e2e9454e55fd510a6b67dc789e09398d5de6c3ec100459c"
+    },
+    {
+      "id": "ai-synthetic-data",
+      "reviewed_at": "2026-12-02",
+      "scope": "Three staged concept relationships precede each Hardware & AI Data chapter; body explains the same physical/data objects, invariants and verification boundaries.",
+      "observation": "Each declared term is introduced in sequence; prior 82 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "260f73e4c341de8fb430ac10f954edfa2fd46950b552ad3b899be8259bb5cb5c"
+    },
+    {
+      "id": "ai-multimodal-flywheel",
+      "reviewed_at": "2026-12-02",
+      "scope": "Three staged concept relationships precede each Hardware & AI Data chapter; body explains the same physical/data objects, invariants and verification boundaries.",
+      "observation": "Each declared term is introduced in sequence; prior 82 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "414e12ddf97a567facea7f6d29ddc2d5bba32dd51c88c7f952add9b760906eeb"
+    }
+  ],
+  "knowledge_revisions": [],
+  "body_revisions": [],
+  "revised_teaching_units": []
+}

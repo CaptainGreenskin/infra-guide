@@ -1,0 +1,178 @@
+{
+  "reviewed_on": "2026-12-02",
+  "base_source_commit": "d9862b06138b3f2c4d444f0c8f3c5b40bcfa54b6",
+  "status": "reviewed",
+  "historical_eight_hour_counts_unchanged": true,
+  "preserved_previous_records": {
+    "docs/CONTENT_HARDWARE_AND_AI_DATA_2026-12-02.json": "ece88329528401b9ba45da076bc18ba483c64c955e321610e04cf158b320d9d0"
+  },
+  "new_chapter_reviews": [
+    {
+      "id": "io-uring-ebpf",
+      "module": "network",
+      "title": "异步 I/O 与内核可编程数据面：io_uring 双环队列与 eBPF 加速",
+      "track": "cloud",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-12-02",
+      "review_scope": "Nine native Systems Kernel, Storage/Vector Engine, MicroVM, MegaScale Goodput, LLM Gateway & Agent Runtime Harness chapters completing the 99-chapter Six-Pillar Computer Systems & AI Infrastructure curriculum.",
+      "observation": "Verified against deterministic Python 3 stdlib labs (systems_storage_lab.py, ai_cluster_gateway_lab.py, agent_harness_runtime_lab.py): io_uring/eBPF, LSM/Parquet, HNSW/IVF-PQ RRF, Firecracker UFFD, 10k-GPU Goodput, Prefix Affinity Gateway, Dual Tool Gateway, Paired Compaction, and Narrow-Contract Subagent/Browser Host Facts.",
+      "reviewed_content_sha256": "573b1e0cd979e40c41b95b868aa895461499c08724aec47859e9c9c0e4415dec"
+    },
+    {
+      "id": "lsm-columnar-storage",
+      "module": "cloud-data",
+      "title": "存储引擎双范式：LSM-Tree 写优归并引擎与 Parquet 列式分析编码",
+      "track": "cloud",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-12-02",
+      "review_scope": "Nine native Systems Kernel, Storage/Vector Engine, MicroVM, MegaScale Goodput, LLM Gateway & Agent Runtime Harness chapters completing the 99-chapter Six-Pillar Computer Systems & AI Infrastructure curriculum.",
+      "observation": "Verified against deterministic Python 3 stdlib labs (systems_storage_lab.py, ai_cluster_gateway_lab.py, agent_harness_runtime_lab.py): io_uring/eBPF, LSM/Parquet, HNSW/IVF-PQ RRF, Firecracker UFFD, 10k-GPU Goodput, Prefix Affinity Gateway, Dual Tool Gateway, Paired Compaction, and Narrow-Contract Subagent/Browser Host Facts.",
+      "reviewed_content_sha256": "80dad1ff5d4d75992ed01c9a46bd0813880a96238190a044d4876a157db55677"
+    },
+    {
+      "id": "vector-hybrid-search",
+      "module": "cloud-data",
+      "title": "向量检索引擎与多租户混合搜索：HNSW、IVF-PQ 与倒数排名融合",
+      "track": "cloud",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-12-02",
+      "review_scope": "Nine native Systems Kernel, Storage/Vector Engine, MicroVM, MegaScale Goodput, LLM Gateway & Agent Runtime Harness chapters completing the 99-chapter Six-Pillar Computer Systems & AI Infrastructure curriculum.",
+      "observation": "Verified against deterministic Python 3 stdlib labs (systems_storage_lab.py, ai_cluster_gateway_lab.py, agent_harness_runtime_lab.py): io_uring/eBPF, LSM/Parquet, HNSW/IVF-PQ RRF, Firecracker UFFD, 10k-GPU Goodput, Prefix Affinity Gateway, Dual Tool Gateway, Paired Compaction, and Narrow-Contract Subagent/Browser Host Facts.",
+      "reviewed_content_sha256": "31edf36ef5e4c271a7c1287d049945bfaca12d97a185be648ab5590258a19a67"
+    },
+    {
+      "id": "firecracker-microvm",
+      "module": "compute",
+      "title": "安全微虚拟机与毫秒级沙箱底座：Firecracker、KVM 页表与快照克隆",
+      "track": "cloud",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-12-02",
+      "review_scope": "Nine native Systems Kernel, Storage/Vector Engine, MicroVM, MegaScale Goodput, LLM Gateway & Agent Runtime Harness chapters completing the 99-chapter Six-Pillar Computer Systems & AI Infrastructure curriculum.",
+      "observation": "Verified against deterministic Python 3 stdlib labs (systems_storage_lab.py, ai_cluster_gateway_lab.py, agent_harness_runtime_lab.py): io_uring/eBPF, LSM/Parquet, HNSW/IVF-PQ RRF, Firecracker UFFD, 10k-GPU Goodput, Prefix Affinity Gateway, Dual Tool Gateway, Paired Compaction, and Narrow-Contract Subagent/Browser Host Facts.",
+      "reviewed_content_sha256": "ab8b17ce79d8397e1e04c00305520916d5817618d6b296bd201201a41a2601a0"
+    },
+    {
+      "id": "megascale-goodput",
+      "module": "training",
+      "title": "万卡训练集群容错与有效算力：故障自愈、异步快照与静默损坏检测",
+      "track": "ai",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-12-02",
+      "review_scope": "Nine native Systems Kernel, Storage/Vector Engine, MicroVM, MegaScale Goodput, LLM Gateway & Agent Runtime Harness chapters completing the 99-chapter Six-Pillar Computer Systems & AI Infrastructure curriculum.",
+      "observation": "Verified against deterministic Python 3 stdlib labs (systems_storage_lab.py, ai_cluster_gateway_lab.py, agent_harness_runtime_lab.py): io_uring/eBPF, LSM/Parquet, HNSW/IVF-PQ RRF, Firecracker UFFD, 10k-GPU Goodput, Prefix Affinity Gateway, Dual Tool Gateway, Paired Compaction, and Narrow-Contract Subagent/Browser Host Facts.",
+      "reviewed_content_sha256": "dfbe023a5902afac5a130128fc7242d71060465deb4162dea178ace72a00a88b"
+    },
+    {
+      "id": "llm-gateway-routing",
+      "module": "platform",
+      "title": "多租户大模型推理网关：前缀亲和路由、加权令牌桶与跨池容灾",
+      "track": "ai",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-12-02",
+      "review_scope": "Nine native Systems Kernel, Storage/Vector Engine, MicroVM, MegaScale Goodput, LLM Gateway & Agent Runtime Harness chapters completing the 99-chapter Six-Pillar Computer Systems & AI Infrastructure curriculum.",
+      "observation": "Verified against deterministic Python 3 stdlib labs (systems_storage_lab.py, ai_cluster_gateway_lab.py, agent_harness_runtime_lab.py): io_uring/eBPF, LSM/Parquet, HNSW/IVF-PQ RRF, Firecracker UFFD, 10k-GPU Goodput, Prefix Affinity Gateway, Dual Tool Gateway, Paired Compaction, and Narrow-Contract Subagent/Browser Host Facts.",
+      "reviewed_content_sha256": "6514263b9d28d3469a2d60907b50c438977b2d3fff9d7be51d1c11909792a1cb"
+    },
+    {
+      "id": "tool-gateway-discovery",
+      "module": "agent",
+      "title": "大规模工具动态发现与执行网关：双元工具保缓存与读写并发栅栏",
+      "track": "agent",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-12-02",
+      "review_scope": "Nine native Systems Kernel, Storage/Vector Engine, MicroVM, MegaScale Goodput, LLM Gateway & Agent Runtime Harness chapters completing the 99-chapter Six-Pillar Computer Systems & AI Infrastructure curriculum.",
+      "observation": "Verified against deterministic Python 3 stdlib labs (systems_storage_lab.py, ai_cluster_gateway_lab.py, agent_harness_runtime_lab.py): io_uring/eBPF, LSM/Parquet, HNSW/IVF-PQ RRF, Firecracker UFFD, 10k-GPU Goodput, Prefix Affinity Gateway, Dual Tool Gateway, Paired Compaction, and Narrow-Contract Subagent/Browser Host Facts.",
+      "reviewed_content_sha256": "2010f49ad4a20467acc90ad3d64d8350bca3caa97262b5a7ed755d3fa52de4a8"
+    },
+    {
+      "id": "context-cache-compaction",
+      "module": "agent",
+      "title": "上下文前缀缓存与成对分阶段压缩：三温区排布与超长输出落盘",
+      "track": "agent",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-12-02",
+      "review_scope": "Nine native Systems Kernel, Storage/Vector Engine, MicroVM, MegaScale Goodput, LLM Gateway & Agent Runtime Harness chapters completing the 99-chapter Six-Pillar Computer Systems & AI Infrastructure curriculum.",
+      "observation": "Verified against deterministic Python 3 stdlib labs (systems_storage_lab.py, ai_cluster_gateway_lab.py, agent_harness_runtime_lab.py): io_uring/eBPF, LSM/Parquet, HNSW/IVF-PQ RRF, Firecracker UFFD, 10k-GPU Goodput, Prefix Affinity Gateway, Dual Tool Gateway, Paired Compaction, and Narrow-Contract Subagent/Browser Host Facts.",
+      "reviewed_content_sha256": "d5c67cf575b0bf53efd88668d1d286b092c1efda6db58a1cb0ca0f1979408764"
+    },
+    {
+      "id": "subagent-browser-harness",
+      "module": "agent",
+      "title": "多智能体窄契约编排与浏览器沙箱：工作树双空回收与带外事实核验",
+      "track": "agent",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-12-02",
+      "review_scope": "Nine native Systems Kernel, Storage/Vector Engine, MicroVM, MegaScale Goodput, LLM Gateway & Agent Runtime Harness chapters completing the 99-chapter Six-Pillar Computer Systems & AI Infrastructure curriculum.",
+      "observation": "Verified against deterministic Python 3 stdlib labs (systems_storage_lab.py, ai_cluster_gateway_lab.py, agent_harness_runtime_lab.py): io_uring/eBPF, LSM/Parquet, HNSW/IVF-PQ RRF, Firecracker UFFD, 10k-GPU Goodput, Prefix Affinity Gateway, Dual Tool Gateway, Paired Compaction, and Narrow-Contract Subagent/Browser Host Facts.",
+      "reviewed_content_sha256": "af907f879600e76d4ee0d62429c49fd1073b65e78b03a203c4b0ba7a6d50ff58"
+    }
+  ],
+  "new_concept_reviews": [
+    {
+      "id": "io-uring-ebpf",
+      "reviewed_at": "2026-12-02",
+      "scope": "Three staged concept relationships precede each Batch 2 chapter; body explains the same kernel/storage/cluster/agent objects, invariants and verification boundaries.",
+      "observation": "Each declared term is introduced in sequence; prior 90 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "11acd911d918b19b54dbdae977a6c4b15f4c8622a25c8b699dc3d77e5da37f40"
+    },
+    {
+      "id": "lsm-columnar-storage",
+      "reviewed_at": "2026-12-02",
+      "scope": "Three staged concept relationships precede each Batch 2 chapter; body explains the same kernel/storage/cluster/agent objects, invariants and verification boundaries.",
+      "observation": "Each declared term is introduced in sequence; prior 90 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "56497744d0fe59e342f7c2ec5251d86c5f57d4dd7538fc1587594ebcd666848b"
+    },
+    {
+      "id": "vector-hybrid-search",
+      "reviewed_at": "2026-12-02",
+      "scope": "Three staged concept relationships precede each Batch 2 chapter; body explains the same kernel/storage/cluster/agent objects, invariants and verification boundaries.",
+      "observation": "Each declared term is introduced in sequence; prior 90 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "8d1c10acc87b886b0f52fdd8aff913440053369bf3aa9b837cb013393b4352db"
+    },
+    {
+      "id": "firecracker-microvm",
+      "reviewed_at": "2026-12-02",
+      "scope": "Three staged concept relationships precede each Batch 2 chapter; body explains the same kernel/storage/cluster/agent objects, invariants and verification boundaries.",
+      "observation": "Each declared term is introduced in sequence; prior 90 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "fe5260a1f26b4a77c38ddc5e9939bd07478f35f32f56f01914791e4ce7c83650"
+    },
+    {
+      "id": "megascale-goodput",
+      "reviewed_at": "2026-12-02",
+      "scope": "Three staged concept relationships precede each Batch 2 chapter; body explains the same kernel/storage/cluster/agent objects, invariants and verification boundaries.",
+      "observation": "Each declared term is introduced in sequence; prior 90 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "bce5f39e67174aa3d7fea9bba83cc46d3166b376234965854c7bca86f06e0f6c"
+    },
+    {
+      "id": "llm-gateway-routing",
+      "reviewed_at": "2026-12-02",
+      "scope": "Three staged concept relationships precede each Batch 2 chapter; body explains the same kernel/storage/cluster/agent objects, invariants and verification boundaries.",
+      "observation": "Each declared term is introduced in sequence; prior 90 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "f9e6761dd44679496303c83326a5299d302adf08e0f0697eb58ba7ddb73eb140"
+    },
+    {
+      "id": "tool-gateway-discovery",
+      "reviewed_at": "2026-12-02",
+      "scope": "Three staged concept relationships precede each Batch 2 chapter; body explains the same kernel/storage/cluster/agent objects, invariants and verification boundaries.",
+      "observation": "Each declared term is introduced in sequence; prior 90 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "6baf16f5299f2406cdf07c9bc17e8d0891ad53dc99ceaa818b3ce75c90e6f835"
+    },
+    {
+      "id": "context-cache-compaction",
+      "reviewed_at": "2026-12-02",
+      "scope": "Three staged concept relationships precede each Batch 2 chapter; body explains the same kernel/storage/cluster/agent objects, invariants and verification boundaries.",
+      "observation": "Each declared term is introduced in sequence; prior 90 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "b85545c0cea5817e41421436dff042b6b2f0fde5c2ecaa0a692de79c9bbae530"
+    },
+    {
+      "id": "subagent-browser-harness",
+      "reviewed_at": "2026-12-02",
+      "scope": "Three staged concept relationships precede each Batch 2 chapter; body explains the same kernel/storage/cluster/agent objects, invariants and verification boundaries.",
+      "observation": "Each declared term is introduced in sequence; prior 90 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "c69ff193bf2bd7c4ee390bfb3fea5beb0b2a632918e04ed5c9d0f239f965ed69"
+    }
+  ],
+  "knowledge_revisions": [],
+  "body_revisions": [],
+  "revised_teaching_units": []
+}

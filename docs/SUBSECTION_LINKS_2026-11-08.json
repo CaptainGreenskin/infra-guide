@@ -1400,6 +1400,125 @@
         "rl-verifier-mask-run"
       ],
       "visible_targets": []
+    },
+    {
+      "id": "cpu-cache-numa-cxl",
+      "targets": [
+        "cpu-cache-numa-run"
+      ],
+      "visible_targets": []
+    },
+    {
+      "id": "tpu-npu-accelerators",
+      "targets": [
+        "tpu-npu-systolic-run"
+      ],
+      "visible_targets": []
+    },
+    {
+      "id": "pcie-nvme-media",
+      "targets": [
+        "pcie-nvme-media-run"
+      ],
+      "visible_targets": []
+    },
+    {
+      "id": "nvlink-rdma-fabric",
+      "targets": [
+        "nvlink-rdma-fabric-run"
+      ],
+      "visible_targets": []
+    },
+    {
+      "id": "ai-data-curation-dedup",
+      "targets": [
+        "ai-data-dedup-run"
+      ],
+      "visible_targets": []
+    },
+    {
+      "id": "ai-data-mixing-packing",
+      "targets": [
+        "ai-data-packing-run"
+      ],
+      "visible_targets": []
+    },
+    {
+      "id": "ai-synthetic-data",
+      "targets": [
+        "ai-synthetic-data-run"
+      ],
+      "visible_targets": []
+    },
+    {
+      "id": "ai-multimodal-flywheel",
+      "targets": [
+        "ai-multimodal-flywheel-run"
+      ],
+      "visible_targets": []
+    },
+    {
+      "id": "io-uring-ebpf",
+      "targets": [
+        "io-uring-ebpf-run"
+      ],
+      "visible_targets": []
+    },
+    {
+      "id": "lsm-columnar-storage",
+      "targets": [
+        "lsm-columnar-run"
+      ],
+      "visible_targets": []
+    },
+    {
+      "id": "vector-hybrid-search",
+      "targets": [
+        "vector-hybrid-search-run"
+      ],
+      "visible_targets": []
+    },
+    {
+      "id": "firecracker-microvm",
+      "targets": [
+        "firecracker-microvm-run"
+      ],
+      "visible_targets": []
+    },
+    {
+      "id": "megascale-goodput",
+      "targets": [
+        "megascale-goodput-run"
+      ],
+      "visible_targets": []
+    },
+    {
+      "id": "llm-gateway-routing",
+      "targets": [
+        "llm-gateway-routing-run"
+      ],
+      "visible_targets": []
+    },
+    {
+      "id": "tool-gateway-discovery",
+      "targets": [
+        "tool-gateway-discovery-run"
+      ],
+      "visible_targets": []
+    },
+    {
+      "id": "context-cache-compaction",
+      "targets": [
+        "context-cache-compaction-run"
+      ],
+      "visible_targets": []
+    },
+    {
+      "id": "subagent-browser-harness",
+      "targets": [
+        "subagent-browser-harness-run"
+      ],
+      "visible_targets": []
     }
   ]
 }
