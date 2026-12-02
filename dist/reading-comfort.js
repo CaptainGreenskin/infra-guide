@@ -526,7 +526,7 @@ function initReadingProgress(article,toolbar,signal){
   const ratio=Math.min(1,Math.max(0,(window.scrollY-start)/(end-start)));
   bar.style.transform='scaleX('+ratio.toFixed(4)+')';
   const left=Math.max(1,Math.ceil(total*(1-ratio)));
-  const text=ratio>=0.98?'已读完':ratio<0.02?'约 '+total+' 分钟':'剩余约 '+left+' 分钟';
+  const _en=(typeof getInfraLang==='function'&&getInfraLang()==='en');const text=_en?(ratio>=0.98?'Completed ✓':ratio<0.02?'~'+total+' min read':'~'+left+' min left'):(ratio>=0.98?'已读完':ratio<0.02?'约 '+total+' 分钟':'剩余约 '+left+' 分钟');
   if(text!==shown){shown=text;remaining.textContent=text;remaining.title='按正文字数估算，全文约 '+total+' 分钟';}
   if(ratio>=0.98&&!markedDone&&window.scrollY>0){markedDone=true;saveChapterReadingState(key,{chapter:chapterId,done:true});}
  };
@@ -1325,7 +1325,7 @@ function initInterviewEnhancements(signal){
   const progEl=document.getElementById('interview-progress');
   if(!progEl)return;
   const cnt=[...document.querySelectorAll('[data-check^="interview:"]')].filter(i=>i.checked).length;
-  progEl.textContent='已自评掌握 '+cnt+' / '+totalCards+(bankQuestions.length?'（含 12 道跨层必背母题 + '+bankQuestions.length+' 道大厂高频真题）':'')+' · 仅存当前浏览器';
+  const _enProg=(typeof getInfraLang==='function'&&getInfraLang()==='en');progEl.textContent=_enProg?('Self-assessed '+cnt+' / '+totalCards+' mastered (12 Core Pillars + '+bankQuestions.length+' Principal Deep-Dives) · Saved locally'):('已自评掌握 '+cnt+' / '+totalCards+(bankQuestions.length?'（含 12 道跨层必背母题 + '+bankQuestions.length+' 道大厂高频真题）':'')+' · 仅存当前浏览器');
  };
  updateProgressLine();
  const eyebrow=document.querySelector('.collection > .eyebrow');
@@ -1388,19 +1388,36 @@ function initInterviewEnhancements(signal){
   const isDone=Boolean(item.inp?.checked);
   const masteredTotal=[...document.querySelectorAll('[data-check^="interview:"]')].filter(i=>i.checked).length;
 
-  deckPanel.innerHTML='<div class="fc-head">'+
-   '<div class="fc-meta"><span class="dt-badge">主动回忆抽卡</span><strong>第 '+(deckIdx+1)+' / '+deckCards.length+' 题</strong><span class="fc-track-pill">'+escapeHTML(trackNames[item.track]||item.track)+'</span>'+(isDone?'<span class="chapter-status-pill is-done">✓ 已掌握</span>':'')+'</div>'+
-   '<div class="fc-actions"><span class="fc-score">总掌握 '+masteredTotal+' / '+totalCards+'</span><button type="button" class="wc-btn" data-fc-shuffle>🔀 随机洗牌</button><button type="button" class="wc-btn" data-fc-close>收起 ×</button></div></div>'+
-   '<div class="fc-stage">'+
-   '<h3 class="fc-question">'+escapeHTML(q)+'</h3>'+
-   (intent?'<div class="ibc-intent"><b>🎯 面试官潜台词：</b><span>'+escapeHTML(intent)+'</span></div>':'')+
-   (follow?'<div class="fc-followup"><b>面试官连环追问：</b><span>'+escapeHTML(follow)+'</span></div>':'')+
-   (!revealed
-    ?'<button type="button" class="fc-reveal-btn" data-fc-reveal>💡 先在脑中按“结论 → 机制 → 算例 → 边界”默述 30 秒，点击翻转核对参考答案 ↻</button>'
-    :'<div class="fc-answer">'+dlHTML+(linksHTML?'<div class="fc-links">关联深读与动画：'+linksHTML+'</div>':'')+'</div>'+
-     '<div class="fc-rate-bar"><button type="button" class="fc-rate-btn retry" data-fc-rate="retry">🤔 卡壳了 · 留待下轮重测 →</button><button type="button" class="fc-rate-btn pass" data-fc-rate="pass">✅ 已能脱稿讲清 · 标记掌握并下一题 →</button></div>')+
-   '</div>'+
-   '<div class="fc-nav"><button type="button" class="wc-btn" data-fc-prev>← 上一题</button><span>快捷键提示：点击翻转自检比直接看答案记忆留存率高 3 倍</span><button type="button" class="wc-btn" data-fc-next>下一题 →</button></div>';
+   const _enDeck=(typeof getInfraLang==='function'&&getInfraLang()==='en');
+   const enPitchBox=item.card.querySelector('.ibc-en-pitch-panel');
+   const enFollowTxt=(enPitchBox?.querySelector('.ibc-en-f')?.textContent||'').replace(/^⚡\s*Follow-Up Defense:\s*/,'').trim();
+   const enAnsHTML=enPitchBox?('<div class="ibc-en-pitch-panel" style="margin:0"><p class="ibc-en-a">'+escapeHTML(enPitchBox.querySelector('.ibc-en-a')?.textContent||'')+'</p>'+(enFollowTxt?'<p class="ibc-en-f"><strong>⚡ Follow-Up Defense:</strong> '+escapeHTML(enFollowTxt)+'</p>':'')+'</div>'):dlHTML;
+   deckPanel.innerHTML=_enDeck
+    ?('<div class="fc-head">'+
+      '<div class="fc-meta"><span class="dt-badge">ACTIVE RECALL</span><strong>Card '+(deckIdx+1)+' / '+deckCards.length+'</strong><span class="fc-track-pill">'+escapeHTML(trackNames[item.track]||item.track)+'</span>'+(isDone?'<span class="chapter-status-pill is-done">✓ Mastered</span>':'')+'</div>'+
+      '<div class="fc-actions"><span class="fc-score">Mastered '+masteredTotal+' / '+totalCards+'</span><button type="button" class="wc-btn" data-fc-shuffle>🔀 Shuffle</button><button type="button" class="wc-btn" data-fc-close>Close ×</button></div></div>'+
+      '<div class="fc-stage">'+
+      '<h3 class="fc-question">'+escapeHTML(q)+'</h3>'+
+      (enFollowTxt?'<div class="fc-followup"><b>⚡ Interviewer Follow-Up Trap:</b> <span>'+escapeHTML(enFollowTxt)+'</span></div>':'')+
+      (!revealed
+       ?'<button type="button" class="fc-reveal-btn" data-fc-reveal>💡 Pitch your 60s answer out loud (Conclusion → Mechanism → Math → Guardrail), then click to flip ↻</button>'
+       :'<div class="fc-answer">'+enAnsHTML+(linksHTML?'<div class="fc-links">Deep-Dive &amp; 16:9 Studio: '+linksHTML+'</div>':'')+'</div>'+
+        '<div class="fc-rate-bar"><button type="button" class="fc-rate-btn retry" data-fc-rate="retry">🤔 Needs Retry · Keep in Queue →</button><button type="button" class="fc-rate-btn pass" data-fc-rate="pass">✅ Nailed It · Mark Mastered &amp; Next →</button></div>')+
+      '</div>'+
+      '<div class="fc-nav"><button type="button" class="wc-btn" data-fc-prev>← Previous</button><span>Active recall boosts system design retention 3× vs passive reading</span><button type="button" class="wc-btn" data-fc-next>Next Card →</button></div>')
+    :('<div class="fc-head">'+
+      '<div class="fc-meta"><span class="dt-badge">主动回忆抽卡</span><strong>第 '+(deckIdx+1)+' / '+deckCards.length+' 题</strong><span class="fc-track-pill">'+escapeHTML(trackNames[item.track]||item.track)+'</span>'+(isDone?'<span class="chapter-status-pill is-done">✓ 已掌握</span>':'')+'</div>'+
+      '<div class="fc-actions"><span class="fc-score">总掌握 '+masteredTotal+' / '+totalCards+'</span><button type="button" class="wc-btn" data-fc-shuffle>🔀 随机洗牌</button><button type="button" class="wc-btn" data-fc-close>收起 ×</button></div></div>'+
+      '<div class="fc-stage">'+
+      '<h3 class="fc-question">'+escapeHTML(q)+'</h3>'+
+      (intent?'<div class="ibc-intent"><b>🎯 面试官潜台词：</b><span>'+escapeHTML(intent)+'</span></div>':'')+
+      (follow?'<div class="fc-followup"><b>面试官连环追问：</b><span>'+escapeHTML(follow)+'</span></div>':'')+
+      (!revealed
+       ?'<button type="button" class="fc-reveal-btn" data-fc-reveal>💡 先在脑中按“结论 → 机制 → 算例 → 边界”默述 30 秒，点击翻转核对参考答案 ↻</button>'
+       :'<div class="fc-answer">'+dlHTML+(linksHTML?'<div class="fc-links">关联深读与动画：'+linksHTML+'</div>':'')+'</div>'+
+        '<div class="fc-rate-bar"><button type="button" class="fc-rate-btn retry" data-fc-rate="retry">🤔 卡壳了 · 留待下轮重测 →</button><button type="button" class="fc-rate-btn pass" data-fc-rate="pass">✅ 已能脱稿讲清 · 标记掌握并下一题 →</button></div>')+
+      '</div>'+
+      '<div class="fc-nav"><button type="button" class="wc-btn" data-fc-prev>← 上一题</button><span>快捷键提示：点击翻转自检比直接看答案记忆留存率高 3 倍</span><button type="button" class="wc-btn" data-fc-next>下一题 →</button></div>');
  }
 
  deckPanel.addEventListener('click',e=>{
@@ -1428,6 +1445,7 @@ function initInterviewEnhancements(signal){
   }
  },{signal});
 
+ deckPanel._rerenderDeck=renderDeck;
  fcBtn.addEventListener('click',()=>{
   deckOpen=!deckOpen;
   deckPanel.hidden=!deckOpen;
@@ -22272,9 +22290,195 @@ function initChapterMasteryCard(article,chapterId,injected,signal){
 }
 
 let sharedBackToTopBtn=null;
+
+const liveCalcEnSpecs = {
+  'vector-lsm-ledger': {
+    title: '⚡ Interactive Back-of-Envelope: Billion-Vector Index RAM (HNSW vs DiskANN) & LSM Bloom Filter',
+    groups: [
+      ['vecs', 'Corpus Scale (1536-dim)', [['10', '10M Vectors (Mid KB)'], ['100', '100M Vectors (Multi-Tenant)'], ['1000', '1B Vectors (Web-Scale)']]],
+      ['idx', 'Vector Index Tiering', [['hnsw', '❌ Pure-RAM HNSW (FP16 + 32-deg Graph)'], ['diskann', '✅ DiskANN (64B PQ in RAM + 4KB NVMe)']]],
+      ['acl', 'Multi-Tenant ACL Filter', [['post', '❌ Post-Filter Top-10 (Starves 1% Tenant)'], ['pre', '✅ In-Graph Roaring Bitmap Mask (96% Recall)']]]
+    ],
+    metrics: ['Resident Host RAM', 'RAM Saved vs Pure HNSW', '10-bit LSM Bloom Filter', '1% Small-Tenant Recall'],
+    verdict(st, res) {
+      const nM = Number(st.vecs);
+      const hnsw = Math.round(nM * 1e6 * (1536 * 2 + 32 * 2 * 4) / 1e9 * 10) / 10;
+      const disk = Math.round(nM * 1e6 * 68 / 1e9 * 10) / 10;
+      const ram = st.idx === 'hnsw' ? hnsw : disk;
+      const bloom = Math.round(nM * 1e6 * 10 / 8 / 1e6);
+      const ratio = Math.round((hnsw / Math.max(0.1, disk)) * 10) / 10;
+      return {
+        vals: [ram + ' GB RAM', st.idx === 'diskann' ? (ratio + 'x smaller (' + hnsw + '->' + ram + ' GB)') : '1.0x (All in RAM)', bloom + ' MB (FPR ~0.82%)', st.acl === 'post' ? '~9% (Severe Starvation ❌)' : '96.4% (Zero Leakage ✓)'],
+        verdict: st.idx === 'diskann' && st.acl === 'pre'
+          ? '🟢 Production Sweet Spot: ' + nM + 'M vectors need only ' + ram + ' GB RAM (' + ratio + 'x smaller than HNSW) + ' + bloom + ' MB Bloom filter, sustaining 96.4% tenant recall under 5 ms.'
+          : st.acl === 'post'
+          ? '🔴 Post-Filter Starvation: Fetching global Top-10 before applying a 1% tenant ACL leaves ~0.1 valid hits! Switch to in-graph Roaring Bitmap pre-filtering.'
+          : '🟠 Expensive DRAM Bill: Pure-RAM HNSW for ' + nM + 'M 1536-d vectors consumes ' + ram + ' GB DRAM; tier with DiskANN PQ + NVMe beyond 50M vectors.'
+      };
+    }
+  },
+  'kernel-iouring-ebpf': {
+    title: '⚡ Interactive Back-of-Envelope: Syscall Tax (pread vs io_uring) & MicroVM Snapshot Restore',
+    groups: [
+      ['iops', 'Single-Core 4KB Target Load', [['100', '100K IOPS (OLTP)'], ['500', '500K IOPS (Hot WAL/Cache)'], ['1200', '1.2M IOPS (NVMe Saturation)']]],
+      ['ioapi', 'Kernel I/O Submission Path', [['sync', '❌ Legacy Syscall per I/O (pread + KPTI ~950ns)'], ['uring', '✅ io_uring Shared Rings Batch-64 (~65ns/op)']]],
+      ['sandbox', 'Sandbox Isolation Boot Mode', [['cold', '🐢 Cold Guest Boot + Runtime Init (~1850 ms)'], ['snap', '⚡ Firecracker CoW Memory Snapshot (~4.8 ms)']]]
+    ],
+    metrics: ['Privilege Transitions / sec', 'Single-Core Syscall CPU Tax', 'Hardware-Isolated Boot Latency', 'eBPF Sockmap Mesh Bypass'],
+    verdict(st) {
+      const k = Number(st.iops), ns = st.ioapi === 'sync' ? 950 : 65;
+      const pct = Math.min(199, Math.round((k * 1000 * ns) / 1e9 * 100 * 10) / 10);
+      const sys = st.ioapi === 'sync' ? (k + '0,000 /s') : (Math.round(k * 1000 / 64).toLocaleString() + ' /s (Batch 64)');
+      const boot = st.sandbox === 'snap' ? 4.8 : 1850;
+      return {
+        vals: [sys, pct + '% of 1 Core', boot + ' ms (Dedicated Guest Kernel)', 'Skips 2x TCP/IP StackTraversals'],
+        verdict: st.ioapi === 'uring' && st.sandbox === 'snap' && pct <= 85
+          ? '🟢 Zero-Copy Fast Path: Shared-ring batching cuts syscalls to ' + sys + ' (' + pct + '% of 1 core for ' + k + 'K IOPS) while CoW microVMs restore in ' + boot + ' ms!'
+          : pct >= 100
+          ? '🔴 Single-Core Syscall Wall: Per-I/O KPTI mode switches consume ' + pct + '% of a core (~1.05M ceiling), bottlenecking CPU while NVMe queues sit idle!'
+          : '🟠 Cold-Boot Penalty: I/O takes ' + pct + '% CPU, but ' + boot + ' ms cold VM boot blows interactive tool SLAs—enable demand-paged memory snapshots + RNG reseed.'
+      };
+    }
+  },
+  'hw-fabric': {
+    title: '⚡ Interactive Back-of-Envelope: Interconnect Bandwidth Hierarchy (HBM3e / NVLink5 / PCIe5 / RoCE) & NAND WAF',
+    groups: [
+      ['link', 'Memory / Interconnect Tier', [['hbm', 'HBM3e Stack (3350 GB/s)'], ['nvlink', 'NVLink5 Domain (1800 GB/s)'], ['ddr5', '8-Ch DDR5 Host (307.2 GB/s)'], ['pcie5', 'PCIe 5.0 x16 (63.02 GB/s)'], ['roce', '400G RoCEv2 NIC (50 GB/s)']]],
+      ['payload', 'Tensor / Checkpoint Payload', [['14', '7B Weights (14 GB)'], ['140', '70B Weights (140 GB)'], ['640', '70B Full Train State (640 GB)']]],
+      ['flash', 'NVMe Write Pattern', [['seq', '✅ Sequential LSM/WAL Append (WAF 1.05)'], ['rand', '❌ Random 4KB Overwrite + GC (WAF 3.20)']]]
+    ],
+    metrics: ['Effective Link Bandwidth', 'Ideal Transfer Time', 'Gap vs On-Package HBM3e', 'Physical NAND Bytes Written'],
+    verdict(st) {
+      const bwMap = { hbm: 3350, nvlink: 1800, ddr5: 307.2, pcie5: 63.02, roce: 50 };
+      const bw = bwMap[st.link] || 307.2, gb = Number(st.payload), waf = st.flash === 'seq' ? 1.05 : 3.2;
+      const ms = Math.round((gb / bw) * 1000 * 10) / 10, nand = Math.round(gb * waf * 10) / 10, vs = Math.round((3350 / bw) * 10) / 10;
+      return {
+        vals: [bw + ' GB/s', ms + ' ms', vs + 'x slower', nand + ' GB (WAF ' + waf + ')'],
+        verdict: bw >= 1800
+          ? '🟢 Ultra-Bandwidth Hot Tier: Moving ' + gb + ' GB takes just ' + ms + ' ms—ideal for per-layer Tensor Parallelism (TP) and autoregressive weight streaming.'
+          : bw >= 300
+          ? '🟠 Host DRAM Warm Tier: ' + vs + 'x below HBM3e (' + ms + ' ms for ' + gb + ' GB)—use for pinned async checkpoint staging and warm KV cache offload.'
+          : '🔴 Narrow Bus / Cross-Node Bottleneck: ' + vs + 'x slower than HBM3e (' + ms + ' ms)! Never run per-layer TP AllReduce over PCIe/RoCE' + (waf > 2 ? ', and avoid 3.2x random NAND GC amplification!' : '.')
+      };
+    }
+  },
+  'ai-data-goodput': {
+    title: '⚡ Interactive Back-of-Envelope: 10,000-GPU Cluster Goodput & BFD Sequence Packing Ledger',
+    groups: [
+      ['gpus', 'Training Fleet Size', [['1000', '1,000 GPUs'], ['4000', '4,000 GPUs'], ['10000', '10,000 GPUs (Mega-Scale)']]],
+      ['ckpt', 'Checkpointing & Recovery', [['sync', '❌ Sync Object-Store + Cold Restart'], ['async', '✅ Two-Stage Pinned RAM + Warm Spare']]],
+      ['pack', 'Sequence Packing Pipeline', [['pad', '❌ Naive Max-Length Padding (~52.8% Waste)'], ['bfd', '✅ BFD Packing + cu_seqlens (~5.6% Waste)']]]
+    ],
+    metrics: ['Cluster-Wide MTBF', 'Availability x Non-Pad Ratio', 'End-to-End Token Goodput', 'Effective Productive GPUs'],
+    verdict(st) {
+      const gpus = Number(st.gpus), mtbfH = Math.round((3600 / (gpus / 8)) * 100) / 100;
+      const avail = st.ckpt === 'async' ? Math.max(0.5, 1 - (3.2 / 303.2) - (192 / (mtbfH * 3600))) : Math.max(0.2, 1 - (300 / 2100) - (1620 / (mtbfH * 3600)));
+      const padEff = st.pack === 'bfd' ? 0.944 : 0.472;
+      const goodput = Math.round(0.54 * avail * padEff * 1000) / 10;
+      const eq = Math.round(gpus * avail * padEff);
+      return {
+        vals: [mtbfH + ' hours', Math.round(avail * 100) + '% x ' + Math.round(padEff * 100) + '%', goodput + '% (54% Raw MFU)', eq.toLocaleString() + ' / ' + gpus.toLocaleString() + ' GPUs'],
+        verdict: st.ckpt === 'async' && st.pack === 'bfd'
+          ? '🟢 Production Mega-Scale Loop: Despite a node failure every ' + mtbfH + 'h, async checkpointing + BFD varlen packing sustain ' + goodput + '% true Goodput (' + eq.toLocaleString() + ' productive GPUs)!'
+          : '🔴 Severe Goodput Leakage: Fleet fails every ' + mtbfH + 'h; sync stalls and <PAD> matrix FLOPs slash end-to-end effective Goodput down to ' + goodput + '%!'
+      };
+    }
+  },
+  'agent-gateway': {
+    title: '⚡ Interactive Back-of-Envelope: Tool Exposure Strategy vs Prefix KV Cache Billing',
+    groups: [
+      ['tools', 'Connected MCP Tools', [['30', '30 Tools'], ['150', '150 Tools'], ['400', '400 Enterprise Tools']]],
+      ['turns', 'Agent Trajectory Turns', [['8', '8 Turns (Triage)'], ['20', '20 Turns (Coding)'], ['40', '40 Turns (Long-Horizon)']]],
+      ['mode', 'Tool Projection Architecture', [['all', '❌ Dump All Schemas in Top-Level'], ['dynamic', '⚠️ Mutate Top-Level Tools per Turn'], ['gateway', '✅ Frozen Core + search/execute Gateway']]]
+    ],
+    metrics: ['Top-Level Schema Tokens/Turn', 'Prefix KV Cache Hit Rate', 'Effective Billed Prefill Tokens', 'Mutated-Prefix Baseline Cost'],
+    verdict(st) {
+      const nT = Number(st.tools), turns = Number(st.turns), mode = st.mode, full = nT * 240;
+      let top = full, hit = 0.85, extra = 0;
+      if (mode === 'dynamic') { top = Math.min(full, 3200 + Math.round(nT * 28)); hit = 0.26; extra = 1800; }
+      else if (mode === 'gateway') { top = 2400; hit = 0.92; extra = 2200; }
+      const effK = Math.round(((Math.round((top + 14000) * (1 - hit * 0.9)) + Math.round(extra / Math.max(1, turns / 3))) * turns) / 1000);
+      const dynK = Math.round(((Math.min(full, 6000) + 14000) * (1 - 0.26 * 0.9) * turns) / 1000);
+      return {
+        vals: [top.toLocaleString() + ' tokens', Math.round(hit * 100) + '%', effK.toLocaleString() + ' K tokens', dynK.toLocaleString() + ' K tokens'],
+        verdict: mode === 'gateway'
+          ? '🟢 Prefix-Safe Gateway: Top-level schema stays frozen at ' + top.toLocaleString() + ' tokens, preserving ' + Math.round(hit * 100) + '% KV cache hits across ' + turns + ' turns with central RBAC!'
+          : mode === 'dynamic'
+          ? '🟠 Hidden Cache Busting: Mutating top-level tools[] invalidates the KV prefix hash (hit rate drops to 26%), forcing expensive full-history prefill every turn!'
+          : '🔴 Context Bloating: Stuffing ' + full.toLocaleString() + ' schema tokens every turn dilutes attention, inflates TTFT, and spikes tool-selection hallucinations!'
+      };
+    }
+  }
+};
+
 function mountLiveChapterCalculator(slot,profile,signal){
  if(!slot)return;
  const specs={
+
+  'vector-lsm-ledger':{
+   title:'⚡ 亲手拨动参数算账：十亿向量索引显存/主存账本（HNSW vs DiskANN）与 LSM 布隆过滤器开销',
+   groups:[
+    ['vecs','向量库规模（1536 维）',[['10','1,000 万条 (中型知识库)'],['100','1 亿条 (大型企业多租户)'],['1000','10 亿条 (超大规模全网库)']],'100'],
+    ['idx','向量索引存储架构',[['hnsw','❌ 纯内存 HNSW (FP16 向量 + 32 邻居边全驻 RAM)'],['diskann','✅ DiskANN (64B PQ 压缩驻 RAM + 4KB 扇区落 NVMe)']],'diskann'],
+    ['acl','多租户权限过滤时机',[['post','❌ 后置过滤 Top-10 (1% 小租户极易 0 召回)'],['pre','✅ 图内前置 Roaring 位图掩码 (稳守 96% 召回)']],'pre']
+   ],
+   compute(st){
+    const nMillion=Number(st.vecs);
+    const hnswRamGB=Math.round(nMillion*1e6*(1536*2+32*2*4)/1e9*10)/10;
+    const diskannRamGB=Math.round(nMillion*1e6*68/1e9*10)/10;
+    const ramGB=st.idx==='hnsw'?hnswRamGB:diskannRamGB;
+    const bloomMB=Math.round(nMillion*1e6*10/8/1e6);
+    const recall=st.acl==='post'?'~9%（严重召回饥饿 ❌）':'96.4%（借道跳板零越权 ✓）';
+    const saveRatio=Math.round((hnswRamGB/Math.max(0.1,diskannRamGB))*10)/10;
+    const verdict=st.idx==='diskann'&&st.acl==='pre'
+     ?'🟢 生产黄金组合：'+nMillion+'M 向量仅占 '+ramGB+' GB 主存（较纯内存 HNSW 省 '+saveRatio+'×），配 '+bloomMB+' MB 布隆位图与图内前置 ACL 掩码，5ms 内稳拿 '+recall+'。'
+     :st.acl==='post'
+     ?'🔴 后置过滤事故高危：先取全局 Top-10 再按 1% 租户权限剔除，期望仅剩 0.1 条结果（'+recall+'），普通员工频繁搜出空白！必须改为图内前置位图过滤。'
+     :'🟠 天价主存账单：纯内存 HNSW 存放 '+nMillion+'M 条 1536 维向量需高达 '+ramGB+' GB 昂贵主存；超 5,000 万规模强烈建议切换 DiskANN PQ+NVMe 分层索引。';
+    return {
+     metrics:[
+      ['当前架构主存常驻占用',ramGB+' GB RAM'],
+      ['对比纯内存 HNSW 省内存',st.idx==='diskann'?'省 '+saveRatio+'× ('+hnswRamGB+'→'+ramGB+' GB)':'1.0× (全量驻留主存)'],
+      ['配套 10-bit 布隆位图体积',bloomMB+' MB (FPR ~0.82%)'],
+      ['1% 占比小租户有效召回率',recall]
+     ],
+     pct:Math.min(100,Math.max(8,Math.round(Math.log10(ramGB+1)*30))),
+     tone:st.idx==='diskann'&&st.acl==='pre'?'good':st.acl==='post'?'bad':'warn',
+     verdict
+    };
+   }
+  },
+  'kernel-iouring-ebpf':{
+   title:'⚡ 亲手拨动参数算账：微秒级 I/O 系统调用税（pread vs io_uring）与微虚机快照冷启动账本',
+   groups:[
+    ['iops','目标单核随机 4KB 负载',[['100','10 万 IOPS (常规库表)'],['500','50 万 IOPS (高频缓存/日志)'],['1200','120 万 IOPS (NVMe 极限压测)']],'500'],
+    ['ioapi','内核 I/O 提交与数据面路径',[['sync','❌ 传统每次系统调用 (pread + KPTI 切栈 ~950ns/次)'],['uring','✅ io_uring 双环批处理 64 笔 + 固定缓冲 (~65ns/笔)']],'uring'],
+    ['sandbox','多租户沙箱启动与隔离方式',[['cold','🐢 常规虚机冷引导加载依赖 (~1850 ms)'],['snap','⚡ Firecracker 内存快照 CoW 恢复 (~4.8 ms)']],'snap']
+   ],
+   compute(st){
+    const kIops=Number(st.iops);
+    const nsPerIo=st.ioapi==='sync'?950:65;
+    const cpuCorePct=Math.min(199,Math.round((kIops*1000*nsPerIo)/1e9*100*10)/10);
+    const syscallsPerSec=st.ioapi==='sync'?(kIops+'0,000 次/秒'):(Math.round(kIops*1000/64).toLocaleString()+' 次/秒 (攒 64 批)');
+    const bootMs=st.sandbox==='snap'?4.8:1850;
+    const verdict=st.ioapi==='uring'&&st.sandbox==='snap'&&cpuCorePct<=85
+     ?'🟢 内核零损耗快车道：双环批处理把每秒系统调用压至 '+syscallsPerSec+'，单核仅花 '+cpuCorePct+'% CPU 即跑通 '+kIops+'K IOPS，且独立内核微虚机 '+bootMs+' ms 闪电就绪！'
+     :cpuCorePct>=100
+     ?'🔴 单核系统调用彻底被打爆：传统单笔切换开销吃掉 '+cpuCorePct+'% 单核预算（上限卡死在 ~105 万次切换以内），NVMe 闪存通道闲置一半而 CPU 100% 满载！'
+     :'🟠 隔离冷启动拖后腿：I/O 切换占 '+cpuCorePct+'% 单核，但每次冷引导耗时 '+bootMs+' ms 会直接吃穿交互式工具调用超时预算，需启用预热内存快照 + 熵池重播。';
+    return {
+     metrics:[
+      ['每秒特权级系统调用次数',syscallsPerSec],
+      ['单核仅用于切换的 CPU 占比',cpuCorePct+'% 单核周期'],
+      ['沙箱硬件级隔离冷启动延迟',bootMs+' ms (含独立 Guest 内核)'],
+      ['本机网格 eBPF Sockmap 旁路','省去 2 趟 TCP/IP 协议栈封解包']
+     ],
+     pct:Math.min(100,Math.max(8,Math.round(cpuCorePct/1.3))),
+     tone:st.ioapi==='uring'&&st.sandbox==='snap'&&cpuCorePct<=85?'good':cpuCorePct>=100?'bad':'warn',
+     verdict
+    };
+   }
+  },
   'hw-fabric':{
    title:'⚡ 亲手拨动参数算账：硬件互连带宽阶梯（HBM3e / NVLink5 / PCIe5 / DDR5 / RoCE）与闪存写放大',
    groups:[
@@ -22615,20 +22819,37 @@ function mountLiveChapterCalculator(slot,profile,signal){
   '<div class="lcb-meter"><i data-lcb-bar></i></div>'+
   '<div class="lcb-metrics" data-lcb-metrics></div>'+
   '<p class="lcb-verdict" data-lcb-verdict></p>';
- function renderCalc(){
-  box.querySelectorAll('[data-lcb-k]').forEach(btn=>{
-   const on=state[btn.dataset.lcbK]===btn.dataset.lcbV;
-   btn.classList.toggle('is-on',on);
-   btn.setAttribute('aria-pressed',String(on));
-  });
-  const res=cfg.compute(state);
-  const bar=box.querySelector('[data-lcb-bar]');
-  if(bar){bar.style.width=res.pct+'%';bar.dataset.tone=res.tone;}
-  const met=box.querySelector('[data-lcb-metrics]');
-  if(met)met.innerHTML=res.metrics.map(([k,v])=>'<div class="lcb-stat"><small>'+escapeHTML(k)+'</small><strong>'+escapeHTML(v)+'</strong></div>').join('');
-  const vd=box.querySelector('[data-lcb-verdict]');
-  if(vd){vd.textContent=res.verdict;vd.dataset.tone=res.tone;}
- }
+  function renderCalc(){
+   const isEnCalc=(typeof getInfraLang==='function'&&getInfraLang()==='en');
+   const enSpec=isEnCalc?liveCalcEnSpecs[profile]:null;
+   const titleEl=box.querySelector('.lcb-title');
+   if(titleEl)titleEl.textContent=enSpec?enSpec.title:(isEnCalc?cfg.title.replace('⚡ 亲手拨动参数算账：','⚡ Interactive Back-of-Envelope Calculator: '):cfg.title);
+   const grpEls=box.querySelectorAll('.lcb-group');
+   cfg.groups.forEach(([gk,gLabel,opts],gi)=>{
+    const eg=enSpec?.groups?.[gi];
+    const gSpan=grpEls[gi]?.querySelector(':scope > span');
+    if(gSpan)gSpan.textContent=eg?eg[1]:gLabel;
+    opts.forEach(([val,lbl],oi)=>{
+     const btn=grpEls[gi]?.querySelector('[data-lcb-v="'+val+'"]');
+     if(btn)btn.textContent=(eg&&eg[2]?.[oi]?.[1])?eg[2][oi][1]:lbl;
+    });
+   });
+   box.querySelectorAll('[data-lcb-k]').forEach(btn=>{
+    const on=state[btn.dataset.lcbK]===btn.dataset.lcbV;
+    btn.classList.toggle('is-on',on);
+    btn.setAttribute('aria-pressed',String(on));
+   });
+   const res=cfg.compute(state);
+   const enOut=enSpec?.verdict?enSpec.verdict(state,res):null;
+   const bar=box.querySelector('[data-lcb-bar]');
+   if(bar){bar.style.width=res.pct+'%';bar.dataset.tone=res.tone;}
+   const met=box.querySelector('[data-lcb-metrics]');
+   const finalMetrics=enOut?enSpec.metrics.map((mk,mi)=>[mk,enOut.vals[mi]]):res.metrics;
+   if(met)met.innerHTML=finalMetrics.map(([k,v])=>'<div class="lcb-stat"><small>'+escapeHTML(k)+'</small><strong>'+escapeHTML(v)+'</strong></div>').join('');
+   const vd=box.querySelector('[data-lcb-verdict]');
+   if(vd){vd.textContent=enOut?enOut.verdict:res.verdict;vd.dataset.tone=res.tone;}
+  }
+  box._syncCalcLang=renderCalc;
  box.addEventListener('click',e=>{
   const btn=e.target.closest('[data-lcb-k]');
   if(!btn)return;
@@ -22977,6 +23198,8 @@ function initUnifiedBookChapter(article,toolbar,signal){
   const netSet=new Set(['io-uring-ebpf','linux-resource','vpc-network','network-diagnosis','tcp-event-loop','k8s-networking','container-runtime','cloud-overview']);
   const govSet=new Set(['control-plane-consensus','kubernetes-basics','config-secrets','delivery','terraform-state','gitops-reconciliation','iam-security','observability','incident']);
   const ncclSet=new Set(['training-communication','multinode-lab']);
+  if(chapterId==='lsm-columnar-storage'||chapterId==='vector-hybrid-search')return 'vector-lsm-ledger';
+  if(chapterId==='io-uring-ebpf'||chapterId==='firecracker-microvm')return 'kernel-iouring-ebpf';
   if(hwSet.has(chapterId))return 'hw-fabric';
   if(aidataSet.has(chapterId))return 'ai-data-goodput';
   if(agentSet.has(chapterId))return 'agent-gateway';
@@ -23601,8 +23824,125 @@ function applyInfraLanguage(lang) {
   } else if (pathClean.startsWith('/interview')) {
     const h1El = document.querySelector('main.collection h1');
     const descEl = document.querySelector('main.collection > p.description');
+    const eyeEl = document.querySelector('main.collection > .eyebrow');
+    const bcEl = document.querySelector('main.collection .breadcrumb');
     if (h1El) { rememberZhText(h1El); h1El.textContent = isEn ? 'System Design & Infrastructure Interview Prep (110 Q&As)' : h1El.dataset.zhText; }
     if (descEl) { rememberZhText(descEl); descEl.textContent = isEn ? 'Practice Principal-level architectural trade-offs using the Conclusion -> Mechanism -> Back-of-Envelope Math -> Production Guardrail framework.' : descEl.dataset.zhText; }
+    if (eyeEl) { rememberZhText(eyeEl); eyeEl.textContent = isEn ? 'INTERVIEW HUB · 110 PRINCIPAL SYSTEM DESIGN & INFRA Q&AS' : eyeEl.dataset.zhText; }
+    if (bcEl) { rememberZhHTML(bcEl); bcEl.innerHTML = isEn ? '<a href="' + hostedPath('/') + '">InfraAtlas</a> / <span>System Design &amp; Infra Interview Hub</span>' : bcEl.dataset.zhHtml; }
+    const ctrlH2 = document.querySelector('.interview-controls h2');
+    const ctrlP = document.querySelector('.interview-controls > p:not(#interview-progress)');
+    if (ctrlH2) { rememberZhText(ctrlH2); ctrlH2.textContent = isEn ? 'How to Run a 2-Minute Mock Interview Loop' : ctrlH2.dataset.zhText; }
+    if (ctrlP) { rememberZhText(ctrlP); ctrlP.textContent = isEn ? 'Pitch your architecture out loud in 60-120 seconds before revealing the reference framework; then test yourself against the interviewer follow-up trap.' : ctrlP.dataset.zhText; }
+    const allFilterBtn = document.querySelector('[data-interview-filter="all"]');
+    if (allFilterBtn) { rememberZhText(allFilterBtn); allFilterBtn.textContent = isEn ? 'All 110 Q&As' : allFilterBtn.dataset.zhText; }
+    const unBtn = document.querySelector('[data-interview-unmastered]');
+    if (unBtn) { rememberZhText(unBtn); unBtn.textContent = isEn ? 'Unmastered Only' : unBtn.dataset.zhText; }
+    const glBtn = document.querySelector('.interview-flashcard-tools [data-open-glossary]');
+    if (glBtn) { rememberZhText(glBtn); glBtn.textContent = isEn ? 'Plain-English Glossary' : glBtn.dataset.zhText; }
+    const progEl = document.getElementById('interview-progress');
+    if (progEl) {
+      rememberZhText(progEl);
+      const cnt = [...document.querySelectorAll('[data-check^="interview:"]')].filter(i => i.checked).length;
+      const tot = document.querySelectorAll('.interview-card, .interview-bank-card').length || 110;
+      progEl.textContent = isEn
+        ? ('Self-assessed ' + cnt + ' / ' + tot + ' mastered (12 Core Pillars + ' + Math.max(0, tot - 12) + ' Principal Deep-Dives) · Saved locally')
+        : progEl.dataset.zhText;
+    }
+    const igfSum = document.querySelector('details.interview-guide-fold > summary');
+    if (igfSum) {
+      rememberZhHTML(igfSum);
+      igfSum.innerHTML = isEn
+        ? '<span>🧭 <b>New to Infra System Design Interviews?</b> Expand the 6-Step Prep Plan, Big-Tech Role Rubrics &amp; Timed Mock Workshops</span><em>Expand Guide ▾</em>'
+        : igfSum.dataset.zhHtml;
+    }
+    const sInp = document.querySelector('[data-interview-search]');
+    if (sInp) {
+      if (!sInp.dataset.zhPh) sInp.dataset.zhPh = sInp.getAttribute('placeholder') || '';
+      sInp.setAttribute('placeholder', isEn ? 'Search all 110 Q&As by keyword (e.g. KV Cache, Raft, GRPO, execute_tool, RoCE)...' : sInp.dataset.zhPh);
+    }
+    const fcBtn = document.querySelector('[data-interview-flashcard]');
+    if (fcBtn) { rememberZhText(fcBtn); fcBtn.textContent = isEn ? '🃏 Start Blind Flashcard Drill (110 Q&As)' : fcBtn.dataset.zhText; }
+    const exBtn = document.querySelector('[data-interview-expand]');
+    if (exBtn) { rememberZhText(exBtn); exBtn.textContent = isEn ? 'Expand Chinese 4-Step Breakdown' : exBtn.dataset.zhText; }
+    document.querySelectorAll('.interview-bank-subhead').forEach(sh => {
+      rememberZhHTML(sh);
+      sh.innerHTML = isEn
+        ? '<span class="ibc-badge">🔥 Principal &amp; Staff System Design Deep-Dive Bank</span><span>60s Spoken English Pitch, Back-of-Envelope Numbers &amp; Follow-Up Trap Defense</span>'
+        : sh.dataset.zhHtml;
+    });
+    if (typeof infraEnglishEditions === 'object' && infraEnglishEditions) {
+      document.querySelectorAll('.interview-card, .interview-bank-card').forEach((card, cIdx) => {
+        const artLink = card.querySelector('a[href*="/article/"]');
+        const m = (artLink?.getAttribute('href') || '').match(/\/article\/([a-z0-9-]+)\//);
+        const chId = m ? m[1] : '';
+        const ed = chId ? infraEnglishEditions[chId] : null;
+        if (!ed || !ed.interviewPitchEn) return;
+        const ip = ed.interviewPitchEn;
+        const h3 = card.querySelector('h3');
+        if (h3 && (ip.questionEn || ed.titleEn)) {
+          rememberZhText(h3);
+          const qBase = ip.questionEn || ed.titleEn;
+          const dupIdx = card.dataset.enVariantIdx || (() => {
+            const sameCards = [...document.querySelectorAll('.interview-card, .interview-bank-card')].filter(c => (c.querySelector('a[href*="/article/"]')?.getAttribute('href') || '').includes('/article/' + chId + '/'));
+            const pos = sameCards.indexOf(card);
+            card.dataset.enVariantIdx = String(pos);
+            return String(pos);
+          })();
+          h3.textContent = isEn
+            ? (Number(dupIdx) > 0 && ed.subtitleEn ? (ed.titleEn + ': ' + ed.subtitleEn) : qBase)
+            : h3.dataset.zhText;
+        }
+        const chkLbl = card.querySelector('.interview-bottom label');
+        if (chkLbl) {
+          const inp = chkLbl.querySelector('input');
+          if (!chkLbl.dataset.zhLabelText) {
+            chkLbl.dataset.zhLabelText = [...chkLbl.childNodes].filter(n => n.nodeType === 3).map(n => n.textContent).join('');
+          }
+          [...chkLbl.childNodes].filter(n => n.nodeType === 3).forEach(n => n.remove());
+          chkLbl.append(document.createTextNode(isEn ? ' Mastered spoken pitch & follow-up' : chkLbl.dataset.zhLabelText));
+        }
+        card.querySelectorAll('.interview-links a').forEach(a => {
+          rememberZhText(a);
+          if (!isEn) { a.textContent = a.dataset.zhText; return; }
+          const href = a.getAttribute('href') || '';
+          if (href.includes('/courses/')) {
+            const sm = a.dataset.zhText.match(/\(([A-Z0-9]+)\)/);
+            a.textContent = '16:9 Studio' + (sm ? ' (' + sm[1] + ')' : '') + ' ↗';
+          } else if (href.includes('/article/')) {
+            const nm = a.dataset.zhText.match(/\(([A-Z0-9.]+)\)/);
+            a.textContent = 'Deep-Dive Chapter' + (nm ? ' (' + nm[1] + ')' : '') + ' →';
+          }
+        });
+        let enPanel = card.querySelector('.ibc-en-pitch-panel');
+        if (isEn) {
+          if (!enPanel) {
+            enPanel = document.createElement('div');
+            enPanel.className = 'ibc-en-pitch-panel';
+            enPanel.innerHTML =
+              '<div class="ibc-en-head"><span class="ibc-en-tag">🎤 60s SPOKEN PITCH · ' + escapeHTML(ed.dirTitleEn || chId) + '</span>' +
+              '<button type="button" class="ibc-en-tts" data-iv-tts>🔊 Listen (en-US)</button></div>' +
+              '<p class="ibc-en-a">' + escapeHTML(ip.pitchEn || ed.summaryEn) + '</p>' +
+              (ip.followUpEn ? '<p class="ibc-en-f"><strong>⚡ Follow-Up Defense:</strong> ' + escapeHTML(ip.followUpEn) + '</p>' : '');
+            enPanel.querySelector('[data-iv-tts]')?.addEventListener('click', ev => {
+              const b = ev.currentTarget;
+              if (!('speechSynthesis' in window)) return;
+              if (window.speechSynthesis.speaking) { window.speechSynthesis.cancel(); b.textContent = '🔊 Listen (en-US)'; return; }
+              const u = new SpeechSynthesisUtterance((ip.questionEn || '') + '. ' + (ip.pitchEn || ''));
+              u.lang = 'en-US'; u.rate = 0.98;
+              u.onend = () => { b.textContent = '🔊 Listen (en-US)'; };
+              b.textContent = '⏹ Stop';
+              window.speechSynthesis.speak(u);
+            });
+            if (h3?.after) h3.after(enPanel);
+          }
+          enPanel.hidden = false;
+        } else if (enPanel) {
+          enPanel.hidden = true;
+        }
+      });
+    }
+    document.querySelector('.flashcard-deck-panel')?._rerenderDeck?.();
   } else if (pathClean.startsWith('/courses')) {
     const badgeEl = document.getElementById('deck-badge');
     if (badgeEl) { rememberZhText(badgeEl); badgeEl.textContent = isEn ? 'ANIMATED STUDIO' : badgeEl.dataset.zhText; }
@@ -23659,6 +23999,9 @@ function applyInfraLanguage(lang) {
   }
 
 
+  document.querySelectorAll(".live-calc-box").forEach(b => b._syncCalcLang?.());
+  const trm = document.querySelector(".toc .toc-read-meter");
+  if (trm) { const m = trm.textContent.match(/(\d+)\s*\/\s*(\d+)/); if (m) trm.textContent = isEn ? ("Read " + m[1] + " / " + m[2] + " sections") : ("本页已读 " + m[1] + " / " + m[2] + " 节"); }
   // Translate Chapter Top Action Pills & Right-TOC Extra Jump Links reversibly
   const starBtn = article.querySelector("[data-chl-star]");
   if (starBtn) { rememberZhText(starBtn); if (isEn) starBtn.textContent = starBtn.classList.contains("is-starred") ? "⭐ Bookmarked" : "☆ Bookmark"; else starBtn.textContent = starBtn.dataset.zhText; }
@@ -23679,7 +24022,7 @@ function applyInfraLanguage(lang) {
     if (h.includes("#chapter-sandbox")) a.textContent = "🎛️ Interactive Sandbox";
     else if (h.includes("#chapter-mental-math")) a.textContent = "🧮 Live Calculator";
     else if (h.includes("#chapter-video-lesson")) a.textContent = "🎬 3-Min Studio Video";
-    else if (h.includes("#chapter-quiz-card")) a.textContent = "🧪 Scenario Quiz";
+    else if (h.includes("#chapter-scenario-quiz") || h.includes("#chapter-quiz-card")) a.textContent = "🧪 Scenario Quiz";
   });
 
   let blueprint = article.querySelector(".en-edition-blueprint");
@@ -24107,7 +24450,7 @@ function initReadingComfort(){
      const h=tocBox.querySelector('h2, .toc-title, strong')||tocBox.firstElementChild;
      if(h?.after)h.after(badge);else tocBox.prepend(badge);
     }
-    badge.textContent='本页已读 '+passedIds.size+' / '+mainSecs.length+' 节';
+    badge.textContent=(typeof getInfraLang==='function'&&getInfraLang()==='en')?('Read '+passedIds.size+' / '+mainSecs.length+' sections'):('本页已读 '+passedIds.size+' / '+mainSecs.length+' 节');
     badge.classList.toggle('is-complete',passedIds.size===mainSecs.length);
     for(const link of navLinks){
      const tid=targets.get(link);
