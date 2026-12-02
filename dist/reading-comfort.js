@@ -1707,7 +1707,8 @@ function initCollectionWorkbench(){
  const isLabs=path==='/labs/',isProblems=path==='/problems/',isInterview=path==='/interview/';
  const isResources=path==='/resources/';
  const isWorkshop=path.startsWith('/interview/')&&!isInterview;
- if(isHome){initHomeInteractive(signal);initHomeSixPillarGrid();}
+ if(isHome){initHomeInteractive(signal);initHomeSixPillarGrid();
+ initBilingualEngine(null,signal);}
  const {done,inProgress,latest}=collectChapterStatus();
  if(isHome){
   initFullStackAtlas(document.getElementById('system-panorama'),done,signal);
@@ -21949,7 +21950,7 @@ function initSixPillarSidebar(sidebar,signal){
    let totalHits=0;
    const blocks=infraSixPillars.map(p=>{
     const hits=pillarResolvedGroups(p).flatMap(g=>g.chapters).filter(a=>{
-     const t=(cleanPillarChapterTitles[a.id]||a.title||'')+' '+(a.number||'')+' '+(plainChapterGuides?.[a.id]?.subtitle||'');
+     const t=(cleanPillarChapterTitles[a.id]||a.title||'')+' '+(a.number||'')+' '+(plainChapterGuides?.[a.id]?.subtitle||'')+' '+(typeof infraEnglishEditions==='object'&&infraEnglishEditions?.[a.id]?infraEnglishEditions[a.id].titleEn+' '+infraEnglishEditions[a.id].dirTitleEn:'');
      return t.toLowerCase().includes(q);
     });
     if(!hits.length)return '';
@@ -21987,6 +21988,7 @@ function initSixPillarSidebar(sidebar,signal){
    if(bar)bar.style.width=(allChapters.length?Math.round(readCount/allChapters.length*100):0)+'%';
   }
   syncSidebarProgress(sidebar);
+  if(typeof syncSidebarEnglish==='function'&&getInfraLang()==='en')syncSidebarEnglish(sidebar,true);
  }
 
  const pillarCounts=Object.fromEntries(infraSixPillars.map(p=>[p.id,pillarResolvedGroups(p).reduce((s,g)=>s+g.chapters.length,0)]));
@@ -23100,6 +23102,439 @@ function initBackToTopButton(){
 
 ;(()=>{for(const list of Object.values(chapterQuizzes)){if(!Array.isArray(list))continue;for(const q of list){if(!q.opts&&Array.isArray(q.options))q.opts=q.options;if(typeof q.ans!=="number"&&typeof q.answer==="number")q.ans=q.answer;if(!q.why&&q.explain)q.why=q.explain;}}})();
 
+
+/* === Native Bilingual (中文 | EN) Zero-Reload Engine & Interview Pitch Cards === */
+const infraPillarMetaEn = {
+  hardware: {
+    shortName: "Hardware",
+    navLabel: "01 Hardware",
+    title: "Architecture & Interconnect Fabric",
+    label: "01 · Architecture & Interconnect Fabric",
+    tagline: "CPU/Cache/NUMA · HBM3e/CXL · GPU/TPU/NPU · PCIe/NVMe · NVLink/RDMA Pods",
+    desc: "Physical silicon, memory hierarchy, systolic/SIMT accelerators, flash media WAF, and lossless optical/liquid-cooled supernodes.",
+    groups: [
+      ["H1", "Compute Silicon, Cache Coherency & HBM/CXL Memory Wall"],
+      ["H2", "GPU SIMT, TPU Systolic Arrays & Roofline Bounds"],
+      ["H3", "Intra-Node PCIe Switch Topology & NVMe Flash Media"],
+      ["H4", "NVLink Supernodes, Lossless RDMA Fat-Trees & Liquid Cooling"]
+    ]
+  },
+  systems: {
+    shortName: "OS & Net",
+    navLabel: "02 OS & Net",
+    title: "OS Kernel & Networking Stack",
+    label: "02 · OS Kernel & Networking Stack",
+    tagline: "CFS & cgroups · Virtual Memory OOM · Locks & Pools · TCP/epoll/io_uring · eBPF",
+    desc: "Operating system scheduling, virtual memory accounting, concurrency backpressure, async ring I/O, eBPF dataplanes, and partial failure primitives.",
+    groups: [
+      ["S1", "Process Scheduling, cgroup Isolation & Virtual Memory OOM"],
+      ["S2", "Concurrency Primitives, Lock Contention & Bounded Pools"],
+      ["S3", "VPC Routing, TCP/epoll, io_uring & eBPF Dataplanes"],
+      ["S4", "Distributed Timeouts, Retry Storms & Idempotency Contracts"]
+    ]
+  },
+  data: {
+    shortName: "Data·AI",
+    navLabel: "03 Data · AI Data",
+    title: "Storage, Databases & AI Data",
+    label: "03 · Storage, Databases & AI Data",
+    tagline: "Block/Object/LSM · Raft & Vector RRF + PB-Scale Dedup · Sequence Packing · Data Flywheel",
+    desc: "Upper half covers durable storage, B+Tree/LSM engines, Raft consensus & HNSW hybrid search; lower half covers big-tech AI Data curation, packing, synthesis & Ray flywheels.",
+    groups: [
+      ["D1", "Block, File & Object Storage Durability & Recovery"],
+      ["D2", "Transactional Engines, B+Tree/LSM Compaction & Columnar"],
+      ["D3", "Raft Consensus, Cache Consistency, MQ & Vector Hybrid Search"],
+      ["D4", "AI Data I: WARC Extraction, MinHash Dedup & Decontamination"],
+      ["D5", "AI Data II: Lake Formats (Lance/Parquet), Annealing & BFD Packing"],
+      ["D6", "AI Data III: Anti-Collapse Synthesis, Rejection Sampling & Flywheel"]
+    ]
+  },
+  cloud: {
+    shortName: "Cloud",
+    navLabel: "04 Cloud-Native",
+    title: "Cloud-Native & SRE Reliability",
+    label: "04 · Cloud-Native & SRE Reliability",
+    tagline: "Firecracker MicroVMs · Kubernetes Control Plane · GitOps · Zero-Trust IAM · Multi-Region SRE",
+    desc: "Hardware-isolated microVMs, declarative Kubernetes reconciliation & CNI networking, serverless elasticity, workload identity, and SLO incident engineering.",
+    groups: [
+      ["N1", "Cloud Architecture, Firecracker MicroVMs & Container Isolation"],
+      ["N2", "Kubernetes Control Plane, Topology Scheduling & Service Mesh"],
+      ["N3", "Platform Engineering: Serverless, IaC, Zero-Trust IAM & Capacity"],
+      ["N4", "SRE Observability, Error Budgets, Tail Tracing & Failover Drills"]
+    ]
+  },
+  ai: {
+    shortName: "AI & RL",
+    navLabel: "05 AI & RL",
+    title: "LLM Systems & RL Post-Training",
+    label: "05 · LLM Systems & RL Post-Training",
+    tagline: "Transformer/MLA · FlashAttention · 10k-GPU 3D Sharding & Goodput · PD Serving & GRPO",
+    desc: "End-to-end scaling from attention kernels and FSDP/3D parallelism to 10k-GPU fault-tolerant Goodput, prefix-affinity serving gateways, and PPO/DPO/GRPO systems.",
+    groups: [
+      ["M1", "Transformer Architecture, RoPE/MLA & Autograd Memory Ledger"],
+      ["M2", "IO-Aware FlashAttention, Tensor Parallelism & Kernel Profiling"],
+      ["M3", "10k-GPU Sharding, Collectives & Fault-Tolerant Goodput"],
+      ["M4", "GPU Gang Scheduling, KV Cache Engines & Prefix-Affinity Gateways"],
+      ["M5", "RL Post-Training Systems (PPO / DPO / GRPO & Verifier Sandboxes)"]
+    ]
+  },
+  agent: {
+    shortName: "Agents",
+    navLabel: "06 Agent Systems",
+    title: "Agent Systems & Runtime Harness",
+    label: "06 · Agent Systems & Runtime Harness",
+    tagline: "Bounded Loops · Dual Meta-Tool Gateways · 3-Zone Prefix Compaction · Subagents & Evals",
+    desc: "Production agent harnesses: state-machine loops, cache-preserving tool gateways, paired context compaction, narrow-contract worktree subagents, and four-tuple evals.",
+    groups: [
+      ["G1", "Execution Loop, Streaming State Machines & Completion Gates"],
+      ["G2", "MCP Lifecycle, Dual Tool Gateways, Intent Binding & Sandboxes"],
+      ["G3", "Three-Zone Prefix Caching, Paired Compaction & Verifiable RAG"],
+      ["G4", "Durable Checkpoints, Narrow-Contract Subagents & Browser Harness"],
+      ["G5", "Trajectory Tracing, Four-Tuple Evals & Production Readiness"]
+    ]
+  }
+};
+
+function getInfraLang() {
+  try {
+    const params = new URLSearchParams(location.search);
+    const q = params.get("lang");
+    if (q === "en" || q === "zh") {
+      try { localStorage.setItem("infraguide-lang", q); } catch {}
+      return q;
+    }
+    const saved = localStorage.getItem("infraguide-lang");
+    if (saved === "en" || saved === "zh") return saved;
+  } catch {}
+  return "zh";
+}
+
+function setInfraLang(nextLang) {
+  const lang = nextLang === "en" ? "en" : "zh";
+  try { localStorage.setItem("infraguide-lang", lang); } catch {}
+  try {
+    const url = new URL(location.href);
+    if (lang === "en") url.searchParams.set("lang", "en");
+    else url.searchParams.delete("lang");
+    history.replaceState(history.state, "", url.pathname + url.search + url.hash);
+  } catch {}
+  applyInfraLanguage(lang);
+}
+
+function ensureHeaderLangSwitch() {
+  if (typeof document.createElement !== "function") return;
+  const searchBtn = document.getElementById("search-open");
+  const host = searchBtn?.parentElement || document.querySelector(".top-actions, header .topbar-inner, header");
+  if (!host) return;
+  let sw = document.querySelector(".infra-lang-switch");
+  if (!sw) {
+    sw = document.createElement("div");
+    sw.className = "infra-lang-switch";
+    sw.setAttribute("role", "group");
+    sw.setAttribute("aria-label", "Language Switch / 语言切换");
+    sw.innerHTML = "<button type=\"button\" class=\"infra-lang-btn\" data-set-lang=\"zh\">中文</button><button type=\"button\" class=\"infra-lang-btn\" data-set-lang=\"en\">EN</button>";
+    sw.addEventListener("click", e => {
+      const btn = e.target.closest("[data-set-lang]");
+      if (!btn) return;
+      setInfraLang(btn.dataset.setLang);
+    });
+    if (searchBtn) searchBtn.before(sw);
+    else host.prepend(sw);
+  }
+  const cur = getInfraLang();
+  sw.querySelectorAll("[data-set-lang]").forEach(b => {
+    const active = b.dataset.setLang === cur;
+    b.classList.toggle("is-active", active);
+    b.setAttribute("aria-pressed", String(active));
+  });
+}
+
+function rememberZhText(el) {
+  if (!el) return "";
+  if (el.dataset.zhText === undefined) el.dataset.zhText = el.textContent || "";
+  return el.dataset.zhText;
+}
+function rememberZhHTML(el) {
+  if (!el) return "";
+  if (el.dataset.zhHtml === undefined) el.dataset.zhHtml = el.innerHTML || "";
+  return el.dataset.zhHtml;
+}
+
+function syncSidebarEnglish(sidebar, isEn) {
+  if (!sidebar) return;
+  const topLinks = sidebar.querySelectorAll(".fp-top-links a");
+  if (topLinks[0]) { rememberZhText(topLinks[0]); topLinks[0].textContent = isEn ? "← Full 6-Layer Index" : topLinks[0].dataset.zhText; }
+  if (topLinks[1]) { rememberZhText(topLinks[1]); topLinks[1].textContent = isEn ? "Career Tracks →" : topLinks[1].dataset.zhText; }
+
+  sidebar.querySelectorAll(".fp-ptab[data-fp-tab]").forEach(btn => {
+    const pEn = infraPillarMetaEn[btn.dataset.fpTab];
+    const st = btn.querySelector("strong");
+    if (st && pEn) { rememberZhText(st); st.textContent = isEn ? pEn.shortName : st.dataset.zhText; }
+  });
+
+  const sInp = sidebar.querySelector(".fp-search-input");
+  if (sInp) {
+    if (!sInp.dataset.zhPh) sInp.dataset.zhPh = sInp.placeholder || "";
+    sInp.placeholder = isEn ? "🔍 Search all 99 chapters (EN / 中文)..." : sInp.dataset.zhPh;
+  }
+
+  const activeTab = sidebar.querySelector(".fp-ptab.is-active")?.dataset.fpTab;
+  const activePEn = activeTab ? infraPillarMetaEn[activeTab] : null;
+  const metaBox = sidebar.querySelector("[data-fp-meta]");
+  if (metaBox && activePEn) {
+    const st = metaBox.querySelector("strong"), sm = metaBox.querySelector("small"), fb = metaBox.querySelector("[data-fp-toggle-all]");
+    if (st) { rememberZhText(st); st.textContent = isEn ? activePEn.label : st.dataset.zhText; }
+    if (sm) { rememberZhText(sm); sm.textContent = isEn ? activePEn.tagline : sm.dataset.zhText; }
+    if (fb) { rememberZhText(fb); fb.textContent = isEn ? (fb.dataset.zhText === "展开" ? "Expand" : "Fold") : fb.dataset.zhText; }
+  }
+
+  sidebar.querySelectorAll(".fp-group[data-fp-gkey]").forEach(det => {
+    const [pid, gcode] = (det.dataset.fpGkey || "").split(":");
+    const pEn = infraPillarMetaEn[pid];
+    const gMatch = pEn?.groups.find(([c]) => c === gcode);
+    const gname = det.querySelector("summary .fp-gname");
+    if (gname && gMatch) { rememberZhText(gname); gname.textContent = isEn ? gMatch[1] : gname.dataset.zhText; }
+  });
+
+  sidebar.querySelectorAll('.fp-side-item > a[href*="/article/"]').forEach(a => {
+    const m = (a.getAttribute("href") || "").match(/\/article\/([a-z0-9-]+)\//);
+    if (!m) return;
+    const ed = typeof infraEnglishEditions === "object" && infraEnglishEditions ? infraEnglishEditions[m[1]] : null;
+    const lbl = a.querySelector(".fp-ch-lbl");
+    if (lbl && ed?.dirTitleEn) {
+      rememberZhHTML(lbl);
+      const hasDeep = lbl.dataset.zhHtml.includes("fp-deep-dot");
+      lbl.innerHTML = isEn ? (escapeHTML(ed.dirTitleEn) + (hasDeep ? "<em class=\"fp-deep-dot\" title=\"Dual-Layer Interactive Sandbox\">⚡</em>" : "")) : lbl.dataset.zhHtml;
+    }
+  });
+}
+
+function applyInfraLanguage(lang) {
+  if (typeof document.createElement !== "function") return;
+  const isEn = lang === "en";
+  document.documentElement.dataset.infraLang = lang;
+  ensureHeaderLangSwitch();
+
+  // 1. Header Top Navigation (exact route & data-pillar-nav matching!)
+  const exactRouteLabels = {
+    "/outline/": "Curriculum",
+    "/courses/": "Studio",
+    "/labs/": "Labs",
+    "/interview/": "Interviews",
+    "/roadmap/": "Roadmaps",
+    "/resources/": "Resources"
+  };
+  document.querySelectorAll("header .top-nav a").forEach(a => {
+    const pid = a.dataset.pillarNav;
+    if (pid && infraPillarMetaEn[pid]) {
+      rememberZhText(a);
+      a.textContent = isEn ? infraPillarMetaEn[pid].navLabel : a.dataset.zhText;
+      return;
+    }
+    const cleanHref = (a.getAttribute("href") || "").replace(/^https?:\/\/[^/]+/, "").replace(/^\/infra-guide(?=\/)/, "");
+    if (exactRouteLabels[cleanHref]) {
+      rememberZhText(a);
+      a.textContent = isEn ? exactRouteLabels[cleanHref] : a.dataset.zhText;
+    }
+  });
+
+  // 2. Home Hero & 6-Pillar Matrix (#module-grid .fp-home-card)
+  const heroH1 = document.querySelector(".infra-hero h1");
+  if (heroH1) {
+    rememberZhText(heroH1);
+    heroH1.textContent = isEn ? "Modern Computer Systems & AI Infrastructure" : heroH1.dataset.zhText;
+  }
+  const heroEye = document.querySelector(".infra-hero .eyebrow");
+  if (heroEye) {
+    rememberZhHTML(heroEye);
+    heroEye.innerHTML = isEn
+      ? "<span class=\"dot\"></span> MODERN COMPUTER SYSTEMS &amp; AI INFRASTRUCTURE · 99 CHAPTERS ACROSS 6 FULL-STACK LAYERS"
+      : heroEye.dataset.zhHtml;
+  }
+  const heroSub = document.querySelector(".infra-hero .hero-sub, .infra-hero > p");
+  if (heroSub) {
+    rememberZhText(heroSub);
+    heroSub.textContent = isEn
+      ? "First-principles engineering textbook, interactive dual-layer sandboxes, 109 animated scenes, and zero-dependency Python verification labs — from silicon caches and OS kernels to PB-scale AI Data, 10k-GPU RL training, and Agent runtime harnesses."
+      : heroSub.dataset.zhText;
+  }
+  document.querySelectorAll(".fp-home-card").forEach(card => {
+    const cls = [...card.classList].find(c => c.startsWith("pillar-"));
+    const pid = cls ? cls.slice("pillar-".length) : "";
+    const pEn = infraPillarMetaEn[pid];
+    if (!pEn) return;
+    const idxEl = card.querySelector(".track-index");
+    const h2 = card.querySelector("h2");
+    const h3 = card.querySelector("h3");
+    const p = card.querySelector("p");
+    if (idxEl) {
+      rememberZhText(idxEl);
+      idxEl.textContent = isEn ? idxEl.dataset.zhText.replace(/(\d+)\s*章/, "$1 Chapters") : idxEl.dataset.zhText;
+    }
+    if (h2) { rememberZhHTML(h2); h2.innerHTML = isEn ? (escapeHTML(pEn.title) + "<span>↗</span>") : h2.dataset.zhHtml; }
+    if (h3) { rememberZhText(h3); h3.textContent = isEn ? pEn.tagline : h3.dataset.zhText; }
+    if (p) { rememberZhText(p); p.textContent = isEn ? pEn.desc : p.dataset.zhText; }
+    card.querySelectorAll(".fp-card-groups > span").forEach((sp, i) => {
+      if (!pEn.groups[i]) return;
+      rememberZhText(sp);
+      sp.textContent = isEn ? (pEn.groups[i][0] + " " + pEn.groups[i][1]) : sp.dataset.zhText;
+    });
+  });
+
+  // 3. Left Sidebar
+  syncSidebarEnglish(document.querySelector(".sidebar"), isEn);
+
+  // 4. Outline Page
+  document.querySelectorAll("[data-outline-pillar]").forEach(btn => {
+    const pid = btn.dataset.outlinePillar;
+    rememberZhText(btn);
+    if (pid === "all") btn.textContent = isEn ? "All 6 Layers (99)" : btn.dataset.zhText;
+    else if (infraPillarMetaEn[pid]) btn.textContent = isEn ? infraPillarMetaEn[pid].navLabel : btn.dataset.zhText;
+  });
+  document.querySelectorAll('#full-outline .outline-chapter[href*="/article/"]').forEach(card => {
+    const m = (card.getAttribute("href") || "").match(/\/article\/([a-z0-9-]+)\//);
+    if (!m) return;
+    const ed = typeof infraEnglishEditions === "object" && infraEnglishEditions ? infraEnglishEditions[m[1]] : null;
+    if (!ed) return;
+    const st = card.querySelector("strong, .outline-title");
+    const sub = card.querySelector(".outline-plain-sub");
+    if (st && ed.titleEn) { rememberZhText(st); st.textContent = isEn ? ed.titleEn : st.dataset.zhText; }
+    if (sub && ed.subtitleEn) { rememberZhText(sub); sub.textContent = isEn ? ed.subtitleEn : sub.dataset.zhText; }
+  });
+
+  // 5. Active Chapter Page
+  const article = document.querySelector(".article");
+  if (!article) return;
+  const chId = canonicalChapterFromPath(documentPathname());
+  const ed = chId && typeof infraEnglishEditions === "object" && infraEnglishEditions ? infraEnglishEditions[chId] : null;
+  if (!ed) return;
+
+  const h1 = article.querySelector("h1");
+  if (h1 && ed.titleEn) {
+    rememberZhText(h1);
+    const numPrefix = (h1.dataset.zhText.match(/^[A-Z0-9.]+\s+/) || [""])[0];
+    h1.textContent = isEn ? (numPrefix + ed.titleEn) : h1.dataset.zhText;
+  }
+  const chlSub = article.querySelector(".chapter-human-lead .chl-sub");
+  if (chlSub && ed.subtitleEn) {
+    rememberZhText(chlSub);
+    chlSub.textContent = isEn ? ed.subtitleEn : chlSub.dataset.zhText;
+  }
+
+  let blueprint = article.querySelector(".en-edition-blueprint");
+  if (isEn) {
+    if (!blueprint) {
+      blueprint = document.createElement("section");
+      blueprint.className = "en-edition-blueprint";
+      blueprint.setAttribute("aria-label", "English Systems Engineering Edition");
+      const metricRows = (ed.keyMetricsEn || []).map(([mName, mVal, mWhy]) =>
+        "<tr><td><strong>" + escapeHTML(mName) + "</strong></td><td><code>" + escapeHTML(mVal) + "</code></td><td>" + escapeHTML(mWhy) + "</td></tr>"
+      ).join("");
+      const secCards = (ed.sectionTakeawaysEn || []).map((txt, idx) =>
+        "<a class=\"eeb-sec-card\" href=\"" + location.pathname + location.search + "#section-" + (idx + 1) + "\" style=\"text-decoration:none\">" +
+        "<span class=\"eeb-sec-num\">Section 0" + (idx + 1) + "</span><p class=\"eeb-sec-text\">" + escapeHTML(txt) + "</p></a>"
+      ).join("");
+      blueprint.innerHTML =
+        "<div class=\"eeb-head\"><div><span class=\"eeb-kicker\">ENGLISH SYSTEMS EDITION · FIRST-PRINCIPLES ARCHITECTURE</span>" +
+        "<h2 class=\"eeb-title\">" + escapeHTML(ed.titleEn) + "</h2>" +
+        "<p class=\"eeb-sub\">" + escapeHTML(ed.subtitleEn || "") + "</p></div>" +
+        "<button type=\"button\" class=\"infra-lang-btn is-active\" data-switch-back-zh>切换回纯中文视图</button></div>" +
+        "<p class=\"eeb-summary\">" + escapeHTML(ed.summaryEn || "") + "</p>" +
+        (metricRows ? "<div class=\"table-wrap\"><table><thead><tr><th>Mechanism / Metric</th><th>Verified Bound</th><th>Production Engineering Impact</th></tr></thead><tbody>" + metricRows + "</tbody></table></div>" : "") +
+        "<div class=\"eeb-sec-list\">" + secCards + "</div>";
+      blueprint.querySelector("[data-switch-back-zh]")?.addEventListener("click", () => setInfraLang("zh"));
+      const anchor = article.querySelector(".en-interview-card") || article.querySelector(".chapter-human-lead") || h1;
+      if (anchor?.after) anchor.after(blueprint);
+    }
+    blueprint.hidden = false;
+    const interviewCard = article.querySelector("details.en-interview-card");
+    if (interviewCard) interviewCard.open = true;
+
+    article.querySelectorAll(":scope > .article-section[id^=\"section-\"]").forEach((sec, idx) => {
+      const tk = ed.sectionTakeawaysEn?.[idx];
+      if (!tk) return;
+      let banner = sec.querySelector(".sec-en-takeaway-banner");
+      if (!banner) {
+        banner = document.createElement("div");
+        banner.className = "sec-en-takeaway-banner";
+        banner.innerHTML = "<strong>🇬🇧 Section " + String(idx + 1).padStart(2, "0") + " Key Takeaway:</strong><span>" + escapeHTML(tk) + "</span>";
+        const h2 = sec.querySelector("h2");
+        if (h2?.after) h2.after(banner);
+      }
+      banner.hidden = false;
+    });
+  } else {
+    if (blueprint) blueprint.hidden = true;
+    article.querySelectorAll(".sec-en-takeaway-banner").forEach(b => { b.hidden = true; });
+  }
+}
+
+function initChapterInterviewPitchCard(article, signal) {
+  if (!article || typeof document.createElement !== "function") return;
+  const chId = canonicalChapterFromPath(documentPathname());
+  const ed = chId && typeof infraEnglishEditions === "object" && infraEnglishEditions ? infraEnglishEditions[chId] : null;
+  if (!ed || !ed.interviewPitchEn?.pitchEn || article.querySelector(".en-interview-card")) return;
+
+  const card = document.createElement("details");
+  card.className = "en-interview-card";
+  if (getInfraLang() === "en") card.open = true;
+
+  const termsHTML = (ed.termsEn || []).map(([zhT, enT, defT]) =>
+    "<div class=\"eic-term-item\"><div class=\"eic-term-pair\"><span class=\"eic-term-en\">" + escapeHTML(enT) + "</span><span class=\"eic-term-zh\">" + escapeHTML(zhT) + "</span></div><p class=\"eic-term-def\">" + escapeHTML(defT) + "</p></div>"
+  ).join("");
+
+  card.innerHTML =
+    "<summary><span class=\"eic-sum-left\"><span class=\"eic-pill\">BILINGUAL · INTERVIEW PITCH</span><span>🎤 中英核心术语对照 &amp; System Design 英文面试表达卡</span></span><span class=\"eic-toggle-hint\">展开 60 秒英文面试回答 ▾</span></summary>" +
+    "<div class=\"eic-body\">" +
+    "<div class=\"eic-pitch-box\">" +
+    "<p class=\"eic-q\">Q: " + escapeHTML(ed.interviewPitchEn.questionEn || ("How would you architect and reason about " + ed.titleEn + "?")) + "</p>" +
+    "<p class=\"eic-pitch\">\"" + escapeHTML(ed.interviewPitchEn.pitchEn) + "\"</p>" +
+    (ed.interviewPitchEn.pitfallsEn ? "<p class=\"eic-pitfall\"><strong>⚠️ Follow-Up Trap &amp; Defense:</strong> " + escapeHTML(ed.interviewPitchEn.pitfallsEn) + "</p>" : "") +
+    "<div class=\"eic-actions\">" +
+    "<button type=\"button\" class=\"eic-act-btn\" data-eic-copy>📋 Copy English Pitch</button>" +
+    "<button type=\"button\" class=\"eic-act-btn\" data-eic-speak>🔊 Listen (en-US)</button>" +
+    "<button type=\"button\" class=\"eic-act-btn\" data-eic-full-en>🌐 Switch Page to Full EN View</button>" +
+    "</div></div>" +
+    (termsHTML ? "<div class=\"eic-terms-grid\">" + termsHTML + "</div>" : "") +
+    "</div>";
+
+  card.querySelector("[data-eic-copy]")?.addEventListener("click", e => {
+    const btn = e.currentTarget;
+    navigator.clipboard?.writeText(ed.interviewPitchEn.pitchEn);
+    btn.textContent = "✅ Copied!";
+    setTimeout(() => { btn.textContent = "📋 Copy English Pitch"; }, 1600);
+  }, { signal });
+
+  card.querySelector("[data-eic-speak]")?.addEventListener("click", e => {
+    const btn = e.currentTarget;
+    if (typeof SpeechSynthesisUtterance !== "function" || !window.speechSynthesis) return;
+    try {
+      window.speechSynthesis.cancel();
+      const u = new SpeechSynthesisUtterance(ed.interviewPitchEn.pitchEn);
+      u.lang = "en-US";
+      u.rate = 1.02;
+      u.onend = () => { btn.textContent = "🔊 Listen (en-US)"; };
+      btn.textContent = "⏹ Speaking...";
+      window.speechSynthesis.speak(u);
+    } catch {}
+  }, { signal });
+
+  card.querySelector("[data-eic-full-en]")?.addEventListener("click", () => {
+    setInfraLang(getInfraLang() === "en" ? "zh" : "en");
+  }, { signal });
+
+  const lead = article.querySelector(".chapter-human-lead") || article.querySelector("h1");
+  if (lead?.after) lead.after(card);
+  signal?.addEventListener("abort", () => card.remove(), { once: true });
+}
+
+function initBilingualEngine(article, signal) {
+  if (typeof document.createElement !== "function") return;
+  ensureHeaderLangSwitch();
+  if (article) initChapterInterviewPitchCard(article, signal);
+  applyInfraLanguage(getInfraLang());
+}
+
 function initReadingComfort(){
  if(typeof document.createElement!=='function')return; // Static rendering has no browser DOM.
  comfortAbort?.abort();
@@ -23253,6 +23688,7 @@ function initReadingComfort(){
  initInlineGlossary(article,signal);
  initReaderKeyboardShortcuts(article,signal);
  initReadableArticleFlow(article,toolbar,signal);
+ initBilingualEngine(article,signal);
 
  // Enrich right-hand TOC & mobile directory with interactive highlights, and auto-open closed <details> on any #anchor click
  const tocContainer=document.querySelector('.toc');

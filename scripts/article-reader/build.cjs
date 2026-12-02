@@ -50,6 +50,7 @@ function buildReader({context,staticReadingVersion,root,readSource,assetDirector
   names.map(fn).join(''),"const learningProfileRoute=profile=>profile.route;\n",
   "let progress=readStore('cloudinfra-progress',{});if(!progress||typeof progress!=='object'||Array.isArray(progress))progress={};\nlet checks=readStore('cloudinfra-checks',{});if(!checks||typeof checks!=='object'||Array.isArray(checks))checks={};\nlet searchIndex=-1,searchItems=[],toastTimer,currentPath='';\nconst ordered=modules.flatMap(m=>articles.filter(a=>a.module===m.id));\n",
   readSource('dist/plain-human-guides.js'),
+  readSource('dist/i18n-en-editions.js'),
   readSource('dist/reading-comfort.js'),
   "// Module field-map widgets are explicitly unsupported on the article path.\nfunction initFieldConceptMaps(){if(document.querySelector('[data-field-map]'))throw Error('unsupported article field map');}\n",
   searchFunctions.map(name=>name==='rankSiteSearch'?rankOriginal.replace(searchAcquisition,"(()=>{throw Error('pass search candidates explicitly')})()"):fn(name)).join(''),

@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "canonical_script_count": 237,
+  "canonical_script_count": 238,
   "public_script_count": 9,
   "bundles": [
     {
@@ -550,8 +550,8 @@
     },
     {
       "file": "runtime-06.js",
-      "sha256": "099e84a87215fa45ae48053af8bd6521b63d72f05cc78fae5eeb6cfc22499e23",
-      "bytes": 8428438,
+      "sha256": "b1e7af75cca46f18c142ea924723bd48115e3a53c4a37e494c4f660eae4e6000",
+      "bytes": 9002797,
       "sources": [
         {
           "file": "agent-observation-lessons.js",
@@ -1205,13 +1205,18 @@
         },
         {
           "file": "static-reading-version.js",
-          "sha256": "f38af25689413009bce874e61641606c3d80ead640805ae0584d5b7811b5438c",
+          "sha256": "21c07ec6b47fc7f26c06e2fa4057218c054daf6f3f41905cf4c4982f83de1795",
           "bytes": 145
         },
         {
           "file": "plain-human-guides.js",
           "sha256": "63946c2709656007a829cef46c034e77cab206c58566d62ec7c1e4957fdd4081",
           "bytes": 3581694
+        },
+        {
+          "file": "i18n-en-editions.js",
+          "sha256": "c172baf59c89b852cf532b1a25d95aa18c1bfcc071417151a5f85011e96ed54c",
+          "bytes": 574332
         }
       ]
     }
@@ -1219,8 +1224,8 @@
   "standalone": [
     {
       "file": "reading-comfort.js",
-      "sha256": "bad49f79508897d0f9a69e5ac08034e2222e2a395f69baa1fb1681314cf92cbe",
-      "bytes": 1592440
+      "sha256": "572de375fc8bf494f02c7422d7e72045ef5299c77e59babbd4d237a24cc14182",
+      "bytes": 1614554
     },
     {
       "file": "site-search.js",

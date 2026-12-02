@@ -155,6 +155,13 @@ def check(page, base: str, article: str, label: str) -> None:
     assert page.locator('.tk-scale-row').count() >= 8, (label, article, 'toolkit scale rows')
     page.click('[data-toolkit-close]')
     assert page.locator('dialog.toolkit-dialog[open]').count() == 0, (label, article, 'toolkit dialog closed')
+    assert page.locator('.infra-lang-switch').count() == 1 and page.locator('.en-interview-card').count() == 1, (label, article, 'bilingual switch & interview pitch card')
+    page.click('[data-set-lang="en"]')
+    assert page.evaluate("document.documentElement.dataset.infraLang === 'en' && location.search.includes('lang=en')"), (label, article, 'switch to EN updates dataset & URL')
+    assert page.locator('.en-edition-blueprint').is_visible() and page.locator('.sec-en-takeaway-banner').count() >= 5, (label, article, 'EN blueprint & section banners visible')
+    assert not page.evaluate('document.documentElement.scrollWidth > innerWidth'), (label, article, 'EN view zero horizontal overflow')
+    page.click('[data-set-lang="zh"]')
+    assert page.evaluate("document.documentElement.dataset.infraLang === 'zh' && !location.search.includes('lang=en')"), (label, article, 'switch back to ZH restores state')
     if page.locator('.sec-human-prose > figure').count() >= 1:
         assert page.locator('.sec-human-prose > figure .fig-human-guide').count() >= 1, (label, article, 'inline svg fig-human-guide present')
         assert page.locator('.sec-human-prose > figure .fig-human-guide').first.is_visible(), (label, article, 'inline svg fig-human-guide visible')
