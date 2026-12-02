@@ -2263,6 +2263,57 @@ const decisionTreesData=[
  }
 ];
 
+
+const decisionTreesEnData = [
+  {
+    label: 'LLM Training & Sharding',
+    start: 'q1',
+    nodes: {
+      q1: { q: 'Does a single 80GB GPU fit the 16Ψ mixed-precision training state (e.g. 7B needs ~112 GB)?', opts: [['Fits comfortably (< 60 GB)', 'res_ddp'], ['Exceeds 80 GB — needs sharding across GPUs', 'q2']] },
+      q2: { q: 'Do all GPUs reside inside one NVLink node (900-1800 GB/s), or span multiple RDMA nodes?', opts: [['Single 8-GPU NVLink node or <= 32B across a few nodes', 'res_fsdp'], ['70B+ across dozens/hundreds of nodes', 'res_3d']] },
+      res_ddp: { done: true, title: 'Prescription: PyTorch DDP + 25MB Async Backward Gradient Buckets', detail: 'Replicate model states per GPU and overlap Ring AllReduce inside 25MB backward buckets to hide >80% of communication latency.', ch: 'ddp-code', chTitle: 'A2.4 Two-Process DDP & Gradient Buckets' },
+      res_fsdp: { done: true, title: 'Prescription: ZeRO-3 / FSDP Sharding + Selective Activation Checkpointing', detail: 'Shard 16Ψ weights, gradients, and Adam moments across data-parallel ranks while prefetching the next layer AllGather asynchronously.', ch: 'distributed-training', chTitle: 'A2.2 DDP, FSDP/ZeRO, TP & PP' },
+      res_3d: { done: true, title: 'Prescription: 3D Parallelism (Intra-Node TP=8 + Inter-Node PP + FSDP) + Two-Stage Async Checkpointing', detail: 'Keep chatty per-layer Tensor Parallelism strictly inside NVLink domains, pipeline stages across RoCE switches, and snapshot optimizer state to pinned host DRAM.', ch: 'megascale-goodput', chTitle: 'A2.10 10,000-GPU Goodput & Fault Tolerance' }
+    }
+  },
+  {
+    label: 'LLM Serving & KV Latency',
+    start: 'q1',
+    nodes: {
+      q1: { q: 'Which latency metric is breaching SLO right now: Time-To-First-Token (TTFT) or Inter-Token Latency (TPOT)?', opts: [['TTFT spikes under long prompts or bursts', 'res_pd'], ['TPOT / concurrency collapses due to HBM exhaustion', 'res_kv']] },
+      res_pd: { done: true, title: 'Prescription: Prefill-Decode Disaggregation + Prefix-Aware KV Routing', detail: 'Isolate compute-bound chunked prefill away from latency-sensitive decode batches and route shared system/RAG prefixes to warm KV cache instances.', ch: 'llm-gateway-routing', chTitle: 'A3.9 LLM Gateway & Prefix-Aware Routing' },
+      res_kv: { done: true, title: 'Prescription: PagedAttention + GQA/MLA + FP8 KV Quantization', detail: 'Eliminate contiguous KV fragmentation (<4% waste), halve KV bandwidth via FP8 quantization, and use speculative decoding when batch size is small.', ch: 'model-serving', chTitle: 'A3.4 KV Cache & Continuous Batching' }
+    }
+  },
+  {
+    label: 'Cloud & Network Triage',
+    start: 'q1',
+    nodes: {
+      q1: { q: 'p99 latency jumped 10x, yet host CPU utilization looks low (< 25%). What do container metrics show?', opts: [['cgroup nr_throttled / throttled_usec is climbing', 'res_cfs'], ['Zero throttling — threads sit off-CPU waiting on I/O or sockets', 'res_net']] },
+      res_cfs: { done: true, title: 'Prescription: Fix Linux CFS Quota Bursting & Right-Size Worker Threads', detail: '16 worker threads can burn a 50ms/100ms CPU limit in 3.1ms and stall throttled for 96.9ms while the host sits idle. Raise CPU limits or align thread count.', ch: 'linux-resource', chTitle: 'P0.1 Processes, Threads & CFS Accounting' },
+      res_net: { done: true, title: 'Prescription: Decompose DNS -> TCP/TLS -> Pool Wait -> Downstream Storage', detail: 'Eliminate per-RPC TLS handshakes via keep-alive pools (upstream idle < downstream idle) and check connection-pool queuing vs lock contention.', ch: 'network-diagnosis', chTitle: 'C2.2 Six-Segment Network Latency Diagnosis' }
+    }
+  },
+  {
+    label: 'Agent Auth & Idempotency',
+    start: 'q1',
+    nodes: {
+      q1: { q: 'What failure mode are you hardening your Agent runtime against?', opts: [['Prompt injection tricking tools into unauthorized writes/exfiltration', 'res_sec'], ['Worker crash or timeout causing duplicate refunds/writes on retry', 'res_idem']] },
+      res_sec: { done: true, title: 'Prescription: Zero-Trust Capability Gate + Split Shell/Browser Execution Planes', detail: 'Never trust LLM arguments or external MCP readOnly hints; enforce deterministic host RBAC ceilings and isolate browser cookies away from code sandboxes.', ch: 'agent-security', chTitle: 'G2 Identity, Permissions & Prompt Injection' },
+      res_idem: { done: true, title: 'Prescription: Write-Ahead Intent Log + Deterministic op_id Idempotency Receipts', detail: 'Persist slot-bound idempotency keys before invoking external APIs so crashed workers replay stored receipts with zero duplicate side-effects.', ch: 'agent-recovery', chTitle: 'G4 Side-Effects, Idempotency & Crash Recovery' }
+    }
+  },
+  {
+    label: 'Agent Cost, Cache & Gates',
+    start: 'q1',
+    nodes: {
+      q1: { q: 'Where is your multi-turn Agent harness bleeding tokens or shipping broken edits?', opts: [['400+ MCP tools busting Prefix KV Cache every turn', 'res_gw'], ['Agent claims "All tests pass!" after making a last-second unverified edit', 'res_gate']] },
+      res_gw: { done: true, title: 'Prescription: Frozen Top-Level Core Tools + search_tools / execute_tool Dual Gateway', detail: 'Keep top-level tools[] byte-identical (~2,400 tokens) to preserve 92%+ Prefix KV Cache hits while disclosing schemas as ordinary tool_result text.', ch: 'tool-gateway-discovery', chTitle: 'G2.2 Dual-Gateway Tool Discovery' },
+      res_gate: { done: true, title: 'Prescription: Tree-Hash-Bound Verification Ledger + Pre-Completion Gate', detail: 'Invalidate prior test green-lights immediately whenever tree_hash changes (H2 != H1) and block final completion summaries until fresh verification passes.', ch: 'agent-runtime', chTitle: 'G1 Agent Runtime Loop & Completion Gates' }
+    }
+  }
+];
+
 function initDecisionTreeWidget(anchor,signal){
  if(!anchor||typeof anchor.after!=='function')return;
  const box=document.createElement('section');
@@ -2276,17 +2327,25 @@ function initDecisionTreeWidget(anchor,signal){
 
  const stage=box.querySelector('[data-dt-stage]');
  function renderStep(){
-  const tree=decisionTreesData[treeIdx];
-  const curId=history.length?history[history.length-1].next:tree.start;
-  const node=tree.nodes[curId];
+  const enDt=(typeof getInfraLang==='function'&&getInfraLang()==='en');
+  const activeTrees=enDt?decisionTreesEnData:decisionTreesData;
+  if(treeIdx>=activeTrees.length)treeIdx=0;
+  const dtBadge=box.querySelector('.dt-badge'),dtStrong=box.querySelector('.dt-head strong');
+  if(dtBadge)dtBadge.textContent=enDt?'ARCHITECTURE DECISION TREE':'交互决策树';
+  if(dtStrong)dtStrong.textContent=enDt?'Facing an Architecture Trade-Off or Production Incident? Pick 2 Clues for a Prescription':'遇到具体架构选型或线上异常？点选 2 步直达工程处方';
+  const tabsWrap=box.querySelector('.dt-tabs');
+  if(tabsWrap)tabsWrap.innerHTML=activeTrees.map((t,i)=>'<button type="button" role="tab" class="'+(i===treeIdx?'active':'')+'" data-dt-tree="'+i+'">'+escapeHTML(t.label)+'</button>').join('');
+  const tree=activeTrees[treeIdx];
+  const curId=history.length&&tree.nodes[history[history.length-1].next]?history[history.length-1].next:tree.start;
+  const node=tree.nodes[curId]||tree.nodes[tree.start];
   const trailHTML=history.length
-   ?'<div class="dt-trail"><span>已选条件：'+history.map(h=>'<b>'+escapeHTML(h.choice)+'</b>').join(' → ')+'</span><button type="button" data-dt-reset>↺ 重新选择</button></div>'
+   ?'<div class="dt-trail"><span>'+(enDt?'Selected: ':'已选条件：')+history.map(h=>'<b>'+escapeHTML(h.choice)+'</b>').join(' → ')+'</span><button type="button" data-dt-reset>'+(enDt?'↺ Restart':'↺ 重新选择')+'</button></div>'
    :'';
   if(node.done){
    stage.innerHTML=trailHTML+
     '<div class="dt-result"><strong>✅ '+escapeHTML(node.title)+'</strong><p>'+escapeHTML(node.detail)+'</p>'+
-    '<div class="dt-result-actions"><a class="btn" href="'+escapeHTML(hostedPath('/article/'+node.ch+'/'))+'">深入阅读：'+escapeHTML(node.chTitle)+' →</a>'+
-    '<button type="button" class="btn secondary" data-dt-back>← 返回上一步</button></div></div>';
+    '<div class="dt-result-actions"><a class="btn" href="'+escapeHTML(hostedPath('/article/'+node.ch+'/'))+'">'+(enDt?'Read Deep-Dive: ':'深入阅读：')+escapeHTML(node.chTitle)+' →</a>'+
+    '<button type="button" class="btn secondary" data-dt-back>'+(enDt?'← Previous Step':'← 返回上一步')+'</button></div></div>';
   }else{
    stage.innerHTML=trailHTML+
     '<div class="dt-question"><p>Q'+(history.length+1)+'. '+escapeHTML(node.q)+'</p><div class="dt-options">'+
@@ -2294,6 +2353,7 @@ function initDecisionTreeWidget(anchor,signal){
     '</div></div>';
   }
  }
+ box._syncDtLang=()=>{history=[];renderStep();};
  box.addEventListener('click',e=>{
   const tBtn=e.target.closest('[data-dt-tree]');
   if(tBtn){
@@ -24095,7 +24155,7 @@ function applyInfraLanguage(lang) {
         if (mb) {
           rememberZhText(mb);
           mb.textContent = isEn
-            ? mb.dataset.zhText.replace("章", "Ch").replace("幕配音推演", "Episodes").replace("幕", "Ep").replace(/已打卡\s*(\d+)\s*项/, "$1 Checked").replace(/(\d+)\s*道大厂高频真题/, "$1 Core Q&As")
+            ? mb.dataset.zhText.replace(/含\s*(\d+)\s*章零基础必修/, "$1 Core Foundations").replace("章", "Ch").replace("幕配音推演", "Episodes").replace("幕", "Ep").replace(/已打卡\s*(\d+)\s*项/, "$1 Checked").replace(/(\d+)\s*道大厂高频真题/, "$1 Core Q&As")
             : mb.dataset.zhText;
         }
         if (msm) { rememberZhText(msm); msm.textContent = isEn ? mSmalls[idx] : msm.dataset.zhText; }
@@ -24106,12 +24166,26 @@ function applyInfraLanguage(lang) {
   // 3. Left Sidebar
   syncSidebarEnglish(document.querySelector(".sidebar"), isEn);
 
-  // 4. Outline Page
+  // 4. Outline Page & Decision Tree Sync
+  document.querySelectorAll(".decision-tree-hub").forEach(dt => {
+    if (dt.dataset.lastLang !== lang) { dt.dataset.lastLang = lang; dt._syncDtLang?.(); }
+  });
   document.querySelectorAll("[data-outline-pillar]").forEach(btn => {
     const pid = btn.dataset.outlinePillar;
     rememberZhText(btn);
-    if (pid === "all") btn.textContent = isEn ? "All 6 Layers (99)" : btn.dataset.zhText;
-    else if (infraPillarMetaEn[pid]) btn.textContent = isEn ? infraPillarMetaEn[pid].navLabel : btn.dataset.zhText;
+    if (pid === "all") btn.textContent = isEn ? "🏛️ All 6 Layers (99)" : btn.dataset.zhText;
+    else if (infraPillarMetaEn[pid]) {
+      const cntM = btn.dataset.zhText.match(/\((\d+)\)/);
+      btn.textContent = isEn ? (infraPillarMetaEn[pid].navLabel + (cntM ? " (" + cntM[1] + ")" : "")) : btn.dataset.zhText;
+    }
+  });
+  document.querySelectorAll("[data-outline-filter]").forEach(btn => {
+    rememberZhText(btn);
+    if (!isEn) { btn.textContent = btn.dataset.zhText; return; }
+    const cnt = (btn.dataset.zhText.match(/\((\d+)\)/) || ["", ""])[1];
+    const map = { all: "All Chapters", basic: "Core Foundations", spine: "Role Spine", deep: "Advanced Deep-Dives", deepsim: "⚡ Dual-Layer Sandboxes", starred: "⭐ Bookmarked & Notes" };
+    const lbl = map[btn.dataset.outlineFilter];
+    if (lbl) btn.textContent = lbl + (cnt ? " (" + cnt + ")" : "");
   });
   document.querySelectorAll('#full-outline .outline-chapter[href*="/article/"]').forEach(card => {
     const m = (card.getAttribute("href") || "").match(/\/article\/([a-z0-9-]+)\//);
@@ -24127,18 +24201,142 @@ function applyInfraLanguage(lang) {
 
   // 4b. Workbench Pages (/courses/, /labs/, /roadmap/, /interview/) reversible EN chrome
   const pathClean = documentPathname().replace(/^\/infra-guide(?=\/)/, '');
-  if (pathClean.startsWith('/labs')) {
+  if (pathClean.startsWith('/outline')) {
     const h1El = document.querySelector('main.collection h1');
     const descEl = document.querySelector('main.collection > p.description');
-    if (h1El) { rememberZhText(h1El); h1El.textContent = isEn ? 'Hands-On Verification Labs' : h1El.dataset.zhText; }
-    if (descEl) { rememberZhText(descEl); descEl.textContent = isEn ? 'Zero-dependency reproducible Python & systems labs across Hardware, OS/Storage, AI Data, Cloud-Native, LLM Clusters, and Agent Runtimes.' : descEl.dataset.zhText; }
+    const eyeEl = document.querySelector('main.collection > .eyebrow');
+    const bcEl = document.querySelector('main.collection .breadcrumb');
+    if (h1El) { rememberZhText(h1El); h1El.textContent = isEn ? 'Full-Stack Systems & AI Infrastructure Curriculum (99 Chapters)' : h1El.dataset.zhText; }
+    if (descEl) { rememberZhText(descEl); descEl.textContent = isEn ? 'Navigate all 99 chapters and 838 sections across Hardware Architecture, OS & Network Kernels, Storage & AI Data, Cloud-Native SRE, 10k-GPU LLM/RL Systems, and Production Agent Runtimes.' : descEl.dataset.zhText; }
+    if (eyeEl) { rememberZhText(eyeEl); eyeEl.textContent = isEn ? 'CURRICULUM ATLAS · 6 FULL-STACK SYSTEM LAYERS' : eyeEl.dataset.zhText; }
+    if (bcEl) { rememberZhHTML(bcEl); bcEl.innerHTML = isEn ? '<a href="' + hostedPath('/') + '">InfraAtlas</a> / <span>Full 99-Chapter Curriculum</span>' : bcEl.dataset.zhHtml; }
+    const pathLinks = document.querySelectorAll('.path-links a');
+    if (pathLinks.length >= 5) {
+      const plEn = ['Cloud Systems ↓', 'AI & RL Systems ↓', 'Agent Systems ↓', '16:9 Overview Studio (30 Scenes) →', '7 Career Roadmaps →'];
+      pathLinks.forEach((a, idx) => { if (plEn[idx]) { rememberZhText(a); a.textContent = isEn ? plEn[idx] : a.dataset.zhText; } });
+    }
+    const oSearch = document.querySelector('.outline-controls .outline-search');
+    if (oSearch) { if (!oSearch.dataset.zhPh) oSearch.dataset.zhPh = oSearch.placeholder || ''; oSearch.placeholder = isEn ? 'Filter 99 chapters by title, ID, or concept (e.g. KV Cache, Raft, RoCE)...' : oSearch.dataset.zhPh; }
+    const oExp = document.querySelector('[data-outline-expand]');
+    if (oExp) { rememberZhText(oExp); oExp.textContent = isEn ? 'Expand All Modules' : oExp.dataset.zhText; }
+    const oNotes = document.querySelector('[data-export-notes]');
+    if (oNotes) { rememberZhText(oNotes); oNotes.textContent = isEn ? '📥 Export Notes' : oNotes.dataset.zhText; }
+    const oTk = document.querySelector('.outline-controls [data-open-toolkit]');
+    if (oTk) { rememberZhText(oTk); oTk.textContent = isEn ? 'VRAM & Latency Scale' : oTk.dataset.zhText; }
+    const oGl = document.querySelector('.outline-controls [data-open-glossary]');
+    if (oGl) { rememberZhText(oGl); oGl.textContent = isEn ? 'Glossary' : oGl.dataset.zhText; }
+    document.querySelectorAll('.outline-chapter .chapter-priority').forEach(pr => {
+      rememberZhText(pr);
+      if (!isEn) { pr.textContent = pr.dataset.zhText; return; }
+      const pMap = { '基础必修': 'Core', '岗位重点': 'Role Key', '专题深入': 'Deep-Dive' };
+      if (pMap[pr.dataset.zhText.trim()]) pr.textContent = pMap[pr.dataset.zhText.trim()];
+    });
+  } else if (pathClean.startsWith('/labs')) {
+    const h1El = document.querySelector('main.collection h1');
+    const descEl = document.querySelector('main.collection > p.description');
+    const bcEl = document.querySelector('main.collection .breadcrumb');
+    if (h1El) { rememberZhText(h1El); h1El.textContent = isEn ? 'Hands-On Reproducible Verification Labs (199 Tasks)' : h1El.dataset.zhText; }
+    if (descEl) { rememberZhText(descEl); descEl.textContent = isEn ? 'Zero-dependency Python scripts, SQLite/socket state machines, and cluster harnesses across Hardware, OS/Storage, AI Data, Cloud-Native, LLM Training/Serving, and Agent Runtimes.' : descEl.dataset.zhText; }
+    if (bcEl) { rememberZhHTML(bcEl); bcEl.innerHTML = isEn ? '<a href="' + hostedPath('/') + '">InfraAtlas</a> / <span>Hands-On Verification Labs</span>' : bcEl.dataset.zhHtml; }
     const allTab = document.querySelector('.lab-track-nav a[href*="#labs-all"]');
     if (allTab) { rememberZhHTML(allTab); allTab.innerHTML = isEn ? allTab.dataset.zhHtml.replace('全部', 'All Labs') : allTab.dataset.zhHtml; }
+    const shelf = document.querySelector('.labs-starter-shelf');
+    if (shelf) {
+      rememberZhHTML(shelf);
+      if (isEn) {
+        const cards = [...shelf.querySelectorAll('.starter-lab-card')];
+        const stHead = shelf.querySelector('.starter-shelf-head strong'), stSub = shelf.querySelector('.starter-shelf-head span');
+        if (stHead) stHead.textContent = 'Running Your First Lab? Start With These 3 Zero-Config Scripts';
+        if (stSub) stSub.textContent = 'Requires only Python 3.9+ standard library — zero Docker, Kubernetes, or GPU drivers needed';
+        const stEn = [
+          ['Cloud · Zero-Dep Pick', 'CPU Time vs. Wall-Clock Wait Are Two Separate Ledgers', 'Contrast on-CPU accounting against off-CPU socket/lock stalls in 10 seconds.', 'Python 3.9+ Stdlib · 10s Run →'],
+          ['AI · Zero-Dep Pick', 'Hand-Verify Causal Attention & Incremental KV Cache', 'Run exact causal masking and step-by-step KV reuse in pure Python with 0.0 numerical drift.', 'Python 3.9+ Stdlib · No GPU →'],
+          ['Agent · Zero-Dep Pick', 'Why Two Retries Produce Exactly One Business Side-Effect', 'Simulate post-commit worker crashes and verify how idempotent op_id receipts prevent double writes.', 'Python 3.9+ / SQLite →']
+        ];
+        cards.forEach((c, idx) => {
+          if (!stEn[idx]) return;
+          const sm = c.querySelector('small'), st = c.querySelector('strong'), p = c.querySelector('p'), sp = c.querySelector('span');
+          if (sm) sm.textContent = stEn[idx][0];
+          if (st) st.textContent = stEn[idx][1];
+          if (p) p.textContent = stEn[idx][2];
+          if (sp) sp.textContent = stEn[idx][3];
+        });
+      } else {
+        shelf.innerHTML = shelf.dataset.zhHtml;
+      }
+    }
+    document.querySelectorAll('[data-lab-filter]').forEach(btn => {
+      rememberZhText(btn);
+      if (!isEn) { btn.textContent = btn.dataset.zhText; return; }
+      const cnt = (btn.dataset.zhText.match(/\((\d+)\)/) || ["", ""])[1];
+      const lMap = { all: 'All Tasks', stdlib: 'Zero-Dep Python Stdlib', local: 'Local Python / PyTorch', cluster: 'Docker / K8s / DB', handbook: 'Hardware Handbooks' };
+      const lbl = lMap[btn.dataset.labFilter];
+      if (lbl) btn.textContent = lbl + (cnt ? ' (' + cnt + ')' : '');
+    });
+    const lSearch = document.querySelector('.lab-search-input');
+    if (lSearch) { if (!lSearch.dataset.zhPh) lSearch.dataset.zhPh = lSearch.placeholder || ''; lSearch.placeholder = isEn ? 'Search 199 labs by .py filename, chapter, or mechanism...' : lSearch.dataset.zhPh; }
+    const lComp = document.querySelector('[data-lab-compact]');
+    if (lComp) { rememberZhText(lComp); lComp.textContent = isEn ? (lComp.getAttribute('aria-pressed') === 'true' ? '📋 Detailed Cards' : '🗂️ Compact Grid') : lComp.dataset.zhText; }
+    const lGl = document.querySelector('.lab-filter-bar [data-open-glossary]');
+    if (lGl) { rememberZhText(lGl); lGl.textContent = isEn ? 'Glossary' : lGl.dataset.zhText; }
+    if (typeof infraEnglishEditions === 'object' && infraEnglishEditions) {
+      document.querySelectorAll('.lab-learning-unit').forEach(u => {
+        const chLink = u.querySelector('a[href*="/article/"]');
+        const chId = (chLink?.getAttribute('href') || '').match(/\/article\/([a-z0-9-]+)\//)?.[1];
+        const ed = chId ? infraEnglishEditions[chId] : null;
+        if (!ed) return;
+        const h3 = u.querySelector('h3');
+        if (h3 && ed.titleEn) { rememberZhText(h3); h3.textContent = isEn ? ('Lab: ' + ed.titleEn) : h3.dataset.zhText; }
+      });
+    }
   } else if (pathClean.startsWith('/roadmap')) {
     const h1El = document.querySelector('main.collection h1');
     const descEl = document.querySelector('main.collection > p.description');
-    if (h1El) { rememberZhText(h1El); h1El.textContent = isEn ? 'Choose Your Systems Learning Roadmap' : h1El.dataset.zhText; }
-    if (descEl) { rememberZhText(descEl); descEl.textContent = isEn ? 'Structured role-based tracks spanning Cloud & Kernel Systems, AI Data & LLM Training/Serving, and Production Agent Infrastructure.' : descEl.dataset.zhText; }
+    const bcEl = document.querySelector('main.collection .breadcrumb');
+    if (h1El) { rememberZhText(h1El); h1El.textContent = isEn ? 'Role-Based Systems & AI Infrastructure Roadmaps' : h1El.dataset.zhText; }
+    if (descEl) { rememberZhText(descEl); descEl.textContent = isEn ? 'Structured role-focused tracks spanning Cloud & Kernel Systems, AI Data & 10k-GPU LLM/RL Training/Serving, and Production Agent Runtimes. Every track can be entered independently.' : descEl.dataset.zhText; }
+    if (bcEl) { rememberZhHTML(bcEl); bcEl.innerHTML = isEn ? '<a href="' + hostedPath('/') + '">InfraAtlas</a> / <span>7 Role-Based Learning Roadmaps</span>' : bcEl.dataset.zhHtml; }
+    const mb = document.querySelector('.roadmap-mythbuster');
+    if (mb) {
+      rememberZhHTML(mb);
+      mb.innerHTML = isEn
+        ? '<div><strong>Enter Any Track Independently</strong><span>No need to read Chapters 1-99 linearly before building</span></div><ul><li><b>Cloud &amp; Kernel Track</b> — Processes, virtual memory, eBPF, storage engines, Kubernetes &amp; multi-AZ SRE</li><li><b>AI &amp; RL Systems Track</b> — Jump straight from tokens &amp; matrices into FlashAttention, 3D sharding, KV serving &amp; GRPO</li><li><b>Agent Systems Track</b> — Build zero-trust tool gateways, microVM sandboxes &amp; durable harnesses without training GPUs first</li></ul>'
+        : mb.dataset.zhHtml;
+    }
+    const roleHrefMap = {
+      'cloud-platform': 'Cloud Platform & K8s',
+      'cloud-sre': 'SRE & Production Resilience',
+      'ai-training': 'Distributed LLM & RL Training',
+      'ai-inference': 'High-Throughput LLM Serving',
+      'ai-operators': 'GPU Kernels & Profiling',
+      'agent-platform': 'Agent Runtime & Sandbox Infra',
+      'agent-app': 'Production Agent Applications'
+    };
+    document.querySelectorAll('.learning-goal-options a').forEach(a => {
+      rememberZhText(a);
+      if (!isEn) { a.textContent = a.dataset.zhText; return; }
+      const href = a.getAttribute('href') || '';
+      const slug = Object.keys(roleHrefMap).find(k => href.includes('/roadmap/' + k + '/'));
+      a.textContent = slug ? roleHrefMap[slug] : 'Complete Track';
+    });
+    if (typeof infraEnglishEditions === 'object' && infraEnglishEditions) {
+      document.querySelectorAll('.roadmap-step a[id^="route-chapter-"]').forEach(a => {
+        const chId = (a.getAttribute('href') || '').match(/\/article\/([a-z0-9-]+)\//)?.[1];
+        const ed = chId ? infraEnglishEditions[chId] : null;
+        if (!ed) return;
+        const tn = [...a.childNodes].find(n => n.nodeType === 3 && n.textContent.trim());
+        const pSub = a.querySelector('.roadmap-plain-sub');
+        if (tn && ed.titleEn) {
+          if (a.dataset.zhLeadText === undefined) a.dataset.zhLeadText = tn.textContent;
+          const num = (a.dataset.zhLeadText.match(/^[A-Z0-9.]+/) || [''])[0];
+          tn.textContent = isEn ? ((num ? num + ' ' : '') + ed.titleEn + ' ↗ ') : a.dataset.zhLeadText;
+        }
+        if (pSub && ed.subtitleEn) {
+          rememberZhText(pSub);
+          pSub.textContent = isEn ? ('💡 ' + ed.subtitleEn) : pSub.dataset.zhText;
+        }
+      });
+    }
   } else if (pathClean.startsWith('/interview')) {
     const h1El = document.querySelector('main.collection h1');
     const descEl = document.querySelector('main.collection > p.description');
@@ -24331,8 +24529,36 @@ function applyInfraLanguage(lang) {
   if (listenBtn) { rememberZhText(listenBtn); listenBtn.textContent = isEn ? "🎧 Listen" : listenBtn.dataset.zhText; }
   const vidBtn = article.querySelector("[data-chl-video]");
   if (vidBtn) { rememberZhText(vidBtn); vidBtn.textContent = isEn ? "🎬 3-Min Studio Video" : vidBtn.dataset.zhText; }
-  const calcBtn = article.querySelector("[data-chl-calc]");
-  if (calcBtn) { rememberZhText(calcBtn); calcBtn.textContent = isEn ? "🧮 Live Calculator ↓" : calcBtn.dataset.zhText; }
+  article.querySelectorAll("[data-chl-calc]").forEach(cb => { rememberZhText(cb); cb.textContent = isEn ? "🧮 Live Calculator ↓" : cb.dataset.zhText; });
+  article.querySelectorAll("[data-chl-labs]").forEach(lb => { rememberZhText(lb); lb.textContent = isEn ? "🔬 Reproducible Labs ↓" : lb.dataset.zhText; });
+  const chlBadge = article.querySelector(".chl-badge");
+  if (chlBadge) {
+    rememberZhText(chlBadge);
+    const secCnt = article.querySelectorAll(':scope > .article-section[id^="section-"]').length;
+    chlBadge.textContent = isEn ? ("📖 Full-Chapter Deep Dive · " + secCnt + " Sections · First-Principles Derivation") : chlBadge.dataset.zhText;
+  }
+  const artBc = article.querySelector(".breadcrumb");
+  if (artBc) {
+    rememberZhHTML(artBc);
+    const pId = chapterToPillarMap.get(chId) || "ai";
+    const pEn = infraPillarMetaEn[pId];
+    const numPrefix = ((h1?.dataset.zhText || h1?.textContent || "").match(/^[A-Z0-9.]+/) || [""])[0];
+    artBc.innerHTML = isEn
+      ? ('<a href="' + hostedPath('/') + '">InfraAtlas</a> / <span>' + escapeHTML(pEn ? pEn.label : "Systems") + '</span>' + (numPrefix ? ' / <span>' + escapeHTML(numPrefix) + '</span>' : ''))
+      : artBc.dataset.zhHtml;
+  }
+  document.querySelectorAll('.toc a:not(.toc-extra-item):not([href*="#section-"])').forEach(a => {
+    rememberZhText(a);
+    if (!isEn) { a.textContent = a.dataset.zhText; return; }
+    const h = a.getAttribute("href") || "";
+    const txt = a.dataset.zhText.trim();
+    if (h.includes("#concept-path") || txt.includes("概念路径")) a.textContent = "Concept Path";
+    else if (h.includes("#concept-review") || txt.includes("概念回顾")) a.textContent = "Concept Review";
+    else if (h.includes("#chapter-experiments") || txt.includes("实验")) a.textContent = "Hands-On Labs";
+    else if (h.includes("#transfer-practice") || txt.includes("迁移练习")) a.textContent = "Transfer Practice";
+    else if (h.includes("#self-check") || txt.includes("自我检验")) a.textContent = "Self-Check";
+    else if (h.includes("#references") || txt.includes("参考资料")) a.textContent = "References";
+  });
   const sbBtn = article.querySelector("[data-chl-sandbox]");
   if (sbBtn) { rememberZhText(sbBtn); sbBtn.textContent = isEn ? "⚡ Dual-Layer Sandbox ↓" : sbBtn.dataset.zhText; }
   document.querySelectorAll(".toc .toc-extra-item").forEach(a => {
