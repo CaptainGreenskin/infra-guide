@@ -165,6 +165,10 @@ def check(page, base: str, article: str, label: str) -> None:
         assert page.locator('.micro-sim-card .msim-legend').is_visible(), (label, article, 'micro-sim legend visible')
         page.click('[data-msim-nav="1"]')
         assert page.locator('[data-msim-step="1"].active').count() == 1, (label, article, 'micro-sim stepper next switch')
+        if page.locator('[data-msim-mode="deep"]').count() == 1:
+            page.click('[data-msim-mode="deep"]')
+            assert '深水区沙盘' in (page.locator('[data-msim-title]').text_content() or ''), (label, article, 'dual-layer deep-dive sandbox toggle')
+            page.click('[data-msim-mode="base"]')
         msim_title = page.locator('.micro-sim-card h3, .micro-sim-head strong, .micro-sim-card').first.text_content() or ''
         if article == 'transformer-model':
             assert '接龙' in msim_title or '打分' in msim_title, (label, article, 'bespoke transformer-model microsim', msim_title)
@@ -248,6 +252,9 @@ def check_workbench(page, base: str, label: str) -> None:
             page.click('[data-outline-filter="starred"]')
             starred_vis = page.evaluate("[...document.querySelectorAll('#full-outline .outline-chapter')].filter(a => !a.hidden).length")
             assert starred_vis >= 1, (label, 'outline starred filter matches bookmarked chapters', starred_vis)
+            page.click('[data-outline-filter="deepsim"]')
+            vis_deepsim = page.evaluate("[...document.querySelectorAll('#full-outline .outline-chapter')].filter(a => !a.hidden).length")
+            assert vis_deepsim >= 21, (label, 'outline deepsim filter', vis_deepsim)
             page.click('[data-outline-filter="basic"]')
             visible_basic = page.evaluate("[...document.querySelectorAll('#full-outline .outline-chapter')].filter(a => !a.hidden).length")
             assert visible_basic == 13, (label, 'outline basic filter', visible_basic)

@@ -1,0 +1,660 @@
+{
+  "reviewed_on": "2026-12-02",
+  "base_source_commit": "8ac24abcb0be73f81336e689d572340d9371b8ac",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_DUAL_LAYER_AGENT_SANDBOXES_2026-12-02.json": "436f3a8c66c9a017b27a42ef6f0f30bc4b5807ddd75d156752bcca21bbf7ad66"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "9649c2fe8e7e519c5e61c59a0fbb5c2aab3581d5ec447267f74f4e969061303b",
+      "reviewed_sha256": "5a3e16e5f447b892df53ac5fd39e17eeb00f6ae3729537e7c69d42733b2349d4",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "18503665fcc449516cfd10a5540156d7d757e2ab3bb42f719f2f13d27d794f96",
+      "reviewed_sha256": "d727b15f3b4fe4ff3d912403a8a6e7f8e8f7612ea7c98fe783c9ada93e9e4d91",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "37dff09c3f4055ebcea3ff4373789cab8d6d473494eead5856a05e7942dab433",
+      "reviewed_sha256": "c8b392ba659ccfd8eacd2ed48187460b70cf564514431136161ffc6f104cc7b2",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "388a60475a72e2ad4d2f474ca60a69ee69c43bbaef4c43e6634f39dd0737c6ea",
+      "reviewed_sha256": "98c2714cc680017442f8e20d699912e20501dc58443ffebf388faa71029be6e1",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "511b3f3939bc80dadc22646fec2fab03a4532890d444a0e1b0fed5b0663149a0",
+      "reviewed_sha256": "cd1e3306a9e2b11963e2f6cbf55a9b16556de7957a0dc60ad0d3fd90917b8c90",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "c611fef37b4a0e3df09227bc088f1b1aaff3cc912a469c67b0257c3731da75f5",
+      "reviewed_sha256": "8f0bef428348c42c37197a056c755c59d51f34005d7d80695a60b47d7894538d",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "6244bed0ccd54486aee3811b2428bf4288e909ab8cc9f6bbc4c448ff4a50a163",
+      "reviewed_sha256": "89b7e4f418c7b6790d9ae64dcab9a75968591507d6673352fbd7ce90e69bc439",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "defa45c1dadf8a519211de17c40f9a5696ee0f969f64c17572e5b25e9e8ccbc4",
+      "reviewed_sha256": "0a5bf11bf3fbf96b1b4febb2477d509250014eaa221324e1093fffc54ff8ebe1",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "7e9ae30d04af70255be1fe5afa2c2042070aa5313e92f5211fb435f7a2d9924e",
+      "reviewed_sha256": "4581fd82d815f60df3e7ee511b65e0d6610cc6b431257693e8751790165a1770",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "bf81d5c7f2520a4f8b79d03d99c00d73fac9bba31aac31f2c5c6b3ccf32a86c1",
+      "reviewed_sha256": "0bf14b89a0fe310d0ae2c04182949552c8f3ca791745efe49654a3677e6a4be1",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "7f8975904b3a612e9fd23ebe44996022540fd103b82c8c23b44541d23d25a702",
+      "reviewed_sha256": "79c9ac09896f316502a84146c61b3fa08e21b8c7daca66a367a76cf768731e65",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "b116b68ef7671bf18358838851e6a0507cc8a20797808007738e6e6636479ad7",
+      "reviewed_sha256": "9eb8a508f11b0d46bba45ca521624e0bd7a5fcb97cf613920275cbde33e4bc2e",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "aaacc1d1ddb901a641c38030065c562b88eb8c1f0b6c8d57bd3368723fa1098a",
+      "reviewed_sha256": "c26fc0982d2ae25a753ce3605f5926536d590894393a5a2b3b16a685f8030415",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "c3b2c1f254e9b8d528aaa32d22f393c4fe9f32ef1d7024990d0605aaab9479a2",
+      "reviewed_sha256": "d1bd3a48deb99ea2514e0c3980c2761a864774be5337b7f9ac60123fbc8bc8dd",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "006a147e79dafa759b95e4209b495080ae8043fb1f98ce9fb122933039b73549",
+      "reviewed_sha256": "c9222220e2415060728834b57d0696b710fab5c67d79ae3540b66e6be9056006",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "c1a33814fec839985dbc01114266e2a07b08d03f92269e316fabd537da7b82ea",
+      "reviewed_sha256": "cd289642c8bddfcf0b98f3bfb34fe005d89cc5149605d700fc3f06c12e2931ca",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "4901e23382e328b29113ae06447bf6b2d175f2b0887e0f784bcde70c1fd6b21b",
+      "reviewed_sha256": "526169b736b4f91327cc02099900dc1d5e0e43ad6cea615d3060e3817be91cab",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "5bd7c56772b60a837ff53588304c00941babf1785c7be26c2e227d5c13201fba",
+      "reviewed_sha256": "e1b969c059608bb6af26f8788e9ed80e2e13fbfeca3d2f9b448b34f2d99a7516",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "4f8dd3993a3b4ca9e9875ee0c225c12f005b239b573b87b62ac0514f7699b6b4",
+      "reviewed_sha256": "d606726bcbfa376a05326132c9a59249b70c1c1eb42755755bf4697a6f4e0aca",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "1aec660dccd40a157f1e04065ca1c347aae526bdf8f2daac5b336bac3875a07b",
+      "reviewed_sha256": "e7e97c27095a53451730550faa4338a5e6a2d2458dfd8d030117fc88d9d6cf73",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "96687055f3125711f08af1a1ace46a7c90e81538b6d197f4edf2b4ec20e36f0b",
+      "reviewed_sha256": "88fb56b84ca490830c49484adc4ae0bb6e61e84177a9f3662f5efe77734a469d",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "a177abae37d0a7efdd91f5a09114c76eb5465f86790331eef76337e6a45fd90d",
+      "reviewed_sha256": "2abbac742ed8edd0fb779eff0c62568b361c20d57dc598c89f2a3198c6a73bef",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "65ed209de84f311e475f05b8b796918bdc9f136265e2b44acd618b1a51148e80",
+      "reviewed_sha256": "98f144aa100c1edfb9f47b806f9553dd0c5283c22138b5de54d15b21a45fdd55",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "a6a1d7cedbf1975ea754f9192228360c123f8bd2adc7ef02130524f2e50f1921",
+      "reviewed_sha256": "4aa019774c99d601c7c228d5c2519fd291e84f686d86119fe2de3b07e1580989",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "ada27489af73b1eb7747bf015410c0b18adb8122c177d719f5bd58c2e272788b",
+      "reviewed_sha256": "f920308c33950bfd37fc69c7da2cd5c85db5b6d421e6c6c1070320c0195d8c4e",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "ef6e6877eaa22108c606caeb74245b2f0a6ef6cff8894e8bd5e7cff6e8758242",
+      "reviewed_sha256": "a030959ac8e25dcb107682a115a586a64eb2bafb5332bf215f961a87cdccc1e1",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "598478068524d5dae9100ffa2b298bc295faf5e1cf57732a14c19e236524e169",
+      "reviewed_sha256": "bae4d80d88107a75796e9a23918cfdfc900e631da1940bff5e39bb5f13b33cef",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "d11bae3f4f8ac029aa05352e36655c10b74335ca257c84cc75381badaf862e49",
+      "reviewed_sha256": "c5fdcb6f3d9dcd90b986c6910bc5ae23f260dd60d811b2701379594b0ddc29be",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "3f76eda94ac0af2d7a13b32b72e64ddf53cff12b547b3f9270b3d27cfa0ab403",
+      "reviewed_sha256": "2a8069fecb89b8b3beddc6fc40f91ab952322842695941b8fc4bc2aeb5eb56a0",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "fbbe03622c62af2d48409ad14c5773ef96c06d0bf5bda87d889609ff72d4b1ad",
+      "reviewed_sha256": "8f00b64f7e6acb86ae55e5d52c9f6a4782f5669394e4eb092ba132cf7fbf9dd5",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "366da3a9ea68fe357f7a2c8634ed90190a759c3e0d0d5da425e3924e6882e7f3",
+      "reviewed_sha256": "a89b9e2cf0832dd7e700a230767b7404f646b6e4c018f88f0991946599f03d1f",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "fdeabf1dcc50218f25ec4414df0892b56b7022c18842b7291094dc699175ceda",
+      "reviewed_sha256": "ae8dfba62b05cc76e8fe45b1771fe3ab66305f4eaa9dc58dfb1665a6125c1094",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "59b8a0b1b7e0a66ce5ac0ce5f212a7de34e8e5987d9da2a247ee9958a75253ff",
+      "reviewed_sha256": "45705ecc44f76c4f02a4eaf14dfb3637aab80ea5539f12c8f1a2b5c56e3a7dd0",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "5a5ca66767eb9af724fcdcebcf1145ace9b42feebbc920df910bb9a7f61808f6",
+      "reviewed_sha256": "2fc701a9560db506de8a3932114ec5e9088be87a07f0d72dc15db6288f422d78",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "fc1dbd9f6da2b1b09c0f8ac920b03e67e369ce03c5d6be06a924bff5f07387e8",
+      "reviewed_sha256": "02b98d11aea0f1950a52fe73b6da0b900c5274471eb943b759e1b8a12cda5431",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "5d39c17052f2ab0f94b78abc2d23bd1b4700de4d5ad3151b7da592bcf18495c0",
+      "reviewed_sha256": "6b9d2a0c31dc568dbbccea7cacf53b2698594932083b546f8d5414cc07df7b01",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "8aa9193a12bc25657df72877a66554da0dafb03040e7161c74885bded50d62d2",
+      "reviewed_sha256": "3b2e8efa5ba8063002448f78d68a8e40f8b2285d6c447c1319822c5d0d2ed94c",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "709751ae4b918c95c0a0661364e93241ee5ffff1a201bce884ea4334a01a1b69",
+      "reviewed_sha256": "962691fe118ed90863e72018b617a89f0a5cc440d6af7ccfbbe80384c5d2d55b",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "75da58d516842e82856fbfe8b2ca95a9815b46e080ab7462aaee00010348f528",
+      "reviewed_sha256": "73eadaccc0cc1eba7f58a967016dabf2d6d5c9b0b1a766dd7b483459c493be13",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "a6f6fc1adb5f84176f8fb7d1b38fb0845f69759269a5fc5b45bc7155321f04dc",
+      "reviewed_sha256": "424d10bf347537440dfa5c4efa97d7dced7ee5266d12bd0a0131b8363a49284f",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "fd2a664720dcf3ed5bee61ff7b83cf76ab97087bccc70d649d474a9de2af04d7",
+      "reviewed_sha256": "06a5e4229b1f02f693ca4ba1a5f1f4f267fc2d2bd7178c5afa19f3d0d4ab9134",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "7009a188523b2e0cda379c8271f54e5fc168ab503a697d958fefeda93936e685",
+      "reviewed_sha256": "ed83ba829e460bf68f3dacb2c89332007c0701352950011bac228fa73cd69cdd",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "cc2f7c0d7644809119a8296858c8e02e0bee98bd479800c7495cf979471d2290",
+      "reviewed_sha256": "4c5e9becb558cc29876e263656e2e1dbc30bc2200087cbd29bea67438fae8bf5",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "f0e8b3c498c7385dda6f6b67950251ce981953ce3161b3fbce13242bc9a76ec1",
+      "reviewed_sha256": "47d05ad91670b993d98d32156eab630263b8c955c23d5dd45f2215905abefa04",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "aeffdcc452df367ae486fe135f4fb1edb705de1e6dcd2df9c4690452817eb6fc",
+      "reviewed_sha256": "4a4e1f31d08708171f8bdb5de37d44ee04ea632ff0a3a4146887451eac7c39b5",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "855055069bed81091f1e0fa0cf001f734c336876921b4b1f77dfbd72a7c51cca",
+      "reviewed_sha256": "ab29272ccdd2bd11a4fcb2e6ad562716141ca26091f43a53fa6fd8feba21d830",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "feb7c552f706b052130d4ff00aaf43e5f376d707f33e4a32fe417773d5fbe6e3",
+      "reviewed_sha256": "e18883cc7a0fe58af2437c9c70648208665ccc4554f635ecb6783c5b10efc5cf",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "3bf296aa09e6fdb23a4db46cf2e70decabae69e634a0951bdd9e5b9af14dcb1a",
+      "reviewed_sha256": "dfa433c2d9efe67ec39932c79a3160b6fb25388c5ab0db219fdde05bdba8dd17",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "858b1b39b2dd3f5415c8261bb84a1fb5302d81d43f1deed097e74d6c50fe6ff3",
+      "reviewed_sha256": "4c8f3e7db33d2c69d56be5f7e325c05c535bcb180c029f3a7ecef9547d059af4",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "f1ab48b5d91bce3d2df83f99fa6526dccb31c3670d61f133c914dd446e5e716d",
+      "reviewed_sha256": "4bc7ec2dbeb974028fe7030b5674989435819e1ad1e8b77408d8fcc8cd82d085",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "388f56807fec01fa161ce912e11c31c2693e5dc4d94baca3fc837922a9cdca6e",
+      "reviewed_sha256": "26234eaeb392e5fbddce8649a7fe99ac773138890af5db1b29f9cb0e669d581d",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "987a6be6f597b61a594b5d90da05b4974c54f5cdd627fcd50fcb7ecced09789f",
+      "reviewed_sha256": "ba9716bc18c7b53cc362b34d04f8534e598836ef11eda266de9cef568149b2e0",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "887bf2c994688135817ebb9d350afb323bd69335e6d24c8b5b0faea038cea5c9",
+      "reviewed_sha256": "a2d201bb423dfd49015449f334bf85d41e97625f979a5b3f6cf9eb0c7510ce0b",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "41f86ca5bbc60c5b401bf50d01b30ea1084794b8ceba382da3b00fbefc44f2ed",
+      "reviewed_sha256": "68fb18e0c6103638ff0e5cc73549406e554221f9ce8a00028bfd43b956aae586",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "87396d0283798028895ed620e9728f5bd38c6d79ce89239f9333e6c91e03d54c",
+      "reviewed_sha256": "ed7e48ea1e457587261752758fa5723bef2af238b042ae9a381d876a42658252",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "933ca5e85ed5168e5b3682718c6575c92cadf9fdd2271be6fe98644bf25b2b12",
+      "reviewed_sha256": "a3a41d229bb167765c5f59b7691f52c9c019a580cebfa4f05a8fdf6aa027e2d6",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "bc3dd9e08d964b3415b02ebc2c2f3039ad329365e962013f1f63b31b3f86a15e",
+      "reviewed_sha256": "c460cd100c546be3e9d27ac73bb9124efbe713a14f4a837c405aae410b4461a8",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "678f7b57c12ecf125a006487ce28ba45069870465f51466d1c2227d2a2cc39db",
+      "reviewed_sha256": "c415d889b56d193efd0e43cd4cd74b70b7733b0a2ab93c69cab78800a1be2bdc",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "b7c38a458c5e4562eb33fc3b51800a766c747be4953170afb5d2e39bcb897571",
+      "reviewed_sha256": "e59dd9ca638e9108b81b35872b6e8360513b96be110b559baa193c6b5930cbde",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "2166bea0ba6e4407e7ad8f4cb73532d689af7389aeb002f0d01cb5f7e66571f5",
+      "reviewed_sha256": "2ce1308e966f8151db42a079e22c70ffb6e9c5be7511223d2c32be5825afaa03",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "28e1c38e3dcc93e7ff1d0a495a5c996b823fe937e4ffdda4b4e97637788cf0e4",
+      "reviewed_sha256": "c5287a3495236a11ae687c462ad4ba4dc693a7cbd081ee795bb3697382a21ae8",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "d320658974c4f7d654c8109545a8afe1cb1482bc6c67cfd4c027dd558686b2bc",
+      "reviewed_sha256": "114dd2aed3f7fcfbf9dab5bdd5dfb34d59f27aa6996fa687ce17b332b26ab0ff",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "952eea000b123a1d43fcd329511596668ec0c57bdc023db0dece012a26164f7d",
+      "reviewed_sha256": "dfffed81f854c6478f1330e23b936974c5447db7e197382b8c68b08ac64fee56",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "25ca68bb275c9d832f4c7d614e65ad5bda8e38940038895b9f6e556947045f9d",
+      "reviewed_sha256": "c0f4cfa118d7d1cc79d7d05b42052d4d0b34cf29e2512adc9dd8adc870df7387",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "df63dea3adc1bd05d5b284dbc77cf2fe770238191fec00c785cb8e98538b2980",
+      "reviewed_sha256": "4534a880a9ed35f746d65914f401818d7eba92c872a1a0b972d2ddc038bbb27a",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "9e82ee57f9631964a37afe41c599442d297299a6ad889b1fc0777e5ef88b7fa7",
+      "reviewed_sha256": "d6b0c82c54410b99b96031dcbcafdbdb64ce2fae7676e44d7e5ceb6a6fc57931",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "78b52f224b59e8c6642fd1aed68ca5c34f7048bfde205d990063422c5c599b82",
+      "reviewed_sha256": "da45bf1d534b11351f7cae72af8652d3782e3a75748aab2ba0151befee93dd34",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "fa6f293e1777f2b60e42e9e14c966373bb53701fc635c02a24585424f38eb2a7",
+      "reviewed_sha256": "4e853b82cac96691da9f83c2db1f067b0648606e3bafc6d1249362dc40f8f4bd",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "9955026762d65e7edc03a0fd0c9880d2d1a5db9eddfe40ce6f0813a87a6b8192",
+      "reviewed_sha256": "f29441e1e8355ff1dfb4080ca49c56c5b86375b65fc2ed04f8aca4592980bcdd",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "fd71a99844680499d9bf50565e67831bf95f9e0c3356485c02ee10fea46c389e",
+      "reviewed_sha256": "5cad714657bf2039efcd5337e70710297850a25a4384773ad7324ff6c3c364d5",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "c399c3fcfc1ff6e3c6bfde1b8409fff3e98c794bffcdfd3b27a4709fa04c9f93",
+      "reviewed_sha256": "3eaa7cd7f250102afec11fd734ffc7e01e2887e20fb302ca5a2f7ca471b2b4c9",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "b182a3bee9d2511ab9769c3e26f245b996221f52dda0b43cee3837fbe4497d33",
+      "reviewed_sha256": "28585597bd7d007594c1e33c82ba09b886dcedd60e5f3a19cca8418ff6db9aad",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "9cac46da6c52bacb824de2b9600fe688c29e5487e8068022b4b166ab95fe3622",
+      "reviewed_sha256": "e08e31465060fa6576623b2cbf93c9902f1af94c6479a0473a78c1d5f663c6ab",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "2b908215f6eb26b059b4b848e5c8dc2e1141060260e3de2cd3f3a1500effa460",
+      "reviewed_sha256": "b6b9b24d66d749d3bd9986b5fff75deb2b03c29e6025253c5c4a8247ba7a4623",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "443c508422e339709a88683461114014b5f1b9b330d2e4b855992904b5624889",
+      "reviewed_sha256": "edd0ccc8bb6b5b0079b17f0f7614f5a0a600209cd8c7cd6e8c2563bfd7f998a0",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "197f3fd4be6616df9852cf9a917a5a66d31a24f69d29188f18508f523c5580ee",
+      "reviewed_sha256": "f86076fd9b37999c12eda3af9b262b6ebf74a93f2a54edf20080a1275d8ad9e7",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "9434e87d4e7bdfc5d95cad1a115de719d761971aead6088015727e52f873fc62",
+      "reviewed_sha256": "d6c5d8a02bc5325bd5cfa09ad934ef32427df5a55f55aadfb549f76932dab4be",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "7530e6e0cde61e62b497882b62d9bc3ae0bdec16a31121e28aaa6d3ff7d407bc",
+      "reviewed_sha256": "70c771c8e6959f7bd24f345c54e0aea44a386654ccbdaaba62704aa83fe8e58e",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "7082e2bb06eb8330a46bb06c7c6a06c69dce8835fb25faf0029ac1273048b8d9",
+      "reviewed_sha256": "65eda3225458a8f1484eea8daf002b11125c95b8981b834ab5af92086b036b81",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "52f36b295cac7bb2464fdb6915a9879c193a98f3075d163a15d20340532b3848",
+      "reviewed_sha256": "9ee9299dd18055a0b8cf755fff890c40bdbe8849879740e3b699c9d0a89f82d8",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "c9dfb8a933d26de8aa01817e1d0cb1c0a341e792ae25fad7d40d665411c5fd54",
+      "reviewed_sha256": "d5f32e9f6e954041d3cc93b870718275754585c053796beeac4b502d3e3bf229",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "4bc4205bde98ebbf789f2ca6ed1707575be28b70b01b86b4e3f9cf8b6b2e0082",
+      "reviewed_sha256": "779c72c588d6cf363e143a7ce9b7d3905fa8b0e8503b8e1a11e42698b1b9dde7",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "b66d889ed0c3e3149e614bc0a30b00879eeb494d8fdfded074926f4ca5a1cbda",
+      "reviewed_sha256": "44df4ce358c8e905f1ff96bda52661de6eae027259aef14b5be04b0b96c56ae9",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/index.html": {
+      "previous_sha256": "edce41c49998148d1a68eec23d2007e7ecd97bae5759836df049ca63fbd72332",
+      "reviewed_sha256": "5fdc81b2ed9b388e0728c87d79bd2d4ee7be4a19a65a469d88a63229dc235516",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "9ac9d15cdc84ac9af63dea1b881b08a27b419b86cf476c588b697dca7324e582",
+      "reviewed_sha256": "9617a1b8e85d4f4fa2e2cc4147b1a4ba922d8d59adb4e7ecb75021fd498fc2ac",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "f815f4f706238de66ca716563264f7c56d4d09413a6ebbf66a74f697aa10b57e",
+      "reviewed_sha256": "c3a588e210a50dd430902443401d90c9454bbe8f899c78d0dfb9c6b2c0023add",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "e3ecab038fbe05d38b1a5f28c0261410d6bdbd34663a35479f6dbc6afdc0e714",
+      "reviewed_sha256": "d941be09aca2605a413d3b17b107bca2dc99f9bd86be7f12e600c32a767d9ab3",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "1236bf8b757de2a144451ea973f7c1197ce13d4f0197bca7c96d22c164a61df2",
+      "reviewed_sha256": "3109e170f81a8c52ae7a57fd8f394c440993043d2a7b7f0958b79aea41b9d90f",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "7b7d49f085e35441832939607730ee00cb2f7b05389cb869bb4b30d75862071a",
+      "reviewed_sha256": "9c3e26645eb01b2b595f4078dd59fe6bdb4a441e8c440e45fd6318df821d2248",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "44c7d67d7e98e59b6f8757b6272b47d59891767633dda53ebcd5efdc8abe0ef9",
+      "reviewed_sha256": "0a7cfe066c3ab0ce5f682687d0fbe7a1ce40be66fadc8f32fa53257d81824372",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "923c2cf0a0f8ce25c3addd25886c3abf716f3f0ed4cb7d7b339506b77869f1d0",
+      "reviewed_sha256": "041bfc10eca0a15b7ddbd00faef7156f48338955e822b6bf275b03f3a2ff49d8",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "09a1bcd272dd11c635b51de6623fc221f203fea157120bcb4dd1aa4ba12e8436",
+      "reviewed_sha256": "0d3333a77ca04de912b3a63b1cf16e53669d05ce4b04bbe44ecabb908e098497",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "df9a2e233ab4fb58bf6eaf4364e2831a1b98c35556f5279f0b6984da12958e03",
+      "reviewed_sha256": "afdc7c57c18de02488f985fd9f9fd11eed6b7065f345ca3300c070085a7fe295",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "84f146c4a3153db85c1c1487d5a549dff6a03a906b31b1e7d3a604d615f1c697",
+      "reviewed_sha256": "05b7f4a2dca99c1a3f421f83b0c74d8310e7b0494dcf28c11ffc1ca92940ced3",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "c5507158a7c880097d79e431df1ac08f34ea633fbe22aa48042f486770616858",
+      "reviewed_sha256": "a9aeacc8962ef9527fe81834ed41fdc883b775bb123fdc5090a0eb6406ea8a3e",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "5dbbeea945a14e2e345cb7eb532ba63f937b196db258f20c4633aa397cadd027",
+      "reviewed_sha256": "0828cd01dc455bf9b41b77061225d978c188c33a2493c460263a0f380afbb31c",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "aecb3c1d317727c02ad857369325990e7f8e7c1874747f602e190f51b0643937",
+      "reviewed_sha256": "410da9f792778be6afdabaef18baa07f6af2bdc88a808a89aeeac50c71b25665",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "7500d2c00712b6a0767dbc931ee03ff97ad52ac31643a5552b1c5dd6d706f27b",
+      "reviewed_sha256": "c6fc65e9f7ebcc5471bdb64e49d8ef9e43da92d16f3bcb713df0b7dd60e7e63a",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "4088715a3b2a6f4ba0e69af0237d6dfdbff7f48ebfcb8c50d6b4ce90fe4d0552",
+      "reviewed_sha256": "3eff63477f475bf609f519470e18d686094b46a912fe10b50dd02330d5ba50bb",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "5faf580ead694cc4f48e62f53d59437d6ab87d74db9b6673e7d17413dc9e7b88",
+      "reviewed_sha256": "19c0cfc0ad80174c948c14a4460526d4c52180093fd8a6cde650dc155033384b",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "b1e6b11e803177cd9d86fbb55421bffddc7c5d2d4a9e3d401aeb978f01e2d400",
+      "reviewed_sha256": "173aa6878dea1103e94f72344e11ca7d9e9dace8d88597ce010734b5f77cd0a6",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "c14a9a7b78f786e8f576d2d34967877f66911f056cea539c40f3a5159cbcca1e",
+      "reviewed_sha256": "26cfc906ecd2c86c6ef4b0cfa665695db11ec7acc33d460143302b320a4d53bd",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "4c79ee587724a3bc45d4253dea2b0717c2116af49f84c20564b9f5e1c15c19c8",
+      "reviewed_sha256": "a937b48b294f1e90f214bf48d53ea6b03eb01bc96fff049cc56b60ca5b4452e4",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "e65d5da56d911f69a51fa47333a2a3f7c43d4f2e771ca6562c303f86ba264ffc",
+      "reviewed_sha256": "ee1bda39a70df8025f3eafcb3cfc2fa2ebde5ebc9702982e643ec89178219970",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "e63f29f346ce222a7dff21160d809ef9a0d5c70d681a906044c8f7f008c51c52",
+      "reviewed_sha256": "c1315bdfe2274beb7f08c9029a1f6d7ac303b1b1e48bce2f316d47b35e91400a",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "af122410360b22be2d4a6b902ea0f177c1520360dee98ef7e3edd1d3d0089843",
+      "reviewed_sha256": "777c0e9bd2d8f586f46194c1d9084446484a721727a019d47578066e962a154c",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "4bd995adb69e62b1f9b01a4b536357b9a406f14136abdc6b57117e8476d0a2f5",
+      "reviewed_sha256": "39cf239bbbec0b1d5f594d50c3b9bc05a25307fa8dd4096a62579cb704af9c0d",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "696092464493e4a976b1f91bf32ac1317c1be8a67e4b882b1c2c696e0ffec0fe",
+      "reviewed_sha256": "6e9812579d0ba8330c1991b66cbe7c4d928473a4d516db24e1e1b5d59ea3c24d",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "2d7716836aefdebf10ae9818d77fa08e836e6706ff6ce756798a0c1d58414a04",
+      "reviewed_sha256": "f349236a68295a0a9b7fa5070390959927fcc584d53f371a1f19786513abebd7",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "42107fa5dff00f51c962bf3d1cd7d8dc6cad2a2454fae501724cb060b5bf92d0",
+      "reviewed_sha256": "78049f7b25f715b3bf4c25f05c964f97c44d9180fa43d3327d130f9fb9827a17",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "9625968a4be4257c72e075a4af4231b3acf98c0f4faecfa23c676bfec99c4781",
+      "reviewed_sha256": "6358cc191c73d61f719c14ad168ee02d0ad65ec0375f981266f406cd43dc9b5d",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/reading-comfort.css": {
+      "previous_sha256": "ec9f51d11022a12347a42a8eb3e53268629745e9686da6f336c0705dc65eb523",
+      "reviewed_sha256": "10ddbd4ba75244b1b3340418f1c864797ceb02b8fcc6c086f58d10a307fa5302",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "59f0cd213df389d81dfa3b9a2801c3adaf67c23064f137420927ccdaa487e422",
+      "reviewed_sha256": "b7c3e46a5b965f597c82c878bc12eb3ba54b914b62678ce682c1e41db9c86489",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "88dd7525063f5f825597670cc6c351d2e0339c5dee8facc83ca236fa4577022e",
+      "reviewed_sha256": "c9e52f43a84e67de6fc18513d5163977198366a50ec562e6a7c71c5e987b408c",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "4c7609eca7ed48daecf012d9e835c1effe4f7618b947b7f8ec40b319d84050f0",
+      "reviewed_sha256": "4f4b7805a823b3715898f9c1f4b82d1f47d2dfddd9e1eeea98e26c218ccc1e09",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "d4ab33cfcab4b97549d09e63ad9c29e0d24a030e22609f33840148d22e94e6b2",
+      "reviewed_sha256": "9b7877faa453bb929f2bff2d7299237ab4fd0010d6667b2facbcdf01b0f03495",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "057fb0b83b9f38ed30ca55cbfe5a81aa7d3d5c6d3262e575719f94eaeb760550",
+      "reviewed_sha256": "9e018adc744a34ba997848d6234e837ae54deba42714301f22862723110cf5d4",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "8076dfb0138aa3b55d6d20fd47d95282cdb2af1096a8ee3975329a63a8c9e45e",
+      "reviewed_sha256": "2ba5e90708d9a7396ed81bf39ce5a10fde428eaa955913c9b00c3462da253c8d",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "645f608ca4364e69add3e9c7a44e9bf948ecb87db9354027e8213994b54be155",
+      "reviewed_sha256": "8493ea13366f9393a3d2369fdc71e9c561044181aa85b31c36bde87b7bbdee4b",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "e5d4fd47f4309f4a3a5dd4380d9fe69be77f787c36e3777aeb751475c559ef78",
+      "reviewed_sha256": "19dca2e1e440e59701283c1539b4bd7d22f3657e4282476177fd352a6b165991",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "2035cb7d7e9ec8ef9225c9fc7d7da8c30fd0a889a2ee1a7c75525b780b530886",
+      "reviewed_sha256": "e9191f2801a402a3a0d190269057fff73033911884e0d906c9d9475a2d5f5df0",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "4cec8a31ee206ef38833dff22f3e61c228292d4133c43b876b85242fd9192ac3",
+      "reviewed_sha256": "f32ee34648365e379c0cf64d34fbff11d95d163eb2f9ceb9c686691034ee8767",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "cdce294d26ebe1d1d62b655dbf8a2d228352779a71c725df9e8e6b4d3a8a64ca",
+      "reviewed_sha256": "dace8a26c7664798f5b17650bfad6921ac6f4983f35842962d1aa3332e56ae86",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "576ea77ba8924da7b72ff9a45e9d76a9f179319fcccdc857ec6dd7ad820d4732",
+      "reviewed_sha256": "96d7d5c2c4185c39bdd2cca4df3dd80e580a27c00a77309d572f6d40b9a9ae79",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "aaf82e40989945938b9a0d50cd99f19440cba17527296364e05503d10661946b",
+      "reviewed_sha256": "58988dba7b2750d76613ee2dbaf8f2824efb19314206e5586860dd4000713339",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "40b134348b67c2d3b04b8e26df0f4d0c98b50ba666fd02e9696e14adcb87cd30",
+      "reviewed_sha256": "e4537f13f1d1e0c9e4e35b6e4b17deee37586c58d526b508ec97a64b94a27172",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "6f5fee1bc6382d4ca2a899f5ec5acf288ee55eb919ff6d9f07536543233a0f92",
+      "reviewed_sha256": "d770391da308057e161433a07fc14464e6e761b818db14cab0dcdf646bd19840",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "02d96105dc1061cd2804f1e831a1249ac0a6b49f06212019df6aac392463b074",
+      "reviewed_sha256": "1a21274aef4927b327a03fa5d5c4081a1314aba35bbc0b407ff9321f5d25277c",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    },
+    "scripts/verify-reader-comfort.py": {
+      "previous_sha256": "31bea77e48749c2bfa3b636bffde61ff9c3144b811f2b76f8defa81783711f36",
+      "reviewed_sha256": "239e92466c87a1f1e93ff2872c699294de1cfe09cf5a2e160c27c768a95d90d0",
+      "scope": "Expand dual-layer Foundational + 2026 Deep-Dive sandboxes to 100% of Agent Infra chapters (11/11) plus 10 flagship AI/Cloud chapters (21 total), add top-of-chapter calculator/sandbox jump pills and /outline/ deepsim filter."
+    }
+  },
+  "review_scope": {
+    "chapters": 82,
+    "reader_mastery_claims_added": 0
+  }
+}
