@@ -61,7 +61,7 @@ function initReadingGateReturn(toolbar){
 }
 // Reading pace for the remaining-time hint: technical Chinese ~350 characters/min, Latin words ~180/min.
 const chapterReadingMinutes={'linux-resource':8,'virtual-memory-oom':10,'concurrency-pools':11,'distributed-systems':11,'cloud-overview':7,'cloud-compute':17,'vpc-network':26,'network-diagnosis':20,'tcp-event-loop':13,'training-storage':12,'database-index-locks':18,'cache-consistency':15,'storage-recovery':15,'mysql-recovery':12,'mysql-replication':16,'container-runtime':13,'kubernetes-basics':13,'k8s-workloads':13,'scheduling-resources':11,'k8s-networking':14,'k8s-storage':15,'config-secrets':12,'k8s-autoscaling':13,'control-plane-consensus':14,'serverless-execution':24,'message-delivery':11,'delivery':20,'terraform-state':12,'gitops-reconciliation':13,'iam-security':22,'elasticity':23,'slo':20,'observability':15,'incident':12,'resilience':21,'transformer-model':12,'tokenization-embedding':16,'attention-mechanics':21,'transformer-block':18,'position-encoding':18,'autograd-training':18,'gpu-execution':14,'roofline-model':11,'flash-attention-io':20,'tensor-parallel-math':18,'operator-profiling':27,'gpu-cluster':12,'distributed-training':19,'gpu-memory':24,'ddp-code':14,'training-communication':20,'data-pipeline':22,'multinode-lab':21,'checkpoint-recovery':23,'training-performance':14,'training-platform':12,'gpu-scheduling':16,'kubernetes-training':15,'model-serving':33,'quantization-serving':13,'inference-performance':28,'ai-lifecycle':16,'moe-routing':15,'speculative-decoding':16,'agent-runtime':14,'mcp-protocol':18,'agent-security':13,'agent-sandbox':25,'agent-memory':13,'agent-recovery':18,'agent-evaluation':22,'durable-workflows':20,'agent-retrieval':21,'agent-observability':25,'kairo-practice':20,'training-lab':9,'cloud-service-lab':7,'production-readiness':15,'rl-post-training':19,'ppo-dpo-grpo':21,'rl-rollout-engine':20,'rl-verifier-sandbox':18};
-const chapterAnimatedScenes={'cloud-overview':'C01','linux-resource':'C02','vpc-network':'C03','database-index-locks':'C04','delivery':'C05','elasticity':'C06','tcp-event-loop':'C07','k8s-workloads':'C08','mysql-replication':'C09','slo':'C10','transformer-model':'A01','attention-mechanics':'A02','autograd-training':'A03','gpu-memory':'A04','distributed-training':'A05','inference-performance':'A06','gpu-execution':'A07','flash-attention-io':'A08','model-serving':'A09','tensor-parallel-math':'A10','quantization-serving':'A10','ai-lifecycle':'S03','roofline-model':'S16','agent-runtime':'G01','agent-security':'G02','agent-recovery':'G03','durable-workflows':'G04','agent-memory':'G05','mcp-protocol':'G07','agent-sandbox':'G08','agent-retrieval':'G09','agent-observability':'G10','agent-evaluation':'G11','position-encoding':'A11','checkpoint-recovery':'A12','virtual-memory-oom':'C11','control-plane-consensus':'C12','kairo-practice':'G12','moe-routing':'A13','speculative-decoding':'A14','mysql-recovery':'C13','cache-consistency':'C14','training-lab':'G13','cloud-service-lab':'G14','gpu-scheduling':'A15','training-communication':'A16','kubernetes-basics':'C15','observability':'C16','gitops-reconciliation':'C17','resilience':'C18','production-readiness':'S29','rl-post-training':'A17','ppo-dpo-grpo':'A18','rl-rollout-engine':'A19','rl-verifier-sandbox':'A20','tokenization-embedding':'A21','transformer-block':'A22','operator-profiling':'A23','gpu-cluster':'A24','ddp-code':'A25','data-pipeline':'A26','multinode-lab':'A27','training-performance':'A28','training-platform':'A29','kubernetes-training':'A30','concurrency-pools':'C19','distributed-systems':'C20','cloud-compute':'C21','network-diagnosis':'C22','training-storage':'C23','storage-recovery':'C24','container-runtime':'C25','scheduling-resources':'C26','k8s-networking':'C27','k8s-storage':'C28','config-secrets':'C29','k8s-autoscaling':'C30','serverless-execution':'C31','message-delivery':'C32','terraform-state':'C33','iam-security':'C34','incident':'C35','cpu-cache-numa-cxl':'C36','tpu-npu-accelerators':'A33','pcie-nvme-media':'C38','nvlink-rdma-fabric':'A24','io-uring-ebpf':'C37','lsm-columnar-storage':'C39','vector-hybrid-search':'G09','ai-data-curation-dedup':'A31','ai-data-mixing-packing':'A34','ai-synthetic-data':'A17','ai-multimodal-flywheel':'A26','firecracker-microvm':'C31','megascale-goodput':'A32','llm-gateway-routing':'A35','tool-gateway-discovery':'G15','context-cache-compaction':'G17','subagent-browser-harness':'G16'};
+const chapterAnimatedScenes={'cloud-overview':'C01','linux-resource':'C02','vpc-network':'C03','database-index-locks':'C04','delivery':'C05','elasticity':'C06','tcp-event-loop':'C07','k8s-workloads':'C08','mysql-replication':'C09','slo':'C10','transformer-model':'A01','attention-mechanics':'A02','autograd-training':'A03','gpu-memory':'A04','distributed-training':'A05','inference-performance':'A06','gpu-execution':'A07','flash-attention-io':'A08','model-serving':'A09','tensor-parallel-math':'A10','quantization-serving':'A10','ai-lifecycle':'S03','roofline-model':'S16','agent-runtime':'G01','agent-security':'G02','agent-recovery':'G03','durable-workflows':'G04','agent-memory':'G05','mcp-protocol':'G07','agent-sandbox':'G08','agent-retrieval':'G09','agent-observability':'G10','agent-evaluation':'G11','position-encoding':'A11','checkpoint-recovery':'A12','virtual-memory-oom':'C11','control-plane-consensus':'C12','kairo-practice':'G12','moe-routing':'A13','speculative-decoding':'A14','mysql-recovery':'C13','cache-consistency':'C14','training-lab':'G13','cloud-service-lab':'G14','gpu-scheduling':'A15','training-communication':'A16','kubernetes-basics':'C15','observability':'C16','gitops-reconciliation':'C17','resilience':'C18','production-readiness':'S29','rl-post-training':'A17','ppo-dpo-grpo':'A18','rl-rollout-engine':'A19','rl-verifier-sandbox':'A20','tokenization-embedding':'A21','transformer-block':'A22','operator-profiling':'A23','gpu-cluster':'A24','ddp-code':'A25','data-pipeline':'A26','multinode-lab':'A27','training-performance':'A28','training-platform':'A29','kubernetes-training':'A30','concurrency-pools':'C19','distributed-systems':'C20','cloud-compute':'C21','network-diagnosis':'C22','training-storage':'C23','storage-recovery':'C24','container-runtime':'C25','scheduling-resources':'C26','k8s-networking':'C27','k8s-storage':'C28','config-secrets':'C29','k8s-autoscaling':'C30','serverless-execution':'C31','message-delivery':'C32','terraform-state':'C33','iam-security':'C34','incident':'C35','cpu-cache-numa-cxl':'C36','tpu-npu-accelerators':'A33','pcie-nvme-media':'C38','nvlink-rdma-fabric':'A36','io-uring-ebpf':'C37','lsm-columnar-storage':'C39','vector-hybrid-search':'C41','ai-data-curation-dedup':'A31','ai-data-mixing-packing':'A34','ai-synthetic-data':'A37','ai-multimodal-flywheel':'A38','firecracker-microvm':'C40','megascale-goodput':'A32','llm-gateway-routing':'A35','tool-gateway-discovery':'G15','context-cache-compaction':'G17','subagent-browser-harness':'G16'};
 const foundationChapterSet=new Set(['cloud-overview','linux-resource','distributed-systems','vpc-network','network-diagnosis','transformer-model','tokenization-embedding','attention-mechanics','autograd-training','virtual-memory-oom','concurrency-pools','database-index-locks','cache-consistency']);
 const formatLectureInline=s=>escapeHTML(String(s??'')).replace(/\*\*([^*\n]+)\*\*/g,'<b>$1</b>').replace(/`([^`\n]+)`/g,'<code class="human-inline-code">$1</code>');
 function revealAndScrollToTarget(targetEl,href){
@@ -1762,14 +1762,14 @@ function initCollectionWorkbench(){
   }
   resumeActions.push('<button type="button" class="workbench-resume-btn" data-bench-export>📥 导出笔记 (.md)</button>');
   const readPct=Math.min(100,Math.round(done.size/totalChapters*100));
-  const coursePct=Math.min(100,Math.round(courseDone/121*100));
+  const coursePct=Math.min(100,Math.round(courseDone/126*100));
   const headCopy=hasAnyActivity
    ?'<strong>个人学习工作台</strong><span>进度、收藏（'+bookmarks.size+'）与笔记（'+noteCount+'）自动保存在当前浏览器</span>'
    :'<strong>第一次来？先选一种最轻松的切入方式</strong><span>无需注册登录 · 阅读进度、随手笔记、诊断题与动画记录自动保存在本浏览器</span>';
   bench.innerHTML='<div class="workbench-head"><div>'+headCopy+'</div><div class="workbench-actions">'+resumeActions.join('')+'</div></div>'+
    '<div class="workbench-metrics">'+
    '<a class="workbench-metric" href="'+escapeHTML(hostedPath('/outline/'))+'"><div class="metric-top"><span>章节深度阅读</span><b>'+(hasAnyActivity?done.size+' / '+totalChapters+' 章':'含 13 章零基础必修')+'</b></div><div class="metric-bar"><i style="width:'+readPct+'%"></i></div><small>'+(inProgress.size?'进行中 '+inProgress.size+' 章 · 收藏 '+bookmarks.size+' 章':'全站共 '+totalChapters+' 章 · 支持收藏重点与随手记笔记')+'</small></a>'+
-   '<a class="workbench-metric" href="'+escapeHTML(hostedPath('/courses/'))+'"><div class="metric-top"><span>16:9 配音动画剧场</span><b>'+(hasAnyActivity?courseDone+' / 121 幕':'121 幕配音推演')+'</b></div><div class="metric-bar"><i style="width:'+coursePct+'%"></i></div><small>'+(courseLast?'上次停在 '+escapeHTML(courseLast.id)+' · 全站共 121 幕':'100% 覆盖 99 章 · 91 节精讲 + 全景 30 幕')+'</small></a>'+
+   '<a class="workbench-metric" href="'+escapeHTML(hostedPath('/courses/'))+'"><div class="metric-top"><span>16:9 配音动画剧场</span><b>'+(hasAnyActivity?courseDone+' / 126 幕':'126 幕配音推演')+'</b></div><div class="metric-bar"><i style="width:'+coursePct+'%"></i></div><small>'+(courseLast?'上次停在 '+escapeHTML(courseLast.id)+' · 全站共 126 幕':'100% 覆盖 99 章 · 96 节精讲 + 全景 30 幕')+'</small></a>'+
    '<a class="workbench-metric" href="'+escapeHTML(hostedPath('/interview/'))+'"><div class="metric-top"><span>真题与情境演练</span><b>'+(hasAnyActivity?'已打卡 '+(checksCount+quizSum.correct)+' 项':ivTotal+' 道大厂高频真题')+'</b></div><div class="metric-bar"><i style="width:'+Math.min(100,(checksCount+quizSum.correct)*2)+'%"></i></div><small>'+(quizSum.answered?'章末情境题已答对 '+quizSum.correct+'/'+quizSum.answered+' · ':'')+'共 '+ivTotal+' 道白话拆解面试题与抽卡盲测</small></a>'+
    '</div>';
   const anchor=isHome?document.querySelector('.infra-hero'):document.querySelector('.collection > .description');
@@ -21434,7 +21434,7 @@ function initChapterVideoTheater(article,chapterId,injected,signal){
  if(!sceneId||!sec1||typeof sec1.appendChild!=='function')return;
  article.querySelectorAll('.chapter-video-card').forEach(el=>el.remove());
 
- const isOv=/^S\d{2}$/.test(sceneId),isS3=/^[ACG](?:1[1-9]|[23]\d)$/.test(sceneId),isS2=/^[ACG](?:0[7-9]|10)$/.test(sceneId);
+ const isOv=/^S\d{2}$/.test(sceneId),isS3=/^[ACG](?:1[1-9]|[2-6]\d)$/.test(sceneId),isS2=/^[ACG](?:0[7-9]|10)$/.test(sceneId);
  const seasonLabel=isOv?'全景串讲动画课':isS3?'第三季生产精讲课':isS2?'第二季系统进阶课':'第一季入门核心课';
  const fullUrl=hostedPath('/courses/#'+sceneId+'/0');
  const embedUrl=hostedPath('/courses/?embed=1&autostart=1#'+sceneId+'/0');
@@ -23452,7 +23452,7 @@ function applyInfraLanguage(lang) {
   if (heroSub) {
     rememberZhText(heroSub);
     heroSub.textContent = isEn
-      ? "First-principles engineering textbook, interactive dual-layer sandboxes, 121 animated scenes, and zero-dependency Python verification labs — from silicon caches and OS kernels to PB-scale AI Data, 10k-GPU RL training, and Agent runtime harnesses."
+      ? "First-principles engineering textbook, interactive dual-layer sandboxes, 126 animated scenes, and zero-dependency Python verification labs — from silicon caches and OS kernels to PB-scale AI Data, 10k-GPU RL training, and Agent runtime harnesses."
       : heroSub.dataset.zhText;
   }
   document.querySelectorAll(".fp-home-card").forEach(card => {
@@ -23496,7 +23496,7 @@ function applyInfraLanguage(lang) {
   if (bpSteps.length === 4) {
     const bpEn = [
       ["01 · Bilingual Textbook", "99 chapters / 838 sections in idiomatic EN & Chinese", "99 Ch →"],
-      ["02 · 16:9 Animated Studio", "121 visual episodes with synced voiceover & captions", "121 Ep ↗"],
+      ["02 · 16:9 Animated Studio", "126 visual episodes with synced voiceover & captions", "126 Ep ↗"],
       ["03 · Dual-Layer Sandboxes", "99 interactive stress-test sandboxes + Python labs", "Run Labs →"],
       ["04 · Roadmaps & Interviews", "7 role tracks + 110 System Design interview Q&As", "7 Tracks →"]
     ];
@@ -23511,6 +23511,13 @@ function applyInfraLanguage(lang) {
   const atlasH2 = document.querySelector(".fullstack-atlas .atlas-header h2");
   if (atlasEye) { rememberZhText(atlasEye); atlasEye.textContent = isEn ? "ONE-PICTURE FULL-STACK MAP · ALL 99 CHAPTERS AT A GLANCE" : atlasEye.dataset.zhText; }
   if (atlasH2) { rememberZhText(atlasH2); atlasH2.textContent = isEn ? "🗺️ 1-Minute Architecture Map: From Silicon & Kernels to AI Data, 10k-GPU RL, and Agents" : atlasH2.dataset.zhText; }
+  const atlasP = document.querySelector(".fullstack-atlas .atlas-header p");
+  if (atlasP) {
+    rememberZhHTML(atlasP);
+    atlasP.innerHTML = isEn
+      ? "Click any building block below to inspect what bottleneck it solves, how layers compose end-to-end, and which canonical chapter to read first:"
+      : atlasP.dataset.zhHtml;
+  }
 
 
   // Translate .learning-workbench reversibly in EN mode (leaving default ZH 100% intact!)
@@ -23520,6 +23527,16 @@ function applyInfraLanguage(lang) {
     const wbSpan = bench.querySelector(".workbench-head > div > span");
     if (wbStrong) { rememberZhText(wbStrong); wbStrong.textContent = isEn ? (bench.classList.contains("is-welcome") ? "New Here? Pick Your Fastest Entry Point" : "Personal Study Workbench") : wbStrong.dataset.zhText; }
     if (wbSpan) { rememberZhText(wbSpan); wbSpan.textContent = isEn ? "Zero sign-up required · Reading progress, bookmarks, notes & studio history stay locally in your browser" : wbSpan.dataset.zhText; }
+    bench.querySelectorAll(".workbench-resume-btn").forEach(rb => {
+      if (rb.hasAttribute("data-bench-export") || rb.hasAttribute("data-bench-toolkit") || rb.hasAttribute("data-bench-glossary")) return;
+      rememberZhText(rb);
+      if (!isEn) { rb.textContent = rb.dataset.zhText; return; }
+      rb.textContent = rb.dataset.zhText
+        .replace(/^继续阅读：/, "Resume Reading: ")
+        .replace(/^继续动画课：/, "Resume Studio: ")
+        .replace(/^先看 30 幕全景动画课/, "Watch 30-Scene Overview Studio")
+        .replace(/^读第一课 C1\.1/, "Start Chapter C1.1");
+    });
     const expBtn = bench.querySelector("[data-bench-export]");
     if (expBtn) { rememberZhText(expBtn); expBtn.textContent = isEn ? "📥 Export Notes (.md)" : expBtn.dataset.zhText; }
     const tkBtn = bench.querySelector("[data-bench-toolkit]");
@@ -23529,7 +23546,7 @@ function applyInfraLanguage(lang) {
     const mCards = bench.querySelectorAll(".workbench-metric");
     if (mCards.length === 3) {
       const mTitles = ["Deep Chapter Reading", "16:9 Animated Studio", "Interview Q&As & Drills"];
-      const mSmalls = ["All 99 chapters · Bookmarks & inline study notes", "121 episodes (91 deep-dives + 30 overview scenes)", "110 System Design & Infra Q&As + flashcard deck"];
+      const mSmalls = ["All 99 chapters · Bookmarks & inline study notes", "126 episodes (96 deep-dives + 30 overview scenes)", "110 System Design & Infra Q&As + flashcard deck"];
       mCards.forEach((mc, idx) => {
         const ms = mc.querySelector(".metric-top > span"), mb = mc.querySelector(".metric-top > b"), msm = mc.querySelector("small");
         if (ms) { rememberZhText(ms); ms.textContent = isEn ? mTitles[idx] : ms.dataset.zhText; }
