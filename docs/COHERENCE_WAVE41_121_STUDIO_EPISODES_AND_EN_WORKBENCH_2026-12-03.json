@@ -1,0 +1,3236 @@
+{
+  "reviewed_on": "2026-12-02",
+  "base_source_commit": "9db38848bf4a3d2b95d1b23ae551d53c81f06e4b",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE40_115_STUDIO_EPISODES_AND_EN_POLISH_2026-12-03.json": "9b53087dd27c0b53dc9c336eccff1c41b41b0f3876f0ae2440792f2b16998382"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "b180d8e07138039fe01b27677c6aca20108141e8f51fe82b535f26123053b679",
+      "reviewed_sha256": "6944fa323b975f95c7377d57c1ef0f5ee2534ae489df9f6d36efb9a2c7eb2d91",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "a361624db6684fb3d2072c9995b75cd29150c20b0e82b81cfab816bdcac5e24e",
+      "reviewed_sha256": "55b714eb35151bd9b02566599d2ad96e311192533a59fbe3db45982094cffd9e",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "e3642a57cfc9afd0890d1f5981e4c41a48d7186f240744b0591e72b9eb724ab1",
+      "reviewed_sha256": "cee30a0d4a3e3412867dda06f074599f1749133215fe071f76d234d37cc8c5d1",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "de3d78aa73ef70cead49c5ff0135977483d218e7b21e72cb56c0bd0122516868",
+      "reviewed_sha256": "d94b842180a27d37659928fbd72e53f1ee5b0276a63480ee7d30c62fc8462eb2",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "02a7522360f536e29cf582f48c835aea284a48c6874823df75dfb7fa996cbfd6",
+      "reviewed_sha256": "cc1d2da7978195ef1e05dc7f773a7edaf78837bef39b19a340c4b392d0a618c7",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "9ad05c33a3dc6365d814673917db3137d91a38603f887da6d7a738be5e37245e",
+      "reviewed_sha256": "c5785011b71520835af6d0a6d2c960cfe05272e5f5046f50c7e9330fcb1c66b9",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "96ae8fcd31bebad799911cfbce3917594f13c0a17e7f221843cbf4df443faf39",
+      "reviewed_sha256": "8f30a89f805c37986e854a0da6b14022814e1568c3bafffbe02f15d62d2bebf8",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "2a9bea461b58f4315500801632317270229867b1a9bbf334c38b2d257adad37c",
+      "reviewed_sha256": "aff9b3c5fe6ae9e1fede55acb4c3c1564c14554d0e1a9738def316eb439b6533",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "b56f957d4cee5f4a39c850fb064814afe32eb1b4a9dec7ed8cda1e4178d23794",
+      "reviewed_sha256": "e64981c32295ffc194f960e20f33c39419ee58d67e383ba56d02cf98df49124b",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "24cb0d1a40f154cd0a919c7486932312546d5faa8db1e32c1b5fc96cf424b20a",
+      "reviewed_sha256": "bab869ec25c2e58e118512fe9c2d9f211a7acfcdac237b311eb4f033fd3d2b06",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "74e956e55917c1015bf3e7f4769a8b9afacaa001d5c24a096a8afe28ad6e15f5",
+      "reviewed_sha256": "dd72a6e5a8b053c80f5a8cd44263b109ca83a0c1c0b0d20b7cff6f1ddfad90a6",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "799bda3083d0201865ba8d914d9cc903fd44ea3e14750340db5a9ac23b459ddd",
+      "reviewed_sha256": "e20c716c52ea359e9c4a55322ea204a8b9d8c66fe3acfe60ffaa0b817b459efa",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "109ec275a6cdbf86a4e7de23944963fcb5d47560e1a90e5043881530a3ef8d26",
+      "reviewed_sha256": "00a0c9ffc0bc65b85c0bb3b13e012f036286ae6883becbb18a876a48cdd38e47",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "0686c755d4412e3be3c8c8833f8f79643daea82478ead73fc7ae28a727072681",
+      "reviewed_sha256": "69fbd06733fecd2d0996ddc818b9ef93d2256daabda087ff6f68513fbc857a0d",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "a397336ccd24c9091b0bfdb2940ee349419334c51d767855a2a050d68a708a5a",
+      "reviewed_sha256": "56b90f58aacc1d1ca1f280eac8016c97b29d46c0c6ff2faa80a8f4c13b23f249",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "4910e8160648596469a81be69d6c5be0b36d66b56e16e0209b38a967ab1c28df",
+      "reviewed_sha256": "1ba89dac010af5843bc775bc82249f69335393f7cec204008b4a92dc1bf55a9e",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "82cff31d6a51eb0a88b4a0788d370112039fd6d0deeaab2a97f15de5af0b0b7a",
+      "reviewed_sha256": "d72e75151d6e9eb5842a07135a2d0d997a248021944f7578c6349dd8219303ed",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "ee1f409cd18ee450295ac61e468d15c8291073c1668957fe8e4c6c469275ed07",
+      "reviewed_sha256": "d656bf2c90f5a001f016995cd6237d5f842612e4df6cc879199a151f206464b1",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "5ddfa49baca4735b06e25f8f3a926e36b9e02fbefaffe6606639bc547a188baa",
+      "reviewed_sha256": "01e7b7ad9989691343c2030c278080d8f63db48d626b5706afc1809010214398",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "629da8cb3909fe5e5fa76e054781050421c37d695c0555e3069ca09da9355d9c",
+      "reviewed_sha256": "26fab8b097690ff51459354d7865f819b57e647e85bf37f018b15f2e98fa6dac",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "da41e52a3296117d905cd7f13c352b88af098d977c2b8a85f33cbd3f8311d1ed",
+      "reviewed_sha256": "d55ce98853573fac3a642f814e47bba67754fa38ab32d26421666ded160a3609",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "923a3178df47285bbde523a64e056f9905e58b33c0eafa94c9f4f4eaeb88850e",
+      "reviewed_sha256": "e2ee57b7bcb6399d51152f4e46ce66d83f0a012378dc0edae082276e3c619370",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "35d58150f86c121ca9e276edfcb38eb756d4a1a6bc947c57b1c2c32b3f0b8419",
+      "reviewed_sha256": "8d8a509ba6e65d6573e31f11d6a031754684b20c37b748c4db458a9d5623302d",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "97d29c3dee124243bc24f10a25e747dd4cacb4ad8509908a8457cf31d17db70c",
+      "reviewed_sha256": "52a676830ab85fbec62588bfcb3f5f4977775b1eac128846dc884b58b1e005c6",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "a12552ecd72439e076e1eac2703cd5cf9917f5a53be186b403f875d71dde1c5d",
+      "reviewed_sha256": "e7281ada11c84a92b3bafc07a8b1d8b271bf8fa31814fc1a28ffcbda5be654be",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "88f59eb062868d5165c8c2606ff71b3bfc3812e67b4a0098eb70e4065cd83a71",
+      "reviewed_sha256": "2da993f238bcc76bf8d3bbab5976a028faa78af546c1b421b8675f88f4fcc1c9",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "2652524f2681312cb1436c16976dfba5d1f89a4bc0e7b270741ee21877f788a1",
+      "reviewed_sha256": "f6b81f907aa46955e4d4d04e0b78cf0079849dac0eaf520cfc71597e4bf435ff",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "e387b9303e6eb84fe9e4c5d5fc9b4c423d6277584001f53dc6dc6c5f1a27329b",
+      "reviewed_sha256": "519624b64fed68cf9ea07b233a7f527b2af2f5e09488270a306693ac16df2023",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "b00658fe141eed45d0606c8752b859a953570c112102270d62f725b8fd8a40c7",
+      "reviewed_sha256": "c2d1124d3e70674373667ef56325413f42ffaebc69c5d8cae4de3c5d2c7cf29b",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "9d7432477b59459e9764391a6b487ebb9ad1eafe7364cf29f8838b56e7603492",
+      "reviewed_sha256": "f474eb183fd3d1c6f66f8ba62e00cc806de093c499804daef9820467695a3090",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "fbba4c41f81aaf0bec59f15ed8320596435a3e083e1e0f129be09c9a84df0f05",
+      "reviewed_sha256": "a3e23cc8e385a153922aeb2439ee95fe714093c57d11dd0b85da93d5e856d37e",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "e766c3a203a7dea98dade917cf69039a00b497de5e5884388c96ec3e92d24f1e",
+      "reviewed_sha256": "7f20c323263b6c9a482cc823b00418c00024680a676f9fe3483ce7c37cedb0df",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "14f0f1eee5321dda7fd5fb10feab1710eb48460fa5c888bbd3bc6e11b86f81d4",
+      "reviewed_sha256": "b79bf3d29741f6091e0e5dec7fd5b26572244d9ef6654ce2af873d9eac1e3773",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "4d076c316fcd25f51c7ee036fa006cdbaf97d15700676d69011e2d0790c3fc79",
+      "reviewed_sha256": "256ef3d7894d1adc8e23d27af056f429a9b7b4900752382cb61ca9a3771514d6",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "6ab6ff19acd39a194818f7dac33c62316ca1fee08729f8247729924f37979ea7",
+      "reviewed_sha256": "f460b2a51f6e75eb1e532caa03e58632163930ccb5ef0044034e5b3dea349e0d",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "383aede78a8d2eabd181a43375049276886fd1db10499a42f734fd2600d194a5",
+      "reviewed_sha256": "28acd0a9a406812f6a1a0b7523d8d3d672d255e27330868c16762877ac10294b",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "5241bb33e5485a854944eabe8817a5c8ce0d77f849d4e56057216fc44bf8fbf8",
+      "reviewed_sha256": "9932c9f08cd1ba6afaeb98e569c0d498bfd4e103fabab9daf1bd103f6dabd34c",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "8ab237fb5c5403ed055ea3e9e77f50348c43b5658acd2542879a10166558f58e",
+      "reviewed_sha256": "5b1104273af97ec0a3d2711f66d2c300fd932a634bb66bb6a6403facdc2feb44",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "6824789e94107bb8beae94cd51c2dec3d0bcff375ab6f0c168cf88a4c0199616",
+      "reviewed_sha256": "c7560d7e269784976456abf24955ff3940eae90e4168f9cc49911a10a8b78ecd",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "21861ac43fbb1697423a98c0c1eba356cb0a8691446dacc1563c6de1c1830592",
+      "reviewed_sha256": "5acb4db6dd14cfdbb0d34c55363cd711429a76b09d3015d5744df05f33e28e2d",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "4341fbd27e6dd5796b8ca2369bee976cc496f59a5c973330cf8957808c4e9b75",
+      "reviewed_sha256": "0578b6d26c20010c6d98bf5dba12b91233f506285bd4ffe4cc04e1328faf3322",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "8bfb9fa7de0e31a69e4be288aacc2f7aa48371a8a350514ea6cc18e314c0ce1d",
+      "reviewed_sha256": "a73a0da58f7a1716fbc36266c656bb697e996159ecae0ebe2f817a79868c003e",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "9ebe72e51424903bc3acab9d538eed8179a39516d7b69e87d9100b9ffb3f275d",
+      "reviewed_sha256": "b1e01a52b625c129f7261885e7086d9a5eb8638248334d5ed9da9c6673496efb",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "21f900e2dc227a2dc68e9b9180e15226ea81e47f65a57f8cdef5e5530604a3f6",
+      "reviewed_sha256": "efda957b52057d90ed5b89dfb1cc3042cfcab2f8dbc7d516f28d9841db71d340",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "d4762fb7f94b0002aa0d771ae77f47b474d07720d6434a0395f021e66868c44a",
+      "reviewed_sha256": "2f9c7a01ab8c5496923c06a0b3678beb32244af8c25461e859c0c90d2d490602",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "22a8311b1227e50e233a66b3dacda7fb601df9dbead47d2e557dc2a831693aa4",
+      "reviewed_sha256": "60af49ef8ee7ceb50ff6a9b8ebafb14b214e21fcbceaff74a4e83b089fe7e7e9",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "c3476a2969d8e25974647715917212909ff0d5f33f03e3643008b47626199fdc",
+      "reviewed_sha256": "3e419d41e7db8bf28ded31968bddcc33d6417ec5e62bf0dbc5d1e19035213b93",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "5bfef43db54426df0717cc40a3088855debddff4098609a5607d562b5d681066",
+      "reviewed_sha256": "96a5461e4a42822ebcd6d2a2c0d50561808f545956e0fd1cdf8de3efe7937b52",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "b02421b201b589da26004a9822120f56e6b175f602ad240b409b96c4470ce4f3",
+      "reviewed_sha256": "444b56a4fb5fb0e5d4a1b2782361e9e54a6f95d7f6f544cfdfb2d5c950179591",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "201ab5eb44cc669550e8969b15e5467782ea7aaf2fafa04c27f28211adc5939c",
+      "reviewed_sha256": "dc1a4bd162a4917bd4edb540b4cf9ba37831bf126992d146895571f0b9fb664e",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "598af1c7dd9f8208124539ea4b241d2f87871675e1fd98b6f0ac0d45196648e0",
+      "reviewed_sha256": "844eed7c7dd08e52860b35a71d9fc1aa724ab6c3500220f189c11f70fbfcc710",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "e6c46a9088dac158e396251f09637b91f855d8e1d2f544db6ebf145b5cda360d",
+      "reviewed_sha256": "24c67e360a7681f64c78524e43953a0b7e644d66f83f1dd39481b5b58bf92906",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "21302fb7f48d2880454f154e1d52f127401f9d1d4c734ed91e49b81a3fe76455",
+      "reviewed_sha256": "76eb8297f484d7812eb988d3ecc9cf2e3dbe281f81e461469820b796a0b4ad6c",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "d7b05f4039d39ef7ac4bea6403faae60e6ad29bd1a173e641994d9d4f8c3a67a",
+      "reviewed_sha256": "180b02cc7dc7bd94ecfd21f50ec41adca038e0a8ae78f4b26e518ec7deb294c1",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "33c7e521258b091b7f9e8766338e4f9006b72895f0156f0c0d5896f10e1c26bf",
+      "reviewed_sha256": "f63f07977ee125a6b9322ba105fea319c4e6f3dc3b94dd965db91e4934e8ed12",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "4342df171940d793922fd0f67fdef74ea212830387e62a687d1cc5c1dca0147f",
+      "reviewed_sha256": "1e1c34d5dd2893222db9cca4f84129cef92e8ee8a1e256d54fcd59804bdebd80",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "352b628028fa9d69addb41b9bd04cec7e6b8403d46c392e47e2feed9a465f224",
+      "reviewed_sha256": "a9375d187dad4f44629bac5e4acff263de6b46afb30d9dbc55598338f8bf7efc",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "2963574286fecb87d247da6c0c50507f626cf67f19c5028373ff5102d0f1230b",
+      "reviewed_sha256": "4ca47fbb9c58bb98d07040bb5e350a87c51c8954922deb26a14b170123613e90",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "fbf166677040217d8b12941db2e3544ca9ba2f34b04cb721feed0516d5664243",
+      "reviewed_sha256": "0226034c60bd07dd3939f7470f2364b06124398ff22e08769acd246c76ae038d",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "34630754be08f27b8a60bb81df28f0b4d41dc69e3c362b539535ea0bd5fcb537",
+      "reviewed_sha256": "9befa77bbd566e70a34393ffa30dca3dfe43d5848570252d014ba3286cc6cd04",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "b49b9461925b4a876395de24ebbf4378961054bdd4827f9dc8abe0aeb9f12be9",
+      "reviewed_sha256": "b167f35055b100b4f758cee0db896e3126ece6d049223e70770f1c42bba7bc10",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "0a562ffe560dda7cce958754f0f0c99f4f3cac2bcd4338ec82d2977e7a6b23f1",
+      "reviewed_sha256": "8eb8d54a837c7e7215d6ca37f355df83eadfc82b1a69f8e7c094cb158e61b2eb",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "55a03c0b3315f611e125b023062cc3273040e0d1bfc7b913dcbb54ee16fb7a00",
+      "reviewed_sha256": "32a181baa43f02b0502ae37d601eb4f3fc087100385b03d18c8c6654aa3ed506",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "724788a8a2908d9fd3c9f2b6e73927e62413f2f3b22a7b0edcaf9d0e9031213c",
+      "reviewed_sha256": "0d5ce545de547f111a77ee91d607f1c78970e187a55003a6e034d4bd5a092d8a",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "985a1dc9b54d046c651d3abf8cac95e30f34d22e2aab9a97cd57de25012290f4",
+      "reviewed_sha256": "e28f3740a2c4afba0219a92adf0008def2961007306fb4e728142089a1625b27",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "4959d9a5c033ae3d8c3f16aa6ef06bf2c758c77f35cec09dafac7a78d91d6da4",
+      "reviewed_sha256": "1856ad52a1b004fa002d5845a429c614bda1704e7c75df06715e159946189b7f",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "3d2484d1b3cffd9bb91c8acd0687bec0734f16477dc71add11a4c82392b30397",
+      "reviewed_sha256": "2a2bbecaebe3049874ddb794728900686be185228cc3bebfab9a0753f532e2c4",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "1a4bad031cf1e97789e32cfa1414237049a3140adf47982026b66e83a707b6c8",
+      "reviewed_sha256": "fa3c0f797833b195345b9b43ed000582eeab7db5e94c5fb8d1b319b332bfaa35",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "3b1a9b23e0de6327ee5e5b446efe06ac6284025258556bc0f45d421aa0ab1922",
+      "reviewed_sha256": "7803da99f2f8b2c7a7cfe1403c2ed3544a488d3e515e22ed12089fe81e859ec2",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "f8b40b6ded16a3eb6008f80fd41573d49bd493eb01cd51218250735b29c84ce0",
+      "reviewed_sha256": "c239c7f03fe1ebee7f74c0bdd3fd1b5f4cfe880da83dcc27c2a8db267f2f442e",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "1db63ff2559864eed18ddf435092b05b302d7b4aa4990fb2008df4dbac0c6b30",
+      "reviewed_sha256": "a5305d17e324078fbcc02f54e7384197b9e5da82dac8954f73db00020f42b342",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "519db02f755e26f82bab3c23285b08d8001f1e55b83a0604f1602006f9dd9779",
+      "reviewed_sha256": "9909046747a36155a7eb71298b46ea8225304afcc0c440b94ead507454aeabfd",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "174957fb7188cac8ed3e512a566bd3b4645f4ce9efe2e89aaeeba461fb2da1a7",
+      "reviewed_sha256": "25be4a70c6654693391c81dd712dd308dc5547dad8e79852a97e2359dee29412",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "70c4d38b83f4c462b3c4440a4a37ec4d2a122b97f550ce1e9a7d8b9328064e75",
+      "reviewed_sha256": "0c4151e34e6756ccba19bc9b1b4655dfb960f952ea755e154fa946ddda196718",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "db303615524f084f7fdd114a36db0cb46e04ce9243f7db20510379d7472d0d44",
+      "reviewed_sha256": "28042ea1e3efc40925dc4c5098d3a70db1cca3240b4442b6d1a6ce510baef36e",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "edf406c1088bf6b8d6bcca68e5c10d9cc551da0f57fe90136d75aea439a2d82d",
+      "reviewed_sha256": "852578ec4e32ada65d1eb4af49554ef2457dd2514af4337597078a509af3cac7",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "c2bd3ab26624b68472d9d086df2b2cb676ab5f8c0434316952e76e87d8b2cc5e",
+      "reviewed_sha256": "d65bf6b7f450d2b8a307f54554c32def26e93278202e9c808d712878c8998d1e",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "ff2b20cdbb6e2612bd16989ae157d554f0a6ea7edffdcb896c2e18efdbcd0a98",
+      "reviewed_sha256": "c505be970cad44e45db1be2f113c0508333a0b986d9e67f337869dbf1292388c",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "5228f051badce7fb857feb63b39780840b50f02afff5d34c05c5381121a76fa8",
+      "reviewed_sha256": "2d4adfbf580083b6f2ca0b798646b63e5ef9e0878eec827d1377c83a967a029e",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "21d347ea3968b9461f56e3168fe69136b9f593ff02f96bbcbec047dd0679320a",
+      "reviewed_sha256": "75c7b8b8a4cca7c13140698210f06e3b31ed199b46bd44b9b247fc3bc890a87c",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "55d6fce7d7607377906a27134ee79a5f248a5c84769e7f1023263c36a1752b35",
+      "reviewed_sha256": "510e3a488e8ad4498a230a3a3474a445cbb304fe63746892676a2982c7c5e86a",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "c268a2c4e83f061807b06c35c8fab440faa64973cad2c6682af54b794429d6b3",
+      "reviewed_sha256": "71e7c55103af01a5c16502272f10223cfdc6236daff85abaf889e2b3256e1c67",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "186e971ee98f23b21f658f43916b14e2fbbe7d0b0aef18dab2257f198145ed40",
+      "reviewed_sha256": "cb545535d61e9986a8805b3ff78746622ca742779421809ecc634adac00b9729",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "de42f7b1ebb3dda0d9614a516a8cec0d1e6c58d5ae3c0b279af05b5a64ced125",
+      "reviewed_sha256": "d38ad578bb15a81b0fa90eeb7407bf81036ddbc7f6c72df92cfdaa1957f6e1f6",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "b08a61f7a46d91c0e6731186257f5305576cd545e3f2d4bf7d5359b2995b9a8a",
+      "reviewed_sha256": "4945b99e4d275f8e3dde788199e320c1ab2212174973d0771a3f5b693d373fe8",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "a4eddec8012b378883272d357038f13ee288f5b0fac69b3b7f30a568bfb43f2f",
+      "reviewed_sha256": "82301ce4ab92ba22d81dc79579ce549e7e846b9a886acfd52cb0382a3b91e12b",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "20eb3920f0a8d4a17283a0fac31f7b0f4733c2d43d534eacf4c7807461dc6a2e",
+      "reviewed_sha256": "966f5ac300db5c0f876d6e00c2b0c94acff47ddd96c04b05389197430b672fb3",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "b32a8985b0a3d52af7c2efcb1d598d4a25c7f98fe941ce121ba0db32b0f10050",
+      "reviewed_sha256": "41f44d0e09d7a90e94c3782a333fe88908a53efa15a921e280fb19c415f2076e",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "e7b52ba01923179ff08e46f21ae9fbfb606c29565a748dd9de2179ab7564c651",
+      "reviewed_sha256": "392292fd44ba43c79e1a736c4b98602156dea4df64a36357b81f81a17a674859",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "ea9e883953ed1d933e3f0edf4c902853a490909e5a2a86bb89ef599adcae5a9b",
+      "reviewed_sha256": "4b96d06524e55513c63bac477a271d7daa119687c8f67800c84be03a56267021",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "2c1cf40646229eb31d6846ffa6cee94c310160ea72ed9b355bcc9622d79d95bc",
+      "reviewed_sha256": "32706351d24ea3c33ec1bde7fe38668cbc17d639e9d62d390f71b4056083583c",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "79e4896ae3a07aad60d2daae118d7668a6d3076f2f27b2eb729459111bc4c0b6",
+      "reviewed_sha256": "a89aee0304eb403691db66e0ae69f975449698c3d0222988829eaec40333f87c",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "7fe569c46699d7dddcb679d1ed2cbfb09dae27e8e6054177f19087aa60bb5146",
+      "reviewed_sha256": "54b1e39731a9696cb2e8bf060c22059067c89832960d8aef4c356c092fb11475",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "a48e36144f792106df78b7490d88f4775a116b8de5ab83006e7bd0aa42cea9d8",
+      "reviewed_sha256": "95aa7aba36356d16ca94a2128599a7f50eb18a336735617e5cdd788c868d5d69",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "6b7395a68d7409ec78fad924229827a1e30874862a9017b1dc2c0b54e1505c27",
+      "reviewed_sha256": "9de5072f5a52e06afedb1233e478a54f03ebb33265fbd1aefdc9eed615d01027",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "c2884a48224ad082e16cf8fecf420598466bbc5b276ca24b989fa16e30d36ddf",
+      "reviewed_sha256": "ff37d619656f95786c4b8409a8dddbac04b84f62e4d6ace1f4bae7c2a9ea4c83",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "14e622f52a7321a337665b998cc3ddae8210087a49bbf73c69c0147c4c229cff",
+      "reviewed_sha256": "fd9394be9bd1003e309674dc611b4d4b0e5800dc203c1919df6237242e8eb4e8",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "006111192243e8908e3451ca3401cd93b71d544d7774dd2eda2669da852aa27c",
+      "reviewed_sha256": "effb9b3905c6123588850d61d96d6a59f9c1567a7dbe5f424f12308906ccc38b",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "36d74767d6f0e3f3e43b7168cdfae2082ec066c1e9e81032a27d510fcad5b6de",
+      "reviewed_sha256": "7934ab3e44124546db64b176f772f47e379d43a2b08123e419e4e08e03f5bd5f",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "e7a0475e52f9d903ce134055ed520937f3cefde24864da2ad3742c47354fe2c4",
+      "reviewed_sha256": "f69f04477e42f32366def1f90901fd683316a3bccd51b951ad3b225f8cb53961",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/courses/course-data.js": {
+      "previous_sha256": "f76e478cb53c42a856241e63ceef3cd0a7396cc724153538ceeb134f75276421",
+      "reviewed_sha256": "bfba298d057c244d45240f7781a072ea85ef612c40ec12ba44d4aca02c565385",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/courses/index.html": {
+      "previous_sha256": "f0fbebf58c34690a8c9bdf0243541f08b8d9457ac54f73cf04141a77609e59b8",
+      "reviewed_sha256": "d973e92de5229a954cce0e04a8c220a6cc0438211b4031e7e7c0788c8172ff9f",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/courses/player.js": {
+      "previous_sha256": "58a1f382d90b41118c4e84502289224f95a27f5b13cfe3cf120d11a17d9f4b53",
+      "reviewed_sha256": "6482aac2450d2ee1d6999613bb06270d324702e3f53b8e4f4e10505aff4b6c8e",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/index.html": {
+      "previous_sha256": "39cbc50f34dfe59e5ea5c0933e10db9dbdb1bd233d822dce2fd4cd87636a0e4e",
+      "reviewed_sha256": "70b80b96966ef66a39ad719318fd6f351e8d9bac582af07a98d012959eee12c8",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "4052943cf2a4b277579a53b77bbc3f2de4ca758ea75331f6e10716f15bbe70e4",
+      "reviewed_sha256": "0bfa3354599b29b1edd7294b4399b1bf6c61202c1d3bb6954a58335f5d616800",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "64f8b30beb1091891db2b70ff639ea740b002d22f6ef3e23754b3ad702e05543",
+      "reviewed_sha256": "a9954f6f502f4956ef95a55b8a9b2ab227d60fad2ca81db87568233db929107a",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "b1173e42305435ea1e80d8f14d98f241b4f56ed9023a8b6db23d9edf285415af",
+      "reviewed_sha256": "0b60d37a94fbb615ffee05c28833ec093c6d844ba1fb8be4d7f0a48568abe32f",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "7b2435ceffb8075e435c6ff6ea0cfd48368c9a7fefb0671ef0e024e076b1d0c1",
+      "reviewed_sha256": "e5def69f609c6026acb2bd17082f1f16f0f515d57b8bf8453f3c0a8cbd4f274b",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "3f7e1b9458cc956923888eeae17999b3a6aa64867495c80102b25fdcd569989d",
+      "reviewed_sha256": "87217a13b905b2f332fc518d11e79341c24030cd00b02f254e747f17da088f81",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "277a6520f710f1325507e090219dda97461699628600e78d4a23bfeccee3fd68",
+      "reviewed_sha256": "cf409bd98f33de2f75cb9e4f1e59ac93bff891aa1fe90b64dc54af9bc77d17ca",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "5b39eba68355e8345552c0571227d7609c3040efb957cbc089a119635043fb02",
+      "reviewed_sha256": "d9f9af41e93327f1d3f50d0d0dacfa1d1bc0e7865409d5e4f1f03bfebcd31454",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "d535623b7f3e6dfa3f40bd810cf18e027d2d0666038a4a4c8feb47bd9be67ade",
+      "reviewed_sha256": "18e2f6c609eeed9946e32e55f3275a7e1fbae0161a67e3d9356448b4da3ada27",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "b7208dba9dfa137c8f21ff9e1328460986f4b98d87e881c9997c39b50ddcf6f9",
+      "reviewed_sha256": "0f43e59d8a615c268f26a2517bc483a940e525d9e9e01aa07511d3c619570d3b",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "ff7b4af7597c7caad9dbd0b015a778ccdd00fbe952a15a614447173f9e6e9b22",
+      "reviewed_sha256": "a320c4b0655ac0e513425e150100b0caae961baeb527161933c181a287c4876e",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "d8f6e0979ec4138005197eb1799e23cf75c1e75e99fc05a7a9febbdf77f2a9d2",
+      "reviewed_sha256": "440cc40fb67470b4d0225234f4f86ac1524c3078da4638b1b5e36aa7701f416f",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "53d3a150093e3cb3251e011921cdb7b98cb55572dc18c5eb7e8889f503ab64d1",
+      "reviewed_sha256": "80fe29af94050e24ddd6a3d602f7d4f0d2ea92c8849f9564ca8baa903eabf31a",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "c7529a30846cf1b179858925583688b7b31aefe013f54c40ee639564b62fd7a1",
+      "reviewed_sha256": "b2d6a6e255cb516391ba4feac8df3a0c1877c283a57f9045d1018ba0b5f6c357",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "be05137048868eefbe2d40a097f3bbcc0531cff0bcfbc8e46b592c8fff95520c",
+      "reviewed_sha256": "94ecc718f2eedd104ba741ce163bbcb2166adeb4a66f05d62a8ce84f5b51ec16",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "f46c4e611c5cd4ad22728426e3e922b0cee8bfbb084354890886074f18012fdf",
+      "reviewed_sha256": "3d5346fffc0792ce226812f42c5898c9470a588c790417c3bad4966b23c0eb85",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "9bde2267744d74071f099b9329028a8f93f62ab50777c6322c2fd9060fee5b82",
+      "reviewed_sha256": "5438b007b1d7cad53a6eec460856760e13572636a24caa588ec382ad70e76395",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "b7a108ead587cd02ac6835a56d1ca65ad663b4cd2b1898dbd4db4794fd33a7ab",
+      "reviewed_sha256": "53a227adbe7cbf2c8a6416b74f453f20abb9398b17feb2989ed68135cb795cfc",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "8d2c9b96bbee3777b0d7df5810d764356242f5402e56c3640daccd8e5203b17d",
+      "reviewed_sha256": "310f48b7dd2dca6b675fde0770546401f7cd8d0898456cf20217734f57b1c492",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "7d8486d9f0ea650425c404e546fed315a0880c6f5d78c77c7e2e8e8e54b49b81",
+      "reviewed_sha256": "d0f50ca96c650bde88b4f98d10ffd16c3abfd2420e33397d1f7be8e110569c5d",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "d8f1c15ebe7fec1d66b3506b0bb79994a8b52969b1b9d0638d2d8d0459f14abc",
+      "reviewed_sha256": "8e1e72e462c8b6eb8422c5a4c7b11150bb4f8f266636271698c54bfb2ea08667",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "36111e00665f2e345516a052ef540c45a0f62fc7248e15007212107144c846d6",
+      "reviewed_sha256": "66a9a7c91bfcd0f3d9b7cf7fa6cae3608f4b8f967a2b21bcc01432660129367c",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "6ef58467869efb45cb67930268ddd34d09881f383c7638d8484aeced37001ad5",
+      "reviewed_sha256": "e019d1e9cf82a46f63959f50521d48878ffe255179288138b5ff272bf3e153a2",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "a2327c0ca7a34834842ac1bff925577e689700dcfcd825dd0d217c216a4d9803",
+      "reviewed_sha256": "ab9135615e15933d8676e3d2690c1017a5f04ab8e16a8f9489a007b205e8f151",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "56eeffe261da91140643649c1276686083b7499d4ef5ecb5854463da928b517d",
+      "reviewed_sha256": "64ee4caf6bf9c995da74cd1fb804c0545b9aa1dcdece3bddd917e1a9e1a17ff4",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "de20f8cf71a3c7861f2209e0725d405ca2010b519bb2f94c5161ca3fe060a072",
+      "reviewed_sha256": "1abf4aaff6b4acb5ec9d95522a7f83934234ce965d157b8c966e16fe0d5dcb3a",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "4cdba7e7bc9db4f79973569ab9f84e841e7d3d04562c8b24694862e4b75b6f0a",
+      "reviewed_sha256": "79894ae383782b51d4234f3e44fd77f59619f9708d72b977e4559500e7e3fc4b",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "e1cc9eb9c06caf13d23384cfea004e4b21f06a4ccf37bdf524023ba0d9484533",
+      "reviewed_sha256": "a9f3232e3f3fcf8a1792e2df19823dd8ad359e930924196b3aba725383ffd257",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "66f06199fe1756f465452da51c14fb807c05dbaacd8a9a5e52304ff20be506db",
+      "reviewed_sha256": "d9960675a727c67ad7a4377c3785c96ad0f30cdbd0c091f34f514bd5fceda4db",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "edb434f1e781c1bf1a052e0d832916c1970e82c556b75571226cc57de0eb41d6",
+      "reviewed_sha256": "f32fc1cfee145d29990d6d6c2c820dd8240eaf7fbca2d9aaf695224d47c92c79",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "7e6e11ab32ae16319ce14d9350526b0ed9ff9291dd4ae50482065b825b23ee42",
+      "reviewed_sha256": "8ae47acda5123d7d076ffc13f4d7841cfde9a87655037935a451a9572b45aae8",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "6ce665588c47888d0cefc039a85e53fb45ca655d3f940e18447e5e8d4fd8859b",
+      "reviewed_sha256": "07f5bcccc57df5e815ce1a73779fa7bb9eda2fff4680543d35a54ce7480cc7be",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "ab62f2ce923db57b6a00253ce616b0423f76d3b7a1a4d7be04c4d1e4527a7c1f",
+      "reviewed_sha256": "0d1de4b76e2760c6aca8d8c35f4c62816f679a1d8dad9fc216420c242f8bdf75",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "adc4c064d4e2ece445cad3955741d7dfdd8c92c80f8d96e314e35876bb1f9beb",
+      "reviewed_sha256": "cdd23104b45648bf311b7a54f2b76bc3ef80744ec683a396d07bce4741559ef5",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "a55de36fffc223a387062236d1c50398392e147fdea60dbb0578b8f22f40eb5d",
+      "reviewed_sha256": "8b7b0fa7282fbf674b803ff268d3029880caf90417cf270506914695664d66ef",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "ad8751b0199e30a6c6cd95be37e39e7c7bafa2a5657cdd608f7819b02d3b908b",
+      "reviewed_sha256": "9b23784510f0d3d6742568419f2de9306c7a1175de31d41cc16e52c51d61f0e9",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "21c59f4871b64a8da3c63a07ffe77d74dcde3cb4f1d0d61d04404948b9482dfe",
+      "reviewed_sha256": "0361e433c9a12849b57307313ef78372c7d7cb3e7bc5d75d66df3087adabfecc",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "fa6790094596ced6d0d9119a81d95b8c12f25e8de25b45178c58d421df66014e",
+      "reviewed_sha256": "ec76076b86e5acb69473d88d1e91daa0d94f07678ed98823bf80ed752632f25e",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "62f22c2886e1eda057e26866631b8c3aedc0d2bf2b630bf2b2d406df3becf8a2",
+      "reviewed_sha256": "ec745a06dde1b779ec6e57b98e94686edeab49841879a9483ca87f0e254b0b8c",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/site-pages.js": {
+      "previous_sha256": "40902a307885326fea86833b7270a4a808e4c41b79a0f23d92b43e52d5ad0c15",
+      "reviewed_sha256": "622263480f35eb5441d0f7ac4017fcd732c32dd6647d613c8f4d8fb57aa585f8",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "3f64d13d1c36798de68b70f5e59cb71a5f5c08a5f13863b7a70eff759dfe9230",
+      "reviewed_sha256": "16ec308c650eedc70728e84439c57424f1eb2ff67d291dce0287a4793c36277c",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "102a0ecc63ee7be742da0510c1f4e9a61321ae01cc0e09c228a0733fdbb7ed9e",
+      "reviewed_sha256": "b275018e66025253786354271f9042950c12b3bec22d0d7d80d5b27b322a5265",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "b96ad73202ef485941803ebe128b4c2e2d18c2dc7d9277f1d540520fd235d078",
+      "reviewed_sha256": "4f53072cff7daf2b20f9ca845127c5e982dab1644599a6ac970f345ed72d5c36",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "2181a8086a676a00fcdf19095b6aa0853a3b9c1518ce89a3db6e67d8cf203abe",
+      "reviewed_sha256": "f2f8aca671a4b82095b815b4a447b917504b71c465b115d99ce1cb2c55a1909a",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "4ac3f40aed8b9c2f65c68be1085959df5f83a610573cf8b1487a697bb5586c1f",
+      "reviewed_sha256": "3a2783c2656b53cc3b54d98cfdc6d6ae2b960182871209b3cf08dba441177eed",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "src/course/course-data.js": {
+      "previous_sha256": "f76e478cb53c42a856241e63ceef3cd0a7396cc724153538ceeb134f75276421",
+      "reviewed_sha256": "bfba298d057c244d45240f7781a072ea85ef612c40ec12ba44d4aca02c565385",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "src/course/index.html": {
+      "previous_sha256": "04178de7f6ce966b9fdaeb435626d6e4d4418083c045d96876d6ba43188cc660",
+      "reviewed_sha256": "a4b24cd6c2d48dbbfbab03ed1dca38914518b82f1cdcbab65e75e106373727c8",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    },
+    "src/course/player.js": {
+      "previous_sha256": "58a1f382d90b41118c4e84502289224f95a27f5b13cfe3cf120d11a17d9f4b53",
+      "reviewed_sha256": "6482aac2450d2ee1d6999613bb06270d324702e3f53b8e4f4e10505aff4b6c8e",
+      "scope": "Wave 41: Add 6 more Season 3 Six-Pillar 16:9 animated studio scenes + synced M4A voiceover tracks (121 total episodes / 97 audio tracks / 1685 synced beats), enable bilingual switch across all collection routes, and translate Personal Study Workbench"
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 99,
+    "reader_mastery_claims_added": 0
+  }
+}

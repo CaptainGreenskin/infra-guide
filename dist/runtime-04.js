@@ -426,7 +426,7 @@ function homePage(){
  <p class="home-route-link"><a href="#system-panorama">1 分钟看懂 Cloud / AI / Agent 各自管什么 ↓</a> · <a href="/roadmap/">7 条岗位学习路线 →</a> · <a href="/labs/">动手小实验 →</a></p></div>
  <aside class="hero-blueprint" aria-label="四维学习闭环"><div class="blueprint-head"><span>HOW TO READ</span><span>从零基础到真懂 · 四步阶梯</span></div>
  <a class="blueprint-step" href="/outline/"><strong>01 · 全章白话精讲</strong><span>${articles.length} 章 838 节中英双语精讲，矢量图穿插与语音听书</span><em>${articles.length} 章 →</em></a>
- <a class="blueprint-step" href="/courses/?deck=overview"><strong>02 · 配音动画剧场</strong><span>每章专属 16:9 动态图解 + 真人感中文语音字幕</span><em>115 幕 ↗</em></a>
+ <a class="blueprint-step" href="/courses/?deck=overview"><strong>02 · 配音动画剧场</strong><span>每章专属 16:9 动态图解 + 真人感中文语音字幕</span><em>121 幕 ↗</em></a>
  <a class="blueprint-step" href="/labs/"><strong>03 · 沙盘与可跑源码</strong><span>${articles.length} 台双层交互沙盘 + 实时算账器与可复跑实验</span><em>可下载 →</em></a>
  <a class="blueprint-step" href="/roadmap/"><strong>04 · 岗位路线与面试</strong><span>按云平台、SRE、AI 训推、强化学习与 Agent 串成体系</span><em>7 路线 →</em></a></aside></div></section>
  ${homeRequestPanoramaHTML()}
