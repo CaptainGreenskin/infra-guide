@@ -22274,6 +22274,69 @@ let sharedBackToTopBtn=null;
 function mountLiveChapterCalculator(slot,profile,signal){
  if(!slot)return;
  const specs={
+  'hw-fabric':{
+   title:'⚡ 亲手拨动参数算账：硬件互连带宽阶梯（HBM3e / NVLink5 / PCIe5 / DDR5 / RoCE）与闪存写放大',
+   groups:[
+    ['link','传输通道 / 内存层级',[['hbm','HBM3e 堆叠显存 (3350 GB/s)'],['nvlink','NVLink5 超节点 (1800 GB/s)'],['ddr5','8通道 DDR5 主存 (307.2 GB/s)'],['pcie5','PCIe 5.0 x16 总线 (63.02 GB/s)'],['roce','400G RoCEv2 跨机网卡 (50 GB/s)']],'hbm'],
+    ['payload','单次搬运张量 / 检查点体积',[['14','7B 权重 (14 GB)'],['140','70B 权重 (140 GB)'],['640','70B 完整训练状态 (640 GB)']],'140'],
+    ['flash','NVMe 落盘写入模式',[['seq','✅ LSM/WAL 顺序追加 (WAF 1.05)'],['rand','❌ 随机小块覆写触发 GC (WAF 3.20)']],'seq']
+   ],
+   compute(st){
+    const bwMap={hbm:3350,nvlink:1800,ddr5:307.2,pcie5:63.02,roce:50};
+    const bw=bwMap[st.link]||307.2,gb=Number(st.payload),waf=st.flash==='seq'?1.05:3.2;
+    const ms=Math.round((gb/bw)*1000*10)/10;
+    const nandWriteGB=Math.round(gb*waf*10)/10;
+    const vsHbm=Math.round((3350/bw)*10)/10;
+    const verdict=bw>=1800
+     ?'🟢 超高带宽热区：搬运 '+gb+' GB 仅需 '+ms+' ms，适合承载高频张量并行（TP）与自回归解码权重读取；落盘实际闪存写入 '+nandWriteGB+' GB。'
+     :bw>=300
+     ?'🟠 主机内存温区：带宽为 HBM3e 的 1/'+vsHbm+'，搬运 '+gb+' GB 耗时 '+ms+' ms，适合做异步检查点锁页缓冲与温 KV 卸载。'
+     :'🔴 跨总线 / 跨机窄瓶颈：带宽仅为 HBM3e 的 1/'+vsHbm+'，搬运 '+gb+' GB 需 '+ms+' ms！严禁在此通道跑逐层 TP 同步'+(waf>2?'，且随机覆写使物理闪存磨损暴涨 3.2 倍！':'。');
+    return {
+     metrics:[
+      ['当前物理通道净带宽',bw+' GB/s'],
+      ['搬运 '+gb+' GB 理论纯耗时',ms+' ms'],
+      ['相对 HBM3e 带宽折损倍数',vsHbm+'× 差距'],
+      ['NVMe 物理闪存实际写入量',nandWriteGB+' GB (WAF '+waf+')']
+     ],
+     pct:Math.min(100,Math.max(6,Math.round(Math.log10(ms+1)*36))),
+     tone:bw>=1800&&waf<1.5?'good':bw>=300&&waf<1.5?'warn':'bad',
+     verdict
+    };
+   }
+  },
+  'ai-data-goodput':{
+   title:'⚡ 亲手拨动参数算账：万卡集群有效算力（Goodput）与预训练序列装箱（BFD Packing）收益账本',
+   groups:[
+    ['gpus','训练集群规模',[['1000','1,000 卡中型集群'],['4000','4,000 卡大型集群'],['10000','10,000 卡超大规模集群']],'10000'],
+    ['ckpt','检查点与自愈架构',[['sync','❌ 同步写对象存储 + 冷重启'],['async','✅ 两阶段异步锁页内存 + 热备秒级重配']],'async'],
+    ['pack','数据管线序列组织',[['pad','❌ 朴素定长补齐 (浪费 ~52.8%)'],['bfd','✅ BFD 装箱 + cu_seqlens (浪费 ~5.6%)']],'bfd']
+   ],
+   compute(st){
+    const gpus=Number(st.gpus),nodes=gpus/8,mtbfH=Math.round((3600/nodes)*100)/100;
+    const rawMfu=0.54;
+    const avail=st.ckpt==='async'
+     ?Math.max(0.5,1-(3.2/303.2)-(192/(mtbfH*3600)))
+     :Math.max(0.2,1-(300/2100)-(1620/(mtbfH*3600)));
+    const padEff=st.pack==='bfd'?0.944:0.472;
+    const effGoodput=Math.round(rawMfu*avail*padEff*1000)/10;
+    const usefulGpuEq=Math.round(gpus*(avail*padEff));
+    const verdict=(st.ckpt==='async'&&st.pack==='bfd')
+     ?'🟢 工业级满血闭环：集群每 '+mtbfH+'h 发生一次节点故障仍保持 '+Math.round(avail*100)+'% 可用率，叠加 BFD 无损装箱后端到端有效算力达 '+effGoodput+'%（等效 '+usefulGpuEq.toLocaleString()+' 张卡全力产出真词元）！'
+     :'🔴 算力巨额漏损：全集群每 '+mtbfH+'h 故障一次，'+(st.ckpt==='sync'?'同步慢恢复吞噬大量挂钟时间；':'')+(st.pack==='pad'?'超半数矩阵乘空转在 <PAD> 零词元上；':'')+'端到端真实词元有效算力仅剩 '+effGoodput+'%！';
+    return {
+     metrics:[
+      ['全集群平均故障间隔 (MTBF)',mtbfH+' 小时'],
+      ['集群时间可用率 × 非填充率',Math.round(avail*100)+'% × '+Math.round(padEff*100)+'%'],
+      ['端到端真实词元 Goodput',effGoodput+'% (基准 MFU 54%)'],
+      ['等效满血产出 GPU 卡数',usefulGpuEq.toLocaleString()+' / '+gpus.toLocaleString()+' 卡']
+     ],
+     pct:Math.min(100,Math.max(10,Math.round(effGoodput*1.7))),
+     tone:(st.ckpt==='async'&&st.pack==='bfd')?'good':(st.ckpt==='async'||st.pack==='bfd')?'warn':'bad',
+     verdict
+    };
+   }
+  },
   'agent-gateway':{
    title:'⚡ 亲手拨动参数算账：工具暴露策略 vs 前缀 KV 缓存（Prefix Cache）真实成本',
    groups:[
@@ -22903,14 +22966,18 @@ function initUnifiedBookChapter(article,toolbar,signal){
 
  // 3a. End-of-chapter finger-math comparison ledger + live interactive parameter calculator
  const calcProfile=(()=>{
-  const agentSet=new Set(['mcp-protocol','agent-runtime','agent-memory','agent-retrieval','agent-observability','agent-evaluation','durable-workflows','agent-security','agent-sandbox','agent-recovery','kairo-practice']);
+  const agentSet=new Set(['mcp-protocol','agent-runtime','agent-memory','agent-retrieval','agent-observability','agent-evaluation','durable-workflows','agent-security','agent-sandbox','agent-recovery','kairo-practice','tool-gateway-discovery','context-cache-compaction','subagent-browser-harness']);
+  const hwSet=new Set(['cpu-cache-numa-cxl','tpu-npu-accelerators','pcie-nvme-media','nvlink-rdma-fabric','firecracker-microvm']);
+  const aidataSet=new Set(['ai-data-curation-dedup','ai-data-mixing-packing','ai-synthetic-data','ai-multimodal-flywheel','megascale-goodput']);
   const vramSet=new Set(['gpu-memory','distributed-training','ddp-code','tensor-parallel-math','checkpoint-recovery','rl-post-training','ppo-dpo-grpo','rl-rollout-engine','rl-verifier-sandbox','training-lab','training-performance','training-platform','kubernetes-training','gpu-scheduling','autograd-training']);
-  const kvSet=new Set(['model-serving','inference-performance','quantization-serving','speculative-decoding','attention-mechanics','position-encoding','moe-routing','transformer-model','transformer-block','tokenization-embedding','ai-lifecycle','gpu-execution','roofline-model','flash-attention-io','operator-profiling','gpu-cluster']);
+  const kvSet=new Set(['llm-gateway-routing','model-serving','inference-performance','quantization-serving','speculative-decoding','attention-mechanics','position-encoding','moe-routing','transformer-model','transformer-block','tokenization-embedding','ai-lifecycle','gpu-execution','roofline-model','flash-attention-io','operator-profiling','gpu-cluster']);
   const cloudSet=new Set(['k8s-autoscaling','elasticity','scheduling-resources','k8s-workloads','resilience','slo','cloud-compute','serverless-execution','cloud-service-lab','production-readiness','virtual-memory-oom','concurrency-pools','distributed-systems']);
-  const storageSet=new Set(['database-index-locks','mysql-recovery','mysql-replication','cache-consistency','storage-recovery','training-storage','k8s-storage','message-delivery','data-pipeline']);
-  const netSet=new Set(['linux-resource','vpc-network','network-diagnosis','tcp-event-loop','k8s-networking','container-runtime','cloud-overview']);
+  const storageSet=new Set(['lsm-columnar-storage','vector-hybrid-search','database-index-locks','mysql-recovery','mysql-replication','cache-consistency','storage-recovery','training-storage','k8s-storage','message-delivery','data-pipeline']);
+  const netSet=new Set(['io-uring-ebpf','linux-resource','vpc-network','network-diagnosis','tcp-event-loop','k8s-networking','container-runtime','cloud-overview']);
   const govSet=new Set(['control-plane-consensus','kubernetes-basics','config-secrets','delivery','terraform-state','gitops-reconciliation','iam-security','observability','incident']);
   const ncclSet=new Set(['training-communication','multinode-lab']);
+  if(hwSet.has(chapterId))return 'hw-fabric';
+  if(aidataSet.has(chapterId))return 'ai-data-goodput';
   if(agentSet.has(chapterId))return 'agent-gateway';
   if(vramSet.has(chapterId))return 'vram-train';
   if(kvSet.has(chapterId))return 'kv-serving';
@@ -23338,6 +23405,30 @@ function applyInfraLanguage(lang) {
     }
   });
 
+
+  // Translate #search-open & Reading Toolbar buttons cleanly (restoring exact ZH on toggle back!)
+  const searchBtnSpan = document.querySelector("#search-open > span");
+  if (searchBtnSpan) {
+    rememberZhText(searchBtnSpan);
+    searchBtnSpan.textContent = isEn ? "Search" : searchBtnSpan.dataset.zhText;
+  }
+  const rToolbar = document.querySelector(".reading-toolbar");
+  if (rToolbar) {
+    const cBtn = rToolbar.querySelector("[data-reader-contents]");
+    const gBtn = rToolbar.querySelector("[data-open-glossary]");
+    const lBtn = rToolbar.querySelector("[data-reader-large]");
+    const fBtn = rToolbar.querySelector("[data-reader-focus]");
+    if (cBtn) { rememberZhHTML(cBtn); cBtn.innerHTML = isEn ? "Contents <span aria-hidden=\"true\">≡</span>" : cBtn.dataset.zhHtml; }
+    if (gBtn) { rememberZhText(gBtn); gBtn.textContent = isEn ? "Glossary" : gBtn.dataset.zhText; }
+    if (lBtn) { rememberZhText(lBtn); lBtn.textContent = isEn ? "Large" : lBtn.dataset.zhText; }
+    if (fBtn) { rememberZhText(fBtn); fBtn.textContent = isEn ? "Focus" : fBtn.dataset.zhText; }
+  }
+  document.querySelectorAll("[data-msim-mode]").forEach(mBtn => {
+    rememberZhText(mBtn);
+    if (mBtn.dataset.msimMode === "base") mBtn.textContent = isEn ? "🌱 Foundation Walkthrough" : mBtn.dataset.zhText;
+    else if (mBtn.dataset.msimMode === "deep") mBtn.textContent = isEn ? "⚡ Deep-Dive Stress Test" : mBtn.dataset.zhText;
+  });
+
   // 2. Home Hero & 6-Pillar Matrix (#module-grid .fp-home-card)
   const heroH1 = document.querySelector(".infra-hero h1");
   if (heroH1) {
@@ -23419,6 +23510,37 @@ function applyInfraLanguage(lang) {
   if (chlSub && ed.subtitleEn) {
     rememberZhText(chlSub);
     chlSub.textContent = isEn ? ed.subtitleEn : chlSub.dataset.zhText;
+  }
+
+
+  // Translate Section H2s & Right-Hand TOC links using ed.sectionTitlesEn (100% reversible to ZH!)
+  if (Array.isArray(ed.sectionTitlesEn)) {
+    article.querySelectorAll(':scope > .article-section[id^="section-"]').forEach((sec, idx) => {
+      const h2 = sec.querySelector('h2');
+      const enH = ed.sectionTitlesEn[idx];
+      if (!h2 || !enH) return;
+      rememberZhHTML(h2);
+      const idxSpan = h2.querySelector('.section-index');
+      const idxHTML = idxSpan ? idxSpan.outerHTML : '<span class="section-index">' + String(idx + 1).padStart(2, '0') + '</span>';
+      h2.innerHTML = isEn ? (idxHTML + escapeHTML(enH)) : h2.dataset.zhHtml;
+    });
+    const tocEl = document.querySelector('.toc');
+    if (tocEl) {
+      const tocHead = tocEl.querySelector('h2, .toc-title, strong');
+      if (tocHead && !tocHead.classList.contains('toc-read-meter')) {
+        rememberZhText(tocHead);
+        tocHead.textContent = isEn ? 'On This Page' : tocHead.dataset.zhText;
+      }
+      tocEl.querySelectorAll('a[href*="#section-"]').forEach(a => {
+        const m = (a.getAttribute('href') || '').match(/#section-(\d+)$/);
+        if (!m) return;
+        const idx = Number(m[1]) - 1;
+        const enH = ed.sectionTitlesEn[idx];
+        if (!enH) return;
+        rememberZhText(a);
+        a.textContent = isEn ? ((idx + 1) + '. ' + enH) : a.dataset.zhText;
+      });
+    }
   }
 
   let blueprint = article.querySelector(".en-edition-blueprint");

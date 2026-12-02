@@ -27,6 +27,8 @@ for (const art of articles) {
   assert(typeof ed.dirTitleEn === 'string' && ed.dirTitleEn.length >= 6, art.id + ': valid dirTitleEn required');
   assert(typeof ed.summaryEn === 'string' && ed.summaryEn.length >= 80, art.id + ': substantive summaryEn required');
   assert(Array.isArray(ed.keyMetricsEn) && ed.keyMetricsEn.length >= 3, art.id + ': >=3 keyMetricsEn rows required');
+  assert(Array.isArray(ed.sectionTitlesEn) && ed.sectionTitlesEn.length === art.sections.length,
+    art.id + ': sectionTitlesEn count (' + ed.sectionTitlesEn?.length + ') must match sections (' + art.sections.length + ')');
   assert(Array.isArray(ed.sectionTakeawaysEn) && ed.sectionTakeawaysEn.length === art.sections.length,
     art.id + ': sectionTakeawaysEn count (' + ed.sectionTakeawaysEn?.length + ') must match sections (' + art.sections.length + ')');
   assert(Array.isArray(ed.termsEn) && ed.termsEn.length >= 4, art.id + ': >=4 bilingual termsEn required');
