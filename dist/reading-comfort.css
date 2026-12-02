@@ -1465,6 +1465,10 @@ details.interview-guide-fold > .igf-body > .interview-entry{margin:0}
 
 /* Wave 28: Visual Sandbox Pipeline Rail, Auto-Play Button & Connected State Arrows */
 .msim-head-right{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.msim-mode-switch{display:inline-flex;padding:2px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
+.msim-mode-switch button{appearance:none;border:0;background:transparent;color:var(--muted);font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:999px;cursor:pointer}
+.msim-mode-switch button.is-on{background:var(--blue);color:#fff!important}
+:root.dark .msim-mode-switch button.is-on{color:#0f172a!important}
 .msim-play-btn{appearance:none;border:1px solid color-mix(in srgb,var(--blue) 35%,var(--line));background:var(--surface);color:var(--blue);font-size:11.8px;font-weight:700;padding:4px 10px;border-radius:999px;cursor:pointer;transition:all .15s ease}
 .msim-play-btn:hover,.msim-play-btn.is-playing{background:var(--blue);color:#fff!important;border-color:var(--blue)}
 :root.dark .msim-play-btn:hover,:root.dark .msim-play-btn.is-playing{color:#0f172a!important}

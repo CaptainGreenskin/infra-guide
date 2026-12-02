@@ -1,0 +1,655 @@
+{
+  "reviewed_on": "2026-12-02",
+  "base_source_commit": "2d1058a7acfb16693fbc7cbde92d46b2dc0442f5",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_AGENT_TRIAGE_TREE_AND_QUIZZES_2026-12-02.json": "14d681c46fd99118f321ce89ffd73ceb21307b81451eb18001e6be5cf91d973d"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "891306757b96c2e971bd1fba5d6092d5cb2bb3ab37b091d6cc264e0709b1940d",
+      "reviewed_sha256": "9649c2fe8e7e519c5e61c59a0fbb5c2aab3581d5ec447267f74f4e969061303b",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "0ececdcfee4c0575a02f82ca6add6b8c5fa436142965fc616baa5c970e4606f9",
+      "reviewed_sha256": "18503665fcc449516cfd10a5540156d7d757e2ab3bb42f719f2f13d27d794f96",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "b32dd94289f66941876f34a3cbbf5a76e61723052d3ceea3a608266b5ba0abbc",
+      "reviewed_sha256": "37dff09c3f4055ebcea3ff4373789cab8d6d473494eead5856a05e7942dab433",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "415c804aa216844f5a326dfca47ae2d5405cda115e3a00d66d949a139ac42453",
+      "reviewed_sha256": "388a60475a72e2ad4d2f474ca60a69ee69c43bbaef4c43e6634f39dd0737c6ea",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "f0723bfbb3597f8043eac55ca49a04ecac7571bb651f6d2b75be62b88f3d31b0",
+      "reviewed_sha256": "511b3f3939bc80dadc22646fec2fab03a4532890d444a0e1b0fed5b0663149a0",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "9bf13000bcebaf0e07a3bf00e54a2077e1cf51fdd410fe33ab7cf6ae43a0eadd",
+      "reviewed_sha256": "c611fef37b4a0e3df09227bc088f1b1aaff3cc912a469c67b0257c3731da75f5",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "09dd52496fc214ed0cf25eab290e2ff8c88a35bac8aeb3be10f608c5a82d3b18",
+      "reviewed_sha256": "6244bed0ccd54486aee3811b2428bf4288e909ab8cc9f6bbc4c448ff4a50a163",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "f52a085239e4799e08f433c00a004648498a7f245b6b18141417b7fde9f4b2cf",
+      "reviewed_sha256": "defa45c1dadf8a519211de17c40f9a5696ee0f969f64c17572e5b25e9e8ccbc4",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "a40da5d484f5f68ca6cf802c8587b5299b18a6a244e5e63f08d86cd2019f0078",
+      "reviewed_sha256": "7e9ae30d04af70255be1fe5afa2c2042070aa5313e92f5211fb435f7a2d9924e",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "d18075c6c2f5f537089507ae146f194a357044a9676b589aff51081fe1dcca53",
+      "reviewed_sha256": "bf81d5c7f2520a4f8b79d03d99c00d73fac9bba31aac31f2c5c6b3ccf32a86c1",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "962e4389307030069e6c8d017c4b35b73853797cfe79d1419f364780ff9eef54",
+      "reviewed_sha256": "7f8975904b3a612e9fd23ebe44996022540fd103b82c8c23b44541d23d25a702",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "62649da0c1ebb744bbb171178cbfa94e005540cb6bfce8ee55654d5a8f568a71",
+      "reviewed_sha256": "b116b68ef7671bf18358838851e6a0507cc8a20797808007738e6e6636479ad7",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "9dac5e27e65669e875edbab581386b7185cf1a42068130fdc666fad0f014801a",
+      "reviewed_sha256": "aaacc1d1ddb901a641c38030065c562b88eb8c1f0b6c8d57bd3368723fa1098a",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "233aaeb2e5938c2df33552ffcf10c81d27214e5ae5af3a31b98cdaa82b8721f3",
+      "reviewed_sha256": "c3b2c1f254e9b8d528aaa32d22f393c4fe9f32ef1d7024990d0605aaab9479a2",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "2172adda509c6aaab120bc73807755c316c6a7caa6625c9ccce59181324eaf46",
+      "reviewed_sha256": "006a147e79dafa759b95e4209b495080ae8043fb1f98ce9fb122933039b73549",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "d2541a34703ba8ab9a6599dcf202ff13bca63eced2966ef1c9e749ce46d7c7bd",
+      "reviewed_sha256": "c1a33814fec839985dbc01114266e2a07b08d03f92269e316fabd537da7b82ea",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "ec55fc3803bdb9ec1b3a1d4530708717de61ec295976f64a9f6b88175029599b",
+      "reviewed_sha256": "4901e23382e328b29113ae06447bf6b2d175f2b0887e0f784bcde70c1fd6b21b",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "e3b99aad9757bcad814379b11595416a8886af08546cd040caab932dfa2a138b",
+      "reviewed_sha256": "5bd7c56772b60a837ff53588304c00941babf1785c7be26c2e227d5c13201fba",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "48eb19e80fc51c03eae5d1b0e3ab4cf3bb42c9bda3e8e658ec3f5c60346210a2",
+      "reviewed_sha256": "4f8dd3993a3b4ca9e9875ee0c225c12f005b239b573b87b62ac0514f7699b6b4",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "8556984b87be8c50da6698222d045d1c37c40783fa126ca9999fd5b339e8bd90",
+      "reviewed_sha256": "1aec660dccd40a157f1e04065ca1c347aae526bdf8f2daac5b336bac3875a07b",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "de0e9a3b2d5a7ad3a5c1c15a958b04982f6a3252d279396229d8555f61b5bd94",
+      "reviewed_sha256": "96687055f3125711f08af1a1ace46a7c90e81538b6d197f4edf2b4ec20e36f0b",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "0e6d2e045167a31c84f4d90ee6ad6aaa98be75913d04912016ccb032bc0e6e9b",
+      "reviewed_sha256": "a177abae37d0a7efdd91f5a09114c76eb5465f86790331eef76337e6a45fd90d",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "96f7f17ac49aa2ed642072bacae55aae7bdaeeb148fa2827226e243f01217399",
+      "reviewed_sha256": "65ed209de84f311e475f05b8b796918bdc9f136265e2b44acd618b1a51148e80",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "53660ad607bb123918e00b28837d85c782e5ab61ec72c89dad27ccaef8d163d1",
+      "reviewed_sha256": "a6a1d7cedbf1975ea754f9192228360c123f8bd2adc7ef02130524f2e50f1921",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "f7dfef5ad2d7fef3a1e73debaf00ed70c09599f83379062253fe3a923a476c41",
+      "reviewed_sha256": "ada27489af73b1eb7747bf015410c0b18adb8122c177d719f5bd58c2e272788b",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "e8f04d93b1e753c7b59f5601b512b2a25ae7af0ffb75ffba42ce23f9ffa840e9",
+      "reviewed_sha256": "ef6e6877eaa22108c606caeb74245b2f0a6ef6cff8894e8bd5e7cff6e8758242",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "c807c26d5d22bb10b9dd5011a04f60e03d9e1252763bda1a51917415cec0c2c8",
+      "reviewed_sha256": "598478068524d5dae9100ffa2b298bc295faf5e1cf57732a14c19e236524e169",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "f55ef5de882b6f499666552385ba416e1d27b88a669090c151144e1977e0dc8d",
+      "reviewed_sha256": "d11bae3f4f8ac029aa05352e36655c10b74335ca257c84cc75381badaf862e49",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "e453eafc5b889215d53396c105c1b01ee22cfb6324adb2a002cee76dceef32e0",
+      "reviewed_sha256": "3f76eda94ac0af2d7a13b32b72e64ddf53cff12b547b3f9270b3d27cfa0ab403",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "de2716845c728a8d5eb8f84102b8f947f5d9ee5ac7c07a55a830a91f95ae76a2",
+      "reviewed_sha256": "fbbe03622c62af2d48409ad14c5773ef96c06d0bf5bda87d889609ff72d4b1ad",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "b7039f43548553e13858a3fcbcb0e5658dd69fd3d0af712e2fdaed935640a52f",
+      "reviewed_sha256": "366da3a9ea68fe357f7a2c8634ed90190a759c3e0d0d5da425e3924e6882e7f3",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "89cb309ac079352c6ea115baa8fca6ae8d038ee2181e0e51730d1405cc3f0c8c",
+      "reviewed_sha256": "fdeabf1dcc50218f25ec4414df0892b56b7022c18842b7291094dc699175ceda",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "be8b05b4726947a00a04076359ad7d08df597460b8ff2df0b896bf0774edb321",
+      "reviewed_sha256": "59b8a0b1b7e0a66ce5ac0ce5f212a7de34e8e5987d9da2a247ee9958a75253ff",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "437574b69efdbfc760137de473b73c17ca52523b5eea7f5402ef7b870202dee3",
+      "reviewed_sha256": "5a5ca66767eb9af724fcdcebcf1145ace9b42feebbc920df910bb9a7f61808f6",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "b62a56044b653bbc2f3d8340f5f6e15b312dfdab16eccfae029cd44dc700bb63",
+      "reviewed_sha256": "fc1dbd9f6da2b1b09c0f8ac920b03e67e369ce03c5d6be06a924bff5f07387e8",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "04534e934d69cde9bbc9d7ef19b344ba089cbc3b30f81a9ba51d09d5e980773e",
+      "reviewed_sha256": "5d39c17052f2ab0f94b78abc2d23bd1b4700de4d5ad3151b7da592bcf18495c0",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "392f708967599614d44493e70280dad0aa7042eacad095483e1daf2c100d35d9",
+      "reviewed_sha256": "8aa9193a12bc25657df72877a66554da0dafb03040e7161c74885bded50d62d2",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "5731fec50199fe37efc1bdbc30d47f45de5e85d879753e47380295ec553b256a",
+      "reviewed_sha256": "709751ae4b918c95c0a0661364e93241ee5ffff1a201bce884ea4334a01a1b69",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "04a470291522998d2595f0e059ea1b848b4e3669850cd583c2859648c038ed98",
+      "reviewed_sha256": "75da58d516842e82856fbfe8b2ca95a9815b46e080ab7462aaee00010348f528",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "3d5b9dffd812691396e39150762b7a79c25cb4d7c9588f74c9a6584978a98779",
+      "reviewed_sha256": "a6f6fc1adb5f84176f8fb7d1b38fb0845f69759269a5fc5b45bc7155321f04dc",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "fa55ab5228c53f02bb5c3ac695d484e3b9018d72770069309d665f32809c4f7e",
+      "reviewed_sha256": "fd2a664720dcf3ed5bee61ff7b83cf76ab97087bccc70d649d474a9de2af04d7",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "0b2d5216874dca21701b15bc132600e8a8bf95480bae0583fc9b49f16d8c9a25",
+      "reviewed_sha256": "7009a188523b2e0cda379c8271f54e5fc168ab503a697d958fefeda93936e685",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "e40fb607760f691bab71373cb84bd126cce81c7f9428db4349b4e7030c1f2e53",
+      "reviewed_sha256": "cc2f7c0d7644809119a8296858c8e02e0bee98bd479800c7495cf979471d2290",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "459342610429e4d0bdef4b8bd3b7b6b9017fe21fd40f7932ac9da3f00869cea1",
+      "reviewed_sha256": "f0e8b3c498c7385dda6f6b67950251ce981953ce3161b3fbce13242bc9a76ec1",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "3a3fdccdce461fb6fe349d32385e6caef2706585a1097e8ab74bd806ddb6a00a",
+      "reviewed_sha256": "aeffdcc452df367ae486fe135f4fb1edb705de1e6dcd2df9c4690452817eb6fc",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "b4545ada90225fafabcaad9be42db89e0347649abe5e2e3004f267dce4572ffc",
+      "reviewed_sha256": "855055069bed81091f1e0fa0cf001f734c336876921b4b1f77dfbd72a7c51cca",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "29fca1cab38dbb009cd16747b6bfbaf67f560ac0dea3d757d880295dd54b45e0",
+      "reviewed_sha256": "feb7c552f706b052130d4ff00aaf43e5f376d707f33e4a32fe417773d5fbe6e3",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "6cf9aff8241391cd4e7412fbda97f647d408bdf5907e8664a8997ded09b731e6",
+      "reviewed_sha256": "3bf296aa09e6fdb23a4db46cf2e70decabae69e634a0951bdd9e5b9af14dcb1a",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "08211375e0db32fee81cd02c25bad757de906c9b18625d85543a1f71d4ff34c9",
+      "reviewed_sha256": "858b1b39b2dd3f5415c8261bb84a1fb5302d81d43f1deed097e74d6c50fe6ff3",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "5e924074b295aabfd42a206b15495d496a3f60d86831a68b26b05f8d785c79e9",
+      "reviewed_sha256": "f1ab48b5d91bce3d2df83f99fa6526dccb31c3670d61f133c914dd446e5e716d",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "cc9ca44950570cfb2129daa2a2acd723c11b6fd233e0aab915a104a26a07be01",
+      "reviewed_sha256": "388f56807fec01fa161ce912e11c31c2693e5dc4d94baca3fc837922a9cdca6e",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "f3c4629f016f1383caf780b96683b8cf17a7d976f90871e4eba53a1abb421776",
+      "reviewed_sha256": "987a6be6f597b61a594b5d90da05b4974c54f5cdd627fcd50fcb7ecced09789f",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "fa5e66e05f0ae6106ba69966828982bd0acede24042264711649dd45f66c1852",
+      "reviewed_sha256": "887bf2c994688135817ebb9d350afb323bd69335e6d24c8b5b0faea038cea5c9",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "cb05753bc60406188e560adc25a278c7a2a4bf5a8e9584a91128393e42050c6a",
+      "reviewed_sha256": "41f86ca5bbc60c5b401bf50d01b30ea1084794b8ceba382da3b00fbefc44f2ed",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "03ef8a44eeeaa10e57b56bd2e4c1b7164e3ed22f463c3261e502cfab7c5c1300",
+      "reviewed_sha256": "87396d0283798028895ed620e9728f5bd38c6d79ce89239f9333e6c91e03d54c",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "42edda355ef701f00fca8493ae0e04307bd481102c15fe02bd34e3000a5e05bb",
+      "reviewed_sha256": "933ca5e85ed5168e5b3682718c6575c92cadf9fdd2271be6fe98644bf25b2b12",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "1e57b65817f776e11e17ece4e15b0895421898304fecabb2389aa478beaa654a",
+      "reviewed_sha256": "bc3dd9e08d964b3415b02ebc2c2f3039ad329365e962013f1f63b31b3f86a15e",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "3f39e32f2090a3e9e6aff9b605cb588292d583001b182290c693f87f4668c290",
+      "reviewed_sha256": "678f7b57c12ecf125a006487ce28ba45069870465f51466d1c2227d2a2cc39db",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "b1337692599190b52ef7f9fa15244019b30109e367809530274a5c199102396d",
+      "reviewed_sha256": "b7c38a458c5e4562eb33fc3b51800a766c747be4953170afb5d2e39bcb897571",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "36d2a11ad9b9ceed5b79ab237cad063060a1f53c17abad70ea9dfb7e904ce8c9",
+      "reviewed_sha256": "2166bea0ba6e4407e7ad8f4cb73532d689af7389aeb002f0d01cb5f7e66571f5",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "043f00e62bfff96d21cb37fd41178abc007d60311666769bee81a29581e9beb8",
+      "reviewed_sha256": "28e1c38e3dcc93e7ff1d0a495a5c996b823fe937e4ffdda4b4e97637788cf0e4",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "c55a0175655cabc625ea4a741cbf3ce02e9d87c2b9c5191864c3a4318bb191c7",
+      "reviewed_sha256": "d320658974c4f7d654c8109545a8afe1cb1482bc6c67cfd4c027dd558686b2bc",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "23cd8480a394065c919d1177fb51c5eae66d7a543046f9c38038223dfb99a445",
+      "reviewed_sha256": "952eea000b123a1d43fcd329511596668ec0c57bdc023db0dece012a26164f7d",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "9099cd996db1fef007639b58a4685c20ebd40922bead2635d7f7c635bcf8a242",
+      "reviewed_sha256": "25ca68bb275c9d832f4c7d614e65ad5bda8e38940038895b9f6e556947045f9d",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "24362ebbc238eba4b4528a8a1efe79463a4d30d80127b1533f951defffb6c6bf",
+      "reviewed_sha256": "df63dea3adc1bd05d5b284dbc77cf2fe770238191fec00c785cb8e98538b2980",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "03fd199ae38b204fb96183af64e70e7ff428c524d5c29e80abe149fb40cf8a14",
+      "reviewed_sha256": "9e82ee57f9631964a37afe41c599442d297299a6ad889b1fc0777e5ef88b7fa7",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "15a2e4ce9e0e270350ad88a8b2fded99f22c68341e8ee071691d0e16a7ec44bb",
+      "reviewed_sha256": "78b52f224b59e8c6642fd1aed68ca5c34f7048bfde205d990063422c5c599b82",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "2ce6e0c7a0b12d7c47208b4e83029d79a4c85f7efac2fc4ddf8325e3bbe8351b",
+      "reviewed_sha256": "fa6f293e1777f2b60e42e9e14c966373bb53701fc635c02a24585424f38eb2a7",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "56f0c2b74e0b120fb750cdf116d83354fb53101ccb16ee394385d9ec6edae5ca",
+      "reviewed_sha256": "9955026762d65e7edc03a0fd0c9880d2d1a5db9eddfe40ce6f0813a87a6b8192",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "e8772537ea18185cc323d5efae0f7a1eb9380dfd07e4c600097e6f0db9e7d286",
+      "reviewed_sha256": "fd71a99844680499d9bf50565e67831bf95f9e0c3356485c02ee10fea46c389e",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "e04ae4ad81c5a5bc650fe73df1d1976a4b7a255b3ad44b3f1433642e5a201213",
+      "reviewed_sha256": "c399c3fcfc1ff6e3c6bfde1b8409fff3e98c794bffcdfd3b27a4709fa04c9f93",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "8fa10aba93edd65d405078de18254098078787e6345ea93965d967c6e38c3a89",
+      "reviewed_sha256": "b182a3bee9d2511ab9769c3e26f245b996221f52dda0b43cee3837fbe4497d33",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "b6d06ae8f205a87119a08511d2d298ec10a40673c49782ebea66a4a4da31bacb",
+      "reviewed_sha256": "9cac46da6c52bacb824de2b9600fe688c29e5487e8068022b4b166ab95fe3622",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "27cafb104a21eab01d549f5782e9f319c0bc482be22dd35e0211f243df8d885b",
+      "reviewed_sha256": "2b908215f6eb26b059b4b848e5c8dc2e1141060260e3de2cd3f3a1500effa460",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "0e264ec58a18bdd28d2444d8efa67a62d256fd1969569a5d64ea91c3019cc987",
+      "reviewed_sha256": "443c508422e339709a88683461114014b5f1b9b330d2e4b855992904b5624889",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "0e9a94370e140c2c945bb73bbd46e288780402ba1a7855dacbef77d39c11bef8",
+      "reviewed_sha256": "197f3fd4be6616df9852cf9a917a5a66d31a24f69d29188f18508f523c5580ee",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "7e627f0058585d7e7a113899d09427938816ce3873df7dc3ace131375d54a3c1",
+      "reviewed_sha256": "9434e87d4e7bdfc5d95cad1a115de719d761971aead6088015727e52f873fc62",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "8d4ec9f9398ee07504a087ccff17815b1f8a3dbc1615902d220056ab88dff5a6",
+      "reviewed_sha256": "7530e6e0cde61e62b497882b62d9bc3ae0bdec16a31121e28aaa6d3ff7d407bc",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "04e9c1798322524558059665251705031983506501c832c7ae0ed2f35fcc764c",
+      "reviewed_sha256": "7082e2bb06eb8330a46bb06c7c6a06c69dce8835fb25faf0029ac1273048b8d9",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "9e708b0cc63179ee2bdc5de2d6b3cdcfd86e0ebde54e1fb3d702695319246462",
+      "reviewed_sha256": "52f36b295cac7bb2464fdb6915a9879c193a98f3075d163a15d20340532b3848",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "2ed992e3ea06727ce7268b5a015eddbe5bf04c1f1884d5f613dc29508f31ea2f",
+      "reviewed_sha256": "c9dfb8a933d26de8aa01817e1d0cb1c0a341e792ae25fad7d40d665411c5fd54",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "4dbffd7d589bf107b2f612bec5adc2b59530eb7cabab79c281116efaf483fb11",
+      "reviewed_sha256": "4bc4205bde98ebbf789f2ca6ed1707575be28b70b01b86b4e3f9cf8b6b2e0082",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "19825542e5ef9b191f2257ed5fdf37a53fcd729485900bc0cd0df3b64d08d6e2",
+      "reviewed_sha256": "b66d889ed0c3e3149e614bc0a30b00879eeb494d8fdfded074926f4ca5a1cbda",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/index.html": {
+      "previous_sha256": "27a1c74077cca178be0e8635b8e4d2530f0bed7db2abd3142e2a63b504fc10ad",
+      "reviewed_sha256": "edce41c49998148d1a68eec23d2007e7ecd97bae5759836df049ca63fbd72332",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "3cc44fadc923715657ef106491bd4e5af986583737c68dc4fbd504d7f2c551d3",
+      "reviewed_sha256": "9ac9d15cdc84ac9af63dea1b881b08a27b419b86cf476c588b697dca7324e582",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "d5551117f991aae5a11e71de8987cf62457c8a16995d4de79e3e8743ba47f8bd",
+      "reviewed_sha256": "f815f4f706238de66ca716563264f7c56d4d09413a6ebbf66a74f697aa10b57e",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "ed4962af1226aa9bc646085d7ab475ac83611c7715c7e9bd6486b84bb3e1c336",
+      "reviewed_sha256": "e3ecab038fbe05d38b1a5f28c0261410d6bdbd34663a35479f6dbc6afdc0e714",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "ff7b6b4697152c50c7a10ec8959bdcb1ecb4f5c7cae231f720c6ea23b55f9156",
+      "reviewed_sha256": "1236bf8b757de2a144451ea973f7c1197ce13d4f0197bca7c96d22c164a61df2",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "ed2c013676fb93c8cc834d16331e945843c861d517c6a4feba600cd74a48e5c5",
+      "reviewed_sha256": "7b7d49f085e35441832939607730ee00cb2f7b05389cb869bb4b30d75862071a",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "22c669781378ab0d2435abb7e3db8e001587517684f2d20af4e326f29fb336e4",
+      "reviewed_sha256": "44c7d67d7e98e59b6f8757b6272b47d59891767633dda53ebcd5efdc8abe0ef9",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "f4de6cc6d89da9f20b37747c6f775d73f659c05f83b0d2c6920858c3f2752a06",
+      "reviewed_sha256": "923c2cf0a0f8ce25c3addd25886c3abf716f3f0ed4cb7d7b339506b77869f1d0",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "bd543b3faeb37f74482e0479e64a62717904f882003a410c348b0a04db13c640",
+      "reviewed_sha256": "09a1bcd272dd11c635b51de6623fc221f203fea157120bcb4dd1aa4ba12e8436",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "6551062180767f483fcc5eac875e6a2165a1571d2644a3c1181ae7e9837eacb2",
+      "reviewed_sha256": "df9a2e233ab4fb58bf6eaf4364e2831a1b98c35556f5279f0b6984da12958e03",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "c49b1d9e9b4b3727a81c8f28b9f5d52997f79208338607c1e571734fc391545c",
+      "reviewed_sha256": "84f146c4a3153db85c1c1487d5a549dff6a03a906b31b1e7d3a604d615f1c697",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "23ac726c638fb9066744a40554daaf6e7da5a69d5670a70491361b76de30258f",
+      "reviewed_sha256": "c5507158a7c880097d79e431df1ac08f34ea633fbe22aa48042f486770616858",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "aeec1e9387a45b58d31fd2e6a2af94fe0967844bb1c7d8a0c4f93fdde5336854",
+      "reviewed_sha256": "5dbbeea945a14e2e345cb7eb532ba63f937b196db258f20c4633aa397cadd027",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "d17f6cbf3930519a2789327f07e74922453ae709cd38889ae5c042d29d1af30b",
+      "reviewed_sha256": "aecb3c1d317727c02ad857369325990e7f8e7c1874747f602e190f51b0643937",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "0e710b39c3c383a5114526f5493f8204a0a8776cc85d2a6e814cf8af7f6050eb",
+      "reviewed_sha256": "7500d2c00712b6a0767dbc931ee03ff97ad52ac31643a5552b1c5dd6d706f27b",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "ede2aa6cb74111dd95b316b1d34b5bff72f00dd1f46fe3eec90ffda3e751fc17",
+      "reviewed_sha256": "4088715a3b2a6f4ba0e69af0237d6dfdbff7f48ebfcb8c50d6b4ce90fe4d0552",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "9e7718305c41784dcd2385856cf1f2cd561c21fdc7fea5306f0e77f9bba87047",
+      "reviewed_sha256": "5faf580ead694cc4f48e62f53d59437d6ab87d74db9b6673e7d17413dc9e7b88",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "49adb8d215481d5ca93b77107fa32aa2744e2cc8a71576451ffa5fc6e860f752",
+      "reviewed_sha256": "b1e6b11e803177cd9d86fbb55421bffddc7c5d2d4a9e3d401aeb978f01e2d400",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "7646fa9221a8cb2a6fade6e9635df21aa160cd22636c22ad55279fa45fe699ad",
+      "reviewed_sha256": "c14a9a7b78f786e8f576d2d34967877f66911f056cea539c40f3a5159cbcca1e",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "359136860aaf66c23e2f53b50c368b7ab69f5bc21a0448c13b7cd2fe85cb7b62",
+      "reviewed_sha256": "4c79ee587724a3bc45d4253dea2b0717c2116af49f84c20564b9f5e1c15c19c8",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "53a916f9bb87ea95787432815f2f8e3be9a38813524607a0ed0657466b1f905a",
+      "reviewed_sha256": "e65d5da56d911f69a51fa47333a2a3f7c43d4f2e771ca6562c303f86ba264ffc",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "d49a43f8f71bd420bd3e867e85e93718180f61df06e15178b4513c718995ea66",
+      "reviewed_sha256": "e63f29f346ce222a7dff21160d809ef9a0d5c70d681a906044c8f7f008c51c52",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "e47e86f66d319d48a5ac86a011bcaf2e45b213725f83b29e2c7ea6d490c455e2",
+      "reviewed_sha256": "af122410360b22be2d4a6b902ea0f177c1520360dee98ef7e3edd1d3d0089843",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "2dbf2206754d756514d2357ac11c6f3e2948f0f8efd1354dde31f271ea77cb9a",
+      "reviewed_sha256": "4bd995adb69e62b1f9b01a4b536357b9a406f14136abdc6b57117e8476d0a2f5",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "ba66db62467d898ca2b04f4bb9b57480268331937fcf0823ed38bf0b7900a5ab",
+      "reviewed_sha256": "696092464493e4a976b1f91bf32ac1317c1be8a67e4b882b1c2c696e0ffec0fe",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "bd688d07b0652f3a4cd2a3d3f59003dd159128a2cedc54efbeb1ad4863b504d6",
+      "reviewed_sha256": "2d7716836aefdebf10ae9818d77fa08e836e6706ff6ce756798a0c1d58414a04",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "c5fad146b96b528b1e23e7dabd0c2ac37f54208382206e579669a7e77693f06e",
+      "reviewed_sha256": "42107fa5dff00f51c962bf3d1cd7d8dc6cad2a2454fae501724cb060b5bf92d0",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "59dab71a7cf2bdbb8098909f1fbf7d06c765e1957b561b41bec0bdab80bb3c71",
+      "reviewed_sha256": "9625968a4be4257c72e075a4af4231b3acf98c0f4faecfa23c676bfec99c4781",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/reading-comfort.css": {
+      "previous_sha256": "d8b741fc5bad27e88daad37e8b3c10a32925a6dd2a8b88dfead89203b2fcd96d",
+      "reviewed_sha256": "ec9f51d11022a12347a42a8eb3e53268629745e9686da6f336c0705dc65eb523",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "3d0eada48248a7b8a528b52a95a4eaf778c43817f09ec40bb58c71560d5f29c4",
+      "reviewed_sha256": "59f0cd213df389d81dfa3b9a2801c3adaf67c23064f137420927ccdaa487e422",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "f34390cfe70dc2c2af2a356aee9df2a279f62552ad2a6e48a8989f25a71755bf",
+      "reviewed_sha256": "88dd7525063f5f825597670cc6c351d2e0339c5dee8facc83ca236fa4577022e",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "11ea1d6ebb9c780cc173849eaaf84c9364a1d601a075abc18bc7d68e25560bfc",
+      "reviewed_sha256": "4c7609eca7ed48daecf012d9e835c1effe4f7618b947b7f8ec40b319d84050f0",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "42dd0b2e1278ed5a7dd411a1d3ae0aa298757ad366cecc3274b2c91abf4edb15",
+      "reviewed_sha256": "d4ab33cfcab4b97549d09e63ad9c29e0d24a030e22609f33840148d22e94e6b2",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "9fe9ddead858b1e705770301d526540dcde6bfcf6ca42be025c127f8299f4066",
+      "reviewed_sha256": "057fb0b83b9f38ed30ca55cbfe5a81aa7d3d5c6d3262e575719f94eaeb760550",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "f2396ec31f6cba163a76560eb475b275f3639191bd9ff43f6d6cb399d359efd7",
+      "reviewed_sha256": "8076dfb0138aa3b55d6d20fd47d95282cdb2af1096a8ee3975329a63a8c9e45e",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "60f551214accca2094d3065c71203e2ac28ecb9214c583b762ed22580548bf90",
+      "reviewed_sha256": "645f608ca4364e69add3e9c7a44e9bf948ecb87db9354027e8213994b54be155",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "a4f0dac16b65c860789a085f93d7783a132a2af0aa0481edb2710515dfc57c3c",
+      "reviewed_sha256": "e5d4fd47f4309f4a3a5dd4380d9fe69be77f787c36e3777aeb751475c559ef78",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "77ee52ecd8dacec4a2ae267c9fe5210cf43b80fea997f4543a5198d67ade0d1e",
+      "reviewed_sha256": "2035cb7d7e9ec8ef9225c9fc7d7da8c30fd0a889a2ee1a7c75525b780b530886",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "7eea44e0d81fe8e972fd26f93dc1bbd75378afb078f9b7ee951986f3896d5909",
+      "reviewed_sha256": "4cec8a31ee206ef38833dff22f3e61c228292d4133c43b876b85242fd9192ac3",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "b0d1b8b4b6faad933fb7a2485b20ac7adc8cf64403c949d267456ce0b1f1ff72",
+      "reviewed_sha256": "cdce294d26ebe1d1d62b655dbf8a2d228352779a71c725df9e8e6b4d3a8a64ca",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "0dee889d04d7c56c731b3446516614cfabb9c72a4ba31fde9cd92d7434df0e69",
+      "reviewed_sha256": "576ea77ba8924da7b72ff9a45e9d76a9f179319fcccdc857ec6dd7ad820d4732",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "c4b5825fd6e2497a4ded1b18e8ef29f1f793cd7f68bc1402ae2a84ddf28bb789",
+      "reviewed_sha256": "aaf82e40989945938b9a0d50cd99f19440cba17527296364e05503d10661946b",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "ab4b7f9ccf4f43d2967298b90f25c0649b58f57d51c04bc323978c47d43534fe",
+      "reviewed_sha256": "40b134348b67c2d3b04b8e26df0f4d0c98b50ba666fd02e9696e14adcb87cd30",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "3e06ed586791769ca10dfbf1a71bf0577c51465a231a27612779c9373ade6166",
+      "reviewed_sha256": "6f5fee1bc6382d4ca2a899f5ec5acf288ee55eb919ff6d9f07536543233a0f92",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "479f610434388e3f698c78cf253a1db5595d947047aa5600f171e2286be90a73",
+      "reviewed_sha256": "02d96105dc1061cd2804f1e831a1249ac0a6b49f06212019df6aac392463b074",
+      "scope": "Add dual-layer (Foundational vs 2026 Production Deep-Dive) interactive mechanism sandboxes across core Agent Infra chapters (#D11 dual-gateway, stale evidence gate, paired compaction, subagent attenuation, late-handle reaper)."
+    }
+  },
+  "review_scope": {
+    "chapters": 82,
+    "reader_mastery_claims_added": 0
+  }
+}

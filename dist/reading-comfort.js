@@ -21538,6 +21538,7 @@ function initReadableArticleFlow(article,toolbar,signal){
  if(wantUnfold)applyUnfold(true);
 }
 
+const deepMicroSimDefinitions={"sim-mcp-protocol":{"title":"深水区沙盘：400 工具规模下 search/execute 双网关与前缀 KV 缓存守卫（#D11）","steps":[{"tab":"① 反例：动态改写顶层 tools","badge":"击穿前缀缓存 · 26% 命中","badgeTone":"red","summary":"若每搜到 1 个新工具就动态塞进下一轮 API 顶层的原生 tools 数组，会话最顶端前缀字节每轮都在变，前序 3 万历史词元的 Prefix KV 缓存当场全部作废重算！","metrics":[["顶层 tools 声明状态","每轮动态增删变化 ❌"],["Prefix KV 缓存命中","暴跌至 26%（反复重做预填充）"],["淘汰与压缩恢复","需维护复杂晋升状态机"],["单轮首字延迟 TTFT","飙升至 3.8 秒"]],"slots":[["System指令","shared"],["动态改tools!","err"],["3万历史KV全废","err"],["重跑Prefill","err"]]},{"tab":"② 破局：核心常驻 + search 披露","badge":"顶层恒定 · 文本返回说明书","badgeTone":"blue","summary":"顶层仅固定常驻 8 个破冰核心工具与双网关（约 2400 词元）；调用 search_tools 仅在本轮可见范围内检索，将完整参数 Schema 作为普通工具结果文本返回（绝不半截截断）。","metrics":[["顶层常驻声明体积","恒定 2,400 词元 ✓"],["搜索可见性边界","仅限当前模式可见集（防泄密）"],["返回参数说明书","完整未截断工具结果文本"],["是否自动获得执行权","否（披露 ≠ 获准执行）"]],"slots":[["8核心常驻锁死","shared"],["search查可见集","read"],["返回完整Schema","new"],["前缀KV零扰动","shared"]]},{"tab":"③ 承接：常驻 execute_tool 路由","badge":"92% 缓存命中 · 二次校验","badgeTone":"green","summary":"下一轮顶层 tools 数组纹丝不动，前序历史 KV 块 92% 原地零拷贝命中！模型按说明书通过常驻 execute_tool 提交参数字典，宿主用原始完整 JSON Schema 二次严验类型。","metrics":[["下一轮顶层声明","字节级 100% 不变 ✓"],["Prefix KV 缓存命中","稳守 92%+（首字仅 0.4s）"],["复杂 Schema 兼容性","兼容 oneOf/anyOf 免报 400"],["参数类型安全","宿主对照原始 Schema 硬校验"]],"slots":[["前缀KV 92%命中","shared"],["execute_tool承接","new"],["宿主Schema严验","read"],["路由统一执行器","shared"]]},{"tab":"④ 门禁：零信任复核与审计落盘","badge":"四态分离 · 拒盲信只读标签","badgeTone":"green","summary":"统一执行器绝不盲信外部 MCP 服务自报的 readOnly 只读标签，结合当前任务契约、操作人实时权限与网络白名单完成终审放行，全程留存真实目标工具审计跨度。","metrics":[["工具四态边界","已注册 ≠ 可见 ≠ 常驻 ≠ 获准"],["外部自称 readOnly","零信任独立核验网络/写边界"],["策略引擎异常降级","Fail-Closed 立即全拒阻断"],["20 轮总计费词元","节省近 80% 预填充账单"]],"slots":[["重判实时权限","read"],["忽略虚假只读标","shared"],["真实工具执行","new"],["审计Span落盘","shared"]]}]},"sim-agent-runtime":{"title":"深水区沙盘：改码废止陈旧测试证据、完成门禁拦截与滚动滑窗脱敏","steps":[{"tab":"① 跑通单测绑定工作树指纹 H1","badge":"证据有效 · 绑定 Tree=H1","badgeTone":"blue","summary":"智能体修完结算函数并运行全部 42 个单元测试拿回退出码 0；宿主验证账本将该绿灯证据与当前工作树精确内容哈希 H1（含未提交改动）强绑定记录。","metrics":[["单元测试退出码","exit_code = 0（42/42 通过）"],["证据绑定树指纹","tree_hash = H1 (7f9a2c)"],["模型主观计划勾选","仅供参考，不作放行依据"],["当前验证状态","Verified @ H1 ✓"]],"slots":[["修改结算代码","new"],["跑通42项单测","shared"],["算出树指纹H1","read"],["绿灯绑死H1","shared"]]},{"tab":"② 顺手改 1 行触发证据 Stale 作废","badge":"关键防线 · 旧绿灯即刻失效","badgeTone":"amber","summary":"准备收尾时模型顺手删掉一行导入语句漏了括号，工作树哈希变为 H2！宿主文件钩子检测到 H2 != H1，毫秒级将刚才的测试绿灯降级标为陈旧失效（Stale）。","metrics":[["最新工作树指纹","tree_hash = H2 != H1 ⚠️"],["原单测绿灯状态","自动降级为 Stale（已过期）"],["静态语法检查错觉","未跑运行时不知导入断裂"],["允许直接结单吗","严禁！完成门禁已亮红灯"]],"slots":[["顺手删1行代码","new"],["树指纹变H2","err"],["H1旧证据作废","err"],["门禁挂起待重验","read"]]},{"tab":"③ 完成门禁截停早产流式报喜","badge":"拦截假完工 · 打回补测","badgeTone":"red","summary":"模型自信吐出「已全部修复并通过测试」准备结束回合；宿主暂存终局话术过完成门禁，抓出存在陈旧证据 H1!=H2，当场拦下不发给用户，打回下一轮重跑单测抓出语法错！","metrics":[["模型企图输出","“大功告成！”（未发往前端）"],["完成门禁裁决","拦截打回：存在 Stale 证据"],["重跑单测结果","当场揪出 SyntaxError 并修复"],["复测新指纹对齐","Verified @ H3 全绿通过 ✓"]],"slots":[["模型自嗨报喜","err"],["完成门禁截停","shared"],["打回重测修Bug","new"],["H3新证据对齐","shared"]]},{"tab":"④ 跨分块滚动滑窗脱敏安全交付","badge":"防切半泄密 · 终态收尾落槌","badgeTone":"green","summary":"向外流式推送最终总结时，密钥 sk-pr|oj-98 被分块劈成两半；对外发布流靠滚动保留滑窗扣留前半截拼齐替换成 [REDACTED]，走完账本落盘后正式置 Completed 释放槽位！","metrics":[["跨分块敏感词拦截","滚动保留滑窗 100% 捕获脱敏"],["并行工具参数缓冲","按 call_id 独立分槽零串包"],["任务终态枚举","Completed（严分停止/超预算）"],["并发槽位释放时机","落盘与句柄清零后安全释放 ✓"]],"slots":[["滑窗扣留半截词","read"],["拼齐脱敏掩码","shared"],["原子落盘终态","new"],["释放并发槽位","shared"]]}]},"sim-agent-memory":{"title":"深水区沙盘：三段式保缓存排布、成对分阶段压缩与原话长期记忆","steps":[{"tab":"① 三段式排布稳守 94% 前缀缓存","badge":"静态最前 · 动态置尾","badgeTone":"green","summary":"将字节恒定的系统指令与常驻工具锁在最前端，只增不改的历史对话放中间，每轮变化的当前时间与脏文件提醒附在最末尾——前 N-1 轮 KV 缓存每轮零拷贝直中！","metrics":[["第一段（最前端）","恒定 System + 常驻双网关"],["第二段（中间层）","只追加历史消息与工具对"],["第三段（最末尾）","动态时间与工作树状态附注"],["跨轮前缀缓存命中","94%（首字 4.5s → 0.4s）"]],"slots":[["恒定System锁头","shared"],["只增历史居中","read"],["动态状态挂尾","new"],["KV缓存94%命中","shared"]]},{"tab":"② 双账本分离与成对分阶段压缩","badge":"防 400 报错 · 禁摘要提权","badgeTone":"blue","summary":"窗口涨至 9 万词元触发分阶段压缩：工具调用 tool_use 与结果 tool_result 严格成对折叠防孤儿块报 400，摘要仅作低权参考绝不升格为 System 指令，双计数器各记各账！","metrics":[["当前窗口占用账本","92K → 压缩回落至 26K 词元"],["任务累计消耗账本","单调递增记 340K（守总预算）"],["工具块裁剪规则","tool_use/result 成对同留同裁"],["摘要权限等级","普通历史参考（禁升 System）"]],"slots":[["双账本独立计量","read"],["成对折叠工具块","new"],["保留用户硬约束","shared"],["禁摘要篡权提级","shared"]]},{"tab":"③ 压缩期插话保护与原话提取记忆","badge":"防覆盖新消息 · 拒脑补自证","badgeTone":"amber","summary":"替换历史前核验压缩期间用户无新插话防覆盖；后台持久队列提取跨会话长期记忆时，强制绑定用户原话证据与日期取代链，拒绝把模型的猜测总结洗白入库！","metrics":[["压缩提交前核对","校验尾部无并发新用户插话"],["长期记忆准入铁证","强制绑定用户原话片段与出处"],["新旧偏好冲突治理","记录时间戳与 Supersedes 取代链"],["防幻觉自证效果","模型猜测句 100% 拒入长期库"]],"slots":[["核验无新插话","read"],["抽取用户原话","new"],["标记取代旧偏好","shared"],["拒存模型脑补","shared"]]},{"tab":"④ 租户资格预过滤与诚实遗忘边界","badge":"先验权再排序 · 秒级除名","badgeTone":"green","summary":"新任务检索记忆必须先按租户、项目与未撤回标记做硬资格过滤再做混合重排；用户点击删除记忆后主库秒级除名屏蔽，并诚实说明历史运行快照到期物理销毁。","metrics":[["检索第一道铁闸","先过滤租户/未删资格，再算相关性"],["防间接注入兜底","XML 隔离标签 + 执行层硬鉴权"],["删除后实时检索","0 毫秒立即除名 100% 不再召回"],["快照物理清零说明","诚实交代归档保留期与清零边界"]],"slots":[["硬资格预过滤","shared"],["混合重排召回","read"],["点击删除秒屏蔽","new"],["到期物理销毁","shared"]]}]},"sim-durable-workflows":{"title":"深水区沙盘：Subagent 窄契约派单、权限单调衰减与增强工作树回收","steps":[{"tab":"① 窄上下文派单与权限求交衰减","badge":"禁复制父历史 · 最小权限","badgeTone":"blue","summary":"父智能体拆出 3 个正交模块交子代理并行排查：绝不复制父会话 8 万字嘈杂历史，只传百字窄契约；只读调研子代理权限取「父当前权限 ∩ 只读上限」，天然剥离写库权！","metrics":[["传入子代理上下文","仅 600 字窄契约（零历史污染）"],["子代理有效权限","父有效权限 ∩ 子角色只读上限"],["并行收益核算","单点重阅读、回传仅精炼结论"],["主窗口词元增长","仅增 1,800 词元精炼摘要"]],"slots":[["正交拆分3子单","new"],["禁拷8万字父历史","shared"],["权限求交衰减","shared"],["独立干净窗口","read"]]},{"tab":"② 隔离端口数据库与父中途撤权","badge":"防端口互踩 · 撤权实时联动","badgeTone":"amber","summary":"编码子代理在多根 Git worktree 中运行单测时自动分配独立随机端口与临时 SQLite 库防互踢；中途用户在父窗口切回只读模式，吊销信号毫秒级同步收紧在途子代理！","metrics":[["代码与环境隔离","独立 worktree + 动态端口 + 独立库"],["父会话中途降权","实时广播吊销在途子代理写权限"],["跨模块共享接口","由父代理先锁契约再分头实现"],["测试互踩冲突率","0 次端口抢占 · 0 脏库污染"]],"slots":[["各绑独立端口库","new"],["父中途切换只读","err"],["联动吊销子写权","shared"],["安全降级只读","shared"]]},{"tab":"③ 独立局部验收 + 合流全局复验","badge":"拒信口头完成 · 双层验收","badgeTone":"blue","summary":"子代理报完工后，独立验收器核验其 diff 未越出授权目录且局部单测全绿；合并回主工作树后，父代理必跑一次跨模块全局编译与集成测试，抓出签名不兼容当场修齐！","metrics":[["第一关：局部验收","核验授权目录边界 + 子树单测"],["第二关：合流复验","主工作树跨模块集成回归全绿"],["用户未提交手改保护","冲突时保留子分支补丁禁强覆盖"],["交付可信度","零件合格 + 整机联调双达标 ✓"]],"slots":[["核对diff未越界","read"],["子树单测通过","shared"],["合流跑全局回归","new"],["保护用户手改码","shared"]]},{"tab":"④ 双空核验安全回收临时工作树","badge":"防删未跟踪新文件 · 零丢活","badgeTone":"green","summary":"自动清理临时 worktree 前严禁只看 git diff 为空（新建未 git add 的源码文件 diff 也是空！）：必须同时确认受控差异与未跟踪新文件双双为空才销毁，失败半成品冻结留存！","metrics":[["清理条件 1","相对派生基线 git diff 为空"],["清理条件 2","untracked 未跟踪新文件数为 0"],["超时/取消子任务处置","冻结保留未合并工作树供认领"],["未提交新文件误删率","0%（彻底堵死静默丢代码）"]],"slots":[["查受控diff为空","read"],["查未跟踪文件=0","read"],["半成品冻结保护","shared"],["干净工作树回收","new"]]}]},"sim-agent-sandbox":{"title":"深水区沙盘：8ms 取消竞态墓碑锁、迟到句柄收割与无损文件 Undo","steps":[{"tab":"① 取消竞态：启动前 8ms 按下停止","badge":"高危时间窗 · 句柄尚未诞生","badgeTone":"amber","summary":"智能体刚请求拉起沙箱子进程跑重型编译，仅过 8ms 用户点击「停止」：此刻底层容器刚走到一半还没返回句柄，常规扫描运行表空空如也，极易漏掉 2ms 后诞生的进程！","metrics":[["用户点击停止时刻","t = 8 ms（容器创建半途）"],["当时运行句柄表","空（句柄预计 t = 10 ms 返回）"],["传统朴素取消漏洞","扫空表直接退，留永生孤儿进程"],["正确首动作","先在任务状态机原子写入取消墓碑"]],"slots":[["t=0请求起沙箱","new"],["t=8ms用户点停","err"],["运行表此刻为空","read"],["原子立取消墓碑","shared"]]},{"tab":"② 迟到句柄收割器（Late Reaper）","badge":"出厂即核墓碑 · 0 孤儿泄漏","badgeTone":"green","summary":"t = 10ms 沙箱工厂刚造好子进程句柄准备交出，出口拦截器原子检查所属任务墓碑位发现 Cancelled=true，0.5ms 内直接按进程组连根强杀并归还内存配额，绝不流向外部！","metrics":[["迟到句柄诞生时刻","t = 10 ms 撞见取消墓碑位"],["收割器处置动作","当场 kill(-pgid) 连根销毁进程树"],["宿主机残留孤儿进程","0 个（句柄零逃逸）"],["下一轮放行前提","确认句柄与锁 100% 清零后再开新轮"]],"slots":[["t=10ms句柄出厂","new"],["撞见取消墓碑!","err"],["进程组连根强杀","shared"],["配额归还零残留","shared"]]},{"tab":"③ 安全撤销 Undo：拒用粗暴重置","badge":"校验基线哈希 · 护用户手改","badgeTone":"blue","summary":"用户点击「撤销上一步代码修改」：宿主绝不跑 git reset --hard（会洗掉用户自己没提交的心血！），而是先核对当前文件哈希仍等于智能体改后版本，精准还原事前单文件快照。","metrics":[["严禁使用的危险命令","git reset --hard（冲毁用户手改）"],["动刀前自动留底","按文件记录事前精确内容快照"],["回滚前冲突核验","比对当前文件未被用户二次手改"],["用户未提交代码安全","100% 完好无损 ✓"]],"slots":[["读取事前快照","read"],["核对文件未手改","shared"],["精准还原目标文件","new"],["保住用户私有改动","shared"]]},{"tab":"④ 诚实划清外部副作用物理边界","badge":"本地可撤 · 外部走冲正","badgeTone":"green","summary":"界面清晰区分两类世界：本地工作区源码与临时文件已 100% 精确回滚；而取消前若已发出的外部邮件或已落库账单无法时光倒流，如实展示已生效回执供人工或冲正流程处理。","metrics":[["本地磁盘文件改动","已精确回滚至动刀前字节状态 ✓"],["沙箱临时挂载卷","随实例销毁彻底抹除"],["已提交外部写操作","诚实披露回执（不谎称全部撤回）"],["审计可追溯性","取消时刻与收割记录完整入账"]],"slots":[["本地文件已还原","shared"],["临时卷彻底销毁","shared"],["外部已成单披露","read"],["状态机干净收口","new"]]}]}};
 function initChapterMicroSim(article,chapterId,injected,signal){
  const simKey=chapterId&&chapterMicroSimMap[chapterId];
  const sim=simKey&&microSimDefinitions[simKey];
@@ -21545,17 +21546,22 @@ function initChapterMicroSim(article,chapterId,injected,signal){
  if(!sim||!lastSec||typeof lastSec.after!=='function')return;
  article.querySelectorAll('.micro-sim-card').forEach(el=>el.remove());
 
+ const deepSim=simKey&&deepMicroSimDefinitions[simKey];
  const box=document.createElement('section');
  box.className='micro-sim-card';
  box.id='chapter-sandbox';
  box.setAttribute('aria-label',sim.title);
- let idx=0;
+ let idx=0,useDeep=false;
+ const activeSim=()=>useDeep&&deepSim?deepSim:sim;
 
- box.innerHTML='<div class="msim-head"><div><span class="msim-eyebrow">INTERACTIVE MECHANISM SANDBOX</span><strong>🎛️ '+escapeHTML(sim.title)+'</strong></div><div class="msim-head-right"><button type="button" class="msim-play-btn" data-msim-play aria-pressed="false">▶ 自动连播</button><span class="msim-pill" data-msim-badge></span></div></div>'+
-  '<div class="msim-tabs" role="tablist">'+sim.steps.map((s,i)=>'<button type="button" role="tab" class="'+(i===0?'active':'')+'" data-msim-step="'+i+'">'+escapeHTML(s.tab)+'</button>').join('')+'</div>'+
+ const modeToggleHTML=deepSim
+  ?'<div class="msim-mode-switch"><button type="button" class="is-on" data-msim-mode="base">🌱 基础推演</button><button type="button" data-msim-mode="deep">⚡ 深水区推演</button></div>'
+  :'';
+ box.innerHTML='<div class="msim-head"><div><span class="msim-eyebrow">INTERACTIVE MECHANISM SANDBOX</span><strong data-msim-title>🎛️ '+escapeHTML(sim.title)+'</strong></div><div class="msim-head-right">'+modeToggleHTML+'<button type="button" class="msim-play-btn" data-msim-play aria-pressed="false">▶ 自动连播</button><span class="msim-pill" data-msim-badge></span></div></div>'+
+  '<div class="msim-tabs" role="tablist" data-msim-tabs></div>'+
   '<div class="msim-body" data-msim-body></div>';
 
- const badgeEl=box.querySelector('[data-msim-badge]'),bodyEl=box.querySelector('[data-msim-body]'),playBtn=box.querySelector('[data-msim-play]');
+ const titleEl=box.querySelector('[data-msim-title]'),tabsEl=box.querySelector('[data-msim-tabs]'),badgeEl=box.querySelector('[data-msim-badge]'),bodyEl=box.querySelector('[data-msim-body]'),playBtn=box.querySelector('[data-msim-play]');
  let playTimer=null;
  function stopPlay(){
   if(playTimer){clearInterval(playTimer);playTimer=null;}
@@ -21563,17 +21569,17 @@ function initChapterMicroSim(article,chapterId,injected,signal){
  }
  signal?.addEventListener?.('abort',stopPlay,{once:true});
  function render(){
-  const st=sim.steps[idx];
+  const cur=activeSim();
+  if(idx>=cur.steps.length)idx=0;
+  const st=cur.steps[idx];
+  if(titleEl)titleEl.textContent='🎛️ '+cur.title;
+  box.querySelectorAll('[data-msim-mode]').forEach(mb=>mb.classList.toggle('is-on',(mb.dataset.msimMode==='deep')===useDeep));
+  if(tabsEl)tabsEl.innerHTML=cur.steps.map((s,i)=>'<button type="button" role="tab" class="'+(i===idx?'active':'')+'" aria-selected="'+String(i===idx)+'" data-msim-step="'+i+'">'+escapeHTML(s.tab)+'</button>').join('');
   badgeEl.className='msim-pill tone-'+(st.badgeTone||'blue');
   badgeEl.textContent=st.badge;
-  box.querySelectorAll('[data-msim-step]').forEach((b,i)=>{
-   const on=i===idx;
-   b.classList.toggle('active',on);
-   b.setAttribute('aria-selected',String(on));
-  });
-  const pct=sim.steps.length>1?Math.round((idx/(sim.steps.length-1))*100):100;
+  const pct=cur.steps.length>1?Math.round((idx/(cur.steps.length-1))*100):100;
   const railHTML='<div class="msim-rail" aria-hidden="true"><div class="msim-rail-bar"><i style="width:'+pct+'%"></i></div><div class="msim-rail-nodes">'+
-   sim.steps.map((s,i)=>'<span class="msim-rail-node'+(i===idx?' is-cur':i<idx?' is-done':'')+'"><b>0'+(i+1)+'</b><small>'+escapeHTML(String(s.tab||'').replace(/^\d+[\s·.]*/,''))+'</small></span>').join('')+
+   cur.steps.map((s,i)=>'<span class="msim-rail-node'+(i===idx?' is-cur':i<idx?' is-done':'')+'"><b>0'+(i+1)+'</b><small>'+escapeHTML(String(s.tab||'').replace(/^\d+[\s·.]*/,''))+'</small></span>').join('')+
    '</div></div>';
   bodyEl.innerHTML=railHTML+
    '<p class="msim-summary">'+formatLectureInline(st.summary)+'</p>'+
@@ -21581,23 +21587,25 @@ function initChapterMicroSim(article,chapterId,injected,signal){
    '<div class="msim-metrics">'+st.metrics.map(([k,v])=>'<div class="msim-metric"><span>'+escapeHTML(k)+'</span><b>'+formatLectureInline(v)+'</b></div>').join('')+'</div>'+
    '<div class="msim-foot">'+
    '<div class="msim-legend" aria-label="图例说明"><span><i class="dot-new"></i>新建/激活</span><span><i class="dot-read"></i>读取/流转</span><span><i class="dot-shared"></i>达标/复用</span><span><i class="dot-err"></i>瓶颈/异常</span></div>'+
-   '<div class="msim-stepper"><button type="button" data-msim-nav="-1"'+(idx===0?' disabled':'')+'>← 上一步</button><em>'+(idx+1)+' / '+sim.steps.length+'</em><button type="button" class="primary" data-msim-nav="1">'+(idx===sim.steps.length-1?'↺ 重头再看':'下一步推演 →')+'</button></div>'+
+   '<div class="msim-stepper"><button type="button" data-msim-nav="-1"'+(idx===0?' disabled':'')+'>← 上一步</button><em>'+(idx+1)+' / '+cur.steps.length+'</em><button type="button" class="primary" data-msim-nav="1">'+(idx===cur.steps.length-1?'↺ 重头再看':'下一步推演 →')+'</button></div>'+
    '</div>';
  }
  box.addEventListener('click',e=>{
+  const mBtn=e.target.closest('[data-msim-mode]');
+  if(mBtn){stopPlay();useDeep=mBtn.dataset.msimMode==='deep';idx=0;render();return;}
   if(e.target.closest('[data-msim-play]')){
    if(playTimer){stopPlay();return;}
    playBtn.textContent='⏸ 暂停连播';
    playBtn.setAttribute('aria-pressed','true');
    playBtn.classList.add('is-playing');
-   playTimer=setInterval(()=>{idx=(idx+1)%sim.steps.length;render();},2500);
+   playTimer=setInterval(()=>{idx=(idx+1)%activeSim().steps.length;render();},2500);
    return;
   }
   const navBtn=e.target.closest('[data-msim-nav]');
   if(navBtn){
    stopPlay();
-   const d=Number(navBtn.dataset.msimNav);
-   idx=d>0?(idx+1)%sim.steps.length:Math.max(0,idx-1);
+   const d=Number(navBtn.dataset.msimNav),len=activeSim().steps.length;
+   idx=d>0?(idx+1)%len:Math.max(0,idx-1);
    render();
    return;
   }
