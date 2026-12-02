@@ -2041,3 +2041,13 @@ html[data-infra-lang="en"][data-en-view-mode="pure"] .chapter-human-lead > .chap
 html[data-infra-lang="en"][data-en-view-mode="pure"] .deep-walkthrough-section > .dw-pillars {
   display: none !important;
 }
+
+/* wave50-en-pure-cleanups */
+html[data-infra-lang="en"] .domain-panorama,
+html[data-infra-lang="en"] #labs-all.lab-catalog-intro,
+html[data-infra-lang="en"][data-en-view-mode="pure"] .chapter-human-lead > .chapter-section-map {
+  display: none !important;
+}
+.chl-pills a[href*="#chapter-mental-math"]:not([data-chl-calc]) {
+  display: none !important;
+}

@@ -362,7 +362,78 @@ function positionGlossaryPopover(){
  activeGlossaryPopover.style.left=Math.round(left)+'px';
  activeGlossaryPopover.style.top=Math.round(top)+'px';
 }
+
+let activeEnGlossaryDialog = null;
+function openEnglishGlossaryDialog(initialQuery = '') {
+  closeGlossaryPopover();
+  if (!activeEnGlossaryDialog) {
+    const enRows = [];
+    const seenTerms = new Set();
+    if (typeof infraEnglishEditions === 'object' && infraEnglishEditions) {
+      for (const [chId, ed] of Object.entries(infraEnglishEditions)) {
+        const pId = chapterToPillarMap.get(chId) || 'cloud';
+        const pEn = infraPillarMetaEn[pId];
+        const pLabel = pEn ? pEn.navLabel : 'Systems';
+        for (const [zhT, enT, defEn] of (ed.termsEn || [])) {
+          const key = String(enT || '').toLowerCase();
+          if (!key || seenTerms.has(key)) continue;
+          seenTerms.add(key);
+          enRows.push({ enT, zhT, defEn, chId, pId, pLabel, titleEn: ed.dirTitleEn || ed.titleEn || chId });
+        }
+      }
+    }
+    const dlg = document.createElement('dialog');
+    dlg.className = 'reader-dialog glossary-dialog';
+    dlg.setAttribute('aria-labelledby', 'en-glossary-dialog-title');
+    const pillarButtons = infraSixPillars.map(p => {
+      const pEn = infraPillarMetaEn[p.id];
+      const cnt = enRows.filter(r => r.pId === p.id).length;
+      return '<button type="button" data-glossary-cat="' + p.id + '">' + escapeHTML((pEn ? pEn.navLabel : p.code) + ' (' + cnt + ')') + '</button>';
+    }).join('');
+    dlg.innerHTML =
+      '<div class="reader-dialog-head"><h2 id="en-glossary-dialog-title">Systems &amp; AI Infrastructure Glossary (' + enRows.length + ' Terms)</h2><button type="button" data-glossary-close aria-label="Close Glossary">Close ×</button></div>' +
+      '<div class="glossary-dialog-controls"><input type="search" class="glossary-dialog-search" placeholder="Search concepts or acronyms (e.g. KV Cache, RoCEv2, Raft, GRPO, io_uring, HNSW)..." aria-label="Search glossary">' +
+      '<div class="glossary-cats" role="tablist" aria-label="Filter by system layer"><button type="button" class="active" data-glossary-cat="all">All Layers (' + enRows.length + ')</button>' + pillarButtons + '</div></div>' +
+      '<div class="glossary-list" aria-live="polite"></div>';
+    const input = dlg.querySelector('.glossary-dialog-search'), list = dlg.querySelector('.glossary-list');
+    let curCat = 'all';
+    function render() {
+      const q = input.value.trim().toLowerCase();
+      const hits = enRows.filter(r => (curCat === 'all' || r.pId === curCat) && (!q || r.enT.toLowerCase().includes(q) || r.zhT.toLowerCase().includes(q) || r.defEn.toLowerCase().includes(q)));
+      if (!hits.length) {
+        list.innerHTML = '<div class="glossary-empty">No glossary term matched "' + escapeHTML(input.value.trim()) + '". Try a shorter keyword or press ⌘K / Ctrl+K for full-site search.</div>';
+        return;
+      }
+      list.innerHTML = hits.map(r => {
+        const meta = typeof articleById === 'function' ? articleById(r.chId) : null;
+        const num = meta?.number ? meta.number + ' ' : '';
+        return '<article class="glossary-card"><div class="glossary-card-top"><strong>' + escapeHTML(r.enT) + ' <small style="font-weight:500;opacity:0.68">(' + escapeHTML(r.zhT) + ')</small></strong><span class="glossary-cat-pill">' + escapeHTML(r.pLabel) + '</span></div><p>' + escapeHTML(r.defEn) + '</p><a href="' + escapeHTML(hostedPath('/article/' + r.chId + '/?lang=en')) + '">Deep-Dive Chapter: ' + escapeHTML(num + r.titleEn) + ' →</a></article>';
+      }).join('');
+    }
+    input.addEventListener('input', render);
+    dlg.querySelector('.glossary-cats').addEventListener('click', e => {
+      const btn = e.target.closest('[data-glossary-cat]');
+      if (!btn) return;
+      curCat = btn.dataset.glossaryCat;
+      dlg.querySelectorAll('[data-glossary-cat]').forEach(b => b.classList.toggle('active', b === btn));
+      render();
+    });
+    const close = () => { dlg.close(); if (!document.querySelector('dialog.reader-dialog[open]')) document.body.classList.remove('reader-modal-open'); };
+    dlg.querySelector('[data-glossary-close]').addEventListener('click', close);
+    dlg.addEventListener('close', () => { if (!document.querySelector('dialog.reader-dialog[open]')) document.body.classList.remove('reader-modal-open'); });
+    dlg.addEventListener('click', e => { if (e.target === dlg) { const box = dlg.getBoundingClientRect(); if (e.clientX < box.left || e.clientX > box.right || e.clientY < box.top || e.clientY > box.bottom) close(); } });
+    dlg._renderWith = q => { curCat = 'all'; dlg.querySelectorAll('[data-glossary-cat]').forEach(b => b.classList.toggle('active', b.dataset.glossaryCat === 'all')); input.value = q || ''; render(); };
+    document.body.appendChild(dlg);
+    activeEnGlossaryDialog = dlg;
+  }
+  activeEnGlossaryDialog._renderWith(initialQuery);
+  document.body.classList.add('reader-modal-open');
+  if (!activeEnGlossaryDialog.open) activeEnGlossaryDialog.showModal();
+  activeEnGlossaryDialog.querySelector('.glossary-dialog-search')?.focus({ preventScroll: true });
+}
+
 function openGlossaryDialog(initialQuery=''){
+ if(typeof getInfraLang==='function'&&getInfraLang()==='en'){openEnglishGlossaryDialog(initialQuery);return;}
  closeGlossaryPopover();
  if(!activeGlossaryDialog){
   const dlg=document.createElement('dialog');
@@ -2022,7 +2093,105 @@ const infraLatencyScaleRows=[
 ];
 
 let activeToolkitDialog=null;
+
+const infraLatencyScaleRowsEn = [
+  ['L1 Data Cache Hit (4 cycles)', '1.1 ns', '1.1 seconds', 4, 'Stay cache-resident via contiguous AoS/SoA layouts & cache-line alignment (64B).'],
+  ['Branch Mispredict / L3 Hit', '14 ns', '14 seconds', 12, 'Avoid unpredictable pointer chasing inside hot inner kernel loops.'],
+  ['Local DDR5 DRAM Access', '85 ns', '1.4 minutes', 24, 'Cross-socket NUMA (~145ns) or CXL (~240ns) doubles/triples memory stall cycles.'],
+  ['NVLink 5 Intra-Rack Hop', '1.2 us', '20 minutes', 36, 'Fast enough for per-layer Tensor Parallelism (TP=8) AllReduce collectives.'],
+  ['io_uring NVMe 4KB Random Read', '75 us', '21 hours', 54, 'Batch 64 SQEs via shared rings to eliminate per-I/O KPTI syscall overhead.'],
+  ['Intra-AZ Datacenter RPC / RoCE', '250 us', '2.9 days', 68, 'Use kernel-bypass RDMA & 25MB backward buckets to hide cross-node AllReduce.'],
+  ['Cross-Region Metro Fiber RTT', '20 ms', '7.6 months', 84, 'Never pay 3x RTT short-lived TLS handshakes per call—enforce keep-alive pools!'],
+  ['Trans-Oceanic WAN Packet RTT', '120 ms', '3.8 years', 100, 'Replicate read caches globally and use async outbox + idempotent op_id writes.']
+];
+let activeEnToolkitDialog = null;
+function openEnglishToolkitDialog(initialTab = 'ai') {
+  closeGlossaryPopover();
+  if (!activeEnToolkitDialog) {
+    const dlg = document.createElement('dialog');
+    dlg.className = 'reader-dialog toolkit-dialog';
+    dlg.setAttribute('aria-labelledby', 'en-toolkit-dialog-title');
+    dlg.innerHTML =
+      '<div class="reader-dialog-head"><h2 id="en-toolkit-dialog-title">Systems Capacity Estimator &amp; Latency Scale</h2><button type="button" data-toolkit-close aria-label="Close">Close ×</button></div>' +
+      '<div class="toolkit-tabs" role="tablist">' +
+      '<button type="button" role="tab" class="active" data-tk-tab="ai" aria-selected="true">🧮 LLM VRAM &amp; Decode Speed</button>' +
+      '<button type="button" role="tab" data-tk-tab="cloud" aria-selected="false">⚡ Little\'s Law &amp; SLO Burn</button>' +
+      '<button type="button" role="tab" data-tk-tab="scale" aria-selected="false">⏱️ Latency Human Scale (1ns = 1s)</button></div>' +
+      '<div class="toolkit-body">' +
+      '<section data-tk-panel="ai" class="toolkit-panel">' +
+      '<p class="toolkit-lead">Dial model scale, quantization, context window, and batch concurrency to compute serving HBM, decode tok/s, and 16Ψ training state:</p>' +
+      '<div class="tk-controls-grid">' +
+      '<label><span>Model Parameters (Ψ)</span><select data-ai-params><option value="1.5">1.5B (Edge)</option><option value="8" selected>7B / 8B (Single-GPU Workhorse)</option><option value="14">14B (Balanced)</option><option value="32">32B (Reasoning Dense)</option><option value="72">70B / 72B (Multi-GPU Flagship)</option></select></label>' +
+      '<label><span>Serving Precision</span><select data-ai-prec><option value="2" selected>BF16 / FP16 (2 Bytes/param)</option><option value="1">FP8 / INT8 (1 Byte/param)</option><option value="0.55">INT4 W4A16 (~0.55 B/param)</option></select></label>' +
+      '<label><span>Context Length (T)</span><select data-ai-ctx><option value="4096">4K (Chat)</option><option value="8192" selected>8K (Standard)</option><option value="32768">32K (Long Doc/Repo)</option><option value="131072">128K (Ultra-Long)</option></select></label>' +
+      '<label><span>Concurrent Batch (B)</span><select data-ai-batch><option value="1">1 (Single Stream)</option><option value="8" selected>8 (Team Concurrency)</option><option value="32">32 (High-Throughput Batch)</option><option value="64">64 (Peak Saturation)</option></select></label>' +
+      '<label class="tk-span-2"><span>Target Accelerator (HBM Capacity · Bandwidth)</span><select data-ai-gpu><option value="24,1000">24 GB · 1.0 TB/s (Workstation GPU)</option><option value="80,2039">80 GB · 2.0 TB/s (A100 SXM)</option><option value="80,3350" selected>80 GB · 3.35 TB/s (H100 SXM HBM3)</option><option value="141,4800">141 GB · 4.8 TB/s (H200 HBM3e)</option></select></label>' +
+      '</div><div class="tk-results" data-ai-output></div></section>' +
+      '<section data-tk-panel="cloud" class="toolkit-panel" hidden>' +
+      '<p class="toolkit-lead">Apply Little\'s Law (L = lambda * W) and multi-window SRE error-budget burn rates to size pools and paging thresholds:</p>' +
+      '<div class="tk-controls-grid">' +
+      '<label><span>Peak Arrival Rate (QPS)</span><select data-cl-qps><option value="100">100 QPS</option><option value="500" selected>500 QPS</option><option value="2000">2,000 QPS</option><option value="10000">10,000 QPS</option></select></label>' +
+      '<label><span>Mean Latency (W)</span><select data-cl-rt><option value="10">10 ms (Cache/In-Memory)</option><option value="50" selected>50 ms (OLTP + RPC)</option><option value="250">250 ms (Heavy Fan-Out)</option><option value="1500">1,500 ms (External / LLM Tool)</option></select></label>' +
+      '<label class="tk-span-2"><span>30-Day Availability SLO Target</span><select data-cl-slo><option value="0.99">99.0% (Two Nines · Internal)</option><option value="0.999" selected>99.9% (Three Nines · Core Production)</option><option value="0.9995">99.95% (3.5 Nines · Payment/Gateway)</option><option value="0.9999">99.99% (Four Nines · Critical Tier-0)</option></select></label>' +
+      '</div><div class="tk-results" data-cl-output></div></section>' +
+      '<section data-tk-panel="scale" class="toolkit-panel" hidden>' +
+      '<p class="toolkit-lead">Human intuition struggles with nanoseconds vs milliseconds—scale <b>1 nanosecond -> 1 human second</b> and architectural laws jump off the page:</p>' +
+      '<div class="tk-scale-list">' + infraLatencyScaleRowsEn.map(([name, real, human, pct, law]) =>
+        '<div class="tk-scale-row"><div class="tk-scale-top"><strong>' + escapeHTML(name) + '</strong><span><b>' + escapeHTML(real) + '</b><em>≈ ' + escapeHTML(human) + '</em></span></div><div class="tk-scale-bar"><i style="width:' + pct + '%"></i></div><small>' + escapeHTML(law) + '</small></div>'
+      ).join('') + '</div></section></div>';
+    const close = () => { dlg.close(); if (!document.querySelector('dialog.reader-dialog[open]')) document.body.classList.remove('reader-modal-open'); };
+    dlg.querySelector('[data-toolkit-close]').addEventListener('click', close);
+    dlg.addEventListener('close', () => { if (!document.querySelector('dialog.reader-dialog[open]')) document.body.classList.remove('reader-modal-open'); });
+    dlg.addEventListener('click', e => { if (e.target === dlg) { const b = dlg.getBoundingClientRect(); if (e.clientX < b.left || e.clientX > b.right || e.clientY < b.top || e.clientY > b.bottom) close(); } });
+    const renderAI = () => {
+      const psi = Number(dlg.querySelector('[data-ai-params]').value), bpp = Number(dlg.querySelector('[data-ai-prec]').value);
+      const ctx = Number(dlg.querySelector('[data-ai-ctx]').value), batch = Number(dlg.querySelector('[data-ai-batch]').value);
+      const [gpuMem, gpuBw] = dlg.querySelector('[data-ai-gpu]').value.split(',').map(Number);
+      const wGB = psi * bpp, kvGB = (psi * (bpp <= 1 ? 9200 : 16384) * ctx * batch) / 1e9;
+      const ohGB = Math.max(1.2, (wGB + kvGB) * 0.12), totGB = wGB + kvGB + ohGB;
+      const cards = Math.max(1, Math.ceil(totGB / (gpuMem * 0.9)));
+      const tokSec = Math.round((gpuBw / (wGB / cards)) * 0.78);
+      const trGB = psi * 16, trCards = Math.max(1, Math.ceil((trGB * 1.25) / (gpuMem * 0.88)));
+      const wPct = Math.min(88, Math.max(8, Math.round(wGB / totGB * 100))), kvPct = Math.min(88, Math.max(6, Math.round(kvGB / totGB * 100)));
+      dlg.querySelector('[data-ai-output]').innerHTML =
+        '<div class="tk-kpi-grid">' +
+        '<div class="tk-kpi"><span>Total Serving HBM Footprint</span><strong>' + totGB.toFixed(1) + ' GB</strong><small>Weights ' + wGB.toFixed(1) + 'G + KV ' + kvGB.toFixed(1) + 'G + Runtime ' + ohGB.toFixed(1) + 'G</small></div>' +
+        '<div class="tk-kpi"><span>Minimum Serving GPUs</span><strong>' + cards + ' x ' + gpuMem + 'GB</strong><small>' + (cards === 1 ? 'Fits single GPU — enable PagedAttention' : 'Shard across TP=' + cards + ' over NVLink') + '</small></div>' +
+        '<div class="tk-kpi"><span>Single-Stream Decode Ceiling</span><strong>~' + tokSec + ' tok/s</strong><small>Memory-bandwidth bound (HBM BW / Weight Bytes)</small></div>' +
+        '<div class="tk-kpi"><span>BF16 AdamW Training State</span><strong>' + trGB.toFixed(0) + ' GB (16Ψ)</strong><small>Needs >= <b>' + trCards + ' x ' + gpuMem + 'GB</b> GPUs with FSDP/ZeRO-3</small></div></div>' +
+        '<div class="tk-stack-bar"><i class="seg-w" style="width:' + wPct + '%"></i><i class="seg-kv" style="width:' + kvPct + '%"></i><i class="seg-oh" style="flex:1"></i></div>' +
+        '<div class="tk-legend"><span><b class="dot-w"></b>Weights (' + wPct + '%)</span><span><b class="dot-kv"></b>KV Cache (' + kvPct + '%)</span><span><b class="dot-oh"></b>Workspace</span><a href="' + escapeHTML(hostedPath('/article/gpu-memory/?lang=en')) + '">Deep-Dive: A2.3 16Ψ Ledger →</a><a href="' + escapeHTML(hostedPath('/article/model-serving/?lang=en')) + '">A3.4 Paged KV Serving →</a></div>';
+    };
+    const renderCloud = () => {
+      const qps = Number(dlg.querySelector('[data-cl-qps]').value), rt = Number(dlg.querySelector('[data-cl-rt]').value), slo = Number(dlg.querySelector('[data-cl-slo]').value);
+      const inf = qps * (rt / 1000), pool = Math.max(4, Math.ceil(inf * 1.6)), err = 1 - slo, mins = 30 * 24 * 60 * err, burnPct = err * 14.4 * 100;
+      dlg.querySelector('[data-cl-output]').innerHTML =
+        '<div class="tk-kpi-grid">' +
+        '<div class="tk-kpi"><span>Steady In-Flight Concurrency (L=λW)</span><strong>' + inf.toFixed(1) + ' reqs</strong><small>Queues grow unboundedly if pool < ' + Math.ceil(inf) + ' slots</small></div>' +
+        '<div class="tk-kpi"><span>Recommended Worker/Conn Pool</span><strong>' + pool + ' slots</strong><small>Includes 60% burst headroom; shed load if W spikes 5x</small></div>' +
+        '<div class="tk-kpi"><span>30-Day Error Budget</span><strong>' + (mins >= 1 ? mins.toFixed(1) + ' min' : (mins * 60).toFixed(0) + ' sec') + '</strong><small>Max ' + Math.round(1e6 * err).toLocaleString() + ' failed requests per 1M</small></div>' +
+        '<div class="tk-kpi"><span>14.4x Fast-Burn Page Threshold</span><strong>' + burnPct.toFixed(2) + '% err</strong><small>Page on-call when both 1h &amp; 5m windows exceed this rate</small></div></div>' +
+        '<div class="tk-legend"><span>Guardrail: Never hold DB transactions open across slow external RPCs</span><a href="' + escapeHTML(hostedPath('/article/concurrency-pools/?lang=en')) + '">P0.3 Concurrency &amp; Pools →</a><a href="' + escapeHTML(hostedPath('/article/slo/?lang=en')) + '">C9.1 SLO Burn Rates →</a></div>';
+    };
+    dlg.querySelectorAll('[data-ai-params],[data-ai-prec],[data-ai-ctx],[data-ai-batch],[data-ai-gpu]').forEach(el => el.addEventListener('change', renderAI));
+    dlg.querySelectorAll('[data-cl-qps],[data-cl-rt],[data-cl-slo]').forEach(el => el.addEventListener('change', renderCloud));
+    dlg._selectTab = tabId => {
+      dlg.querySelectorAll('[data-tk-tab]').forEach(b => { const on = b.dataset.tkTab === tabId; b.classList.toggle('active', on); b.setAttribute('aria-selected', String(on)); });
+      dlg.querySelectorAll('[data-tk-panel]').forEach(p => { p.hidden = p.dataset.tkPanel !== tabId; });
+    };
+    dlg.querySelector('.toolkit-tabs').addEventListener('click', e => { const b = e.target.closest('[data-tk-tab]'); if (b) dlg._selectTab(b.dataset.tkTab); });
+    dlg.querySelector('.toolkit-body').addEventListener('click', e => { if (e.target.closest('a[href]')) close(); });
+    renderAI(); renderCloud();
+    document.body.appendChild(dlg);
+    activeEnToolkitDialog = dlg;
+  }
+  activeEnToolkitDialog._selectTab(initialTab || 'ai');
+  document.body.classList.add('reader-modal-open');
+  if (!activeEnToolkitDialog.open) activeEnToolkitDialog.showModal();
+}
+
 function openInfraToolkitDialog(initialTab='ai'){
+ if(typeof getInfraLang==='function'&&getInfraLang()==='en'){openEnglishToolkitDialog(initialTab);return;}
  closeGlossaryPopover();
  if(!activeToolkitDialog){
   const dlg=document.createElement('dialog');
