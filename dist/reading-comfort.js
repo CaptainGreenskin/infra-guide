@@ -21890,6 +21890,134 @@ function mountLiveChapterCalculator(slot,profile,signal){
      verdict
     };
    }
+  },
+  'storage-db':{
+   title:'⚡ 亲手拨动参数算账：数据库索引路径、WAL 刷盘与存储分片吞吐对比',
+   groups:[
+    ['path','查询与读取路径',[['scan','❌ 无索引全表硬扫 (100万行)'],['idx','⚠️ 二级索引回表 (200行)'],['cover','✅ 覆盖索引 + 顺序 WAL / 百兆分片']],'cover'],
+    ['pool','并发工作连接数',[['12','12 精简匹配池'],['48','48 常规连接池'],['200','200 膨胀争抢池']],'12'],
+    ['sync','持久化安全等级',[['sync1','双一强刷盘 (RPO=0)'],['group','组提交批量刷盘'],['async','异步刷盘 (有丢账风险)']],'group']
+   ],
+   compute(st){
+    const p=st.path,pool=Number(st.pool),sync=st.sync;
+    const baseMs=p==='scan'?420:p==='idx'?4.5:0.8;
+    const poolPenalty=pool===200?3.4:pool===48?1.25:1.0;
+    const syncMs=sync==='sync1'?1.8:sync==='group'?0.5:0.1;
+    const p99=Math.round((baseMs*poolPenalty+syncMs)*10)/10;
+    const qps=Math.round((1000/Math.max(0.5,p99))*Math.min(pool,24));
+    const verdict=p==='scan'
+     ?'🔴 全表扫描每次硬翻百万行（P99 约 '+p99+' ms），哪怕几个慢查询并发也会瞬间占满连接池拖垮全站！'
+     :pool===200
+     ?'🟠 索引虽快，但 200 个连接争抢底层磁盘与锁导致上下文切换放大，P99 劣化至 '+p99+' ms！收紧连接池反而更快。'
+     :'🟢 架构健康：覆盖索引免回表 + '+(sync==='async'?'注意异步刷盘断电可能丢最近 1 秒流水':'零丢账组提交顺序落盘')+'，P99 稳在 '+p99+' ms（约 '+qps.toLocaleString()+' QPS）。';
+    return {
+     metrics:[
+      ['单次请求 P99 尾延迟',p99+' ms'],
+      ['估算稳态吞吐上限',qps.toLocaleString()+' QPS'],
+      ['锁与连接争用系数',poolPenalty+'×'],
+      ['断电恢复点 (RPO)',sync==='async'?'可能丢 ~1s':'0 丢账 ✓']
+     ],
+     pct:Math.min(100,Math.max(8,Math.round((p99/120)*100))),
+     tone:p99<=5&&sync!=='async'?'good':p99<=30?'warn':'bad',
+     verdict
+    };
+   }
+  },
+  'net-latency':{
+   title:'⚡ 亲手拨动参数算账：网络六段握手税、长连接复用与容器 CFS 配额节流',
+   groups:[
+    ['rtt','物理网络往返 RTT',[['1','同可用区 (1 ms)'],['20','跨城专线 (20 ms)'],['120','跨洋公网 (120 ms)']],'20'],
+    ['conn','连接与内核转发',[['short','❌ 每次新建 TLS 短连接 (3×RTT)'],['pool','✅ 长连接池复用 (0 握手税)'],['ebpf','🚀 长连接 + eBPF 套接字直通']],'pool'],
+    ['cfs','容器 CPU 配额与线程',[['throt','0.5核配额 / 16线程争抢'],['fit','2核配额 / 事件循环非阻塞']],'fit']
+   ],
+   compute(st){
+    const rtt=Number(st.rtt),conn=st.conn,cfs=st.cfs;
+    const handshake=conn==='short'?rtt*3:0;
+    const kernelSave=conn==='ebpf'?0.2:1.2;
+    const cfsWait=cfs==='throt'?88:0;
+    const bizMs=8;
+    const totalMs=Math.round((handshake+rtt+bizMs+kernelSave+cfsWait)*10)/10;
+    const verdict=conn==='short'&&rtt>=20
+     ?'🔴 每次短连接白交 '+handshake+' ms 建连加密过路费，还没进业务代码时间就耗掉大半！务必开启长连接池且上游保活小于下游。'
+     :cfs==='throt'
+     ?'🟠 网络虽快，但 16 个线程瞬间刷爆 0.5 核 CFS 时间券被内核强按暂停 88 ms！调高配额或收敛工作线程数。'
+     :'🟢 链路丝滑：免除握手税与 CFS 节流罚站，10 连发单次耗时压至 '+totalMs+' ms！';
+    return {
+     metrics:[
+      ['建连与 TLS 握手税',handshake+' ms'],
+      ['CFS 配额节流罚站',cfsWait+' ms'],
+      ['单次请求总墙钟耗时',totalMs+' ms'],
+      ['10 次连续调用总耗时',Math.round(totalMs*10/100)/10+' 秒']
+     ],
+     pct:Math.min(100,Math.max(8,Math.round((totalMs/350)*100))),
+     tone:totalMs<=35?'good':totalMs<=120?'warn':'bad',
+     verdict
+    };
+   }
+  },
+  'control-governance':{
+   title:'⚡ 亲手拨动参数算账：共识多数派票数、SLO 错误预算燃烧率与发布防线',
+   groups:[
+    ['nodes','etcd / 共识集群规模',[['3','3 节点 (推荐奇数)'],['4','4 节点 (偶数陷阱)'],['5','5 节点 (高容灾奇数)']],'3'],
+    ['err','当前线上错误率 (目标 99.9%)',[['0.04','0.04% 健康日常'],['0.72','0.72% (7.2× 预警)'],['1.44','1.44% (14.4× 紧急传呼)']],'0.04'],
+    ['sec','凭据与发布策略',[['raw','❌ 静态长密钥 + 全量硬发'],['safe','✅ 1h 短令牌 + 金丝雀自动回滚']],'safe']
+   ],
+   compute(st){
+    const n=Number(st.nodes),err=Number(st.err),sec=st.sec;
+    const quorum=Math.floor(n/2)+1;
+    const faultTol=n-quorum;
+    const burnRate=Math.round((err/0.1)*10)/10;
+    const exhaustHrs=Math.round((720/Math.max(0.1,burnRate))*10)/10;
+    const verdict=n===4
+     ?'🟠 4 节点需要 3 票法定多数，最多也只能挂 1 台——比 3 节点多花机器和写延迟，容错却毫无增加！请选 3 或 5 节点。'
+     :burnRate>=14.4
+     ?'🔴 燃烧率高达 '+burnRate+'×，整月 43.2 分钟错误预算将在 '+exhaustHrs+' 小时内彻底烧穿！黄金 5 分钟内立即回滚止血！'
+     :sec==='raw'
+     ?'🟠 预算尚稳，但静态长密钥 + 全量硬切一旦泄漏或踩坑即引发全站事故；建议切换 1h OIDC 短票与 5% 灰度门禁。'
+     :'🟢 控制面稳健：'+n+' 节点凑 '+quorum+' 票即提交（容忍挂 '+faultTol+' 台），当前燃烧率仅 '+burnRate+'×，安全与灰度护栏全绿。';
+    return {
+     metrics:[
+      ['法定多数派 (Quorum)',quorum+' / '+n+' 票'],
+      ['最大容忍宕机节点数',faultTol+' 台'],
+      ['99.9% 错误预算燃烧率',burnRate+'×'],
+      ['照此速度预算耗尽时间',exhaustHrs>720?'充裕 (>30天)':exhaustHrs+' 小时']
+     ],
+     pct:Math.min(100,Math.max(8,Math.round((burnRate/16)*100))),
+     tone:burnRate<=2&&n!==4&&sec==='safe'?'good':burnRate<14.4?'warn':'bad',
+     verdict
+    };
+   }
+  },
+  'nccl-comm':{
+   title:'⚡ 亲手拨动参数算账：多机 Ring AllReduce 通信耗时与反向分桶重叠率',
+   groups:[
+    ['param','梯度同步总参数量',[['7','7B (14 GB 梯度)'],['32','32B (64 GB 梯度)'],['70','70B (140 GB 梯度)']],'7'],
+    ['net','跨机互联总线带宽',[['1.25','10GbE 慢网误绑 (1.25 GB/s)'],['25','200Gb RDMA (25 GB/s)'],['50','400Gb RDMA (50 GB/s)']],'50'],
+    ['ov','梯度分桶重叠策略',[['serial','❌ 全算完再串行通信'],['bucket','✅ 25MB 梯度桶边算边传 (85%重叠)']],'bucket']
+   ],
+   compute(st){
+    const gBytes=Number(st.param)*2,bw=Number(st.net),ov=st.ov;
+    // Ring AllReduce volume = 2*(N-1)/N * M ~ 1.875 * gBytes for 16 GPUs
+    const commVol=Math.round(gBytes*1.875*10)/10;
+    const rawSec=Math.round((commVol/bw)*100)/100;
+    const exposedSec=ov==='bucket'?Math.round(rawSec*0.18*100)/100:rawSec;
+    const verdict=bw<5
+     ?'🔴 警告：误绑千兆/万兆普通网桥导致单步通信暴涨至 '+rawSec+' 秒！必须显式指定 NCCL_SOCKET_IFNAME 走 RDMA 高速口！'
+     :ov==='serial'
+     ?'🟠 串行等待白白暴露 '+rawSec+' 秒纯通信空转；开启反向 25MB 梯度分桶异步重叠可压至 '+exposedSec+' 秒。'
+     :'🟢 高速闭环：单卡收发约 '+commVol+' GB 经 RDMA + 反向分桶掩盖后，暴露在关键路径上的通信尾巴仅 '+exposedSec+' 秒！';
+    return {
+     metrics:[
+      ['单卡环形收发总量 ~2M',commVol+' GB'],
+      ['裸通信物理传输耗时',rawSec+' 秒'],
+      ['关键路径实际暴露耗时',exposedSec+' 秒'],
+      ['计算掩盖通信节省比例',ov==='bucket'?'82% 隐藏':'0%']
+     ],
+     pct:Math.min(100,Math.max(8,Math.round((exposedSec/5)*100))),
+     tone:exposedSec<=0.6?'good':exposedSec<=2.5?'warn':'bad',
+     verdict
+    };
+   }
   }
  };
  const cfg=specs[profile];
@@ -22253,11 +22381,19 @@ function initUnifiedBookChapter(article,toolbar,signal){
   const vramSet=new Set(['gpu-memory','distributed-training','ddp-code','tensor-parallel-math','checkpoint-recovery','rl-post-training','ppo-dpo-grpo','rl-rollout-engine','rl-verifier-sandbox','training-lab','training-performance','training-platform','kubernetes-training','gpu-scheduling','autograd-training']);
   const kvSet=new Set(['model-serving','inference-performance','quantization-serving','speculative-decoding','attention-mechanics','position-encoding','moe-routing','transformer-model','transformer-block','tokenization-embedding','ai-lifecycle','gpu-execution','roofline-model','flash-attention-io','operator-profiling','gpu-cluster']);
   const cloudSet=new Set(['k8s-autoscaling','elasticity','scheduling-resources','k8s-workloads','resilience','slo','cloud-compute','serverless-execution','cloud-service-lab','production-readiness','virtual-memory-oom','concurrency-pools','distributed-systems']);
+  const storageSet=new Set(['database-index-locks','mysql-recovery','mysql-replication','cache-consistency','storage-recovery','training-storage','k8s-storage','message-delivery','data-pipeline']);
+  const netSet=new Set(['linux-resource','vpc-network','network-diagnosis','tcp-event-loop','k8s-networking','container-runtime','cloud-overview']);
+  const govSet=new Set(['control-plane-consensus','kubernetes-basics','config-secrets','delivery','terraform-state','gitops-reconciliation','iam-security','observability','incident']);
+  const ncclSet=new Set(['training-communication','multinode-lab']);
   if(agentSet.has(chapterId))return 'agent-gateway';
   if(vramSet.has(chapterId))return 'vram-train';
   if(kvSet.has(chapterId))return 'kv-serving';
   if(cloudSet.has(chapterId))return 'cloud-capacity';
-  return '';
+  if(storageSet.has(chapterId))return 'storage-db';
+  if(netSet.has(chapterId))return 'net-latency';
+  if(govSet.has(chapterId))return 'control-governance';
+  if(ncclSet.has(chapterId))return 'nccl-comm';
+  return 'cloud-capacity';
  })();
  if(calcProfile){
   const pillsWrap=lead.querySelector('.chl-pills');

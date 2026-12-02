@@ -1,0 +1,665 @@
+{
+  "reviewed_on": "2026-12-02",
+  "base_source_commit": "cb7fd9f90ea5b771986880dfb91d5f69ca47b2d8",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_AGENT_INFRA_DEEP_MINING_AND_CALCULATORS_2026-12-02.json": "4346d2886f5b3e12dfe2607ec1fff65551636673d11ef59c1626ffcf37704989"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "9d51b2cbbd5eda342238a37c1a60392143c1906d1e7166796397b6748c4a0046",
+      "reviewed_sha256": "f99d1a53ad39e0aeb5bdf6ab0cbb4acfc8cf2d6e9a8c705dd98f9bfcf110b8b4",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "24a842e136a15e90b65f5889383babe57e7d331ca575187ad2eb3a724c550b91",
+      "reviewed_sha256": "690baaa131ed7cc0c738cd546b00436c9d5646ba68b1ebacfea30e453d85c648",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "635776299623103b5a473780a1febac8385335d3d18c304ff9aea5bbcc7c832e",
+      "reviewed_sha256": "1d144e87238c8570374aed537e737b9004b98e45404c685515ce0bc4c49d9f89",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "dee8b5ec7345965bbf8eba9146f3f69823e8785b9b68d332182d056dcc1f61a3",
+      "reviewed_sha256": "d783fab11b1f8863ade374fe2f8f590cf0404ad1a8d26ecbc9b2f42b199c20f8",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "ef9f672a039fb99e42fe1249d23e589b3bd71f64456bdb64448e2c51c8a7fe0b",
+      "reviewed_sha256": "0e69756a45a5ecb2eabbab9edecaebf2b01a9037b163001e0c1a655fb274fdad",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "f9c692a4b560389a03322bc5aeb67896e2cb8bc6cb22fa271ae04a3be6db61f3",
+      "reviewed_sha256": "b84f5eaafb75c2808669e7e562d59d7d3691a0e6613d03cabc734db9e2bc01b6",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "deb63a3b1b2f0fed87fff545f3e31d034683b0d481cc11c9939b8904ca498577",
+      "reviewed_sha256": "c47e96329a4a4dcf9677f4d773dc10f91717fdb5150c84ebfc3b5f1671edd7e6",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "686e5ce65cd25ca4a57f2389f32b2dde7afffa7637cef3e057cb459803b38c5e",
+      "reviewed_sha256": "beb10689c2d1cb954e4d08f74d291b27609a0a4473fe8a5dec0e110d61513e67",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "58ed7167916d965253a4992bc611789dc0fc021a259c0a9168a860321ead5e96",
+      "reviewed_sha256": "7cded7707bad5f88a0879709bac8b512dc47e7b196f01c1beef52c70482fe70a",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "915fe8be9c0d4a9fa95da495e44812b25051449eb0cb78f11a751f294dc05ea2",
+      "reviewed_sha256": "0c6ae9b0742f826a76a09b212af88b89751ca2f1c29964f52998e94bc94a32a7",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "334aa0a70fa22272e9e18c8c39e490866549ee50669b6eb651e0d730a1ffb5fe",
+      "reviewed_sha256": "b9dba2bc500b10b320e5cdbb0e7219ab83a39b29232e6ed34bc389b0825170ce",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "ec0d8bdf704ff91184d4b010d0d4a730bc29252bd1dd0a55e2b101293a2acd39",
+      "reviewed_sha256": "b5daf25a3d0c216f0c6870572d48babbb9de86e1b1c31a5a27232317afc27819",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "98a7c0358999a0dc1c8a5c8aae681ac484afbe111a281208cbed57079fb23f2c",
+      "reviewed_sha256": "ea809f316e6fde8d9b16c25d5b5853e1d07c3b494dbc8689990bd86ea9044fd7",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "8fba9c6e201acc25dcc483db868038876c7d34a061a89087cfe9247f1f850d70",
+      "reviewed_sha256": "ea3059c05dcd02f9192db3438f62c14539007aa4096194222693e6d8f74c5aab",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "ab340257f41cae33b6262461cf45f3f1120e15ae7c6be1c85dbb96fdd2bfd868",
+      "reviewed_sha256": "14721f5b0a9fab4884b666b685b773510bfef4fc886226d3630c95aee87375b5",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "3cd867f9cf0d81a5ae7313bf766e8ddfab01f7f1d81b955285714579db05bd1c",
+      "reviewed_sha256": "bced2c399573dfda56af5fbe22154381424c451f953738f32f755c7ebc4bd7df",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "843f122a328658008c3c742b36c236923ad761f0e95406292fc0ff1286bdf469",
+      "reviewed_sha256": "b68c552aa0b8c02a8aab99365ca685092fa0ceb697f8f3ad5796382d4bc8a245",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "4e1b8f04a9a29f8743620b618650af044d999d63939c1a0ce03068e6fba8f587",
+      "reviewed_sha256": "c8b1b0c81e027569f363067a16cf5a575a9462f8d913213223d94f065790a4da",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "6e121a94a3a8fbe3d85107e386ff8cccacd9c5c8336554f7c7d214799a87942c",
+      "reviewed_sha256": "e971168c5304fed4f61db041e54d893cd7755c4372d673c2eb536b50d7dd2e50",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "ab921b07be5a049f1e1a76b2c294bf99add9384a0526d2a6fb6eb9ed53b0eee7",
+      "reviewed_sha256": "5fbcc1fae671139edccd95c50a88aab63f24c145bdbf50fad7b9229c17fb42a9",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "f8a65f5cfbbe647d195ad8c668954d829fe97dd8b12d9c2103da930c5f7f7cd8",
+      "reviewed_sha256": "5a3bb90000573b00f8ec02ec693411bcc5d6790c96d02bba3454393f33dfcb6f",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "374b318dc88571dace0f1ee2040aafbd9b1c30e0639b7f865b46cbcd1f1e59fe",
+      "reviewed_sha256": "d7ca48c94a73653368fb235f4999d5123241893db06c77823651461c586228b0",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "cda19721bdabaf495ff39a89ffd69f652e93aae13734aa262ebaf2e0a4e2b6e5",
+      "reviewed_sha256": "a8572359ed93c3bf7734bcce62236779fdde827d79904f3f3c3629dfb7886c29",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "73aa8179cdd0d03e366598fdbf79d6bd470637af7b1542694c7a5ed55c0034fe",
+      "reviewed_sha256": "c223b4270d01ed5f2da00e705cb90fe654a97a067540eb030d4361f43197dd99",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "247fda1f1e14cf1c2d15522e102180c3925c5dffe898e6f66846399168f91a69",
+      "reviewed_sha256": "092f869f8f4081294247c2fcaebdfe58be1c6c9c9def2872bb9c160e07b72c3b",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "621baf845546f6ca139e092896f3e572f2a87e6fd4d3ba9d7ca006562c53f102",
+      "reviewed_sha256": "8982962f9fa2ead389de54ffc946fdbeb674d0658f54a4f3df821af3825cbe5a",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "31c5e5113a55ff67c0689e7012f3f9dc69e700a7449bfa70a81ddd6d992511e6",
+      "reviewed_sha256": "ed317fe4c60938cfb307693dc8a85b3d99842f17b9c3bc19cd2b020aa856eed0",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "3ca158d4ddee66fce58c2a38da94bedd812ff8caf4a84866b880c7eb27007acc",
+      "reviewed_sha256": "ad793a2519d6c0f1717aabae5607840391ec3a8159023d47aa00446a1b67b0fd",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "022be1d240fca69967934acfbc525c08c0efe15980e89a74ece755a5efb8aa2c",
+      "reviewed_sha256": "fe5c928d3fc27f8e9c39e1a12b03b78eb864cff12bd9a5726da728eab0713329",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "c39e704884615d561d6c298b2313feeb7c33a1cbf917fa95f4f3c7c278955024",
+      "reviewed_sha256": "a14f051bf41318137aff58e1b5d370faf92ebe07ba00ef9a05c72ba820b0832f",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "167b672854be86d0983ad1f3c73109e9f1969e69c5c65932dabf29b03a678662",
+      "reviewed_sha256": "ab3429ffb9a866597f41e555da0999fe65c188054e7071029fb01b3142bf5dd9",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "ccafbea5e56382cbf0532bc310d59a3925905dccf6430c7ef0a56b39716ae210",
+      "reviewed_sha256": "830a89735f7e41f65a65d966921103524573785de6ac3fdaf12bd1f2c58f0348",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "52988ccfe171401698a99c1f3b1882d173decf387d2ca98ee5cea768fc932b31",
+      "reviewed_sha256": "96656c8e0af3d2771fb7f7653c9f0823d3448270d80271ae6cb7320296c076eb",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "213c1f72a7d3d4a1af6759c3d281bc1e17f0a156c90824e3807719a94592d131",
+      "reviewed_sha256": "a9ca743fc0afddf3cc08d1a90dde23614a3a4f1364d176c95e278409782153c6",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "61f610c06c474a65bfd3167c9f2ea1ac8365fc937448351590797f67d6a911a8",
+      "reviewed_sha256": "7908449114f250d814fedcd6873213fe9c30e731d72a87d967aac42f8450b8f5",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "3c72d027d5743801b51f84500a29f61c0e63a066e6846a5fc8d4285b5fd88a0b",
+      "reviewed_sha256": "394fc29b0deb7adc892c13fd66f2b4586b49ccb2458644a4add986df74d3b991",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "8f163d6ce8058b0915ce8a88a8c09d52ca775b2f2c8bacc145d11a394b55d516",
+      "reviewed_sha256": "ab608625830b09f3fcf89d0c46c531cf8d58c1646f08b7bede5812ac73155858",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "0cd88bb75e05d2f8fba4021376bf3388de1395e45f53cd4f74c3ad34c401b92d",
+      "reviewed_sha256": "7a54e51fa345d5b210e921315b0bee5042e9492925bace947f99148e904baaa6",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "ea27c0075b8c260a9d44bacd22d0393f06a3dfc9dd3e4d0c1ac4b4057b7e4a05",
+      "reviewed_sha256": "0e1d5094b15d4610dad5c97d8480e39d3ff0a5f00da288ace43b99b55970d0c3",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "dec9ea7d1ad608a50aef0819cf2d446b30417e877d3ea4ee58e5eff972c7c350",
+      "reviewed_sha256": "f3c4eb9fa93da28ff88423d8befd53536176ccc70ff80f2c58f46323cf22274f",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "c9909b47924656224bad0637f659b4c4d664362b364b6a147b5a3acfdff55cc0",
+      "reviewed_sha256": "e1cad3d1cc6622055dcdff94a3def8a536485887f743d7a16dfc0c714c047476",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "da85b35fd674d2976364881755af5cdb9bdac87a0a08520a5cea85c4af819e7b",
+      "reviewed_sha256": "5effd1983c57a92ca6429652b71cf7c10dee82718a19d815487a5f054d8e58b0",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "dde56600228e8aad316bf7532f2aa64848d44815199ef602019ad5403bbcdcc0",
+      "reviewed_sha256": "82bf202618d25df550d1358c47f3e773441fb80b569ead5f0d232d3f57022203",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "5ae6db7ac04f9be38bc3ea5ce34773baec2d99da08b92d3a5c25b1e01ad41182",
+      "reviewed_sha256": "e9a45022e915c32df311528a18d4b2be2e4154dd2efebbfc078de71eee635ef5",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "baa0a3681bd474ee98e753b45cbb6ab3b35c2b8961353079e7c626282ec48b8d",
+      "reviewed_sha256": "658cd748bc702acdff931838471adb511186007b810e627be2687bed35fffccb",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "b35084533b4f521a6723ad5fb71ff65f2529de3ba256699d938f74fefa1e9608",
+      "reviewed_sha256": "3918bb5ec4e73d1ed669b5a10b7a97a9666ce9f365d2d26fca4f9b150569fcf5",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "bfd9d69191d87f23bfc9e2d86b151d1a82236401339c7a846fd8db337c4d096d",
+      "reviewed_sha256": "280c2d81221029f8d897661913b10527108f18fb99203527a6ca4f84ba1dc45f",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "835ca27cdf798907daf1209f4cfdbe037f66a77b58a14a2c518a9ce9ba01203d",
+      "reviewed_sha256": "f43ebfeff9dcfde25f69a3d76583c24063f4a559c5a01e35c74e0bb06087a6d1",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "54f1b7a759fbb71b110f9148e9caf26afe4bcb5245775e637632a663a8962e65",
+      "reviewed_sha256": "45c816cadc58f37fd57f9d57308881f8386989d39382479ed05c25b90e3151bb",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "d9dbd51904e387d1505601939629cb98a3d124d97417f7c003c0286213eee8d3",
+      "reviewed_sha256": "6567f52b2dcc2ec160583bd2a50c9c6fe9d952e24aa90fee79488391743d75a6",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "bc30e1bff4efe91238eba9297c1de256aaa67e57998c9310d58fc247842cc950",
+      "reviewed_sha256": "8075f00d5b91d0dd52c512e97720d50302a520f17fd372194a5ccf32c0742059",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "2b81a47c91e33e48c95867778efa8e4dc525db018be0a1257ca506b7cfe829eb",
+      "reviewed_sha256": "b6aa308c1b5682d4d160a5deaacde0903d0a7831b1907468892612bbe96103de",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "d6d347ecfb4eee794d2dd01ea1b406ef937e167600e55e63ce23b4e3745c89a9",
+      "reviewed_sha256": "eea017275e46d35d71ef0a193d387a5125c89beace6ebd9955c1b81209c8d9fa",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "154d06a512cbd077ca56ca240971e5ac49ab403881a0d129221dd7cc321c858a",
+      "reviewed_sha256": "3700833e956c31e1b96c796f55dc84c154dc93dc383cdbea9fcd73b6b3c9118d",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "1d1eb2129dfff48370f88f1cc1c7092f38f12c2e10afcf4e164ddd9e28c9d43d",
+      "reviewed_sha256": "860df8b4a683d63941ad5074d19a93ab5323adbd90ee145974a018e9452ae32b",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "c8b5b8e0abc76984d4558b2d11ac43c4f795086c273762e4bdee9afcef474b3a",
+      "reviewed_sha256": "e5267388da64ce0f7d69045e0ec0d3b4c2cbd3724d84fe120a5c1d53591ff1ab",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "e5f3050ae2a686983a17aa18a9bb9cb6ae4272220cf741d19f04c3c5e2cb2deb",
+      "reviewed_sha256": "5903df0426c9b6ff337d4c032fd6c14f9e518e7e09ea18d8225b14f18741ef6d",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "e09ea858b34cc21ce46e77c307bb23b1bb8a03e85165106dc96a4904a498fe9e",
+      "reviewed_sha256": "665b66f1878c2926b1818ff5765931fe062f2013ba9a20ab862f86537610e5e7",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "fe4ffbb2b0b09da82eee0640eb88daadc0aa5ed2e1d2c6e6ef916874e0446763",
+      "reviewed_sha256": "44428ada309802119fd28242f444367c3997237e366e84617005403da51fb486",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "9b27f1633482e7319d44bdc1d4a9e779ecd3cf93cb42fe264a6a3dd47dff01ba",
+      "reviewed_sha256": "6fcdf2a9f81908067b2a19ab505de526ba7ab1c333df1ac36a6458e85dea62d4",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "c11d72b8c07324da2ac872c4ef855ba8a0e051bde78d1f1fe88e83560f46ca7c",
+      "reviewed_sha256": "469894315a7c227fc749fd97dbc0c1e35da111e7717b693f67f27fb2b5960f4d",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "6064720e3e247012a289f544b452a62e139009dbc1be5a39e4bcbd151894800d",
+      "reviewed_sha256": "cf6cf2d88ba521d515c901f5f034c40c1e066afee9d2f5d42b16c78d121b6db8",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "1bf4a6e817ae83f664d471fb7e1cbcaee5cc160a715cc94188d2b871c5184b3c",
+      "reviewed_sha256": "e143d72910736e32a496cd79f384769656a5a45526f27113a8df8a9613436fcc",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "561d24a5f6db0b3ed6306db02ed6411f22710ef820435b94ffeb305a862497ef",
+      "reviewed_sha256": "06ec997ba6dab917f43500aa639259edf61b0ba512ac11b54ed6f74d2aad3022",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "166ad1dd4bca985b00a77131996279366c665d161e291ff0426a920c5eb208ff",
+      "reviewed_sha256": "23362aea80601506ce79c494d3eda690c111983c74b059cea2f175d768d81f3a",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "51a8392fe348b53adb7dba08d4e6ff812316ff0458fa4adb3a0d09eca1e9818d",
+      "reviewed_sha256": "6ee914b67acdf7eacc539a9e0e51c58f5a0d546955b055009e94fe16710d07bc",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "fe45faf77e754290e73a3964ee957125414aff90ab492439f9d4d7a1affd7c14",
+      "reviewed_sha256": "6ebd7ebf7a4b2093377c1d68182dd17aa7089c5efd55a2cc93d5933a8b33e8bc",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "8fd869ebedcf6ba5496ba0388e988805c55b9beca6953a9233196c11716dd898",
+      "reviewed_sha256": "93e6edad32026e7ef2c04ee6b7d702041df18bfd69e051faaac896ef1c18bd7d",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "de42f80b9536d01919fc4f0a2d660e9055d653dcf8a6df44d2f26ba7a1a577c5",
+      "reviewed_sha256": "b9da5edbdd4958689cb6ba1234be2006bc0a40672c6c7df094d93f3c95ef4872",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "8470fb4b868c67433927180b7f885b7d149f11bfe324324a23dea854fd73e5e4",
+      "reviewed_sha256": "f2e21e9387f636b246ba2ea009f65983e53fe6fe59c3237b9e4d32bf2c32ae9a",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "46a4b2e588046367f28b0928b03cfb76b292e6f0db3b78f980be8a3b5778a402",
+      "reviewed_sha256": "7317ea99cad107f7df59a93b056c6cf729c24aadd2eb715a7a5fc24d523d5093",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "bb8057d9f1f987793d58912276151c3afe5eb1c62d92bc89019b114ef7f492d9",
+      "reviewed_sha256": "988214c695cc9034c3032ddecd4d7aae419cad14092c48caee14eee975293f55",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "7a89ae0c14c628f86ce1a0abcfc6ca5d06217c88858ada9b2d341c5108d5eec6",
+      "reviewed_sha256": "1f1c364c20a513e15ed521b8b32e929cd730c8af3e56eb95899a33e091fb6668",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "5250bc0d0df262d756798b4c82476815907acb807fc09fc4c2b33f22fe8e7f67",
+      "reviewed_sha256": "74a671e36eec7c94fe9c02aa17ba37f8b8a508098093af0ae5697b75b782730c",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "1ba36aa6213aada6e545d78ea572308452fe8f2906ce6f8cb5ca6f6c318fbe71",
+      "reviewed_sha256": "e60ddc9d8c750e5739f6683b3c61d4f0b9f92e463250569b9cde12e529c0e86e",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "ff8fc634382380dfc0102d0b9192c67c5f68ce24afd58fd614c9f018c4368842",
+      "reviewed_sha256": "039ad5d56818cb9e6dc317066e35fce01d5955e7eee3edd1ba80de13f433055f",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "562486451ba043bd2a0aec2aae4979c43665f85e92baba910a6f8ced5d49e720",
+      "reviewed_sha256": "a259aa512ffecd8ffedf6d0cec35774be579bd64edd25ed609cfdbe512b64f3e",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "e0ca200cfa47ab1e84fd58e621fce26ca3e621c9b9f9078c9259d8c3d7e1155a",
+      "reviewed_sha256": "618fd2d6c0aff26f1610f761ccff7829534adedbb69dc0786b554c5460a5a3f7",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "55a49599c58d16c1076e805881dda9b3dc13a9cfef3ba2fce6c6627280eeeb09",
+      "reviewed_sha256": "9f492a6c313dc244382d251d210fe512dd617f87017d2a96d318dd39293a917d",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "bf125bab62f87c0a40d2a8353d70558e0f058b15ce600ab470c60ca08b029ccb",
+      "reviewed_sha256": "0c55c6a32d50fb543f102f55e21cff73b49d42205ee28108ca7c2b42f6b1ad47",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "d52cd81a6880aa673e12c2febd462bf999a4c532fb8f729fc8d427afe865930d",
+      "reviewed_sha256": "284d224422b51aa1b0219af04cdfc260a663b7b3eb9dea397b2d706c3d64686c",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "c2b333b2123330b9ac909f0c1b27ec302c63f3a4adeec760e3c613ca856bc060",
+      "reviewed_sha256": "f4b774e61a1bbee3b5a4698172becf171df7eb5afe47acc0c0709b9515de8a03",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "c89991c24b6161fb9f8c09522750f5e4dd21039b1ec2c21bd9ae6a2d4db2df51",
+      "reviewed_sha256": "23a85d373f8f7d5abef327ae0faae42f1074f6e6e8642957f808b9fb8bfb4983",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/courses/player.js": {
+      "previous_sha256": "ece310167083eb1747d2994e9633e15410e34016104dbb8370f7f6fa56ee4c32",
+      "reviewed_sha256": "4e5a8ea85f39adbe2f3b9a6e81789e8fd9cef955de7b7e98a367dbd920953dca",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/index.html": {
+      "previous_sha256": "42bce56bae7abe416c51994ffef67ed6d1f0290e17f1e1cc2add56661edeafec",
+      "reviewed_sha256": "e1d71120803053dca4809f94c864af682b158a74c33f8065013891f507d5fca8",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "9ae488657b464a4ca3b95c48d7c4eb48f53474b77e0f6e199564293f1ab5b0b3",
+      "reviewed_sha256": "ca0340ac5c4a8e0e142e3791e3eb9eb2bdd14c28a583d2e07f1235255efca957",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "1f5f6ec187e5ec9675326fdf8db0d700ff4e100bafd03ad476d34cb16279c544",
+      "reviewed_sha256": "10a49bdd2fb9175a106a32f51356df80a82ffa2d4fd67d2016fbd9f77ca25e05",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "4b0aa4c733b7f1ccb3afeb95ae423cf9b14073336d85552c4c8ad5bcb90763e9",
+      "reviewed_sha256": "6f9950bd838c9ba4c7c4070eb5d93d6d5044e23ec9324786185c01b2fca0c23b",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "585825a0f11b1a78f154e1e6da59f39ad034abc77956f8013b9ded62185e386f",
+      "reviewed_sha256": "cb4483696f15b25540237b864bf0731883b0ceae52ff6cff0ac1cf305fc9f6f6",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "30b8f6b079ba1c62422527f72cbff8f1ce7873aac46636e82ee9fd6416c32e85",
+      "reviewed_sha256": "a5a3ad35069487d92dd7a4f4a2478c7c0803175c58b8cb3ae5aff61456f22eab",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "9c345529e4dd97811d7ebdfd241cfa29376907d2700f88739ccf6905f40e9d19",
+      "reviewed_sha256": "890c6ee8f48608df724f559510a873aaa65f6e05c041aa8f48b66839ea0cda89",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "9c3f0d3c5629fc2b8cd816a686ab9245b04aa6434df47f833e12498fa0ac9517",
+      "reviewed_sha256": "62e8dd95cd955394cfe72ad491361e831d6ce411be6ac6763720658a4db9aa1e",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "3c7b0d2464494736e0bd0c32d26ef4f6e9659e5a01c00c0a67d84b03e0c5ceed",
+      "reviewed_sha256": "9db945a7eaf9ef7dec19d0c2b03d166114e550f89c677e3804997aea00c2efc8",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "7d892878ab259e162b8bef2362609de0b6024a0af19b497a947c33e01adf90a0",
+      "reviewed_sha256": "a1fc87849e8de503db711b9e71fdf10d11b7c37820c601b3b82f4c58a0775682",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "aa3f3e22b477b01be85e85e527dd611f4841a1a5f9c6596630221835047f2088",
+      "reviewed_sha256": "1926921119e527f5e374687a508428eb6666b711d2b54bfb827cbf1a2a2d0d7f",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "4a57c704dd452e7392ddb854f4e605bfc83007acd2f7922a7809035720829617",
+      "reviewed_sha256": "72a9b44014747617068be34905154ff90e4e498de0f4dd085852eb4ed0662f7c",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "ffcf39521af8b609e2e5db525eaa87ee7ea3ec53bea7e8b9fef47950d235e51c",
+      "reviewed_sha256": "3e4584fffbf183f7e05b7ca38eeac0602683754e47e0205d3c2ff84b0d1acbee",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "7161f86222dc74fb09a2a0d3abacc4dd8f379aa5c9954ca8675691e11a089952",
+      "reviewed_sha256": "48a60c3061438c101795eeddc14b68189290d1a6939703c094170fbc28496c2d",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "a107230a455cf27f930c481440f36ac609ec4cc30b0de760f6e14623a0f65b29",
+      "reviewed_sha256": "46da3af497616405774b23641b88749cab8b5b75b85dc0da78f2e96e68f5b9e5",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "20f97059045135c5c602e49d3a6da9fc529c40af847a283248733e6a9296b796",
+      "reviewed_sha256": "e3df5e0c392e072c28373075c1b3f08c5f330f517909e67d23ad423377a2f1d7",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "f83c90ec4c7ab502ee0ec6ce2981be815c203320c6f18406265f12b56f810581",
+      "reviewed_sha256": "c3cd36a8cdfd4f50c29f57657fdb2abd0127c2a221c8d7bf9764c9a69cbbeb5d",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "3055a912f5d38bb46edf182d404a9ff710502223eb316ac35e41e5ff66704b02",
+      "reviewed_sha256": "f4294ba955f17b3e3997877dcc323bfd8310aff01cc402443fa1b80acb69b911",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "9a3008558f18faa9963a96c78b7c38aa73fec232a7dd722090405f8496007727",
+      "reviewed_sha256": "2a16443bef424e80eded40b67d0bbd7da312370eee3f00e6a10a3397d3eab815",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "9f2764bcc901dc1ed0bca70841051d8ba1c1c42ef136fb2f7b878620f3eefe97",
+      "reviewed_sha256": "893d28a494b036213f22cc95f25c29d745e9099fe656ad4ce8f3962b7e95d971",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "d752f21a432f1bb37bb343cd6a3561d199a65e1c555926020057cd5c95bb7951",
+      "reviewed_sha256": "b87d1d1fc53dff9ef843ed4eab741fce6685cd482abe4aaea85c31b98bceba70",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "9155089e598e71acb6d60fd679c2a63fa3cdc4b87539a84be8276f20e31870a5",
+      "reviewed_sha256": "1f3402c6660e84388e633dbe548392e9ced4548df7e2685192a939e6e2026342",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "d5e24644a4b37e391ce3cb6e5e4beee3e0c3a0507d833f42b38915864b6f2a6a",
+      "reviewed_sha256": "6860c5c355b81230f38f5760ae76be188d521a11f36238fdd2df4a037db8f17b",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "d8ec88f37e94473feea2e42375294e0a7028513f52c4af15f828f599f54bb910",
+      "reviewed_sha256": "e0923bbb2c9e2171824da8664833da912c403bc1890a91485d52342daebfe43f",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "16bfb232436e1585e14c8c6d3a2d6174c6dcf61b210212fd5bce9c3fa10c0626",
+      "reviewed_sha256": "a4ef9f364a1a167ef8969cdbf737c47234998c710cebfd65b7ff8cd14a286379",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "1e2d3d40a7a1e8f0ee97db57e8981154abd0c213f63f8cbacc2872fcb3ff314a",
+      "reviewed_sha256": "dccd5646239e7f26d848a9f45ce74aff96906f3def8026d4251050f4282e2f7b",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "099a1730efdc753056fa220bf146766cf7ccfa63d19bac4d7d2305db2a7251fc",
+      "reviewed_sha256": "56d8e8cd928868a07e9905fbd2f56f3bb16271e80b9cb944f022d8145dbc9a23",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "723ed8f10f5898d1038f73b4eb5ab81a2b5af61aa002c422f5365748c86b4231",
+      "reviewed_sha256": "353f67d12e85b28ec3cd8e9e5ae08591800061ebec2457b0e0593a4117c233b6",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "a82116ccbd2a20e38a8b55958e13b984216ee71a26e17699fc272ac067da8de1",
+      "reviewed_sha256": "58fe3f05a33faaacf2899971ee4a64209f55fdcc2956bd777ee9851b337400ea",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "8a6351b592047d700ebde8e458b0bf6c474434d1a08e3c452d08cf481e23ae51",
+      "reviewed_sha256": "511ec57d43dce0973d03bd4dbf194d165db3921698ee49d101bf7c6f4b99df81",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "736428cf1e1e178b5fb27a10079c642ce7fcd71e65bff7d968074ef3d7803ddd",
+      "reviewed_sha256": "20e95f27a2bc680324835e78e888bb3b9068cdc245a2f717eaa79f19d7de7c01",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "bb70d75beb28c62ec16a5cefccbbdf9166d95e83655601ae4e6c5e86b20308b6",
+      "reviewed_sha256": "f760c6d4e9967262c4cda7b5aa5a80c1a6acfc7b1774c693467638338312a67c",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "0e0fa226ab89648c188997369b8ea33c412d25956e2b1d32e939a1ebf4c28e45",
+      "reviewed_sha256": "bc0ae770e5200fd2eb7e8e476058a73da55c33e9e2c5df2c2294ea534aab3763",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "d46cec8b3e81906147f4ca2e268c82c0fd828699fcce2e90188e3a3a28e02c59",
+      "reviewed_sha256": "c053a5fa49f98ccddca51227ca18712ce1cd1e75a8569e657893cc316cdf11e3",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "d0b295104f71935e6acf826ca0c6d149c39755e7d263bc4fc7842287ffba4997",
+      "reviewed_sha256": "5a97210d70814814dfa0c5a876770e68f9ab088ec91889a81e5920c3131cc307",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "56ccd85f846eeef08e07310870a4d7c56379b73fabf989ab516de5d56608462c",
+      "reviewed_sha256": "9caec7682524a065cc87e1f125f60e295a7b490f21a2c53a4da956fc3c04d6fe",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "3f24dafaeef33717a5c2bceac96a12ce48e546072bcd27e9470f8a13bdba745e",
+      "reviewed_sha256": "f8b8bda485300fe77fe21eef4b41be5ff82d820937f886c5a78894306398ef2c",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "17d28e1e0708736d1790f1c5a963e0ca5ac0b6fb4aad38b68909508a5277a8f7",
+      "reviewed_sha256": "cda662ba6c0bf9068068beb9faa5f3c68f554f3365096a9da4a7d01fc85811a6",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "2b1b78e5bef070b3b95aaa58e2b8ed1dc9158809489dcfbb53c6b4c75afb697e",
+      "reviewed_sha256": "653161653a3805da65ecb16b43f39e74c1f45de9cdb1d28f8a9638cb03d58768",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "4361d8260fd7797614c8bb99e67ceae1ebbd895c8f98cabc8f22e28e0e16f680",
+      "reviewed_sha256": "7c16eb0776a160db468ffdc5644164601fa96c4f2eb3d38bbfa91188ec855ce9",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "5e264f8e13709fc7595c1e29046b67378c6b07edd1f3bac3ada959cd8d89cccc",
+      "reviewed_sha256": "5ac566a1d491643de1175405edd17cf0968cf21be8ad116ac83341e95f2ff46c",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "9d65a2d3f5e00d7e05497135d6b05d4d70f4d9f133a78e571ea2cb39a8a8e201",
+      "reviewed_sha256": "a5d9e979c1502bc9225b66b9891ab57614aaa78b4e45b9bd6fa1fcc5cd5fe851",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "96d64758bf0b0ce49d434251f0e55f55f9a8c03307aac7c227b70b03a62f5233",
+      "reviewed_sha256": "25f34727746f21b68d2ee5560ff38fb562f13bdca4ff0dbec0b0ce0bf5b00142",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "4b46dea6ef2adde3e2b3ad8d536c5802a4a372b54eb392ebcb64f02731083247",
+      "reviewed_sha256": "16aea8e3087bbd42ad6d5bfa7705c6488fc838259c9e1ce5d55d4bff78a513f8",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "931b73ace5e405e10d931139cb648eaf852196e2188e7eb63fe95c1ea94d3e3e",
+      "reviewed_sha256": "75eed4ea72cbf975d4eadb1bd1c0620a48f6b40c2ce1c44abca944776726cecc",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    },
+    "src/course/player.js": {
+      "previous_sha256": "ece310167083eb1747d2994e9633e15410e34016104dbb8370f7f6fa56ee4c32",
+      "reviewed_sha256": "4e5a8ea85f39adbe2f3b9a6e81789e8fd9cef955de7b7e98a367dbd920953dca",
+      "scope": "Complete 100% Season 3 bespoke 16:9 cinema SVG stages across all 49 courses (196 steps), achieve 100% 82-chapter live interactive engineering calculator coverage across 8 domain profiles, and add Batch 2 Agent Infra deep-dive interview questions (72 total)."
+    }
+  },
+  "review_scope": {
+    "chapters": 82,
+    "reader_mastery_claims_added": 0
+  }
+}

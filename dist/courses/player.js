@@ -2321,6 +2321,38 @@
         });
         return s;
       }
+      const cMap4 = {
+        's3-c19-': [['① 有界队列削峰', '满载早劝退防拖死', C.sky], ['② 微秒纯内存小锁', '锁外备料·升序防死锁', C.terracotta], ['③ 原子条件扣库存', 'CAS 单指令杜绝超卖', C.lavender], ['④ 对齐下游窄连接池', '线程数匹配 10 连接 ✓', C.sage]],
+        's3-c20-': [['① 识别超时未知态', '回包丢失≠扣款失败', C.danger], ['② 斩断 64× 重试风暴', '仅在最外层收敛重试', C.terracotta], ['③ 指数退避+全抖动', '打散洪峰防二次踩踏', C.sky], ['④ 唯一单号同事务', '查回执原样认领零重扣 ✓', C.sage]],
+        's3-c21-': [['① 认清 vCPU 超线程', '生产必选计算独享型', C.sky], ['② 避开突发积分悬崖', '积分耗尽跌回 20% 基线', C.danger], ['③ 剥离 CPU 与干等', '核数 = 真算工时 × QPS', C.terracotta], ['④ 核算在途并发内存', '防下游变慢撑爆客厅 ✓', C.sage]],
+        's3-c22-': [['① 六段秒表切耗时', 'DNS·握手·TLS·TTFB', C.sky], ['② 认清 502/504 说话人', '区分网关代答与后端崩', C.terracotta], ['③ 接收窗口归零背压', '慢消费端反向憋停发送', C.lavender], ['④ 保活时长上游<下游', '根治空闲断连偶发 502 ✓', C.sage]],
+        's3-c23-': [['① 块/文件/对象选型', '按延迟与共享脾气分工', C.sky], ['② 千万碎图打百兆包', '摊薄首字节请求起步税', C.terracotta], ['③ 并行 Range 拉取', '喂饱带宽配本地闪存盘', C.lavender], ['④ 不可变清单切换', '杜绝半截脏数据上线 ✓', C.sage]],
+        's3-c24-': [['① WAL 顺序预写落盘', '重启校验剔除半截坏尾', C.sky], ['② 副本同步≠数据备份', '误删表瞬间同步毁三份!', C.danger], ['③ 冷备 + 归档日志 PITR', '精准倒流至删表前一秒', C.terracotta], ['④ 定期自动还原演练', '实测行数与 RTO 达标 ✓', C.sage]],
+        's3-c25-': [['① 容器本质是受限进程', '共享宿主机内核秒启动', C.sky], ['② Namespace + cgroup', '视野眼罩配水电硬限额', C.terracotta], ['③ OverlayFS 写时复制', '百容器共享只读镜像层', C.lavender], ['④ PID 1 信号转发', '接 SIGTERM 优雅排空 ✓', C.sage]],
+        's3-c26-': [['① 节点可分配净额', '64G 扣系统守护救命垫', C.sky], ['② Requests 排座/Limits 线', '核心设相等享最高保级', C.terracotta], ['③ 拓扑打散防团灭', '副本跨机架可用区均摊', C.lavender], ['④ 污点专座与抢占', '保卫专用机不被杂活占 ✓', C.sage]],
+        's3-c27-': [['① CNI 一 Pod 一真 IP', '告别抢端口跨机直通', C.sky], ['② Readiness 绿灯接流', '未就绪自动摘出服务端点', C.terracotta], ['③ 内核哈希 + 对称回包', 'eBPF/IPVS 极速查表转发', C.lavender], ['④ NetworkPolicy 白名单', '默认全拒锁死数据库门 ✓', C.sage]],
+        's3-c28-': [['① 独立持久卷保账本', '容器异地重建数据不丢', C.sky], ['② 延迟拓扑同区绑盘', 'WaitForFirstConsumer', C.terracotta], ['③ RWO 单写者独占锁', '严防两台机器抢写写花盘', C.danger], ['④ 有状态跨机安全接管', '宁慢三分确认旧机断电 ✓', C.sage]],
+        's3-c29-': [['① 一份镜像通吃多环境', '严禁明文密钥写进代码', C.sky], ['② 避开 Env/subPath 盲区', '进程内冻结无法热更新', C.danger], ['③ ..data 软链原子翻牌', '多配置文件零撕裂热更', C.terracotta], ['④ 双钥匙四步无感换密', '新旧并行过渡零报错 ✓', C.sage]],
+        's3-c30-': [['① 分母是保底 Requests', '设太小致十倍失控狂扩!', C.danger], ['② 算清三分钟开机滞后', '提前扩容留够消积压余力', C.terracotta], ['③ 快扩救命 · 慢缩防抖', '五分钟冷却窗平抑震荡', C.sky], ['④ 严卡最大副本连接账', 'MaxPods×池上限≤库上限 ✓', C.sage]],
+        's3-c31-': [['① 拆解函数冷启动四段', '精简依赖包配预置并发', C.sky], ['② 严防热沙箱复用串号', '禁存租户隐私进全局变量', C.danger], ['③ 可见性超时 ≥ 6×耗时', '防止没跑完被重复投递', C.terracotta], ['④ 单条失败精准回执', '局部重试不拖累整批 ✓', C.sage]],
+        's3-c32-': [['① 本地事务发件箱', '改订单与记消息同生死', C.sky], ['② 落盘后手动签收 ACK', '严禁自动签收半路丢单', C.danger], ['③ 消费端幂等去重表', '封死落库与签收崩溃缝', C.terracotta], ['④ 预取限流 + 死信箱', '隔离毒丸坏消息保大盘 ✓', C.sage]],
+        's3-c33-': [['① 代码·状态·云端对账', '改资源名用 moved 防误删', C.sky], ['② 远端加密状态互斥锁', '杜绝双人并发写烂账本', C.terracotta], ['③ 漂移巡检抹平手改', '收拢控制台野生变更', C.lavender], ['④ 固化 Plan 制品+防删锁', '双人核准保护生产库 ✓', C.sage]],
+        's3-c34-': [['① 认证身份 + 归属鉴权', '逐单验主人防改号越权', C.sky], ['② 1h OIDC 短期令牌', '清退永久静态明文长密钥', C.terracotta], ['③ 顶层显式拒绝压倒一切', '一票否决锁死审计底线', C.danger], ['④ 防混淆代理+双向单测', '亲眼测出越权百分百被拒 ✓', C.sage]],
+        's3-c35-': [['① 黄金五分钟止血优先', '指挥官统口令先回滚切流', C.terracotta], ['② 竞争假设十秒证伪', '看监控先划掉一半错选项', C.sky], ['③ 舱壁隔离切除慢查询', '禁 5% 慢报表占满连接池', C.danger], ['④ 无指责复盘固护栏', '修制度门禁不甩锅个人 ✓', C.sage]]
+      };
+      const cPref = Object.keys(cMap4).find(p => key.startsWith(p));
+      if (cPref) {
+        let s = svgBox(54, 64, 932, 156, { fill: '#131715', stroke: C.border, r: 14, sw: 1.6 });
+        cMap4[cPref].forEach(([t1, t2, col], idx) => {
+          const bx = 72 + idx * 228;
+          const isFocus = idx === activeIdx || (activeIdx === 2 && idx === 3);
+          s += svgBox(bx, 84, 212, 116, { fill: isFocus ? 'rgba(237,130,84,0.12)' : '#171c19', stroke: col, r: 10, sw: isFocus ? 2.5 : 1.8 });
+          s += svgTxt(bx + 106, 118, t1, { size: 13.5, fill: col, anchor: 'middle', weight: 700 });
+          s += svgTxt(bx + 106, 158, t2, { size: 12, fill: C.ink, anchor: 'middle' });
+          if (idx < 3) s += svgArrow(bx + 214, 142, bx + 226, 142, col, 2.2);
+        });
+        return s;
+      }
       return '';
     };
     const bespokeStage = renderBespokeS3Stage();
