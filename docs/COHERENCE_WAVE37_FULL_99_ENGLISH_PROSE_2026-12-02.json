@@ -1,0 +1,3221 @@
+{
+  "reviewed_on": "2026-12-02",
+  "base_source_commit": "593331c91b3c97119cf1c9ca8757d8f09fa09f62",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE36_FULL_EN_TOC_AND_110_INTERVIEWS_2026-12-02.json": "e586059d9b20b844001dfabe66b91e7461f85fb4ed817b64b85a212378ed5fc3"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "a6fdb66668d9ab9f82964e96f1c53b405fdad1b1016253da55437afcd23ffa9a",
+      "reviewed_sha256": "093afb303a6d55dfeacca8bea5fb55a36895404a763f8c6bd0a8d566526dd5fb",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "e0adf07c6557c19b3d5767cd8d24e7e2f12e5e4c795f53b52415ca7c26913555",
+      "reviewed_sha256": "af1f973c94417a8552ef6a1b99bb412e1a7c1b20be9ce4fe9fc990fb1e894b38",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "332e882ea572be3ba4542de9f0a54f4ee47487841b5f6bc74e80b96ddf6f860e",
+      "reviewed_sha256": "21fddc6f76145ac46a725e6b35a9a9d0ffcd7ef45af3fb3f5578aceb4009210b",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "15d19777a0d058a0f3737e328b61a0c712eaf8fc8f7f21d9b3978bfd1759f826",
+      "reviewed_sha256": "a8737d8252a277c81b7d7d84ff261f79b7edd8fdaa7eb109fa2efe0e56fc180d",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "24ddc09afaaf4d1b884db1772b56b362068728d80a3cd28ba902f0429c44ac13",
+      "reviewed_sha256": "bd16048482d0cce99bafec76ce434223d435f51f025d1e356fab95c806f928ab",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "315283fabaa6d93e1b16967790b4adcc4d622867d9ae82d1cd75f543467ea6ac",
+      "reviewed_sha256": "578e72430cb1cdd08a9abf4b8e46f80cc572212b342e4670fe40e8db613643a5",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "b62c3e4609efacc92a9e3988726b48e29f44c7c6c36a92351956ccbdaebc29a6",
+      "reviewed_sha256": "00863b67eb23eb11835a9fe35da54ab3d80b84402583456deda49f2b7b50fe9f",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "ea211e3a582be384f9ee6d46408512dc36d64d4cbec043ff95cceb55a48dae89",
+      "reviewed_sha256": "b7da5ef400446d1e9113339c552cd2692ca47a9647a8bf58d5a9fea74eab305c",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "e5b6514c9aaaee0c4e5c784ea1ed7a06bbc621a2333a7c5db7d5d90bebe1e403",
+      "reviewed_sha256": "5c9d540b66fc353dfdb36a6e949045fbaf0f7d6a3292f5094890b95243445ec9",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "b9ab1f58e38957c238f8cb8329c95d47011c6c5c1b7a8147031a777214bcfa22",
+      "reviewed_sha256": "b6449e383b1c1b664c7cbd89e2c624817d445603b36d83282bb6380e0fcf569e",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "75e0caf488154b1e9c8396500965b96dbe83787dd89315a56d620bf8578268b9",
+      "reviewed_sha256": "515f527e466875da3f5d1763f741228e5d18e663c7798bc786978f683d280750",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "c47e33f4759dde14d4d4b28cc30d97909112dbc5dc02a9866e1f894bb480b191",
+      "reviewed_sha256": "82848ce9e8781a5dd34f09c290efe8c8d0bf6c7ebdc80eaec69cd6874b5c4bab",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "4445b4802b4fce72f38044f4efd600c695e9d15f3adfa60a356c893fab2a508c",
+      "reviewed_sha256": "62d25f2f3dd8b30da61f5dc386621d818a396e619d273303506fd45c1c7db56a",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "cb4b2cb1e8842fa02d193972ff5275edfaf1f56e55df6e5c4ddb01a6ea97f6cf",
+      "reviewed_sha256": "59f1abb1fb6da656052ff316f1032a6fbfb3a51ac0cdd706373cabe26c5f879c",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "a07e73563d51d44076e47f02190b34dcb013229b7af6b4af817ba37031526ffb",
+      "reviewed_sha256": "a55c980211466ea4d9234f947c816cbfbd3c66312f03ce3ec5a180ea9e37872c",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "b33ad1da3ea82c0d6a7b46096f2dc7b97920e1b951083de836cbe71fee41e8c2",
+      "reviewed_sha256": "9b5a3aeee9b4da3300991c6a7514bb6788e4b3db5795d3518869945d3cca2ff7",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "703825d037d492d8358b895db17159a0334d995d3f529e3555522ca747454f9a",
+      "reviewed_sha256": "c22c2d041db46dae065cbba470672c9762a3d1e82d9da401f37842ba5b174f40",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "f2649d2ffd4f7d08dd0e4d6af3dfe6db1c8c614df0c8dd0319c8e72e2355fbc7",
+      "reviewed_sha256": "4a84caef125c7b6132c8f4f1ec5e06c78bcb3c8aa03807e8e17b559b5350d6fa",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "00c715f893cacd4b3f07c11baf8136591f9a8ceb585aea7bce65ca87856d74e6",
+      "reviewed_sha256": "f2585ab7049119c54de32fa5a6f18f44662fd92d710b3468192cbaf839f4af09",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "815f56ba98e60ba491a18852fb8f03a466ff61dfac6b449e10e3edee3779bb68",
+      "reviewed_sha256": "fc0f0e2306e77df96d483f635d1cf9d9f2966029b8af092d90ea5378efda0652",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "070eb7435d27cac590766430d3f1644a81406ab73e380e1d91230e04f840416d",
+      "reviewed_sha256": "6b9bd7c67200f5e5f2285a958ec9c19a3aa5120e294dd3968e0975aad7da1c3e",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "520dbc1e721c0bce337c4bb9c3236348da15d29d664a8b54436fb061fcca0a57",
+      "reviewed_sha256": "12945bd1d9aa32ccf7a2fa7501b4c443042c93de39d2a3b5d3e1723e2504eb86",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "28fd57bdd0ed416695af67f3c09c2e7f183b81c86c980fe56aa626321be5d222",
+      "reviewed_sha256": "9801cdebf264344e8ebc41d9d34398880da4f9f24d19ecbbbd4d09cf8722ad7d",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "0f72baecb82fcb1f44dd40eb14858c0ff043f010e4ed87792e103fc6a73a7efb",
+      "reviewed_sha256": "f994ccb60fdc2dbd7693f12ebd99beb2c8cb1aee36baca85bcf6904ef4c51e60",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "f90b51d042b150ca2fd2c5b040cc7f001c5ef22712126a9fbe7358e9216ce034",
+      "reviewed_sha256": "9308d16c0d1bdba6c3b8edaeabc261ea4c4ff6d62bead0e1b8383007809fe99e",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "9b811c23eac66fe1aed04d90f50bf39f548f7a5589fb46597d29fe1f78f2ff4c",
+      "reviewed_sha256": "51d448d4c70f8c95011c6b706a5f477988f34b12994db5b703572e57f3f0d4c4",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "adaf281088ab5ae06e624e4efc3d37998b0530d66500a41da7989d9280ded4a4",
+      "reviewed_sha256": "33e41f0b8631b07af078426d9477a1d418a934d7db8cbcef91c73291e50aa8b9",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "7cd22c7f10cada753d63e69e2f31eec67d5554a8d12b837eb35fd48f58ed7288",
+      "reviewed_sha256": "d9fde9c891f61be416ff8a78e311cd8036bdacc2439de7ccd05d30e67198de54",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "e16462fdf4b5becde3545dfc20c97984a376c7d07b2b8d784f0ff4ed082b7d99",
+      "reviewed_sha256": "7c17b48a727febc64f09242d44f587b99ead25b78f4d0f2449f250306bd9c46b",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "43339e434c0578c4eb67a50bda59417a8e00c9483e704f474aad1b81cda9af15",
+      "reviewed_sha256": "912087b87611616bee9d4dd3cd4531a319c144889ddbf8a507a0f0d7187b9165",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "8c613343262418edb4efc280e3cd12d42f2f3def96b2fdfd6d6f815573904575",
+      "reviewed_sha256": "b977504e2702e6dbca5dbbe42ca3c505631481751e3f682ad3807c2bce204358",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "148356c242d33aafd17b5e1ce93a2431bef26b6b81023b109ad27c845cfb88ab",
+      "reviewed_sha256": "eb3473be9ba62cd17445ebfd86f8c62d3967287632f656cc6620fb2e735c3384",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "d2aeaf0ec108cc97c747d84dfb7557d6f79e9e3dba45461081bdcff17b3b8c3a",
+      "reviewed_sha256": "70f43aeb99b03a2b201f5ab58da6c9e282d8fb4b87ca4efecade39c97fb4e234",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "6cf8d91606975bc7d892a424df01fa9096e9ea8d21e64291c4381920a456309b",
+      "reviewed_sha256": "ba1ab4e4178c87a0f8c85676f37f76e0590acfa2baf44ac20c2ea2cdd1649614",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "2968c91b8c3292bfb4a7c486b44dc3ab0ac07006ee3753e434479c4513fa504c",
+      "reviewed_sha256": "e7698203d47f17ccf3c30ac225b6a6e32be344a4c53f18426349347ad4173071",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "ff694844fe83935f2d073ed2f9d6b470615e6d2ecb18484808fbbdbf95d1e683",
+      "reviewed_sha256": "5877f11e63183a50acf86a5918848331050c42f2a451c19d26cdbcda15d992cc",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "0b7c9a4c9de94c30b2db899e64ec49ea2c5d0c2aa4bb65606d6e2c1e2f1e496c",
+      "reviewed_sha256": "d5ed86ec220ef18d5fecefcaa41a83ef6f4b4faff72092b93f272b04f947691e",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "1f9737e8b29a0bf54119c8f08845d3cd4cc32d116637b9ea1324a8a218d0f14a",
+      "reviewed_sha256": "bcd4f4f55bfdd4ac94c8bd9f89fbffc364c740f9cfdd63a141c027e5edcf88f0",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "a20fc6ee04991d250477ff4ceac07285f4a64ce6f58bb0382496a86e56019ec4",
+      "reviewed_sha256": "d3c466c84870eea046ff4212b94c529cebd39ad48a600a851213d94a66f19c34",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "5b3b5e1aab4ab2d0eace1bea3ff95169211e7602fce2efdc660dd53a20cb01f2",
+      "reviewed_sha256": "e50dd782e615fc80d5146f464d52f3871c2e8be01595233d790e8a38dddae535",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "32702607aff550394211f30a358922ff7cad2257435956b2a9f4b1378c23d8d7",
+      "reviewed_sha256": "9bb99ce1e3b20d5f132936238d16f5085919bb42fe273d2212d58f47b6591717",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "9a96fc9304f76fc1094a56c8e43ff4f3f4df8ab4141c2602f53711c4440f829b",
+      "reviewed_sha256": "2dec71fc2259b5375d12562e4d0be4d348647c7f7e5083b3720e525f90d3e96a",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "0b0ddf961d5a3eacc4dc4c8e28d54dd8d10589ea8e1daec3906193eda6a3e723",
+      "reviewed_sha256": "cd68de180b1c3a8e05a84da98b59eabf36813343402d8fdf6db462f4c60a4370",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "6c7fc49a49507aa690d3ddd876f1affa94dce5666cfd4d7704caaff245190a8b",
+      "reviewed_sha256": "f7160ec1328e2c180032815e32fe835df827fad4a767ddc4e3926177e0c14d3b",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "949a3e7bb924b3864375ce7bbea5320cdf30e2c68ad41fb5f142d3de60e8ae50",
+      "reviewed_sha256": "25669903b497997be10adf18754e5d259c328e5c4422d3a6a29954cd384e5e30",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "fe46bc0087feefce5666f8707b1c22c94094661294ac710fe48f3604aa4182ee",
+      "reviewed_sha256": "ea7c4879d61d7ed7f3150646376313ab580ae5c7379113dd7358993731a09574",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "f2ab37574096e1f0d03fa079f94b9ae2304fbc28b1029606d60b89effada8fc2",
+      "reviewed_sha256": "95a6769394a58b2399f8c52d5a6ac2dd3ac7aa98e8ba0cb3229efb8ec247669e",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "862935067e093d1289f48357dc1f32de6d742de5cf8cb0bc7b34bf525454bc56",
+      "reviewed_sha256": "44cc23482a9d1792efef77e183ae94e33a3ee286c585d4e7032f705f9620f064",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "93faaa9c245362dc4341cba9ae467b9563814f55721501c416c34eb07881ae05",
+      "reviewed_sha256": "db8bfecf715195155e9b85a591f559ddc5a248b739c75fb006bacbb816a96a6c",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "1cfb04fadfc0dee51aaa39f7795d001ec13dfbad72b88e180d5ac113d8b164a0",
+      "reviewed_sha256": "de781e4b871ede3b4284f227177e1f0b962a816cba7cde4a38640a5234dab1b9",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "b6b649d6d82509b8af544b232bb9287ef3976e0e0b1efb5cefcfc292abccf120",
+      "reviewed_sha256": "7ddf5bbe5377ee374920c10cd542ed0e169caa7668d2c646b2870b90b4d91191",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "81d1e403bfb5aa93299e2672a6b490bdaa726c27c103f3e0ab16c986ab69f52f",
+      "reviewed_sha256": "d7fd0a3a71e7e7873ca8e90dac51cacf0c40a41f2016fdf4f4c67e8c0a6a9bad",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "c19b05e538bc3c0da57ec830acd79f7c357397bfe62884c8ab3efe33cfefacb6",
+      "reviewed_sha256": "fc03f18c76db4166d93c8ea6c910c514ef30ce1245b04a7e8c6e2f5172f10227",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "122737e19fdb154e8134a9b8ca886333d19055b8561fea9825e9f89babce60dc",
+      "reviewed_sha256": "c3b5bc7d1c21adb3124fb72e6a844e6c079e0b7c03f6eaaecbc1a7d0d83a686f",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "1330fe83d6030283f21e5aae254947a03d81e913630e6f5c1e09f249bfcd8fa9",
+      "reviewed_sha256": "951ed21f90ba19293526c7c06fd902d7c32984db4ca0a9d25676c1e2dfe5293a",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "ea8ccf9949de5c4001f65e7404a4f5cd7083fff4badcc9c078488dc511fafb02",
+      "reviewed_sha256": "35be45a330da765cbadab6e58c94b2bc78ddd21cd7dd4d686fdf9c46de1ebe02",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "b9dc6828679c22827c10b53b717d4ed7e1cafb69a323b82396934e9eabec2378",
+      "reviewed_sha256": "e31137fd25a24cbde404f45cc8ca40a774e9c1461ce00e037d4ae79676beaabf",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "0651c991e3a1f82f295f2e291d20b047852c524d268934f085b3541c3af94ab8",
+      "reviewed_sha256": "5acaa06b785fc79450a5fe6710382e120150da7015f32edf5586b87de0bfa01b",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "d67c25260d6699fb4d9f8b4d1da955c79af50ba2b4b64e6daba28a2352a618f3",
+      "reviewed_sha256": "e6575d46201f36c5aa36de346214645df7f75de114e2ae7e7ffbd9b5dbc1164b",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "0acf7dbc5c28d8033b13d1e15f8e3070075a7784e81287e56df06c509d4d911d",
+      "reviewed_sha256": "422cc38b8403ff3feea7507158be5d1e2304b09ae5471ffb844bad4cf67947a9",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "e6f40d01af6ea9a1b63931b4d473ce722a8bc351b06ec433f157c94cd5cddc67",
+      "reviewed_sha256": "3417eb7026447846450bbee3ac3bbe96714e5329fbcb7df278c511687bc050bd",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "d190e7868b6fbaa52ea98f5569140b7e616c33f3f849702ef519963278db5bdd",
+      "reviewed_sha256": "03394796377b8f8ab5ae8a17421e639d4b257cb9f27a23b909e873e22b1514fb",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "6d463e2188c610475660f0d078621b234909fec38443600c4007889511b89749",
+      "reviewed_sha256": "e8326d88420724cb8efd069ee7d87466a71d80487779c11b75fdc7ecfa4c9510",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "ac659843059388afe29dcaf446c6d2e51203c083f173e5e10b36562fc89e94b5",
+      "reviewed_sha256": "4ff15ee967e1e5c6fb44afbbb22a9f1357d576f2ba33eb12cda34b9039f59763",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "74b38cbb3fa7e5024813ebede3c66674a66725c2ee088fd3f7baf48f2e7218cd",
+      "reviewed_sha256": "c7418ba71592be8fe357c0833ad1b46dcc52f0fcab30bfb70a6c225449abfa33",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "4e59b101a15c7ca93abe4a40c9983f96d64ce7354fd969fd6ce21bbdee0e8331",
+      "reviewed_sha256": "9b4da4e27408b345ffb08f9c2045c15abc79a89b57b3b6fae02612ad005371f1",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "7e9a175a4122a81cfa95169898cc155eb152392a151a6a1badac79248564954c",
+      "reviewed_sha256": "94e48b8edca57af1aba724424b1197e4720f80e598a76fbd4f2c9920280db168",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "b5aaab991829d9fdf2a031074a0f58d47563142371e39c006cf173b6c00134bd",
+      "reviewed_sha256": "2b9c4da2a99d3945212a4a6242637af3e70abfeb56981909258af1416b8836a9",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "7459099933f966b1fa5e909b478badbef972e1b7ac6b3e466497df95f67f06a4",
+      "reviewed_sha256": "383878040377a7bea70824056dff425464424d2d4c5a6443c413a1b80dce5011",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "1ca67ff174b2771f5975926ab55f2b572ff0126daa47c29521035dc2aff91cb0",
+      "reviewed_sha256": "216367b2464e46438607be2d23b3f09bcf9f18be5ca45afdc08701c05cf285a7",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "a13d2ecc7eafb3e4b0be2189f2aa98a7048694282ee657cc2ce5983286c42860",
+      "reviewed_sha256": "5022753b080a503a09c23c032c2e18e50da3b8cc58edaabf590464ae5841bff6",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "f7070e8216c208e0f43313c6b178a729880760dae5378488aff12eeb6d380e33",
+      "reviewed_sha256": "bc8c1ec7fb2a722269227f91b472594d0a972d2bf4a0cc435db3709b6303b9bb",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "40ec35fc59d77faeac37185be6f4240d4b6e4142107ce8ac1aa4704f89cca70c",
+      "reviewed_sha256": "c9852128f5b062f17d98bce87086cb6b2ab58194cdf89711f66ad311a4d3df1e",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "b6726509578b1e72afe5c4263f3d1a4bfe46c32199ea9c396f646c5bd2de42a2",
+      "reviewed_sha256": "589bffbea35017cf3afd90be33ca3e3a4f18181c4c01b25818a2f8bab64b1149",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "bc81784d0ef8f511d3e80ebf786bd3894b2b63aa0583ff4fe470ef24325c63ce",
+      "reviewed_sha256": "c960dc1d0f3a303a3d9250322d004f10398ef4c18f3c28c6707bf4eae00a2e16",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "b8a0584aa4bdfd6f835934e96757dc9e4a552cdcb6af50035780619defbde757",
+      "reviewed_sha256": "50de6cc33d2a1e34381ed69b9cd2c0a28631e2cc3558ce0daafb57650d7e1a26",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "fed4f38c7b56279f3b1d03ee088409551cd87238569782c688719d16d242e352",
+      "reviewed_sha256": "b3faaa5f677b7d4b48f50ac7de07b41121aeeacfb436ae9ed06e2a19db7f3636",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "e5246850bd205da15bf3e6ed7e19fa1c676d07ece24173c1c1bc765627b09c3d",
+      "reviewed_sha256": "79733a2b5319c093256bfcd68301b4ca402040ca853d0ad5858220111a562d25",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "a2eea8779c86d0c8a62672d74babf2f883854c494e49a8e51bfdb9d211a25603",
+      "reviewed_sha256": "24cebd41ef2bba190ddc8c65e84bc177adcc8319fd445ef1785ec09afbf30860",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "68b37491ab85d265c3e96d2b70f15ec06ed23455312bb9427ab37206c5a6c3c3",
+      "reviewed_sha256": "3ec4a9559883e92f72ea28ff03a8dbb759aeeb8f0fd7f358e1d2812ca2e766d2",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "0e459bbd582ad61aa12817ff062c5cd877f414d3ba3f124efab0c2b41b8d69e4",
+      "reviewed_sha256": "9525db8c5996e0018b3a1f62d2ab9ac8aea9d653a4c1c5a466d21581683e44e8",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "335f0462ad4359fefeafa5604d878b5bfc0b873fca23789fe19653ecaa9ff29e",
+      "reviewed_sha256": "a859a57346a3d12d3d6b17ce492717efc1ba7c4c066ea14d7e2c7510618f906c",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "d87285741e61c0081b3fc00e0d14fae96541d71c8cc29640fd105a3798728cbd",
+      "reviewed_sha256": "27ffa67f959c94701c1a4f9699351dab38948e627258880bf7448e12a8c73c5f",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "a1d6ed8e916c2cde91bf2ae60b6f6a953736ca0f4c7faad3f0da9c11471ef192",
+      "reviewed_sha256": "54ea8998b02e302879fb329b59d8dc443841df1bdb3436ff19ba336e864b93ee",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "8c26287d9c041b4d84900ed0cfb19348c956a2d96d3aaac66cb469d606a49a17",
+      "reviewed_sha256": "cdbd9f0b4e48b92e3cbb3e46eacf1765c695471c18710d85eb67b668b7986380",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "d54d78bd3472926103d2dd5214a573d37ba70d6642140afcdfd2ebadf0d6f3fd",
+      "reviewed_sha256": "48291dc54c19cfbbaee7841b95a86b8cf080c0843af75219bb2dbf7ee57f6b11",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "e4dcc247c3c39a736cf534ddef162d646f8f40c263c9ca7617c7f3a4b06d2f8f",
+      "reviewed_sha256": "596885cf4027016d0880659fc822ec18c931588634298df0f877de5cf98e87d7",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "1b78fdd11632f214d0e7b18692e451a88cb5fe02e9e790acb3e173b1cdd5d967",
+      "reviewed_sha256": "6d0778b026d2c37a9922f259434940322d366507c136caafbb9d1aa8fcb0a451",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "991a528d45d0ff349bf5f6ff3e88ea581b382340b6ed030d7375f8d91c026c2c",
+      "reviewed_sha256": "5c3c5f69d9a43fcc3936caf8ba56265c65ea95b48af07c40faaa8e9db2b9093c",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "1a01de7ef9b036721166f1ad6eec34b92d32cb8a645d3308f14cde303be17239",
+      "reviewed_sha256": "799721e2bfe306be3adf8a5edd5cec7be2b66a47d6c1f9b520b1caa8df8a5a1e",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "d6cc8ddca658146aa5f9af54a5a0519bad2a86cbca6f48dd710b774df670fba8",
+      "reviewed_sha256": "6877487512b0b1a1811eb7d285986bd3b2cbd46596a8825269335815c651799e",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "cb6ef875bf902955b7a96a3514773c7f31630c5bc4b7c0fa540cfbd0f4d1d276",
+      "reviewed_sha256": "e5995cc941946285f411cdfb8e36b15604afe1a9bf30b95d5a12dff9fc3b38b9",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "91d6ce9fc1ddf3572d9255b2df3f32eab33a3cb5905d6dc6d29816ef72728daa",
+      "reviewed_sha256": "70ef3eead675aceac0d1efbd7b05bafaabfbfa2135e4d0e8403054c6e388b932",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "7ecac05ab1808576672e87f74e82b6b9ccd3f30ed7f79b020ff58f2115869bac",
+      "reviewed_sha256": "c33a613e32c1c7e1051ce0b1e2609c07fb7ad793f6235fb88ff665da9e33dc59",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "e7704b8f2be08e2de5af0bf59daa787b315edd120002db6a12edd80be7fffaec",
+      "reviewed_sha256": "e1f215fc23c2e4f7de63cfc8295628b1c169ce89091acf3db0d01a4505d6165c",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "5f60611d013a844edd057774f87b9055c09ce9ca8166021caa94a34543942e0e",
+      "reviewed_sha256": "ff731d1f015e0c0af1fd19fef4c7559467e16a47d8dcc422bdebe61660609ad3",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "5f6b7074be74cd51cade5c9886d720088bc6ab78fb3ca376c618c70b9647c152",
+      "reviewed_sha256": "5629f19505e85d60496edc7280088f234f9d5289418c45c380cdfc21ec8094b5",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "4cf02fc5a022c163b8cf08c33c5cfd3be8ca51ea69d3f5ac9c7960b66a1979ff",
+      "reviewed_sha256": "8a0d2871e1b06251274400278493d6e96b6f2b75d78115238494fddbb6d06867",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "7471acd73cbbd7cba83dbf24f6fb514e1993343b2488f1d359700c14df53f018",
+      "reviewed_sha256": "f0d43bf7677a539d7e850100326a8950ebf629317bc44214161bc1dcf6158e3b",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "12bf9272f94d815f8daba8d3fe464f748cc1afb35bc83f8533d965c82a9c6b64",
+      "reviewed_sha256": "10752bfaef6f0a583249105d5c08f259f2cd6882af49745167d159c875c47412",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/i18n-en-editions.js": {
+      "previous_sha256": "06133d5f632970b4f6d6262dcd73cb69157e4478cfd01bcc34f43291f39d1ac4",
+      "reviewed_sha256": "0c754d3ff4d0ce5dbf17afc4880ff0500dd1c64c9eb6b6df88ab146907ca0171",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/index.html": {
+      "previous_sha256": "7afd47b82e33e51b3d3de5eeb375a5cac2d7f6a6f1fc112ff36209f47dad942f",
+      "reviewed_sha256": "5ec09506d245725374a50f13d42b450f92c96b3189e1f2b91e7e4676d79ca331",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "ae44d1ee3e1061c6cc2cd73a6321eb89ad8c0ccd647a1d1341286f95154af1cd",
+      "reviewed_sha256": "a25a399220477ded9dab983bb80fcee31e0f7835a4a6a214519a752ef39e95c5",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "63c91d0ee6542a4148adc984b12682a308cff260f64dcfe51742296934827f95",
+      "reviewed_sha256": "75c77c80df67d32628e1298cdcde8d7ad9c447e51c345d77dec80315ff13667d",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "88042cd1fc48dc8ca0a1de1927d77a0760433ebe74bb5ee2479c8ff5c3317662",
+      "reviewed_sha256": "1da46e56e5820ba6c1f06562719ec82a06f7d3385ed21b49c1aa3cc026d70ed2",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "6ebaee8e27e4fd9dd0d47fd9c7a3d242b0e64db81609c861f90ca31f8e2fac33",
+      "reviewed_sha256": "58fa0f298d3b0bee4f7f27b3c88d4c2edc1d194bffeac560a8b71af0512ecfdc",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "a2b2fa3af6a937437e862d6e2f4df57c2999dabfa16303f1ec725be4b67ecb6a",
+      "reviewed_sha256": "c67df8642a6e787d26f9e45497e2857d5cee35ee6586bc22d7b5d82272980cd5",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "6026e5d58320bca3605ac52f39121e7e42ef50e2510e522dcb46f100330fceae",
+      "reviewed_sha256": "2407441faf025672a550f8ac2618d87aacf7f1fb00b051d1c7ff3a4bf453a826",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "2a9833a9c5b0be75ed6b0518b241c7471088feb5ba1450e8a0997b750305fdcc",
+      "reviewed_sha256": "959e52bfc4fd2c0d0d0f97fe4b8429bd03586c8739ba2a9217cfe9402e42ed11",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "a357b63cbbaffe7a5363033a9cfaa01a784fbc5accc0ea2b4ee4172fb4742b31",
+      "reviewed_sha256": "baa2181a1c6eb2e1c95c18462fa81e805ce1ceec86fb88f1bdb1bbb450bebf45",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "35c940d47c3ebfab782eb5ea30578e716ba11b5a4215fc9f01766907926ed721",
+      "reviewed_sha256": "59db1b38aba59c21844fa2ea13adfc760d9d89375250cf5b543dfae7a53e32de",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "568281b34206d8d3d1b5e214834e10a96ed7fef49c01f2fe5729adc781f611cc",
+      "reviewed_sha256": "526b794542f16119d1ed9e6b5854ff6224a8d8e43196f487f85cacdc5f2e2fc7",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "ea559d2658c74cd6389cd0378e6b8f472a2e9c926cb4b6f704ca8c9d1b19e30e",
+      "reviewed_sha256": "5ac6c98ef4b754009fff5bf6b7f0fedcccfd81c0a85b96de29d2c58ce450c05c",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "40424993b492a1066f6510619be8d5633c54ece2b2fcece04cd0b6983a301549",
+      "reviewed_sha256": "5e481cde30459486e898987ca16ece49a71837bd2f02b3b198031c01c6185293",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "9a4d72c191cfba17d9cf9cacf87d5355f9793e5d8b9340cd5bc5a221d7552ca0",
+      "reviewed_sha256": "ac150f2db55a4e09906c0a2d8d8d77293bbcf1e48bf807242dcfb31293f24e64",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "21c98665f9fe270c4694522a11218912df7aadb69f9f045605eb4766909ba445",
+      "reviewed_sha256": "20977899b7f56d28a0ace13bdc76ffabd68a4fd60a2695f60550c4b0c7e3334f",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "7d67d5085c2e6e21a9a52281035d133872598831ad13a1b44a1df5470353a6ab",
+      "reviewed_sha256": "329248e9f5b25a99f854ebb75150f90bf53ab75c23e39ddfeeb09229d734da2b",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "bab85d2ca9eb0da30074d6d6e909358a84fe0eefca11560539cd353be51920ce",
+      "reviewed_sha256": "ba99d45d30e611a66bb527c17193a964789b4d3940743f58830ca37c1bfe9f72",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "fbedab522c6ff9a8f9b62634ded2b5190e7c9b797009edde87c3fb7cab0e9dc5",
+      "reviewed_sha256": "7210d37342f901b77320031ae7ea8799036b428049ea66611ad0755f40211797",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "9e818ac07e34031975cd67571da78a7c38aace51c6a9f44059df34251f261b7f",
+      "reviewed_sha256": "cd0e145979023bff0b00de595a1d569dac4710d832445035e8c83fa195e43768",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "e91f23589599e9c0c3787e916a7614f076f04f1cb2168ae2ef923a40aa2b0488",
+      "reviewed_sha256": "6b0e8735ba9642937edc306da0b33b019dd2fc7cd174ee709c6038189182ef56",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "b3934fa6776bc41b729405afe1681b6a443ac02aba0f3e3597abffcb9837503c",
+      "reviewed_sha256": "c00f55725f645d5c23b89e58c74b00d44d7ca5a191b153cd1a7adba205943fd6",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "beee3fcb1969d4bf0f42e2011e1165b233bec00a52936dd5c0c1fca3ebee1c69",
+      "reviewed_sha256": "bea1a9ecc1aba278578fd02072d81f5cacc20a613d89ff6e507317c04ed5ca73",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "5b4c0f1abae88e85d4d873ad33b7393a41f81e3512f833866876f6c33bc499de",
+      "reviewed_sha256": "01c4ffcc42a1498fd95b161977a2bb11ce6387435ac04167b3020857a0d9db92",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "6d3bbf336f5f8d5b3b4bc5a0736b689ec265aa852fbea3077a5780775b233b4c",
+      "reviewed_sha256": "e17051b5f7a12b3185689a2955aff7c1f350d1bed387b88c07364a13cbe9e7bf",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "19de0940abdb7c7d5171f338913a6c391e52dfc8c3636f324fe6a7f000b2f073",
+      "reviewed_sha256": "b32475d3914206d83d0414e09a20c5f3b30ab3427f0a9b2b1c5615d44b7d634a",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "50f96481df6997a2b8c884d020357c8e4008308e8eb8bf406bc1d2a7931f7bcf",
+      "reviewed_sha256": "af1d113bb1838f0c82c2b5755d736d7b9c9124ff7d2c413061bde95d07e44628",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "3759087386f0fc808da811cab24661fa5af0bce18cfbc4b883dd63cfc94858d4",
+      "reviewed_sha256": "14f443ad23600e807ff8ab9e4a0683498a6447f3080ffc3954b4e06e621f2619",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "1b24981f49b508d0a6c0bb67593b00ad80f4da684bb0d8343527701186a823fa",
+      "reviewed_sha256": "765f348f1a0cfeec22bcc210e239066cb12139a9bf78c9945007d17036c85d75",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/reading-comfort.css": {
+      "previous_sha256": "5bed2865cc5bf1f795707e75d0e82a5406aed7217e7f27c800085dc30c86507b",
+      "reviewed_sha256": "9be03afd0377c8ed5d8e3ab45792dc6a1fa36519db90747e8072b6a0001a7836",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "adc3856daac9976f339873f555a351bbaa60888503c5589688127e00c553008f",
+      "reviewed_sha256": "5186209ddafed82b1b9711e8fb889079cffaadd6f07d4b0b7167cb226056253c",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "6a6f155a8e0a7f45941f3954f095c141244f1800ed766151ede694ef143d8bfd",
+      "reviewed_sha256": "18001d034cfa8f262995a54740ee80fe6dd01703d107acac5fdb37ae64110219",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "f7f564a2072e8d1d8ed40762eb8c101609141f1deedc7927ce9e744b73356225",
+      "reviewed_sha256": "7f9dfe51f26cbb3eb32fe2403549b355088132e3871c1c4823c45c9e69b4ad3f",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "9de967f530503ef1c00840e935aed7bb21b86338b3d72ce4351d0e5fbed22838",
+      "reviewed_sha256": "7a7a0ec92882006aefe2ce04abe46ebe0e90cc62980771913f61a830169279ec",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "caa9ab8dd99c2287dbe34ea3934f561132a74d41351982a2d0a86a655fb47af6",
+      "reviewed_sha256": "74231d8185818d38557dd20bfecfb41c27e4e2799f9025326e0ea05f70e5dd08",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "027c9509562271450185ec65a7b2362b42a116519f18f3b99fd1f4843d60aa3c",
+      "reviewed_sha256": "baafb332d7e3ca9c0f269fb688ebd1d9030235407f864f8b14ff2fa5c10e5bd2",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "835f6455fb3129e21da15d2fe92c4bb28844874e28a3024a6153c8df8a2491b6",
+      "reviewed_sha256": "83d36b61db7b131ccdf48e1ba6074e969d6b175cbeddb331471920411f4eaceb",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "ea91b00b84532460b110b34cac7f2ea3412d551d0ef8dbbdf6899c29d4320ad6",
+      "reviewed_sha256": "dd46096d9edec624fbb489f96a6451cbf77c3cf08615ab60b4cef48d8787dca9",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "972c2314d1e8f2e23a696fcbc4ccf270e13c59f81b8120e4f8019d258b23289e",
+      "reviewed_sha256": "847493d70c2ee35c9f86389f38cefb79cf83fee6fec3e3f65fd151dae7441962",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "1398cbc99b57f089501046bd4671e6eff340c3c2e91edbad4192c1bc25fb8280",
+      "reviewed_sha256": "1b2fa8359f6b3cf5ab1ac55fc53b8d74bbd899d189b50e8e9a912df125b8de57",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "0571d974111ab5864c20b45740d0c624940ef7678082155a15a911fcac23c0de",
+      "reviewed_sha256": "b1c54aea0bb6473d9c49baac2c1738a4f59d125aa17cfadbadb17081de933bf8",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "a68df37b5c905aca03cb792956dedb8d5d82852f52e7acf66700622fb5469423",
+      "reviewed_sha256": "788e431041cd7722e9866007a41dd18d57aaf94b1a63a13bf4298ded7717c608",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "6294dd96c3a4b68c6a1eb09631b3ec928d23823b575d24294a72314fc440e6d8",
+      "reviewed_sha256": "ae3c85de10241048c44ad885d6fe4ea85fc816c06a187838489194c00b286167",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "3ec0ee61bdf5d5222d4601fd892601ddc63748387b933b2e8e1e9b79ee4b5268",
+      "reviewed_sha256": "280de9a2bf1c653449b2dbeb2dc6655ef6e1f4b4201ceeb006ec4e51fccdb90f",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "35549cf619f3b2c97fe1d586348d98c5e79d26a947812833fa1026cbbb86b84f",
+      "reviewed_sha256": "bc2f18ba1f1f93a964d35ae1d1f1022bcf8c64492af1089a6568f53512b2708c",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "accc2330f7b5015405e68facad4ea2c54cd1f14d0ec0cb82742963e2dbf992a4",
+      "reviewed_sha256": "f258853d763a020ee6a2d0c6845ddf7502fe50a03281507633ec6270a6aeec5d",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "scripts/check-bilingual-i18n.cjs": {
+      "previous_sha256": "b30f0bd42d894f02682cef9e3d754ab07d75f6c58dcace9fe5d5f9ff9779f7d2",
+      "reviewed_sha256": "622f4cc42c6b876e161eae6edca1be747e6e3e18ea09a8d08274703b67567d46",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    },
+    "scripts/verify-reader-comfort.py": {
+      "previous_sha256": "6e52d47e3aac5beb1e900932ad335d7cbab5624a00645d5106e1700f758068f6",
+      "reviewed_sha256": "43b7131d9059b21f82377f58f667374ba0145896f29384c0fdbd13ff7915335e",
+      "scope": "Wave 37: Full 99-chapter / 838-section native English 3-act textbook prose, English analogies & flow strips, [Pure English | Bilingual Compare] view mode, and reversible English workbench chrome"
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 99,
+    "reader_mastery_claims_added": 0
+  }
+}

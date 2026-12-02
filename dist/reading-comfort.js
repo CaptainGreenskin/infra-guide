@@ -23493,6 +23493,31 @@ function applyInfraLanguage(lang) {
     if (sub && ed.subtitleEn) { rememberZhText(sub); sub.textContent = isEn ? ed.subtitleEn : sub.dataset.zhText; }
   });
 
+
+  // 4b. Workbench Pages (/courses/, /labs/, /roadmap/, /interview/) reversible EN chrome
+  const pathClean = documentPathname().replace(/^\/infra-guide(?=\/)/, '');
+  if (pathClean.startsWith('/labs')) {
+    const h1El = document.querySelector('main.collection h1');
+    const descEl = document.querySelector('main.collection > p.description');
+    if (h1El) { rememberZhText(h1El); h1El.textContent = isEn ? 'Hands-On Verification Labs' : h1El.dataset.zhText; }
+    if (descEl) { rememberZhText(descEl); descEl.textContent = isEn ? 'Zero-dependency reproducible Python & systems labs across Hardware, OS/Storage, AI Data, Cloud-Native, LLM Clusters, and Agent Runtimes.' : descEl.dataset.zhText; }
+    const allTab = document.querySelector('.lab-track-nav a[href*="#labs-all"]');
+    if (allTab) { rememberZhHTML(allTab); allTab.innerHTML = isEn ? allTab.dataset.zhHtml.replace('全部', 'All Labs') : allTab.dataset.zhHtml; }
+  } else if (pathClean.startsWith('/roadmap')) {
+    const h1El = document.querySelector('main.collection h1');
+    const descEl = document.querySelector('main.collection > p.description');
+    if (h1El) { rememberZhText(h1El); h1El.textContent = isEn ? 'Choose Your Systems Learning Roadmap' : h1El.dataset.zhText; }
+    if (descEl) { rememberZhText(descEl); descEl.textContent = isEn ? 'Structured role-based tracks spanning Cloud & Kernel Systems, AI Data & LLM Training/Serving, and Production Agent Infrastructure.' : descEl.dataset.zhText; }
+  } else if (pathClean.startsWith('/interview')) {
+    const h1El = document.querySelector('main.collection h1');
+    const descEl = document.querySelector('main.collection > p.description');
+    if (h1El) { rememberZhText(h1El); h1El.textContent = isEn ? 'System Design & Infrastructure Interview Prep (110 Q&As)' : h1El.dataset.zhText; }
+    if (descEl) { rememberZhText(descEl); descEl.textContent = isEn ? 'Practice Principal-level architectural trade-offs using the Conclusion -> Mechanism -> Back-of-Envelope Math -> Production Guardrail framework.' : descEl.dataset.zhText; }
+  } else if (pathClean.startsWith('/courses')) {
+    const badgeEl = document.getElementById('deck-badge');
+    if (badgeEl) { rememberZhText(badgeEl); badgeEl.textContent = isEn ? 'ANIMATED STUDIO' : badgeEl.dataset.zhText; }
+  }
+
   // 5. Active Chapter Page
   const article = document.querySelector(".article");
   if (!article) return;
@@ -23560,15 +23585,75 @@ function applyInfraLanguage(lang) {
         "<div class=\"eeb-head\"><div><span class=\"eeb-kicker\">ENGLISH SYSTEMS EDITION · FIRST-PRINCIPLES ARCHITECTURE</span>" +
         "<h2 class=\"eeb-title\">" + escapeHTML(ed.titleEn) + "</h2>" +
         "<p class=\"eeb-sub\">" + escapeHTML(ed.subtitleEn || "") + "</p></div>" +
-        "<button type=\"button\" class=\"infra-lang-btn is-active\" data-switch-back-zh>切换回纯中文视图</button></div>" +
+        "<div class=\"eeb-mode-bar\"><button type=\"button\" class=\"eeb-mode-btn is-active\" data-en-mode=\"pure\">🇬🇧 Pure English</button><button type=\"button\" class=\"eeb-mode-btn\" data-en-mode=\"bilingual\">⇄ 中英对照</button><button type=\"button\" class=\"eeb-mode-btn\" data-switch-back-zh>中文</button></div></div>" +
         "<p class=\"eeb-summary\">" + escapeHTML(ed.summaryEn || "") + "</p>" +
         (metricRows ? "<div class=\"table-wrap\"><table><thead><tr><th>Mechanism / Metric</th><th>Verified Bound</th><th>Production Engineering Impact</th></tr></thead><tbody>" + metricRows + "</tbody></table></div>" : "") +
         "<div class=\"eeb-sec-list\">" + secCards + "</div>";
       blueprint.querySelector("[data-switch-back-zh]")?.addEventListener("click", () => setInfraLang("zh"));
+      blueprint.querySelectorAll("[data-en-mode]").forEach(mb => {
+        mb.addEventListener("click", () => {
+          const m = mb.dataset.enMode || "pure";
+          try { localStorage.setItem("infraguide-en-mode", m); } catch {}
+          document.documentElement.dataset.enViewMode = m;
+          blueprint.querySelectorAll("[data-en-mode]").forEach(x => x.classList.toggle("is-active", x === mb));
+        });
+      });
       const anchor = article.querySelector(".en-interview-card") || article.querySelector(".chapter-human-lead") || h1;
       if (anchor?.after) anchor.after(blueprint);
     }
     blueprint.hidden = false;
+
+    const savedEnMode = (() => { try { return localStorage.getItem("infraguide-en-mode") || "pure"; } catch { return "pure"; } })();
+    document.documentElement.dataset.enViewMode = savedEnMode;
+    blueprint.querySelectorAll("[data-en-mode]").forEach(x => x.classList.toggle("is-active", x.dataset.enMode === savedEnMode));
+
+    if (Array.isArray(ed.analogyEn) && ed.analogyEn.length >= 2) {
+      const anBox = article.querySelector(".chl-analogy");
+      if (anBox) {
+        rememberZhHTML(anBox);
+        anBox.innerHTML = "<strong>💡 " + escapeHTML(ed.analogyEn[0]) + "</strong><p>" + escapeHTML(ed.analogyEn[1]) + "</p>";
+      }
+    }
+    if (Array.isArray(ed.flowStepsEn) && ed.flowStepsEn.length >= 3) {
+      const flStrip = article.querySelector(".chapter-flow-strip");
+      if (flStrip) {
+        rememberZhHTML(flStrip);
+        flStrip.innerHTML = "<div class=\"cfs-head\"><span class=\"cfs-eyebrow\">VISUAL ARCHITECTURE FLOW · END-TO-END PIPELINE</span><strong>🗺️ End-to-End Systems &amp; Mechanism Walkthrough</strong></div>" +
+          "<div class=\"pg-flow-grid\" role=\"list\">" + ed.flowStepsEn.map(([st, act, out]) =>
+            "<div class=\"pg-flow-step\" role=\"listitem\"><div class=\"pg-flow-top\"><strong>" + escapeHTML(st) + "</strong><p>" + escapeHTML(act) + "</p></div><span class=\"pg-flow-tag\">" + escapeHTML(out) + "</span></div>"
+          ).join("") + "</div>";
+      }
+    }
+
+    if (Array.isArray(ed.sectionsEn) && ed.sectionsEn.length > 0) {
+      article.dataset.hasFullEn = "1";
+      const actLabels = ["Bottleneck", "Mechanism & Ledger", "Production Guardrail"];
+      article.querySelectorAll(':scope > .article-section[id^="section-"]').forEach((sec, idx) => {
+        const sEn = ed.sectionsEn[idx];
+        if (!sEn) return;
+        let block = sec.querySelector(".sec-en-prose-block");
+        if (!block) {
+          block = document.createElement("div");
+          block.className = "sec-en-prose-block";
+          block.innerHTML =
+            "<div class=\"sec-en-gist\">🎯 " + formatLectureInline(sEn.gistEn || "") + "</div>" +
+            (sEn.parasEn || []).map((pTxt, pIdx) =>
+              "<p class=\"sec-en-para\"><span class=\"en-act-tag\">" + escapeHTML(actLabels[pIdx] || "Analysis") + "</span>" + formatLectureInline(pTxt) + "</p>"
+            ).join("");
+          const h2 = sec.querySelector("h2");
+          if (h2?.after) h2.after(block);
+        }
+        block.hidden = false;
+      });
+    }
+
+    // Translate inline helper badges cleanly in EN mode
+    article.querySelectorAll(".fhg-badge").forEach(el => { rememberZhText(el); el.textContent = "👀 Architecture Diagram Guide"; });
+    article.querySelectorAll(".fhg-dl").forEach(el => { rememberZhText(el); el.textContent = "Download Vector SVG ↗"; });
+    article.querySelectorAll(".sec-inline-table-head").forEach(el => { rememberZhHTML(el); el.innerHTML = "<span>📊 Quantitative Mechanism &amp; Trade-Off Matrix</span><small>Verify alongside section back-of-envelope numbers</small>"; });
+    article.querySelectorAll(".sec-inline-code-head").forEach(el => { rememberZhHTML(el); el.innerHTML = "<span>💻 Reference Implementation &amp; CLI Snippet</span><small>Executable verification excerpt</small>"; });
+    article.querySelectorAll(".section-lab-drawer > summary").forEach(el => { rememberZhText(el); el.textContent = "🔬 Expand Full Verification Script, Derivation & Raw Output"; });
+
     const interviewCard = article.querySelector("details.en-interview-card");
     if (interviewCard) interviewCard.open = true;
 
@@ -23587,7 +23672,12 @@ function applyInfraLanguage(lang) {
     });
   } else {
     if (blueprint) blueprint.hidden = true;
-    article.querySelectorAll(".sec-en-takeaway-banner").forEach(b => { b.hidden = true; });
+    delete article.dataset.hasFullEn;
+    article.querySelectorAll(".sec-en-takeaway-banner, .sec-en-prose-block").forEach(b => { b.hidden = true; });
+    const anBox = article.querySelector(".chl-analogy"); if (anBox?.dataset.zhHtml !== undefined) anBox.innerHTML = anBox.dataset.zhHtml;
+    const flStrip = article.querySelector(".chapter-flow-strip"); if (flStrip?.dataset.zhHtml !== undefined) flStrip.innerHTML = flStrip.dataset.zhHtml;
+    article.querySelectorAll(".fhg-badge, .fhg-dl, .section-lab-drawer > summary").forEach(el => { if (el.dataset.zhText !== undefined) el.textContent = el.dataset.zhText; });
+    article.querySelectorAll(".sec-inline-table-head, .sec-inline-code-head").forEach(el => { if (el.dataset.zhHtml !== undefined) el.innerHTML = el.dataset.zhHtml; });
   }
 }
 
