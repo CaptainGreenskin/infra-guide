@@ -4631,10 +4631,101 @@
   loadPrefs();
   if ($('speed-cycle')) $('speed-cycle').textContent = speedLabel(playbackRate());
   if ($('voice')) { $('voice').setAttribute('aria-pressed', String(speaking)); $('voice').textContent = speaking ? '配音开' : '静音'; }
+
+  let courseLang = (() => {
+    const q = urlParams.get('lang');
+    if (q === 'en' || q === 'zh') return q;
+    try { return localStorage.getItem('infraguide-lang') === 'en' ? 'en' : 'zh'; } catch { return 'zh'; }
+  })();
+
+  function rememberCourseZh(el, isHtml) {
+    if (!el) return;
+    if (isHtml) { if (el.dataset.zhHtml === undefined) el.dataset.zhHtml = el.innerHTML; }
+    else { if (el.dataset.zhText === undefined) el.dataset.zhText = el.textContent; }
+  }
+
+  function applyCourseLang(lang) {
+    courseLang = lang === 'en' ? 'en' : 'zh';
+    const isEn = courseLang === 'en';
+    document.documentElement.dataset.courseLang = courseLang;
+    document.querySelectorAll('[data-course-lang]').forEach(btn => {
+      btn.classList.toggle('is-active', btn.dataset.courseLang === courseLang);
+    });
+    const cName = document.querySelector('.course-name');
+    if (cName) { rememberCourseZh(cName, false); cName.textContent = isEn ? '16:9 Animated Studio' : cName.dataset.zhText; }
+    const deckMap = [
+      ['deck-lessons', 'Core · 18'],
+      ['deck-season2', 'Advanced · 12'],
+      ['deck-season3', 'Production · 66'],
+      ['deck-overview', 'Overview · 30']
+    ];
+    for (const [id, enLbl] of deckMap) {
+      const b = $(id);
+      if (b) { rememberCourseZh(b, false); b.textContent = isEn ? enLbl : b.dataset.zhText; }
+    }
+    const dirOpen = $('directory-open');
+    if (dirOpen) { rememberCourseZh(dirOpen, true); dirOpen.innerHTML = isEn ? 'Episodes <kbd>G</kbd>' : dirOpen.dataset.zhHtml; }
+    const badge = $('deck-badge');
+    if (badge && isEn) badge.textContent = activeDeck === 'overview' ? 'OVERVIEW · 30' : activeDeck === 'season3' ? 'PRODUCTION · 66' : activeDeck === 'season2' ? 'ADVANCED · 12' : 'CORE · 18';
+    const dockPairs = [
+      ['pilots', 'Tour <kbd>T</kbd>', true],
+      ['previous-step', 'Prev', false],
+      ['next-step', 'Next <kbd>Space</kbd>', true],
+      ['replay', 'Replay', false],
+      ['dock-directory', 'Index <kbd>G</kbd>', true],
+      ['notes-toggle', 'Script <kbd>N</kbd>', true],
+      ['fullscreen', 'Full <kbd>F</kbd>', true],
+      ['record-mode', 'Rec <kbd>H</kbd>', true],
+      ['visual-only', 'Clean <kbd>V</kbd>', true],
+      ['footer-caption', 'Visuals · First Principles · Verification Labs', false],
+      ['handout', 'Print Handout', false]
+    ];
+    for (const [id, enVal, isHtml] of dockPairs) {
+      const el = $(id);
+      if (!el) continue;
+      rememberCourseZh(el, isHtml);
+      if (isHtml) el.innerHTML = isEn ? enVal : el.dataset.zhHtml;
+      else el.textContent = isEn ? enVal : el.dataset.zhText;
+    }
+    if ($('autoplay') && isEn) $('autoplay').innerHTML = playing ? 'Pause <kbd>P</kbd>' : 'Play <kbd>P</kbd>';
+    else if ($('autoplay') && !isEn) $('autoplay').innerHTML = playing ? '暂停 <kbd>P</kbd>' : '播放课程 <kbd>P</kbd>';
+    if ($('voice') && isEn) $('voice').textContent = speaking ? 'Voice On' : 'Muted';
+    else if ($('voice') && !isEn) $('voice').textContent = speaking ? '配音开' : '静音';
+
+    const rLink = $('reading-link');
+    if (rLink && isEn) {
+      rLink.textContent = 'Read Full Chapter (EN / 中文) ↗';
+      if (!rLink.href.includes('lang=en')) {
+        const u = new URL(rLink.href, location.origin);
+        u.searchParams.set('lang', 'en');
+        rLink.href = u.pathname + u.search + u.hash;
+      }
+    }
+    const lLink = $('lab-link');
+    if (lLink && !lLink.hidden && isEn) lLink.textContent = 'Hands-On Verification Lab ↗';
+    const zLink = $('lab-zip-link');
+    if (zLink && !zLink.hidden && isEn) zLink.textContent = 'Lab ZIP ↓';
+    const beatEl = $('stage-beat-counter');
+    if (beatEl && isEn) beatEl.textContent = beatEl.textContent.replace('节拍', 'Beat');
+  }
+
+  document.querySelectorAll('[data-course-lang]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const next = btn.dataset.courseLang === 'en' ? 'en' : 'zh';
+      try { localStorage.setItem('infraguide-lang', next); } catch {}
+      const u = new URL(location.href);
+      if (next === 'en') u.searchParams.set('lang', 'en'); else u.searchParams.delete('lang');
+      try { history.replaceState(null, '', u.pathname + u.search + u.hash); } catch {}
+      render();
+      applyCourseLang(next);
+    });
+  });
+
   bindMediaSession();
   const resume = isEmbed ? null : resumeTarget();
   if (resume) history.replaceState(null, '', `${location.pathname}${location.search}#${resume.id}/${Math.max(0, Number(resume.step) || 0)}`);
   readHash();
+  if (courseLang === "en") applyCourseLang("en");
   if (resume) toast(`已回到上次位置：${current().id} · ${current().title}，可从目录换课。`);
   requestAnimationFrame(resizeStage);
   if (isEmbed && urlParams.get('autostart') === '1') setTimeout(() => { if (!playing) setPlaying(true); }, 140);

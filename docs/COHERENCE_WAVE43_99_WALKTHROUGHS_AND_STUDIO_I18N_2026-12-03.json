@@ -1,0 +1,3231 @@
+{
+  "reviewed_on": "2026-12-02",
+  "base_source_commit": "cbf35d0e0faeb79f52736e44779487fba27d5fd9",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE42_126_STUDIO_EPISODES_100PCT_BESPOKE_2026-12-03.json": "503c742b0da067264b2d95b9beea9e16a6a34f571d794d7b463adbae41056e2e"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "23c1f85a5a7e9cbb727d04e802bffb2112a75ed47ba35bce04c5aae2389f648b",
+      "reviewed_sha256": "7d45e5ae961acd463f9bca2801f6ec8031a4844752a2675433525a1ef4b17b56",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "4c5461e31cabc813c3ba84d5d47811b340d69ccd8794a150079d141c4b20909b",
+      "reviewed_sha256": "f2e0b00a9682856503e560f4c19dbf9a045831570602ad266debaf67f35262be",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "fd47e7f7b636dde406d50732f7637a7d5af23f2b8dea4d3eb43c21864130631c",
+      "reviewed_sha256": "66ee34613edfc3e44697f692caa516f7066775349aa2a731c42fbbc4b8a4e18b",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "f56169e1fe35bf225ff6921a5ec135b00a582c97eebd2676e2bec7ae2bb41d0c",
+      "reviewed_sha256": "152c64bc0f8cb57ad12ffc4608cdf01b82daa7fdf978048863ce83d2757cbc78",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "fce3c27e6806be2fedb9df850452b8559f3da6259a2594db073962adc31f5a2f",
+      "reviewed_sha256": "5c0be8db862df88a364b3c07f19b0f9803b08e6348a9119087150cd3eda39eaa",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "9075e326e86874d24f9114dcc8258fa3a06d3ceca481a0865b8f55b8c1a268b7",
+      "reviewed_sha256": "78bd98e76f9d15518712abdf79022fc43df88286dd41ea3f74095f250a9d1a38",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "9035d2d8634417548f9fdf41db004108e3b8d570d5ad118ebb23a0470285d4e3",
+      "reviewed_sha256": "9876fabc91e397508f81c8a35eb8610dab5eadf3e884c02f2a6febf8a5146c9a",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "f76e04a03a2b53949e9297ea7180cd9c16e3357e20f862912f09af25693a4cc9",
+      "reviewed_sha256": "c213cc1b80e79aa0a357ab7e3429e291ba3fb6a765541334add79dbd73616a98",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "bf20e246962581a58a37fd9b98a9c6b8ccb36199a0220ec5ffb73594cda170e5",
+      "reviewed_sha256": "46a8a8e4a1dab7ba16de9fb83a939601d763b9a8a2be32f67c2a550266deb180",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "cd51ecaa6250bacdeaa61d7d561bb0907676fadda67ba992ed5dd99f6760ae79",
+      "reviewed_sha256": "aa46b7f43955949649fcc607010a7cf5a274ba5d60289b58bb0028f18e5827d3",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "484f99a306d6ef448923437b2b64d19f79f1974e812f1dae8217a12a80f05828",
+      "reviewed_sha256": "22cf8c7592c39129f5a212c284293b51b8e68d9f784c9bed22c284855f994e98",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "190ae54b4c012179f819a49811133490da4db0b25510e6e52089ed875a215735",
+      "reviewed_sha256": "d07851690e25e79c47f3577dbaa082cf4e1037e16664d8951b60961140489304",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "4c450976cf2d400b9c233c326f8dab818fc49539bbac34061d43d459efc6988c",
+      "reviewed_sha256": "dd218ff368eea4474ad6d93dedc4cf71594b4a5e86e43a278e18f5717b104774",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "08baf95d886bb1fc886d05c20d21b1da939a34a901483d55718b40041e78c42c",
+      "reviewed_sha256": "c1cf1937502eb95e200e91f4565acb8e9cc769e21a8d00e8bf740faa9743b1e0",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "bc7f8f8921a7a58f3a328d8e42e8583491c198c9f339c52b0d7e69404d8ae2f2",
+      "reviewed_sha256": "bf23a258f150d04dd4871bbac9ad5b36a232f214c4ecb4151e7ce80974b922a6",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "6ab898e433193b8b557e85c6546e99d7fc79372ba3cf7e70832a817bb14d6da2",
+      "reviewed_sha256": "caf7960b288b0cc2252f5f808a7e3d439427a61ab5404ec4ae201162bf6b8229",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "e068a376a0b837a1ced2ce6ec181569e19e451603be9a56834402b4008ffa449",
+      "reviewed_sha256": "000cf419f9fd885cf24096cc41726694d9d0cf856c9f2cf400a406cbe9040258",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "38cc8ef0f3dab65741d7ed8bd834a32e44d7952119a95388333701985ddd6e28",
+      "reviewed_sha256": "19d5f8dc5377c59f8d55cf3409dfddd0e183123af0237416efd3f3de61a244c0",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "c0e00268ecba8298e2262b4a31055a088e3b3a3bed7c2eb898cc507cc39b7152",
+      "reviewed_sha256": "c65dbee24558422b32ab95ab4a2aa27eba0138f5d4d475f166373f88c5cfd242",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "173c2dd256d18b28e9bbd54051914e07ad943b4d9bd12a94c19facf7042c0e78",
+      "reviewed_sha256": "ec5f630585ceda3aa6f3ed9dea45a546d8425eb3230798eea736017577ae9ce0",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "5357221893465fb59b2024c788a3505c20ff5492071bee1085eb070db913f229",
+      "reviewed_sha256": "3077cc5f04835abb74d5e6174bdd77416ed01f73874453b7a9f45cec43edf4cc",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "50b3e786056ff68d7e1e278356cc6f1a4eb7d45b5d4eab1be814f36d0e47b5f8",
+      "reviewed_sha256": "3020cbb532d8910e21ae1d771b77e785c0c79da02666c893f6d7f86052bd5931",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "959e25077d6104d084e21d83703b9dd801e82f63a79a1694b8784eecba9e3e93",
+      "reviewed_sha256": "f9cdab769eca5642db2ffaa47a71ed202328c1c20b08f344150beb6f564fa2d0",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "9ed5dd7c44784ea583af27123343d1eb5f26ec2215b41df955e5e2222f6dd25d",
+      "reviewed_sha256": "7e5b28114095be0f1b424534675bda93b5f293cc9d0047c4837419f562dfd687",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "e871215c2731cac2972ee9e3d59e85581912f3b42b794f7a1aa94aa7594664da",
+      "reviewed_sha256": "8cfad38aa2cdf0331e0d1acfab59b40b9c6099038f5764cf420df822ec06cd2b",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "91bf86a66cacc9f6a39574424b39d25cc49f7765ae12ea305df89dc5544de1d4",
+      "reviewed_sha256": "c890ad425b8b539b40c3f2c5665541d4c69ffb56e8db364692d530d7aabc4cf8",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "0fbefce91fb7007862fa32a52fea293b85171232c266b5bd396711a45eab9c82",
+      "reviewed_sha256": "b97846a3e544dd8289e6f91b52bcd903fc1d8b3614a2d5f70b86fbe83eb7abdc",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "27e16e0be022cfafdf445a4b63ff86ca8ac4ddfc3d993009581c56b361a65a32",
+      "reviewed_sha256": "d402d21f710d9760e3f11a2b37d3fc25bac7aea284c7aae6bb52ea26f1bb9996",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "ff865421a54c928d59c52a87699b9910b683cb59e54b5e17157bcd9fed99deb6",
+      "reviewed_sha256": "fcdf5626ceabda130d9c51710064f9383d2ec198a5ba863ea7c53c8af8cfd73a",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "e1863ca90ead49add128ad7e2f1a59f3e25cc12d0fe5023357887b1f00e3fc5a",
+      "reviewed_sha256": "5b1952e715d3a9c4886a51d8b533af6f3f589356e8b24e71b20c0f0998036e47",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "7ca11c88a24c6eba73787023d4703bab614d128935fdcfe8d1b7299830a973d8",
+      "reviewed_sha256": "eb3502db244ac4f3f1e126bdec0dfea89640f5a92711f62db91a67928d34763e",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "c1d7dff3175311f6e88ac676bb85bee69dbd693dc53da3a2cdfd2f6e050ab6a4",
+      "reviewed_sha256": "ebdd1d40c0a55b3919462b635a4ec08d888e43981478a16a429fbaafd801f253",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "3a0ce1b285780c76bcb67fecf56b650ddbd0b75159acc0c169334018e48d0abb",
+      "reviewed_sha256": "9d8c001c503cf85403cef6149fc03f560429cab01e3825385121203deec1d56f",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "f5ec54cf26c3f77cc57c8025614a9f939031282cad5d24a2992eac8a3d986d02",
+      "reviewed_sha256": "cc4053356e755160ac58d4849cc38f3522ba89d335ba3afc233586b9218eac6d",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "db4103c16e3b0e5b3b6024440b19b57ffe4b939544f1dab4bc0020cfb05aef6e",
+      "reviewed_sha256": "1928c6a70ecf182cbfefbdca3b415b873808aa2dd51b1f81181aa2b05048064c",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "471aff60b60e33c92309a4b0f37cff2122a8e6b082d3dd7596fe17ed8d47d5ec",
+      "reviewed_sha256": "190e6fa28ade17ee83ab7ac7924f34493224c902d9ea13262da57bf010496438",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "9cab1a3d411ab6c67d4c30f7eb57cb52813c39f5fcd8070f6f9e95ecc28ecb43",
+      "reviewed_sha256": "31fd9f489df51188caa0558adbd1518382697a91f9dbcf10bc6bcf1b35888053",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "57ae5b788eb2a4c8512b08cc26dd25dc384381a00f90de606e0521e55308902b",
+      "reviewed_sha256": "8bd2bc436b0b1fcc8ccd65e34620110b336d4f32f72052c6a2c3295fd2535c5e",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "db2ec4b03a9d560689ee7ec0f269431b0c0f822fab762312cf1982b70f14d32a",
+      "reviewed_sha256": "d30c147e89dcde56923ccf4c05e30a5d22675221c089b695d1b4af964aad41b9",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "8dae2dbc42e95d02fc9d7c4da6056e45c8ffc8a69e9dce7878f11fc98e7f6c76",
+      "reviewed_sha256": "f7bb3fa0d6e8026a9b5a02179c899fb770953d985454209631c438fe794b8c41",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "09bfe2732b006321c89e12a9578f65d07a6edab800bd081feb4b6bdc33e20e14",
+      "reviewed_sha256": "b180c674938c1c3a87101f09a8bb4cf551fb3feb9259e6e595d81e251f2b30d0",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "3456ae3247275f56c37a53a5fc5592050addb293beeea6baa7aa0a9a5da80530",
+      "reviewed_sha256": "c5d5e2befc62c278b53ecbc9c21bab808dc500d26aeabfb82b3da322971dc109",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "92e3289f575f55426281c11c6317378a0127502360a4840ae7a6fae1061d4ed1",
+      "reviewed_sha256": "e36f175ee8fc2eab530331c5c58e26b9c3666b8d89f26a1806aaddedba4a941b",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "e6228060d1aef5102cbaad51a9394b183e6677588272671a393fe01b4b9d2fd0",
+      "reviewed_sha256": "0b5dcd08b534d75866f7f70316f0368554c61efb41877ba46a4d047aacb1be8c",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "87e0b20c9f103307d5c65b9117c5af3a5740db4f04bdc1e8541a9cfc0ace9d36",
+      "reviewed_sha256": "c2fdaf891cfeeb22cf3a26e81aeb2bb9065f128bbcd8366d415b704dcd5ffe7e",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "3be8c6814b9a2b1004f40abd3c84972a16e13d6f6247cdb6705e4acca0703b9d",
+      "reviewed_sha256": "74917cc480db5076ff8c763d37e5f635917b3315be66acf8ec01e24d2fc065cd",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "1e100e32f9f26502a76abfefd7ffd19c3fa5c48de7a3508763c1a1f77fe600f2",
+      "reviewed_sha256": "e5035606e9e33c5323c15cc8b774f4ab1308949dc6858afb2c512536b9444261",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "2d1a6e381ad8636e03dd9682a2c1f0aa421c67636def513b294f05a57281c247",
+      "reviewed_sha256": "c37e785fb6513295450d87c13779f0530380c401af3840fb65e7d0f33c90bf0d",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "6b3f8ad45fa707d21ef1fb30015f7207abca3bdc947bbf941695d41d1f53e7e6",
+      "reviewed_sha256": "13208e34f82d0667317baa4ada820fc3622d5beb2fb105d1b164402b72574a96",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "cf67a9b4b1b6861c502e2358d463527e4f7a0e94988c8d1096ac447375f0c61c",
+      "reviewed_sha256": "d850103cf05869d31b00c9565054c25d5039b00d8c816cffc61ba74c989c93c5",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "3d0057ee0e4d1ef80217f469d322f695fdb7b0067aade3f4a913acebbf64eae7",
+      "reviewed_sha256": "c8852f9e734ec11f4f9642b54bcd79ea2d4c97cd594ffc95f8f087e5db248310",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "bb13641e853cb7ec00aa222c2d589aae7fc88a5d0acbd6f4f89170218b9e1fdb",
+      "reviewed_sha256": "c3c53227b46429490d7e943a9c5270a63ea7575491ebe729ea6e5701cf567dff",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "a749e2b371e471cb343601c3f5602bc00bf5d41195a84598f1d75ca992eb0b40",
+      "reviewed_sha256": "0832517a94c7efa547166f33d5579ede15745ad500aa2c6b74bb99a013c77d1d",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "c6aa9b4a1881a28d5180d2285d9fb849c27dd5c67de8d6eb35245eabcfe86665",
+      "reviewed_sha256": "96c19a967b77d9d17be72075ee07e36f9240d83c1c9505ba95ddc21cf6180c8c",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "bcd1ba833fa18a6051553d48c253df090ed541c3150412ca6dc03689af393901",
+      "reviewed_sha256": "f8d9e1312d8502e9abca3ef0ef555191a3b2fa642006aa0320946ed093908ffe",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "837e1e7c70bdaa5abb51194b0398028720471936e604758ee3370fbbbf751308",
+      "reviewed_sha256": "0e72dbf0a1d2a89604b31b289bc72251091260b39c881a2501f740848d1a9b5b",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "44fb4bada689470c8f2ac95913b01d6e08731018c7d6fcaf2a173d126e5b2b33",
+      "reviewed_sha256": "453c168ac1549f289f83e2d1728aaf0b0a58fca52c03cb6a02d6dfb694e0f849",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "e1f3c37274ffe5ac8ba6b0d9aec016520248c7488bb2679db3b5d872d596e744",
+      "reviewed_sha256": "64733bc02bfcc9ad1a94db005e7d9ae0f5bfc3af7871d400446144b7d027cbc7",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "94f748de90e8b8ca3145fd1c5ba63c559ac2bcb552fe2ef005d4e53bfdd91fb5",
+      "reviewed_sha256": "559f5ad89d2960cdda28f8f552334caa49c8aef2a6a4ba2015ae9420ddaed37f",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "b1bc8868d24fa090ad28148c4cb69414d263f74aa2def46719f8b81bd3660d7e",
+      "reviewed_sha256": "328a9f5e91f4bd67201dc0f4b2fe461ede51cb7146e2c0476c5337bcdccc42a3",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "e1e377770c508595f4f659d1ffbc20e63686972e8ea2eb5a6e4504c1ba13c38f",
+      "reviewed_sha256": "6e6b69c9a05ce4a04d1bebe940471136e1527d49224d76834aa5e4e55d2a9fd4",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "35052662756d00459d6b2c5104e84a85996b927621277d626b31d76590fcda90",
+      "reviewed_sha256": "ca80e9e6a3172dbb44a1cdd4d37dcbef4cb640f19034479c1b8593c3cb235e96",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "bd7b4b75463d2ecd78b1bff80da3a42e9e92c20782ad0a8b9178d066fcf979e6",
+      "reviewed_sha256": "8c274e7a22416777296b605202654a0d2ab96dfc27521f11bcce95895ce6fc6c",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "6a69146ee44ce1b6658a399bb6a639fbe6bd58bc4d5be3b66fda4df4cb1b4a43",
+      "reviewed_sha256": "235750a5b0029c85e3b1b92a4c50946e3f300dba7918c48c27918c9acbda7fe4",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "f70a73ebc672f0c952b1622fdb7062d602e67b653fea9a862108abd592ed06d5",
+      "reviewed_sha256": "b1bb361b8399220eade4f008e1c835869175e0567554764a81313c43fc861bd3",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "33480f8ecd585d592d7d509a860a618263eee6613bb55a9da24679467a5d015a",
+      "reviewed_sha256": "4806fc3b20aaa7747b835d72275f6d23542088fbc5ab977f29bdc210092b2d8f",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "f4a3a7d04b9a25b2de1bef7a1844194cfefac8c963e2b49e26b986a82a4cbc55",
+      "reviewed_sha256": "749865bd1cacea95726ab422bbc7e0b38f49c820f75dc19af601c8572110e952",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "2e04a6e748a84197835507476a3f0038ee5e7f544a0b410f50de3ce8d853ca66",
+      "reviewed_sha256": "959897ca9651238928f5b8f65045f7f95f348f76fdf866843243416ab317689b",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "4b78c4867df4478564374bf54881fe14aafc0c72cca07435e2ee7a3572eff74d",
+      "reviewed_sha256": "c7169bc05abfcef03b83d4784ced76c4386699793924ad214e3c2fd93615a2f0",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "787b67faaddf85a78faf3be6fc7d0c98cdbac3bbecae11048a569bdb7bca99f5",
+      "reviewed_sha256": "90a2b1d335bdb13e1b70fe4ca9e53cf03f8102a1992c82e973230ec7448df626",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "2d3d1df2d6bff0fdefce3f84cb9e1de4ea88977763065e1209c4ef9f3848bbc8",
+      "reviewed_sha256": "2f456aa433c882b83d8fa526e9c96c06485eaa74389d2a2ad91451f4d1173c30",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "81ef33f6d1d32cf02acbe6dc86093472e4aabc11d08d9d1240cab6739f8959c8",
+      "reviewed_sha256": "7aea049fc8913c729c94433476a3ea9a43f1276dd43f50aa71a2c0f94d79dec1",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "f399df557dad9f0a6514cc9121cad93b87ff83b12926ccf4131ef4e7563e6c2d",
+      "reviewed_sha256": "c67173c408cb8d330e3d0f4f8c153aa855d77c12aeef1b261eedbdaf81664151",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "b91bb8b82e4d959d2551852837810534f2d3aeabd0024725cf6c613fd231fc6e",
+      "reviewed_sha256": "08f6973142dfc6a2122a28ca740178c694b47e8541dafe9bd653718a71627e9e",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "1e8168bf4e3586a547abcb1b9155d5e07e6e6ea77c342eb7b01a2d720df7b007",
+      "reviewed_sha256": "ee3c7f0c8293ecd5e3ec3ac227bc1664857c751d4d3aa8e2e0a29071f129b6d3",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "d17853bfe8b9ff4d686239214095439902ed8ac6dcc206cccda6fd8fda1f142f",
+      "reviewed_sha256": "ab70b8fd4965e37e92121e40c86ac3e8607aa4b66bd2e1a987edbb430187eef2",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "0edbf0d1b1096bf0687d6f4b14021684ca7c9a182ec69fe59d1f23012007e852",
+      "reviewed_sha256": "d59080b377f3fe5802d1d6cd90583d10b2ab65f361e7cc9b681b1e9393476367",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "a8a957172bfbea76ca802d847d73c7f43649c18f3d3e9929339f9928583a3382",
+      "reviewed_sha256": "8b8d6bf9d26da309256818c927efb4edac76e5c21cc585796e6231fd371c7c01",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "466f1b055dcb5eb432d8f33d924b851040a78cde22e5dea0716f035c539ca4de",
+      "reviewed_sha256": "5b7d0b1e9e40fca01a1a3ed4c25ad09f5b2acc8ff964bad3697eb23a48ab9930",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "bea4919cca6f3c5364960dc3412566d87ccd282089ba90cbab56d52575567419",
+      "reviewed_sha256": "285d6ac53efa25e96075b032ad8c2ecfc88189f93f1fb4afe4cb960a35ed91c3",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "ff54a73b2b40f24ed0eab3e447b66c1a3c7a94cd8606d57a67591ba37b34392a",
+      "reviewed_sha256": "d235b90bfb0adf218afc29614988e482cc2c94f4747d7e1a2bfb3c7502e07098",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "3c89a9340a93d5bf2c17bad060e07175f32e92ccc06c2b43ed10b4096f853cde",
+      "reviewed_sha256": "7038f6e670072ed2f40ae69a553c69ed6ff3a9eb32d4c75800ca0988701a397b",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "7ad27b66861746cb4dc4062d03ae55c0414983e31e250e0ad3b0da544cca1cd6",
+      "reviewed_sha256": "32c919631495a6bf8055b521d82ae6537184b53e533d192b3737640a0d491291",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "f58ea090fd44165f189b0a61d48ceba0b0e419c21ac14cb39e69e307e539851e",
+      "reviewed_sha256": "569e0cf91b0d644221bc3dc29e759c4e062da3877955c465fc97c315d1dae32c",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "83a13aa2f9ec3b9f91085341ef37e38e42be4822be97ff7fd0b2e9d089791e0c",
+      "reviewed_sha256": "cb4e0f01b968351ea38bb3b25c52cbf5e1a01b408eddc81d5311aa35c2b11115",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "795eed758c02c7ae0954059f9f1318f9e4570d69c03ca5ec34a7ca045db09fb4",
+      "reviewed_sha256": "eba73c2145564e4244748e5377e1cef44db08c40b1e0c879948125d5be8d85fe",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "1013a84ed6d0a9ca4b3bc3d7458dc98698de667a3b6008ea3e1b96a90adbd67a",
+      "reviewed_sha256": "78bc00a748e68e3eb575bb9919549d5477f34d5d05fed10be83cb1c2613ccbb6",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "6ce070f65cd12c7156728d0e5b6733aa363bb0ef9ffd36fa1212209b6c4718af",
+      "reviewed_sha256": "6acf7ada4b3a31c71e8aea09f19c4592df9f7318d8e558e3000c8fc290401ba8",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "1ac6f35538d2afab1bb93fef8f21ee9db2b9a3d800cba1ca14d7abeb3dd8f5a0",
+      "reviewed_sha256": "49ce19da96aab56c17058403d500b455426866493bceeb0e0c22e6b8d38208bc",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "c6ef5adc1baf6a9393a5e02bb217a1725eef65812d2204b3eb6b940145c04a32",
+      "reviewed_sha256": "b9aeb36e606d1ced20707357c0dd642b6bf7d0b1e8dd62148fa5fb7303c9804a",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "2d12c15f8fc6fe0d25a1ff41053b0649657ebb354a06acdeaeac0c5e2922c422",
+      "reviewed_sha256": "601aee822d1839d72f287b232c1472322d3fd9f70d26df1945b4cb879b83f31b",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "18adfb6d371f98a2fa37e7f374041533ea4fa604580e909d2a00f08d9f6a0d77",
+      "reviewed_sha256": "820fa0b4361e9911ab26ec4c0ed24124ccde5ce21ced8814d9de896035ec45c5",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "cea556dfdc79e717e17539865b201ad6e2aad7376bd2a8273d46bf617ce92343",
+      "reviewed_sha256": "a4653f187ea4d05a9b861f599615dcb65ad1f51e42d8218bbc4a571feb8a1875",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "2b0d6eeb42e17d7bc6c2b1808bcb0425d1a52a0ed1026d33a7f90b9a93732896",
+      "reviewed_sha256": "bce603982f8ade7b2d1df26bef4b1568adbe9c0074b05a5ba18d1ed74d62462e",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "68bbfe0f0dee4fbcd5a9858270aac44288dc3974fde0505a1559ba3d57cb6c39",
+      "reviewed_sha256": "b8432438998720d71ca1e47ad4fdd1454f06ebd2ae566d87b88bda99b280b14b",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "e5020fc29d5e1d7dbeb2b8e2b8b8f4eb6875abb51a311f33c256d4c27e8aaa71",
+      "reviewed_sha256": "9cb5396c306a7d7980172ab499a5a9b87d673caf0e84c48775c91357025f1b1f",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "e1367813b3aac3684049be482187620ab1a2d1af81d8dd25c885f2d2d17321fe",
+      "reviewed_sha256": "9eae90413ad5c1355dce11b9511dc42c8f3a976995835c05f4af9e54090aeb28",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "c2a4e8b6739ff4a74f16aecd234bb00dc7ae448754fa49205facf674a233984d",
+      "reviewed_sha256": "1810c1879830061dd4d3593275774e2cb5dd34eb201ea1e4ff5d29ae63e8ee0c",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "73e7e3721153172a24558fa2e3de5be09f0b0875baa93e3d93f09c262827d348",
+      "reviewed_sha256": "d7b7e055b6f1828284174a53a0511168173d9c53e49fed18e4a6ccb221bfd65a",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "55b594dd0a68b0fa441dc1b9dd3313f64d03509f508a468de0f5a53bc0417f3a",
+      "reviewed_sha256": "7ce18db2a6c5ab57c755f24b0b7c7c0bb351fb8a6ff4205fa13bdb6bfed2d44a",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/courses/course.css": {
+      "previous_sha256": "a204c8888a1c779ce114ad65090e26a6cdad2bb5f8fbcc92362c537ea28fe820",
+      "reviewed_sha256": "7f879052bc7ab692b3f34f58d9ef9285f3abd9b3493d2b31fe72a1db7c7106a3",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/courses/index.html": {
+      "previous_sha256": "cf538bc466a172881a64ed69ceec8cc4400f64d0a5e43370f54d17a63228e3b9",
+      "reviewed_sha256": "4ebbc73bb98407b644a8c54a31f51aa66a96f0ec4b71c125d38d7a580568ea98",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/courses/player.js": {
+      "previous_sha256": "8a26151218eff4b18acbd6c0437ea8520dce1cf5cf2d1932c8034bb86f8a1be9",
+      "reviewed_sha256": "6ef3af5f8d313e28c26aa0a6a7733201b279e91ccc1958fe9115679e59df0cd9",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/index.html": {
+      "previous_sha256": "969f973b224c47ac2211dde38d58fa16ade2b9f5da63054f960f4037d9647d19",
+      "reviewed_sha256": "2dfc541957f00c52dd60a3db8019bb8f500b1dea1d8baf88f39d3889856413dd",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "467244b62392bcf5e479851cc3124c42daf0b880cc7685cc518bfa2f02fdcbd2",
+      "reviewed_sha256": "2599c5ab6091d294d9b45ca1f50a906664b6ee7439178ba4e167d3b1199d4773",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "e6abc997d5ffcc2792c42ede85050bc35397655690cc1011ce299dbf3eb60b97",
+      "reviewed_sha256": "793019346638edaf42e7b35d27c18161b6d22ee2f39fe29c2d478bed1ccab0e0",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "ead98764fcea1f0334044cb7337f4fd9d44fea32feac480f8c1125cc7202255f",
+      "reviewed_sha256": "427c3b0d6147bf48deaef3c4971bd1868421ebc8468f312dbc04a22782827443",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "81104892dc15ae6191d1bb03235c37e779af5879e2f12c163f8c96528835def3",
+      "reviewed_sha256": "d1b71c70885e7beb6fe31c68a245b1d16433ea74e92aafdc9f658c9119d62341",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "8f199143c3e3e41ea731763291a22b8c7206135290a05a01facb1beeabba583b",
+      "reviewed_sha256": "11bc515ec27cf6f19ab6cc98c3c0c9efe6955f926d85817b6fa04d1bf251c3ed",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "74a2af33f0480c3903ff6c65324c77f2c8211887028d97d99e9583f0eda74061",
+      "reviewed_sha256": "31e539e4e27a022f626f6482183df69ff9add178f69178a80790e33fd737abe4",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "b7fb2a1567dcfab6d4583093dd363033e17941b9527a3a6631ac41d2427c375a",
+      "reviewed_sha256": "fd0f5a6680121f913a59ac23cbee90c7bdae3c9e9029cac53b828165f4c558f2",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "baba658762e5ecce3467e02ced7d0c904a8e4da50168b2c4bce73d5749f5d34a",
+      "reviewed_sha256": "2f08d821be347b4b12eb3315983451891060cb1cb65a594061d3187d6115fa17",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "4c1773a967ee413925a4d8d73a838be8162cfe59a0ac209955b849906d089078",
+      "reviewed_sha256": "c95c2e6332cdb85a797ce96b7f617d2398c8fed34028b3930195aa17154a0f3f",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "275d026ced987a87f1b589d140a079a760a1afa243b74632d50cea1da4357b89",
+      "reviewed_sha256": "cc8f2413fc0aca1aa0d7413df8a89c593f1f99d183774940733d0accba0f2a3a",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "e054a01e20bc8b8c4aebdb32fd55003457e1fc77c9432b9bb02e872e620af059",
+      "reviewed_sha256": "cc61fceb526833c958e7f3d2aa42a1b35dbd52031896e3fae95991748263fe22",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "968675abe38ac453a22bcf579e95eb7848eae009d45226bce32d47e68b2927ba",
+      "reviewed_sha256": "123b1b4990369476eaa84750a7205dfc1e61ce37ffa2582e428933f09d1ae225",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "1c15b1c6217a7227392ebf6f3062573e20369a843849f798b0681a72d8adafb4",
+      "reviewed_sha256": "982886149307de4dc6acb824b7be127cd5697202291bc12af7596dfd65b0211f",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "1b64f5412341508b3184b7526b967253d5d59f68acc778c22a7866d5699b0268",
+      "reviewed_sha256": "bb4bf9c8ae0fb18e932629ba54bcdfa14fa7cd76d18d99ed8228d4b502f4671f",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "2b455b36890571f7beaa22cd9f19131d2b551c209eef91c1572c7a0315d6817e",
+      "reviewed_sha256": "e7fbff295eb70237769a218a18af2811c69848fd3c390d287e0eeae600d2af83",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "e1e7654dbde4454c1713fde2fe3c7b10640e221aa546734983a0609b5f1622d9",
+      "reviewed_sha256": "d4d9261d8e8a6f9702b0324e32c3162d8d24a7a5881abeceff6434b0d8fc7a48",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "b9a5745990709c33d4743993b265de52ad2eed800e19838d7eb7a751b7a8a9e7",
+      "reviewed_sha256": "38da019d6d0767ea9a358cd3791aa2cea11c1d08bceca3b6ffea6ea1415716c6",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "a7e76d9043caf1e960f2e090e4be5d5eb48c7bfe118d7089b45e327ba8b48644",
+      "reviewed_sha256": "18c2ffd24b9b4eb8afa5cdd57ae0dd7e0b262e96de4e93522317ea03c136287f",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "0a2601a33ad79167d34c9482d30d42d667cb1639033d205d0ab9989ef8705198",
+      "reviewed_sha256": "3aeb22a51511ad2634afb737b97ca46f3a736c795946d0469559b06370cd1c94",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "af66f6008d4bb3b7ba9a4a552f82a1a0f7cec26b41cecf693eb153fbb9015fe8",
+      "reviewed_sha256": "70c682ad99d9f32d5586aa8895da1545436fbccb97a9e121ad14f0cacda4db0a",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "3e434d97f0a6a79e517a677d16a2f9abfa940a9585739f85ba0924ab85f4278c",
+      "reviewed_sha256": "45471d77c064f2bce4f529e06d84df343e1d7cea750d452604d02d73d59efa65",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "116220b69d06d8b4119f9d25e57910ed6ec4b55eb65f393e67a253110e127b0d",
+      "reviewed_sha256": "f55265f5e964106b5c0359681e37cd441cb6f6b049bd70cfc6f1433a6de32884",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "b4fa845a4da891fadca15b34d4a071bdc4bd71a04588224fb04ccdb1a4a8b0d5",
+      "reviewed_sha256": "37016d27c4e8e7f81f0f6922e3cc848eb8952e272b973bb6b1b6d112d0b5f93e",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "f5b4dff64e02716cab2190ed78b8f265f014e2c694eb6d6d0a9734369e33d58d",
+      "reviewed_sha256": "e22f6ee4bf2543e624c99e1569ff0ed6dc608e8086952d32ac82c4c6d08ea9e3",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "f550b5f5cff08fbb10ff7f9d3eb9da97e3bd6550f4cff1e824cc49b8c09822e5",
+      "reviewed_sha256": "0bea5b06c94aabfe738b6236781c15a155fa549cb57639c443789d286b30f7b9",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "65cf43adc5fc16d8781c3ea13b3ccfde1d5a752c744b30e58390de1fb046e67a",
+      "reviewed_sha256": "9d3877519980fd47cf5dfa0cc5b27b794b8158dd3eca99411c19bcc59485a613",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "8d79e277a29d3cc4ce21b89e17e9155debe1f4b7c8aa6516bbea78edc03decc5",
+      "reviewed_sha256": "fd81a85ea19af0aafb7257a01b9994d0f83bb12732278cfee314c0201e1308dc",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "7c21ec71a11a4b3a6db2e499e73d257b2bd12e45ed190d7a6736b5877d39de24",
+      "reviewed_sha256": "c5f95e818d9de561ac8969c65e6cc54fa96a46a45138d0f1cc8c8f8fff8ef40b",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "60ddba3d27ea8e2f60a9847b9ddd0452ec727326aa68c651012245ed4be7407a",
+      "reviewed_sha256": "9d6b20818cd12c0b680d6e62773cd5a8636d9742fe9ede033c8d9d8f613e22bd",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "dbc9d2ab117d828ae9234f0da25d3c2d0531c36e0380e910dfac42c0873ce36f",
+      "reviewed_sha256": "8cb6bd3701008ed541df60d012a9a195e6f148daf00b8f16729df3800c20f32a",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "ed119acf284c0002d20fc2e2ed437e2c3bbd22ca5185f91181a5cb7e93aa79a8",
+      "reviewed_sha256": "ddda398de4be1bb42b49670ca889f802a08060879a0000fd3569b1d5fe453120",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "86e18866903c7b39b5e82b615c905a3580fc20650772e16426a347dd8165a6b6",
+      "reviewed_sha256": "9a455e9e97411eee7fa730b49f5f0aa46a751a5e12088a39dc52aed986165b9f",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "9c72bed6f3813c5825712dea3bb62e84b4fe11f85a54627602df7014c5a125a5",
+      "reviewed_sha256": "edef66c84e8f1729cb1e7b572647c4cd5556cffb3a0626ab55f043eb5470c951",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "be838f8d96ebe60a3b4763779c94ba6987f0220dca68be12edae123f7024c4eb",
+      "reviewed_sha256": "63c99861fac0900da8f628923103e10610775852aacc37cc9b4337a196510d28",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "3698d073a16b6a1a23f53c8feb68e9edb4b9cbd461aba30b36241510849e6bc0",
+      "reviewed_sha256": "757f9479f84e30562d522e6817462dc76f04995609021c7be5d67ec591e44b19",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "15880d8c8517b8acc4ec9d5979f341812885e9cedc174bc80918cfc2e08d2df7",
+      "reviewed_sha256": "9fe2b48920591fda6c50e3a6863071f121b7363c1e70bd4e82d3085afce446db",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "9a883d7f7cd9e269a6a5c706ba3af02a5031f17949c81b4ad6c01d6ac10fa6cd",
+      "reviewed_sha256": "1a4365d2c9499cc342bf0a24a8bf5baa07bdf00faa372172f0e01268a443472e",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "1d4dce3b86083f15044d7985fda4c2f41b59adcbf9306254307e69937804f2e8",
+      "reviewed_sha256": "cf0f5e3efb1997e16ba5349ceaad40de0efe4714a31a60759cc0b4a7e25f643e",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "f5ddd7b93ff1d22fd2f0c2567c8947f8713f5374f8e56e0a48fe8a828e6759e0",
+      "reviewed_sha256": "1cac0e170d0b08b92d298426debc311c86c367f273b148920e9318faaee0c63e",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "febe89dcbd971a2fcb484e921cc51403c656051108b61695275daea2c88e3eb5",
+      "reviewed_sha256": "5f4e9f07f90607a76563adc3d1cda50f5e286d18bedec0c2a05f13057919ce8b",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "5aa893aabeb56bae55db11cc179628b2d93929fe4f185a822c51bd230420bef4",
+      "reviewed_sha256": "0927a0cd2ddb34f77771c21c80b42dce60c27ce1e47d724c9de9df3f70967334",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "a8b731441e4f349ee2cf5f1e3d9fe5866776364fcb16d8fcf92a30781b9730e2",
+      "reviewed_sha256": "250aeecef4b26bd319131382b3ff37f82949ebd6d02ce1cdfe9dfd48f133acdc",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "50fce2da0c9822a298e92152b1f9fbd6eecaf925e3707761129fe25846d1d755",
+      "reviewed_sha256": "e19e17e2acdac53b9d76a6ce25d28a136497c6a71d971fefa0de83a730280a54",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "src/course/course.css": {
+      "previous_sha256": "a204c8888a1c779ce114ad65090e26a6cdad2bb5f8fbcc92362c537ea28fe820",
+      "reviewed_sha256": "7f879052bc7ab692b3f34f58d9ef9285f3abd9b3493d2b31fe72a1db7c7106a3",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "src/course/index.html": {
+      "previous_sha256": "1446db3301e3e49893fde8fe0184e30088486f64f3b2d530f6d217640140936a",
+      "reviewed_sha256": "8c6565258897a49dc921a40b1cf864d5f417181624dd47704e97176d634d8480",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    },
+    "src/course/player.js": {
+      "previous_sha256": "8a26151218eff4b18acbd6c0437ea8520dce1cf5cf2d1932c8034bb86f8a1be9",
+      "reviewed_sha256": "6ef3af5f8d313e28c26aa0a6a7733201b279e91ccc1958fe9115679e59df0cd9",
+      "scope": "Wave 43: Achieve 100% (99/99 chapters) Industrial End-to-End Deep Walkthrough coverage across all 6 pillars, and add zero-reload [中文 | EN] bilingual switch & English controls to 16:9 Animated Studio"
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 99,
+    "reader_mastery_claims_added": 0
+  }
+}
