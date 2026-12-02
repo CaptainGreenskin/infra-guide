@@ -5,7 +5,7 @@
 <meta name="description" content="面向初学者和面试准备者的中文基础设施指南。按 Cloud Infra、AI Infra、Agent Infra 三条路线学习云计算、模型训练与推理、智能体运行时，含图解、代码和实验。">
 <meta name="theme-color" content="#315dce"><title>InfraGuide · 云计算、AI Infra 与 Agent Infra 中文学习指南</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23315dce'/%3E%3Cpath d='M13 31h22a7 7 0 0 0 0-14 11 11 0 0 0-21-1 8 8 0 0 0-1 15Z' fill='none' stroke='white' stroke-width='3'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css?v=4623749481b0"><link rel="stylesheet" href="course.css?v=71fb8dba4112"><link rel="stylesheet" href="curriculum.css?v=ab5ef7d4d270"><link rel="stylesheet" href="reading-comfort.css?v=10ddbd4ba752"><script data-early-reader-figures>/* A figure can open before the article runtime attaches. Keep its SVG link usable. */
+<link rel="stylesheet" href="style.css?v=4623749481b0"><link rel="stylesheet" href="course.css?v=71fb8dba4112"><link rel="stylesheet" href="curriculum.css?v=ab5ef7d4d270"><link rel="stylesheet" href="reading-comfort.css?v=99a02ffc1c7f"><script data-early-reader-figures>/* A figure can open before the article runtime attaches. Keep its SVG link usable. */
 (()=>{
  const figureSelector='#main .training-figure',svgLink='a[href*=".svg"]:not([download])';
  let view,opener;
@@ -102,7 +102,7 @@
  else enhanceOpeners();
  window.addEventListener('infra-ready',enhanceOpeners);
 })();
-</script><script defer src="runtime-01.js?v=22d2e550a510"></script><script defer src="runtime-02.js?v=d5f3f7142188"></script><script defer src="runtime-03.js?v=4c7f023901d8"></script><script defer src="runtime-04.js?v=7e98b88c38ad"></script><script defer src="runtime-05.js?v=2d5718afbcb4"></script><script defer src="runtime-06.js?v=8d04ebfb7d6c"></script><script defer src="reading-comfort.js?v=9b19bd77bb55"></script><script defer src="site-search.js?v=5db4ac3dc794"></script><script defer src="app.js?v=1e56b3d9df2b"></script>
+</script><script defer src="runtime-01.js?v=22d2e550a510"></script><script defer src="runtime-02.js?v=d5f3f7142188"></script><script defer src="runtime-03.js?v=4c7f023901d8"></script><script defer src="runtime-04.js?v=7e98b88c38ad"></script><script defer src="runtime-05.js?v=2d5718afbcb4"></script><script defer src="runtime-06.js?v=76a376ee5cf3"></script><script defer src="reading-comfort.js?v=114ac02e8089"></script><script defer src="site-search.js?v=5db4ac3dc794"></script><script defer src="app.js?v=1e56b3d9df2b"></script>
 
 
 <link rel="stylesheet" href="learning-connections.css?v=b5ba8b50851f">
@@ -127,7 +127,7 @@
 <nav class="top-nav" aria-label="主导航"><a href="/outline/">快速大纲</a><a href="/track/cloud/">Cloud Infra</a><a class="ai-nav" href="/track/ai/">AI Infra</a><a href="/track/agent/">Agent Infra</a><a href="/labs/">实验室</a><a href="/resources/">资料与视频</a><a href="/interview/">面试复习</a></nav>
 <div class="header-actions"><button id="search-open" class="search-open" aria-label="搜索知识库"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>搜索文档</span><kbd>⌘ K</kbd></button><button id="theme" class="icon-btn" aria-label="切换深色模式"><svg viewBox="0 0 24 24"><path d="M20 15.6A8.5 8.5 0 0 1 8.4 4 8.5 8.5 0 1 0 20 15.6Z"/></svg></button><a class="github-link" href="https://github.com/CaptainGreenskin/infra-guide" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 查看公开源码">GitHub <span aria-hidden="true">↗</span></a><button id="mobile-menu" class="icon-btn mobile-only" aria-label="打开导航" aria-expanded="false">☰</button></div>
 </div><noscript><details class="static-mobile-nav"><summary>导航</summary><nav aria-label="主导航"><a href="/outline/">快速大纲</a><a href="/track/cloud/">Cloud Infra</a><a class="ai-nav" href="/track/ai/">AI Infra</a><a href="/track/agent/">Agent Infra</a><a href="/labs/">实验室</a><a href="/resources/">资料与视频</a><a href="/interview/">面试复习</a></nav></details></noscript></header>
-<noscript><p class="container evidence-note">正文与目录可直接阅读；计算器、搜索和本地阅读记录需要启用JavaScript。</p></noscript><!-- APP_START --><div id="app" data-static-path="/" data-static-version="09cf92a5da08f6a14177cfb41a0f78b92199a8ff3db3e14d4141f82af91bdf6f"><main id="main" class="container home-reading" tabindex="-1">
+<noscript><p class="container evidence-note">正文与目录可直接阅读；计算器、搜索和本地阅读记录需要启用JavaScript。</p></noscript><!-- APP_START --><div id="app" data-static-path="/" data-static-version="9c045a75e7553ebb7af8ce3731d7a15ccfd995e56ea0b0d5fe93199e2cc6321c"><main id="main" class="container home-reading" tabindex="-1">
  <section class="infra-hero"><div class="eyebrow"><span class="dot"></span> 说人话、零黑话 · 人人都能看懂的底层系统教程</div>
  <div class="hero-grid"><div class="hero-lead"><h1>基础设施学习指南</h1><p>拒绝一上来就甩满屏英文缩写和天书公式！全站 82 章共 702 个小节已全部写成连贯的<strong>「📖 白话通俗图书正文」</strong>：用点外卖、排工位、写草稿的生活比喻串起 298 幅原生矢量图，每章配齐专属 16:9 配音动画课与在线交互沙盘。</p>
  <div class="buttons"><a class="btn" href="/outline/">浏览全站白话目录（82 章） →</a><a class="btn secondary" href="/courses/?deck=overview">看 16:9 配音动画剧场 ↗</a><a class="btn secondary" href="/interview/">面试题库与抽卡 →</a></div>

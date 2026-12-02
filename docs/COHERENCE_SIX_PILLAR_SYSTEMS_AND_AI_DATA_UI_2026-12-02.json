@@ -1,0 +1,665 @@
+{
+  "reviewed_on": "2026-12-02",
+  "base_source_commit": "1fb5343242bdb3ebf26ce9fb474ad8c0cec3ea32",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE32_HEADLESS_TRUST_STICKY_ROUTING_2026-12-02.json": "7f466c2c3ecd8ad253b47ae805e4f41307d335d3316d1d29aafcc19cfb862140"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "81f9b9bac7ac8746ec1ea1363cac9db422062fb79045df969a151c6d5fa7f47e",
+      "reviewed_sha256": "7a94d524a480eeb86682b74a57a647c3b3e7dbb1640197fd239ca6a164296ed4",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "7251e80d5c5271cff838a5e267016bd82f5709123dfc9ed9724bc89d0b2c90e3",
+      "reviewed_sha256": "8eafcb0c7c52cf16b363c939de05d010d342b08bd02a1b28965915a81dfdb9fd",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "7d23763a0b1816035b1b4cc0fdf4b098bbf3e4c1fd50ef26d771641a9707c480",
+      "reviewed_sha256": "f2f7b048d8b80962e06cc2c9370d2abc587686eb370dd82db954c230a9bf155d",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "3ffb8049d578f3581665eb690511c9c487d3a9874ab6a7ca090eeaeca24fba89",
+      "reviewed_sha256": "43e046b0da3dfdcb2a4b430a227e771f389d1cbde20c271a96bf4d09bddb14d8",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "fb2afffd1cb026f11bbcc647309755f892d15922733f06161db387f2108cece9",
+      "reviewed_sha256": "5d112628d0114a21e90676eee6138f68a9507a12c859b3ddbc1e2f3ed34f3bcf",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "757233cd8b06e7e9eebbe35c817695824c9be96d4d5cb1729442a6153b8e3dfb",
+      "reviewed_sha256": "41fa7ecaab4694b885b71e3b5e6be3293b2179b749900c0cb13d158f511ca51d",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "a18e623837ecd7082e4f1c60c27b832e4a284f3cc7287a07dd663824cea579df",
+      "reviewed_sha256": "3b5f2bd8a43c2289eb83f17867555c374c10d71c90a4637b9322a1921f9377bb",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "38f9a3ef1543f8990586b21098720b3ab9ca3b2075c3d20d942f7f2bb60a8e58",
+      "reviewed_sha256": "7f71aa685f54414c680c13171aa2df759dce4d422bda6005625e03c1d79c087c",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "f24a6d4a05b14168271afad60ccd0ad91db8c71a2a5afc083564f3b927607ee4",
+      "reviewed_sha256": "1b50f5444c3f595fe8cd5b5db9d3ab3a37fdc4e5d240b028f9b55958d2360934",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "2f3ba72e4ff9ecf2ee005534b3c7e95a1337010ce0af9c6d7072b94509ab0c52",
+      "reviewed_sha256": "eba4aa2523fb9ba84a92e3d4f8379a36b1d97748e1d8b32c06c5ff9fa21045a5",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "bb7cbd5aca403580e89c86486f03823ce8825d6cf29b71cea137d88984919463",
+      "reviewed_sha256": "64088ecba232842489d662bbc77cd65463eac9de1b6b2b31f3593a1bba419335",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "306d70d0538db5301b7f7cfd575ffe100aa6d715b514ce85c4f9c9067fe79006",
+      "reviewed_sha256": "ce99ea93815aab385211118c280ab2304a71953a2ffd1d830906b6ee3b563770",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "d7bdab9dc589f9992ca295af302e3de22db6b4227733f20118762144a76df511",
+      "reviewed_sha256": "09d5c737bae387707e9adc96387c15ff58cf9342b81fe9fc4b49089404d5e9ff",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "14bd240ad3941cf7ce7b03aae731646999ea481233684cbc9e24293a94a1dc43",
+      "reviewed_sha256": "beff5c386809d9c53d32aac69863d5d11379f5acf0f6b1e28c7a5187bf4f02bd",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "f6b5429202f0302435984e13f0f8fa4c8e5e58095aac827a5da84eb0fcff8c7e",
+      "reviewed_sha256": "e87a996c8d4b20704bcdb26c40ab860c84eaa425b4218bd17c5de509fa59402d",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "53add40c10b09cd230d026c8a9689b4a94f61ae8d97e708557b6e1cab3a6ca28",
+      "reviewed_sha256": "e75fb5ba57ef1e6f29ab9d190269bce038f4b990904b2f3c24eaf023e3859595",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "c7e52ab5afb730457a2576b30fc5c02bc05182da2ae04dc61bd4271d6ef8bd9c",
+      "reviewed_sha256": "01c093babb5b42732d5b9785e6c1e4aba3029cb8c047e8107dea0cb0c715cfe8",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "434c246ee56350b25ef07bcc6b6a8ee041d40b52048ef81e1fbb0f14d3a3a655",
+      "reviewed_sha256": "092a46620e2c593dc75420ce4eabca4c5456d682a3674996997aa5a21b2a654b",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "1bdc28a015f600e30bed87c6bf8c5ffe87bfd5fcc122e28c03634b69170f3469",
+      "reviewed_sha256": "e8c43ce25ef76c3a9152cd70f68641c7e2721aa0b25f8a0ff6b9e2c5c160534a",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "24cf8e4c06e1baa3c0d6e831a54314d03238ee070c07b1f7b77ce1909d9e95b6",
+      "reviewed_sha256": "d3fe8e26ff1595833fef0ee96ad26be12112140fc07834f02474fb6b93d2b44e",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "826d65369bc7287598608491cbb3faacce4a2d1c9c6f8588bed199c5e2582428",
+      "reviewed_sha256": "e71706e1d44cb6dcf16dfde9f4449e4e733066fb9a9e3c686b13a3e9ede3c891",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "7a3ed3c28efafb74ae9c41c898d257c9f65cd29e2c1ff0b1d14369ee55935476",
+      "reviewed_sha256": "e15dc8438311b2693f913c20ebd5248199f22d218e987523bc2f6f2f0c267fff",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "a1739dd8ec0a9cba165f69c745a576ffcbde33c7c0a405d0d3e4b07a6dc341b8",
+      "reviewed_sha256": "9ad17ab27464ab4417135d4dda98847833de652c7314a3e25192a125c519e954",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "d0cf393c86d184be068e4fd59cbf4dee4b9334ddfead36cce1df2870cec14c37",
+      "reviewed_sha256": "7621338756f5c26484089cef26a7ed5451e1049b2a6a68d11870d83ada29b194",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "2443a8a8a6453dc45fbb258381bcc7e7d962f28aaa2a9cc51f12a274ef17c455",
+      "reviewed_sha256": "15361848754e223fe1d04eaa8febec77213938abd2f5452a90064d67a794dbe2",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "587f26bda6e8237ca5bd42ed4f9174fe14a1f295163d96119d07710d576a021b",
+      "reviewed_sha256": "beabc6e3b4f6a2fdfe9c37a400a3069d5cccb2a3d4969ba9923772ceaaf554ba",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "5854ba24e8e42b726254884f457a09588b08186a7b0fd468fc3b67a131bccb31",
+      "reviewed_sha256": "6eaf9efbc869dc01af19459dbaa29b1a3dc603643c07e22329111252330f57e6",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "9f6768e81321af77f919dc8a87204cc3e7823e1fc5bcc7f61326647385230469",
+      "reviewed_sha256": "dfba3ccd52071904d7c397eacfcf32001f0fbe37eb900f185c32ae82d9970c85",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "ff4dedd2367ac0c317de0d44d0d5c7ec24a3d063f419b4af9fff14b750a5372f",
+      "reviewed_sha256": "dc2e9ab27381dc5583891f0af3934dc47d1c63858a9c304271c251b2bd00a281",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "b8943747ec7d81e7f413162dc3c631545ed4b8c3b8c46be85bffe7108196d660",
+      "reviewed_sha256": "65b32715a8fcd88000139b05f6e62754e2cd2c3fa1a8ea9580733ccfe4cef0ce",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "a20cc6299ed3f197b29dd8e81c7feda991dc985739b8ae05f40637be980dbb73",
+      "reviewed_sha256": "0405a863ef8c8094546e85eb8ed35e71b0418b45ed42c314e378b909e830384f",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "a960e29f770bcf6aa140a0876bb3b4416f48eefe068bfc099b90015ea6453f95",
+      "reviewed_sha256": "32d853454954a9d9707063fec9fa25f92c9429232ea69a01f37222bd93a911c8",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "f090e88ff29a494c4c23d5192215510bd6e377bb6db0d4b9d1d42ab3daf68436",
+      "reviewed_sha256": "150df549bb35071545fc3e31b6d3f1e1d68e83abaff6533610f239102d984268",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "1fcc0a7a40ee9b5f4c413392970ef652eb8c2efae71872e7471f53e6fc1d6cd5",
+      "reviewed_sha256": "3a1e2217f02871554a7a92949f2ad4c45ac083045e3f46a7881e7fcce3b90455",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "eb75660b3b5689a3792bbde24ee29f478403af7adfd781cbc5882611c1b29f6b",
+      "reviewed_sha256": "7da330927c0d9d97b716dade03bc2cbe2c922eb71529a42b336969c78e98f664",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "66556f63caad9c8404394c33125dc7ef6961a48c5af6ea56677b37c2e1e5759d",
+      "reviewed_sha256": "9ab2c98ac1407726d81f4f24316f762ab75246da6e34418436ae838f761d086b",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "80b2eb7c5fb24bcff77f2aa00d8210118e1983b5776ca54432ad280ab5f5f0c6",
+      "reviewed_sha256": "02f0b38545f5287e92bd5741611867e01d3d9c1d3c4ca32e33851d90b97e87e8",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "d883fce467171bbb38ca9e392be4421414cc111785a872cd8e78f8e515ecf063",
+      "reviewed_sha256": "520cc7bfb97a80fa50ae4fbc365dd91fe43980f7dae722a0880c09651b42886b",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "66157b5baa5b59d113c909a829bd9ddf777858ddd02a50cfdf466886ef24498b",
+      "reviewed_sha256": "7025d23ea9dc69645392d8b7da1aa9b2237624e2611a176dff3540b86f9ae0b7",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "2463a96ae9bb65484416d169b3ad5a0e5ebbd5104d48b8a9f20712602a51a75d",
+      "reviewed_sha256": "cc73f8723ffef94419d72ec13c804372a261b48c9237996f7223bd49fa4c4d8a",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "b75a1ff6f7601cb334d4b0d7b79c59a71663a023493be85f48943599672b89a2",
+      "reviewed_sha256": "8e51217a41f60f71a1b6c4dc087481aeed0bb2ef6ea6404057e6eb34397cf4a3",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "ddc76d2bcb19ab0925ebe35963a96b12b1b366590ceda38fc4bda3c0333861de",
+      "reviewed_sha256": "4535f33fad42926513df47527d80a153ce2e87cafa2aacef8c64120fc92a2c38",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "6518c3ac66e2995515d6674db6623c158619ca10b41935a224001c0f74136e29",
+      "reviewed_sha256": "34eae32415e9e9cb8ecb5dfcf23137baaf3af21adab1418310a5bdabd3e3e8e3",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "0566619902f3e97b8df27b617b17355cdcc0f39bcd6becb17da062647d9ef755",
+      "reviewed_sha256": "d1d98e18526f33a78207b474d3ac84c675e8306ae039970a104707dc032bb805",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "269761dd449d95f64a742c3ad1587e0987ad14354ed5a34fbb64480c50380cfd",
+      "reviewed_sha256": "67e94f4664b21b8fedfc661793afec320f3bed03f1e53beb4c342faa80196935",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "fc93a155fb349217947840af8eb57c48c75390794ed8528d82cd8e6c059d9a8b",
+      "reviewed_sha256": "6536872236ea4bec8d7e8093b60fdd5f345febcecbf597df3d35e78a797ad3fe",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "a1fb91b7996887f35705fd3738a2d3700200886503956d26bf2e5438afe13c49",
+      "reviewed_sha256": "f303801302501564d98055f9d69e699098aaa204ad550448ebca6dc2b1ca04dd",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "9c4e85caa73ba2ec75dfcc75dc5813d596c2b6aeb1e658c2db3dd3329fd3d87f",
+      "reviewed_sha256": "6f6c35653f6211b1db045ec151a01f8c33399ca718b2235b9bcaad9c5b66fe54",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "1b8540fa0bb225d3a95d3d13794fa16588c2374b718607f76bb54fc961642b00",
+      "reviewed_sha256": "3e5ee57e2d5b1df80068b9d32e2610587c5ccabb93a574c93b0a9a143c2219a9",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "07b33bae4caf6288d8fdfce4be0e8779b26d21561359da23d223a5eab46c30a7",
+      "reviewed_sha256": "6520fc4eeabf5107a8ebf845866578b133d8d1d88807f7ab4626d57f11e5fa82",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "ee0b2808446fe411537e9c1105c984d9cc578164b60247c2508f2ffedd0ca35d",
+      "reviewed_sha256": "1e3d6ab3e1452635d3b4406edcfccf62913190c50deb4667e2fe0825735e0ce5",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "bba11a118ffa529a4f90d0c71083f5448f5d6a554a2a23ffc0632d726c5c2e25",
+      "reviewed_sha256": "ce11076b3a977d3c525b41c813d0c3fc9f3c1ea7d1634c647863b7d808a4cabf",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "371b5a7871c672f680f01b75137ae26db22311e2b75476ba33d74912a34048d7",
+      "reviewed_sha256": "4f5c187e9c52c263c81fd6a4b029a799b422b87999f72e12d50b5e1c6c3b9bf4",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "d7314949b447f022b84e261c8a9e577a55b6692ea1015c65d396a57e6cf414c0",
+      "reviewed_sha256": "59000b1fe9e019d95307b744ab29f027397f9e8f387892979831b2e4ad2fea32",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "55e8773e18854a261aeae9bfb678c3d75db3dbcab7b39a3c345867be2a4dd032",
+      "reviewed_sha256": "f064df09fdb0c94c114456fbb04ae1f42bc780c6827806baa6e81feae581089f",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "204b2a2dd13d6842054de2567bcd32877d627dc0e060e414926e209ee84a1d97",
+      "reviewed_sha256": "5e2ebab2c5f8b2cc083e990e1731c63aa2d156af47b12c7b367cf2e7f9d99639",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "9b136b7a371ae86bb9266152be3fb9f2a98acc36d68590ef532341e590d9bbdb",
+      "reviewed_sha256": "c0a6b329d29e35a050cc0238ee1a8a08b115a590365be712c07bbb7df1a2f890",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "f3f290c53454bd74ac5658d55a48be10afb620b75445a7dcd4e690e47044fdcf",
+      "reviewed_sha256": "1bc3c9e25d10bd9ba970d9d2c35a63c9f7f28d80113e11928be02a0dae3ba9d0",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "1fa40c2615dee2398740e53af6a584fc990e1a9a116fc854f1fc787645a62473",
+      "reviewed_sha256": "5b6102453b28ecaabddee680b61e40f169f6a697f7d693083788ad361f2e67ed",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "fdcac96a1e9d04390fc74f3834ab8b6ea9fd149efc372410d386faf8660b934b",
+      "reviewed_sha256": "d73cb1aaab952387834687bc3f7ed094a39e41eb369d30aa049ad2c572a459c8",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "1afc17cbd3aa40ffd51f1e52153188bfb4e2e90eaf85496eccca7263922aad8c",
+      "reviewed_sha256": "c232af5f517ae618bba52fb8a0223f9903cf9b48c276544990119e9b348dbe06",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "d0297d944c8ad6d2ccbde0a6a3b262d48afb1230ad0e6609df652261000b9ee0",
+      "reviewed_sha256": "e9a922395d1569a685349d4677c3e55c7b435e2e08da2af1373678001457fd9b",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "34f92972a58b90e78afcbef35ccb60932e772d937dd100ef1ba39df9ff6eef5c",
+      "reviewed_sha256": "fb6b9a7c2c6c705c11e086e807bd928c6ce7f4672a9c18b4aa08a444cd9c5e8f",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "18a59bc4d9ce59535f41dd5735f1c56b5ea98fa7b123bb34ae2ce654799ca102",
+      "reviewed_sha256": "b989852e65ecb1874576f23a3bffb44f288b4d92199083ed2811e2876b2c7668",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "eb515226a704cb87a178b3e6dee2cb3e3e80d58235e80648169fafc445362a21",
+      "reviewed_sha256": "ce81c71f88f9b48fcdd540da571c5b80e36e883f2a5b809d5a63520c69ecdab8",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "c89f5d7507ea6d40419b8368a6919e4039e630b39d742d412e645db7493081d6",
+      "reviewed_sha256": "8d4f0cc5b2028e4d272a703c2410535d663711a172073496f374d110d616d5f1",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "b4690f85db9d36bd3c4e6279402ba6b82e40f48fe413931dbc2ca4dc7e8e3f2c",
+      "reviewed_sha256": "3cfad79ac11c0f028f65e48b39cb0be9ea2241aee040ddde114496100f584998",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "762b93192db0fcec5ec27203a5722efa8c6965d307be22d58b87ca513336b1b5",
+      "reviewed_sha256": "5ea63509a9324e09c5f9edb1dc30c7702f6b3b2b6535f2028dd0007d4721ce05",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "93940fb5af1457e3c730c52a60941a7b25aac3fd1f342d77ca9b4b7a45cd5239",
+      "reviewed_sha256": "e410bf777012c7e4dcb181fa3bb38f759b27a3fd5d1f7be63f203c86e8b302f8",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "93d228a2b50f79b2da68a904ca855efd5d0d8e266cccd5c7d0176ea261df01b0",
+      "reviewed_sha256": "ea2c650ecc08ccdbb5d813fa7f6923fe5431a223bb89782ae49d6b470bee253f",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "ed870f4635ae336d41faf09e01937204425513609b42a3891fd564cb79075cb0",
+      "reviewed_sha256": "c7ce334d001328940cf73f30ad3350e948d8c0637c88f3ba0011fe89b25ddbfd",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "ac66596718f0b82ddb17c3dfebc6f52a6fad65a1253a344c97ffe4c46740655b",
+      "reviewed_sha256": "2bc6b5e0fbec30a144acaf1d4a8d25c555aa46c8b2b22009efd722f70d9bdcf3",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "5b54b0961acb7a7e83461f052e5c8c025a0d172a9559b6cf5c4595d345925b2c",
+      "reviewed_sha256": "b890c796356d24746f55b741816e5a0ae15fdae5be474c8f2ec1d0850b264c1c",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "19e459e16c5b392c85d6ad2d92bf996edd876cd10cddb005c415ee44120a9b91",
+      "reviewed_sha256": "98513fc31a5e788ea3da29711122f79228dda29f4317ac78e5f5addc60dab679",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "dc64438005c8475ad199ca2f485f303d7fe3a802a9ab4d39b788d7477c44c45d",
+      "reviewed_sha256": "f7d477baa6cdaf21fb6940b56e8677f20bff1f962446517cecff8505bb1a53ed",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "6fdad45efd8637209a2da77b4173ebdd5361ab9f25c09b4565c53e11ab60a3d7",
+      "reviewed_sha256": "d32a8e046081c166372a30bd306c35081c4ce2b567a473bd36618a08cb0461c6",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "bc86e8b44ae6b61fcea35cc84865765a87421e00eda22b4fe3be050869d0a66c",
+      "reviewed_sha256": "689b30e19266d6834283ba05cbe62fe700321b11267755f15cb7870fa3d60512",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "abc219731b2252889242a982c67c1bd28a47c080072b4cc91100df7c4717172a",
+      "reviewed_sha256": "0d40d4e5c5ee6fc25b12d7f0eaba71a499847d46920b480bd054a6c064782baa",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "d25edb207ca10cf0240d8db2b15b4007f1e48a18a5688fe8e1cbb5f504d98909",
+      "reviewed_sha256": "7c6c3d7839f9176b5e6e732925de0de7cc1a3e0ac43c6c0a560fda81e4c6a79f",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "73bcdc742db0432c4b08baec0325a53d9a857e37ea3ab643ac2218bd9d1b8790",
+      "reviewed_sha256": "fc8715af6e253a40c6453bd750268eb20f3e1edc9afaa0dcd598ec2067521d32",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "5d8ef68a40300dd91a9c63da356164842434d98e0e0685336ff0599327c04e88",
+      "reviewed_sha256": "4236540619fdb75758ba465bb8858588180701f570af6495ea00b178f4ab994c",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "a4942e829adda9c8363a4134a197886150b43e42f5264e7d05a343791a97c679",
+      "reviewed_sha256": "1b60ad44d307ff4429be19352f4c4861b6eaad73eb24be81c3e3aa085aa12704",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "3b7fa81450c42367ec9389ee84f1ad2686850b297f720165329945856ff9b688",
+      "reviewed_sha256": "9e14bae3abb3fd2f93d6a8b1dd3e713f8e4026b42e086e50387d59cac4754f21",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/index.html": {
+      "previous_sha256": "31e0dc0df65436ba4efdeaee2751c15b8f3b5d256b3b4f500e599b70ce107787",
+      "reviewed_sha256": "cf20d36de0ddce2a66016d23ff2eae9a846752fb2d597ca9311652f4a7c48828",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "947dc2caba3520c1bd4adaf6f36d7cfdd9883a592ac9e249b0a9fd7bf498c0d8",
+      "reviewed_sha256": "dc8b1b3ecbdf821e8ae35f6308199be620f7591791be216ccea8d165b74bb0aa",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "7498429e9b69ee4b62bf19b0546424374734e783d1deb86d2416d1ecffaa31ff",
+      "reviewed_sha256": "2aeca18d069ee4ca4583f2db994bd50198961fb467a6577c7082d0328846818d",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "7bddb2dc6e51995d46f318857029ed7fdde305214287c8c6226e727c7f2544cd",
+      "reviewed_sha256": "e481c934c566929c27a529367dc07a02b391a3924e323317c5c095cea11c0b74",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "9aa0de8d4c31a5ff5f1173fe020c163bc75ac62d085a216810ef636c68759274",
+      "reviewed_sha256": "f9b706d77a3ec425dc3590c64e3f9d15c916d04a1494039e90fe4ac965f8e965",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "fb865b27aaa9ffd949089add707eed45452a86d37b524321bd8205d6c742cdb5",
+      "reviewed_sha256": "dc710ce7381c67d9135d5478f2995c3fa22b47031e458629049bd9b0ff095418",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "c65850744407a64a0f930eefc9177632ddbcbabc42a6f6d79b36408d64931758",
+      "reviewed_sha256": "d064e871ad9802003b2c15c1a47aa4c68546bfedb46cee4a1490ec0d1505719d",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "34d20ec7c6155510c3fa460f6ad908b2d67a2e171d2e8a17dabbe13c593cf613",
+      "reviewed_sha256": "1bbe37df4171044cbe89e28a1471a0b7bc683fb514583200e61e4acd6423d01a",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "1eb0f589917f9d078987c3d4e9152d9db4d453c573798b065aa61ecf0ba6164e",
+      "reviewed_sha256": "eae29735b2ba273d63093a73e9978bd1be1c4a3aba5519370c3f73a153e3a482",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "5159e8d821688e4944802b2ced3dd23d67ae099b0802e87eb1fa0810852dad06",
+      "reviewed_sha256": "0f0bef98ff66cb4af0ca4e3588e87b5d64bb273784b01df4754f1ecf12b8d01b",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "2cdd427ca8e5421b440557d5d97125bc3707f92764f1eb9b977d9dbfa6142485",
+      "reviewed_sha256": "7209588a1b8d62fc12eb278cdeda676cc084dd5292f136fbd012193e65ba08a8",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "136e900f0eea5cdbb78167bdf36ceeae055725358792ab9cd789f25ceb222165",
+      "reviewed_sha256": "5653dcd91549b88220091185300852114e3c725eafddc6d40adfe5016c43c65f",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "6f870bc76a092cfde8519a19bc1ecf07dbf6947e0c220a3c79be47dd24f10d57",
+      "reviewed_sha256": "5c4d5c1a7ff2f1372d7d32dcca3b5ae7c045f32feea5345b49443f5f62edb1e4",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "784e27c12991e26347fb725b56260156882a675f97ff81f9d64dec38689dbf80",
+      "reviewed_sha256": "53b5d9f537561b5e086c9e5622d5772479b51db83d613afee2015572d51e1e6d",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "dd90ea7f774c95d32b850be8677aa15e43b01c22072d8c5aeeda99338c333b33",
+      "reviewed_sha256": "40c0714829765189c656e43efb3b1f3999d0e13b0c061897bb28ea0997c7c262",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "8c087aefadfee1151d9cb3e83ed4001075af09c8c7e751c3233902e2c5546f63",
+      "reviewed_sha256": "3d08efb97efd27eb514a1a9e0aa5bd29e3ed37ca32bb5d3d394517d7b8be7fa1",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "c3c739b313877677bf2d8089537edc346455cd63dd66304b35bffcb5b16d7822",
+      "reviewed_sha256": "41abc9dfcfbdeffac8405a9e7424c4341b8e45c8ee063eaf8dec4533f2f0e14c",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "7e7b58dac706bc32be0a55bef391356b413a959fd8c520e3ccbf387a25c41b25",
+      "reviewed_sha256": "1849cbc8f7f69845041ff91307743f20b6d1e1ac7829f91d17a347ebb42c5a6b",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "e38876ca470afbc291a071c4c6a5003bef94760af036c98b69baef95f8e893bb",
+      "reviewed_sha256": "2a39aa4fdba25c569490f618019dd4a205c966cd985754b7ec683b4a592d1797",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "9a8880fb703d0572d2757445ce9059a09d726113fde3595a995ea431c16cdeb4",
+      "reviewed_sha256": "c51fa8eaa721a5afe9d4cc15a51d2f5f2ac93e1147eefc4ad5dc2e472bd456e0",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "6fc90c37d3bbf9001ec674fdd934585d2075e01d5226da80b7e0061970174c82",
+      "reviewed_sha256": "00c44c99fc6d4b7db85e20c1b124392d9c020cfd7638b3bdeba0ca08ac027d2c",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "77f44f3ce45a5700cc9b65eb9de9ba042cc855704eabbab86bb41563aeda9fb3",
+      "reviewed_sha256": "e170399e41a65a72556998c5d6ded773e846f5ea05b18d03791b31e54ac61210",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "1511386f9a1ada22509c1a7557d551ea0c0a6ca32765f3a64715aaf1ce9f8a14",
+      "reviewed_sha256": "e7dc201c22fe66d685cf2de9dd763eb35f9428616446b2abac8f393ab305863c",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "3734b52776ca84ff9b467d418dc6a718827747046beeabf05140b9a082507e84",
+      "reviewed_sha256": "f7c00326193e9a32a78011f42065b7447b72e8fb4b4a5c253ed3618e5c466224",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "899f9d41ac7b6fa9b9b8ddbeaa59f0a617bd4eca9c3a0b4dd13062c14a60cb51",
+      "reviewed_sha256": "f79a781c0657707752c186feab4a113d2d2f90e72fca0007062d45bd2989fc71",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "e25f04b27c0f4ad4176d2ee097166dafa35b246f0377b9615688720aebb234be",
+      "reviewed_sha256": "b906f9b90d6ec9664a25e1958f6fb1878173018a295f8c89ea799c7f7e5d71b9",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "9cadc0f7f27e43e9b169d46ec063d9787f057ac6838a2be0eb79bd4c1530b883",
+      "reviewed_sha256": "8936a2c359ff3ea618351a31ab8998f7d9b5236ac7d3c6021ac500a911871e13",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "3ddbb54eb169562f59155fe1e6dfe55d1f29a77f404ca41d580419f7ff477a88",
+      "reviewed_sha256": "e60c6eb48eb318fa6453ef3e2ba59dcb8559251f01e2a46f798330313004ff1f",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "cd1547cbebbf9a0872928a9b27180b579f42a81fb10def4555939acbbfa82d29",
+      "reviewed_sha256": "cacabd5b40f13b1e5fb8e24d8c87df7c82d18706d238bca1817ca42e063cc8d8",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/reading-comfort.css": {
+      "previous_sha256": "10ddbd4ba75244b1b3340418f1c864797ceb02b8fcc6c086f58d10a307fa5302",
+      "reviewed_sha256": "99a02ffc1c7fbaf9821da45b1dd8c360e3664780b96960341549ead01c2b2309",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "9b19bd77bb55efed782c0fc90ff9de3dc7ae1405750a2eff687e646933aeb556",
+      "reviewed_sha256": "114ac02e8089740032607ac766bdd348a407c04931086abdc5d78fa0fecc89a8",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "07fb9001a170bb9f066ba67a76fb535352a5bb63a76b936b73543abf6552c037",
+      "reviewed_sha256": "ea9485495a02d2438657d9456a096074831479063bf1e9767bf9cdb221dad505",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "5071aa728c8680b433ed250b0d51e3639fd65380f5e97c42dcc40855dec7ec4c",
+      "reviewed_sha256": "2943589a583875b0dd30b88f04ef80a8aa9ac2211c501ed71f566c741c56e73f",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "312da03f9c4b65800b71738e41e22d3d672adcdacace1c5926659914543db37f",
+      "reviewed_sha256": "c08be180a1bad8cad996e43183d627aa605cbcdbe378f089d237f64497f3efc3",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "90b3525d5820d97ef4b86d97849e78ddcb2836bf193d9e20e0b4e44bd4b9b5e8",
+      "reviewed_sha256": "5d0a14057efe004a769edb46a556dca1084e9635ebb1df758f68e1f6c02339b3",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "291b507affa71b01978188a9ef5fa6f0c867de12ef3e7fa82122cdfeb6e5868b",
+      "reviewed_sha256": "c06971c02f95e347527a812b1f5ed70a73ab51e2b6dee482457f36ac0a8677d8",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "9870516158c06978c24349bd6f9ecbd65bf104acfc38c25d9abebbabeece6330",
+      "reviewed_sha256": "6909bffe40a5bc79c15d5d5f21b39352bec9c519c5a093d4bda51b7d92818a30",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "86ae88dc59407f3914c3dc81ce8b1696e683005810da4f85c125130e35362ede",
+      "reviewed_sha256": "6c78797f7a34d3fe011cc4b83b06daa2e4dfbbea8dac7ef190f0658d996d5495",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "c596e80fe95a8cab9afe5db513a4a08b147c9acd2c0d56ebec1ef71a1ad44873",
+      "reviewed_sha256": "73e658394ecad92d32788ff4e8deacc3a411360101d7ec6aa8c682b212802974",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "6d87edd69d4b4ef55ad80a56fade18b097c794244e227a00e1cb82d7cf1ac05c",
+      "reviewed_sha256": "ea3bc1182307188c247f68161f2b988bce5d18c819c4982d52925e6bbc7050ed",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "43e8e87e057ed7d91f107e234461e9818bcd89f5d1569dc0f5fa6fafb1fbf3c9",
+      "reviewed_sha256": "9ac70515dd116c68660d027a085c0a99dcd123d42888b4ef0a61ad4bf296e3ad",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "9631536a945a2ae1a6a0f2babf90aebe2af789ae25a0ffe75bb99d77fd8e5ea1",
+      "reviewed_sha256": "9aea43c4923bd319cbc9a9b460556fcf95b5699298a10bb264242d09a87ac8aa",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "d1b663941dc7781f05e227939607ae51d2977fb6f1078be602afc996d462c0cc",
+      "reviewed_sha256": "93c7b6c0b6245befdf850cbd20b14e98405675cc27b1f1ee5993585fd12d8208",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "256d5d58b62765744a24297501ecfcfc660692188e720c820c0361550ed8f482",
+      "reviewed_sha256": "d5cc63248b8aa207d969c6d4cec561607973bc9788a4c8dc92e26e8d65e9c9e8",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "60734363fc420e3b9f26bc135361fdda6ff49e2ef4368ff1d0cc3b3f9b0e4a71",
+      "reviewed_sha256": "8db3be7a8ff1cb332f5b876d3fc2ba2d558bdb07b810d8eef9eaae8c92189790",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "858968fe552de9402f34dfbdc543b355f35dcfac29f5b291cd9f3e9b15b1dd01",
+      "reviewed_sha256": "fb56a796b234f32732048cf010d28baff582ed7b364701c5a1e068acf8b9e9de",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    },
+    "scripts/verify-reader-comfort.py": {
+      "previous_sha256": "239e92466c87a1f1e93ff2872c699294de1cfe09cf5a2e160c27c768a95d90d0",
+      "reviewed_sha256": "5e22470567c99c31532b1d723e22393e988da1f6ec75295371c965a96d5d40ac",
+      "scope": "Upgrade site taxonomy to Six-Pillar Modern Computer Systems & AI Infrastructure (01 Hardware & Fabric, 02 OS Kernel & Networking, 03 Data Systems & AI Data, 04 Cloud-Native & SRE, 05 AI & RL Systems, 06 Agent Systems & Harness), overhaul left sidebar with 6-pillar switcher/search/bridges, expand dual-layer sandboxes to 33 chapters, and add 6 Agent Q&As (94 total)."
+    }
+  },
+  "review_scope": {
+    "chapters": 82,
+    "reader_mastery_claims_added": 0
+  }
+}
