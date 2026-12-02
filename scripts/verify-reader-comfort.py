@@ -135,7 +135,8 @@ def check(page, base: str, article: str, label: str) -> None:
     if page.locator('.code-block pre').count() >= 1:
         polished = page.evaluate("document.querySelectorAll('.code-block pre[data-code-polished=\"1\"]').length")
         assert polished >= 1, (label, article, 'code block syntax polish', polished)
-    assert page.locator('.chapter-quiz-card').is_visible() and page.locator('.quiz-q-block').count() == 2, (label, article, 'scenario quiz card')
+    assert page.locator('.live-calc-box').is_visible(), (label, article, 'live chapter engineering calculator')
+    assert page.locator('.chapter-quiz-card').is_visible() and page.locator('.quiz-q-block').count() >= 2, (label, article, 'scenario quiz card')
     page.click('[data-quiz-q="0"][data-quiz-opt="0"]')
     assert page.locator('.quiz-explain').first.is_visible(), (label, article, 'scenario quiz explanation')
     page.click('[data-chl-star]')

@@ -2167,6 +2167,35 @@ const decisionTreesData=[
    res_recover:{done:true,title:'架构处方：预写持久意图 + 全局透传 op_id 同事务回执 + 确定性重放工作流',detail:'发请求前先落盘唯一 op_id，接收方将“改业务表 + 写去重回执”包入同一本地原子事务；崩溃恢复时先对账权威回执并按确定性事件历史续跑，最后独立核验真实产物结案。',ch:'agent-recovery',chTitle:'G4 持久化、幂等与崩溃恢复'},
    res_rag:{done:true,title:'架构处方：BM25 + 向量混合召回 + 交付前源库 ACL 二次验权与引用溯源',detail:'用稀疏+稠密双路 RRF 融合兼顾专有词与语义；将片段塞进提示词前必须核验当前提问者文档读权限与最新生效版本号，强制输出可核查段落引用。',ch:'agent-retrieval',chTitle:'G8 检索增强、权限复检与证据交付'}
   }
+ },
+ {
+  id:'agent-triage',label:'Agent 烧钱、死循环与假完工急诊',
+  start:'q1',
+  nodes:{
+   q1:{q:'线上智能体此刻最刺痛团队的运行异常属于哪一类？',opts:[
+    ['词元账单暴涨 / 多轮首字延迟高（前缀缓存不命中）','q2_cache'],
+    ['死循环原地打转 / 改坏代码却拿旧绿灯谎报“已修好”','q2_loop'],
+    ['点停止后残留孤儿进程 / 多子代理工作区冲突丢文件','q2_cancel']
+   ]},
+   q2_cache:{q:'排查提示词前缀结构，变化源来自数百个工具声明还是长会话历史？',opts:[
+    ['接入百级 MCP 工具，或搜到工具后动态改写顶层 tools 数组','res_gateway'],
+    ['系统提示词开头塞了秒级动态时间，或长会话粗暴截断报 400','res_compact']
+   ]},
+   q2_loop:{q:'智能体是卡在重复报错循环，还是交付了未经最新验证的半成品？',opts:[
+    ['反复拿同一组错参撞同一报错，或空勾计划清单刷进度','res_loop'],
+    ['单测跑绿后又顺手改了一行文件，没重测就直接流式报喜','res_stale']
+   ]},
+   q2_cancel:{q:'故障出在取消竞态残留进程，还是并行子智能体（Subagent）协作？',opts:[
+    ['点停止瞬间沙箱子进程刚创建完，沦为杀不死的孤儿进程','res_reaper'],
+    ['并行子代理抢本地端口互踩，或清理工作树误删新建文件','res_subagent']
+   ]},
+   res_gateway:{done:true,title:'急诊处方：切换“核心常驻 + search_tools / execute_tool 双网关”稳守前缀缓存',detail:'严禁每搜到一个工具就动态改写顶层 tools 数组击穿 Prefix KV Cache！保持顶层常驻声明恒定（~2400 词元），按需以文本披露说明书并经统一执行器重判权限，缓存命中率立升至 90%+。',ch:'mcp-protocol',chTitle:'G1.1 MCP 工具协议与双网关投影'},
+   res_compact:{done:true,title:'急诊处方：三段式静态前缀排布 + 成对裁剪分阶段上下文压缩',detail:'将动态时间与脏文件状态移至最末尾用户附注；压缩时严分窗口占用与累计消耗双账本，强制将 tool_use 与 tool_result 成对同留同裁，且摘要绝不升格为 System 指令。',ch:'agent-memory',chTitle:'G5 上下文分阶段压缩与长期记忆'},
+   res_loop:{done:true,title:'急诊处方：参数+观察滑窗指纹熔断（免误杀只读深挖）+ 宿主状态权威',detail:'按“工具名+规范参数+返回摘要”检测原地踏步并注入换路提示，同时放行翻阅不同文件的合法只读调查；明确区分完成、停止与预算耗尽终态。',ch:'agent-runtime',chTitle:'G1 Agent 运行循环与门禁控制'},
+   res_stale:{done:true,title:'急诊处方：验证证据绑定工作树哈希（改码即标 Stale）+ 完成门禁拦截',detail:'任何文件写入自动废止此前旧树上的测试绿灯证据；宿主在推送完工总结前先过完成门禁核验无陈旧证据与挂起任务，并配独立干净上下文 Diff 自审。',ch:'agent-evaluation',chTitle:'G6 轨迹断言、证据保鲜与联合验收'},
+   res_reaper:{done:true,title:'急诊处方：原子取消墓碑锁 + 迟到句柄收割器（Late Handle Reaper）',detail:'资源工厂交出子进程或容器句柄瞬间原子核对任务取消墓碑，发现已取消当场连根销毁进程组；文件级 Undo 校验基线快照哈希，严禁用粗暴重置冲掉用户手改代码。',ch:'agent-sandbox',chTitle:'G3 零信任沙箱与迟到句柄回收'},
+   res_subagent:{done:true,title:'急诊处方：窄上下文契约 + 权限求交单调衰减 + 增强型工作树回收核验',detail:'子代理禁复制全量父对话，权限取父当前权限与子角色交集（父降权同步吊销）；隔离测试端口与临时库，清理工作树前必须同时核验受控差异与未跟踪新文件双双为空。',ch:'durable-workflows',chTitle:'G7 持久工作流与多智能体协同'}
+  }
  }
 ];
 

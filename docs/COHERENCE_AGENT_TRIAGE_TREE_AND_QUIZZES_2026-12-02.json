@@ -1,0 +1,660 @@
+{
+  "reviewed_on": "2026-12-02",
+  "base_source_commit": "adafdade151ef12f7af74ceb39c9f6b1716df32f",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_AUTOPLAY_SANDBOXES_SEASON1_AND_80_IV_2026-12-02.json": "bcf5c0ea3e1f6f87ab6b3b96664b474f2ad5150630b33cc5ae8b2eab2783c7c2"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "2512638a0b941d3a6202681d8391c05e6e35a014431bbbcbf175948cbbb8f708",
+      "reviewed_sha256": "891306757b96c2e971bd1fba5d6092d5cb2bb3ab37b091d6cc264e0709b1940d",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "8107ee4bb5bd1ca2cff238e6fb22530985e482cbc599d03e1fbab7068dcc9956",
+      "reviewed_sha256": "0ececdcfee4c0575a02f82ca6add6b8c5fa436142965fc616baa5c970e4606f9",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "01999f388d0e92de70927393a75554b92c494ee11e999aed39c6c94cd8a745f8",
+      "reviewed_sha256": "b32dd94289f66941876f34a3cbbf5a76e61723052d3ceea3a608266b5ba0abbc",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "343248a9e37a8adbcbe9831618c41bf353074c13a79e9637de4867a9965471cd",
+      "reviewed_sha256": "415c804aa216844f5a326dfca47ae2d5405cda115e3a00d66d949a139ac42453",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "728587e9648760335cc8198f48cf83beb41727d838c6cb6e01de3fb71f3dd6dc",
+      "reviewed_sha256": "f0723bfbb3597f8043eac55ca49a04ecac7571bb651f6d2b75be62b88f3d31b0",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "025290f4690319eedd467817af547587921c58635e129dbba47c2c03d8c38012",
+      "reviewed_sha256": "9bf13000bcebaf0e07a3bf00e54a2077e1cf51fdd410fe33ab7cf6ae43a0eadd",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "4b4169dbb3a2b6cbfbe78e939df86468ad0a4c4a94692a43077f10952362be7e",
+      "reviewed_sha256": "09dd52496fc214ed0cf25eab290e2ff8c88a35bac8aeb3be10f608c5a82d3b18",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "e585d44be7ce93aec379138ccf3808c379c9d20880a7c683aa69535b84b7bc07",
+      "reviewed_sha256": "f52a085239e4799e08f433c00a004648498a7f245b6b18141417b7fde9f4b2cf",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "1f14a8afbea66c9173a7722cc4958da6c17b90a3930c8bfd43c76a961e73fd62",
+      "reviewed_sha256": "a40da5d484f5f68ca6cf802c8587b5299b18a6a244e5e63f08d86cd2019f0078",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "dc45fee45d21cf1991b509284d25adc40854f9a348afeb66686b491fe41ab3f8",
+      "reviewed_sha256": "d18075c6c2f5f537089507ae146f194a357044a9676b589aff51081fe1dcca53",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "4a08b20021a431a1d627df04e89d1d2da83c0b0d5c2a4ad111dda4dfa1404fe5",
+      "reviewed_sha256": "962e4389307030069e6c8d017c4b35b73853797cfe79d1419f364780ff9eef54",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "15146a99da7127be9810a4b02cd9ac12395cfa86844dcf11b9c4757f13eb7bd6",
+      "reviewed_sha256": "62649da0c1ebb744bbb171178cbfa94e005540cb6bfce8ee55654d5a8f568a71",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "0da453a1ef81dac0702c367c882f3c146223453895286398535f8f0690ec41ad",
+      "reviewed_sha256": "9dac5e27e65669e875edbab581386b7185cf1a42068130fdc666fad0f014801a",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "d56b339a5b7aac965ccc402abcb00cc643bb87317fe35fa3f36946662effcfdb",
+      "reviewed_sha256": "233aaeb2e5938c2df33552ffcf10c81d27214e5ae5af3a31b98cdaa82b8721f3",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "0306dd936ff15128571c4d96a94d733dc0a571faecb293c376166496bb7bb82a",
+      "reviewed_sha256": "2172adda509c6aaab120bc73807755c316c6a7caa6625c9ccce59181324eaf46",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "677aea5eb26ad7dcbdb7485d54afe49b7d11862f59dcbb0a7868f89e8c776abb",
+      "reviewed_sha256": "d2541a34703ba8ab9a6599dcf202ff13bca63eced2966ef1c9e749ce46d7c7bd",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "110820c2003edc8fe333d396664df2a384c1b13054f530f99e88ff8724aced98",
+      "reviewed_sha256": "ec55fc3803bdb9ec1b3a1d4530708717de61ec295976f64a9f6b88175029599b",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "4cdb58434e258f1d9a5f5e27c08965c55181631ae8fddeed6110811d105e565b",
+      "reviewed_sha256": "e3b99aad9757bcad814379b11595416a8886af08546cd040caab932dfa2a138b",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "c278407c787bbef0fa5582fefdb71483de6109fb50bfffa93104e481f9a5b5c1",
+      "reviewed_sha256": "48eb19e80fc51c03eae5d1b0e3ab4cf3bb42c9bda3e8e658ec3f5c60346210a2",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "0f84609f3e00e2bee34325ad3cae08becde9d695f1bfd28b146a78878893be0f",
+      "reviewed_sha256": "8556984b87be8c50da6698222d045d1c37c40783fa126ca9999fd5b339e8bd90",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "831b64c49a20e81bffa90e73c72e353b1f570a480824d825637e5cf177d0af84",
+      "reviewed_sha256": "de0e9a3b2d5a7ad3a5c1c15a958b04982f6a3252d279396229d8555f61b5bd94",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "d256d802145a289ef5b9e50af59e4df30a5b6bd27ddb5db845cccbc7bd092a2c",
+      "reviewed_sha256": "0e6d2e045167a31c84f4d90ee6ad6aaa98be75913d04912016ccb032bc0e6e9b",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "6d9b821bc30bd8da2b53e19855306bc52df582cf0120e6a7e05184d4fc969bf8",
+      "reviewed_sha256": "96f7f17ac49aa2ed642072bacae55aae7bdaeeb148fa2827226e243f01217399",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "03dc3bc4da44f83ca2875859a881b4450df4a6b4958488f7d170905dfa3eae4f",
+      "reviewed_sha256": "53660ad607bb123918e00b28837d85c782e5ab61ec72c89dad27ccaef8d163d1",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "a80af14beb8098fc1601e5d2b11b7a237666f20584d6512d9d764303ffd557db",
+      "reviewed_sha256": "f7dfef5ad2d7fef3a1e73debaf00ed70c09599f83379062253fe3a923a476c41",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "bc8fc899683295b556cded4ab424ab2dc336639dfed405c7c4801c92d8c90e40",
+      "reviewed_sha256": "e8f04d93b1e753c7b59f5601b512b2a25ae7af0ffb75ffba42ce23f9ffa840e9",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "c1264284406c761729c142e972f0f1a08216fdec5c7a8d5d92219469bdf07110",
+      "reviewed_sha256": "c807c26d5d22bb10b9dd5011a04f60e03d9e1252763bda1a51917415cec0c2c8",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "09ce05a47e044f1b47c8031b549c9bfb2a1cfd4e11cbc9e37979776e6765e6e2",
+      "reviewed_sha256": "f55ef5de882b6f499666552385ba416e1d27b88a669090c151144e1977e0dc8d",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "254cc40ae3a730e0e33e54584710caca3c7a68c258f69f1666f05e1464df4cad",
+      "reviewed_sha256": "e453eafc5b889215d53396c105c1b01ee22cfb6324adb2a002cee76dceef32e0",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "bd7f8ddbe3210daf41fe7b251fdbb3ceb16668e941ba5aa586854a30ba73859b",
+      "reviewed_sha256": "de2716845c728a8d5eb8f84102b8f947f5d9ee5ac7c07a55a830a91f95ae76a2",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "f3d893bd075ba538836a9f283fb41c64f76504bf3654bda2f9e614679d957450",
+      "reviewed_sha256": "b7039f43548553e13858a3fcbcb0e5658dd69fd3d0af712e2fdaed935640a52f",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "a57a29b91dcc7ca00ac68f479eddd483319ccc1c7a6d41f5731453d16bb96963",
+      "reviewed_sha256": "89cb309ac079352c6ea115baa8fca6ae8d038ee2181e0e51730d1405cc3f0c8c",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "b49d990cc6c25933e60a70837ec235e9925a58bdbe4720142caf139598fd9b13",
+      "reviewed_sha256": "be8b05b4726947a00a04076359ad7d08df597460b8ff2df0b896bf0774edb321",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "b14d27e60f2c7bfecd24a2cd8de81ec6e5ffe3b81922c9785e5e46c2a218ccd4",
+      "reviewed_sha256": "437574b69efdbfc760137de473b73c17ca52523b5eea7f5402ef7b870202dee3",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "bc9262ac17292ba6a01eff8bf0b6831e9e011829aaad95320ef2b8c0f24c24b8",
+      "reviewed_sha256": "b62a56044b653bbc2f3d8340f5f6e15b312dfdab16eccfae029cd44dc700bb63",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "6183f99256c5e0e97009c2d2b911c7cd00f65d22e80801b86eb05c81bbc7c24e",
+      "reviewed_sha256": "04534e934d69cde9bbc9d7ef19b344ba089cbc3b30f81a9ba51d09d5e980773e",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "fe9bac060a20fb3ebb544a036be0aab30dfcf15cf5c407d021b85054591b7b9a",
+      "reviewed_sha256": "392f708967599614d44493e70280dad0aa7042eacad095483e1daf2c100d35d9",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "e99d8f0cda247588baa2fbfceeafc803636babd50c5dd8b417a197fc78d9ac24",
+      "reviewed_sha256": "5731fec50199fe37efc1bdbc30d47f45de5e85d879753e47380295ec553b256a",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "9b27e00f98aee5ff59d75890ea23139e040b4ef626adfaf6d6f3012bf2fd9f68",
+      "reviewed_sha256": "04a470291522998d2595f0e059ea1b848b4e3669850cd583c2859648c038ed98",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "51f801fcd47d731a09bc1cea5c5f6f65ddf82543718938a53a3a8f80d76db940",
+      "reviewed_sha256": "3d5b9dffd812691396e39150762b7a79c25cb4d7c9588f74c9a6584978a98779",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "4dfe9811d3895489bda071c4592951b00b26a7a1c30a0af70f80620c734fc0ea",
+      "reviewed_sha256": "fa55ab5228c53f02bb5c3ac695d484e3b9018d72770069309d665f32809c4f7e",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "4c5cafcf1edef84fd4a1f241ec71f3be28f4749600808b5db2268637139e38fc",
+      "reviewed_sha256": "0b2d5216874dca21701b15bc132600e8a8bf95480bae0583fc9b49f16d8c9a25",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "da73fea3e87efb5a76b3841be633059af6f553276e5eb494bf4c56074544da82",
+      "reviewed_sha256": "e40fb607760f691bab71373cb84bd126cce81c7f9428db4349b4e7030c1f2e53",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "3302181e66c601849063d4083ea128598a8f179660c9baa73cd8a75ecd3c4749",
+      "reviewed_sha256": "459342610429e4d0bdef4b8bd3b7b6b9017fe21fd40f7932ac9da3f00869cea1",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "0db8000daa8a49b9666dceacf7e62e143ad503c538bf2fcc28b1427727ec8f3a",
+      "reviewed_sha256": "3a3fdccdce461fb6fe349d32385e6caef2706585a1097e8ab74bd806ddb6a00a",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "ce42caf5902bfafc9638bfa21adbba156be9487b7892062be595d758a50ebc69",
+      "reviewed_sha256": "b4545ada90225fafabcaad9be42db89e0347649abe5e2e3004f267dce4572ffc",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "27777749c9c3c803764368fa6f09866006cfc02e46b470a1e5607e3cdb30b4c5",
+      "reviewed_sha256": "29fca1cab38dbb009cd16747b6bfbaf67f560ac0dea3d757d880295dd54b45e0",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "c2f11d48bbc62d07853a0321e7320906752a789c9e652880a36b1748ddbce587",
+      "reviewed_sha256": "6cf9aff8241391cd4e7412fbda97f647d408bdf5907e8664a8997ded09b731e6",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "d75101ef5838798058ece4defdbf454537f3b161ee71aeaade6295303c2f43a1",
+      "reviewed_sha256": "08211375e0db32fee81cd02c25bad757de906c9b18625d85543a1f71d4ff34c9",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "25381ea51b9c72021301df96cb2dcb5ddbbc2f59ad9c445bb18c5b703ac0ad11",
+      "reviewed_sha256": "5e924074b295aabfd42a206b15495d496a3f60d86831a68b26b05f8d785c79e9",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "ca2cdc5c82497d40b832fe02cb6297d885a3a89e1d7711f95308669ddbeb06b6",
+      "reviewed_sha256": "cc9ca44950570cfb2129daa2a2acd723c11b6fd233e0aab915a104a26a07be01",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "a20db618629af33bfe429bb8333d21bc227a7605705651b255cc70fccb81efbc",
+      "reviewed_sha256": "f3c4629f016f1383caf780b96683b8cf17a7d976f90871e4eba53a1abb421776",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "faaf3916c89493ae4a59c22b4d025043534861b52192ee900b3046fc81ee756b",
+      "reviewed_sha256": "fa5e66e05f0ae6106ba69966828982bd0acede24042264711649dd45f66c1852",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "c5b5611647b7a6fe05769f310a63433a634ed15437c67fbc022a952d2fae6492",
+      "reviewed_sha256": "cb05753bc60406188e560adc25a278c7a2a4bf5a8e9584a91128393e42050c6a",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "8683bfb642a20c6177d5d5afa4b957aa3690fd588ff746890c8919dcf72763a8",
+      "reviewed_sha256": "03ef8a44eeeaa10e57b56bd2e4c1b7164e3ed22f463c3261e502cfab7c5c1300",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "8d71f666fd8391457b7d2fe20da5f2e3e6fa7f36f4d2b54355026cc5b46a58d3",
+      "reviewed_sha256": "42edda355ef701f00fca8493ae0e04307bd481102c15fe02bd34e3000a5e05bb",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "c4fa92510e09d149a0e00671b54982f58b3e668aea4eef9bd3a97e68c1d570a0",
+      "reviewed_sha256": "1e57b65817f776e11e17ece4e15b0895421898304fecabb2389aa478beaa654a",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "4e7fe459ac481a8ba23e68f80142460d2acd0792699c86bebc9bbd059dcc1187",
+      "reviewed_sha256": "3f39e32f2090a3e9e6aff9b605cb588292d583001b182290c693f87f4668c290",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "5aeafa2476257b1b5b9f0a24e7aa9e73fed66cae3c4527db649d85bf7ab4d852",
+      "reviewed_sha256": "b1337692599190b52ef7f9fa15244019b30109e367809530274a5c199102396d",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "c40656faeabdc7bb27cde34edcf2996bc5c1e78bc3479108b2d8391d62d8ce9d",
+      "reviewed_sha256": "36d2a11ad9b9ceed5b79ab237cad063060a1f53c17abad70ea9dfb7e904ce8c9",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "8e5911f4590b6edaef84ce40aedc18f3f2689b711bcaf148ff6d1759274b5a30",
+      "reviewed_sha256": "043f00e62bfff96d21cb37fd41178abc007d60311666769bee81a29581e9beb8",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "1eccd32a82374e89cf422a6a62e2eb2bf0bcbf631444fa2b15dd8c6e7637d82f",
+      "reviewed_sha256": "c55a0175655cabc625ea4a741cbf3ce02e9d87c2b9c5191864c3a4318bb191c7",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "072be928dc142166ed7f577d32778f5ed126cfa6ae4a77585459da623a5fbf12",
+      "reviewed_sha256": "23cd8480a394065c919d1177fb51c5eae66d7a543046f9c38038223dfb99a445",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "7509f69198d9dc92d45dc15f5875373234ae2937a2a8af6ab922bb0d2ccf22ba",
+      "reviewed_sha256": "9099cd996db1fef007639b58a4685c20ebd40922bead2635d7f7c635bcf8a242",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "91474a3af31be445c7e462297ef4b7c899838406f04058b9eabd8a2a139fc638",
+      "reviewed_sha256": "24362ebbc238eba4b4528a8a1efe79463a4d30d80127b1533f951defffb6c6bf",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "ced25f90feba77254bdb6dc7e95e62c512138e001c68b66df4a51a644d79a77c",
+      "reviewed_sha256": "03fd199ae38b204fb96183af64e70e7ff428c524d5c29e80abe149fb40cf8a14",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "ce31ed35ab488721c74fdcf7fdf5ee281ed2efe065ad9ee2da238b87d61e3722",
+      "reviewed_sha256": "15a2e4ce9e0e270350ad88a8b2fded99f22c68341e8ee071691d0e16a7ec44bb",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "271de9655d9873433c4f19286574a754db6c04fff4c44d3a8d6b7445c4830f95",
+      "reviewed_sha256": "2ce6e0c7a0b12d7c47208b4e83029d79a4c85f7efac2fc4ddf8325e3bbe8351b",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "034c25902290e4a1d502a5ab4c7ae88cc41b718875077adea0f6ef6cc341e3b9",
+      "reviewed_sha256": "56f0c2b74e0b120fb750cdf116d83354fb53101ccb16ee394385d9ec6edae5ca",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "2a4202a623b21ce84e0a1e378bd80856e48bf8ce52fb7de5a8554daf9f8ed790",
+      "reviewed_sha256": "e8772537ea18185cc323d5efae0f7a1eb9380dfd07e4c600097e6f0db9e7d286",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "c8835c234f78373935696e36a538b903ddb0fa1902ec02ad58303e4d8652a535",
+      "reviewed_sha256": "e04ae4ad81c5a5bc650fe73df1d1976a4b7a255b3ad44b3f1433642e5a201213",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "2d3bfca0e90c18125da1cdcbb52a041a93bb684f6e967e973bcd19d87d49ddad",
+      "reviewed_sha256": "8fa10aba93edd65d405078de18254098078787e6345ea93965d967c6e38c3a89",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "87c33518971dee2cd95fde68aec0f822b4e40677f2e21a114114b683c432d6a5",
+      "reviewed_sha256": "b6d06ae8f205a87119a08511d2d298ec10a40673c49782ebea66a4a4da31bacb",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "be226d73ca38a940e392e3addf2e1e33d5d9ecf4cb3869cc0fe4973394930eb3",
+      "reviewed_sha256": "27cafb104a21eab01d549f5782e9f319c0bc482be22dd35e0211f243df8d885b",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "d89a288d2dde4b9c6cd82dd66104bb3c0a0caaa1cb31b22ebbf044339618e5fc",
+      "reviewed_sha256": "0e264ec58a18bdd28d2444d8efa67a62d256fd1969569a5d64ea91c3019cc987",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "7238249f98f69bb512feaef7a592ebaed76aae384eb9d0966536487273d8dace",
+      "reviewed_sha256": "0e9a94370e140c2c945bb73bbd46e288780402ba1a7855dacbef77d39c11bef8",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "c0a75bbb2c464f95658e1025e0c34563c1c8ed03fe3184d0e48f50cabea6deca",
+      "reviewed_sha256": "7e627f0058585d7e7a113899d09427938816ce3873df7dc3ace131375d54a3c1",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "2897cdf8b442e44efbf356107174e5236c058722ad1222be2c20c38656157086",
+      "reviewed_sha256": "8d4ec9f9398ee07504a087ccff17815b1f8a3dbc1615902d220056ab88dff5a6",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "039319f7e96a03afa59cbd64385561a11d1018956b0a79a6453a43debb56e1b1",
+      "reviewed_sha256": "04e9c1798322524558059665251705031983506501c832c7ae0ed2f35fcc764c",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "bd5ce666aa4d59777092045a104408857a18fad253bc0f1b21b94323c43796b0",
+      "reviewed_sha256": "9e708b0cc63179ee2bdc5de2d6b3cdcfd86e0ebde54e1fb3d702695319246462",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "f07c88ec99c8b5c7a31fb31de3d19c7788357d7545fed765295c8648736bb7e4",
+      "reviewed_sha256": "2ed992e3ea06727ce7268b5a015eddbe5bf04c1f1884d5f613dc29508f31ea2f",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "4c6952642ef59556865a57c3287b1efcb3da89436ceaf055e637f4fdfdf90362",
+      "reviewed_sha256": "4dbffd7d589bf107b2f612bec5adc2b59530eb7cabab79c281116efaf483fb11",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "94c84edc185c5cd1d7f207420649d1280ba91c9c44c224e9587936c712040441",
+      "reviewed_sha256": "19825542e5ef9b191f2257ed5fdf37a53fcd729485900bc0cd0df3b64d08d6e2",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/index.html": {
+      "previous_sha256": "b0aaaaff4e9dee42cbf4e759316fcd76bd95be973db45977d6d312bd6e9ca2bc",
+      "reviewed_sha256": "27a1c74077cca178be0e8635b8e4d2530f0bed7db2abd3142e2a63b504fc10ad",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "582a555ab9fada01fc146fc74c1291be57198f006ee8af8923c8b92b87a36af1",
+      "reviewed_sha256": "3cc44fadc923715657ef106491bd4e5af986583737c68dc4fbd504d7f2c551d3",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "44e23124fc782995a2e362f916ae0bb3a3ced421ca6757b31621d80a3ca01093",
+      "reviewed_sha256": "d5551117f991aae5a11e71de8987cf62457c8a16995d4de79e3e8743ba47f8bd",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "1373e932c833a9de0fc132082250351d77dfca25e6912e4cd70cfe17bb6946c8",
+      "reviewed_sha256": "ed4962af1226aa9bc646085d7ab475ac83611c7715c7e9bd6486b84bb3e1c336",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "20212ef41af943e0378126714f90e4c7b63b3d835a5b7a5adf33fdc29cd7ce0f",
+      "reviewed_sha256": "ff7b6b4697152c50c7a10ec8959bdcb1ecb4f5c7cae231f720c6ea23b55f9156",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "83a6a62589b2921b471d2abff2d9134673d6d8c6b33101d3f74813d10806cad0",
+      "reviewed_sha256": "ed2c013676fb93c8cc834d16331e945843c861d517c6a4feba600cd74a48e5c5",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "f3e5e3a1ce95b2dcee1fa2463d654a45c961841167c42cc766c1ad6ddb552150",
+      "reviewed_sha256": "22c669781378ab0d2435abb7e3db8e001587517684f2d20af4e326f29fb336e4",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "2bc5d147b33b4a6df1d4549adc4c661717b358b5630ba076b436d8aeda95584c",
+      "reviewed_sha256": "f4de6cc6d89da9f20b37747c6f775d73f659c05f83b0d2c6920858c3f2752a06",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "955438c073087d4ad2c23efc29e1afb5476c2ffb2da817a4ccbb0e22bac8fc9b",
+      "reviewed_sha256": "bd543b3faeb37f74482e0479e64a62717904f882003a410c348b0a04db13c640",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "c703fbf241bc42c7b9ec312141efb7be4f66e62574a3dcc1ea1fee0874059d4d",
+      "reviewed_sha256": "6551062180767f483fcc5eac875e6a2165a1571d2644a3c1181ae7e9837eacb2",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "ee3981ba7b99f061d8fbe2ec97787b1d33811de9a1d803253172abffde6d2ff2",
+      "reviewed_sha256": "c49b1d9e9b4b3727a81c8f28b9f5d52997f79208338607c1e571734fc391545c",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "6d70e2eab0f07699fb22ac316dfac699695a5b5e3eb779eb1993274d3064581b",
+      "reviewed_sha256": "23ac726c638fb9066744a40554daaf6e7da5a69d5670a70491361b76de30258f",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "bda357feb2e3f0d303d875cc21355ace30c4a0433b18d398710443e34fadeb16",
+      "reviewed_sha256": "aeec1e9387a45b58d31fd2e6a2af94fe0967844bb1c7d8a0c4f93fdde5336854",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "716dfad93a9f3897f501712591eedc1ef94381838062f5481e13d8404d431e7c",
+      "reviewed_sha256": "d17f6cbf3930519a2789327f07e74922453ae709cd38889ae5c042d29d1af30b",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "373431d23ca1a92d874bba3ee1adcec9b3a1e288688fe3e0c63eb3d111bdb82b",
+      "reviewed_sha256": "0e710b39c3c383a5114526f5493f8204a0a8776cc85d2a6e814cf8af7f6050eb",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "b65bd043ec13923678adaeff7873bc0b6b2f3c54d36890222195ca197cc897f6",
+      "reviewed_sha256": "ede2aa6cb74111dd95b316b1d34b5bff72f00dd1f46fe3eec90ffda3e751fc17",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "9970b4e2e9f224bfbf5138928ad2180ca1daea9624589aa9d72b6cdfa1ed0e6b",
+      "reviewed_sha256": "9e7718305c41784dcd2385856cf1f2cd561c21fdc7fea5306f0e77f9bba87047",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "a50c412639366cb8ad5e0ea83894a4e0a91bc3148084549d291610806c390466",
+      "reviewed_sha256": "49adb8d215481d5ca93b77107fa32aa2744e2cc8a71576451ffa5fc6e860f752",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "8f46a792e9f3e02f83a311917bb53e59db464ea710dde7faf956a53057d5951d",
+      "reviewed_sha256": "7646fa9221a8cb2a6fade6e9635df21aa160cd22636c22ad55279fa45fe699ad",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "84aa93264776cb8ff68ab3afa0c4546c530b56aa618de2d11e5a88e56a6e3250",
+      "reviewed_sha256": "359136860aaf66c23e2f53b50c368b7ab69f5bc21a0448c13b7cd2fe85cb7b62",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "07090019aad27aa5169cc635ecafb43ac61ae66ee0aeb496f5fc597dfe08f8dd",
+      "reviewed_sha256": "53a916f9bb87ea95787432815f2f8e3be9a38813524607a0ed0657466b1f905a",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "9e4bedc8dfc3986b06b89c78aa3ae07d4bd916cb06c0e3953fafd1ac5e9c9e90",
+      "reviewed_sha256": "d49a43f8f71bd420bd3e867e85e93718180f61df06e15178b4513c718995ea66",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "196820efbc901736d1a151abb0c0658c936e7fd690eefc43e95cbd79cc9d0a9a",
+      "reviewed_sha256": "e47e86f66d319d48a5ac86a011bcaf2e45b213725f83b29e2c7ea6d490c455e2",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "bfe260e6b793ad81a2c8092e1f55f2bc7cb49bd23b2a73227ba9e01b9398376f",
+      "reviewed_sha256": "2dbf2206754d756514d2357ac11c6f3e2948f0f8efd1354dde31f271ea77cb9a",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "ba63b73f489337ff45200a393cbce64a789e614e75efbbd0299bf3c05b04b4ce",
+      "reviewed_sha256": "ba66db62467d898ca2b04f4bb9b57480268331937fcf0823ed38bf0b7900a5ab",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "c8a1550cb0264b80bc8d11a86b158130779bc3604132a08e98435f3590006e11",
+      "reviewed_sha256": "bd688d07b0652f3a4cd2a3d3f59003dd159128a2cedc54efbeb1ad4863b504d6",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "3c188bf00448f88816c663ef752aaea9ccebd115a207eabc1fb213606582a838",
+      "reviewed_sha256": "c569d44cf9feedfbc81872ac102f25ff098524ce77938738987b2bd0ba255be3",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "ec3b9aaa7bd31328cbc1b3b4da17aba9df4b7c9bfd080204696e522c8c298584",
+      "reviewed_sha256": "c5fad146b96b528b1e23e7dabd0c2ac37f54208382206e579669a7e77693f06e",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "0acc6d24b671f2e832ded35287c38023b81d689267f51102c0e85aa8515fde66",
+      "reviewed_sha256": "59dab71a7cf2bdbb8098909f1fbf7d06c765e1957b561b41bec0bdab80bb3c71",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "e77479da61b958c067415345c0e62e62c6598d6934cb47be2fa16ac823321847",
+      "reviewed_sha256": "3d0eada48248a7b8a528b52a95a4eaf778c43817f09ec40bb58c71560d5f29c4",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "18bb2b4d7ee879096913d29c36aaed509984bd5f483f71a8ab6a05044b1df087",
+      "reviewed_sha256": "f34390cfe70dc2c2af2a356aee9df2a279f62552ad2a6e48a8989f25a71755bf",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "8e9bff8975aa40a4dc4b3d7852ecd60392897418f1b29df4957d9a648c6a4320",
+      "reviewed_sha256": "11ea1d6ebb9c780cc173849eaaf84c9364a1d601a075abc18bc7d68e25560bfc",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "e7852fc63e957f302a89f41c8901545eabfda93b2362ab78755803a686128a2b",
+      "reviewed_sha256": "42dd0b2e1278ed5a7dd411a1d3ae0aa298757ad366cecc3274b2c91abf4edb15",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "cea2e0a6e35570f789dcf5b6fb1cb59bd0b5620267a55de08fb810c0a678a90e",
+      "reviewed_sha256": "9fe9ddead858b1e705770301d526540dcde6bfcf6ca42be025c127f8299f4066",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "153049c76c933896b8b443b11c671ecb99284aea9ae0dc1dfd313e235c3eb4f8",
+      "reviewed_sha256": "f2396ec31f6cba163a76560eb475b275f3639191bd9ff43f6d6cb399d359efd7",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "4bcf6ecd792f0910823338ca4dd3fb30c8c11e06a7600ca9e7478b0f3fbb97b7",
+      "reviewed_sha256": "60f551214accca2094d3065c71203e2ac28ecb9214c583b762ed22580548bf90",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "acdd1bcfaaab5a6cd2d6e03a2e098d8008719445efff79c1efd86f6dd40701ae",
+      "reviewed_sha256": "a4f0dac16b65c860789a085f93d7783a132a2af0aa0481edb2710515dfc57c3c",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "7175597ca5df3c23da228040a04a91e19bee51a375953315719ce869d1bc8b0e",
+      "reviewed_sha256": "77ee52ecd8dacec4a2ae267c9fe5210cf43b80fea997f4543a5198d67ade0d1e",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "8e2b1ea587cbb60741ee9770265393444404895192abf1527e377ac45f00dec2",
+      "reviewed_sha256": "7eea44e0d81fe8e972fd26f93dc1bbd75378afb078f9b7ee951986f3896d5909",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "67f335a6e16f10d04c6cea98b688e156e6202da703c029d29b8f70355d96ae0e",
+      "reviewed_sha256": "b0d1b8b4b6faad933fb7a2485b20ac7adc8cf64403c949d267456ce0b1f1ff72",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "389b599d950de427e6205fe487f40c662e2f4721e6b06a0db01301a84b63c151",
+      "reviewed_sha256": "0dee889d04d7c56c731b3446516614cfabb9c72a4ba31fde9cd92d7434df0e69",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "17b8a969ae7b29790025a8cde91efd5be150c8ce2a6e5f616ffb2b2b43a4b416",
+      "reviewed_sha256": "c4b5825fd6e2497a4ded1b18e8ef29f1f793cd7f68bc1402ae2a84ddf28bb789",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "2ce434fc0cd7b1d12b27d4f81f87e60d7fbf16ab17132f5485f9e1ee92101c22",
+      "reviewed_sha256": "ab4b7f9ccf4f43d2967298b90f25c0649b58f57d51c04bc323978c47d43534fe",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "adf0d84aaed656c9fc9cba6e243314328d2804efa1f9b62c993b263547151822",
+      "reviewed_sha256": "3e06ed586791769ca10dfbf1a71bf0577c51465a231a27612779c9373ade6166",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "f4a72ae8e001f9068a7c4754bcc625e01088a64933efca6d3832c51cf29168ae",
+      "reviewed_sha256": "479f610434388e3f698c78cf253a1db5595d947047aa5600f171e2286be90a73",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    },
+    "scripts/verify-reader-comfort.py": {
+      "previous_sha256": "27c279fefd63bb32eb1cf285becf262e7d2ad7071fd3be41aed661cf3f050cbe",
+      "reviewed_sha256": "31bea77e48749c2bfa3b636bffde61ff9c3144b811f2b76f8defa81783711f36",
+      "scope": "Add interactive Agent production incident triage decision tree on /problems/ and 11 frontier Agent Infra scenario quizzes across G1-G10 chapters."
+    }
+  },
+  "review_scope": {
+    "chapters": 82,
+    "reader_mastery_claims_added": 0
+  }
+}
