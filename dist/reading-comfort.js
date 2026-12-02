@@ -21522,11 +21522,17 @@ function initChapterMicroSim(article,chapterId,injected,signal){
  box.setAttribute('aria-label',sim.title);
  let idx=0;
 
- box.innerHTML='<div class="msim-head"><div><span class="msim-eyebrow">INTERACTIVE MECHANISM SANDBOX</span><strong>🎛️ '+escapeHTML(sim.title)+'</strong></div><span class="msim-pill" data-msim-badge></span></div>'+
+ box.innerHTML='<div class="msim-head"><div><span class="msim-eyebrow">INTERACTIVE MECHANISM SANDBOX</span><strong>🎛️ '+escapeHTML(sim.title)+'</strong></div><div class="msim-head-right"><button type="button" class="msim-play-btn" data-msim-play aria-pressed="false">▶ 自动连播</button><span class="msim-pill" data-msim-badge></span></div></div>'+
   '<div class="msim-tabs" role="tablist">'+sim.steps.map((s,i)=>'<button type="button" role="tab" class="'+(i===0?'active':'')+'" data-msim-step="'+i+'">'+escapeHTML(s.tab)+'</button>').join('')+'</div>'+
   '<div class="msim-body" data-msim-body></div>';
 
- const badgeEl=box.querySelector('[data-msim-badge]'),bodyEl=box.querySelector('[data-msim-body]');
+ const badgeEl=box.querySelector('[data-msim-badge]'),bodyEl=box.querySelector('[data-msim-body]'),playBtn=box.querySelector('[data-msim-play]');
+ let playTimer=null;
+ function stopPlay(){
+  if(playTimer){clearInterval(playTimer);playTimer=null;}
+  if(playBtn){playBtn.textContent='▶ 自动连播';playBtn.setAttribute('aria-pressed','false');playBtn.classList.remove('is-playing');}
+ }
+ signal?.addEventListener?.('abort',stopPlay,{once:true});
  function render(){
   const st=sim.steps[idx];
   badgeEl.className='msim-pill tone-'+(st.badgeTone||'blue');
@@ -21536,8 +21542,13 @@ function initChapterMicroSim(article,chapterId,injected,signal){
    b.classList.toggle('active',on);
    b.setAttribute('aria-selected',String(on));
   });
-  bodyEl.innerHTML='<p class="msim-summary">'+formatLectureInline(st.summary)+'</p>'+
-   '<div class="msim-slots">'+st.slots.map(([label,tone])=>'<span class="msim-slot slot-'+escapeHTML(tone)+'">'+escapeHTML(label)+'</span>').join('')+'</div>'+
+  const pct=sim.steps.length>1?Math.round((idx/(sim.steps.length-1))*100):100;
+  const railHTML='<div class="msim-rail" aria-hidden="true"><div class="msim-rail-bar"><i style="width:'+pct+'%"></i></div><div class="msim-rail-nodes">'+
+   sim.steps.map((s,i)=>'<span class="msim-rail-node'+(i===idx?' is-cur':i<idx?' is-done':'')+'"><b>0'+(i+1)+'</b><small>'+escapeHTML(String(s.tab||'').replace(/^\d+[\s·.]*/,''))+'</small></span>').join('')+
+   '</div></div>';
+  bodyEl.innerHTML=railHTML+
+   '<p class="msim-summary">'+formatLectureInline(st.summary)+'</p>'+
+   '<div class="msim-slots">'+st.slots.map(([label,tone],si)=>(si?'<em class="msim-slot-arr" aria-hidden="true">→</em>':'')+'<span class="msim-slot slot-'+escapeHTML(tone)+'">'+escapeHTML(label)+'</span>').join('')+'</div>'+
    '<div class="msim-metrics">'+st.metrics.map(([k,v])=>'<div class="msim-metric"><span>'+escapeHTML(k)+'</span><b>'+formatLectureInline(v)+'</b></div>').join('')+'</div>'+
    '<div class="msim-foot">'+
    '<div class="msim-legend" aria-label="图例说明"><span><i class="dot-new"></i>新建/激活</span><span><i class="dot-read"></i>读取/流转</span><span><i class="dot-shared"></i>达标/复用</span><span><i class="dot-err"></i>瓶颈/异常</span></div>'+
@@ -21545,15 +21556,24 @@ function initChapterMicroSim(article,chapterId,injected,signal){
    '</div>';
  }
  box.addEventListener('click',e=>{
+  if(e.target.closest('[data-msim-play]')){
+   if(playTimer){stopPlay();return;}
+   playBtn.textContent='⏸ 暂停连播';
+   playBtn.setAttribute('aria-pressed','true');
+   playBtn.classList.add('is-playing');
+   playTimer=setInterval(()=>{idx=(idx+1)%sim.steps.length;render();},2500);
+   return;
+  }
   const navBtn=e.target.closest('[data-msim-nav]');
   if(navBtn){
+   stopPlay();
    const d=Number(navBtn.dataset.msimNav);
    idx=d>0?(idx+1)%sim.steps.length:Math.max(0,idx-1);
    render();
    return;
   }
   const btn=e.target.closest('[data-msim-step]');
-  if(btn){idx=Number(btn.dataset.msimStep);render();}
+  if(btn){stopPlay();idx=Number(btn.dataset.msimStep);render();}
  },{signal});
  render();
  const mainSecs=[...article.querySelectorAll('.article-section[id^="section-"]')];

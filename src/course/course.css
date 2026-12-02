@@ -1406,6 +1406,11 @@ html.is-embed .course-layout { padding: 4px 6px 46px; flex: 1; min-height: 0; di
 html.is-embed .player-dock { bottom: 5px; padding: 3px 10px; gap: 6px; }
 html.is-embed .player-dock kbd { display: none; }
 
+.table-stage-wrap { display: grid; gap: 8px; width: 100%; }
+.table-beat-strip { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 8px 14px; border-radius: 10px; background: #141816; border: 1px solid #2b332d; font-size: 14px; color: var(--sage); font-family: var(--font-mono); }
+.tbs-bar { flex: 0 0 220px; height: 6px; border-radius: 999px; background: #232a25; overflow: hidden; }
+.tbs-bar > i { display: block; height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--sage), var(--terracotta)); transition: width 0.28s ease; }
+
 @media print {
   body { background: white; color: black; display: block; }
   .course-header, #course-app, .player-dock, .course-footer, .course-status, .record-exit, dialog { display: none !important; }

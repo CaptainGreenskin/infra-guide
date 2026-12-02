@@ -870,7 +870,11 @@
   function renderTable(columns, rows, matrix = false, clauseRatio = 0) {
     const activeCount = rows.filter(r => r.active).length;
     const fallbackActive = activeCount === 0 ? Math.min(rows.length - 1, Math.floor(clauseRatio * rows.length)) : -1;
-    return `<table class="diagram-table${matrix ? ' matrix-table' : ''}"><thead><tr>${
+    const focusIdx = rows.findIndex(r => r.active);
+    const shownIdx = focusIdx >= 0 ? focusIdx : Math.max(0, fallbackActive);
+    const pct = rows.length > 1 ? Math.round(((shownIdx + 1) / rows.length) * 100) : 100;
+    const strip = `<div class="table-beat-strip" aria-hidden="true"><span>🎯 实时状态追踪：聚焦第 0${shownIdx + 1} / 0${rows.length} 行（${esc(rows[shownIdx]?.values?.[0] || '')}）</span><div class="tbs-bar"><i style="width:${pct}%"></i></div></div>`;
+    return `<div class="table-stage-wrap">${strip}<table class="diagram-table${matrix ? ' matrix-table' : ''}"><thead><tr>${
       columns.map(c => `<th scope="col">${esc(c)}</th>`).join('')
     }</tr></thead><tbody>${
       rows.map((r, rIdx) => {
@@ -878,7 +882,7 @@
         return `<tr${isActive ? ' class="active"' : ''}>${r.values.map((val, i) =>
           `<${i === 0 ? 'th scope="row"' : 'td'}>${esc(val)}</${i === 0 ? 'th' : 'td'}>`).join('')}</tr>`;
       }).join('')
-    }</tbody></table>`;
+    }</tbody></table></div>`;
   }
 
   // ---- Custom Vector SVG Diagrams for Panoramic Overview ----

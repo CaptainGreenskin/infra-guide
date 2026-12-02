@@ -1,0 +1,680 @@
+{
+  "reviewed_on": "2026-12-02",
+  "base_source_commit": "75dcb59364d7b7f87932de3212baa81569636c69",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_SEASON3_100PCT_AND_82_CALCULATORS_2026-12-02.json": "0e6aea599f5429e6a41b95bcbb4da0f5b886f22ca16f73f6162e10c6a88f5b2f"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "f99d1a53ad39e0aeb5bdf6ab0cbb4acfc8cf2d6e9a8c705dd98f9bfcf110b8b4",
+      "reviewed_sha256": "2512638a0b941d3a6202681d8391c05e6e35a014431bbbcbf175948cbbb8f708",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "690baaa131ed7cc0c738cd546b00436c9d5646ba68b1ebacfea30e453d85c648",
+      "reviewed_sha256": "8107ee4bb5bd1ca2cff238e6fb22530985e482cbc599d03e1fbab7068dcc9956",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "1d144e87238c8570374aed537e737b9004b98e45404c685515ce0bc4c49d9f89",
+      "reviewed_sha256": "01999f388d0e92de70927393a75554b92c494ee11e999aed39c6c94cd8a745f8",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "d783fab11b1f8863ade374fe2f8f590cf0404ad1a8d26ecbc9b2f42b199c20f8",
+      "reviewed_sha256": "343248a9e37a8adbcbe9831618c41bf353074c13a79e9637de4867a9965471cd",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "0e69756a45a5ecb2eabbab9edecaebf2b01a9037b163001e0c1a655fb274fdad",
+      "reviewed_sha256": "728587e9648760335cc8198f48cf83beb41727d838c6cb6e01de3fb71f3dd6dc",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "b84f5eaafb75c2808669e7e562d59d7d3691a0e6613d03cabc734db9e2bc01b6",
+      "reviewed_sha256": "025290f4690319eedd467817af547587921c58635e129dbba47c2c03d8c38012",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "c47e96329a4a4dcf9677f4d773dc10f91717fdb5150c84ebfc3b5f1671edd7e6",
+      "reviewed_sha256": "4b4169dbb3a2b6cbfbe78e939df86468ad0a4c4a94692a43077f10952362be7e",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "beb10689c2d1cb954e4d08f74d291b27609a0a4473fe8a5dec0e110d61513e67",
+      "reviewed_sha256": "e585d44be7ce93aec379138ccf3808c379c9d20880a7c683aa69535b84b7bc07",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "7cded7707bad5f88a0879709bac8b512dc47e7b196f01c1beef52c70482fe70a",
+      "reviewed_sha256": "1f14a8afbea66c9173a7722cc4958da6c17b90a3930c8bfd43c76a961e73fd62",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "0c6ae9b0742f826a76a09b212af88b89751ca2f1c29964f52998e94bc94a32a7",
+      "reviewed_sha256": "dc45fee45d21cf1991b509284d25adc40854f9a348afeb66686b491fe41ab3f8",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "b9dba2bc500b10b320e5cdbb0e7219ab83a39b29232e6ed34bc389b0825170ce",
+      "reviewed_sha256": "4a08b20021a431a1d627df04e89d1d2da83c0b0d5c2a4ad111dda4dfa1404fe5",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "b5daf25a3d0c216f0c6870572d48babbb9de86e1b1c31a5a27232317afc27819",
+      "reviewed_sha256": "15146a99da7127be9810a4b02cd9ac12395cfa86844dcf11b9c4757f13eb7bd6",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "ea809f316e6fde8d9b16c25d5b5853e1d07c3b494dbc8689990bd86ea9044fd7",
+      "reviewed_sha256": "0da453a1ef81dac0702c367c882f3c146223453895286398535f8f0690ec41ad",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "ea3059c05dcd02f9192db3438f62c14539007aa4096194222693e6d8f74c5aab",
+      "reviewed_sha256": "d56b339a5b7aac965ccc402abcb00cc643bb87317fe35fa3f36946662effcfdb",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "14721f5b0a9fab4884b666b685b773510bfef4fc886226d3630c95aee87375b5",
+      "reviewed_sha256": "0306dd936ff15128571c4d96a94d733dc0a571faecb293c376166496bb7bb82a",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "bced2c399573dfda56af5fbe22154381424c451f953738f32f755c7ebc4bd7df",
+      "reviewed_sha256": "677aea5eb26ad7dcbdb7485d54afe49b7d11862f59dcbb0a7868f89e8c776abb",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "b68c552aa0b8c02a8aab99365ca685092fa0ceb697f8f3ad5796382d4bc8a245",
+      "reviewed_sha256": "110820c2003edc8fe333d396664df2a384c1b13054f530f99e88ff8724aced98",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "c8b1b0c81e027569f363067a16cf5a575a9462f8d913213223d94f065790a4da",
+      "reviewed_sha256": "4cdb58434e258f1d9a5f5e27c08965c55181631ae8fddeed6110811d105e565b",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "e971168c5304fed4f61db041e54d893cd7755c4372d673c2eb536b50d7dd2e50",
+      "reviewed_sha256": "c278407c787bbef0fa5582fefdb71483de6109fb50bfffa93104e481f9a5b5c1",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "5fbcc1fae671139edccd95c50a88aab63f24c145bdbf50fad7b9229c17fb42a9",
+      "reviewed_sha256": "0f84609f3e00e2bee34325ad3cae08becde9d695f1bfd28b146a78878893be0f",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "5a3bb90000573b00f8ec02ec693411bcc5d6790c96d02bba3454393f33dfcb6f",
+      "reviewed_sha256": "831b64c49a20e81bffa90e73c72e353b1f570a480824d825637e5cf177d0af84",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "d7ca48c94a73653368fb235f4999d5123241893db06c77823651461c586228b0",
+      "reviewed_sha256": "d256d802145a289ef5b9e50af59e4df30a5b6bd27ddb5db845cccbc7bd092a2c",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "a8572359ed93c3bf7734bcce62236779fdde827d79904f3f3c3629dfb7886c29",
+      "reviewed_sha256": "6d9b821bc30bd8da2b53e19855306bc52df582cf0120e6a7e05184d4fc969bf8",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "c223b4270d01ed5f2da00e705cb90fe654a97a067540eb030d4361f43197dd99",
+      "reviewed_sha256": "03dc3bc4da44f83ca2875859a881b4450df4a6b4958488f7d170905dfa3eae4f",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "092f869f8f4081294247c2fcaebdfe58be1c6c9c9def2872bb9c160e07b72c3b",
+      "reviewed_sha256": "a80af14beb8098fc1601e5d2b11b7a237666f20584d6512d9d764303ffd557db",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "8982962f9fa2ead389de54ffc946fdbeb674d0658f54a4f3df821af3825cbe5a",
+      "reviewed_sha256": "bc8fc899683295b556cded4ab424ab2dc336639dfed405c7c4801c92d8c90e40",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "ed317fe4c60938cfb307693dc8a85b3d99842f17b9c3bc19cd2b020aa856eed0",
+      "reviewed_sha256": "c1264284406c761729c142e972f0f1a08216fdec5c7a8d5d92219469bdf07110",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "ad793a2519d6c0f1717aabae5607840391ec3a8159023d47aa00446a1b67b0fd",
+      "reviewed_sha256": "09ce05a47e044f1b47c8031b549c9bfb2a1cfd4e11cbc9e37979776e6765e6e2",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "fe5c928d3fc27f8e9c39e1a12b03b78eb864cff12bd9a5726da728eab0713329",
+      "reviewed_sha256": "254cc40ae3a730e0e33e54584710caca3c7a68c258f69f1666f05e1464df4cad",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "a14f051bf41318137aff58e1b5d370faf92ebe07ba00ef9a05c72ba820b0832f",
+      "reviewed_sha256": "bd7f8ddbe3210daf41fe7b251fdbb3ceb16668e941ba5aa586854a30ba73859b",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "ab3429ffb9a866597f41e555da0999fe65c188054e7071029fb01b3142bf5dd9",
+      "reviewed_sha256": "f3d893bd075ba538836a9f283fb41c64f76504bf3654bda2f9e614679d957450",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "830a89735f7e41f65a65d966921103524573785de6ac3fdaf12bd1f2c58f0348",
+      "reviewed_sha256": "a57a29b91dcc7ca00ac68f479eddd483319ccc1c7a6d41f5731453d16bb96963",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "96656c8e0af3d2771fb7f7653c9f0823d3448270d80271ae6cb7320296c076eb",
+      "reviewed_sha256": "b49d990cc6c25933e60a70837ec235e9925a58bdbe4720142caf139598fd9b13",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "a9ca743fc0afddf3cc08d1a90dde23614a3a4f1364d176c95e278409782153c6",
+      "reviewed_sha256": "b14d27e60f2c7bfecd24a2cd8de81ec6e5ffe3b81922c9785e5e46c2a218ccd4",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "7908449114f250d814fedcd6873213fe9c30e731d72a87d967aac42f8450b8f5",
+      "reviewed_sha256": "bc9262ac17292ba6a01eff8bf0b6831e9e011829aaad95320ef2b8c0f24c24b8",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "394fc29b0deb7adc892c13fd66f2b4586b49ccb2458644a4add986df74d3b991",
+      "reviewed_sha256": "6183f99256c5e0e97009c2d2b911c7cd00f65d22e80801b86eb05c81bbc7c24e",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "ab608625830b09f3fcf89d0c46c531cf8d58c1646f08b7bede5812ac73155858",
+      "reviewed_sha256": "fe9bac060a20fb3ebb544a036be0aab30dfcf15cf5c407d021b85054591b7b9a",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "7a54e51fa345d5b210e921315b0bee5042e9492925bace947f99148e904baaa6",
+      "reviewed_sha256": "e99d8f0cda247588baa2fbfceeafc803636babd50c5dd8b417a197fc78d9ac24",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "0e1d5094b15d4610dad5c97d8480e39d3ff0a5f00da288ace43b99b55970d0c3",
+      "reviewed_sha256": "9b27e00f98aee5ff59d75890ea23139e040b4ef626adfaf6d6f3012bf2fd9f68",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "f3c4eb9fa93da28ff88423d8befd53536176ccc70ff80f2c58f46323cf22274f",
+      "reviewed_sha256": "51f801fcd47d731a09bc1cea5c5f6f65ddf82543718938a53a3a8f80d76db940",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "e1cad3d1cc6622055dcdff94a3def8a536485887f743d7a16dfc0c714c047476",
+      "reviewed_sha256": "4dfe9811d3895489bda071c4592951b00b26a7a1c30a0af70f80620c734fc0ea",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "5effd1983c57a92ca6429652b71cf7c10dee82718a19d815487a5f054d8e58b0",
+      "reviewed_sha256": "4c5cafcf1edef84fd4a1f241ec71f3be28f4749600808b5db2268637139e38fc",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "82bf202618d25df550d1358c47f3e773441fb80b569ead5f0d232d3f57022203",
+      "reviewed_sha256": "da73fea3e87efb5a76b3841be633059af6f553276e5eb494bf4c56074544da82",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "e9a45022e915c32df311528a18d4b2be2e4154dd2efebbfc078de71eee635ef5",
+      "reviewed_sha256": "3302181e66c601849063d4083ea128598a8f179660c9baa73cd8a75ecd3c4749",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "658cd748bc702acdff931838471adb511186007b810e627be2687bed35fffccb",
+      "reviewed_sha256": "0db8000daa8a49b9666dceacf7e62e143ad503c538bf2fcc28b1427727ec8f3a",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "3918bb5ec4e73d1ed669b5a10b7a97a9666ce9f365d2d26fca4f9b150569fcf5",
+      "reviewed_sha256": "ce42caf5902bfafc9638bfa21adbba156be9487b7892062be595d758a50ebc69",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "280c2d81221029f8d897661913b10527108f18fb99203527a6ca4f84ba1dc45f",
+      "reviewed_sha256": "27777749c9c3c803764368fa6f09866006cfc02e46b470a1e5607e3cdb30b4c5",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "f43ebfeff9dcfde25f69a3d76583c24063f4a559c5a01e35c74e0bb06087a6d1",
+      "reviewed_sha256": "c2f11d48bbc62d07853a0321e7320906752a789c9e652880a36b1748ddbce587",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "45c816cadc58f37fd57f9d57308881f8386989d39382479ed05c25b90e3151bb",
+      "reviewed_sha256": "d75101ef5838798058ece4defdbf454537f3b161ee71aeaade6295303c2f43a1",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "6567f52b2dcc2ec160583bd2a50c9c6fe9d952e24aa90fee79488391743d75a6",
+      "reviewed_sha256": "25381ea51b9c72021301df96cb2dcb5ddbbc2f59ad9c445bb18c5b703ac0ad11",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "8075f00d5b91d0dd52c512e97720d50302a520f17fd372194a5ccf32c0742059",
+      "reviewed_sha256": "ca2cdc5c82497d40b832fe02cb6297d885a3a89e1d7711f95308669ddbeb06b6",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "b6aa308c1b5682d4d160a5deaacde0903d0a7831b1907468892612bbe96103de",
+      "reviewed_sha256": "a20db618629af33bfe429bb8333d21bc227a7605705651b255cc70fccb81efbc",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "eea017275e46d35d71ef0a193d387a5125c89beace6ebd9955c1b81209c8d9fa",
+      "reviewed_sha256": "faaf3916c89493ae4a59c22b4d025043534861b52192ee900b3046fc81ee756b",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "3700833e956c31e1b96c796f55dc84c154dc93dc383cdbea9fcd73b6b3c9118d",
+      "reviewed_sha256": "c5b5611647b7a6fe05769f310a63433a634ed15437c67fbc022a952d2fae6492",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "860df8b4a683d63941ad5074d19a93ab5323adbd90ee145974a018e9452ae32b",
+      "reviewed_sha256": "8683bfb642a20c6177d5d5afa4b957aa3690fd588ff746890c8919dcf72763a8",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "e5267388da64ce0f7d69045e0ec0d3b4c2cbd3724d84fe120a5c1d53591ff1ab",
+      "reviewed_sha256": "8d71f666fd8391457b7d2fe20da5f2e3e6fa7f36f4d2b54355026cc5b46a58d3",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "5903df0426c9b6ff337d4c032fd6c14f9e518e7e09ea18d8225b14f18741ef6d",
+      "reviewed_sha256": "c4fa92510e09d149a0e00671b54982f58b3e668aea4eef9bd3a97e68c1d570a0",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "665b66f1878c2926b1818ff5765931fe062f2013ba9a20ab862f86537610e5e7",
+      "reviewed_sha256": "4e7fe459ac481a8ba23e68f80142460d2acd0792699c86bebc9bbd059dcc1187",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "44428ada309802119fd28242f444367c3997237e366e84617005403da51fb486",
+      "reviewed_sha256": "5aeafa2476257b1b5b9f0a24e7aa9e73fed66cae3c4527db649d85bf7ab4d852",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "6fcdf2a9f81908067b2a19ab505de526ba7ab1c333df1ac36a6458e85dea62d4",
+      "reviewed_sha256": "c40656faeabdc7bb27cde34edcf2996bc5c1e78bc3479108b2d8391d62d8ce9d",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "469894315a7c227fc749fd97dbc0c1e35da111e7717b693f67f27fb2b5960f4d",
+      "reviewed_sha256": "8e5911f4590b6edaef84ce40aedc18f3f2689b711bcaf148ff6d1759274b5a30",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "cf6cf2d88ba521d515c901f5f034c40c1e066afee9d2f5d42b16c78d121b6db8",
+      "reviewed_sha256": "1eccd32a82374e89cf422a6a62e2eb2bf0bcbf631444fa2b15dd8c6e7637d82f",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "e143d72910736e32a496cd79f384769656a5a45526f27113a8df8a9613436fcc",
+      "reviewed_sha256": "072be928dc142166ed7f577d32778f5ed126cfa6ae4a77585459da623a5fbf12",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "06ec997ba6dab917f43500aa639259edf61b0ba512ac11b54ed6f74d2aad3022",
+      "reviewed_sha256": "7509f69198d9dc92d45dc15f5875373234ae2937a2a8af6ab922bb0d2ccf22ba",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "23362aea80601506ce79c494d3eda690c111983c74b059cea2f175d768d81f3a",
+      "reviewed_sha256": "91474a3af31be445c7e462297ef4b7c899838406f04058b9eabd8a2a139fc638",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "6ee914b67acdf7eacc539a9e0e51c58f5a0d546955b055009e94fe16710d07bc",
+      "reviewed_sha256": "ced25f90feba77254bdb6dc7e95e62c512138e001c68b66df4a51a644d79a77c",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "6ebd7ebf7a4b2093377c1d68182dd17aa7089c5efd55a2cc93d5933a8b33e8bc",
+      "reviewed_sha256": "ce31ed35ab488721c74fdcf7fdf5ee281ed2efe065ad9ee2da238b87d61e3722",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "93e6edad32026e7ef2c04ee6b7d702041df18bfd69e051faaac896ef1c18bd7d",
+      "reviewed_sha256": "271de9655d9873433c4f19286574a754db6c04fff4c44d3a8d6b7445c4830f95",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "b9da5edbdd4958689cb6ba1234be2006bc0a40672c6c7df094d93f3c95ef4872",
+      "reviewed_sha256": "034c25902290e4a1d502a5ab4c7ae88cc41b718875077adea0f6ef6cc341e3b9",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "f2e21e9387f636b246ba2ea009f65983e53fe6fe59c3237b9e4d32bf2c32ae9a",
+      "reviewed_sha256": "2a4202a623b21ce84e0a1e378bd80856e48bf8ce52fb7de5a8554daf9f8ed790",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "7317ea99cad107f7df59a93b056c6cf729c24aadd2eb715a7a5fc24d523d5093",
+      "reviewed_sha256": "c8835c234f78373935696e36a538b903ddb0fa1902ec02ad58303e4d8652a535",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "988214c695cc9034c3032ddecd4d7aae419cad14092c48caee14eee975293f55",
+      "reviewed_sha256": "2d3bfca0e90c18125da1cdcbb52a041a93bb684f6e967e973bcd19d87d49ddad",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "1f1c364c20a513e15ed521b8b32e929cd730c8af3e56eb95899a33e091fb6668",
+      "reviewed_sha256": "87c33518971dee2cd95fde68aec0f822b4e40677f2e21a114114b683c432d6a5",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "74a671e36eec7c94fe9c02aa17ba37f8b8a508098093af0ae5697b75b782730c",
+      "reviewed_sha256": "be226d73ca38a940e392e3addf2e1e33d5d9ecf4cb3869cc0fe4973394930eb3",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "e60ddc9d8c750e5739f6683b3c61d4f0b9f92e463250569b9cde12e529c0e86e",
+      "reviewed_sha256": "d89a288d2dde4b9c6cd82dd66104bb3c0a0caaa1cb31b22ebbf044339618e5fc",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "039ad5d56818cb9e6dc317066e35fce01d5955e7eee3edd1ba80de13f433055f",
+      "reviewed_sha256": "7238249f98f69bb512feaef7a592ebaed76aae384eb9d0966536487273d8dace",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "a259aa512ffecd8ffedf6d0cec35774be579bd64edd25ed609cfdbe512b64f3e",
+      "reviewed_sha256": "c0a75bbb2c464f95658e1025e0c34563c1c8ed03fe3184d0e48f50cabea6deca",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "618fd2d6c0aff26f1610f761ccff7829534adedbb69dc0786b554c5460a5a3f7",
+      "reviewed_sha256": "2897cdf8b442e44efbf356107174e5236c058722ad1222be2c20c38656157086",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "9f492a6c313dc244382d251d210fe512dd617f87017d2a96d318dd39293a917d",
+      "reviewed_sha256": "039319f7e96a03afa59cbd64385561a11d1018956b0a79a6453a43debb56e1b1",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "0c55c6a32d50fb543f102f55e21cff73b49d42205ee28108ca7c2b42f6b1ad47",
+      "reviewed_sha256": "bd5ce666aa4d59777092045a104408857a18fad253bc0f1b21b94323c43796b0",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "284d224422b51aa1b0219af04cdfc260a663b7b3eb9dea397b2d706c3d64686c",
+      "reviewed_sha256": "f07c88ec99c8b5c7a31fb31de3d19c7788357d7545fed765295c8648736bb7e4",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "f4b774e61a1bbee3b5a4698172becf171df7eb5afe47acc0c0709b9515de8a03",
+      "reviewed_sha256": "4c6952642ef59556865a57c3287b1efcb3da89436ceaf055e637f4fdfdf90362",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "23a85d373f8f7d5abef327ae0faae42f1074f6e6e8642957f808b9fb8bfb4983",
+      "reviewed_sha256": "94c84edc185c5cd1d7f207420649d1280ba91c9c44c224e9587936c712040441",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/courses/course.css": {
+      "previous_sha256": "5fe9305d1d0c05945f5e9b63b8e9dab5ec77aa946c191f6d38cf4427da4ba257",
+      "reviewed_sha256": "a3889edc8a1c355a9e65cbae87cae7ac3abc7e242ef8a3a4a815ccd04e3337c2",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/courses/player.js": {
+      "previous_sha256": "4e5a8ea85f39adbe2f3b9a6e81789e8fd9cef955de7b7e98a367dbd920953dca",
+      "reviewed_sha256": "e94f720d7fd218f8e5805c0ae1efcf5c72240c691af274a7f4aa7552b8f5ee94",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/index.html": {
+      "previous_sha256": "e1d71120803053dca4809f94c864af682b158a74c33f8065013891f507d5fca8",
+      "reviewed_sha256": "b0aaaaff4e9dee42cbf4e759316fcd76bd95be973db45977d6d312bd6e9ca2bc",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "ca0340ac5c4a8e0e142e3791e3eb9eb2bdd14c28a583d2e07f1235255efca957",
+      "reviewed_sha256": "582a555ab9fada01fc146fc74c1291be57198f006ee8af8923c8b92b87a36af1",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "10a49bdd2fb9175a106a32f51356df80a82ffa2d4fd67d2016fbd9f77ca25e05",
+      "reviewed_sha256": "44e23124fc782995a2e362f916ae0bb3a3ced421ca6757b31621d80a3ca01093",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "6f9950bd838c9ba4c7c4070eb5d93d6d5044e23ec9324786185c01b2fca0c23b",
+      "reviewed_sha256": "1373e932c833a9de0fc132082250351d77dfca25e6912e4cd70cfe17bb6946c8",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "cb4483696f15b25540237b864bf0731883b0ceae52ff6cff0ac1cf305fc9f6f6",
+      "reviewed_sha256": "20212ef41af943e0378126714f90e4c7b63b3d835a5b7a5adf33fdc29cd7ce0f",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "a5a3ad35069487d92dd7a4f4a2478c7c0803175c58b8cb3ae5aff61456f22eab",
+      "reviewed_sha256": "83a6a62589b2921b471d2abff2d9134673d6d8c6b33101d3f74813d10806cad0",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "890c6ee8f48608df724f559510a873aaa65f6e05c041aa8f48b66839ea0cda89",
+      "reviewed_sha256": "f3e5e3a1ce95b2dcee1fa2463d654a45c961841167c42cc766c1ad6ddb552150",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "62e8dd95cd955394cfe72ad491361e831d6ce411be6ac6763720658a4db9aa1e",
+      "reviewed_sha256": "2bc5d147b33b4a6df1d4549adc4c661717b358b5630ba076b436d8aeda95584c",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "9db945a7eaf9ef7dec19d0c2b03d166114e550f89c677e3804997aea00c2efc8",
+      "reviewed_sha256": "955438c073087d4ad2c23efc29e1afb5476c2ffb2da817a4ccbb0e22bac8fc9b",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "a1fc87849e8de503db711b9e71fdf10d11b7c37820c601b3b82f4c58a0775682",
+      "reviewed_sha256": "c703fbf241bc42c7b9ec312141efb7be4f66e62574a3dcc1ea1fee0874059d4d",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "1926921119e527f5e374687a508428eb6666b711d2b54bfb827cbf1a2a2d0d7f",
+      "reviewed_sha256": "ee3981ba7b99f061d8fbe2ec97787b1d33811de9a1d803253172abffde6d2ff2",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "72a9b44014747617068be34905154ff90e4e498de0f4dd085852eb4ed0662f7c",
+      "reviewed_sha256": "6d70e2eab0f07699fb22ac316dfac699695a5b5e3eb779eb1993274d3064581b",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "3e4584fffbf183f7e05b7ca38eeac0602683754e47e0205d3c2ff84b0d1acbee",
+      "reviewed_sha256": "bda357feb2e3f0d303d875cc21355ace30c4a0433b18d398710443e34fadeb16",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "48a60c3061438c101795eeddc14b68189290d1a6939703c094170fbc28496c2d",
+      "reviewed_sha256": "716dfad93a9f3897f501712591eedc1ef94381838062f5481e13d8404d431e7c",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "46da3af497616405774b23641b88749cab8b5b75b85dc0da78f2e96e68f5b9e5",
+      "reviewed_sha256": "373431d23ca1a92d874bba3ee1adcec9b3a1e288688fe3e0c63eb3d111bdb82b",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "e3df5e0c392e072c28373075c1b3f08c5f330f517909e67d23ad423377a2f1d7",
+      "reviewed_sha256": "b65bd043ec13923678adaeff7873bc0b6b2f3c54d36890222195ca197cc897f6",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "c3cd36a8cdfd4f50c29f57657fdb2abd0127c2a221c8d7bf9764c9a69cbbeb5d",
+      "reviewed_sha256": "9970b4e2e9f224bfbf5138928ad2180ca1daea9624589aa9d72b6cdfa1ed0e6b",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "f4294ba955f17b3e3997877dcc323bfd8310aff01cc402443fa1b80acb69b911",
+      "reviewed_sha256": "a50c412639366cb8ad5e0ea83894a4e0a91bc3148084549d291610806c390466",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "2a16443bef424e80eded40b67d0bbd7da312370eee3f00e6a10a3397d3eab815",
+      "reviewed_sha256": "8f46a792e9f3e02f83a311917bb53e59db464ea710dde7faf956a53057d5951d",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "893d28a494b036213f22cc95f25c29d745e9099fe656ad4ce8f3962b7e95d971",
+      "reviewed_sha256": "84aa93264776cb8ff68ab3afa0c4546c530b56aa618de2d11e5a88e56a6e3250",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "b87d1d1fc53dff9ef843ed4eab741fce6685cd482abe4aaea85c31b98bceba70",
+      "reviewed_sha256": "07090019aad27aa5169cc635ecafb43ac61ae66ee0aeb496f5fc597dfe08f8dd",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "1f3402c6660e84388e633dbe548392e9ced4548df7e2685192a939e6e2026342",
+      "reviewed_sha256": "9e4bedc8dfc3986b06b89c78aa3ae07d4bd916cb06c0e3953fafd1ac5e9c9e90",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "6860c5c355b81230f38f5760ae76be188d521a11f36238fdd2df4a037db8f17b",
+      "reviewed_sha256": "196820efbc901736d1a151abb0c0658c936e7fd690eefc43e95cbd79cc9d0a9a",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "e0923bbb2c9e2171824da8664833da912c403bc1890a91485d52342daebfe43f",
+      "reviewed_sha256": "bfe260e6b793ad81a2c8092e1f55f2bc7cb49bd23b2a73227ba9e01b9398376f",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "a4ef9f364a1a167ef8969cdbf737c47234998c710cebfd65b7ff8cd14a286379",
+      "reviewed_sha256": "ba63b73f489337ff45200a393cbce64a789e614e75efbbd0299bf3c05b04b4ce",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "dccd5646239e7f26d848a9f45ce74aff96906f3def8026d4251050f4282e2f7b",
+      "reviewed_sha256": "c8a1550cb0264b80bc8d11a86b158130779bc3604132a08e98435f3590006e11",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "56d8e8cd928868a07e9905fbd2f56f3bb16271e80b9cb944f022d8145dbc9a23",
+      "reviewed_sha256": "3c188bf00448f88816c663ef752aaea9ccebd115a207eabc1fb213606582a838",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "353f67d12e85b28ec3cd8e9e5ae08591800061ebec2457b0e0593a4117c233b6",
+      "reviewed_sha256": "ec3b9aaa7bd31328cbc1b3b4da17aba9df4b7c9bfd080204696e522c8c298584",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "58fe3f05a33faaacf2899971ee4a64209f55fdcc2956bd777ee9851b337400ea",
+      "reviewed_sha256": "0acc6d24b671f2e832ded35287c38023b81d689267f51102c0e85aa8515fde66",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/reading-comfort.css": {
+      "previous_sha256": "754377833463d07d00174f007f2a73c2c6fb1c991aab08f564273b33e423844e",
+      "reviewed_sha256": "d8b741fc5bad27e88daad37e8b3c10a32925a6dd2a8b88dfead89203b2fcd96d",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "511ec57d43dce0973d03bd4dbf194d165db3921698ee49d101bf7c6f4b99df81",
+      "reviewed_sha256": "e77479da61b958c067415345c0e62e62c6598d6934cb47be2fa16ac823321847",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "20e95f27a2bc680324835e78e888bb3b9068cdc245a2f717eaa79f19d7de7c01",
+      "reviewed_sha256": "18bb2b4d7ee879096913d29c36aaed509984bd5f483f71a8ab6a05044b1df087",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "f760c6d4e9967262c4cda7b5aa5a80c1a6acfc7b1774c693467638338312a67c",
+      "reviewed_sha256": "8e9bff8975aa40a4dc4b3d7852ecd60392897418f1b29df4957d9a648c6a4320",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "bc0ae770e5200fd2eb7e8e476058a73da55c33e9e2c5df2c2294ea534aab3763",
+      "reviewed_sha256": "e7852fc63e957f302a89f41c8901545eabfda93b2362ab78755803a686128a2b",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "c053a5fa49f98ccddca51227ca18712ce1cd1e75a8569e657893cc316cdf11e3",
+      "reviewed_sha256": "cea2e0a6e35570f789dcf5b6fb1cb59bd0b5620267a55de08fb810c0a678a90e",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "5a97210d70814814dfa0c5a876770e68f9ab088ec91889a81e5920c3131cc307",
+      "reviewed_sha256": "153049c76c933896b8b443b11c671ecb99284aea9ae0dc1dfd313e235c3eb4f8",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "9caec7682524a065cc87e1f125f60e295a7b490f21a2c53a4da956fc3c04d6fe",
+      "reviewed_sha256": "4bcf6ecd792f0910823338ca4dd3fb30c8c11e06a7600ca9e7478b0f3fbb97b7",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "f8b8bda485300fe77fe21eef4b41be5ff82d820937f886c5a78894306398ef2c",
+      "reviewed_sha256": "acdd1bcfaaab5a6cd2d6e03a2e098d8008719445efff79c1efd86f6dd40701ae",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "cda662ba6c0bf9068068beb9faa5f3c68f554f3365096a9da4a7d01fc85811a6",
+      "reviewed_sha256": "7175597ca5df3c23da228040a04a91e19bee51a375953315719ce869d1bc8b0e",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "653161653a3805da65ecb16b43f39e74c1f45de9cdb1d28f8a9638cb03d58768",
+      "reviewed_sha256": "8e2b1ea587cbb60741ee9770265393444404895192abf1527e377ac45f00dec2",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "7c16eb0776a160db468ffdc5644164601fa96c4f2eb3d38bbfa91188ec855ce9",
+      "reviewed_sha256": "67f335a6e16f10d04c6cea98b688e156e6202da703c029d29b8f70355d96ae0e",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "5ac566a1d491643de1175405edd17cf0968cf21be8ad116ac83341e95f2ff46c",
+      "reviewed_sha256": "389b599d950de427e6205fe487f40c662e2f4721e6b06a0db01301a84b63c151",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "a5d9e979c1502bc9225b66b9891ab57614aaa78b4e45b9bd6fa1fcc5cd5fe851",
+      "reviewed_sha256": "17b8a969ae7b29790025a8cde91efd5be150c8ce2a6e5f616ffb2b2b43a4b416",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "25f34727746f21b68d2ee5560ff38fb562f13bdca4ff0dbec0b0ce0bf5b00142",
+      "reviewed_sha256": "2ce434fc0cd7b1d12b27d4f81f87e60d7fbf16ab17132f5485f9e1ee92101c22",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "16aea8e3087bbd42ad6d5bfa7705c6488fc838259c9e1ce5d55d4bff78a513f8",
+      "reviewed_sha256": "adf0d84aaed656c9fc9cba6e243314328d2804efa1f9b62c993b263547151822",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "75eed4ea72cbf975d4eadb1bd1c0620a48f6b40c2ce1c44abca944776726cecc",
+      "reviewed_sha256": "f4a72ae8e001f9068a7c4754bcc625e01088a64933efca6d3832c51cf29168ae",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "src/course/course.css": {
+      "previous_sha256": "5fe9305d1d0c05945f5e9b63b8e9dab5ec77aa946c191f6d38cf4427da4ba257",
+      "reviewed_sha256": "a3889edc8a1c355a9e65cbae87cae7ac3abc7e242ef8a3a4a815ccd04e3337c2",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    },
+    "src/course/player.js": {
+      "previous_sha256": "4e5a8ea85f39adbe2f3b9a6e81789e8fd9cef955de7b7e98a367dbd920953dca",
+      "reviewed_sha256": "e94f720d7fd218f8e5805c0ae1efcf5c72240c691af274a7f4aa7552b8f5ee94",
+      "scope": "Upgrade all 82 chapter sandboxes with visual 4-node progress rail and 1-click auto-play, add live beat-spotlight header strips to Season 1 cinema tables, and expand interview bank to 80 questions (39 Agent Infra deep-dives)."
+    }
+  },
+  "review_scope": {
+    "chapters": 82,
+    "reader_mastery_claims_added": 0
+  }
+}
