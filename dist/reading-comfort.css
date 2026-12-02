@@ -2027,3 +2027,17 @@ html[data-infra-lang="en"] .interview-bank-card > details:not([open]),
 html[data-infra-lang="en"] .interview-bank-card > .interview-follow {
   display: none !important;
 }
+
+/* Pure English mode cleanups for .chapter-calc-card & .chapter-human-lead */
+.pg-en-takeaway[hidden],
+html:not([data-infra-lang="en"]) .pg-en-takeaway {
+  display: none !important;
+}
+html[data-infra-lang="en"][data-en-view-mode="pure"] .chapter-calc-card > .table-wrap,
+html[data-infra-lang="en"][data-en-view-mode="pure"] .chapter-calc-card > .pg-takeaway:not(.pg-en-takeaway),
+html[data-infra-lang="en"][data-en-view-mode="pure"] .chapter-human-lead > .chl-subtitle,
+html[data-infra-lang="en"][data-en-view-mode="pure"] .chapter-human-lead > .concept-genealogy-card,
+html[data-infra-lang="en"][data-en-view-mode="pure"] .chapter-human-lead > .chapter-sec-map,
+html[data-infra-lang="en"][data-en-view-mode="pure"] .deep-walkthrough-section > .dw-pillars {
+  display: none !important;
+}

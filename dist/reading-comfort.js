@@ -22239,6 +22239,43 @@ function initReaderKeyboardShortcuts(article,signal){
  },{signal});
 }
 
+
+function buildEnglishScenarioQuiz(chapterId) {
+  const ed = chapterId && typeof infraEnglishEditions === 'object' && infraEnglishEditions ? infraEnglishEditions[chapterId] : null;
+  if (!ed) return null;
+  const ip = ed.interviewPitchEn || {};
+  const km = Array.isArray(ed.keyMetricsEn) ? ed.keyMetricsEn : [];
+  const secs = Array.isArray(ed.sectionsEn) ? ed.sectionsEn : [];
+  const tks = Array.isArray(ed.sectionTakeawaysEn) ? ed.sectionTakeawaysEn : [];
+  const m0 = km[0] || ['Core Invariant', 'Deterministic Bound', 'Eliminates cascading tail latency'];
+  const m1 = km[1] || km[0] || ['Capacity Ledger', 'Bounded Overhead', 'Prevents resource exhaustion'];
+  const pitchFirst = String(ip.pitchEn || ed.summaryEn || '').split(/(?<=\.)\s+/).slice(0, 2).join(' ');
+  const followTxt = String(ip.followUpEn || ip.pitfallsEn || tks[tks.length - 1] || ed.summaryEn || '');
+  const q1 = {
+    q: ip.questionEn || ('During a production incident on ' + (ed.titleEn || chapterId) + ', which architectural diagnosis and remediation path is sound?'),
+    opts: [
+      'Blindly scale hardware replicas 4x without inspecting ' + String(m0[0]).toLowerCase() + ' or isolating control-plane vs data-plane contention.',
+      pitchFirst || ('Enforce ' + m0[0] + ' (' + m0[1] + ') and verify state transitions against explicit telemetry bounds.'),
+      'Disable backpressure, timeouts, and admission guardrails so all queued requests execute unboundedly in parallel.'
+    ],
+    ans: 1,
+    why: (m0[0] + ': ' + m0[1] + ' — ' + m0[2] + '. ') + (tks[0] || '')
+  };
+  const lastSecTitle = (ed.sectionTitlesEn && ed.sectionTitlesEn[ed.sectionTitlesEn.length - 1]) || 'Production Guardrails';
+  const lastGist = (secs[secs.length - 1] && secs[secs.length - 1].gistEn) || tks[tks.length - 1] || followTxt;
+  const q2 = {
+    q: 'When hardening "' + (ed.dirTitleEn || ed.titleEn || chapterId) + '" (' + lastSecTitle + ') against tail-latency spikes and silent corruption, which production rule holds?',
+    opts: [
+      lastGist + (m1[1] ? ' (Verified bound: ' + m1[1] + ').' : ''),
+      'Rely on best-effort client retries without idempotency keys, versioned epochs, or bounded queues.',
+      'Bypass observability spans and pre-flight verification gates to shave a few microseconds off the happy path.'
+    ],
+    ans: 0,
+    why: followTxt || (m1[0] + ' (' + m1[1] + '): ' + m1[2])
+  };
+  return [q1, q2];
+}
+
 function initChapterQuizCard(article,chapterId,injected,signal){
  const anchor=article.querySelector(':scope > .chapter-connection');
  const qList=chapterId&&typeof chapterQuizzes==='object'&&chapterQuizzes?chapterQuizzes[chapterId]:null;
@@ -22264,23 +22301,32 @@ function initChapterQuizCard(article,chapterId,injected,signal){
  card.setAttribute('aria-label','本章实战情境诊断小测');
 
  function render(){
+  const enQuiz=(typeof getInfraLang==='function'&&getInfraLang()==='en');
+  const activeList=(enQuiz&&buildEnglishScenarioQuiz(chapterId))||qList.map(item=>({
+   q:item.q,
+   opts:item.opts||item.options||[],
+   ans:typeof item.ans==='number'?item.ans:item.answer,
+   why:item.why||item.explain||''
+  }));
   const cur=readState();
   let answered=0,correct=0;
-  qList.forEach((q,qi)=>{
+  activeList.forEach((q,qi)=>{
    if(typeof cur[qi]==='number'){answered++;if(cur[qi]===q.ans)correct++;}
   });
-  const allRight=answered===qList.length&&correct===qList.length;
+  const allRight=answered===activeList.length&&correct===activeList.length;
   card.classList.toggle('is-cleared',allRight);
-  const badgeText=answered===0?'共 '+qList.length+' 题 · 点击选项即判分':(allRight?'🎉 全对通关 '+correct+'/'+qList.length:'已答对 '+correct+' / '+qList.length);
-  card.innerHTML='<div class="cqc-head"><div><span class="cqc-eyebrow">SCENARIO DIAGNOSTIC · 现场情境二选一/三选一</span><h2>🧪 实战小测：如果线上今天就遇到这两个问题，你会怎么判？</h2></div>'+
-   '<div class="cqc-head-right"><span class="cqc-score-pill" data-quiz-score>'+escapeHTML(badgeText)+'</span>'+(answered>0?'<button type="button" class="cqc-reset-btn" data-quiz-reset>↺ 重测</button>':'')+'</div></div>'+
-   '<div class="cqc-list">'+qList.map((q,qi)=>{
+  const badgeText=enQuiz
+   ?(answered===0?activeList.length+' Scenarios · Click to Diagnose':(allRight?'🎉 Cleared '+correct+'/'+activeList.length:'Score '+correct+' / '+activeList.length))
+   :(answered===0?'共 '+activeList.length+' 题 · 点击选项即判分':(allRight?'🎉 全对通关 '+correct+'/'+activeList.length:'已答对 '+correct+' / '+activeList.length));
+  card.innerHTML='<div class="cqc-head"><div><span class="cqc-eyebrow">'+(enQuiz?'PRODUCTION INCIDENT & ARCHITECTURE DIAGNOSTIC':'SCENARIO DIAGNOSTIC · 现场情境二选一/三选一')+'</span><h2>'+(enQuiz?'🧪 Scenario Quiz: How Would You Diagnose These On-Call Trade-Offs?':'🧪 实战小测：如果线上今天就遇到这两个问题，你会怎么判？')+'</h2></div>'+
+   '<div class="cqc-head-right"><span class="cqc-score-pill" data-quiz-score>'+escapeHTML(badgeText)+'</span>'+(answered>0?'<button type="button" class="cqc-reset-btn" data-quiz-reset>'+(enQuiz?'↺ Reset':'↺ 重测')+'</button>':'')+'</div></div>'+
+   '<div class="cqc-list">'+activeList.map((q,qi)=>{
     const chosen=typeof cur[qi]==='number'?cur[qi]:null;
     const isAnswered=chosen!==null;
     const isRight=chosen===q.ans;
     return '<div class="quiz-q-block'+(isAnswered?' is-answered':'')+'" data-quiz-block="'+qi+'">'+
      '<strong class="quiz-q-title"><span class="quiz-q-num">Q'+(qi+1)+'</span>'+formatLectureInline(q.q)+'</strong>'+
-     '<div class="quiz-opts" role="group" aria-label="第 '+(qi+1)+' 题选项">'+q.opts.map((opt,oi)=>{
+     '<div class="quiz-opts" role="group" aria-label="Question '+(qi+1)+'">'+q.opts.map((opt,oi)=>{
       let cls='quiz-opt-btn';
       if(isAnswered){
        if(oi===q.ans)cls+=' is-answer';
@@ -22288,11 +22334,11 @@ function initChapterQuizCard(article,chapterId,injected,signal){
       }
       return '<button type="button" class="'+cls+'" data-quiz-q="'+qi+'" data-quiz-opt="'+oi+'" aria-pressed="'+(oi===chosen)+'"><span class="quiz-opt-letter">'+'ABCD'[oi]+'</span><span>'+formatLectureInline(opt)+'</span></button>';
      }).join('')+'</div>'+
-     (isAnswered?'<div class="quiz-explain '+(isRight?'is-right':'is-hint')+'"><strong>'+(isRight?'✅ 判断一针见血！':'💡 差一点，正确选项是 '+'ABCD'[q.ans]+'：')+'</strong><span>'+formatLectureInline(q.why)+'</span></div>':'')+
+     (isAnswered?'<div class="quiz-explain '+(isRight?'is-right':'is-hint')+'"><strong>'+(enQuiz?(isRight?'✅ Spot-On Engineering Diagnosis: ':'💡 Close — Correct Answer is '+'ABCD'[q.ans]+': '):(isRight?'✅ 判断一针见血！':'💡 差一点，正确选项是 '+'ABCD'[q.ans]+'：'))+'</strong><span>'+formatLectureInline(q.why)+'</span></div>':'')+
      '</div>';
    }).join('')+'</div>';
  }
-
+ card._syncQuizLang=render;
  render();
  anchor.before(card);
  injected.push(card);
@@ -23856,6 +23902,20 @@ function syncSidebarEnglish(sidebar, isEn) {
       lbl.innerHTML = isEn ? (escapeHTML(ed.dirTitleEn) + (hasDeep ? "<em class=\"fp-deep-dot\" title=\"Dual-Layer Interactive Sandbox\">⚡</em>" : "")) : lbl.dataset.zhHtml;
     }
   });
+  sidebar.querySelectorAll(".fp-bridge-chip").forEach(chip => {
+    const m = (chip.getAttribute("href") || "").match(/\/article\/([a-z0-9-]+)\//);
+    if (!m) return;
+    const ed = typeof infraEnglishEditions === "object" && infraEnglishEditions ? infraEnglishEditions[m[1]] : null;
+    if (!ed?.dirTitleEn) return;
+    rememberZhText(chip);
+    const numCode = (chip.dataset.zhText.match(/↔\s*(\d{2})/) || ["", ""])[1];
+    chip.textContent = isEn ? ("↔ " + (numCode ? numCode + " " : "") + ed.dirTitleEn) : chip.dataset.zhText;
+  });
+  const progLbl = sidebar.querySelector("[data-fp-prog-label]");
+  if (progLbl && activePEn) {
+    rememberZhText(progLbl);
+    progLbl.textContent = isEn ? ("Layer Progress (" + activePEn.shortName + ")") : progLbl.dataset.zhText;
+  }
 }
 
 function applyInfraLanguage(lang) {
@@ -24259,6 +24319,7 @@ function applyInfraLanguage(lang) {
 
   document.querySelectorAll(".live-calc-box").forEach(b => b._syncCalcLang?.());
   document.querySelectorAll(".micro-sim-card").forEach(b => b._syncSimLang?.());
+  document.querySelectorAll(".chapter-quiz-card").forEach(b => b._syncQuizLang?.());
   const trm = document.querySelector(".toc .toc-read-meter");
   if (trm) { const m = trm.textContent.match(/(\d+)\s*\/\s*(\d+)/); if (m) trm.textContent = isEn ? ("Read " + m[1] + " / " + m[2] + " sections") : ("本页已读 " + m[1] + " / " + m[2] + " 节"); }
   // Translate Chapter Top Action Pills & Right-TOC Extra Jump Links reversibly
@@ -24363,6 +24424,80 @@ function applyInfraLanguage(lang) {
       });
     }
 
+    // Translate 3-card Chapter Story Bridge, Calc Card Header, Q&A Recap & Deep Walkthrough Header
+    const csb = article.querySelector(".chapter-story-bridge");
+    if (csb) {
+      rememberZhHTML(csb);
+      const cards = [...csb.querySelectorAll(".csb-card")];
+      cards.forEach((c, ci) => {
+        const kick = c.querySelector(".csb-kicker"), st = c.querySelector("strong"), p = c.querySelector("p");
+        const hrefM = (c.getAttribute("href") || "").match(/\/article\/([a-z0-9-]+)\//);
+        const linkEd = hrefM && infraEnglishEditions[hrefM[1]] ? infraEnglishEditions[hrefM[1]] : null;
+        if (ci === 0) {
+          if (kick) kick.textContent = linkEd ? "⬅️ Previous Foundation" : "🌟 Pillar Entry Point";
+          if (st && linkEd) { const num = (st.textContent.match(/^[A-Z0-9.]+/) || [""])[0]; st.textContent = (num ? num + " " : "") + linkEd.dirTitleEn; }
+          else if (st) st.textContent = "Zero Hidden Prerequisites";
+          if (p) p.textContent = linkEd ? (linkEd.subtitleEn || linkEd.summaryEn || "") : "Builds intuition from first principles with concrete numbers and runnable verification.";
+        } else if (ci === 1) {
+          if (kick) { const numM = kick.textContent.match(/（([^）]+)）/); kick.textContent = "📍 This Chapter's Core Breakthrough" + (numM ? " (" + numM[1] + ")" : ""); }
+          if (st) st.textContent = ed.titleEn || "";
+          if (p) p.textContent = ed.subtitleEn || "";
+        } else if (ci === 2) {
+          if (kick) kick.textContent = linkEd ? "➡️ Where to Go Next" : "🏁 Track Capstone";
+          if (st && linkEd) { const num = (st.textContent.match(/^[A-Z0-9.]+/) || [""])[0]; st.textContent = (num ? num + " " : "") + linkEd.dirTitleEn; }
+          else if (st) st.textContent = "Ready for Interview Drills & Labs";
+          if (p) p.textContent = linkEd ? (linkEd.subtitleEn || linkEd.summaryEn || "") : "Validate end-to-end mastery in the 110-Q Interview Hub and reproducible labs.";
+        }
+      });
+    }
+    const calcCard = article.querySelector(".chapter-calc-card");
+    if (calcCard) {
+      const cEye = calcCard.querySelector(".ccc-head .cfs-eyebrow");
+      const cH2 = calcCard.querySelector(".ccc-head h2");
+      const cP = calcCard.querySelector(".ccc-head p");
+      if (cEye) { rememberZhText(cEye); cEye.textContent = "MENTAL MATH · BACK-OF-ENVELOPE LEDGER"; }
+      if (cH2) { rememberZhText(cH2); cH2.textContent = "🧮 Quantitative Capacity & Latency Ledger: " + (ed.dirTitleEn || ed.titleEn); }
+      if (cP) { rememberZhText(cP); cP.textContent = ed.subtitleEn || ""; }
+      let enTk = calcCard.querySelector(".pg-en-takeaway");
+      if (!enTk && ed.summaryEn) {
+        enTk = document.createElement("div");
+        enTk.className = "pg-takeaway pg-en-takeaway";
+        enTk.innerHTML = "<b>🎯 First-Principles Quantitative Takeaway: </b>" + escapeHTML(ed.summaryEn);
+        calcCard.appendChild(enTk);
+      }
+      if (enTk) enTk.hidden = false;
+    }
+    const qnaRecap = article.querySelector(".chapter-qna-recap");
+    if (qnaRecap && Array.isArray(ed.sectionTakeawaysEn) && ed.sectionTakeawaysEn.length >= 2) {
+      const qEye = qnaRecap.querySelector(".cqr-eyebrow");
+      const qH2 = qnaRecap.querySelector(".cqr-head h2");
+      const qMask = qnaRecap.querySelector("[data-qna-mask-toggle]");
+      if (qEye) { rememberZhText(qEye); qEye.textContent = "QUICK RECAP · ACTIVE RECALL"; }
+      if (qH2) { rememberZhText(qH2); qH2.textContent = "💬 Before Closing This Chapter: Can You Defend These 3 Core Trade-Offs?"; }
+      if (qMask) { rememberZhText(qMask); qMask.textContent = qMask.getAttribute("aria-pressed") === "true" ? "👁️ Reveal All Answers" : "🙈 Mask Answers to Self-Test"; }
+      const qListEl = qnaRecap.querySelector(".pg-qna-list");
+      if (qListEl) {
+        rememberZhHTML(qListEl);
+        qListEl.dataset.enRendered = "1";
+        const pairs = [
+          [ed.interviewPitchEn?.questionEn || ("How do you summarize the core architecture of " + ed.titleEn + " in 60 seconds?"), ed.interviewPitchEn?.pitchEn || ed.summaryEn],
+          ["What is the primary quantitative invariant in " + ((ed.sectionTitlesEn && ed.sectionTitlesEn[0]) || "Section 01") + "?", ed.sectionTakeawaysEn[0]],
+          ["What production guardrail prevents tail-latency or correctness regressions in " + ((ed.sectionTitlesEn && ed.sectionTitlesEn[ed.sectionTitlesEn.length - 1]) || "production") + "?", ed.interviewPitchEn?.followUpEn || ed.sectionTakeawaysEn[ed.sectionTakeawaysEn.length - 1]]
+        ];
+        qListEl.innerHTML = pairs.map(([qT, aT]) =>
+          '<div class="pg-qna-card"><strong>💬 ' + escapeHTML(qT) + '</strong><p class="pg-qna-ans">' + escapeHTML(aT) + '</p><button type="button" class="pg-qna-peek" hidden>👁️ Click to Reveal Answer</button></div>'
+        ).join("");
+      }
+    }
+    const dwSec = article.querySelector(".deep-walkthrough-section");
+    if (dwSec) {
+      const dwEye = dwSec.querySelector(".dw-eyebrow"), dwH3 = dwSec.querySelector(".dw-head h3"), dwP = dwSec.querySelector(".dw-head p"), dwCap = dwSec.querySelector("figcaption");
+      if (dwEye) { rememberZhText(dwEye); dwEye.textContent = "INDUSTRIAL END-TO-END ARCHITECTURE DEEP DIVE"; }
+      if (dwH3) { rememberZhText(dwH3); dwH3.textContent = "End-to-End Production Architecture & Dataflow: " + (ed.titleEn || ""); }
+      if (dwP) { rememberZhText(dwP); dwP.textContent = ed.summaryEn || ""; }
+      if (dwCap) { rememberZhText(dwCap); dwCap.textContent = "Figure: Production-grade end-to-end dataflow, subsystem boundaries, and critical-path invariants."; }
+    }
+
     // Translate inline 16:9 video card & helper badges cleanly in EN mode
     const vidCard = article.querySelector(".chapter-video-card");
     if (vidCard) {
@@ -24408,6 +24543,10 @@ function applyInfraLanguage(lang) {
     article.querySelectorAll(".sec-en-takeaway-banner, .sec-en-prose-block").forEach(b => { b.hidden = true; });
     const anBox = article.querySelector(".chl-analogy"); if (anBox?.dataset.zhHtml !== undefined) anBox.innerHTML = anBox.dataset.zhHtml;
     const flStrip = article.querySelector(".chapter-flow-strip"); if (flStrip?.dataset.zhHtml !== undefined) flStrip.innerHTML = flStrip.dataset.zhHtml;
+    const csb = article.querySelector(".chapter-story-bridge"); if (csb?.dataset.zhHtml !== undefined) csb.innerHTML = csb.dataset.zhHtml;
+    const qListEl = article.querySelector(".chapter-qna-recap .pg-qna-list"); if (qListEl?.dataset.zhHtml !== undefined) qListEl.innerHTML = qListEl.dataset.zhHtml;
+    article.querySelectorAll(".pg-en-takeaway").forEach(el => { el.hidden = true; });
+    article.querySelectorAll(".ccc-head .cfs-eyebrow, .ccc-head h2, .ccc-head p, .cqr-eyebrow, .cqr-head h2, [data-qna-mask-toggle], .dw-eyebrow, .dw-head h3, .dw-head p, .deep-walkthrough-section figcaption").forEach(el => { if (el.dataset.zhText !== undefined) el.textContent = el.dataset.zhText; });
     article.querySelectorAll(".fhg-badge, .fhg-dl, .section-lab-drawer > summary, .chapter-advanced-drawer > summary, .cvc-badge, .cvc-meta strong, .cvc-ext, .cvc-poster-title, .cvc-poster-hook, .cvc-poster-sub").forEach(el => { if (el.dataset.zhText !== undefined) el.textContent = el.dataset.zhText; });
     article.querySelectorAll(".sec-inline-table-head, .sec-inline-code-head").forEach(el => { if (el.dataset.zhHtml !== undefined) el.innerHTML = el.dataset.zhHtml; });
   }
