@@ -421,13 +421,13 @@ function homePage(){
  document.title='InfraAtlas · 现代计算机系统、AI Infra 与 Agent Infra 中文学习指南';
  $('#app').innerHTML=`<main id="main" class="container home-reading" tabindex="-1">
  <section class="infra-hero"><div class="eyebrow"><span class="dot"></span> 说人话、零黑话 · 人人都能看懂的底层系统教程</div>
- <div class="hero-grid"><div class="hero-lead"><h1>基础设施学习指南</h1><p>拒绝一上来就甩满屏英文缩写和天书公式！全站 ${articles.length} 章共 702 个小节已全部写成连贯的<strong>「📖 白话通俗图书正文」</strong>：用点外卖、排工位、写草稿的生活比喻串起 298 幅原生矢量图，每章配齐专属 16:9 配音动画课与在线交互沙盘。</p>
+ <div class="hero-grid"><div class="hero-lead"><h1>基础设施学习指南</h1><p>拒绝一上来就甩满屏英文缩写和天书公式！全站 ${articles.length} 章共 838 个小节支持<strong>「📖 中英双语精讲图书正文」</strong>：用第一性原理与生活比喻串起 315 幅原生矢量架构图，每章配齐 16:9 配音动画课、双层交互沙盘与实时算账器。</p>
  <div class="buttons"><a class="btn" href="/outline/">浏览全站白话目录（${articles.length} 章） →</a><a class="btn secondary" href="/courses/?deck=overview">看 16:9 配音动画剧场 ↗</a><a class="btn secondary" href="/interview/">面试题库与抽卡 →</a></div>
  <p class="home-route-link"><a href="#system-panorama">1 分钟看懂 Cloud / AI / Agent 各自管什么 ↓</a> · <a href="/roadmap/">7 条岗位学习路线 →</a> · <a href="/labs/">动手小实验 →</a></p></div>
  <aside class="hero-blueprint" aria-label="四维学习闭环"><div class="blueprint-head"><span>HOW TO READ</span><span>从零基础到真懂 · 四步阶梯</span></div>
- <a class="blueprint-step" href="/outline/"><strong>01 · 全章白话精讲</strong><span>82 章 702 节全部说人话，矢量图穿插与语音听书</span><em>${articles.length} 章 →</em></a>
+ <a class="blueprint-step" href="/outline/"><strong>01 · 全章白话精讲</strong><span>${articles.length} 章 838 节中英双语精讲，矢量图穿插与语音听书</span><em>${articles.length} 章 →</em></a>
  <a class="blueprint-step" href="/courses/?deck=overview"><strong>02 · 配音动画剧场</strong><span>每章专属 16:9 动态图解 + 真人感中文语音字幕</span><em>109 幕 ↗</em></a>
- <a class="blueprint-step" href="/labs/"><strong>03 · 沙盘与可跑源码</strong><span>82 台在线交互沙盘 + 每节底部可展开复跑实验</span><em>可下载 →</em></a>
+ <a class="blueprint-step" href="/labs/"><strong>03 · 沙盘与可跑源码</strong><span>${articles.length} 台双层交互沙盘 + 实时算账器与可复跑实验</span><em>可下载 →</em></a>
  <a class="blueprint-step" href="/roadmap/"><strong>04 · 岗位路线与面试</strong><span>按云平台、SRE、AI 训推、强化学习与 Agent 串成体系</span><em>7 路线 →</em></a></aside></div></section>
  ${homeRequestPanoramaHTML()}
  <section class="track-grid" id="module-grid" aria-label="三条学习路线">${Object.keys(trackDefinitions).map(trackCard).join('')}</section>

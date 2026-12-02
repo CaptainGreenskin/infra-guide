@@ -1,0 +1,3206 @@
+{
+  "reviewed_on": "2026-12-02",
+  "base_source_commit": "2fc9af2429fdd46fbaf6ca9966e4b37e6f24af18",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE38_INFRA_ATLAS_PRISM_BRAND_AND_99_VIDEO_CARDS_2026-12-02.json": "ccf4ca81da7e826b77f6fb9637f7e9b8ec0c464857b5abd817c4ad2490a29294"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "c33faec793526d9ad8e3c17c1d821e54205fabe43031b9522c45dd46b43a3599",
+      "reviewed_sha256": "0d59e7365b38d293c7772108334db0e3b81e9d52835809917676aeeda397caa4",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "93d01948f6dd468b3f0ea2b80f8a84e0305caf6679cb989964efc9ad7a5a4ee2",
+      "reviewed_sha256": "6da74cd99c26f83f76c64aac173afeb8aa5d79fca54683b87ecafcbdb40b62aa",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "d7587c1ebd2a0d5d4824c84d26f48031025f13db6a249bd7d1690060e1e98cff",
+      "reviewed_sha256": "3665fcaf438fb30ffc1a0b02b92f1944ee99642b3976fb197de53b690b3e0a22",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "aab3fc6caf9457f008c78e3b264bd1c4fdd0815ce2217bac06952dfd6844b159",
+      "reviewed_sha256": "f5b37f19bacc625d12a0d52f68ee9969e095703909fa1a93ae30514466bd05e8",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "e4804cc4aac962a11d702b9052da8914386e5a809bd2ccc9ac2bf0316370d917",
+      "reviewed_sha256": "f74cd9551e26e0da3abde670483ecb0adc448a0faea75ae145e807ea8058fc94",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "af2094b984389ed3d943bd82b1b1b5a3fd504522d90abe12842d7c166a891f56",
+      "reviewed_sha256": "284642ca0792f65d235eaf2e2217d6a7075a6adf5c533ac14b814a3e61b339af",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "67449278541b4a3a3a797e09ba4c90fb56e428fef85942d23b094a6ed8d3b2b2",
+      "reviewed_sha256": "b75602b5ca79528bf44ef189646b31c00052fa4f1b706e7e4e7cbdf43afae0c7",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "3cd2cfcff1fee27174d0344b5dff4dc63a1be5509ec36e4466a3b9f6816d1dfe",
+      "reviewed_sha256": "6257860b14d1c227cd77a973a9f4e3515c96e5557dfcc494e0515dbbfdf6b5ca",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "12ab067ba5b2b00c572f7f4e5ea78cfa6c66cb85fa6596c45b563ac55d41e300",
+      "reviewed_sha256": "efe4af08a753b21e3489046d733001eb426211dde4dc91285c5ab4caec97109a",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "69c60fb18922803d67fdca8a63aad56f8d49e79de2e863bccd502b9b61899d5d",
+      "reviewed_sha256": "adcb97ae01839509792bad61131ee096392c0397f9cbcd5a54458a82c72191f9",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "a6dfb9dcf5bfd611acef99a8bd68ae5a138641c4e8dbeb7b6caf715f563d712d",
+      "reviewed_sha256": "da0cdba83a034b200cf87494ce11e83c7a1e457f0c67170a638e6d6079b094c6",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "94e4b7c6dbafe40de6c684489b5d23729a1cea8d862081ee69dfaf25d941ea1a",
+      "reviewed_sha256": "9a204dfbf7d49a04ad29e3428736ecc88912d856c243430b1336b7641e9722c2",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "2b4251986583ee74304ab0767397afe1eacc0d18f485d2586bbb587d03b41462",
+      "reviewed_sha256": "d9777e424d1e62d17658660de5e0b11aee2b5396fac2d9ab64c1aa9f90d9a1c5",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "2ce7892e023b2ab19fbebae0a171d6c8ea33dab87a01c6b73806f44541fdcb88",
+      "reviewed_sha256": "da690ab717ec4a68453d3e46bee3da4bf3419098515c89713cddd2ff11a9241b",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "d480c6f1ca729bbab601f65281bdf3fa8eb24b8fd4d27773e5daf925ad26cdc4",
+      "reviewed_sha256": "09455305633a6ce3d08a0ecb80090cf926cc7a574d42cd1aa7c8487061cc9b43",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "be4098c903acf64a6aa8fea4e0ba3a262c1918a24238b6dfc2113c7789866966",
+      "reviewed_sha256": "61e9f16e654a886f94ee1de8302057f6f3c0b8e8ea14bdf4a1698fca8d9aabe9",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "72158f7b08ce19bdfa592067b7b7debded35304534f6111eea6d1aaefc100550",
+      "reviewed_sha256": "c6efbd2c3685f95cd2fa1e2b29ad35a116ebef2743c1fe5ba03bb551ceb069a5",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "0f10e6fb7954b0e801402742b01f2919c84e06dfc37ac666247cc222080872c7",
+      "reviewed_sha256": "423cfffc3e5d9d7ed9c683abce58cddfba7c0f8a987f91be443f275de8084cb4",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "feafedbeb516a1707ebeae81e06a8229bc52203236785305c9e03b8b90c74bda",
+      "reviewed_sha256": "3abc0f74fdf501bbadac59f05884c66d1f9325aebab8429f78973e003dec07e4",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "70e3af797ba578a528c6ddfbfcc1b19bc5e66c91f9ce5f93ae77b6839bb60fb6",
+      "reviewed_sha256": "75a815c28f0510cd890b4dbc1cf80578aff2ae4789dcfa3e22476a911f8aa937",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "84ecd6d5e8ec9c7b11f076237b01e12dd76f65657655b8a72bcb2ef97a073157",
+      "reviewed_sha256": "cf3ede9b375239d1c6d347e60bf3066303e5ca3a46be9969e47b962622f7c328",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "3166e410241f1539cec59ae836040c4394bd7c708493e6335615c796fe695c9c",
+      "reviewed_sha256": "4014a2117254901eb3944721730472241a753150f2d4d3345674bead7c998d64",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "2fdcf29acfdb68998645926eea7f74e4fb95e5708b0e389aceca1fa0d61a8cba",
+      "reviewed_sha256": "5b6e7334fe96d7c363d07a86fc2ae11777f46b3ad086090a858ab4194a9e8b5f",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "ff341916956b42e83038a513cbf74d93d9ace5c5722d13487974fb5a9da2181f",
+      "reviewed_sha256": "37863e5a3421984ebad9b96b1d8fd32a282a8f3f80a4e485eb5ccf6f8268052a",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "15e115dc858cc2e764597253dc5500d7df039e5301248c274bbb5779b39b396c",
+      "reviewed_sha256": "79f3d9bfb3ee3b747a59fb810145cd47f7ab9a3e994b839086d87d3d9363f38c",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "01c9f4b9077939955557859b090ac2b6e314c09381b597522b0380e37a50e8b2",
+      "reviewed_sha256": "6c227d699795733134248dfe6811a29cf261b1eeee4899febe3ff48f7658089d",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "56767b66fcd567a29d0797a96ea986eb76e00c779c13361701614ce4b88f7359",
+      "reviewed_sha256": "1f16fc3989b80be6d96bea211931162bb9f2d76a22b48fa1279d48ea18b32846",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "e10ff8ed8ac9a562a29ba7b32134bb96740065ec6f0465f2cb07e2af6bb0beed",
+      "reviewed_sha256": "310b1e5279f5201cc3e8f81cc0e89692277b6f43c1ee6858c6bea4a3aba73c16",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "adba9b89e46990d6d3305eb4a3f4074954ba25cc3ad6a15974cb1bc80db55454",
+      "reviewed_sha256": "88c9e406c50733f2ab45e8b1524d864639c6362d3e07695dd3e1f37333fafce9",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "4516ea7cc38e01ea5019baea1af55474383fb0189a8a97c0fc105ad03025d827",
+      "reviewed_sha256": "e2d18e884e052b590f513a07411eb0cba4c3c0defe1b580a79448c0095ef9435",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "0403ec04a962f2990b578fc5654767db836a9059ec90029d59cfa055223f0051",
+      "reviewed_sha256": "2efff35f6886298d25b938a5160fc4004421067f2d7ce38ff45eb961752b6140",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "0703bd5514fca61b4b38b1e4cc00c75b187d005b0a067b6b471aa87a2291f1e2",
+      "reviewed_sha256": "2223ded0b0d0ef8ea4856d8f923616b42de0a42cca0fd32811f425cb7d8f6eca",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "4a01c40451e81ecff6782972234a43f4b360d464ebc5170f1b020018d96103fb",
+      "reviewed_sha256": "e0924c88179bc6979527e79f825f25293fc8aecfe4c75738ba1e55d208bde463",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "0d5efc0efe6d22dba73bc7897e9c09e89cf539acdb3ccc81f5b92e241fa6da64",
+      "reviewed_sha256": "8644ae666fd0c0cd16c66cc9f16f4f13ad70d6914fec1db34a74ef66b284bc11",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "d45086dffe8039103b29baa2bcfeb416425635f4a9fc04d81cf4e6ed1f5ce7d8",
+      "reviewed_sha256": "5cededfc34b503a78dbf7d755ad6d0834e07ec575b8c25e4417099be408a5dec",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "4bbc5d5b6159152dec39789d070904655a5fd21d68474cbf6a0e3e6d80988300",
+      "reviewed_sha256": "755394334635003ee311488e8297a091995d708fb98814bfeac7f4a676dc8797",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "2e45429c103f189830359fc7539e9c603560c5841132710a6dafae8e9b13f7c4",
+      "reviewed_sha256": "0aa2abe2e9bceca45cfd241e3c5b415e3bd4d342cb749c0b06045a97248d93f6",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "b5c7f8fe4354bc7970c007c1ae45ba7732539e281ab7babb6bb2dc65a5148555",
+      "reviewed_sha256": "083939e1498a904f75d2d16f8bfecb12abc02f27a3c4204751321200537b0844",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "d0e0c2ffa0472df24c206ec602b0f86f9fcea215663ffb25d4e611e04aaed8a4",
+      "reviewed_sha256": "0813d33d6ef8b6b913278eb5cb2485ee675dd1318ec1ecf5496d9c253ce3574f",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "3d3f6e352f519cff9e1fc7858e3e3a3673b0f131b49772bbc725c65099a6bf6b",
+      "reviewed_sha256": "a5d12e9345d2985d4486c94afdcc89d61b4afc1298e113c9862b7fdde2507802",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "2dfc873f04688e4e6663abb6d4d18ed7a67155656620440afd4bcf5169c6a5bd",
+      "reviewed_sha256": "4f9516d16b7f43466808cd4710d99fd419fa2f088cc561a4860c4ce1ae1ee0a0",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "f344124356fd269953a4b105269d683bc1a8971f9e873ae12e80d5061330721b",
+      "reviewed_sha256": "28c687da068e9153c7f366fb03567e557dce24d9ab3c45f61a5bc14b947d64cb",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "e397a9a28ec2f67d869bbd87ac6b7617ee23862cd6d84c43d368bcedbbf925f1",
+      "reviewed_sha256": "edf64ac52461f1c80b92c69235fc4682299245cd87200a5eeeeedadf685ed659",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "61e9e08ce51d737a9788f622df6e73294533ff52a0fe037d2068b02a6fac2f63",
+      "reviewed_sha256": "4d68ca06a4868efef8ea62885dc62e65a12d93255f7ebbb59044c54d812913fa",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "9b3a6df1830073fb55d6fc6452708119fc32e879526f08f30171b96bb0edf2ea",
+      "reviewed_sha256": "1df2f7312db8decda8304091716fcfe19b3bee572458f270ea391df184ed9a17",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "3a2a1dd04765bbaf571b1f36551ef8062240529f07749b8f812fa2ed0053031f",
+      "reviewed_sha256": "a95befd2552165215e422e90e1da2df08c504c97a880a9ae442a07961460b300",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "276f93d553f5f66a314df3156d3c152013b6d6f610d669f5e54e2141b59e2a1c",
+      "reviewed_sha256": "eeb11314858c1338ee5965e0e7bafd597741ff7d7c9ffaeee15b25fac2869076",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "5c50385a22edc73e8ace51d70f03d7c2af2d01465caf7030fb57e19ceebf5837",
+      "reviewed_sha256": "fa4cc4c5f38822bf7a3da4879eb59b70244c351f66cbfececa9f893c7e422734",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "4211526ff773cdba46a2104b32b022c0b879bf49357718851f9f01146aad7998",
+      "reviewed_sha256": "99704855f0698865e27b6903fe0d5cbc1f356c43fcbf6da4424df4d69531e005",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "fe9fa76d206269cee8f3b8804dd9e21a935325f679aa68e7d8f990b0af21f63b",
+      "reviewed_sha256": "a18ea1e956fe4ea12d5278c43d303d688326f2a096fd7bd5535ba51fbb08a64c",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "c87a664d64c4f0d2f21d7525dcac2533311e549a794590ad92a5436aa01eb7ac",
+      "reviewed_sha256": "31664db70c1402b0540e8c973291027c59e2b2d7dcafce282430df36b00664af",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "7521704138110be353258b0f8b1962ce0ac5b79a085442f5867a61206a4f8278",
+      "reviewed_sha256": "aa73d76ab7317c7ae798612e86263284512ecfec94cb3e4ce8b19734bc1440ed",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "14b84cd457a2103eba67876c375b7b13ec631f80b316ac40e5b0445a98ab926a",
+      "reviewed_sha256": "07671848a10b72f5771706d0f09f9b107a6bbb77ebed66ac0f1aa25585a58c75",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "657bee70faf0c4a130e2e77bcd99ec1d2369240509050c3942620d68ee075789",
+      "reviewed_sha256": "e71b37577f401da16325cc1e60930db19b1f0ec459006b589616fbc5a2a79c53",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "48ec6e3b24c3c70ce0c2fd3fc0de20001c6b50b62cc303abf3d903bad87c0ba3",
+      "reviewed_sha256": "7f90d141868dd260a794776de6159219220f3f44d368e2f1134d91c7715fc3fa",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "d214b357b3ab6e7a6a8def88f231f565eda173ef854dba92ce5c5449a2091874",
+      "reviewed_sha256": "30399c0e342936aa9e105494f948620cfeb802a20d756d575a5906d4ae5ca8a2",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "606fd32da06d3e167c93044a80aa50b5acb30f54a3648256cd373d352b1fc9c9",
+      "reviewed_sha256": "acca90c69b3c458c47382a2e24505ae191d0be5a57f5453213b09cbff993d5de",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "fefccaa3fc7653247ee6be078cc3dbf624c25f0c5fc3d1804ca65b642665fca9",
+      "reviewed_sha256": "f768c39613c40e3398a815011fa403b90f7eecd952aae41ae5020b04eb2c1f5c",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "1017b95a4c86a312ddd28b1a26ac94e6c8dff78420f02cc3d7776e9a9dedd459",
+      "reviewed_sha256": "41ccd96d05f45e5b0e91b5c758dea202e2a35983f6f097a43278e706ff6cd5dc",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "e501918eb93eaf7aff34f868fb9d1727313e2b1bab7f666bf2756c79a5dd19eb",
+      "reviewed_sha256": "0279ce250a2346dd7aefb1ab7b8385b490718096b787510389d24877adb062d7",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "bf972ea315ab6e63887a48b9d26298213056de520c7e0e4f9b65b157aed8f429",
+      "reviewed_sha256": "7a3887cd7b8934d6c83f3908942ceb008ef1604dfa6f61c4d87a21b7653e7636",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "84d6f6bd4fb91d6e9c669f93482f549dbbc2a21de3f858f0ff70836537e7b124",
+      "reviewed_sha256": "6324630c152ace162bae0ca27d4d8afb50008df83d152e121336402efca4532c",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "d72eca4d50186e43d1ae9026e23837f61cf18604d1da893f1c1df06072d4a8f1",
+      "reviewed_sha256": "69a340972bb39d3b821daa55a07c29b832d0bd0171011641aa4e9fe852391d32",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "8737e0065f5d315b6b637de60a10e33a210ac97f4102cafc7bbb678126e4e625",
+      "reviewed_sha256": "4432a38851de17ae47a54fa2e6384c0d6574b3112b5bd960f1120edcf2948721",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "aeb296256d8ce492c7b9a6d1f4138d0b1cee7811b816dcf8cc5e7fcb008d2a05",
+      "reviewed_sha256": "05346f037a42d5d47307aaa674cdac016e891281d21baf3f35e652b06d3afac7",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "2f473e255d370cac6f5b375b946fe84602e1232e13fbc370b408abd40466edac",
+      "reviewed_sha256": "66d76bc381fc61ff9518bfd8c2646be63185eaaca4cbbc44fdc21806b57ae0a6",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "0deb7196d821fd84427952909321e50f7dd02299c402ba3ac7975e5f97687695",
+      "reviewed_sha256": "7e5178b4b46e822e12c48bd0f38d38b214e54c1cdde98678a76f32e7f25c2270",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "652f792320f881270b3c7aa6cd96437a056406610dabeabf75116f6185a6a578",
+      "reviewed_sha256": "4ab64e33bacd59005599e81d0be4305b9705795b980f2be80b57053a14fde17d",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "460d1a6eb6a5f9928765f6cfe7435d38755d726f117241aa9f91fcb5e1fdf281",
+      "reviewed_sha256": "e91081c6cf4cdd36486afa60ff99d4e6ccd87a60a69706c2b42bb70aa5108d52",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "65eccc475b2aa4b8769a5ce4f8085fa8a018567e9311903f5c1002ed92d6c1f2",
+      "reviewed_sha256": "2aa2389743b7b02b7dce098d32df1aece9e7440062d64e1378938894ccadb42b",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "7af2e5c1c348a52495cc7047dcde8ff8733b2e9802622f0c436ff06523c8903c",
+      "reviewed_sha256": "2010f09d90b3cd95584ab052c715ead1ee993973e76ee6f19ceb9250fc007e4e",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "32657913a130b273381fbdf7d3136cdd326a77a7c988270e710b70942e415a67",
+      "reviewed_sha256": "509e867d56086b6ff52db8a14382b31fee185ca14e4a17eab58ce5d84fc1c4d8",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "6ea165dffc3fa82864675b0c5d82bbf89bca9011cc002c5ee4eb26701bb4b887",
+      "reviewed_sha256": "d6aebd1c9d1316e8ccef93b7b209b7ecc7ce2d5f9878032fc1b494852a98bc71",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "adc4437992146a0e9f4ec27bdf3298911ed5c71c0aa72af21e39c6e84e64ae8e",
+      "reviewed_sha256": "ddb9cc009f436df105d577a756cbe392e0791615ab75ac3f3400202428ed983b",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "a0af98415af19417310d59e8e3e1ee72ac68a837c93bd14c254b43ba3029dc20",
+      "reviewed_sha256": "d5ee8ccf2193f1639b3a0bd86ed7b24c5669f5295230c5481ff926e63c47495e",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "1a2741d8bfce30784e9f54b1862447d7355988c2e5d5306a86dedb4a79d9e33e",
+      "reviewed_sha256": "bc548de06c7db3a311c578ca33fe827eb5d659d12ad01f55a7974774115f2724",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "86f8f0e934eba4bbadd6987f186b4f7ec43c3c62ae23be52988d399f1112f4e1",
+      "reviewed_sha256": "57f56ef0b9aee759dfe6922c2c1fe8b792a0328bd4f4e0b42fead767fb49ee25",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "1c2743ae04bbd38afaf54bca73e561a35c6809f329f0a4aa99d3d1d95485b0cc",
+      "reviewed_sha256": "c0c833752f34a8590a8a5953f9f0feb6743965705fdf1adfcf35ec2492b75f0e",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "bd9547afb9e993c90c76201b15e9d0ca4504e63abc8203c4afbcef4602318d3b",
+      "reviewed_sha256": "d848cd73068f92a2aa8da56491f7b41b90df7b0a477a99f473d90f45a324e52c",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "e869e039e955dc807ade727d5c5bcacee5307a8b7595f561e9d79114e445005c",
+      "reviewed_sha256": "17dab26cb31df364fca9604cac90d5f508841e9db8d279be84c89b2763920f2d",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "6c506375b1fd4e88b71d4521c44e80b35ff6814394bf94f83f332b7d0fba55ba",
+      "reviewed_sha256": "ea7dcd56056d5f71447d821deaab500d0390c2bbafcf60b0126f3672371aa6a6",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "2c616e5a55591368607d29f685625182a1dcee0c7861e5295395384a17178c9a",
+      "reviewed_sha256": "ccef2c4b0dbc7f795c8268f20ea304bb35344edc57c0c101c2aeb30610b243fe",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "ecec5b9557d91dd27c81015b40ccad3bf9d2e138325e211817c025a399173f99",
+      "reviewed_sha256": "bc4a31316fa48fa0c997365fd24507c6994d6c15f2d55be25303e9981f0eb61f",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "89ab870d7a58071f2d6bf8eed10e8103c8b8e14dd271ea42b7e1c916045a6b1f",
+      "reviewed_sha256": "dea677ed0a65a16ba9aee7feb7acaa4428aec85c45c50f73db108c3fc21dca0e",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "1a4adbe2c33bad1456ac1cf56e0e48eef53699d4fdc4af5c50335cfe3c3928f4",
+      "reviewed_sha256": "8b7aba34c982dddd8df8c2bcacfba6746ee2c13528308a8a1ddaae949a4fb59e",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "5221d5e4cfa2e20f8a7b4760556cf27aac2d3425a6b989340ecfc71642df1eed",
+      "reviewed_sha256": "e8feabd3544a4915d018782b54af2a4c0df2f905a19dfee9778cbc7f59423b4b",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "fbeba1c46e7eb93ef435e4661c80f8e95be92db575294539475f45911f7c78a3",
+      "reviewed_sha256": "d6d07a2b903853886e4d40da377195e23e50b65c256a6ea4d7795b45f7315700",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "65527468804a39ef6a7648ed6ba6f8062a234397044a972f056f1e4f45108c49",
+      "reviewed_sha256": "e6a852eb3d7cd7293888f0a5d6c9f05cfc171ebba5037295a1a11265deee6ae6",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "f9cc6f7402ca86cc13047ee22277a8195656a8da348df1f1801a4c81e5a32ff2",
+      "reviewed_sha256": "da337f5fc63a906fb9577bf9e72e59105e6142d53dd22e10fd4acd3ca815b385",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "b5a4ac2cae13c6cd5d7c80521b860873ca15b1c55632d64622146121e31b0ca0",
+      "reviewed_sha256": "366b48cd49501b4f90f4d8a26941033c2aa075a2cd855f6f925a05454b2fd10b",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "ccd3b20df26f25de68fd9aa954603cca7244d3563c6293e9dfa58049e7d88350",
+      "reviewed_sha256": "b5251bd85a97a9d19e36cf3a06e38b168f3cfc4f679b3a882ff4e29b0d5c62ca",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "36764bb9b5ff276f0150436e334570ce019563965c5ce75c727ad1a875ce4005",
+      "reviewed_sha256": "b079f73bacf13c8eb7058a4399cb4efac37f74e0aa029db8aef0ba18baf6761a",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "3a7746fbbce4fc432f06c6aacf904a9e4239f9f62ef36bef301e7300156b2269",
+      "reviewed_sha256": "07a2d2fce63743163c9007ab0fab1f7926a810d18729d11a61ccb83bd5ed5dec",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "2deb337e881e9ea4c302c7227156f560db062bddb74364f64e11a227c7211aaf",
+      "reviewed_sha256": "4a1a5f171ab427f190f10bb33f90d20900cb1c886cb8a978701f0798f151998d",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "cea763dac0bb28b294f8fc417120dfd441065458e671f5507f5e3bc5108c9fdc",
+      "reviewed_sha256": "01cfe7bbc541d45c7416c8da1079744239aa6b273a55fe623614c6dc541789fa",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "d91d7d83f5129a1c880840cb1518091bb64e05fa3d091779a0d6cd4eb383ef20",
+      "reviewed_sha256": "e3e82df93e71ed73b9577c37db7217a1ac83686130ca3086095340d627bea080",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "88d340904d11c9094b02b58b5f399eb1245b73167d7751accf554941f2572a80",
+      "reviewed_sha256": "763f12d3f5252669c8037cece8d4b029baad4c745492d50e45d2dde7e360ea1d",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "23c8fb742bfd9510f7786e2729b4e570f5c0d4ce04ebcd9db3e0902d52e9d6df",
+      "reviewed_sha256": "35f241ee601c10f86b5dad3cb60ec5af102b078737fcadded8daaebd03e3fff2",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "97bfc97b0920d2d7b4153175d6ec44cb42d2fef9a8d1e50ba7b5a82cfa7d0824",
+      "reviewed_sha256": "09e5e818c08fad4e29c2c2f94b9b093b9e113bb9b8cc4a1379d3e83cad3fcd13",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "045c36b884d80965b43759698a1814045efcd868e7c083e946f1ccf92ccfa23e",
+      "reviewed_sha256": "30a810e5dd480eae60a17f1616d377e697ca0c1309a7a5c7a1f4b6dbca4668ec",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/index.html": {
+      "previous_sha256": "2a877cd823325cb5ec19096b4dc507bc584f4f2168a21156c0dda56d1668cab0",
+      "reviewed_sha256": "72f6c6fc15c9be3a7158a595485ffa453d8250caa1f719933657bdd003d52327",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "cfeb07d4ff3260fe66417d3bf1b693ff52055a53e611d06453c77ec4a6784ab9",
+      "reviewed_sha256": "d2b39e3ade13689030cecdb192fff10ad2ddc0798f3bb514c1c78fdb00f40e8f",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "c56c622ce52d447699c761395315d362b0c85ce0655858f16e3a8307119b4d83",
+      "reviewed_sha256": "91162d7290b44b8bc4a1cfc45b553d434e58f056769f75c6d8c104bde8b0396a",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "f5c9c64c3c3d65a470c3e1311adbf9208c46d192d787690305f58750132b186e",
+      "reviewed_sha256": "0fda56bdaed6e1eeb92c2cbdda862af44a89809bf3153749dd138ef8847c2ab1",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "e4350e0ab05de4d7a12bf40838139db8ab45cebdc53ed92a982b046bdb8acff2",
+      "reviewed_sha256": "12e14db4d0428e79526b57381a2a955ba8c6f7067c1fa3e6a8d5990bea208326",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "38b248a1199fac34079c048c6f2bfd5a704228f6ed44f34ecf3b11e9d2aef5c4",
+      "reviewed_sha256": "f33b07efcbe696c2519773b2f7aa1e795db0f2e60aa7100ca6714ab923a3f940",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "467d069e2cfbc3edd91d74549ea67b7bb8e00aa967cfef86c60ea43e69f1f68e",
+      "reviewed_sha256": "2635f670118c972134bfd7d807ba59ce53993d726e373755b361b6984a27f097",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "fd8d9b6e7bd40d918fbce6707c9cbd1b919255374cbbcb48b7b8e37dbb532efc",
+      "reviewed_sha256": "76e29b753b296a60b2859c58e81aec4bc25a70269c923456f551dfc7669d6e72",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "a38f9a65f9d1a2d010d8129d7f8357fe42d4a45d73a6512c40d905190d96275e",
+      "reviewed_sha256": "7523b9579d6929b7112d3f6b55691d9a3a0f8c6418ef6070c1c1cd1b4322b9db",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "2cea991e1511040ca7d51ee79af5bc782788cd018b22e28cdb64c0c27ff2b4df",
+      "reviewed_sha256": "be261cfaa7c3bba43823802ced48d667add6ccacad93a21128e778412dc1cb85",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "486a4a207ea1f9028bacc40ce0cd60b4294c366062edee26cf69216724343291",
+      "reviewed_sha256": "02780e23d510bcf8fa134d00edf01691855322239891779793a6abfa2fb3284d",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "f93e8c8c770e1221d4980bd490625fc859abbaa8b550f231c1db887af5ac27f6",
+      "reviewed_sha256": "f23f9ff96e725e698a49b3390ca562c843fd4c49e23f58ce8072d6d6ce78e7b7",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "524150080cb1d1cb250249f9d675d173dfc83316f12a10febe629201de7d2d05",
+      "reviewed_sha256": "abb3a85c572371ab83074c694a05b460f3d323894ae72742cbbe0901a3a3f027",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "88bc8be05dc6ccb89c987fcd400cdb044eef2b7346c731e82d1183189ff6fd60",
+      "reviewed_sha256": "68e3fc0ceb6f1a0021244f8c62560a28be7c3561bd3daee085ba489b539df598",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "af7ad6eacc9a7bcb8ebd2db71336139726110984dd5325733f25f8238bc48e37",
+      "reviewed_sha256": "7e12fb5a97f68963b60af9f9259b58ad4362c3b96ce71a4f679eea77974f01de",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "5d5d82fbb77e52acc4ab49064455f8aee3cd17ff9e7adc0ba8587b0c26b8c193",
+      "reviewed_sha256": "a8992a0e64cfe6d08bcd7bf1216666c1398b61180b5986f45dd07228bbbcdebe",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "151f7ea4f2a6933a4d153aa25b2672075d5bd3241cfb77d98cdac44029fe1a7c",
+      "reviewed_sha256": "f5381173b43c35172471c17aa8e5fffa4ae6df27109f3abbc74a091ee1fb4b3f",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "f96bd6af7db5cbf0d28c87f427d7c98e6c5ed3729cd0eda910307b8f8995bf20",
+      "reviewed_sha256": "65013f3dd7a59cb3d8eb262f2912435f6ebdf9b5db15847fa8d9c13b194e8cb2",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "814b0f03f50e643dfc7b676d5fafc76ced185549fb59359e6bf0ab67051a8538",
+      "reviewed_sha256": "a052c3a74356863c79d03f8676d91de4f54fd2c9bf485e8992b3ca7adf287a1d",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "5173f732e4a8d3025cc97e906161b319e07e0d9c377294a3c079bca77d1c7902",
+      "reviewed_sha256": "63d7856a236f934412431398246a3cbec1412f6dbaae01ca848b8cb6734c0405",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "03b3e47a2aec64b5b918daf47f01d5feb8fd5816ced6f0a701c04bfdafa18a93",
+      "reviewed_sha256": "9416ee4c6d74397eab962690c17ec5c84111518d43e03fd9d5f4e638b52fadd7",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "98a69203b80f5207dc3bda2d342d193ecb64487dea6c6b688af676e6487b411a",
+      "reviewed_sha256": "17ad722e8cb7fbab7e67a5d27eefe1c23dca9028c48cb3d090f5f45e9ab5896d",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "889318428262f62aae4aae7ff4bba585e94411d8208b2885a197c5243195a4b2",
+      "reviewed_sha256": "5e730056a53ccc2282b99e2140e1af466e5b6f692c13ff1ed98fc425a6695268",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "0283cb9b8ffbf0b1ca8b89b84cf9c24a1073e930f19a17e15aad8904c5cb99cc",
+      "reviewed_sha256": "b2f16153a7162d86e5a537a1ede5f0f20c99ba8fa94b9cdf3937946ef41ade61",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "91c8289d41e2cd0699432631e8d47d04f90b13a46c0fd1542e5a60f0a43cc25b",
+      "reviewed_sha256": "90392181f18ad97005dfef615d1cf6fed06c6e8045066cdd2c814d50fd6e5a04",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "a56e41a68824ee449eeaf53bc78da1f5c2efb897a905bbfb61b280d074cbdb42",
+      "reviewed_sha256": "95c81f98a9187dc2c5dedf3b8e55cb329dae78ca1d746c7c7fe5f024d2c0a4ef",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "86d213948c1aa387d61c996786cdcd80669c65a88fa58cfb693d5b07e81a919b",
+      "reviewed_sha256": "d95d5b4f02e4492d8c9796830f2b97f86ac6ec8713ba8d3b99e459eb92d093f8",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "2313583d5a71c3907bb4a8d3dd01fd0d8cf8e38e7493b7869b360a373ecfd3c2",
+      "reviewed_sha256": "270d61ef1b3c0defb8eac382f4a4ae3301d933a9b5de955bc42f21ea75d7cbb5",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "700d2fa95e578b865be369a80a4969463789f24ec76ef5225168887ab656c81b",
+      "reviewed_sha256": "8066910a97a70a4fa4e2b30948494d5230f67e4eafa69d4103233e42b3a52857",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "905b3b9636cc5598a924a7e3640ec0977ba87a86a9c9cf5b4b2ea339fd23405f",
+      "reviewed_sha256": "f3481457471289f14d0f0bae652cc5c6e90cd1b930baf9ac45aa862adf2c5e95",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "07f573d2ff34954008430f6ef264eee40e1407e46a3812d8ec2345327933dc08",
+      "reviewed_sha256": "3c6db90f4f7ca13753ac0d9aaca3b9e23b7013eef78469a75adf746463faad2a",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "00540ad058f65e4a10d5bc741a7d33e5076a4f3cfe0499b812bd769654b0deaa",
+      "reviewed_sha256": "4baf122de5db5a1de7780b9e0a1172f8981de96bd2521248895fd3e557ba907f",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "567232e024eba69061eddc5c2b5df81cc02983bd9a0465cb5c4860ae026f8e3f",
+      "reviewed_sha256": "a94f339dbc3959bf9e7356990f3979d2d6eed3327a695e98657d545d952b8ee7",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "28d9a6159e51085b0252dd70dc9ab9354cc16e83b293502ae7d9ae0174337c73",
+      "reviewed_sha256": "8e5588d7dd609b6946bc1e1f30437a1afb5e7b970b950d8f55a9cd795e1f3f0f",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "feb21fe43abd2f4fa697efbf63d5c2e80b6d2b87f5d9b9a6f748b47d95d2e528",
+      "reviewed_sha256": "c27eeb3379cc128d81c2d3f9848c276890f1e3d13c00187c66d8f5ff96884a0d",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "4f3f2721f41a5aadc4fbf90a0e05c4c9ff444a5d153d16e8d16e30821bf9925f",
+      "reviewed_sha256": "0ae095f618a662eadc5d1c8c21eb127152a0f2b1112efd8c4b29dec4b49cffd9",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "cb24f63213785ca6d5e03404f48c76a075540c6cb27375b994fb422b5946a772",
+      "reviewed_sha256": "f1c204fecff83813c75c7a1a644f190beea68528f28260eadf0c405caac43562",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "819fff3463b859cfd3828ddcb1b7ae499f0b17936df2ae4bf0bb1747c7a499b3",
+      "reviewed_sha256": "77316dd247bc81e7679ca8080bf1f7ef63d1d58a0d98baaf125f17f630c78d2e",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "23d7f30f2348ce50577fbe0fdd8c255a5ee55d0c4b629f9d345ac8db52b3780b",
+      "reviewed_sha256": "17605026f8273e34d07df3ce6b0d2e5d9bf95a81bd76c4e172d84e896a913c89",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/site-pages.js": {
+      "previous_sha256": "ffe0c7409ce04ea5e5d895574b317825708e80e504e77cf89017890c3f2086b4",
+      "reviewed_sha256": "7be31370527f0d400756d7813d4947a45a1827a6a2d56a3fcc37984a10d1dde4",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "e763293ec253d5e9938dd1afd423a1e99d373c1b588a79dfff1d228ccdf85794",
+      "reviewed_sha256": "30ba54a0dde31d59ae8d40f89abb4005f6689a6a2b86565211c00ba9aec6833e",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "0f7f73ef52eda3c5af6cf562db3e5cb1bb5438fe193947a61d23d0d0eba28f6b",
+      "reviewed_sha256": "1b5943d9c39ad83f8236f861c343aa03f49ddfc416a8cbdc4106231c0a641672",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "0710c6ad6342a09bfff4b7083f7694152fd8013bd6d67d6abd6db88f9eb77c92",
+      "reviewed_sha256": "0cbda2d6774d3067ac9e57192f0b7e4b7950091113c5bbbfc0c7c9fa16cf7be8",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "ba3069713978bffdaa3669e141be2ceecaede3d00da9aafa52d3118b07db56dc",
+      "reviewed_sha256": "95997bb6ff8a8886150497cd7111aa334417d41561da2e9b4499332a09f3753a",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "b2e0c0ecaefbbe0f35b094e5679aa85bcb04a83806930f44758ff75c3b659d28",
+      "reviewed_sha256": "f98e9b0f9eed843d2afd4aaa52a61683b0f31fde0830d0979882ca3d7fde7e85",
+      "scope": "Wave 39: Achieve 100% (99/99 chapters) dual-layer interactive sandbox (deepSim) coverage across all 6 pillars, refresh Home 99-chapter/838-section statistics, and add reversible English Home & Chapter UI chrome"
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 99,
+    "reader_mastery_claims_added": 0
+  }
+}
