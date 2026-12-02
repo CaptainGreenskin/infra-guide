@@ -1909,3 +1909,49 @@ html[data-infra-lang="en"][data-en-view-mode="bilingual"] .article[data-has-full
   padding-bottom: 14px;
   border-bottom: 1px dashed #cbd5e1;
 }
+
+/* === InfraAtlas Isometric 3-Layer Silicon-to-Agent Stack Prism Brand === */
+.header .brand {
+  gap: 10px;
+  align-items: center;
+}
+.header .brand > svg.brand-prism {
+  width: 34px;
+  height: 34px;
+  stroke: none;
+  flex-shrink: 0;
+  filter: drop-shadow(0 3px 8px rgba(37, 99, 235, 0.22));
+  transition: transform 0.18s ease;
+}
+.header .brand:hover > svg.brand-prism {
+  transform: translateY(-1px) scale(1.03);
+}
+.brand-wordmark {
+  display: inline-flex;
+  flex-direction: column;
+  line-height: 1.05;
+  gap: 2px;
+}
+.brand-main {
+  font-size: 19.5px;
+  font-weight: 850;
+  letter-spacing: -0.035em;
+  color: var(--ink);
+}
+.brand-accent {
+  color: var(--blue);
+  font-weight: 850;
+}
+.brand-sub {
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+@media (max-width: 1220px) {
+  .brand-sub { display: none; }
+}
+@media (max-width: 650px) {
+  .header .brand > svg.brand-prism { width: 28px; height: 28px; }
+  .brand-main { font-size: 17px; }
+}

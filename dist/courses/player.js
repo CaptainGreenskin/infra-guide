@@ -3667,7 +3667,7 @@
     const completedBeatsBeforeStep = scene.steps.slice(0, stepIndex).reduce((acc, st) => acc + st.clauses.length, 0);
     const currentBeatFlat = completedBeatsBeforeStep + clauseIndex;
 
-    document.title = `${scene.title} · InfraGuide`;
+    document.title = `${scene.title} · InfraAtlas`;
     $('scene-position').textContent = `${scene.groupLabel} · ${String(scene.inGroupIndex + 1).padStart(2, '0')} / ${String(scene.groupCount).padStart(2, '0')}`;
     $('track-story').textContent = scene.groupDesc || '';
     $('stage-folio').textContent = `${String(sceneIndex + 1).padStart(2, '0')} / ${String(list.length).padStart(2, '0')}`;
@@ -3849,7 +3849,7 @@
     try {
       const sc = current();
       if (typeof MediaMetadata === 'function') {
-        navigator.mediaSession.metadata = new MediaMetadata({ title: `${sc.id} · ${sc.title}`, artist: 'InfraGuide 动画图解课', album: sc.groupLabel || '' });
+        navigator.mediaSession.metadata = new MediaMetadata({ title: `${sc.id} · ${sc.title}`, artist: 'InfraAtlas 动画图解课', album: sc.groupLabel || '' });
       }
       navigator.mediaSession.playbackState = playing ? 'playing' : 'paused';
     } catch { /* unsupported fields */ }

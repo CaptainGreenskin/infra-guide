@@ -6,11 +6,11 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="description" content="从一次请求看懂 Cloud Infra、AI Infra 与 Agent Infra。16:9 图解舞台、同步字幕、讲师提词器与全景视频课程。">
   <meta name="theme-color" content="#101113">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ed8254'/%3E%3Ctext x='13' y='24' font-size='23' font-family='Georgia,serif' font-style='italic' fill='%23101113'%3Ei%3C/text%3E%3C/svg%3E">
-  <meta property="og:title" content="基础设施图解课 · InfraGuide">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2036%2036%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%2236%22%20y2%3D%2236%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%3Cstop%20offset%3D%2252%25%22%20stop-color%3D%22%232563eb%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%234338ca%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2236%22%20height%3D%2236%22%20rx%3D%229%22%20fill%3D%22url(%23g)%22%2F%3E%3Cpath%20d%3D%22M7%2023.5%2018%2029%2029%2023.5%2018%2018Z%22%20fill%3D%22%2393c5fd%22%20fill-opacity%3D%220.32%22%20stroke%3D%22%2393c5fd%22%20stroke-width%3D%221.4%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M7%2018.1%2018%2023.6%2029%2018.1%2018%2012.6Z%22%20fill%3D%22%23bfdbfe%22%20fill-opacity%3D%220.46%22%20stroke%3D%22%23dbeafe%22%20stroke-width%3D%221.45%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M7%2012.7%2018%2018.2%2029%2012.7%2018%207.2Z%22%20fill%3D%22%23fff%22%20stroke%3D%22%23fff%22%20stroke-width%3D%221.45%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cline%20x1%3D%2218%22%20y1%3D%2212.7%22%20x2%3D%2218%22%20y2%3D%2223.5%22%20stroke%3D%22%2338bdf8%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2212.7%22%20r%3D%222.9%22%20fill%3D%22%231d4ed8%22%2F%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2212.7%22%20r%3D%221.4%22%20fill%3D%22%2338bdf8%22%2F%3E%3C%2Fsvg%3E">
+  <meta property="og:title" content="基础设施图解课 · InfraAtlas">
   <meta property="og:description" content="用 16:9 动态图解串起 Cloud、AI 与 Agent 基础设施：18 节专题课与 30 幕全景总览课。">
   <link rel="canonical" href="https://captaingreenskin.github.io/infra-guide/courses/">
-  <title>基础设施图解课 · InfraGuide</title>
+  <title>基础设施图解课 · InfraAtlas</title>
   <link rel="stylesheet" href="courses/course.css">
   <script defer src="courses/course-data.js"></script>
   <script defer src="courses/player.js"></script>
@@ -19,9 +19,8 @@
 <body>
   <a class="skip-link" href="/courses/#course-app">跳到课程</a>
   <header class="course-header">
-    <a class="course-brand" href="/" aria-label="返回 InfraGuide 首页">
-      <span class="brand-mark" aria-hidden="true">i</span>
-      <span>Infra<span class="brand-light">Guide</span></span>
+    <a class="course-brand" href="/" aria-label="返回 InfraAtlas 首页">
+      <svg class="brand-prism course-prism" viewBox="0 0 36 36" aria-hidden="true"><defs><linearGradient id="ia-bg" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#172554"/><stop offset="52%" stop-color="#2563eb"/><stop offset="100%" stop-color="#4338ca"/></linearGradient></defs><rect x="1.5" y="1.5" width="33" height="33" rx="9" fill="url(#ia-bg)" stroke="#60a5fa" stroke-opacity="0.38" stroke-width="1"/><path d="M7.5 23.4 18 28.6 28.5 23.4 18 18.2Z" fill="#93c5fd" fill-opacity="0.28" stroke="#93c5fd" stroke-width="1.35" stroke-linejoin="round"/><path d="M7.5 18.1 18 23.3 28.5 18.1 18 12.9Z" fill="#bfdbfe" fill-opacity="0.42" stroke="#dbeafe" stroke-width="1.4" stroke-linejoin="round"/><path d="M7.5 12.8 18 18.0 28.5 12.8 18 7.6Z" fill="#ffffff" fill-opacity="0.96" stroke="#ffffff" stroke-width="1.4" stroke-linejoin="round"/><line x1="18" y1="12.8" x2="18" y2="23.4" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round"/><circle cx="18" cy="12.8" r="2.8" fill="#1d4ed8" stroke="none"/><circle cx="18" cy="12.8" r="1.35" fill="#38bdf8" stroke="none"/></svg><span>Infra<span class="brand-accent">Atlas</span></span>
       <span class="brand-divider"></span>
       <span class="course-name">16:9 图解剧场</span>
     </a>
@@ -44,7 +43,7 @@
         <div class="stage-bg" aria-hidden="true"></div>
         <header class="stage-masthead">
           <div class="masthead-left">
-            <span class="masthead-brand">INFRA GUIDE / <em id="deck-badge">图解课</em></span>
+            <span class="masthead-brand">INFRA ATLAS / <em id="deck-badge">图解课</em></span>
             <span class="masthead-sep" aria-hidden="true">·</span>
             <span id="scene-position" class="masthead-pos"></span>
           </div>

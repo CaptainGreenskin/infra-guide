@@ -115,15 +115,15 @@ for(const entry of routes){
  vm.runInContext(entry.call,context);
  let body=sink.innerHTML.replace('<div class="module-grid" id="module-grid"></div>',()=>'<div class="module-grid" id="module-grid">'+grid.innerHTML+'</div>');
  const url=data.publicSiteOrigin+(entry.alias||entry.route);
- const description=entry.article?.desc||entry.description||pageDescriptions[entry.route]||'InfraGuide：从具体工程问题出发，用原理、代码和实验理解Cloud、AI与Agent基础设施。';
+ const description=entry.article?.desc||entry.description||pageDescriptions[entry.route]||'InfraAtlas：从具体工程问题出发，用原理、代码和实验理解Cloud、AI与Agent基础设施。';
  const title=document.title;
- const schema=entry.article?{'@context':'https://schema.org','@type':'TechArticle',headline:entry.article.title,description,inLanguage:'zh-CN',url,mainEntityOfPage:url,dateModified:lastModified(entry.route),author:{'@type':'Organization',name:'InfraGuide'},isAccessibleForFree:true}:{'@context':'https://schema.org','@type':'WebPage',name:title,description,url,inLanguage:'zh-CN'};
+ const schema=entry.article?{'@context':'https://schema.org','@type':'TechArticle',headline:entry.article.title,description,inLanguage:'zh-CN',url,mainEntityOfPage:url,dateModified:lastModified(entry.route),author:{'@type':'Organization',name:'InfraAtlas'},isAccessibleForFree:true}:{'@context':'https://schema.org','@type':'WebPage',name:title,description,url,inLanguage:'zh-CN'};
  const staticArticle=entry.article?.id||(entry.route.startsWith('/track/')?data.trackDefinitions[entry.route.split('/')[2]]?.start:entry.route==='/module/practice/'?vm.runInContext('practiceArticleForContext().id',context):null);
  const staticAttributes=' data-static-path="'+esc(entry.route)+'" data-static-version="'+staticReadingVersion+'"'+(staticArticle?' data-static-article="'+esc(staticArticle)+'"':'');
  let html=versionedShell.replace(/<title>[\s\S]*?<\/title>/,'<title>'+esc(title)+'</title>').replace(/<meta name="description" content="[^"]*">/,'<meta name="description" content="'+esc(description)+'">').replace(/<!-- APP_START -->[\s\S]*?<!-- APP_END -->/,()=>'<!-- APP_START --><div id="app"'+staticAttributes+'>'+body+'</div><!-- APP_END -->');
  const fieldTrack=fieldTracks[entry.route.match(/^\/module\/([a-z0-9-]+)\/$/)?.[1]];
  if(entry.route==='/labs/'||fieldTrack)html=html.replace('<!-- APP_END -->',()=>'<!-- APP_END -->'+practiceRoleScript(fieldTrack?'field':'lab',fieldTrack));
- const head='<link rel="canonical" href="'+url+'"><meta property="og:type" content="'+(entry.article?'article':'website')+'"><meta property="og:site_name" content="InfraGuide"><meta property="og:locale" content="zh_CN"><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(description)+'"><meta property="og:url" content="'+url+'"><meta name="twitter:card" content="summary"><script type="application/ld+json">'+JSON.stringify(schema).replace(/</g,'\\u003c')+'</script>';
+ const head='<link rel="canonical" href="'+url+'"><meta property="og:type" content="'+(entry.article?'article':'website')+'"><meta property="og:site_name" content="InfraAtlas"><meta property="og:locale" content="zh_CN"><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(description)+'"><meta property="og:url" content="'+url+'"><meta name="twitter:card" content="summary"><script type="application/ld+json">'+JSON.stringify(schema).replace(/</g,'\\u003c')+'</script>';
  html=html.replace('</head>',head+(entry.alias?'<meta name="robots" content="noindex,follow">':'')+'</head>').replace('href="#main"','href="'+entry.route+'#main"');
  context.renderedHTML=html;html=vm.runInContext('cleanInternalHTML(renderedHTML)',context);
  html=reader.patchArticleHTML(html,entry.route);
@@ -131,6 +131,6 @@ for(const entry of routes){
 }
 fs.writeFileSync(path.join(dist,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+routes.filter(r=>!r.alias).map(r=>'<url><loc>'+data.publicSiteOrigin+r.route+'</loc><lastmod>'+lastModified(r.route)+'</lastmod></url>').join('\n')+'\n</urlset>\n');
 fs.writeFileSync(path.join(dist,'robots.txt'),'User-agent: *\nAllow: /\n\nSitemap: '+data.publicSiteOrigin+'/sitemap.xml\n');
-fs.writeFileSync(path.join(dist,'404.html'),'<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex"><title>章节未找到 · InfraGuide</title><body><h1>没有找到这个章节</h1><p><a href="/#sample-readings">从一个样章开始</a>，或<a href="/">返回知识库</a>。</p></body></html>');
+fs.writeFileSync(path.join(dist,'404.html'),'<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex"><title>章节未找到 · InfraAtlas</title><body><h1>没有找到这个章节</h1><p><a href="/#sample-readings">从一个样章开始</a>，或<a href="/">返回知识库</a>。</p></body></html>');
 console.log('Rendered '+routes.length+' independent pages with full initial HTML, canonical metadata and sitemap.');
 require('./build-courses.cjs').buildCourses();

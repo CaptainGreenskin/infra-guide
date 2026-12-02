@@ -61,7 +61,7 @@ function initReadingGateReturn(toolbar){
 }
 // Reading pace for the remaining-time hint: technical Chinese ~350 characters/min, Latin words ~180/min.
 const chapterReadingMinutes={'linux-resource':8,'virtual-memory-oom':10,'concurrency-pools':11,'distributed-systems':11,'cloud-overview':7,'cloud-compute':17,'vpc-network':26,'network-diagnosis':20,'tcp-event-loop':13,'training-storage':12,'database-index-locks':18,'cache-consistency':15,'storage-recovery':15,'mysql-recovery':12,'mysql-replication':16,'container-runtime':13,'kubernetes-basics':13,'k8s-workloads':13,'scheduling-resources':11,'k8s-networking':14,'k8s-storage':15,'config-secrets':12,'k8s-autoscaling':13,'control-plane-consensus':14,'serverless-execution':24,'message-delivery':11,'delivery':20,'terraform-state':12,'gitops-reconciliation':13,'iam-security':22,'elasticity':23,'slo':20,'observability':15,'incident':12,'resilience':21,'transformer-model':12,'tokenization-embedding':16,'attention-mechanics':21,'transformer-block':18,'position-encoding':18,'autograd-training':18,'gpu-execution':14,'roofline-model':11,'flash-attention-io':20,'tensor-parallel-math':18,'operator-profiling':27,'gpu-cluster':12,'distributed-training':19,'gpu-memory':24,'ddp-code':14,'training-communication':20,'data-pipeline':22,'multinode-lab':21,'checkpoint-recovery':23,'training-performance':14,'training-platform':12,'gpu-scheduling':16,'kubernetes-training':15,'model-serving':33,'quantization-serving':13,'inference-performance':28,'ai-lifecycle':16,'moe-routing':15,'speculative-decoding':16,'agent-runtime':14,'mcp-protocol':18,'agent-security':13,'agent-sandbox':25,'agent-memory':13,'agent-recovery':18,'agent-evaluation':22,'durable-workflows':20,'agent-retrieval':21,'agent-observability':25,'kairo-practice':20,'training-lab':9,'cloud-service-lab':7,'production-readiness':15,'rl-post-training':19,'ppo-dpo-grpo':21,'rl-rollout-engine':20,'rl-verifier-sandbox':18};
-const chapterAnimatedScenes={'cloud-overview':'C01','linux-resource':'C02','vpc-network':'C03','database-index-locks':'C04','delivery':'C05','elasticity':'C06','tcp-event-loop':'C07','k8s-workloads':'C08','mysql-replication':'C09','slo':'C10','transformer-model':'A01','attention-mechanics':'A02','autograd-training':'A03','gpu-memory':'A04','distributed-training':'A05','inference-performance':'A06','gpu-execution':'A07','flash-attention-io':'A08','model-serving':'A09','tensor-parallel-math':'A10','quantization-serving':'A10','ai-lifecycle':'S03','roofline-model':'S16','agent-runtime':'G01','agent-security':'G02','agent-recovery':'G03','durable-workflows':'G04','agent-memory':'G05','mcp-protocol':'G07','agent-sandbox':'G08','agent-retrieval':'G09','agent-observability':'G10','agent-evaluation':'G11','position-encoding':'A11','checkpoint-recovery':'A12','virtual-memory-oom':'C11','control-plane-consensus':'C12','kairo-practice':'G12','moe-routing':'A13','speculative-decoding':'A14','mysql-recovery':'C13','cache-consistency':'C14','training-lab':'G13','cloud-service-lab':'G14','gpu-scheduling':'A15','training-communication':'A16','kubernetes-basics':'C15','observability':'C16','gitops-reconciliation':'C17','resilience':'C18','production-readiness':'S29','rl-post-training':'A17','ppo-dpo-grpo':'A18','rl-rollout-engine':'A19','rl-verifier-sandbox':'A20','tokenization-embedding':'A21','transformer-block':'A22','operator-profiling':'A23','gpu-cluster':'A24','ddp-code':'A25','data-pipeline':'A26','multinode-lab':'A27','training-performance':'A28','training-platform':'A29','kubernetes-training':'A30','concurrency-pools':'C19','distributed-systems':'C20','cloud-compute':'C21','network-diagnosis':'C22','training-storage':'C23','storage-recovery':'C24','container-runtime':'C25','scheduling-resources':'C26','k8s-networking':'C27','k8s-storage':'C28','config-secrets':'C29','k8s-autoscaling':'C30','serverless-execution':'C31','message-delivery':'C32','terraform-state':'C33','iam-security':'C34','incident':'C35'};
+const chapterAnimatedScenes={'cloud-overview':'C01','linux-resource':'C02','vpc-network':'C03','database-index-locks':'C04','delivery':'C05','elasticity':'C06','tcp-event-loop':'C07','k8s-workloads':'C08','mysql-replication':'C09','slo':'C10','transformer-model':'A01','attention-mechanics':'A02','autograd-training':'A03','gpu-memory':'A04','distributed-training':'A05','inference-performance':'A06','gpu-execution':'A07','flash-attention-io':'A08','model-serving':'A09','tensor-parallel-math':'A10','quantization-serving':'A10','ai-lifecycle':'S03','roofline-model':'S16','agent-runtime':'G01','agent-security':'G02','agent-recovery':'G03','durable-workflows':'G04','agent-memory':'G05','mcp-protocol':'G07','agent-sandbox':'G08','agent-retrieval':'G09','agent-observability':'G10','agent-evaluation':'G11','position-encoding':'A11','checkpoint-recovery':'A12','virtual-memory-oom':'C11','control-plane-consensus':'C12','kairo-practice':'G12','moe-routing':'A13','speculative-decoding':'A14','mysql-recovery':'C13','cache-consistency':'C14','training-lab':'G13','cloud-service-lab':'G14','gpu-scheduling':'A15','training-communication':'A16','kubernetes-basics':'C15','observability':'C16','gitops-reconciliation':'C17','resilience':'C18','production-readiness':'S29','rl-post-training':'A17','ppo-dpo-grpo':'A18','rl-rollout-engine':'A19','rl-verifier-sandbox':'A20','tokenization-embedding':'A21','transformer-block':'A22','operator-profiling':'A23','gpu-cluster':'A24','ddp-code':'A25','data-pipeline':'A26','multinode-lab':'A27','training-performance':'A28','training-platform':'A29','kubernetes-training':'A30','concurrency-pools':'C19','distributed-systems':'C20','cloud-compute':'C21','network-diagnosis':'C22','training-storage':'C23','storage-recovery':'C24','container-runtime':'C25','scheduling-resources':'C26','k8s-networking':'C27','k8s-storage':'C28','config-secrets':'C29','k8s-autoscaling':'C30','serverless-execution':'C31','message-delivery':'C32','terraform-state':'C33','iam-security':'C34','incident':'C35','cpu-cache-numa-cxl':'C02','tpu-npu-accelerators':'A07','pcie-nvme-media':'C23','nvlink-rdma-fabric':'A24','io-uring-ebpf':'C07','lsm-columnar-storage':'C04','vector-hybrid-search':'G09','ai-data-curation-dedup':'A26','ai-data-mixing-packing':'A26','ai-synthetic-data':'A17','ai-multimodal-flywheel':'A26','firecracker-microvm':'C31','megascale-goodput':'A12','llm-gateway-routing':'A09','tool-gateway-discovery':'G07','context-cache-compaction':'G05','subagent-browser-harness':'G08'};
 const foundationChapterSet=new Set(['cloud-overview','linux-resource','distributed-systems','vpc-network','network-diagnosis','transformer-model','tokenization-embedding','attention-mechanics','autograd-training','virtual-memory-oom','concurrency-pools','database-index-locks','cache-consistency']);
 const formatLectureInline=s=>escapeHTML(String(s??'')).replace(/\*\*([^*\n]+)\*\*/g,'<b>$1</b>').replace(/`([^`\n]+)`/g,'<code class="human-inline-code">$1</code>');
 function revealAndScrollToTarget(targetEl,href){
@@ -23406,6 +23406,12 @@ function applyInfraLanguage(lang) {
   });
 
 
+  const brandSub = document.querySelector("[data-brand-sub]");
+  if (brandSub) {
+    rememberZhText(brandSub);
+    brandSub.textContent = isEn ? "SYSTEMS · AI · AGENT" : brandSub.dataset.zhText;
+  }
+
   // Translate #search-open & Reading Toolbar buttons cleanly (restoring exact ZH on toggle back!)
   const searchBtnSpan = document.querySelector("#search-open > span");
   if (searchBtnSpan) {
@@ -23647,7 +23653,22 @@ function applyInfraLanguage(lang) {
       });
     }
 
-    // Translate inline helper badges cleanly in EN mode
+    // Translate inline 16:9 video card & helper badges cleanly in EN mode
+    const vidCard = article.querySelector(".chapter-video-card");
+    if (vidCard) {
+      const vBadge = vidCard.querySelector(".cvc-badge");
+      const vStrong = vidCard.querySelector(".cvc-meta strong");
+      const vExt = vidCard.querySelector(".cvc-ext");
+      const vPTitle = vidCard.querySelector(".cvc-poster-title");
+      const vPHook = vidCard.querySelector(".cvc-poster-hook");
+      const vPSub = vidCard.querySelector(".cvc-poster-sub");
+      if (vBadge) { rememberZhText(vBadge); vBadge.textContent = vBadge.dataset.zhText.replace("16:9 配音视频课", "16:9 Animated Studio"); }
+      if (vStrong) { rememberZhText(vStrong); vStrong.textContent = "Visual Walkthrough: Watch the 3-minute animated flow & state transitions"; }
+      if (vExt) { rememberZhText(vExt); vExt.textContent = "Full Studio ↗"; }
+      if (vPTitle && ed.titleEn) { rememberZhText(vPTitle); vPTitle.textContent = ed.titleEn; }
+      if (vPHook && ed.subtitleEn) { rememberZhText(vPHook); vPHook.textContent = "💡 Key Insight: " + ed.subtitleEn; }
+      if (vPSub) { rememberZhText(vPSub); vPSub.textContent = "Click to play inline · Synchronized voiceover + 16:9 animated architecture diagram"; }
+    }
     article.querySelectorAll(".fhg-badge").forEach(el => { rememberZhText(el); el.textContent = "👀 Architecture Diagram Guide"; });
     article.querySelectorAll(".fhg-dl").forEach(el => { rememberZhText(el); el.textContent = "Download Vector SVG ↗"; });
     article.querySelectorAll(".sec-inline-table-head").forEach(el => { rememberZhHTML(el); el.innerHTML = "<span>📊 Quantitative Mechanism &amp; Trade-Off Matrix</span><small>Verify alongside section back-of-envelope numbers</small>"; });
@@ -23676,7 +23697,7 @@ function applyInfraLanguage(lang) {
     article.querySelectorAll(".sec-en-takeaway-banner, .sec-en-prose-block").forEach(b => { b.hidden = true; });
     const anBox = article.querySelector(".chl-analogy"); if (anBox?.dataset.zhHtml !== undefined) anBox.innerHTML = anBox.dataset.zhHtml;
     const flStrip = article.querySelector(".chapter-flow-strip"); if (flStrip?.dataset.zhHtml !== undefined) flStrip.innerHTML = flStrip.dataset.zhHtml;
-    article.querySelectorAll(".fhg-badge, .fhg-dl, .section-lab-drawer > summary").forEach(el => { if (el.dataset.zhText !== undefined) el.textContent = el.dataset.zhText; });
+    article.querySelectorAll(".fhg-badge, .fhg-dl, .section-lab-drawer > summary, .cvc-badge, .cvc-meta strong, .cvc-ext, .cvc-poster-title, .cvc-poster-hook, .cvc-poster-sub").forEach(el => { if (el.dataset.zhText !== undefined) el.textContent = el.dataset.zhText; });
     article.querySelectorAll(".sec-inline-table-head, .sec-inline-code-head").forEach(el => { if (el.dataset.zhHtml !== undefined) el.innerHTML = el.dataset.zhHtml; });
   }
 }

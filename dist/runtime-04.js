@@ -360,7 +360,7 @@ function learningContract(a,m,overview){
 function mobileContents(a,contents){return `<details class="mobile-contents"><summary>章节导航与本文目录</summary><a href="#/module/${a.module}">← 返回本模块目录</a>${contents}</details>`}
 function courseIntro(){return `<div class="course-intro"><span class="small-badge">训练专题 / ${articles.filter(a=>a.module==='training').length} 章</span><h2>先理解一步训练，再走向多机多卡。</h2><p>从资源预算、数据与通信，到完整DDP程序、两机四卡手册和恢复对照。同一份实验贯穿执行机制与故障验证。</p><div class="course-links"><a class="btn" href="#/article/gpu-cluster">从全景开始 →</a><a class="btn secondary" href="#/labs">实验与验证记录 ↗</a></div><small>CPU/Gloo已有实测；真实GPU/NCCL与Kubernetes仍需目标环境验证。</small></div>`}
 function sectionGroup(list){return trainingGroups.map((g,i)=>`<section class="course-group"><div class="group-label">${g}</div>${list.filter(a=>a.group===i).map(chapterLink).join('')}</section>`).join('')}
-function simplePage(title,kicker,desc,body){document.title=title+' · InfraGuide';$('#app').innerHTML=`<main id="main" class="container collection" tabindex="-1"><div class="breadcrumb"><a href="#/">知识库</a><span>／ ${title}</span></div>${kicker?`<div class="eyebrow">${kicker}</div>`:''}<h1>${title}</h1><p class="description">${desc}</p>${body}</main>${footer()}`}
+function simplePage(title,kicker,desc,body){document.title=title+' · InfraAtlas';$('#app').innerHTML=`<main id="main" class="container collection" tabindex="-1"><div class="breadcrumb"><a href="#/">知识库</a><span>／ ${title}</span></div>${kicker?`<div class="eyebrow">${kicker}</div>`:''}<h1>${title}</h1><p class="description">${desc}</p>${body}</main>${footer()}`}
 function trackCard(key){const t=trackDefinitions[key],n=articles.filter(a=>t.modules.includes(a.module)).length;return `<a class="track-card ${key}" href="#/track/${key}"><span class="track-index">${{cloud:'01',ai:'02',agent:'03'}[key]} / ${n} 章</span><h2>${t.label}<span>↗</span></h2><h3>${t.subtitle}</h3><p>${t.story}</p><div class="track-steps">${{cloud:'请求 → 资源 → 交付 → 恢复',ai:'数据 → 训练 → 评估 → 推理',agent:'目标 → 工具 → 状态 → 验收'}[key]}</div></a>`}
 const homeRequestHops=[
  {no:'01',domain:'Cloud · 网络大门',tag:'cloud',title:'网址怎么找到真实服务器？',what:'就像拨电话先查通讯录：浏览器先把网址查成服务器地址，确认对方不是假冒网站并给通道上锁，再把请求交给一台正空闲的服务器。',flow:'点下“生成本月账单报告” → 查地址（DNS） → 加密建连（HTTPS） → 门卫网关分流',risk:'最容易踩的坑：地址簿还记着旧机器 IP、安全证书过期报错，或者把顾客分给了刚开机还没摆好桌椅的新机器（报 502 错误）。',scene:'C03',chapter:'vpc-network',chapterLabel:'C2.1 云网络与入口'},
@@ -418,7 +418,7 @@ function homePersonaFinderHTML(){
  </section>`;
 }
 function homePage(){
- document.title='InfraGuide · 云计算、AI Infra 与 Agent Infra 中文学习指南';
+ document.title='InfraAtlas · 现代计算机系统、AI Infra 与 Agent Infra 中文学习指南';
  $('#app').innerHTML=`<main id="main" class="container home-reading" tabindex="-1">
  <section class="infra-hero"><div class="eyebrow"><span class="dot"></span> 说人话、零黑话 · 人人都能看懂的底层系统教程</div>
  <div class="hero-grid"><div class="hero-lead"><h1>基础设施学习指南</h1><p>拒绝一上来就甩满屏英文缩写和天书公式！全站 ${articles.length} 章共 702 个小节已全部写成连贯的<strong>「📖 白话通俗图书正文」</strong>：用点外卖、排工位、写草稿的生活比喻串起 298 幅原生矢量图，每章配齐专属 16:9 配音动画课与在线交互沙盘。</p>
@@ -474,7 +474,7 @@ function trackEntryOverviewHTML(article,showTrackOverview){
 function trackPage(kind){
  const track=trackDefinitions[kind];
  articlePage(articleById(track.start),null,true);
- document.title=track.label+' 中文学习路线 · InfraGuide';
+ document.title=track.label+' 中文学习路线 · InfraAtlas';
 }
 
 function sidebarView(moduleId, current) {
