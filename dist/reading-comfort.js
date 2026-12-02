@@ -303,7 +303,19 @@ const beginnerGlossary=[
  ['子智能体权限衰减',7,'派生子智能体时遵循窄上下文契约（禁复制全量父历史）与权限求交单调衰减（父有效权限 ∩ 子角色上限），父级中途降权时实时联动吊销在途子代理权限。','durable-workflows',1],
  ['迟到句柄回收',7,'异步取消竞态防护（Late Handle Reaper）：在子进程或沙箱创建完成瞬间原子检查任务取消墓碑位，当场销毁取消后才诞生的迟到句柄，消灭孤儿泄漏进程。','agent-sandbox',1],
  ['跨域授权隔离',7,'按执行通道、目标域名与动作类别隔离授权：终端联网、带登录态无头浏览器与外部 MCP 绝不互相借用联网批条，且只读模式硬上限压倒一切局部放行规则。','agent-security',1],
- ['快照游标重连',7,'流式长任务断线重连协议：下发带精确事件水位序号（snapshot_seq）的状态快照，再无缝推送大于该水位的增量事件流，实现刷新与跨端漫游不重不漏。','agent-recovery',1]
+ ['快照游标重连',7,'流式长任务断线重连协议：下发带精确事件水位序号（snapshot_seq）的状态快照，再无缝推送大于该水位的增量事件流，实现刷新与跨端漫游不重不漏。','agent-recovery',1],
+ ['工作区信任门禁',7,'克隆或打开外部陌生仓库时的首道供应链防线：未获人工显式路径与哈希授信前，一律禁跑仓库自带本地 MCP 子进程、钩子脚本与注入环境变量。','agent-security',1],
+ ['前缀亲和路由',6,'多租户推理集群网关调度策略：按会话稳定前缀块哈希结合有界负载水位将多轮请求导向已驻留对应物理 KV 块的节点，避免轮询打散导致缓存命中归零。','model-serving',1],
+ ['会话状态迁移',7,'平台热发版不断流机制：为持久化会话携带显式 schema_version 并通过纯函数单向升级链平滑演进结构，保留未知扩展字段防灰度回滚崩盘。','agent-recovery',1],
+ ['统一无头内核',7,'跨终端架构范式：将主循环、工具网关、压缩与安全门禁收归唯一无头运行时内核（Headless Core），CLI、网页与桌面端仅作纯事件流渲染瘦壳。','agent-runtime',1],
+ ['溢出落盘检视',7,'超大工具输出防爆窗机制：仅抽取头尾关键采样摘要送入模型窗口，同时将数兆完整原始输出转存受控会话临时文件供按行或正则分页精读。','agent-memory',1],
+ ['审批哈希绑定',7,'高危操作人机审批防调包铁律（防 TOCTOU）：将规范化工具参数、目标文件哈希与工作树版本强绑入单次短时效令牌，底层一变旧批条即刻作废。','kairo-practice',1],
+ ['读写调用栅栏',7,'单轮多工具并发调度协议：将无副作用只读调用并发扇出提速，遇到写文件或外部变更时树立串行栅栏隔离，并捕获一切单点异常保证结果块成对闭合。','mcp-protocol',1],
+ ['唯一锚点补丁',7,'代码修改安全范式：拒绝高成本易截断的整文件重写，强制要求原始片段唯一命中上下文锚点并配合基线新鲜度锁与原子替换落盘。','agent-sandbox',1],
+ ['宿主旁路事实',7,'防子智能体幻觉或被注入欺骗的独立核验源：由宿主内核直接生成受访域名、拦截事件与截图证据清单，主代理一律以宿主事实为准拒信口头自报。','agent-security',1],
+ ['无损偏置均衡',4,'现代混合专家（MoE）负载均衡技术：不在损失函数中强加干扰语言主梯度的辅助惩罚，仅动态微调不入反传梯度的路由偏置分实现自然均衡。','moe-routing',1],
+ ['分块预填充',6,'消除长提示词阻塞流式吐字的调度技术（Chunked Prefill）：将数万词长文切成小微块，每步顺带捎上在途解码词元同批前向，压平单字延迟毛刺。','model-serving',1],
+ ['ReadIndex',3,'Raft/etcd 高性能线性一致读机制：主节点无需写磁盘日志，仅发一轮轻量心跳向多数派确认自身合法领导权并追平提交位点即可安全返回最新值。','control-plane-consensus',1]
 ];
 const beginnerGlossaryMap=new Map(beginnerGlossary.map(([term,cat,def,ch,inline])=>[term,{term,cat,category:beginnerGlossaryCategories[cat],def,ch,inline}]));
 const inlineGlossaryTerms=beginnerGlossary.filter(x=>x[4]).map(x=>x[0]).sort((a,b)=>b.length-a.length);
@@ -543,8 +555,10 @@ function initModuleCompass(article,toolbar,signal){
    const chSub=typeof plainChapterGuides==='object'&&plainChapterGuides&&plainChapterGuides[a.id]?plainChapterGuides[a.id].subtitle:'';
    const genConcept=typeof conceptGenealogyCards==='object'&&conceptGenealogyCards&&conceptGenealogyCards[a.id]?conceptGenealogyCards[a.id].concept:'';
    const isDone=doneSet.has(a.id);
+   const mfcMins=chapterReadingMinutes[a.id]||14;
+   const mfcHasDeep=Boolean(chapterMicroSimMap[a.id]&&deepMicroSimDefinitions[chapterMicroSimMap[a.id]]);
    return '<a class="mfc-step'+(isDone?' is-done':'')+'" href="'+escapeHTML(hostedPath('/article/'+a.id+'/'))+'">'+
-    '<span class="mfc-idx">第 '+(idx+1)+' 步 · '+escapeHTML(a.number)+(isDone?' ✓':'')+'</span>'+
+    '<span class="mfc-idx">第 '+(idx+1)+' 步 · '+escapeHTML(a.number)+' · 约 '+mfcMins+' 分钟'+(mfcHasDeep?' · ⚡ 双层沙盘':'')+(isDone?' ✓':'')+'</span>'+
     '<strong>'+escapeHTML(shortTitle)+'</strong>'+
     (genConcept?'<em class="mfc-concept">🧬 '+escapeHTML(genConcept)+'</em>':'')+
     (chSub?'<small>'+escapeHTML(chSub)+'</small>':'')+

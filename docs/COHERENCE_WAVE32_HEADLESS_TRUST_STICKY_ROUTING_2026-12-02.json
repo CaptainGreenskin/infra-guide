@@ -1,0 +1,655 @@
+{
+  "reviewed_on": "2026-12-02",
+  "base_source_commit": "4aa74366e5304b41faf06e5c8aef545a14879cff",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE31_FULL_AGENT_AND_FLAGSHIP_SANDBOXES_2026-12-02.json": "7925c5042a40972d307c08394efd5c83670ba69ea63653572d0c918b093e2201"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "5a3e16e5f447b892df53ac5fd39e17eeb00f6ae3729537e7c69d42733b2349d4",
+      "reviewed_sha256": "81f9b9bac7ac8746ec1ea1363cac9db422062fb79045df969a151c6d5fa7f47e",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "d727b15f3b4fe4ff3d912403a8a6e7f8e8f7612ea7c98fe783c9ada93e9e4d91",
+      "reviewed_sha256": "7251e80d5c5271cff838a5e267016bd82f5709123dfc9ed9724bc89d0b2c90e3",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "c8b392ba659ccfd8eacd2ed48187460b70cf564514431136161ffc6f104cc7b2",
+      "reviewed_sha256": "7d23763a0b1816035b1b4cc0fdf4b098bbf3e4c1fd50ef26d771641a9707c480",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "98c2714cc680017442f8e20d699912e20501dc58443ffebf388faa71029be6e1",
+      "reviewed_sha256": "3ffb8049d578f3581665eb690511c9c487d3a9874ab6a7ca090eeaeca24fba89",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "cd1e3306a9e2b11963e2f6cbf55a9b16556de7957a0dc60ad0d3fd90917b8c90",
+      "reviewed_sha256": "fb2afffd1cb026f11bbcc647309755f892d15922733f06161db387f2108cece9",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "8f0bef428348c42c37197a056c755c59d51f34005d7d80695a60b47d7894538d",
+      "reviewed_sha256": "757233cd8b06e7e9eebbe35c817695824c9be96d4d5cb1729442a6153b8e3dfb",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "89b7e4f418c7b6790d9ae64dcab9a75968591507d6673352fbd7ce90e69bc439",
+      "reviewed_sha256": "a18e623837ecd7082e4f1c60c27b832e4a284f3cc7287a07dd663824cea579df",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "0a5bf11bf3fbf96b1b4febb2477d509250014eaa221324e1093fffc54ff8ebe1",
+      "reviewed_sha256": "38f9a3ef1543f8990586b21098720b3ab9ca3b2075c3d20d942f7f2bb60a8e58",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "4581fd82d815f60df3e7ee511b65e0d6610cc6b431257693e8751790165a1770",
+      "reviewed_sha256": "f24a6d4a05b14168271afad60ccd0ad91db8c71a2a5afc083564f3b927607ee4",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "0bf14b89a0fe310d0ae2c04182949552c8f3ca791745efe49654a3677e6a4be1",
+      "reviewed_sha256": "2f3ba72e4ff9ecf2ee005534b3c7e95a1337010ce0af9c6d7072b94509ab0c52",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "79c9ac09896f316502a84146c61b3fa08e21b8c7daca66a367a76cf768731e65",
+      "reviewed_sha256": "bb7cbd5aca403580e89c86486f03823ce8825d6cf29b71cea137d88984919463",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "9eb8a508f11b0d46bba45ca521624e0bd7a5fcb97cf613920275cbde33e4bc2e",
+      "reviewed_sha256": "306d70d0538db5301b7f7cfd575ffe100aa6d715b514ce85c4f9c9067fe79006",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "c26fc0982d2ae25a753ce3605f5926536d590894393a5a2b3b16a685f8030415",
+      "reviewed_sha256": "d7bdab9dc589f9992ca295af302e3de22db6b4227733f20118762144a76df511",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "d1bd3a48deb99ea2514e0c3980c2761a864774be5337b7f9ac60123fbc8bc8dd",
+      "reviewed_sha256": "14bd240ad3941cf7ce7b03aae731646999ea481233684cbc9e24293a94a1dc43",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "c9222220e2415060728834b57d0696b710fab5c67d79ae3540b66e6be9056006",
+      "reviewed_sha256": "f6b5429202f0302435984e13f0f8fa4c8e5e58095aac827a5da84eb0fcff8c7e",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "cd289642c8bddfcf0b98f3bfb34fe005d89cc5149605d700fc3f06c12e2931ca",
+      "reviewed_sha256": "53add40c10b09cd230d026c8a9689b4a94f61ae8d97e708557b6e1cab3a6ca28",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "526169b736b4f91327cc02099900dc1d5e0e43ad6cea615d3060e3817be91cab",
+      "reviewed_sha256": "c7e52ab5afb730457a2576b30fc5c02bc05182da2ae04dc61bd4271d6ef8bd9c",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "e1b969c059608bb6af26f8788e9ed80e2e13fbfeca3d2f9b448b34f2d99a7516",
+      "reviewed_sha256": "434c246ee56350b25ef07bcc6b6a8ee041d40b52048ef81e1fbb0f14d3a3a655",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "d606726bcbfa376a05326132c9a59249b70c1c1eb42755755bf4697a6f4e0aca",
+      "reviewed_sha256": "1bdc28a015f600e30bed87c6bf8c5ffe87bfd5fcc122e28c03634b69170f3469",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "e7e97c27095a53451730550faa4338a5e6a2d2458dfd8d030117fc88d9d6cf73",
+      "reviewed_sha256": "24cf8e4c06e1baa3c0d6e831a54314d03238ee070c07b1f7b77ce1909d9e95b6",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "88fb56b84ca490830c49484adc4ae0bb6e61e84177a9f3662f5efe77734a469d",
+      "reviewed_sha256": "826d65369bc7287598608491cbb3faacce4a2d1c9c6f8588bed199c5e2582428",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "2abbac742ed8edd0fb779eff0c62568b361c20d57dc598c89f2a3198c6a73bef",
+      "reviewed_sha256": "7a3ed3c28efafb74ae9c41c898d257c9f65cd29e2c1ff0b1d14369ee55935476",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "98f144aa100c1edfb9f47b806f9553dd0c5283c22138b5de54d15b21a45fdd55",
+      "reviewed_sha256": "a1739dd8ec0a9cba165f69c745a576ffcbde33c7c0a405d0d3e4b07a6dc341b8",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "4aa019774c99d601c7c228d5c2519fd291e84f686d86119fe2de3b07e1580989",
+      "reviewed_sha256": "d0cf393c86d184be068e4fd59cbf4dee4b9334ddfead36cce1df2870cec14c37",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "f920308c33950bfd37fc69c7da2cd5c85db5b6d421e6c6c1070320c0195d8c4e",
+      "reviewed_sha256": "2443a8a8a6453dc45fbb258381bcc7e7d962f28aaa2a9cc51f12a274ef17c455",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "a030959ac8e25dcb107682a115a586a64eb2bafb5332bf215f961a87cdccc1e1",
+      "reviewed_sha256": "587f26bda6e8237ca5bd42ed4f9174fe14a1f295163d96119d07710d576a021b",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "bae4d80d88107a75796e9a23918cfdfc900e631da1940bff5e39bb5f13b33cef",
+      "reviewed_sha256": "5854ba24e8e42b726254884f457a09588b08186a7b0fd468fc3b67a131bccb31",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "c5fdcb6f3d9dcd90b986c6910bc5ae23f260dd60d811b2701379594b0ddc29be",
+      "reviewed_sha256": "9f6768e81321af77f919dc8a87204cc3e7823e1fc5bcc7f61326647385230469",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "2a8069fecb89b8b3beddc6fc40f91ab952322842695941b8fc4bc2aeb5eb56a0",
+      "reviewed_sha256": "ff4dedd2367ac0c317de0d44d0d5c7ec24a3d063f419b4af9fff14b750a5372f",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "8f00b64f7e6acb86ae55e5d52c9f6a4782f5669394e4eb092ba132cf7fbf9dd5",
+      "reviewed_sha256": "b8943747ec7d81e7f413162dc3c631545ed4b8c3b8c46be85bffe7108196d660",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "a89b9e2cf0832dd7e700a230767b7404f646b6e4c018f88f0991946599f03d1f",
+      "reviewed_sha256": "a20cc6299ed3f197b29dd8e81c7feda991dc985739b8ae05f40637be980dbb73",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "ae8dfba62b05cc76e8fe45b1771fe3ab66305f4eaa9dc58dfb1665a6125c1094",
+      "reviewed_sha256": "a960e29f770bcf6aa140a0876bb3b4416f48eefe068bfc099b90015ea6453f95",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "45705ecc44f76c4f02a4eaf14dfb3637aab80ea5539f12c8f1a2b5c56e3a7dd0",
+      "reviewed_sha256": "f090e88ff29a494c4c23d5192215510bd6e377bb6db0d4b9d1d42ab3daf68436",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "2fc701a9560db506de8a3932114ec5e9088be87a07f0d72dc15db6288f422d78",
+      "reviewed_sha256": "1fcc0a7a40ee9b5f4c413392970ef652eb8c2efae71872e7471f53e6fc1d6cd5",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "02b98d11aea0f1950a52fe73b6da0b900c5274471eb943b759e1b8a12cda5431",
+      "reviewed_sha256": "eb75660b3b5689a3792bbde24ee29f478403af7adfd781cbc5882611c1b29f6b",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "6b9d2a0c31dc568dbbccea7cacf53b2698594932083b546f8d5414cc07df7b01",
+      "reviewed_sha256": "66556f63caad9c8404394c33125dc7ef6961a48c5af6ea56677b37c2e1e5759d",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "3b2e8efa5ba8063002448f78d68a8e40f8b2285d6c447c1319822c5d0d2ed94c",
+      "reviewed_sha256": "80b2eb7c5fb24bcff77f2aa00d8210118e1983b5776ca54432ad280ab5f5f0c6",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "962691fe118ed90863e72018b617a89f0a5cc440d6af7ccfbbe80384c5d2d55b",
+      "reviewed_sha256": "d883fce467171bbb38ca9e392be4421414cc111785a872cd8e78f8e515ecf063",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "73eadaccc0cc1eba7f58a967016dabf2d6d5c9b0b1a766dd7b483459c493be13",
+      "reviewed_sha256": "66157b5baa5b59d113c909a829bd9ddf777858ddd02a50cfdf466886ef24498b",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "424d10bf347537440dfa5c4efa97d7dced7ee5266d12bd0a0131b8363a49284f",
+      "reviewed_sha256": "2463a96ae9bb65484416d169b3ad5a0e5ebbd5104d48b8a9f20712602a51a75d",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "06a5e4229b1f02f693ca4ba1a5f1f4f267fc2d2bd7178c5afa19f3d0d4ab9134",
+      "reviewed_sha256": "b75a1ff6f7601cb334d4b0d7b79c59a71663a023493be85f48943599672b89a2",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "ed83ba829e460bf68f3dacb2c89332007c0701352950011bac228fa73cd69cdd",
+      "reviewed_sha256": "ddc76d2bcb19ab0925ebe35963a96b12b1b366590ceda38fc4bda3c0333861de",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "4c5e9becb558cc29876e263656e2e1dbc30bc2200087cbd29bea67438fae8bf5",
+      "reviewed_sha256": "6518c3ac66e2995515d6674db6623c158619ca10b41935a224001c0f74136e29",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "47d05ad91670b993d98d32156eab630263b8c955c23d5dd45f2215905abefa04",
+      "reviewed_sha256": "0566619902f3e97b8df27b617b17355cdcc0f39bcd6becb17da062647d9ef755",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "4a4e1f31d08708171f8bdb5de37d44ee04ea632ff0a3a4146887451eac7c39b5",
+      "reviewed_sha256": "269761dd449d95f64a742c3ad1587e0987ad14354ed5a34fbb64480c50380cfd",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "ab29272ccdd2bd11a4fcb2e6ad562716141ca26091f43a53fa6fd8feba21d830",
+      "reviewed_sha256": "fc93a155fb349217947840af8eb57c48c75390794ed8528d82cd8e6c059d9a8b",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "e18883cc7a0fe58af2437c9c70648208665ccc4554f635ecb6783c5b10efc5cf",
+      "reviewed_sha256": "a1fb91b7996887f35705fd3738a2d3700200886503956d26bf2e5438afe13c49",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "dfa433c2d9efe67ec39932c79a3160b6fb25388c5ab0db219fdde05bdba8dd17",
+      "reviewed_sha256": "9c4e85caa73ba2ec75dfcc75dc5813d596c2b6aeb1e658c2db3dd3329fd3d87f",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "4c8f3e7db33d2c69d56be5f7e325c05c535bcb180c029f3a7ecef9547d059af4",
+      "reviewed_sha256": "1b8540fa0bb225d3a95d3d13794fa16588c2374b718607f76bb54fc961642b00",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "4bc7ec2dbeb974028fe7030b5674989435819e1ad1e8b77408d8fcc8cd82d085",
+      "reviewed_sha256": "07b33bae4caf6288d8fdfce4be0e8779b26d21561359da23d223a5eab46c30a7",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "26234eaeb392e5fbddce8649a7fe99ac773138890af5db1b29f9cb0e669d581d",
+      "reviewed_sha256": "ee0b2808446fe411537e9c1105c984d9cc578164b60247c2508f2ffedd0ca35d",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "ba9716bc18c7b53cc362b34d04f8534e598836ef11eda266de9cef568149b2e0",
+      "reviewed_sha256": "bba11a118ffa529a4f90d0c71083f5448f5d6a554a2a23ffc0632d726c5c2e25",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "a2d201bb423dfd49015449f334bf85d41e97625f979a5b3f6cf9eb0c7510ce0b",
+      "reviewed_sha256": "371b5a7871c672f680f01b75137ae26db22311e2b75476ba33d74912a34048d7",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "68fb18e0c6103638ff0e5cc73549406e554221f9ce8a00028bfd43b956aae586",
+      "reviewed_sha256": "d7314949b447f022b84e261c8a9e577a55b6692ea1015c65d396a57e6cf414c0",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "ed7e48ea1e457587261752758fa5723bef2af238b042ae9a381d876a42658252",
+      "reviewed_sha256": "55e8773e18854a261aeae9bfb678c3d75db3dbcab7b39a3c345867be2a4dd032",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "a3a41d229bb167765c5f59b7691f52c9c019a580cebfa4f05a8fdf6aa027e2d6",
+      "reviewed_sha256": "204b2a2dd13d6842054de2567bcd32877d627dc0e060e414926e209ee84a1d97",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "c460cd100c546be3e9d27ac73bb9124efbe713a14f4a837c405aae410b4461a8",
+      "reviewed_sha256": "9b136b7a371ae86bb9266152be3fb9f2a98acc36d68590ef532341e590d9bbdb",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "c415d889b56d193efd0e43cd4cd74b70b7733b0a2ab93c69cab78800a1be2bdc",
+      "reviewed_sha256": "f3f290c53454bd74ac5658d55a48be10afb620b75445a7dcd4e690e47044fdcf",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "e59dd9ca638e9108b81b35872b6e8360513b96be110b559baa193c6b5930cbde",
+      "reviewed_sha256": "1fa40c2615dee2398740e53af6a584fc990e1a9a116fc854f1fc787645a62473",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "2ce1308e966f8151db42a079e22c70ffb6e9c5be7511223d2c32be5825afaa03",
+      "reviewed_sha256": "fdcac96a1e9d04390fc74f3834ab8b6ea9fd149efc372410d386faf8660b934b",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "c5287a3495236a11ae687c462ad4ba4dc693a7cbd081ee795bb3697382a21ae8",
+      "reviewed_sha256": "1afc17cbd3aa40ffd51f1e52153188bfb4e2e90eaf85496eccca7263922aad8c",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "114dd2aed3f7fcfbf9dab5bdd5dfb34d59f27aa6996fa687ce17b332b26ab0ff",
+      "reviewed_sha256": "d0297d944c8ad6d2ccbde0a6a3b262d48afb1230ad0e6609df652261000b9ee0",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "dfffed81f854c6478f1330e23b936974c5447db7e197382b8c68b08ac64fee56",
+      "reviewed_sha256": "34f92972a58b90e78afcbef35ccb60932e772d937dd100ef1ba39df9ff6eef5c",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "c0f4cfa118d7d1cc79d7d05b42052d4d0b34cf29e2512adc9dd8adc870df7387",
+      "reviewed_sha256": "18a59bc4d9ce59535f41dd5735f1c56b5ea98fa7b123bb34ae2ce654799ca102",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "4534a880a9ed35f746d65914f401818d7eba92c872a1a0b972d2ddc038bbb27a",
+      "reviewed_sha256": "eb515226a704cb87a178b3e6dee2cb3e3e80d58235e80648169fafc445362a21",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "d6b0c82c54410b99b96031dcbcafdbdb64ce2fae7676e44d7e5ceb6a6fc57931",
+      "reviewed_sha256": "c89f5d7507ea6d40419b8368a6919e4039e630b39d742d412e645db7493081d6",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "da45bf1d534b11351f7cae72af8652d3782e3a75748aab2ba0151befee93dd34",
+      "reviewed_sha256": "b4690f85db9d36bd3c4e6279402ba6b82e40f48fe413931dbc2ca4dc7e8e3f2c",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "4e853b82cac96691da9f83c2db1f067b0648606e3bafc6d1249362dc40f8f4bd",
+      "reviewed_sha256": "762b93192db0fcec5ec27203a5722efa8c6965d307be22d58b87ca513336b1b5",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "f29441e1e8355ff1dfb4080ca49c56c5b86375b65fc2ed04f8aca4592980bcdd",
+      "reviewed_sha256": "93940fb5af1457e3c730c52a60941a7b25aac3fd1f342d77ca9b4b7a45cd5239",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "5cad714657bf2039efcd5337e70710297850a25a4384773ad7324ff6c3c364d5",
+      "reviewed_sha256": "93d228a2b50f79b2da68a904ca855efd5d0d8e266cccd5c7d0176ea261df01b0",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "3eaa7cd7f250102afec11fd734ffc7e01e2887e20fb302ca5a2f7ca471b2b4c9",
+      "reviewed_sha256": "ed870f4635ae336d41faf09e01937204425513609b42a3891fd564cb79075cb0",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "28585597bd7d007594c1e33c82ba09b886dcedd60e5f3a19cca8418ff6db9aad",
+      "reviewed_sha256": "ac66596718f0b82ddb17c3dfebc6f52a6fad65a1253a344c97ffe4c46740655b",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "e08e31465060fa6576623b2cbf93c9902f1af94c6479a0473a78c1d5f663c6ab",
+      "reviewed_sha256": "5b54b0961acb7a7e83461f052e5c8c025a0d172a9559b6cf5c4595d345925b2c",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "b6b9b24d66d749d3bd9986b5fff75deb2b03c29e6025253c5c4a8247ba7a4623",
+      "reviewed_sha256": "19e459e16c5b392c85d6ad2d92bf996edd876cd10cddb005c415ee44120a9b91",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "edd0ccc8bb6b5b0079b17f0f7614f5a0a600209cd8c7cd6e8c2563bfd7f998a0",
+      "reviewed_sha256": "dc64438005c8475ad199ca2f485f303d7fe3a802a9ab4d39b788d7477c44c45d",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "f86076fd9b37999c12eda3af9b262b6ebf74a93f2a54edf20080a1275d8ad9e7",
+      "reviewed_sha256": "6fdad45efd8637209a2da77b4173ebdd5361ab9f25c09b4565c53e11ab60a3d7",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "d6c5d8a02bc5325bd5cfa09ad934ef32427df5a55f55aadfb549f76932dab4be",
+      "reviewed_sha256": "bc86e8b44ae6b61fcea35cc84865765a87421e00eda22b4fe3be050869d0a66c",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "70c771c8e6959f7bd24f345c54e0aea44a386654ccbdaaba62704aa83fe8e58e",
+      "reviewed_sha256": "abc219731b2252889242a982c67c1bd28a47c080072b4cc91100df7c4717172a",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "65eda3225458a8f1484eea8daf002b11125c95b8981b834ab5af92086b036b81",
+      "reviewed_sha256": "d25edb207ca10cf0240d8db2b15b4007f1e48a18a5688fe8e1cbb5f504d98909",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "9ee9299dd18055a0b8cf755fff890c40bdbe8849879740e3b699c9d0a89f82d8",
+      "reviewed_sha256": "73bcdc742db0432c4b08baec0325a53d9a857e37ea3ab643ac2218bd9d1b8790",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "d5f32e9f6e954041d3cc93b870718275754585c053796beeac4b502d3e3bf229",
+      "reviewed_sha256": "5d8ef68a40300dd91a9c63da356164842434d98e0e0685336ff0599327c04e88",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "779c72c588d6cf363e143a7ce9b7d3905fa8b0e8503b8e1a11e42698b1b9dde7",
+      "reviewed_sha256": "a4942e829adda9c8363a4134a197886150b43e42f5264e7d05a343791a97c679",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "44df4ce358c8e905f1ff96bda52661de6eae027259aef14b5be04b0b96c56ae9",
+      "reviewed_sha256": "3b7fa81450c42367ec9389ee84f1ad2686850b297f720165329945856ff9b688",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/index.html": {
+      "previous_sha256": "5fdc81b2ed9b388e0728c87d79bd2d4ee7be4a19a65a469d88a63229dc235516",
+      "reviewed_sha256": "31e0dc0df65436ba4efdeaee2751c15b8f3b5d256b3b4f500e599b70ce107787",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "9617a1b8e85d4f4fa2e2cc4147b1a4ba922d8d59adb4e7ecb75021fd498fc2ac",
+      "reviewed_sha256": "947dc2caba3520c1bd4adaf6f36d7cfdd9883a592ac9e249b0a9fd7bf498c0d8",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "c3a588e210a50dd430902443401d90c9454bbe8f899c78d0dfb9c6b2c0023add",
+      "reviewed_sha256": "7498429e9b69ee4b62bf19b0546424374734e783d1deb86d2416d1ecffaa31ff",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "d941be09aca2605a413d3b17b107bca2dc99f9bd86be7f12e600c32a767d9ab3",
+      "reviewed_sha256": "7bddb2dc6e51995d46f318857029ed7fdde305214287c8c6226e727c7f2544cd",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "3109e170f81a8c52ae7a57fd8f394c440993043d2a7b7f0958b79aea41b9d90f",
+      "reviewed_sha256": "9aa0de8d4c31a5ff5f1173fe020c163bc75ac62d085a216810ef636c68759274",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "9c3e26645eb01b2b595f4078dd59fe6bdb4a441e8c440e45fd6318df821d2248",
+      "reviewed_sha256": "fb865b27aaa9ffd949089add707eed45452a86d37b524321bd8205d6c742cdb5",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "0a7cfe066c3ab0ce5f682687d0fbe7a1ce40be66fadc8f32fa53257d81824372",
+      "reviewed_sha256": "c65850744407a64a0f930eefc9177632ddbcbabc42a6f6d79b36408d64931758",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "041bfc10eca0a15b7ddbd00faef7156f48338955e822b6bf275b03f3a2ff49d8",
+      "reviewed_sha256": "34d20ec7c6155510c3fa460f6ad908b2d67a2e171d2e8a17dabbe13c593cf613",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "0d3333a77ca04de912b3a63b1cf16e53669d05ce4b04bbe44ecabb908e098497",
+      "reviewed_sha256": "1eb0f589917f9d078987c3d4e9152d9db4d453c573798b065aa61ecf0ba6164e",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "afdc7c57c18de02488f985fd9f9fd11eed6b7065f345ca3300c070085a7fe295",
+      "reviewed_sha256": "5159e8d821688e4944802b2ced3dd23d67ae099b0802e87eb1fa0810852dad06",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "05b7f4a2dca99c1a3f421f83b0c74d8310e7b0494dcf28c11ffc1ca92940ced3",
+      "reviewed_sha256": "2cdd427ca8e5421b440557d5d97125bc3707f92764f1eb9b977d9dbfa6142485",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "a9aeacc8962ef9527fe81834ed41fdc883b775bb123fdc5090a0eb6406ea8a3e",
+      "reviewed_sha256": "136e900f0eea5cdbb78167bdf36ceeae055725358792ab9cd789f25ceb222165",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "0828cd01dc455bf9b41b77061225d978c188c33a2493c460263a0f380afbb31c",
+      "reviewed_sha256": "6f870bc76a092cfde8519a19bc1ecf07dbf6947e0c220a3c79be47dd24f10d57",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "410da9f792778be6afdabaef18baa07f6af2bdc88a808a89aeeac50c71b25665",
+      "reviewed_sha256": "784e27c12991e26347fb725b56260156882a675f97ff81f9d64dec38689dbf80",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "c6fc65e9f7ebcc5471bdb64e49d8ef9e43da92d16f3bcb713df0b7dd60e7e63a",
+      "reviewed_sha256": "dd90ea7f774c95d32b850be8677aa15e43b01c22072d8c5aeeda99338c333b33",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "3eff63477f475bf609f519470e18d686094b46a912fe10b50dd02330d5ba50bb",
+      "reviewed_sha256": "8c087aefadfee1151d9cb3e83ed4001075af09c8c7e751c3233902e2c5546f63",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "19c0cfc0ad80174c948c14a4460526d4c52180093fd8a6cde650dc155033384b",
+      "reviewed_sha256": "c3c739b313877677bf2d8089537edc346455cd63dd66304b35bffcb5b16d7822",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "173aa6878dea1103e94f72344e11ca7d9e9dace8d88597ce010734b5f77cd0a6",
+      "reviewed_sha256": "7e7b58dac706bc32be0a55bef391356b413a959fd8c520e3ccbf387a25c41b25",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "26cfc906ecd2c86c6ef4b0cfa665695db11ec7acc33d460143302b320a4d53bd",
+      "reviewed_sha256": "e38876ca470afbc291a071c4c6a5003bef94760af036c98b69baef95f8e893bb",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "a937b48b294f1e90f214bf48d53ea6b03eb01bc96fff049cc56b60ca5b4452e4",
+      "reviewed_sha256": "9a8880fb703d0572d2757445ce9059a09d726113fde3595a995ea431c16cdeb4",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "ee1bda39a70df8025f3eafcb3cfc2fa2ebde5ebc9702982e643ec89178219970",
+      "reviewed_sha256": "6fc90c37d3bbf9001ec674fdd934585d2075e01d5226da80b7e0061970174c82",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "c1315bdfe2274beb7f08c9029a1f6d7ac303b1b1e48bce2f316d47b35e91400a",
+      "reviewed_sha256": "77f44f3ce45a5700cc9b65eb9de9ba042cc855704eabbab86bb41563aeda9fb3",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "777c0e9bd2d8f586f46194c1d9084446484a721727a019d47578066e962a154c",
+      "reviewed_sha256": "1511386f9a1ada22509c1a7557d551ea0c0a6ca32765f3a64715aaf1ce9f8a14",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "39cf239bbbec0b1d5f594d50c3b9bc05a25307fa8dd4096a62579cb704af9c0d",
+      "reviewed_sha256": "3734b52776ca84ff9b467d418dc6a718827747046beeabf05140b9a082507e84",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "6e9812579d0ba8330c1991b66cbe7c4d928473a4d516db24e1e1b5d59ea3c24d",
+      "reviewed_sha256": "899f9d41ac7b6fa9b9b8ddbeaa59f0a617bd4eca9c3a0b4dd13062c14a60cb51",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "f349236a68295a0a9b7fa5070390959927fcc584d53f371a1f19786513abebd7",
+      "reviewed_sha256": "e25f04b27c0f4ad4176d2ee097166dafa35b246f0377b9615688720aebb234be",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "c569d44cf9feedfbc81872ac102f25ff098524ce77938738987b2bd0ba255be3",
+      "reviewed_sha256": "9cadc0f7f27e43e9b169d46ec063d9787f057ac6838a2be0eb79bd4c1530b883",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "78049f7b25f715b3bf4c25f05c964f97c44d9180fa43d3327d130f9fb9827a17",
+      "reviewed_sha256": "3ddbb54eb169562f59155fe1e6dfe55d1f29a77f404ca41d580419f7ff477a88",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "6358cc191c73d61f719c14ad168ee02d0ad65ec0375f981266f406cd43dc9b5d",
+      "reviewed_sha256": "cd1547cbebbf9a0872928a9b27180b579f42a81fb10def4555939acbbfa82d29",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "b7c3e46a5b965f597c82c878bc12eb3ba54b914b62678ce682c1e41db9c86489",
+      "reviewed_sha256": "9b19bd77bb55efed782c0fc90ff9de3dc7ae1405750a2eff687e646933aeb556",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "c9e52f43a84e67de6fc18513d5163977198366a50ec562e6a7c71c5e987b408c",
+      "reviewed_sha256": "07fb9001a170bb9f066ba67a76fb535352a5bb63a76b936b73543abf6552c037",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "4f4b7805a823b3715898f9c1f4b82d1f47d2dfddd9e1eeea98e26c218ccc1e09",
+      "reviewed_sha256": "5071aa728c8680b433ed250b0d51e3639fd65380f5e97c42dcc40855dec7ec4c",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "9b7877faa453bb929f2bff2d7299237ab4fd0010d6667b2facbcdf01b0f03495",
+      "reviewed_sha256": "312da03f9c4b65800b71738e41e22d3d672adcdacace1c5926659914543db37f",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "9e018adc744a34ba997848d6234e837ae54deba42714301f22862723110cf5d4",
+      "reviewed_sha256": "90b3525d5820d97ef4b86d97849e78ddcb2836bf193d9e20e0b4e44bd4b9b5e8",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "2ba5e90708d9a7396ed81bf39ce5a10fde428eaa955913c9b00c3462da253c8d",
+      "reviewed_sha256": "291b507affa71b01978188a9ef5fa6f0c867de12ef3e7fa82122cdfeb6e5868b",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "8493ea13366f9393a3d2369fdc71e9c561044181aa85b31c36bde87b7bbdee4b",
+      "reviewed_sha256": "9870516158c06978c24349bd6f9ecbd65bf104acfc38c25d9abebbabeece6330",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "19dca2e1e440e59701283c1539b4bd7d22f3657e4282476177fd352a6b165991",
+      "reviewed_sha256": "86ae88dc59407f3914c3dc81ce8b1696e683005810da4f85c125130e35362ede",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "e9191f2801a402a3a0d190269057fff73033911884e0d906c9d9475a2d5f5df0",
+      "reviewed_sha256": "c596e80fe95a8cab9afe5db513a4a08b147c9acd2c0d56ebec1ef71a1ad44873",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "f32ee34648365e379c0cf64d34fbff11d95d163eb2f9ceb9c686691034ee8767",
+      "reviewed_sha256": "6d87edd69d4b4ef55ad80a56fade18b097c794244e227a00e1cb82d7cf1ac05c",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "dace8a26c7664798f5b17650bfad6921ac6f4983f35842962d1aa3332e56ae86",
+      "reviewed_sha256": "43e8e87e057ed7d91f107e234461e9818bcd89f5d1569dc0f5fa6fafb1fbf3c9",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "96d7d5c2c4185c39bdd2cca4df3dd80e580a27c00a77309d572f6d40b9a9ae79",
+      "reviewed_sha256": "9631536a945a2ae1a6a0f2babf90aebe2af789ae25a0ffe75bb99d77fd8e5ea1",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "58988dba7b2750d76613ee2dbaf8f2824efb19314206e5586860dd4000713339",
+      "reviewed_sha256": "d1b663941dc7781f05e227939607ae51d2977fb6f1078be602afc996d462c0cc",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "e4537f13f1d1e0c9e4e35b6e4b17deee37586c58d526b508ec97a64b94a27172",
+      "reviewed_sha256": "256d5d58b62765744a24297501ecfcfc660692188e720c820c0361550ed8f482",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "d770391da308057e161433a07fc14464e6e761b818db14cab0dcdf646bd19840",
+      "reviewed_sha256": "60734363fc420e3b9f26bc135361fdda6ff49e2ef4368ff1d0cc3b3f9b0e4a71",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "1a21274aef4927b327a03fa5d5c4081a1314aba35bbc0b407ff9321f5d25277c",
+      "reviewed_sha256": "858968fe552de9402f34dfbdc543b355f35dcfac29f5b291cd9f3e9b15b1dd01",
+      "scope": "Add 8 production Agent Infra interview Q&As (88 total: headless core, schema migration, workspace trust gate, prompt-cache sticky routing, read/write tool barrier, exact block patch, spill-to-disk, approval digest), 12 frontier glossary terms (226 total), and module hub sandbox/duration badges."
+    }
+  },
+  "review_scope": {
+    "chapters": 82,
+    "reader_mastery_claims_added": 0
+  }
+}
