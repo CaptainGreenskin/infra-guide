@@ -797,18 +797,20 @@ function initHomeInteractive(signal){
   let idx=0;
   function selectHop(nextIdx,focusTab=false){
    idx=Math.max(0,Math.min(homeRequestHops.length-1,nextIdx));
-   const h=homeRequestHops[idx];
+   const isEn=(typeof getInfraLang==='function'&&getInfraLang()==='en');
+   const h=(isEn&&typeof homeRequestHopsEn!=='undefined'&&homeRequestHopsEn[idx])?homeRequestHopsEn[idx]:homeRequestHops[idx];
    tabs.forEach((btn,i)=>{btn.classList.toggle('active',i===idx);btn.setAttribute('aria-selected',String(i===idx));if(focusTab&&i===idx)btn.focus({preventScroll:true});});
    if(domainEl){domainEl.className='panorama-badge tag-'+h.tag;domainEl.textContent=h.no+' · '+h.domain;}
    if(titleEl)titleEl.textContent=h.title;
    if(whatEl)whatEl.textContent=h.what;
    if(flowEl)flowEl.textContent=h.flow;
    if(riskEl)riskEl.textContent=h.risk;
-   if(sceneLink){sceneLink.href=hostedPath('/courses/?scene='+h.scene);sceneLink.textContent='看 3 分钟动画图解（'+h.scene+'） ↗';}
-   if(chapterLink){chapterLink.href=hostedPath('/article/'+h.chapter+'/');chapterLink.textContent='读对应入门章：'+h.chapterLabel+' →';}
+   if(sceneLink){sceneLink.href=hostedPath('/courses/?scene='+h.scene+(isEn?'&lang=en':''));sceneLink.textContent=isEn?('Watch 3-Min Animated Studio ('+h.scene+') ↗'):('看 3 分钟动画图解（'+h.scene+'） ↗');}
+   if(chapterLink){chapterLink.href=hostedPath('/article/'+h.chapter+'/'+(isEn?'?lang=en':''));chapterLink.textContent=isEn?('Read Entry Chapter: '+h.chapterLabel+' →'):('读对应入门章：'+h.chapterLabel+' →');}
    if(prevBtn)prevBtn.disabled=idx===0;
    if(nextBtn)nextBtn.disabled=idx===homeRequestHops.length-1;
   }
+  panorama.addEventListener('hop-lang-sync',()=>selectHop(idx,false),{signal});
   tabs.forEach(btn=>btn.addEventListener('click',()=>selectHop(Number(btn.dataset.hopIndex)),{signal}));
   panorama.querySelector('.panorama-rail')?.addEventListener('keydown',e=>{
    if(e.key==='ArrowRight'){e.preventDefault();selectHop((idx+1)%homeRequestHops.length,true);}
@@ -2035,23 +2037,32 @@ function initFullStackAtlas(beforeEl,done,signal){
  function renderInspector(id){
   const b=allBlocks.find(x=>x.id===id)||allBlocks[0];
   activeId=b.id;
+  const isEn=(typeof getInfraLang==='function'&&getInfraLang()==='en');
+  const bEn=isEn&&typeof fullStackAtlasBlocksEn==='object'?fullStackAtlasBlocksEn[b.id]:null;
+  const floorNum=(b.floor.match(/^0[1-6]/)||['05'])[0];
+  const fKey=b.tone==='agent'?'agent':b.tone==='ai'?'ai':('cloud_'+floorNum);
+  const fEn=isEn&&typeof fullStackAtlasFloorsEn==='object'?fullStackAtlasFloorsEn[fKey]:null;
   sec.querySelectorAll('[data-atlas-id]').forEach(btn=>{
    const on=btn.dataset.atlasId===b.id;
    btn.classList.toggle('active',on);
    btn.setAttribute('aria-selected',String(on));
   });
-  inspector.innerHTML='<div class="ai-head"><span class="ab-code tone-'+b.tone+'">'+escapeHTML(b.floor+' · '+b.code)+'</span><strong>'+escapeHTML(b.name)+'：'+escapeHTML(b.hook)+'</strong></div>'+
+  const qSuffix=isEn?'?lang=en':'';
+  const scHref=hostedPath('/courses/?scene='+b.scene+(isEn?'&lang=en':''));
+  const modHref=hostedPath(b.mod+(isEn?(b.mod.includes('?')?'&lang=en':'?lang=en'):''));
+  inspector.innerHTML='<div class="ai-head"><span class="ab-code tone-'+b.tone+'">'+escapeHTML((fEn?fEn.floor:b.floor)+' · '+b.code)+'</span><strong>'+escapeHTML((bEn?bEn.name:b.name)+(isEn?': ':'：')+(bEn?bEn.hook:b.hook))+'</strong></div>'+
    '<div class="ai-grid">'+
-    '<div class="ai-box"><b>💡 用人话说，这块到底在干嘛？</b><p>'+escapeHTML(b.what)+'</p></div>'+
-    '<div class="ai-box warn"><b>⚠️ 不懂这块，现实里最容易踩什么坑？</b><p>'+escapeHTML(b.trap)+'</p></div>'+
+    '<div class="ai-box"><b>'+(isEn?'💡 First-Principles Role: What Bottleneck Does It Solve?':'💡 用人话说，这块到底在干嘛？')+'</b><p>'+escapeHTML(bEn?bEn.what:b.what)+'</p></div>'+
+    '<div class="ai-box warn"><b>'+(isEn?'⚠️ Classic Production Pitfall':'⚠️ 不懂这块，现实里最容易踩什么坑？')+'</b><p>'+escapeHTML(bEn?bEn.trap:b.trap)+'</p></div>'+
    '</div>'+
    '<div class="ai-actions">'+
-    '<a class="btn" href="'+escapeHTML(hostedPath('/article/'+b.start+'/'))+'">📖 先读白话开篇：'+escapeHTML(b.startLabel)+' →</a>'+
-    '<a class="btn secondary" href="'+escapeHTML(hostedPath('/courses/?scene='+b.scene))+'">🎬 看 3 分钟配音动画（'+escapeHTML(b.scene)+'） ↗</a>'+
-    '<a class="inline-link" href="'+escapeHTML(hostedPath(b.mod))+'">查看本模块全部章节 →</a>'+
+    '<a class="btn" href="'+escapeHTML(hostedPath('/article/'+b.start+'/'+qSuffix))+'">📖 '+(isEn?'Start with Canonical Chapter: '+(bEn?bEn.startLabel:b.startLabel):'先读白话开篇：'+b.startLabel)+' →</a>'+
+    '<a class="btn secondary" href="'+escapeHTML(scHref)+'">🎬 '+(isEn?'Watch 3-Min Animated Studio ('+b.scene+')':'看 3 分钟配音动画（'+b.scene+'）')+' ↗</a>'+
+    '<a class="inline-link" href="'+escapeHTML(modHref)+'">'+(isEn?'View All Layer Chapters →':'查看本模块全部章节 →')+'</a>'+
    '</div>';
  }
  renderInspector(activeId);
+ sec.addEventListener('atlas-lang-sync',()=>renderInspector(activeId),{signal});
  sec.addEventListener('click',e=>{
   const btn=e.target.closest('[data-atlas-id]');
   if(btn)renderInspector(btn.dataset.atlasId);
@@ -24461,6 +24472,198 @@ const infraModuleMetaEn = {
 };
 
 
+
+const fullStackAtlasFloorsEn = {
+  agent: {
+    floor: '06 · Agent Systems Layer',
+    title: '06 · Agent Systems & Runtimes (15 Chapters)',
+    desc: 'Turn LLMs into crash-recoverable, least-privilege, verifiably evaluated autonomous systems: runtime harnesses, cache-preserving dual tool gateways, microVM sandboxes, and Pass^k evaluation.',
+    connector: '⇅ Calls 05 LLM Serving Gateway for action proposals · Commits durable receipts via 03/04 Storage & Sandboxes'
+  },
+  ai: {
+    floor: '05 · LLM & RL Systems Layer',
+    title: '05 · LLM Training, Serving & RL Systems (33 Chapters)',
+    desc: 'Unifies Transformer/MLA math, FlashAttention SRAM kernels, 10k-GPU 3D parallelism & goodput, PagedAttention serving gateways, and GRPO post-training.',
+    connector: '⇅ Consumes 03 PB-scale packed AI Data · Executes atop 01/04 NVLink + RoCEv2 & K8s GPU clusters'
+  },
+  cloud_04: {
+    floor: '04 · Cloud-Native & SRE Layer',
+    title: '04 · Cloud-Native Orchestration & SRE (21 Chapters)',
+    desc: 'Scale elastic production fleets safely via Firecracker microVMs, Kubernetes declarative reconciliation, GitOps delivery, and multi-window SLO error budgets.',
+    connector: '⇅ Orchestrates 02 Kernel cgroups/eBPF & 03 Durable Storage · Hosts AI & microservice workloads above'
+  },
+  cloud_03: {
+    floor: '03 · Storage, DB & AI Data Layer',
+    title: '03 · Data Systems & AI Data Pipelines (16 Chapters)',
+    desc: 'Bridges B+Tree/LSM transactional engines, Raft consensus & billion-scale vector search with PB-scale AI corpus deduplication, sequence packing, and synthetic data flywheels.',
+    connector: '⇅ Persists onto 01 NVMe flash arrays · Feeds both online microservices and 10k-GPU training clusters'
+  },
+  cloud_02: {
+    floor: '02 · OS & Network Kernel Layer',
+    title: '02 · Operating System & Network Kernels (8 Chapters)',
+    desc: 'Abstracts bare-metal silicon into controlled compute and I/O primitives: CFS scheduling, virtual memory & OOM accounting, locks, TCP/epoll, io_uring, and eBPF.',
+    connector: '⇅ Driven directly by 01 CPU page tables & interrupt controllers · Powers every container, DB & RPC above'
+  },
+  cloud_01: {
+    floor: '01 · Silicon & AI Interconnect Layer',
+    title: '01 · Hardware Architecture & AI Interconnects (6 Chapters)',
+    desc: 'Physical root of all performance laws: superscalar CPUs & NUMA/CXL, GPU SIMT warps & systolic Tensor Cores, NVLink/RoCEv2 lossless fabrics, and NVMe flash media.',
+    connector: ''
+  }
+};
+
+const fullStackAtlasBlocksEn = {
+  'ag-core': {
+    name: 'Runtime Harness, Dual Gateways & Sandboxes',
+    hook: 'Pinned prefix cache + zero-trust execution gate',
+    what: 'Keep the LLM in an untrusted planning room emitting structured tool intents; preserve 92%+ KV cache hit rates via search_tools/execute_tool dual gateways while enforcing permission ceilings inside microVM sandboxes.',
+    trap: 'Mutating top-level tool schemas every turn (busting KV prefix cache) or passing raw model strings into shell execution.',
+    startLabel: 'G1 Agent Runtime Loop & Completion Gates'
+  },
+  'ag-state': {
+    name: 'Crash Recovery, Compaction & Subagent Swarms',
+    hook: 'Idempotency receipts + paired turn compaction',
+    what: 'Issue unique client idempotency keys before external mutations, checkpoint step lineage with monotonic fencing tokens, and compact context without splitting tool_use/tool_result pairs.',
+    trap: 'Generating a fresh request ID on timeout (causing double charges) or slicing message arrays mid-tool-call (triggering HTTP 400).',
+    startLabel: 'G4 Idempotency Receipts & Crash Recovery'
+  },
+  'ag-eval': {
+    name: 'Pre-Filtered RAG, Tracing & Pass^k Evaluation',
+    hook: 'In-index ACL bitmaps + full-denominator Pass^3',
+    what: 'Push tenant ACL bitmaps inside vector/BM25 traversal before Top-K pruning, support safe mid-turn steering, and gate releases on locked 4-tuple fingerprints with Pass^3 reliability.',
+    trap: 'Post-filtering global Top-10 vector hits (yielding zero recall for small tenants) or dropping crashed runs from evaluation denominators.',
+    startLabel: 'G9 4-Tuple Ablation & Pass^k Evaluation'
+  },
+  'ai-arch': {
+    name: 'Transformer Math, Attention & Autograd Ledgers',
+    hook: 'Token lookup -> causal attention -> activation budget',
+    what: 'Trace token IDs through embeddings, causal QKV attention, RoPE rotary coordinates, SwiGLU FFNs, and backward activation memory ledgers with exact tensor shapes.',
+    trap: 'Silent broadcasting bugs across batch/head axes or leaking future tokens via misconfigured causal masks.',
+    startLabel: 'A1.1 End-to-End Transformer Derivation'
+  },
+  'ai-gpu': {
+    name: 'IO-Aware FlashAttention & Kernel Profiling',
+    hook: 'On-chip SRAM tiling + single-pass online softmax',
+    what: 'Keep O(T^2) attention scores inside microsecond on-chip SRAM tiles via online max-rescaling without materializing giant HBM matrices, verified with Nsight compute Roofline counters.',
+    trap: 'Writing intermediate N x N attention tables back to HBM or timing asynchronous CUDA kernels without stream synchronization.',
+    startLabel: 'A1.9 FlashAttention SRAM Tiling'
+  },
+  'ai-train': {
+    name: '10k-GPU 3D Parallelism, Collectives & Goodput',
+    hook: '16-psi memory ledger + overlapped buckets + fast heal',
+    what: 'Derive the 16-psi mixed-precision memory budget, confine high-bandwidth TP inside NVLink nodes while spanning PP/FSDP over RoCEv2, and sustain 90%+ cluster goodput via async checkpoints.',
+    trap: 'Running per-layer TP All-Reduce across slow PCIe/Ethernet links or letting one straggler rank stall 10,000 GPUs.',
+    startLabel: 'A2.3 16-Psi Training Memory Ledger'
+  },
+  'ai-serve': {
+    name: 'Paged KV Serving, P/D Split & Prefix Gateways',
+    hook: 'Zero-waste PagedAttention + speculative decoding',
+    what: 'Decouple compute-bound Prefill from bandwidth-bound Decode pools, eliminate KV fragmentation via virtual block tables, and stack FP8 quantization, MoE routing, and prefix-aware gateways.',
+    trap: 'Colocating long-prompt prefill chunks with live decode batches, spiking p99 inter-token latency (TPOT).',
+    startLabel: 'A3.4 Prefill, Decode & Paged KV Cache'
+  },
+  'ai-rl': {
+    name: 'RL Post-Training & Verifier Sandboxes',
+    hook: 'Critic-free GRPO + hybrid sleep/wake rollout engines',
+    what: 'Contrast 4-model PPO (36-psi VRAM wall) against critic-free group-relative GRPO, eliminate rollout bubble idle time via colocation sleep/wake weight sync, and isolate code/math verifiers.',
+    trap: 'Length-bias reward hacking from unnormalized sequence advantages or stale rollout policy weights.',
+    startLabel: 'A3.10 RL Post-Training Architecture'
+  },
+  'cl-k8s': {
+    name: 'MicroVMs, Containers & K8s Control Loops',
+    hook: '<5ms snapshot microVMs + level-triggered reconcile',
+    what: 'Separate shared-kernel cgroup/namespace containers from hardware-isolated Firecracker microVMs, and trace etcd watches, scheduler predicates, CNI datapaths, and probe lifecycles.',
+    trap: 'Querying shared slow databases inside Liveness probes—triggering cluster-wide cascading Pod restarts!',
+    startLabel: 'C4.2 Kubernetes Control Plane & Probes'
+  },
+  'cl-sre': {
+    name: 'GitOps Delivery, OIDC Zero-Trust & SLO Burn',
+    hook: 'Short-lived OIDC tokens + 14.4x burn-rate mitigation',
+    what: 'Lock production drift with signed immutable artifacts, Terraform state leases, and GitOps controllers; translate availability into error budgets and mitigate before root-causing.',
+    trap: 'Averaging per-pod p99 latencies (hiding single-shard meltdowns) or running 3 AZs above 66.7% load without N-1 failover headroom.',
+    startLabel: 'C9.1 SLIs, SLOs & Error-Budget Burn'
+  },
+  'da-sys': {
+    name: 'B+Tree/LSM Engines, Raft & Vector Search',
+    hook: 'WAL group commit + DiskANN 48x RAM reduction',
+    what: 'Contrast in-place B+Tree page updates with append-only LSM compaction, connecting MVCC snapshots, Raft quorum leases, transactional outboxes, and HNSW/DiskANN hybrid vector search.',
+    trap: 'Holding open DB transactions across slow external RPCs (exhausting connection pools) or post-filtering vector ANN results.',
+    startLabel: 'C3.2 B+Tree Indexes, MVCC & Locks'
+  },
+  'da-ai': {
+    name: 'AI Data: PB Dedup, Packing & Synthetic Flywheels',
+    hook: 'MinHash decontamination + BFD varlen packing',
+    what: 'Cleanse trillions of multimodal tokens via MinHash LSH dedup and benchmark decontamination, pack variable-length sequences without cross-doc leakage, and stream CPU/GPU stages via Ray.',
+    trap: 'Padding short sequences to max_seq_len (wasting >50% Tensor Core FLOPs) or leaking eval benchmarks into pre-training corpora.',
+    startLabel: 'D4.1 PB-Scale Curation & Deduplication'
+  },
+  'sys-kern': {
+    name: 'CFS Scheduling, OOM Ledgers, io_uring & eBPF',
+    hook: 'On-CPU vs. Off-CPU + zero-copy dual ring buffers',
+    what: 'Distinguish On-CPU saturation from Off-CPU lock/I/O waits, reconcile RSS/PSS/cgroup page-cache memory ledgers, and bypass syscall/copy overhead with io_uring and eBPF.',
+    trap: 'Misreading host free RAM while container cgroup memory.current hits OOM-kill, or spinning thousands of threads on blocking syscalls.',
+    startLabel: 'P0.1 Processes, cgroups & Off-CPU Waits'
+  },
+  'hw-arch': {
+    name: 'CPU/GPU/TPU Microarchitecture & NVLink/RoCE',
+    hook: '64B cache lines -> Roofline bounds -> rail-optimized fabric',
+    what: 'Connect superscalar pipelines, MESI false sharing, NUMA/CXL tiers, GPU SIMT warp divergence, systolic Tensor Cores, and PFC/ECN lossless RoCEv2 rail-optimized fat-trees.',
+    trap: 'Ignoring PCIe vs. NVLink 14x bandwidth cliffs during tensor sharding or triggering RoCE PFC head-of-line pause storms.',
+    startLabel: 'H1.1 CPU Superscalar, Cache Coherence & CXL'
+  }
+};
+
+const homeRequestHopsEn = [
+  {
+    no: '01', domain: '01-02 · Network Edge', tag: 'cloud',
+    title: 'How Does a URL Reach a Healthy Server?',
+    what: 'Your browser resolves DNS, completes a TLS 1.3 cryptographic handshake, and hits an L7 load-balancing gateway that routes the request to a warm, readiness-verified backend.',
+    flow: 'Click "Generate Monthly Report" -> DNS Resolution -> TLS Handshake -> L7 Gateway Routing',
+    risk: 'Stale DNS TTL caching dead IPs, expired TLS certificates, or routing traffic to unready Pods before Readiness probes pass (502 errors).',
+    scene: 'C03', chapter: 'vpc-network', chapterLabel: 'C2.1 Cloud Networking & Ingress'
+  },
+  {
+    no: '02', domain: '02-04 · Containers & Kernels', tag: 'cloud',
+    title: 'How Do Containers Share Hosts Safely?',
+    what: 'Kubernetes schedules the Pod onto a node with sufficient headroom while Linux namespaces isolate its view and cgroup v2 enforces hard CPU quota and memory ceilings.',
+    flow: 'Gateway Forward -> Pod Scheduled on Node -> Executes Inside cgroup CPU & Memory Budgets',
+    risk: 'Host looks 50% idle yet one container crosses memory.max and gets OOM-killed—or cpu.max silently throttles multi-threaded bursts.',
+    scene: 'C08', chapter: 'linux-resource', chapterLabel: 'P0.1 Processes, cgroups & Wait States'
+  },
+  {
+    no: '03', domain: '06 · Zero-Trust Agent Gate', tag: 'agent',
+    title: 'How Do We Stop AI from Reading Other Users Data?',
+    what: 'The LLM only emits structured tool proposals; an external deterministic policy gateway verifies OIDC identity and tenant ACL ceilings before touching any database.',
+    flow: 'LLM Proposes query_invoices -> Policy Gateway Verifies Tenant Identity -> Scoped Read-Only SQL Executes',
+    risk: 'Prompt injection hidden in untrusted documents tricking an unguarded tool runner into exfiltrating cross-tenant records.',
+    scene: 'G02', chapter: 'agent-security', chapterLabel: 'G2 Agent Permission Boundaries'
+  },
+  {
+    no: '04', domain: '05 · GPU LLM Serving', tag: 'ai',
+    title: 'How Do GPUs Stream Tokens So Quickly?',
+    what: 'Serving splits into two physical phases: compute-bound Prefill processes your prompt in parallel, then bandwidth-bound Decode appends tokens one by one using PagedAttention KV Cache.',
+    flow: 'Ingest Invoice Rows -> Parallel Prefill Populates KV Blocks -> Autoregressive Decode Streams Summary',
+    risk: 'KV Cache fragmentation exhausting HBM under high concurrency, or chunkless long prompts stalling decode TPOT.',
+    scene: 'A06', chapter: 'model-serving', chapterLabel: 'A3.4 Prefill, Decode & KV Cache'
+  },
+  {
+    no: '05', domain: '03 + 06 · Durable Commit', tag: 'agent',
+    title: 'Network Dropped Mid-Write—How Do We Prevent Double Billing?',
+    what: 'Before mutating state, the caller attaches a unique idempotency key; the database commits business rows and the receipt atomically in one WAL transaction.',
+    flow: 'Write with Idempotency Key -> Atomic DB + Receipt Commit -> Safe Retry Replays Original Receipt',
+    risk: 'Retrying a timed-out HTTP POST with a brand-new ID when the first commit actually succeeded—charging the user twice.',
+    scene: 'G03', chapter: 'agent-recovery', chapterLabel: 'G4 Durable State & Idempotent Recovery'
+  },
+  {
+    no: '06', domain: '04 + 06 · SLO & Resilience', tag: 'cloud',
+    title: 'How Do We Detect Degradation & Fail Over in Seconds?',
+    what: 'Distributed trace spans attribute every millisecond across hops, while multi-window SLO burn-rate alerts trigger traffic drain or rollback long before monthly error budgets vanish.',
+    flow: 'Verify Committed Output -> Aggregate End-to-End Trace & SLI -> Auto-Alert & Rollback on 14.4x Burn',
+    risk: 'Trusting HTTP 200 while payloads are empty, or never game-day testing multi-AZ failover until a real outage hits.',
+    scene: 'C10', chapter: 'slo', chapterLabel: 'C9.1 SLIs, SLOs & Error Budgets'
+  }
+];
+
 const interviewWorkshopEnSpecs = {
   plan: {
     eyebrow: 'INTERVIEW WORKSHOP · 6-STEP PREPARATION SEQUENCE',
@@ -24768,6 +24971,187 @@ function applyInfraLanguage(lang) {
     atlasP.innerHTML = isEn
       ? "Click any building block below to inspect what bottleneck it solves, how layers compose end-to-end, and which canonical chapter to read first:"
       : atlasP.dataset.zhHtml;
+  }
+  const atlasSec = document.querySelector(".fullstack-atlas");
+  if (atlasSec) {
+    const floorKeys = ["agent", "ai", "cloud_04", "cloud_03", "cloud_02", "cloud_01"];
+    atlasSec.querySelectorAll(".atlas-floor").forEach((fl, idx) => {
+      const fEn = fullStackAtlasFloorsEn[floorKeys[idx]];
+      if (!fEn) return;
+      const tagEl = fl.querySelector(".atlas-floor-tag"), h3El = fl.querySelector(".atlas-floor-head h3"), pEl = fl.querySelector(".atlas-floor-head p");
+      if (tagEl) { rememberZhText(tagEl); tagEl.textContent = isEn ? fEn.floor : tagEl.dataset.zhText; }
+      if (h3El) { rememberZhText(h3El); h3El.textContent = isEn ? fEn.title : h3El.dataset.zhText; }
+      if (pEl) { rememberZhText(pEl); pEl.textContent = isEn ? fEn.desc : pEl.dataset.zhText; }
+    });
+    atlasSec.querySelectorAll(".atlas-connector > span").forEach((sp, idx) => {
+      const fEn = fullStackAtlasFloorsEn[floorKeys[idx]];
+      if (!fEn || !fEn.connector) return;
+      rememberZhText(sp);
+      sp.textContent = isEn ? fEn.connector : sp.dataset.zhText;
+    });
+    atlasSec.querySelectorAll(".atlas-block[data-atlas-id]").forEach(btn => {
+      const bEn = fullStackAtlasBlocksEn[btn.dataset.atlasId];
+      if (!bEn) return;
+      const stEl = btn.querySelector("strong"), smEl = btn.querySelector("small"), prEl = btn.querySelector(".ab-prog");
+      if (stEl) { rememberZhText(stEl); stEl.textContent = isEn ? bEn.name : stEl.dataset.zhText; }
+      if (smEl) { rememberZhText(smEl); smEl.textContent = isEn ? bEn.hook : smEl.dataset.zhText; }
+      if (prEl) { rememberZhText(prEl); prEl.textContent = isEn ? prEl.dataset.zhText.replace(/\s*章$/, " Ch") : prEl.dataset.zhText; }
+    });
+    atlasSec.dispatchEvent(new CustomEvent("atlas-lang-sync"));
+  }
+  // Translate Home .persona-finder (4-tab 30s entry selector)
+  const pFinder = document.querySelector(".persona-finder");
+  if (pFinder) {
+    const pfH2 = pFinder.querySelector(".section-heading h2"), pfP = pFinder.querySelector(".section-heading p");
+    if (pfH2) { rememberZhText(pfH2); pfH2.textContent = isEn ? "Not Sure Where to Start? Pick Your Entry Point in 30 Seconds" : pfH2.dataset.zhText; }
+    if (pfP) { rememberZhText(pfP); pfP.textContent = isEn ? "Every layer can be entered independently: jump straight into LLM Systems without finishing Cloud first, or start Agent Systems without multi-GPU training." : pfP.dataset.zhText; }
+    const pfTabEn = {
+      zero: "Zero-Prereq · 30-Min Tour",
+      cloud: "Backend / SRE · Kernel & K8s",
+      ai: "AI Infra · Training, Serving & RL",
+      interview: "Interviews · Staff System Design"
+    };
+    pFinder.querySelectorAll("[data-persona-tab]").forEach(tb => {
+      const lbl = pfTabEn[tb.dataset.personaTab];
+      if (!lbl) return;
+      rememberZhText(tb);
+      tb.textContent = isEn ? lbl : tb.dataset.zhText;
+    });
+    const pfPanelsEn = {
+      zero: {
+        h3: "Brand New to Infrastructure? Build Your Mental Model in 30 Minutes",
+        p: "Zero setup required. Start from everyday analogies—trace one order across networking, containers, GPU token generation, and crash-safe commits.",
+        steps: [
+          ["Step 1 · 8 min", "Read C1.1 What Cloud Infrastructure Actually Does: Follow One Request End-to-End →"],
+          ["Step 2 · 10 min", "Read A1.1 How Transformers Predict the Next Token Step by Step →"],
+          ["Step 3 · 10 min", "Read G1 How Agent Harnesses Call Tools Safely Without Going Rogue →"]
+        ]
+      },
+      cloud: {
+        h3: "Backend & SRE Engineers: Master Linux Kernels, Storage & Kubernetes",
+        p: "Go beneath YAML files: connect cgroup throttling, virtual memory OOMs, B+Tree/LSM locks, etcd Raft consensus, and multi-AZ N-1 failover.",
+        steps: [
+          ["Stop 1 · OS Kernel", "P0.1 Processes, cgroups & Off-CPU Waits: Why Latency Spikes at 20% CPU →"],
+          ["Stop 2 · Storage", "C3.2 B+Tree Indexes, MVCC Snapshots & Row-Lock Contention →"],
+          ["Stop 3 · Kubernetes", "C4.2 Kubernetes Control Plane, Scheduler Predicates & Probe Traps →"],
+          ["Full Role Track", "Open the Cloud Platform or SRE Production Resilience Roadmap →"]
+        ]
+      },
+      ai: {
+        h3: "Transitioning to AI Infra: Master GPU Kernels, 3D Parallelism, KV Serving & RL",
+        p: "Start straight from token embeddings and matrix shapes—derive the 16-psi memory ledger, FlashAttention SRAM tiling, PagedAttention, and GRPO.",
+        steps: [
+          ["Stop 1 · Model Math", "A1.1 End-to-End Transformer Architecture, Shapes & Parameter Ledger →"],
+          ["Stop 2 · VRAM Math", "A2.3 Why a 7B Model Needs 14 GB for Weights Yet >112 GB During Training →"],
+          ["Stop 3 · Serving & RL", "A3.4 Paged KV Cache Serving & A3.10 RL Post-Training Architecture →"],
+          ["Full Role Track", "Follow the Distributed LLM Training or High-Throughput Serving Roadmap →"]
+        ]
+      },
+      interview: {
+        h3: "Preparing for Principal / Staff Loops? Practice Quantitative Spoken Trade-Offs",
+        p: "Strong System Design answers follow four beats: Quantitative Conclusion -> Control/Data Plane Mechanism -> Back-of-Envelope Math -> Failure Guardrail.",
+        steps: [
+          ["Step 1 · Blind Drill", "Practice 110 System Design & Infra Q&As with Active-Recall Flashcards →"],
+          ["Step 2 · Role Rubrics", "Compare Cloud SRE, AI Systems, and Agent Infra Leveling Expectations →"],
+          ["Step 3 · Timed Sprint", "Run 15-Minute Timed Mock Workshops (Database, Coding & 3-AZ Design) →"]
+        ]
+      }
+    };
+    pFinder.querySelectorAll("[data-persona-panel]").forEach(pn => {
+      const spec = pfPanelsEn[pn.dataset.personaPanel];
+      if (!spec) return;
+      const h3 = pn.querySelector(".persona-copy h3"), p = pn.querySelector(".persona-copy p");
+      if (h3) { rememberZhText(h3); h3.textContent = isEn ? spec.h3 : h3.dataset.zhText; }
+      if (p) { rememberZhText(p); p.textContent = isEn ? spec.p : p.dataset.zhText; }
+      pn.querySelectorAll(".persona-steps li a").forEach((a, idx) => {
+        if (!spec.steps[idx]) return;
+        const sm = a.querySelector("small"), sp = a.querySelector("span");
+        if (sm) { rememberZhText(sm); sm.textContent = isEn ? spec.steps[idx][0] : sm.dataset.zhText; }
+        if (sp) { rememberZhText(sp); sp.textContent = isEn ? spec.steps[idx][1] : sp.dataset.zhText; }
+      });
+    });
+  }
+  // Translate Home #system-panorama (.request-panorama 6-hop relay) & #sample-readings & .home-tools
+  const sysPan = document.getElementById("system-panorama");
+  if (sysPan) {
+    const spEye = sysPan.querySelector(".panorama-header .eyebrow"), spH2 = sysPan.querySelector(".panorama-header h2"), spP = sysPan.querySelector(".panorama-header p"), spStart = sysPan.querySelector(".panorama-header a");
+    if (spEye) { rememberZhHTML(spEye); spEye.innerHTML = isEn ? "<span class=\"dot\"></span> END-TO-END REQUEST WALKTHROUGH" : spEye.dataset.zhHtml; }
+    if (spH2) { rememberZhText(spH2); spH2.textContent = isEn ? "How Hardware, Kernel, Cloud, AI & Agent Layers Relay One Real Request" : spH2.dataset.zhText; }
+    if (spP) { rememberZhText(spP); spP.textContent = isEn ? "Click through the 6 hops triggered when a user clicks 'Summarize my monthly invoices into a report'—see what each layer executes and where production outages happen:" : spP.dataset.zhText; }
+    if (spStart) { rememberZhText(spStart); spStart.textContent = isEn ? "Start Reading Chapter 1 →" : spStart.dataset.zhText; }
+    sysPan.querySelectorAll("[data-hop-index]").forEach((btn, idx) => {
+      const hEn = homeRequestHopsEn[idx];
+      if (!hEn) return;
+      const sm = btn.querySelector("small, span"), st = btn.querySelector("strong");
+      if (sm) { rememberZhText(sm); sm.textContent = isEn ? (hEn.no + " · " + hEn.domain) : sm.dataset.zhText; }
+      if (st) { rememberZhText(st); st.textContent = isEn ? hEn.title : st.dataset.zhText; }
+    });
+    const prevHop = sysPan.querySelector("[data-hop-prev]"), nextHop = sysPan.querySelector("[data-hop-next]");
+    if (prevHop) { rememberZhText(prevHop); prevHop.textContent = isEn ? "← Prev Hop" : prevHop.dataset.zhText; }
+    if (nextHop) { rememberZhText(nextHop); nextHop.textContent = isEn ? "Next Hop →" : nextHop.dataset.zhText; }
+    const boxLabels = sysPan.querySelectorAll(".panorama-grid .panorama-box > strong");
+    if (boxLabels[0]) { rememberZhText(boxLabels[0]); boxLabels[0].textContent = isEn ? "Exact Execution Path" : boxLabels[0].dataset.zhText; }
+    if (boxLabels[1]) { rememberZhText(boxLabels[1]); boxLabels[1].textContent = isEn ? "Classic Production Pitfall" : boxLabels[1].dataset.zhText; }
+    sysPan.dispatchEvent(new CustomEvent("hop-lang-sync"));
+  }
+  const sampleSec = document.getElementById("sample-readings");
+  if (sampleSec) {
+    const sH2 = sampleSec.querySelector(".section-heading h2"), sP = sampleSec.querySelector(".section-heading p");
+    if (sH2) { rememberZhText(sH2); sH2.textContent = isEn ? "Try a 5-Minute Sample Chapter Across Three Core Domains" : sH2.dataset.zhText; }
+    if (sP) {
+      rememberZhHTML(sP);
+      sP.innerHTML = isEn
+        ? 'Jump straight into three representative chapters featuring first-principles derivations, interactive sandboxes, and 16:9 studio episodes. <a class="inline-link" href="' + hostedPath('/about/?lang=en#reader-trial') + '">Take the 15-Min Guided Trial →</a>'
+        : sP.dataset.zhHtml;
+    }
+    const sampleCardsEn = [
+      {
+        metaB: "~5 min",
+        h3: "What Does '99.9% Availability' Actually Permit?",
+        p: "Derive SLIs, error budgets, and multi-window burn-rate alerts from 1,000 concrete user requests—zero hand-wavy statistics.",
+        outB: "Key Takeaway",
+        outP: "Calculate instantly: if 990 of 1,000 requests succeed, how much monthly error budget remains before a release freeze?",
+        link: "Read Sample Chapter (C9.1 SLO) →",
+        small: "First-Principles Math · Zero Setup"
+      },
+      {
+        metaB: "~6 min",
+        h3: "Why Does LLM Decoding Need a Paged KV Cache?",
+        p: "See why re-reading a 10,000-token prompt on every generated word turns GPUs into slideshows—and how PagedAttention eliminates HBM fragmentation.",
+        outB: "Key Takeaway",
+        outP: "Understand immediately why Time-to-First-Token (TTFT) is compute-bound while Inter-Token Latency (TPOT) is HBM bandwidth-bound.",
+        link: "Read Sample Chapter (A3.4 KV Serving) →",
+        small: "Interactive Sandbox + Live VRAM Calculator"
+      },
+      {
+        metaB: "~6 min",
+        h3: "Network Dropped Mid-Payment: How Do Agents Avoid Double Charging?",
+        p: "Trace how pre-allocated idempotency keys, WAL atomic receipts, and lease fencing tokens make autonomous tool execution crash-safe.",
+        outB: "Key Takeaway",
+        outP: "Answer with certainty: when an HTTP tool call times out, why must retries never generate a fresh transaction ID?",
+        link: "Read Sample Chapter (G4 Recovery) →",
+        small: "State-Machine Sandbox · Production Ready"
+      }
+    ];
+    sampleSec.querySelectorAll(".start-card").forEach((card, idx) => {
+      const sc = sampleCardsEn[idx];
+      if (!sc) return;
+      const mB = card.querySelector(".start-meta b"), h3 = card.querySelector("h3"), p = card.querySelector(":scope > p");
+      const outB = card.querySelector(".start-outcome strong"), outP = card.querySelector(".start-outcome p");
+      const lnk = card.querySelector("a.inline-link"), sm = card.querySelector("small");
+      if (mB) { rememberZhText(mB); mB.textContent = isEn ? sc.metaB : mB.dataset.zhText; }
+      if (h3) { rememberZhText(h3); h3.textContent = isEn ? sc.h3 : h3.dataset.zhText; }
+      if (p) { rememberZhText(p); p.textContent = isEn ? sc.p : p.dataset.zhText; }
+      if (outB) { rememberZhText(outB); outB.textContent = isEn ? sc.outB : outB.dataset.zhText; }
+      if (outP) { rememberZhText(outP); outP.textContent = isEn ? sc.outP : outP.dataset.zhText; }
+      if (lnk) { rememberZhText(lnk); lnk.textContent = isEn ? sc.link : lnk.dataset.zhText; }
+      if (sm) { rememberZhText(sm); sm.textContent = isEn ? sc.small : sm.dataset.zhText; }
+    });
+  }
+  const homeToolsLinks = document.querySelectorAll("nav.home-tools a");
+  if (homeToolsLinks.length === 4) {
+    const htEn = ["Full 99-Chapter Curriculum →", "199 Verification Labs →", "Troubleshooting Index →", "Papers & 16:9 Studio →"];
+    homeToolsLinks.forEach((a, idx) => { rememberZhText(a); a.textContent = isEn ? htEn[idx] : a.dataset.zhText; });
   }
 
 

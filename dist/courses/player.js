@@ -3721,7 +3721,7 @@
     if ($('deck-season2')) $('deck-season2').setAttribute('aria-pressed', String(activeDeck === 'season2'));
     if ($('deck-season3')) $('deck-season3').setAttribute('aria-pressed', String(activeDeck === 'season3'));
     if ($('deck-overview')) $('deck-overview').setAttribute('aria-pressed', String(activeDeck === 'overview'));
-    if ($('deck-badge')) $('deck-badge').textContent = activeDeck === 'overview' ? '全景串讲 · 30 幕' : activeDeck === 'season3' ? '生产实战 · 49 节' : activeDeck === 'season2' ? '系统进阶 · 12 节' : '入门核心 · 18 节';
+    if ($('deck-badge')) $('deck-badge').textContent = activeDeck === 'overview' ? '全景串讲 · 30 幕' : activeDeck === 'season3' ? '生产实战 · 66 节' : activeDeck === 'season2' ? '系统进阶 · 12 节' : '入门核心 · 18 节';
 
     const groups = [];
     const seen = new Set();
@@ -3897,6 +3897,7 @@
     updateMediaSession();
     recordProgress(scene);
     renderDirectoryProgress();
+    if (typeof applyCourseLang === 'function' && courseLang === 'en') applyCourseLang('en');
     if (!headlessRender) {
       $('diagram').classList.remove('enter');
       requestAnimationFrame(() => $('diagram').classList.add('enter'));
@@ -4707,22 +4708,68 @@
     if (zLink && !zLink.hidden && isEn) zLink.textContent = 'Lab ZIP ↓';
     const beatEl = $('stage-beat-counter');
     if (beatEl && isEn) beatEl.textContent = beatEl.textContent.replace('节拍', 'Beat');
+    const cleanCourseMath = s => String(s || '')
+      .replace(/\$([^$]+)\$/g, '$1')
+      .replace(/_\{([^}]+)\}/g, '[$1]')
+      .replace(/\^\{([^}]+)\}/g, '^$1')
+      .replace(/\\times/g, '×')
+      .replace(/\\approx/g, '≈')
+      .replace(/\\le/g, '≤')
+      .replace(/\\ge/g, '≥')
+      .replace(/\\rightarrow|\\to/g, '→');
     const scene = current();
+    if (isEn && scene) {
+      const posEl = $('scene-position');
+      if (posEl) {
+        posEl.textContent = (posEl.textContent || '')
+          .replace('AI 基础设施', '05 AI & LLM Systems')
+          .replace('Cloud 基础设施', '01-04 Systems & Cloud')
+          .replace('Agent 基础设施', '06 Agent Systems')
+          .replace('全景总览', 'Full-Stack Overview')
+          .replace('全景串讲', 'Full-Stack Overview');
+      }
+      const storyEl = $('track-story');
+      if (storyEl) {
+        const trId = scene.groupId || scene.track || '';
+        if (activeDeck === 'overview') storyEl.textContent = '30 visual episodes connecting Silicon, OS Kernels, Storage/AI Data, Cloud-Native, 10k-GPU LLMs, and Agents.';
+        else if (trId === 'ai' || (scene.groupLabel || '').includes('AI')) storyEl.textContent = 'From token tensors and SRAM tiling to 10k-GPU 3D parallelism, Paged KV serving, and GRPO.';
+        else if (trId === 'cloud' || (scene.groupLabel || '').includes('云') || (scene.groupLabel || '').includes('Cloud')) storyEl.textContent = 'From silicon caches, Linux kernels, and B+Tree/LSM engines to Kubernetes control loops and multi-AZ SRE.';
+        else if (trId === 'agent' || (scene.groupLabel || '').includes('智能体') || (scene.groupLabel || '').includes('Agent')) storyEl.textContent = 'From ReAct harnesses and zero-trust tool gateways to MicroVM sandboxes, crash recovery, and Pass^k eval.';
+      }
+      const scSum = document.querySelector('#self-check > summary');
+      if (scSum) { rememberCourseZh(scSum, false); scSum.textContent = 'Self-Check Question (Click to Reveal)'; }
+      const evEl = $('evidence-note');
+      if (evEl) {
+        const evLink = evEl.querySelector('a');
+        const hrefKeep = evLink ? evLink.getAttribute('href') : '';
+        evEl.textContent = 'Deterministic Verification · Backed by runnable stdlib/kernel script & chapter derivation';
+        if (hrefKeep) {
+          const a = document.createElement('a');
+          a.href = hrefKeep.includes('lang=en') ? hrefKeep : (hrefKeep + (hrefKeep.includes('?') ? '&' : '?') + 'lang=en');
+          a.textContent = ' Verify Source ↗';
+          evEl.append(a);
+        }
+      }
+    } else {
+      const scSum = document.querySelector('#self-check > summary');
+      if (scSum && scSum.dataset.zhText) scSum.textContent = scSum.dataset.zhText;
+    }
     const enData = isEn && scene && globalThis.InfraCourseEnglishData ? globalThis.InfraCourseEnglishData[scene.id] : null;
     if (enData) {
-      document.title = enData.titleEn + ' · InfraAtlas Studio';
+      document.title = cleanCourseMath(enData.titleEn) + ' · InfraAtlas Studio';
       const stEn = enData.stepsEn && enData.stepsEn[stepIndex];
-      if ($('scene-title')) $('scene-title').textContent = enData.titleEn;
-      if ($('scene-plain-hook')) $('scene-plain-hook').innerHTML = '<b>💡 Key Takeaway: </b>' + esc(enData.hookEn);
-      if ($('scene-lead')) $('scene-lead').textContent = enData.leadEn;
+      if ($('scene-title')) $('scene-title').textContent = cleanCourseMath(enData.titleEn);
+      if ($('scene-plain-hook')) $('scene-plain-hook').innerHTML = '<b>💡 Key Takeaway: </b>' + esc(cleanCourseMath(enData.hookEn));
+      if ($('scene-lead')) $('scene-lead').textContent = cleanCourseMath(enData.leadEn);
       if ($('diagram-kind')) $('diagram-kind').textContent = 'ARCHITECTURE';
-      if ($('check-question')) $('check-question').textContent = enData.questionEn;
-      if ($('check-answer')) $('check-answer').textContent = enData.answerEn;
+      if ($('check-question')) $('check-question').textContent = cleanCourseMath(enData.questionEn);
+      if ($('check-answer')) $('check-answer').textContent = cleanCourseMath(enData.answerEn);
       if (stEn) {
-        if ($('step-kicker')) $('step-kicker').textContent = stEn.kickerEn;
-        if ($('step-label')) $('step-label').textContent = stEn.labelEn;
-        if ($('visual-caption')) $('visual-caption').textContent = stEn.captionEn;
-        const clList = Array.isArray(stEn.clausesEn) && stEn.clausesEn.length ? stEn.clausesEn : [enData.hookEn];
+        if ($('step-kicker')) $('step-kicker').textContent = cleanCourseMath(stEn.kickerEn);
+        if ($('step-label')) $('step-label').textContent = cleanCourseMath(stEn.labelEn);
+        if ($('visual-caption')) $('visual-caption').textContent = cleanCourseMath(stEn.captionEn);
+        const rawList = Array.isArray(stEn.clausesEn) && stEn.clausesEn.length ? stEn.clausesEn : [enData.hookEn];
+        const clList = rawList.map(cleanCourseMath);
         const safeIdx = Math.min(clauseIndex, clList.length - 1);
         if ($('narration')) {
           $('narration').innerHTML = clList.map((c, i) =>
@@ -4730,11 +4777,16 @@
           ).join(' ');
         }
         if ($('narration-caption')) $('narration-caption').textContent = clList[safeIdx] || '';
-        if ($('mobile-step')) $('mobile-step').textContent = scene.id + ' · ' + stEn.labelEn;
-        if ($('mobile-hook')) $('mobile-hook').textContent = '💡 ' + enData.hookEn;
+        if ($('mobile-step')) $('mobile-step').textContent = scene.id + ' · ' + cleanCourseMath(stEn.labelEn);
+        if ($('mobile-hook')) $('mobile-hook').textContent = '💡 ' + cleanCourseMath(enData.hookEn);
         if ($('mobile-caption')) $('mobile-caption').textContent = clList[safeIdx] || '';
         if ($('speaker-text')) $('speaker-text').textContent = clList.join(' ');
-        if ($('speaker-note')) $('speaker-note').textContent = stEn.captionEn;
+        if ($('speaker-note')) $('speaker-note').textContent = cleanCourseMath(stEn.captionEn);
+        if ($('speaker-next')) {
+          const nextCl = clList[safeIdx + 1];
+          const nextSt = enData.stepsEn[stepIndex + 1];
+          $('speaker-next').textContent = nextCl || (nextSt ? 'Next Step: ' + cleanCourseMath((nextSt.clausesEn || [])[0] || nextSt.labelEn) : 'End of episode — open Full Chapter or advance to next episode.');
+        }
       }
       if ($('step-nav') && Array.isArray(enData.stepsEn)) {
         $('step-nav').querySelectorAll('button[data-step]').forEach((b, idx) => {
@@ -4745,12 +4797,21 @@
       }
     }
     if ($('track-nav')) {
-      const trEnMap = { ai: 'AI & LLM Systems', cloud: 'Hardware, Kernel & Cloud', agent: 'Agent Systems' };
-      $('track-nav').querySelectorAll('button[data-track]').forEach(tb => {
+      const grpLabelEnMap = {
+        'AI 基础设施': '05 AI & LLM Systems',
+        '云基础设施': '01-04 Systems & Cloud',
+        'Cloud 基础设施': '01-04 Systems & Cloud',
+        '智能体基础设施': '06 Agent Systems',
+        'Agent 基础设施': '06 Agent Systems',
+        '一楼 · Cloud 底座': '01-04 Systems & Cloud',
+        '二楼 · AI 训推': '05 AI & LLM Systems',
+        '三楼 · Agent 运行': '06 Agent Systems'
+      };
+      $('track-nav').querySelectorAll('button[data-group], button[data-track]').forEach(tb => {
         rememberCourseZh(tb, false);
-        const tid = tb.dataset.track;
-        if (isEn && trEnMap[tid]) tb.textContent = trEnMap[tid];
-        else if (!isEn && tb.dataset.zhText) tb.textContent = tb.dataset.zhText;
+        const rawZh = (tb.dataset.zhText || tb.textContent || '').trim();
+        if (isEn) tb.textContent = grpLabelEnMap[rawZh] || rawZh.replace('基础设施', ' Systems');
+        else if (tb.dataset.zhText) tb.textContent = tb.dataset.zhText;
       });
     }
     if ($('chapter-select') && globalThis.InfraCourseEnglishData) {
