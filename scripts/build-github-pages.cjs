@@ -11,12 +11,14 @@ const output=path.join(root,'.pages',base==='/'?'root':base.slice(1,-1));
 const retained=require('./pages-reader-retention.cjs')(root);
 fs.rmSync(output,{recursive:true,force:true});fs.mkdirSync(output,{recursive:true});
 fs.cpSync(dist,output,{recursive:true,filter:source=>!retained||path.dirname(source)!==readerDirectory||retained.has(path.basename(source))});
-const oldOrigin='https://cloud-infra-guide-llh.tautagave4.chatgpt.site',newOrigin=origin+base.replace(/\/$/,'');
+const newOrigin=origin+base.replace(/\/$/,'');
+// Rewrite current source URLs and historical inputs once, including custom bases.
+const sourceOriginPattern=/https:\/\/(?:cloud-infra-guide-llh\.tautagave4\.chatgpt\.site|captaingreenskin\.github\.io\/infra-guide)(?=\/|["'?#\s<>]|$)/g;
 function rewrite(directory){for(const item of fs.readdirSync(directory,{withFileTypes:true})){
  if(directory===output&&item.name==='reader-assets')continue; // Immutable reader bytes must never be rewritten.
  const file=path.join(directory,item.name);if(item.isDirectory()){rewrite(file);continue;}
  if(!/\.(html|js|xml|txt)$/.test(item.name))continue;
- let text=fs.readFileSync(file,'utf8').replaceAll(oldOrigin,newOrigin);
+ let text=fs.readFileSync(file,'utf8').replace(sourceOriginPattern,()=>newOrigin);
  if(item.name.endsWith('.html'))text=text.replace(/(href|src)="\/(?!\/)([^"]*)"/g,(_,attr,rest)=>attr+'="'+base+rest+'"');
  fs.writeFileSync(file,text);
 }}

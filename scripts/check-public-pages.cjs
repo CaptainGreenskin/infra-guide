@@ -3,6 +3,7 @@ const fs=require('fs'),path=require('path'),assert=require('assert'),vm=require(
 const dist=path.resolve(__dirname,'../dist');
 const xml=fs.readFileSync(path.join(dist,'sitemap.xml'),'utf8');
 const urls=[...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>new URL(m[1]));
+const canonicalBase=new URL('https://captaingreenskin.github.io/infra-guide/');
 assert.equal(urls.length,inventory.canonical);assert.equal(new Set(urls.map(u=>u.href)).size,inventory.canonical);
 const primaryOrder=['/outline/','/article/gpu-execution/','/article/linux-resource/','/article/database-index-locks/','/track/cloud/','/track/ai/','/track/agent/','/courses/','/labs/','/interview/'];
 const trialReturns=[],trialEarlyReturns=[];
@@ -17,23 +18,25 @@ function checkPrimaryOrder(html,route){
 }
 
 for(const url of urls){
- const file=path.join(dist,url.pathname,'index.html'),html=fs.readFileSync(file,'utf8');
- checkPrimaryOrder(html,url.pathname);
+ assert(url.origin===canonicalBase.origin&&url.pathname.startsWith(canonicalBase.pathname),'canonical URL must stay on the current GitHub Pages site: '+url.href);
+ const route='/'+url.pathname.slice(canonicalBase.pathname.length);
+ const file=path.join(dist,route,'index.html'),html=fs.readFileSync(file,'utf8');
+ checkPrimaryOrder(html,route);
  assert(html.includes('<link rel="canonical" href="'+url.href+'">'),url.pathname+': canonical');
  assert(/<h1[ >]/.test(html),url.pathname+': initial heading');
  assert(html.includes('property="og:title"')&&html.includes('property="og:description"'),url.pathname+': sharing metadata');
  assert(!/href="#\//.test(html),url.pathname+': fragment route remains');
  const ld=JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);assert.equal(ld.url,url.href);
- if(url.pathname.startsWith('/article/')){assert.equal(ld['@type'],'TechArticle');assert((html.match(/class="article-section(?:\s|")/g)||[]).length>=8);assert(html.includes('迁移练习'));assert(html.includes('data-download-note'))}
- if(/^\/(article|track)\//.test(url.pathname)){
+ if(route.startsWith('/article/')){assert.equal(ld['@type'],'TechArticle');assert((html.match(/class="article-section(?:\s|")/g)||[]).length>=8);assert(html.includes('迁移练习'));assert(html.includes('data-download-note'))}
+ if(/^\/(article|track)\//.test(route)){
   for(const [id,label] of [['transfer-practice','迁移练习'],['self-check','自我检验'],['references','参考资料']]){
-   const link='<a data-toc="'+id+'" href="'+url.pathname+'#'+id+'">'+label+'</a>';
+   const link='<a data-toc="'+id+'" href="'+route+'#'+id+'">'+label+'</a>';
    assert.equal(html.split(link).length-1,2,url.pathname+': both outlines link to '+label);
    assert.equal(html.split('id="'+id+'" tabindex="-1"').length-1,1,url.pathname+': one focusable target for '+label);
   }
  }
- for(const [,id] of html.matchAll(/href="\/about\/#reader-trial-questions-([^"]+)"/g))trialReturns.push([url.pathname,id]);
- for(const [,id] of html.matchAll(/href="\/about\/#reader-trial-quick-([^"]+)"/g))trialEarlyReturns.push([url.pathname,id]);
+ for(const [,id] of html.matchAll(/href="\/about\/#reader-trial-questions-([^"]+)"/g))trialReturns.push([route,id]);
+ for(const [,id] of html.matchAll(/href="\/about\/#reader-trial-quick-([^"]+)"/g))trialEarlyReturns.push([route,id]);
  for(const [,href] of html.matchAll(/(?:href|src)="([^"]+)"/g)){
    if(/^(https?:|data:|#)/.test(href))continue;
    const target=new URL(href,url.origin+'/').pathname;

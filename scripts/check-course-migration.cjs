@@ -140,7 +140,7 @@ assert(home.includes('<section class="track-grid" id="module-grid" aria-label="ä
 assert(!home.includes('class="module-grid"'),'the full catalog belongs to the outline');
 assert(!outline.includes('class="start-card"')&&!outline.includes('class="sample-paths"'));
 assert(!start.includes('class="start-card"')&&start.includes('noindex,follow'));
-assert(start.includes('<link rel="canonical" href="https://cloud-infra-guide-llh.tautagave4.chatgpt.site/">'));
+assert(start.includes('<link rel="canonical" href="https://captaingreenskin.github.io/infra-guide/">'));
 assert(!read('dist/sitemap.xml').includes('/start/</loc>'),'alias must not compete with the home page');
 const about=read('dist/about/index.html');
 for(const[track,label]of [['cloud','Cloud'],['ai','AI'],['agent','Agent']]){

@@ -7,3 +7,6 @@ runs/
 .pages/
 
 .tmp-check.log
+
+# Production is GitHub Pages; do not restore the retired Sites binding.
+.openai/hosting.json

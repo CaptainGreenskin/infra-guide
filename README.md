@@ -5,7 +5,7 @@
 > **唯一官方在线站点（GitHub Pages 自动部署）**：
 > - 中文版：[https://captaingreenskin.github.io/infra-guide/](https://captaingreenskin.github.io/infra-guide/) · [六层全栈大纲（99 章）](https://captaingreenskin.github.io/infra-guide/outline/) · [16:9 动画剧场（126 幕）](https://captaingreenskin.github.io/infra-guide/courses/) · [7 条岗位路线](https://captaingreenskin.github.io/infra-guide/roadmap/) · [实战实验室（199 项）](https://captaingreenskin.github.io/infra-guide/labs/) · [面试题库（110 题）](https://captaingreenskin.github.io/infra-guide/interview/)
 > - English Edition: [https://captaingreenskin.github.io/infra-guide/?lang=en](https://captaingreenskin.github.io/infra-guide/?lang=en) · [Full-Stack 6-Layer Curriculum](https://captaingreenskin.github.io/infra-guide/outline/?lang=en) · [16:9 Animated Studio](https://captaingreenskin.github.io/infra-guide/courses/?lang=en)
-> - *注：仓库路径与公开 URL 保持 `/infra-guide/` 以确保全部历史外链 100% 兼容；早期静态测试域名 `chatgpt.site`（66 章历史快照）已停用，不再作为发布目标，请以 GitHub Pages 主站为准。*
+> - *仓库路径与公开 URL 保持 `/infra-guide/`，继续兼容历史外链。早期 `chatgpt.site` 只保存 66 章旧快照，已关闭公开访问，所有者仍可能看到该快照。当前代码库已删除旧 Sites 托管绑定，规范网址、分享链接与自动发布均以 GitHub Pages 为准；旧托管快照的永久删除需在原平台单独完成。*
 
 **16:9 暗色宽屏图解剧场（`/courses/`）** 覆盖四套课程：第一季 **18 节**入门核心课（72 步）、第二季 **12 节**系统进阶课（48 步）、第三季 **66 节**生产精讲课（264 步，完整覆盖芯片互连、内核异步 I/O、AI Data、万卡容错、PD 分离与强化学习后训练）与 **30 幕**全景串讲课（74 步），合计 **126 幕、458 个分步动态图解**，配备 **102 条同步配音音轨（1,792 个对齐节拍）** 与中英双语字幕切换，支持 `?mode=instructor` 讲师提词栏、`H` 纯净录制模式、跨幕断点续播与一键跳回对应原文章节。
 
