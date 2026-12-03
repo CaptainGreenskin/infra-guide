@@ -369,7 +369,7 @@
           {
             id: 'S04', title: '全站基础设施技术全景图',
             lead: '把 Cloud、AI 与 Agent 放进同一张五层架构与横切观测图里，找准每个工具的位置。',
-            reading: { href: '/outline/', label: '继续读：全站 82 章完整知识地图' },
+            reading: { href: '/outline/', label: '继续读：全站 99 章完整知识地图' },
             evidence: { kind: '机制说明', text: '对应全站 Cloud（C1–C9）、AI（A1–A3）、Agent（G1–G10）与实战（S1–S3）的职责分层。' },
             question: '为什么最底下必须画一条贯穿各层的指标、日志与链路追踪（Trace）横线？',
             answer: '因为一次变慢或失败可能发生在网络、容器、引擎、算子或工具任意一层，必须用同一请求标识跨层对账。',
@@ -720,8 +720,8 @@
             ]
           },
           {
-            id: 'S30', title: '从全景图回到 82 章深度学习',
-            lead: '30 幕帮你立住全局骨架；接下来按专题动画课、82 章白话原文与本地可复跑实验继续深挖。',
+            id: 'S30', title: '从全景图回到 99 章深度学习',
+            lead: '30 幕帮你立住全局骨架；接下来按专题动画课、99 章双语原文与本地可复跑实验继续深挖。',
             reading: { href: '/roadmap/', label: '继续读：按岗位路线与实验深入' },
             evidence: { kind: '机制说明', text: '全部章节正文与本地可运行实验保持开源可核对，涵盖 Linux/Docker/K8s、PyTorch/CUDA/vLLM 与 MCP/LangGraph。' },
             question: '看完这 30 幕全景总览后，接下来怎样按自己的目标继续深入最有效？',

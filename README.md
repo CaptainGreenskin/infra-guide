@@ -1,20 +1,32 @@
-# InfraGuide
+# InfraAtlas（`infra-guide`）— 现代计算机系统与智能基础设施全栈指南
 
-面向中文初学者和面试准备者的基础设施课程。全站 82 章，包含 Cloud、AI、Agent 三条主线与 3 章综合实战。
+面向工程师、系统研发与架构面试准备者的**六层全栈计算机系统、AI Data、大模型训推强化与智能体基础设施**开源教材。全站共 **99 章、838 节**，提供**原生中英双语（`中文 | EN`）**无缝切换、**99 台双层交互推演沙盘**、**12 类实时工程算账器**、**110 道高频系统设计问答与盲测闪卡**，以及 **199 项可核对实验任务（154 个独立源码 ZIP 包）**。
 
-[在线阅读](https://captaingreenskin.github.io/infra-guide/) · [动画图解课](https://captaingreenskin.github.io/infra-guide/courses/) · [学习大纲](https://captaingreenskin.github.io/infra-guide/outline/) · [岗位路线](https://captaingreenskin.github.io/infra-guide/roadmap/) · [实验室](https://captaingreenskin.github.io/infra-guide/labs/)
+> **唯一官方在线站点（GitHub Pages 自动部署）**：
+> - 中文版：[https://captaingreenskin.github.io/infra-guide/](https://captaingreenskin.github.io/infra-guide/) · [六层全栈大纲（99 章）](https://captaingreenskin.github.io/infra-guide/outline/) · [16:9 动画剧场（126 幕）](https://captaingreenskin.github.io/infra-guide/courses/) · [7 条岗位路线](https://captaingreenskin.github.io/infra-guide/roadmap/) · [实战实验室（199 项）](https://captaingreenskin.github.io/infra-guide/labs/) · [面试题库（110 题）](https://captaingreenskin.github.io/infra-guide/interview/)
+> - English Edition: [https://captaingreenskin.github.io/infra-guide/?lang=en](https://captaingreenskin.github.io/infra-guide/?lang=en) · [Full-Stack 6-Layer Curriculum](https://captaingreenskin.github.io/infra-guide/outline/?lang=en) · [16:9 Animated Studio](https://captaingreenskin.github.io/infra-guide/courses/?lang=en)
+> - *注：仓库路径与公开 URL 保持 `/infra-guide/` 以确保全部历史外链 100% 兼容；早期静态测试域名 `chatgpt.site`（66 章历史快照）已停用，不再作为发布目标，请以 GitHub Pages 主站为准。*
 
-16:9 暗色宽屏图解舞台覆盖四套课程：第一季 18 节专题课（72 步）、第二季 12 节进阶机制课（48 步）、第三季 22 节生产精讲课（88 步，含强化学习与推理后训练专题）与 30 幕全景总览课（74 步），合计 82 幕、282 个分步图解。支持同步单行中文字幕、`?mode=instructor` 讲师提词栏、`H` 纯净录制模式、手动/自动播放与无脚本文字讲义，每课直达对应正文与可复跑实验。
+**16:9 暗色宽屏图解剧场（`/courses/`）** 覆盖四套课程：第一季 **18 节**入门核心课（72 步）、第二季 **12 节**系统进阶课（48 步）、第三季 **66 节**生产精讲课（264 步，完整覆盖芯片互连、内核异步 I/O、AI Data、万卡容错、PD 分离与强化学习后训练）与 **30 幕**全景串讲课（74 步），合计 **126 幕、458 个分步动态图解**，配备 **102 条同步配音音轨（1,792 个对齐节拍）** 与中英双语字幕切换，支持 `?mode=instructor` 讲师提词栏、`H` 纯净录制模式、跨幕断点续播与一键跳回对应原文章节。
 
-## 学什么
+## 六层全栈知识体系（01 芯片互连 → 06 智能体系统 · 共 99 章）
 
-| 方向 | 从哪读起 | 接着学什么 |
+| 层级 | 核心子域（共 26 个子域） | 代表入口与核心专题 |
 | --- | --- | --- |
-| Cloud Infra | [从一次订单请求读起](https://captaingreenskin.github.io/infra-guide/track/cloud/) | 虚拟化、网络、存储与数据库、Kubernetes、Serverless、IaC/GitOps、安全、容量与 SRE |
-| AI Infra | [从一句话怎样变成模型输入读起](https://captaingreenskin.github.io/infra-guide/track/ai/) | Transformer、GPU 与算子、分布式训练、作业调度、推理与发布、强化学习与推理后训练（RLHF / PPO / DPO / GRPO / HybridEngine / RLVR） |
-| Agent Infra | [从一次工具调用怎样完成任务读起](https://captaingreenskin.github.io/infra-guide/track/agent/) | 工具契约、权限、状态与恢复、上下文、检索、评估、沙箱与 Kairo 接入验收 |
+| **01 · 硬件体系与智算互连（6 章）** | `H1` CPU 超标量/Cache/NUMA/CXL · `H2` GPU SIMT/TPU 脉动阵列/Roofline · `H3` PCIe/NVMe 闪存物理层 · `H4` NVLink 超节点与 IB/RoCEv2 无损光网 | [A1.7 GPU 执行与存储层次](https://captaingreenskin.github.io/infra-guide/article/gpu-execution/) · [H1.1 CPU 缓存一致性与 CXL](https://captaingreenskin.github.io/infra-guide/article/cpu-cache-numa-cxl/) · [H4.1 NVLink 与 RoCEv2](https://captaingreenskin.github.io/infra-guide/article/nvlink-rdma-fabric/) |
+| **02 · 操作系统与网络内核（8 章）** | `S1` 进程调度/Cgroup/虚拟内存 OOM · `S2` 并发锁与线程池背压 · `S3` VPC/TCP/epoll/`io_uring` 双环零拷贝与 `eBPF` · `S4` 分布式时钟与租约 | [P0.1 进程与资源等待](https://captaingreenskin.github.io/infra-guide/article/linux-resource/) · [P0.4 io_uring 与 eBPF](https://captaingreenskin.github.io/infra-guide/article/io-uring-ebpf/) |
+| **03 · 数据系统与 AI Data（16 章）** | `D1–D3` B+Tree/MVCC/WAL、LSM 列存、Raft 法定多数派、缓存一致性与 HNSW/DiskANN 混合向量检索 · `D4–D6` PB 级多模态清洗 MinHash 去重、Lance/Parquet 序列装箱、合成轨迹与 Ray 数据飞轮 | [C3.2 索引、MVCC 与锁](https://captaingreenskin.github.io/infra-guide/article/database-index-locks/) · [D4.1 PB 级语料清洗与防污染](https://captaingreenskin.github.io/infra-guide/article/ai-data-curation-dedup/) · [C3.6 混合向量检索](https://captaingreenskin.github.io/infra-guide/article/vector-hybrid-search/) |
+| **04 · 云原生与可靠性工程（21 章）** | `N1` 虚拟化、容器与 Firecracker 微虚拟机快照 · `N2` Kubernetes 控制面、调度与 CNI/探针 · `N3` Serverless、Terraform 状态锁、GitOps 与零信任 IAM · `N4` 多窗口 SLO 燃烧率与多可用区 `N-1` 容灾 | [Cloud 主线入口](https://captaingreenskin.github.io/infra-guide/track/cloud/) · [C1.4 Firecracker 微虚机](https://captaingreenskin.github.io/infra-guide/article/firecracker-microvm/) · [C9.1 SLI、SLO 与燃烧率](https://captaingreenskin.github.io/infra-guide/article/slo/) |
+| **05 · 大模型系统与训推强化（33 章）** | `M1` Transformer/RoPE/自动微分账本 · `M2` FlashAttention 片上 SRAM 分块与算子剖析 · `M3` 万卡 3D 并行（DP/TP/PP/ZeRO/FSDP）、集合通信与 Goodput 自愈 · `M4` PagedAttention、PD 分离、量化、MoE、投机解码与前缀网关 · `M5` 强化学习后训练（PPO/DPO/GRPO、训推共卡睡眠唤醒与判题沙箱） | [AI 主线入口](https://captaingreenskin.github.io/infra-guide/track/ai/) · [A1.9 FlashAttention 推导](https://captaingreenskin.github.io/infra-guide/article/flash-attention-io/) · [A2.10 万卡容错与 Goodput](https://captaingreenskin.github.io/infra-guide/article/megascale-goodput/) · [A3.10 强化后训练全景](https://captaingreenskin.github.io/infra-guide/article/rl-post-training/) |
+| **06 · 智能体系统与演进（15 章）** | `G1` 主循环完成门禁与 MCP 协议 · `G2` 保缓存双网关（`search_tools` / `execute_tool`）、最小权限与安全沙箱 · `G3` 状态分层与成对上下文压缩 · `G4` 幂等回执、崩溃恢复、持久工作流与子代理/浏览器编排 · `G5` 前置位图权限检索、轨迹追踪与四元组 `Pass^k` 验收 | [Agent 主线入口](https://captaingreenskin.github.io/infra-guide/track/agent/) · [G2.2 工具双网关与保缓存协议](https://captaingreenskin.github.io/infra-guide/article/tool-gateway-discovery/) · [G4 幂等回执与崩溃恢复](https://captaingreenskin.github.io/infra-guide/article/agent-recovery/) |
 
-方向入口直接打开第一章。想看全貌，先沿 14 张领域关系图认清对象，再读知识点和实验。每份实验标明运行环境、预期结果和已有证据。准备面试可以从 7 条岗位路线中选一条，按先修顺序读到对应实战。
+各层既可从顶栏直达独立切入（学大模型无需先啃完云原生，学智能体无需先配多卡训练），也可通过 **14 张领域概念关系图**、**7 条工程岗位路线** 与每章侧边栏的 **跨层底座联动跳读标签** 贯通上下游。
+
+### 原生中英双语支持（Bilingual Edition · `中文 | EN`）
+
+点击顶栏右上角 `中文 | EN` 按钮（或任意 URL 附带 `?lang=en`）即可在全站 **140 个独立路由** 间无损切换：
+- **99 章 838 节全量英文技术专著版**：全部 2,514 段遵循“物理瓶颈 → 机制与定量账本 → 生产护栏”三幕式系统工程英文撰写，配齐中英核心术语表与 60 秒英文 System Design 口述表达卡；
+- **全套交互控件双语化**：99 台双层沙盘、12 类实时算账器、198 道情境诊断题、423 条六层术语词典弹窗、容量延迟速算尺、110 题面试题库与闪卡、7 个限时模拟面试工作台、199 项实验卡片及 16:9 剧场均支持原生英文切换与 100% 切回中文还原。
 
 <details>
 <summary>历次内容修订与执行记录</summary>
@@ -138,7 +150,7 @@ python3 -m http.server 4173 --bind 127.0.0.1 --directory dist
 
 打开 [http://127.0.0.1:4173](http://127.0.0.1:4173)。`dist`也可以直接部署到支持目录`index.html`的静态托管服务。
 
-动画课的“播放课程”使用 `dist/course-audio/` 中的本地配音（52 节课各一条、全景总览按 6 章各一条，共 58 条 AAC 音轨，按 -16 LUFS 归一化）和 `timelines.json` 节拍表，字幕、图解步骤与音频时间对齐；音轨或节拍表缺失时退回浏览器朗读。修改课程口播后，先重新渲染课程视频，再导出网页音轨：
+动画课的“播放课程”使用 `dist/course-audio/` 中的本地配音（第一至三季 96 节课各一条、全景总览按 6 章各一条，共 **102 条 AAC 音轨 / 1,792 个同步节拍**，按 -16 LUFS 归一化）和 `timelines.json` 节拍表，字幕、图解步骤与音频时间对齐；切换 `EN` 模式或音轨缺失时自动调用浏览器 Web Speech 朗读。修改课程口播后，先重新渲染课程视频，再导出网页音轨：
 
 ```sh
 python3 scripts/export-course-web-audio.py   # 默认读取 ../../outputs/courses-video
@@ -153,7 +165,7 @@ python3 scripts/verify-course-playback.py              # Chrome 桌面 + WebKit 
 python3 scripts/verify-course-playback.py --browsers chrome
 ```
 
-它核对 36 条节拍表与播放器分句一致，并检查播放、拖动、倍速、换课/换章、预取、系统暂停、续播位置、完成标记与手机控制条；不代替人工试听和真机锁屏测试。拖动节拍需要服务器支持 HTTP Range；`python3 -m http.server` 不支持时，播放器会整段下载当前音轨后再定位。
+它核对 **102 条**节拍表与播放器分句一致，并检查播放、拖动、倍速、换课/换章、预取、系统暂停、续播位置、完成标记与手机控制条；不代替人工试听和真机锁屏测试。拖动节拍需要服务器支持 HTTP Range；`python3 -m http.server` 不支持时，播放器会整段下载当前音轨后再定位。
 
 ## 做一次实验
 
@@ -189,7 +201,7 @@ python dist/labs/ai-agent-systems/token_ddp.py
 | `dist/labs/` | 实验源码、下载包、执行记录 |
 | `scripts/` | 页面生成、内容检查与实验验证 |
 | `docs/` | 内容审阅与迭代记录 |
-| `dist/**/index.html` | 生成的123个页面（122个规范入口与1个旧入口兼容页）；由内容脚本重新生成 |
+| `dist/**/index.html` | 生成的 **140 个**独立静态页面（139 个规范路由与 1 个 `/start/` 兼容入口，另含独立的 `dist/courses/index.html` 剧场页，部署包共 141 个 HTML）；由 `scripts/render-pages.cjs` 统一生成 |
 
 修改正文后，用与 CI 相同的入口检查。`--pages` 另检查 GitHub 项目路径：
 

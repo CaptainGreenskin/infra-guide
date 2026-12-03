@@ -1,0 +1,3241 @@
+{
+  "reviewed_on": "2026-12-03",
+  "base_source_commit": "ce513efaf38eaa12663a7528aefc17f27b2a3beb",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE55_ZERO_LEAK_OUTLINE_PROBLEMS_MODULES_ABOUT_RESOURCES_2026-12-03.json": "4ab768d20f7894444749d01c0f3939b91e0de80edc112eea843c765ad2c66b8a"
+  },
+  "source_revisions": {
+    "README.md": {
+      "previous_sha256": "7eeb2b43ac71006500e29fbdee9fbd04e36db208d4b43e8692d67cf230972166",
+      "reviewed_sha256": "086f3bdc645be3d53895a67fc40d17e7cc1411ff69cc57b30aae2c17b6f66258",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/about/index.html": {
+      "previous_sha256": "87c57d6f33d5836d394b2a4eb08296c25411fa50e9c6c7e8846ca0e91c357b20",
+      "reviewed_sha256": "768d1df476a61ea57bb5774f2e7f318ae8d09d1d82c7a6e60dab2bfdef69cb86",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "d55ac722ff3bf5422568441ff551fa163b8e551cbc6ab839d51b5739d560cf3d",
+      "reviewed_sha256": "578fd1066d80eb7295393961c462c95c80a6aede250137511b7c0afbf331380c",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "d679643f515c978950fd64f60bed14db2636aabb57d505fcef2f297fd7722c92",
+      "reviewed_sha256": "53f7a5d05affae7d7b2eda5d38ef85af8bce2c5edc7241867efbdcb577fa2b73",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "c4899cdf693a746f8e2ac21e77c4d9b85d471748a4b630b6d9b39047119d3e66",
+      "reviewed_sha256": "9073b4f80828af781c1bb5454e166980a393de93b9877559d38cd1e2c751e326",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "b36d71a6a407bc75e56e22dea2a5caf01d89fee130ca5b78900a82cf2e76c8c5",
+      "reviewed_sha256": "3731ae31e4be4fb8999455145e7aa2f158ef7d4f658871abb9dec11a201b37be",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "f2821e6465c3bd2b4eb825fca7a009c0d8b0346e82562bea1a3811f204e6f54c",
+      "reviewed_sha256": "a9b8d2a56e4b2b0bcb2e057323cf401253840d31c0071c090e650807814c847a",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "41453e0f6daea1952376e30034c6e7bcf19a4ff4b223578973db98615d621e76",
+      "reviewed_sha256": "12bb0e9dd49c08183d653ae167820222f2183d946434b452dc062b08f6222358",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "ae55c6570c8b2b0c360f6f8d98b5185dd37d411b05b16a158d99007a9326714e",
+      "reviewed_sha256": "31666b8c4c199b242babbcfad7c136a2c2a8fd59df18beb47aae6653ff08fd3c",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "8fc7bce794c0f1f4027557af1dd5ea4d7564c28afaa30af6a9f9c52361047bbe",
+      "reviewed_sha256": "2f03f86065a84cf66036f694af5c5808a3e6859e472f7041573d21dadeeb75df",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "093136c751d9cda44374ec48347246add3b45f16fa4a91e5bf7708d2b82c72ec",
+      "reviewed_sha256": "bb4ddb2b4ccb0a83ef10dd8cc43a5431a829e71dd20381ad029c2388a77c154f",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "3ba8918b538a199f64833b00cfa5d51ec3c1d38ee417632b9e9477064c024269",
+      "reviewed_sha256": "75cfc9c84387094bd812f07deba3a7c634599167b167072ea695ed4bb8f1b681",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "3f9f1a60925a6d5afdd4cbaca88be0bee87f0f52a68cebbf848c79160c7ad95f",
+      "reviewed_sha256": "b844491792de8822233bcc9a19de2321a616d9b3dccc6bf3065d85ac82819654",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "1f9ca66e04a5b258cfdc331126f29e6b9e10e9ba9c1038940cf8ad0535163190",
+      "reviewed_sha256": "7f680487f13a690e41411383b2ed4e104a79bd8d397951d03d98ab93d16b1193",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "1c191092485a48bb1ec1b93eb067baf4d0637549a4ba4270affb152357b5d09c",
+      "reviewed_sha256": "acaae8ed488415bea97a2e972025a5c7d7e4ae2de4a407dce09f2bc519726882",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "2b528d68a18ad8f9955655869401b35a8fadaef6ef8a04bf7717946ad2fa1d85",
+      "reviewed_sha256": "910873be35118f99a7d43c337c1b22fa7277fca372f1b285fbf3eea90c2a1719",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "7ee363e2e4a524be3a15d145229733b3f6cddbfe4db11d6a51c0c6f87f8114ae",
+      "reviewed_sha256": "f34bd627e3d3a320920ee997d61fd4268dc82b1f63363b3c34b2c66756a05fca",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "f0883e9b5293fb9804d49a55d9c72e8c9859e4487946efb36683f5529a9c66f6",
+      "reviewed_sha256": "908635bb36137d4437dc5817df1d18048686fb16f6a2d3d4a3178ef8e69d1185",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "8274bae57a0722d25f60d3cb1358f1a73b54d18e98fd063058330017968b61c5",
+      "reviewed_sha256": "961be75252737566ca9bba50bc6fe826a3dbba53f45ceb2751baa36cdd8cfedb",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "ec8ad1c4419e6384647b31dff3649e72951f08208fd838d219e6a14c5e9865af",
+      "reviewed_sha256": "2115903d83fd483c7cba9254b590022ba27d9cbde13484b84f207d1b7147a3ca",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "c53c0141da5b66bbd3a00f7773d907ae463e93c1fc0c902f20ff671fa762f9b4",
+      "reviewed_sha256": "b6a9134f929c1cb97967eac13823ab2ad31dc2fe9172f24b3ad86f09900674b3",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "434bf83a2cb1f1555b4f3187e9c00e0232b65074e2fba2170d92e0914c791a2c",
+      "reviewed_sha256": "09e1e7a3ee51e55c4b8556398b2b81c0218514d9e7ac8d30d2cd643f30663847",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "40878af97b44b8324a7932a373914961b06c8bede8576fdb76874c767d0d948a",
+      "reviewed_sha256": "e9256a08a82f475a822ff50b4975dfc1b76ad85195ae41e4177548244a822722",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "c1ad5771d35a87ae7eabacdb7f4cfbef739cc6ded155c7b54a968b3d46047803",
+      "reviewed_sha256": "0f68c88018addc5e897c2607ca5f3847f58a0c8fc45288ce036a7d0ab344c786",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "f3fe64291b6da24b83eb8db044a1026a67af70214aa47e7b531788a108e96318",
+      "reviewed_sha256": "4210b3fa848dd1a2363755c8f3de3a3c9cb4f70b060951bf12513c88166450d3",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "5ec44afe4174ce12343ea86845becf619fcae82f386eb7eb81d0b601b991304b",
+      "reviewed_sha256": "6e6b7ab2000e72d6b00d7537279ed71937e37004a2745fffff0ba43aa2a2e70e",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "8851b8f0b9ec54c3c6bc15af3643e0583d7600a7ef1509f393cba15d233ae097",
+      "reviewed_sha256": "4905b45cf46dc28d371b6daa713486e1551e659e6fd6bd44a463700e1740f674",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "36eb14ffa645975b6e611d2b363df27b7ba0987f2f0f8b26e7922622076c0209",
+      "reviewed_sha256": "ca183c9ab0c71904befba2a403906ed56a307bfb5ff8c74a8093ca9829677be1",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "5e7197617c9c6c27c4059feb2296a7375f31ceaf5c3757723c3639579c720ea3",
+      "reviewed_sha256": "1b8c46c3b5f55e67dad804829b6db640820a848454062f55cbb99bf2a8763df2",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "95999d5e41f05755c4346bbb9476b44fcfc84d9811b459c973202c61e67f05a9",
+      "reviewed_sha256": "fab0da333ff1cacf1a4b9c476745833ebf6590e978bd2c1a3288f6ea5f58e159",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "f6cca78d0eac9b91c5b6cf1d17a0b8ecc0ad08ab8566a44631c4641872f81abb",
+      "reviewed_sha256": "d531e92f29000390f548ab2e6ee106763439dafc70b7dc312623a7c16cf1e05e",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "80ee2188b7dab8ef17fa33d4a7e75f1d25c4b517643a412bda8aa4c378f1a2ad",
+      "reviewed_sha256": "7bc57b26cae585078569f82ea8c09ed9f417250213469523e471fbd449054f1a",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "750f5a2ec105ef82472d577ba183de8bbd7ae20a6a32a538293973d5e97b4df1",
+      "reviewed_sha256": "26b2aaeb1dca7b237a258db57b4a05a1b4657a4e701c5681252c068a88b643df",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "246b52419f9384b0874d55032540c67b026c742736d262834b540aeebd729b64",
+      "reviewed_sha256": "4c120a9353d2b9b769358ba58db82410fef9124957c2a7c036f6766c48501af3",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "a098883e40edc2e6bf7b2d976f5d1a02d5bc2112ba3d879479c00f8718857026",
+      "reviewed_sha256": "7455a14b1ed454144926774fd30797605875234a2653f50819f6f940a6fc2aa5",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "cb4b167e789abc68daa9bcf4123e906f26925e06e690b3502d8964a9ca615e19",
+      "reviewed_sha256": "b885fef03946652ac3460f4d609016012a04da95728b776fe4005fd8bf2fc31e",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "68cb5d0f535c858e624dd287c53d033d2880878305fc2e1445a7fba226ad231b",
+      "reviewed_sha256": "db03269fc6d2a13fcd4626f940345d5aafa07bc2060486b673290d620baa3da5",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "748d6438ab9b882ca85953f9dd37a65874d8405d64a2e1f7462671bddc520152",
+      "reviewed_sha256": "c8dc2d069ea93ba4b1a74ce54da3d48e7873cdda6b2386553b2db067f1be61b8",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "ca8dd44600accd3384f52c4e0ba68c1c899d5c5674fc3a0f450e6ae8d70925fb",
+      "reviewed_sha256": "6a0b5c1ebc423460d659b1c33b03027434584ae49bdec592d96e9a8a68485f7d",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "76610e9d7c718debddbbd683550fb7b75152b7395de311840cf42aaaa793b13a",
+      "reviewed_sha256": "cd3e041cd833372cfec01829b41b1258e586aafb1f08a3b03f08273dbd672597",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "907e2eae40a237a268fa308b06c5be8ee721d6b7e7152e2a8a04d284bdae2a07",
+      "reviewed_sha256": "fe208a6d8822ed7c549a68dfea7ed534c67c856b67b99eaf80a97dab14641fcc",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "2491cd582c36d52e9da5ecca1dd817ad01a15c47f0098517e4a6dcc4396700a1",
+      "reviewed_sha256": "a69eab694537e2923d781db55e9f20e9588482fdb149f709838d2805e1a5881f",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "a5cffb63e8e0172d42a14571d7a3834b5a804978ed34dca278a4919d1755d30a",
+      "reviewed_sha256": "204af3f11a00befbc56ff67f6ada58cd03673cc7d86f9cdd89317443bb257063",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "f083ddde6f262630386f5899fe03e0a7457ed731fcfecfaea21dbf32e0e37b38",
+      "reviewed_sha256": "c4b5c1257e431c989d9c5221ffde3079993742e072ddacc22ace6cb3412e6012",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "38e89a46d4f09e9e25e240b1f105cf95c760701e4efe9c0798ece0beeb9a3d95",
+      "reviewed_sha256": "c48a54bea4a0e428e494be3c4c01479af8795705b6890dec6cfa8e283f151286",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "7c2cf7479e45546ccbb06d1ec59fccfa7219986f4905b8555c7a43354f86ae3c",
+      "reviewed_sha256": "648247e9b27e4fa274e4c5ddf6f0c91e15104d110e47b3a7b4eabb612ece8b37",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "7e297fca9d947d74f5ae0345a646bc8401793ec1e4f605e6073f06ea0ebe1b4d",
+      "reviewed_sha256": "3c10d9c20ba911aeda6689c10dab55eada7bac7c2d303ac2d05953f0cf0b94c0",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "ad65c860c87881ac9e3e20e33d5f9efffdd39f874419feef6397cb3a2c2757e4",
+      "reviewed_sha256": "01a6929e85e13afe045ffb1b40fd753c91943c1601855259c434cb67b7fc3995",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "ba41a10c50ca7c05d62bc9c2d933bddf379c216b75b30bed157db7bdc494dc52",
+      "reviewed_sha256": "937c6a86b31eb4318112d45841d5fdeff92144b23e6ad21d4302264479ae6429",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "b300b253c42765d312b072cd07e78635a66823eef5e7a0afc5730c913d9c7c1b",
+      "reviewed_sha256": "3353aeea49dba93cbe80d1907f1985adaff6d4f9d96d3573df42c25d0c7a2152",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "f95b6397b48e6c2a92616a7656b6b8ea3dab2613fe04de4c7432a6bb12d213c3",
+      "reviewed_sha256": "56045d4a5f49129066eb985d0021a1285d9d23b1ca48943cd36d88502cb7a6f8",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "d78ec6345bbf52af928e4c32d6ea99e37d3fec897020094c66a6dd1b97cbbe2e",
+      "reviewed_sha256": "59b4d633691b92ad01493adea6d8d556c77d4ae9f40ed8c71c67d16522591f43",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "493be4ecef4cabca250c7e623fbe912ebc7591725d8e57a61276e693a8611425",
+      "reviewed_sha256": "62ccd7280a46eb8e3222288d0d5a1237565e93df8f60d4bc8d15a3a3ec872c49",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "c32a428ad89c8d5f8e66c82bd0efad8b68b04c39bf3873516800ec21dfb21287",
+      "reviewed_sha256": "80d5fb37647d29969f5e321a02734a69edae4d86d875c5e40809f64e1508df00",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "9288db725a69bc14ecdafee1b4682f13b23aec65e186228b105efddabd950546",
+      "reviewed_sha256": "30e7064a3047ed648ddc1f4b244b2bb5bc24a29ca9c06290688a48e180da853c",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "f37f947fdaa25617980b4b69abf382eb8a044cbd0d61669469533026257fe27c",
+      "reviewed_sha256": "f1736a078cc63b7d3d93dc333b90370960efb0be8c328497bfb4eaaad6e18052",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "4e6a6e62d0b1b5f09e236cbe03689b395e0e57d92e7ebaff4a1541c676cdeb52",
+      "reviewed_sha256": "7530d1eeaf95b7c9c6a09710c42f00e57c8c1e0316752417f6f4cfd4bf256dc9",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "ca5d72b8bedc4af74a574eb88833cfc8efdf0c5998ea711ce1fd15779feb3a74",
+      "reviewed_sha256": "078c6e2c1e139659cc65619b8c24361b1acb72def1aa6e49d6a475dbf50075de",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "736e7ce79e7b8de3a0f87e6982088e555d77664cac2da15e35b170ca4a6c93a9",
+      "reviewed_sha256": "c76e54859d794ab2f51afae27ddd6179d106f81932ec21130b6a55b0f42927f7",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "2fe7a59d2cd0e7f7cd5fbcc0740c71d29be1aa58c6bd82430c346cd4a52289d7",
+      "reviewed_sha256": "1a96fac01a789184e1f619f6cc7a82d33b43c9d7939794135eaba1a3200a16e2",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "287f312309897d1c46b55653f11a3f5ce8106d094a9a20bce9f793a0d0892602",
+      "reviewed_sha256": "5c774b00494dbef0b0469713f0dde979bbb418022a77fb7389064e340d87064a",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "4627e3b6cca365586fe8632f75466d97cb08dda6d95bef1d257f6cbd3c4c53de",
+      "reviewed_sha256": "b2087dd0d3ee30bd8d7e2082fd7c7f32389d36503ff0f0ea708c0956b0a0c183",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "259ffe94aea128f36110faab58eddfd31153ba23e1b7dd4bcabaa9ae86e354d6",
+      "reviewed_sha256": "c9fa0fd811995363c7f7fd1544fd63eeb937a31baefb995dbafc8fc382a2c9ae",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "2d41f3e303c65e49806d14b72076db2a8c0707adf57a204ce63624ccd4861435",
+      "reviewed_sha256": "f0f819f208d2f19a028ca22bd3917f80f44f2a2803aaaa93690d83bcb6344bde",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "e467f280521e231609db51ccc1d66f73bcf639d648a4e23487b79250a27c0c63",
+      "reviewed_sha256": "c1fc57e498396c2c2eb814ad1a300fc0bb0fbc4e0d97ee4c0a7e13c2010e08ee",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "c11257438f6de5069f214c6a0c2aa2c6e06da1e3104546533431fcaa750a6eb9",
+      "reviewed_sha256": "f69f282f21bb6593bd0da4e47ae607a60edb4da80e3c17ca11d0ab3c0f321c18",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "df70e2d21deb9e4767405956c68dd57b08f4a57d59501eebe5ee7a907e84e7d1",
+      "reviewed_sha256": "5b7b0a5145f978a21ea0bce731cb87473bcd87692654fba69da945c478000b1c",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "f42ee1dff3d1074d525d6d2ea3730c79f059293b50788e68aeb8c7923d7adfad",
+      "reviewed_sha256": "dea0d24f47d8b6bdd04f40505ad901766578567e2b66a671885a208bb73dff8a",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "d508f56e92e19f7f329975d98afd35722ff19284c8fa4f5ca706e364de5fe89b",
+      "reviewed_sha256": "86e1ab2418254eb10d32cdf1895b07e2187d9b4329959fdf3c97dba4cd3353ea",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "9d32f21621bfe322a5abb44ce98542182a9906741bbe7986929a7a74166a0497",
+      "reviewed_sha256": "4fe1b97c0b2236a37040e822723b4469ca48616cb040042f446bcbd4a1e10abf",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "d7d356757877d8215f8da2c819e9e6d8e6380951b5e7a4e82b65699e6418747e",
+      "reviewed_sha256": "2175e33cfb123d8099a7ee4e97426731d4854ca0c8cc6259d80a7aa480f9ed1f",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "27f52018b26d11de6707e0106602b0e825b3ed8b64a5f854c1f82c651ffd78f5",
+      "reviewed_sha256": "bf337dd93acbbe6a9fa66521cbab4d6efab50eade56429dd5b7595e03fed1610",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "8cf0e569c1d76aa5cc702a42aeebf5fbaeafaee2864263c8da764da526f45cb8",
+      "reviewed_sha256": "4b237fece219e779a6beddee16fa8cc306a139333ccab243c5f5183fe73a346a",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "094357c77c100e4d497643776bccc35344eefabea6f3a6a8ce2a997e5c50c3df",
+      "reviewed_sha256": "2c15c3c584ea9d6b3ab9d6495f066eff41a876c7c01b4cb9048e7f60ac7f565c",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "0367ed9a8cfd9034df77e14d9af8e16c523eb9c803edcea572e3e436fb0e5720",
+      "reviewed_sha256": "3f3f73b3413599323cf16901edfba1825c01bcbefbd67296c15b455e08807f6b",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "91922e0f08c5872f5e5acdeda84b988a1fc627131b24298a2057ff2c05845f80",
+      "reviewed_sha256": "7dc41b4ab305675cd377d2461f3252528e2550af190cc9400f76085202b75ef0",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "66ba41e1af5f8537ef050b4f767956acd9759aab57fbf57bf632da65281030ea",
+      "reviewed_sha256": "854da21618f777b76fecfa9c59a6ce51236cd4c54b008162c80942dd346393b7",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "9e1adfa00121b5af74d77e52288a5dabec667aeff0f481c905201c9e415bb143",
+      "reviewed_sha256": "1aaec6e9cfa70484bbe42ecf3bf04ab685f6c5b89d41ea1322fca422acd65bf9",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "ae6d1a7d39ef3239c91079a1e1078b338b547a4df5f7a7071ea304404d05a930",
+      "reviewed_sha256": "142b9aabb7038e12b8fc40b4c775df9c50dd493fd780ede02e3e50a55621d846",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "49272e6e5eacb1c5d28a9cf656257f40d70afcaa89b3776ea8f18a40a2c3cfbb",
+      "reviewed_sha256": "dc9b42d74442da6ef115c4ee0543e117e99c73c62abcab02aaa8e98a624b5518",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "4b76327534554a73decb4e3fdf9da6a08f66867ab932366cde1cf54e39598a5f",
+      "reviewed_sha256": "6d20d3051462b89a93cf16841371dfc428db6d83cfbe1c422be531ed52b7e6f4",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "99fba03fd3ff873ee37a223a313358cac404baa2c6576b93c2051c0adb33710a",
+      "reviewed_sha256": "cfbc8ef06aa457913ed8283660d69e1085ba106ed6e60581e950c618ab376579",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "a6c43f64a970a6000bbbc93b93340bd5c6407fe24aaeb8f66c7d94cd03989331",
+      "reviewed_sha256": "52137b1438e09e913775542df393d25720ac5e29438c14f46a8b57be7ab5c4a7",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "917a4d86e4f8ae2de0803238acdcf0a44331a73b3c36bd2b373de96e17cd91fd",
+      "reviewed_sha256": "d4d49405e6d10067843c44b4db41bb21e86e6bbd1b5525c7ea294396f8d2a6ba",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "750cbee1a9ad911dfedd5c2ffbe0fe0756c0c96424bb0973bc336deca7afd4b5",
+      "reviewed_sha256": "e5bfa17a60bd7552c5b902bb46ec3f0ab313057bb554bbb8dcebd9ecba287d04",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "c30348e9008198eee18f4f344e849ffadd05bebc59f4ffbdc1e37936a68a1b98",
+      "reviewed_sha256": "3bd018b570f575a40ca410ce37cc18e2ce2ccc538072e672bd64f5c8d66df5bf",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "cc86114da05d04217bcb527971435c4ef77ac31fcd6d7aa9e04a82ef54ca81cd",
+      "reviewed_sha256": "f6700f7026e854341832ea824a21a65c69956630d72d26c351e11c4eb758c409",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "22e06f0f6d9257b24979ef6f1fa080e767ce419ae17d63d0ebb9eacd975bca7e",
+      "reviewed_sha256": "dc6387e481b5982efe69238dcd0d307063fff7c77d4c5076acbe34a3cc7137dc",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "4e58bc331f7269cc08cad5f569d6ce71fb3dc3370e5927cda8585ef316db055f",
+      "reviewed_sha256": "89f01a4a56ae1c698d8cb85bc0ebb4e9332672c4989667735c78f99981fdaab9",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "11aac11fe0bda6007f34b90bd914277f680b23f4c47cc04f883c561b927360f2",
+      "reviewed_sha256": "dc16946e1a1b3f6223e8dec9aeaa31c37275119bf7c7262464ef177117679129",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "f56ab6021a93febfa1358ffcb0e6c681f5512242646bb91c24e47332025c4e34",
+      "reviewed_sha256": "feb9911f5455624a366dfabb126d7b0ae5a5709c023d43951ac3d8b664eabc31",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "da39ef907861c9d184615a1996852cd5145e9b22f1575753335b6825144b132c",
+      "reviewed_sha256": "78d05691dfeb256bbae0cfd5dea802658add2feef1b486a78620f569ef0dc082",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "737d4aab4ebc90625170264951d15e2f9a860e26baa65ed174255f481b8baa3d",
+      "reviewed_sha256": "3c0b67cc3712c8e0ddd092d320f4b7fbe8eb8427b952fc13d197698396c54064",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "a0118e2d0bae2517a337143c0e2ed622f932bcc154d149035f91327ece72c5f7",
+      "reviewed_sha256": "29db3ec02b0a23ce8dc45da0e641dbe2237ef7d7bb55547c19c0f9edd4a34032",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "b8b6f8274c8df8274d0b6d6c5a33fca881084e978c70bce225de63f1f6d8f355",
+      "reviewed_sha256": "5852241d8fb8a9ccba97795ab0886450c1fa990929e9870dbd5656754b2de711",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "31ad5dea390c9032e43d1919c9846a8fac959ab3848906daf4a8ed935dcab4e1",
+      "reviewed_sha256": "aa9ac910e6476d8d0b78d537b6aced885b4bbd339e12ac4405e101c2eb4726a5",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "33a11e5d22ddc8241345adacfe1e8f0045437410a06deb5b4866e7ededcbe72b",
+      "reviewed_sha256": "2d2f42a3ebdda1ab1e8e9c3a057d39cf42eab4f30e361917e271a7ed5f5ae06a",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "2fd7dde22d09651d4ade3e145481c8b0c9131ca998553aef6a2cc37376c54be3",
+      "reviewed_sha256": "3df7f0a88cf2036a90349dd118cc2032fbac648e34a5bda8cfee4c2f8480d891",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "5ac26b43eaa399884c5e86291f93a6929bdc988ecebb36fba7c69e814c01a8aa",
+      "reviewed_sha256": "d4d15a3115aec5b67190f686dcb74ab3c59b2144a6e65ed1ce0589f7717891a1",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "aa954080e3fcf6939fa8108b7d6f036aed6fa5e56614a877ca5d28c85b29da76",
+      "reviewed_sha256": "bf42d21b45be1a01fe643e183ca2b5264228338fc8bd905d25dada8e70c46192",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "907eb509a24f27e31707dd0acc2815fdb152f59e2861d04f44d7f7cabb899efa",
+      "reviewed_sha256": "38cecf6bf2bdff9306f432a80964dcda13e31615bd9f4496153e524ba4b66cd3",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/courses/course-data.js": {
+      "previous_sha256": "0c4d1d9b1812f18df042b408d81d4ae7f5797f5d81db4b66dc1055dd9468bad5",
+      "reviewed_sha256": "698a776104494a82b85f644f60f61cfcc712aee9e1465168a273c30d37ef0a87",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/courses/player.js": {
+      "previous_sha256": "79fe0217528361c786bdbf7d38504337fffd266189b0212cbedbafb9574e78c7",
+      "reviewed_sha256": "7c16e3eb2ab7d6853603da26ab4ea45df1709d17863336af65f8dbd95bd09fbd",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/index.html": {
+      "previous_sha256": "81fb1a4395132118a62d2726ffdb59ae5f1fb8293dff4329c267b8d7da93f712",
+      "reviewed_sha256": "253cdee66f01088a22d9e4b2125c2e0beec3f082f89487dfa201dd37c5b3ba74",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "c3eb3574f43d6181e804601a46407cee45cc25d7471b688cebdad5c6cfe509ff",
+      "reviewed_sha256": "6c9b18723bbc688a8a1d957ca083196141192bade1199cc4b59f3721869b5c21",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "a37848a29212de07de6996634346498079e58037f29de183bd428643ea78bc48",
+      "reviewed_sha256": "c37c79fcddc5ca15fcdb22f6bdec8bda2188b67fac7238d7ca78e2114699056d",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "1af6f8bed61bbd6fd5045af22254acb88aa92f2d9635b00b54025e60de522afa",
+      "reviewed_sha256": "809460bedb51acefba05dbe6d68289c08dc90da46c17f259a71cdb784710e60d",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "667f6ca512f9471836ba89f991585015e1a6ab26771ddad03f0a7dfd9a8c8b18",
+      "reviewed_sha256": "b592391f0b99348ad8e8cd018e61bbfb6939b823d089c9450e824fd781a6f5c0",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "df7dd718ce93b98d1da95a51ddb6efe1ece2dbbf0f054bd92b2bfce4e6f1566e",
+      "reviewed_sha256": "5ea152fb17052e0f6b8e5e89b9ff74182aec1dfc991b73fadba7728b7938cc2b",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "7f478e01eefb088174556f9f5a76bbc300cab416cfefc3f35a5e9585009cfde5",
+      "reviewed_sha256": "e686b77e8920851ac2efe9e699736b9fb53e6d90d73589e813cf00a24961f38c",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "0f974686b1cb7318d601eafbdeac3d6c177742ff7641f5583b233f970175fb79",
+      "reviewed_sha256": "55fca82cf2d9be0582c9febe49fff8139ec08b3aadd235a5fe9fee7ec0a06641",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "775d82fe3edf3d4d318dfa15c756e305291ba98818f161dab3106e735ce07085",
+      "reviewed_sha256": "b24283da80f5d15f4abf08c27d229c6c8667799f027f0efb1eadc02a3fc4d965",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "3896d33dc3a865d160450e92ffd11c139054f8a6b37fd1ae8fcae33365614bc4",
+      "reviewed_sha256": "f7340bf1a81896828739d3441386ee28d949deae30720a54e69321bfaee72e5a",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "b5b68efba867f9be728cba5e85cadbb77baea844f208c5b4ee95f2e7382eeb6e",
+      "reviewed_sha256": "820202008f3ea42bb56bab9f6df7f0077309aae9cc8049ce76b405e63a15f9b2",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "75031a03a69836883c5796bcb1c45fe4656cc2d9a9ffe027b264d7c717567ba7",
+      "reviewed_sha256": "1a753b6193ce18d839dab6b53c916ae04abaa72124685dba506229ec148da97d",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "a06dc70a78b30ce3320c9e28bc09630b7e440144c74ed3fda3bd79da51f772d9",
+      "reviewed_sha256": "51a383f631a72f02000629596a299b229d3e2b5be4a078a448c101ed5f9dcfd5",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "8691c120175e29e5722bf36dc49005b717812c915634662795e0279148b48169",
+      "reviewed_sha256": "ec2dd9a46e1cce223c9341ac2cc258a90e4ccee438ed79431a34210fb93a4312",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "6ab42e67a0664c30daee18dd6af54cbb541f157c2a543c7ef0f4dea9e2805165",
+      "reviewed_sha256": "b91b3ba561d693103de993217c440b33cbdeabd5c35f45aab4e546bb50423d6a",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "b07d15baf882713b2fe975db077e5b93ec83d9cf5264f11611caa4c261e25bdd",
+      "reviewed_sha256": "d8f7ff6b2cf1aa9bedc4a076a5dd9a17f64c954f6db6fb87f2a40123b39381ca",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "610e75df7279973a93a8caaa9d74d4182f7d1c918e2f87d592d177a30637364d",
+      "reviewed_sha256": "75e6cc445d5d9e1ee045c9af119dd2b7a8849c82556930189009cb4904a2481e",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "639519ab9078e8aac7edde787a0cf99e4276caacde0cd2669df49c080889dc81",
+      "reviewed_sha256": "0265fd5fc35471037148992dff723d0babf217a6f48b7effa513347937b9125f",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "b57d5d88a8b2804bb8e8b778bf2961a3c3d170409ef64d880cffd70075ca3a91",
+      "reviewed_sha256": "4e111e2b9ae5b3bbf8a8d0a0d77728296fc586e26ddc568d3619b37b53ea8761",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "0ec49590cd5944509ee582aa13b254a946475091230ea14de0d18edaf330cfd0",
+      "reviewed_sha256": "e3a1ab9a3dd63419dbc68f5eca3cc36893f3c2b92f06f1407b344c34980927cd",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "5ef422a38348b805182554beca59f4b8eee96be0448fe55c8e2482679faad0db",
+      "reviewed_sha256": "fc760e9202172a5e9edf66d764b6de9561f454dd1afb526c30df616111eb97a2",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "d8ffb24f62b9cd4d49a8ea0db303327c041e923bf1b234447e249bfaaee11a12",
+      "reviewed_sha256": "3b930bac3869b5b426b27e4b73c5979a3aeb1f243943abe55c0a9f7e3f460b11",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "f3ecbc7fe1297fbd4ce957c2c1d14dc9d09012247b03cdfe88f99a6efd88af73",
+      "reviewed_sha256": "d6101368bd53e53a752b9abf27807bc61394fdcee080c1bc516c31494629bcda",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "7d7f97f8558bfc80b7860d4451f74afac5d29a17f239d9ac476d3391ef1f009d",
+      "reviewed_sha256": "69ad489cc55c1e3885cb1c852df239620321eb9fc945afc3be1417ceafb6351d",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "cfd2bc6a89aa83ccf91abf045ffe51de7d65511c8a1a87b6da93e78729bc4206",
+      "reviewed_sha256": "d994ede8048e5ac1d60811518715b440106c85d61e58ebb2dfc8b68c6a38eb7a",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "7069925596b0a02fee7f3836c598206395f30b4432d1591f3296896194de3af1",
+      "reviewed_sha256": "e0add50a445aa17d7efa35665c61824396740635ffcdd9f126a1f648e8260dbe",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "105b616a01dfe93ba58db83503843493cd386998238912a29a5727e562f1a79a",
+      "reviewed_sha256": "60918d89f0c41931e14c466e4cf17316f50d09ff0d6a8ae838f74a477f251089",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "1fc811d7df5dca523873ad86afc62a7c8038f9246035ddf69fa79d2cc9ce4d71",
+      "reviewed_sha256": "6784b809542b28a35e9d567f4e18c8d3da8f9253516a376ec86108bdd17ec10c",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/reading-comfort.css": {
+      "previous_sha256": "d22dd4ae22f6022bb7ac7424776375d135cb9d9e011fbe89a587a126af36d169",
+      "reviewed_sha256": "699655f491313cdf185d42efacc364374bd53457b687f7d6f3e5b6db9ce6e08d",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "ad345c93e5b7ebe085ee2463b67cbf6d51c4ff8dd712eddcc07a1729b806859e",
+      "reviewed_sha256": "0041a559fb7a923bb1459361445f825ee54104995998e6689bf30f250496b2ba",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "092d119e0584f7532e4ac7e5553e7f06dd267dd5ffa5cea339e25c1a9ef8fa55",
+      "reviewed_sha256": "bc31697660e478f118a48dbedafa7f617db3239f1cde1b6daf987300c99f6105",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "3ae161e8b4139c46b57c1b4c8eebd3e3c765aa5e4bff6145e887236a15b27581",
+      "reviewed_sha256": "1e7957d7c6f7f2078a987d3092e8039fde420dddf48516f2f6872bba640e72bc",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "57aaeed88a4e36f3bc44445c2c57486a24e1b1b1d5984603c75088cbf3cc4041",
+      "reviewed_sha256": "cf4bec79fc0ecf82a3c50cf4e2d56fd1968d532a2074e1c96b3bf5166c632811",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "9796e26e9dc581077cc06b76b000f0f5a90ba3a50d0e43cf29ed2ae2657a2543",
+      "reviewed_sha256": "516549eb10bb2613050b7b244485439c8a278109f2891e079bc991de84c4c610",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "88ec49a8003f9cab56878f99b146948cb79d321af826630c88b68e80beb677a5",
+      "reviewed_sha256": "e31fc825640006e4d6f6661b6235b1a796daddbbbf539ade9f094257a727a61b",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "753fa40daec981fe84631032b60d98fd65a0a54ce663a2b447811c849d247c02",
+      "reviewed_sha256": "8e8b6833c2ceadafdc7a0667e2dd07564201a6be0b3bf97cb41574993dbc0cc1",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "cbf4bd634db958dfae9375b412e931790cfd8586c6b66d375fad8c4e413927e3",
+      "reviewed_sha256": "e9b7c16b6f2565683742f1eaaf9a002ab05df64d56e1510642a85dadd958c1f7",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "4a03f026945ec7d7d5a18c5a79272fcd12ee80d120a1e499b74204fc01ee81ce",
+      "reviewed_sha256": "cc399476e3db2cde1938ed8a956f730232809e44ed3095ac99a7e14e4f25e922",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "f3e4716b638c43215d88b8c0e6050476ef116219be5889ed63f570118d1007e8",
+      "reviewed_sha256": "383e596deb662b52c2f4ca84464a25abacf4435fec9d2a20bd91d7342a970290",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "a0d5e938ff8de8caef95a1dd7e707c6afc1722001287288f2fe1e0081484e10e",
+      "reviewed_sha256": "23d2dd54102646a01879d0c803f860556e7198f09eed939c9e50931430750b9a",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "8ea02e8fc0ee99bae820d4e144ab83275980758639034a0652287e9c14414a65",
+      "reviewed_sha256": "19ad51933672aea6ad8f165eadc887514a2c8713014e5e8c43381c1d4a1d7d64",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "5c4e6041f8274c8a1fa33dc501e556a83cb9fcaf0edbe5fc3295a41e31b8ee3c",
+      "reviewed_sha256": "9accbd3e9bcc1e96b409b023a72676688f4bdef052740281bac81ecd6fcd043b",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "54761a13dfc68ffa5387a0e068c79e902e789f685ded853094a26a837a924c48",
+      "reviewed_sha256": "f5408fd6b790cc84aae67b915b73be621db2947a034fbae4a3ea5f0d39533256",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "b174f2839ffc7fd546e91dfd8755ac2df2d6a3690d8efb77b4114851df861b14",
+      "reviewed_sha256": "a66272aedf8066a8dff5efd61922c6f809895d9e9ace24bf0d50fd3ae9291c63",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "ceedbb65f6291493af4f417c3f5d39b3da4011bbddf89a48cc5a205d48b44103",
+      "reviewed_sha256": "772de2d6ace5f945b59c4ff710ef7fd10ae10bd5d8655ad869404b0a15393a8c",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "scripts/check-public-pages.cjs": {
+      "previous_sha256": "4308b40f727f4e43db1eaea9607820e40c8c675dc840d9ed62dd05fdea342668",
+      "reviewed_sha256": "32089f2ead160c44f9f133779c725737b44fdda586eda790c3987ede92c3fc88",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "src/course/course-data.js": {
+      "previous_sha256": "0c4d1d9b1812f18df042b408d81d4ae7f5797f5d81db4b66dc1055dd9468bad5",
+      "reviewed_sha256": "698a776104494a82b85f644f60f61cfcc712aee9e1465168a273c30d37ef0a87",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "src/course/player.js": {
+      "previous_sha256": "79fe0217528361c786bdbf7d38504337fffd266189b0212cbedbafb9574e78c7",
+      "reviewed_sha256": "7c16e3eb2ab7d6853603da26ab4ea45df1709d17863336af65f8dbd95bd09fbd",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    },
+    "src/page-shell.html": {
+      "previous_sha256": "05969469ebd60e86d8387aad418cff68146b47bc638540b5b93843080d3f5bf8",
+      "reviewed_sha256": "6290396a21572562b037692f7cf810e36df5fb694947f7bbd60d3365ff68630f",
+      "scope": "Wave 56: Bake Six-Layer top-nav & lang switch into static page-shell.html, sync README to 99 chapters/126 scenes/140 pages, remove .tmp-check.log, and complete bilingual 199 labs + 126-episode Studio directory"
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 99,
+    "reader_mastery_claims_added": 0
+  }
+}

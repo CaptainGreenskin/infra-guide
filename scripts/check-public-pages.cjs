@@ -4,12 +4,12 @@ const dist=path.resolve(__dirname,'../dist');
 const xml=fs.readFileSync(path.join(dist,'sitemap.xml'),'utf8');
 const urls=[...xml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m=>new URL(m[1]));
 assert.equal(urls.length,inventory.canonical);assert.equal(new Set(urls.map(u=>u.href)).size,inventory.canonical);
-const primaryOrder=['/outline/','/track/cloud/','/track/ai/','/track/agent/','/labs/','/resources/','/interview/'];
+const primaryOrder=['/outline/','/article/gpu-execution/','/article/linux-resource/','/article/database-index-locks/','/track/cloud/','/track/ai/','/track/agent/','/courses/','/labs/','/interview/'];
 const trialReturns=[],trialEarlyReturns=[];
 function checkPrimaryOrder(html,route){
  const nav=html.match(/<nav class="top-nav"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
  assert(nav,route+': primary navigation exists');
- const hrefs=markup=>[...markup.matchAll(/<a\b[^>]*href="([^"]+)"/g)].map(([,href])=>href);
+ const hrefs=markup=>[...markup.matchAll(/<a\b[^>]*href="([^"]+)"/g)].map(([,href])=>href.split('?')[0]);
  assert.deepEqual(hrefs(nav),primaryOrder,route+': study paths before interview review');
  const fallback=html.match(/<noscript><details class="static-mobile-nav"><summary>导航<\/summary><nav aria-label="主导航">([\s\S]*?)<\/nav><\/details><\/noscript>/)?.[1];
  assert(fallback,route+': native mobile navigation with JavaScript disabled');

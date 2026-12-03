@@ -1609,7 +1609,7 @@
       body += svgTxt(519, 446, '三条基础设施主线在同一条请求上完成闭环', { size: 19, fill: C.terracotta, anchor: 'middle' });
     } else if (key.startsWith('roadmap-')) {
       const labs = key === 'roadmap-labs';
-      body += svgTxt(520, 56, labs ? '从全景骨架走进可复跑实验与 82 章正文' : '三条主线 + 七条岗位路线，逐层深入学习', { size: 22, fill: C.ink, anchor: 'middle' });
+      body += svgTxt(520, 56, labs ? '从全景骨架走进可复跑实验与 99 章正文' : '六层全栈架构 + 七条岗位路线，逐层深入学习', { size: 22, fill: C.ink, anchor: 'middle' });
       const tracks = [
         ['Cloud Infra（C1–C9）', '云平台工程师 · SRE 与可靠性', C.sky],
         ['AI Infra（A1–A3）', 'AI 训练系统 · 大模型推理 · GPU 算子', C.terracotta],
@@ -1621,7 +1621,7 @@
         body += svgTxt(106, y + 46, t, { size: 22, fill: col });
         body += svgTxt(470, y + 46, r, { size: 19, fill: C.ink, weight: 400 });
       });
-      body += svgTxt(520, 476, labs ? '配合全套专题算例、本地实验源码与 82 章原文验证理解' : '点击顶部「第一季 · 18 节」或页面下方「阅读原文」立即继续', { size: 18, fill: C.muted, anchor: 'middle' });
+      body += svgTxt(520, 476, labs ? '配合全套专题算例、本地实验源码与 99 章原文验证理解' : '点击顶部「第一季 · 18 节」或页面下方「阅读原文」立即继续', { size: 18, fill: C.muted, anchor: 'middle' });
     } else if (key.startsWith('s2-')) {
       body += renderSeason2SVG(key, clauseIdx, p);
     } else if (key.startsWith('s3-')) {
@@ -4346,7 +4346,7 @@
     const bar = document.createElement('div');
     bar.id = 'directory-search-bar';
     bar.className = 'directory-search-bar';
-    bar.innerHTML = `<input type="search" id="directory-search-input" class="directory-search-input" placeholder="🔍 跨季搜索全部 109 幕配音动画课（输入如 Transformer / KV Cache / DDP / GRPO / K8s / Raft / 幂等 / C25…）" aria-label="搜索全部课程剧集"><span id="directory-search-count" class="directory-search-count">共 109 幕</span>`;
+    bar.innerHTML = `<input type="search" id="directory-search-input" class="directory-search-input" placeholder="🔍 跨季搜索全部 126 幕配音动画课（输入如 Transformer / KV Cache / DDP / GRPO / K8s / Raft / 幂等 / C25…）" aria-label="搜索全部课程剧集"><span id="directory-search-count" class="directory-search-count">共 126 幕</span>`;
     const hits = document.createElement('div');
     hits.id = 'directory-search-hits';
     hits.className = 'directory-search-hits';
@@ -4356,24 +4356,34 @@
     const countEl = $('directory-search-count');
     input?.addEventListener('input', () => {
       const q = input.value.trim().toLowerCase();
+      const isEnDir = courseLang === 'en';
       if (!q) {
-        countEl.textContent = '共 109 幕';
+        countEl.textContent = isEnDir ? '126 Episodes' : '共 126 幕';
         switchDirTab(activeDeck === 'overview' ? 'overview' : currentDirTab);
         return;
       }
       const all = [
-        ...decks.lessons.map(s => ({ s, tag: '第一季' })),
-        ...decks.season2.map(s => ({ s, tag: '第二季' })),
-        ...decks.season3.map(s => ({ s, tag: '第三季' })),
-        ...decks.overview.map(s => ({ s, tag: '全景课' }))
+        ...decks.lessons.map(s => ({ s, tag: isEnDir ? 'Core' : '第一季' })),
+        ...decks.season2.map(s => ({ s, tag: isEnDir ? 'Advanced' : '第二季' })),
+        ...decks.season3.map(s => ({ s, tag: isEnDir ? 'Production' : '第三季' })),
+        ...decks.overview.map(s => ({ s, tag: isEnDir ? 'Overview' : '全景课' }))
       ];
-      const matched = all.filter(({ s }) =>
-        `${s.id} ${s.title} ${SCENE_PLAIN_HOOKS[s.id] || ''} ${s.lead || ''} ${s.groupLabel || ''} ${s.reading?.href || ''} ${s.reading?.label || ''} ${(s.steps || []).map(st => (st.label || '') + ' ' + (st.note || '')).join(' ')}`.toLowerCase().includes(q)
-      );
-      countEl.textContent = `匹配 ${matched.length} / ${all.length} 幕`;
+      const matched = all.filter(({ s }) => {
+        const enObj = globalThis.InfraCourseEnglishData ? globalThis.InfraCourseEnglishData[s.id] : null;
+        const enStr = enObj ? `${enObj.titleEn || ''} ${enObj.hookEn || ''} ${enObj.leadEn || ''}` : '';
+        return `${s.id} ${s.title} ${enStr} ${SCENE_PLAIN_HOOKS[s.id] || ''} ${s.lead || ''} ${s.groupLabel || ''} ${s.reading?.href || ''}`.toLowerCase().includes(q);
+      });
+      countEl.textContent = isEnDir ? `Matched ${matched.length} / ${all.length}` : `匹配 ${matched.length} / ${all.length} 幕`;
       hits.innerHTML = matched.length
-        ? matched.map(({ s, tag }) => `<button type="button" class="dir-hit-btn" data-resume-scene="${esc(s.id)}" data-resume-step="0"${progress.done[s.id] ? ' data-done="true"' : ''}><span class="dir-hit-id">${esc(s.id)} · ${esc(tag)}</span><strong>${esc(s.title)}</strong><small>${esc((SCENE_PLAIN_HOOKS[s.id] || s.lead || '').slice(0, 68))}</small></button>`).join('')
-        : `<p class="dir-hit-empty">未找到含「${esc(input.value.trim())}」的课程剧集，试试搜 K8s、KV、DDP、Raft、GRPO 或场景编号（如 A25 / C19）。</p>`;
+        ? matched.map(({ s, tag }) => {
+            const enObj = isEnDir && globalThis.InfraCourseEnglishData ? globalThis.InfraCourseEnglishData[s.id] : null;
+            const hitTitle = enObj?.titleEn || s.title;
+            const hitSub = (enObj?.hookEn || SCENE_PLAIN_HOOKS[s.id] || s.lead || '').slice(0, 88);
+            return `<button type="button" class="dir-hit-btn" data-resume-scene="${esc(s.id)}" data-resume-step="0"${progress.done[s.id] ? ' data-done="true"' : ''}><span class="dir-hit-id">${esc(s.id)} · ${esc(tag)}</span><strong>${esc(hitTitle)}</strong><small>${esc(hitSub)}</small></button>`;
+          }).join('')
+        : (isEnDir
+            ? `<p class="dir-hit-empty">No episode matched "${esc(input.value.trim())}" — try FlashAttention, KV Cache, DDP, Raft, GRPO, or scene IDs like A08 / C12.</p>`
+            : `<p class="dir-hit-empty">未找到含「${esc(input.value.trim())}」的课程剧集，试试搜 K8s、KV、DDP、Raft、GRPO 或场景编号（如 A25 / C19）。</p>`);
       switchDirTab(activeDeck === 'overview' ? 'overview' : currentDirTab);
     });
   }
@@ -4405,6 +4415,7 @@
     ensureDirectorySearch();
     renderDirectoryProgress();
     switchDirTab(activeDeck === 'overview' ? 'overview' : currentDirTab);
+    if (typeof applyCourseLang === 'function' && courseLang === 'en') applyCourseLang('en');
     dialog.showModal();
     clearTimeout(timer);
     stopStudioAudio();
@@ -4821,6 +4832,107 @@
         const edOpt = globalThis.InfraCourseEnglishData[sid];
         if (isEn && edOpt) opt.textContent = sid + ' · ' + edOpt.titleEn;
         else if (!isEn && opt.dataset.zhText) opt.textContent = opt.dataset.zhText;
+      });
+    }
+    // Translate #course-directory modal (header, tabs, progress bar, search bar & all 126 episode cards!)
+    const dirDlg = $('course-directory');
+    if (dirDlg) {
+      const dSub = $('directory-subtitle'), dTitle = $('directory-title'), dClose = $('directory-close');
+      if (dSub) { rememberCourseZh(dSub, false); dSub.textContent = isEn ? 'PICK ANY EPISODE OR FULL-STACK OVERVIEW SCENE' : dSub.dataset.zhText; }
+      if (dTitle) { rememberCourseZh(dTitle, false); dTitle.textContent = isEn ? '16:9 Animated Studio Directory (126 Episodes)' : dTitle.dataset.zhText; }
+      if (dClose) { rememberCourseZh(dClose, false); dClose.textContent = isEn ? 'Close ×' : dClose.dataset.zhText; }
+      const tabR = $('dir-tab-routes');
+      if (tabR) { rememberCourseZh(tabR, false); tabR.textContent = isEn ? '🗺️ Full-Stack Route' : tabR.dataset.zhText; }
+      const tabPairs = [['dir-tab-lessons', 'Core'], ['dir-tab-season2', 'Advanced'], ['dir-tab-season3', 'Production'], ['dir-tab-overview', 'Overview']];
+      for (const [tid, enPref] of tabPairs) {
+        const tEl = $(tid);
+        if (!tEl) continue;
+        if (isEn) {
+          const ratioM = (tEl.textContent || '').match(/(\d+\s*\/\s*\d+|\d+\s*节|\d+\s*幕)/);
+          const cleanR = ratioM ? ratioM[1].replace(/\s*节|\s*幕/, '') : '';
+          tEl.textContent = enPref + (cleanR ? ' · ' + cleanR : '');
+        }
+      }
+      const dInp = $('directory-search-input'), dCnt = $('directory-search-count');
+      if (dInp) {
+        if (!dInp.dataset.zhPh) dInp.dataset.zhPh = dInp.placeholder || '';
+        dInp.placeholder = isEn ? '🔍 Search all 126 animated episodes (e.g. Transformer, FlashAttention, KV Cache, DDP, GRPO, Raft, MicroVM)...' : dInp.dataset.zhPh;
+      }
+      if (dCnt && !(dInp?.value || '').trim()) {
+        dCnt.textContent = isEn ? '126 Episodes' : '共 126 幕';
+      }
+      const dProg = $('directory-progress');
+      if (dProg && isEn) {
+        const stStrong = dProg.querySelector('.directory-progress-meta strong');
+        const stSpan = dProg.querySelector('.directory-progress-meta span');
+        const resBtn = dProg.querySelector('.directory-resume-btn');
+        if (stStrong) {
+          const m = stStrong.textContent.match(/(\d+)\s*\/\s*(\d+)\s*幕（(\d+%)）/);
+          if (m) stStrong.textContent = 'Completed ' + m[1] + ' / ' + m[2] + ' Episodes (' + m[3] + ')';
+        }
+        if (stSpan) {
+          stSpan.textContent = stSpan.textContent
+            .replace('第一季', 'Core').replace('第二季', 'Advanced').replace('第三季', 'Production').replace('全景', 'Overview')
+            .replace('自动保存在本浏览器', 'Saved locally in your browser');
+        }
+        if (resBtn && globalThis.InfraCourseEnglishData) {
+          const rSid = resBtn.dataset.resumeScene || '';
+          const rEn = globalThis.InfraCourseEnglishData[rSid];
+          if (rEn) resBtn.textContent = 'Resume Last: ' + rSid + ' · ' + rEn.titleEn + ' →';
+        }
+      }
+      dirDlg.querySelectorAll('.directory-track > h3, .route-dir-head h3').forEach(h3 => {
+        rememberCourseZh(h3, false);
+        if (!isEn) { h3.textContent = h3.dataset.zhText; return; }
+        h3.textContent = h3.dataset.zhText
+          .replace('AI 基础设施', '05 AI & LLM Systems')
+          .replace('云基础设施', '01-04 Systems & Cloud')
+          .replace('Cloud 基础设施', '01-04 Systems & Cloud')
+          .replace('智能体基础设施', '06 Agent Systems')
+          .replace('Agent 基础设施', '06 Agent Systems')
+          .replace('一楼 · Cloud 底座', 'Layer 01-04 · Hardware, Kernel, Storage & Cloud')
+          .replace('二楼 · AI 训推', 'Layer 05 · LLM Training, Serving & RL')
+          .replace('三楼 · Agent 运行', 'Layer 06 · Agent Runtime, Sandboxes & Eval');
+      });
+      dirDlg.querySelectorAll('.directory-track > p, .route-dir-head p').forEach(p => {
+        rememberCourseZh(p, false);
+        if (!isEn) { p.textContent = p.dataset.zhText; return; }
+        const t = p.dataset.zhText;
+        if (t.includes('小模型')) p.textContent = 'From token tensors and SRAM tiling to 10k-GPU 3D parallelism, KV serving, and GRPO.';
+        else if (t.includes('订单')) p.textContent = 'From silicon caches, Linux kernels, and B+Tree/LSM storage to Kubernetes reconciliation and multi-AZ SRE.';
+        else if (t.includes('工具')) p.textContent = 'From ReAct harnesses and zero-trust tool gateways to MicroVM sandboxes, crash recovery, and Pass^k eval.';
+        else p.textContent = 'Ordered visual episodes aligned 1-to-1 with canonical textbook chapters.';
+      });
+      if (globalThis.InfraCourseEnglishData) {
+        dirDlg.querySelectorAll('button[data-scene], button[data-season2-scene], button[data-season3-scene], button[data-overview-scene], .route-dir-card[data-resume-scene]').forEach(btn => {
+          const sid = btn.dataset.scene || btn.dataset.season2Scene || btn.dataset.season3Scene || btn.dataset.overviewScene || btn.dataset.resumeScene;
+          const edS = sid ? globalThis.InfraCourseEnglishData[sid] : null;
+          if (!edS || !edS.titleEn) return;
+          rememberCourseZh(btn, true);
+          if (!isEn) { btn.innerHTML = btn.dataset.zhHtml; return; }
+          if (btn.classList.contains('route-dir-card')) {
+            const stEl = btn.querySelector('strong'), smEl = btn.querySelector('small');
+            if (stEl) stEl.textContent = edS.titleEn;
+            if (smEl && edS.hookEn) smEl.textContent = edS.hookEn;
+          } else {
+            btn.innerHTML = '<span>' + esc(sid) + '</span> ' + esc(edS.titleEn);
+          }
+        });
+      }
+    }
+    // Translate common visual stage status pills inside #diagram in EN mode
+    const diagEl = $('diagram');
+    if (diagEl && isEn) {
+      diagEl.querySelectorAll('.node-state, .budget-limit, .trace-head, .case-banner, th').forEach(el => {
+        if (!el.textContent) return;
+        el.textContent = el.textContent
+          .replace('⚡ 正在发生', '⚡ Active')
+          .replace('✓ 已完成', '✓ Done')
+          .replace('⏳ 等待', '⏳ Queued')
+          .replace(/^超出\s+/, 'Over by ')
+          .replace(/^剩余\s+/, 'Remaining ')
+          .replace('实时状态追踪：', 'Live State Trace: ')
+          .replace('💡 真实例子：', '💡 Concrete Trace: ');
       });
     }
 

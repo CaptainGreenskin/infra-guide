@@ -2029,7 +2029,7 @@ function initFullStackAtlas(beforeEl,done,signal){
   (f.connector?'<div class="atlas-connector" aria-hidden="true"><span>'+escapeHTML(f.connector)+'</span></div>':'')
  ).join('');
 
- sec.innerHTML='<div class="atlas-header"><div><span class="cfs-eyebrow">ONE-PICTURE FULL-STACK MAP · 一张图看懂全站 99 章</span><h2>🗺️ 1 分钟建立全局观：从硬件内核、数据与 AI Data 到训推与智能体的全栈大厦</h2><p>不用被几十个技术名词绕晕——现代基础设施就像一栋三层大楼：<b>一楼 Cloud</b> 管机器网络与防丢账，<b>二楼 AI</b> 管显卡算大模型与快吐字，<b>三楼 Agent</b> 管让 AI 安全调工具把活干完。<b>点击下方任意一块积木</b>，立刻用人话看懂它管什么、从哪章读起：</p></div></div>'+
+ sec.innerHTML='<div class="atlas-header"><div><span class="cfs-eyebrow">ONE-PICTURE FULL-STACK MAP · 一张图看懂全站 99 章</span><h2>🗺️ 1 分钟建立全局观：从硬件内核、数据与 AI Data 到训推与智能体的全栈大厦</h2><p>现代全栈计算机与智能基础设施由六层紧密咬合而成：从 <b>01 芯片互连</b>与 <b>02 操作系统内核</b>，到 <b>03 数据系统与 AI Data</b>、<b>04 云原生编排</b>、<b>05 万卡大模型训推与强化学习</b>，直至 <b>06 生产级智能体系统</b>。<b>点击下方任意一块积木</b>，立刻用人话看懂它解决什么瓶颈、从哪章读起：</p></div></div>'+
   '<div class="atlas-stack">'+floorsHTML+'</div>'+
   '<div class="atlas-inspector" data-atlas-inspector aria-live="polite"></div>';
 
@@ -22501,8 +22501,10 @@ function polishArticleBreadcrumb(article){
 
 function initSixPillarHeaderNav(){
  const topNav=document.querySelector('header .top-nav');
- if(!topNav||topNav.dataset.sixPillarNav==='1')return;
+ if(!topNav)return;
+ if(topNav.dataset.sixPillarNavReady==='1'){syncSixPillarHeaderActive();return;}
  topNav.dataset.sixPillarNav='1';
+ topNav.dataset.sixPillarNavReady='1';
  topNav.innerHTML=
   '<a href="'+escapeHTML(hostedPath('/outline/'))+'">全栈大纲</a>'+
   infraSixPillars.map(p=>'<a href="'+escapeHTML(hostedPath(p.entry))+'" data-pillar-nav="'+p.id+'" class="'+(p.id==='ai'?'ai-nav':'')+'">'+escapeHTML(p.code+' '+p.short)+'</a>').join('')+
@@ -24362,13 +24364,16 @@ function ensureHeaderLangSwitch() {
     sw.setAttribute("role", "group");
     sw.setAttribute("aria-label", "Language Switch / 语言切换");
     sw.innerHTML = "<button type=\"button\" class=\"infra-lang-btn\" data-set-lang=\"zh\">中文</button><button type=\"button\" class=\"infra-lang-btn\" data-set-lang=\"en\">EN</button>";
+    if (searchBtn) searchBtn.before(sw);
+    else host.prepend(sw);
+  }
+  if (!sw.dataset.langBound) {
+    sw.dataset.langBound = "1";
     sw.addEventListener("click", e => {
       const btn = e.target.closest("[data-set-lang]");
       if (!btn) return;
       setInfraLang(btn.dataset.setLang);
     });
-    if (searchBtn) searchBtn.before(sw);
-    else host.prepend(sw);
   }
   const cur = getInfraLang();
   sw.querySelectorAll("[data-set-lang]").forEach(b => {
@@ -25409,14 +25414,117 @@ function applyInfraLanguage(lang) {
     if (lComp) { rememberZhText(lComp); lComp.textContent = isEn ? (lComp.getAttribute('aria-pressed') === 'true' ? '📋 Detailed Cards' : '🗂️ Compact Grid') : lComp.dataset.zhText; }
     const lGl = document.querySelector('.lab-filter-bar [data-open-glossary]');
     if (lGl) { rememberZhText(lGl); lGl.textContent = isEn ? 'Glossary' : lGl.dataset.zhText; }
+    const labIntro = document.getElementById('labs-all');
+    if (labIntro) {
+      rememberZhHTML(labIntro);
+      labIntro.innerHTML = isEn
+        ? '<p>Select a full-stack track below, read the chapter mechanism, run the deterministic reproducer script, and verify observed output against execution logs. Optional prerequisite tasks fill specific OS/SQL/math gaps on demand.</p><p>Every lab specifies what to observe, required runtime environment, and exact verification scope. Downloaded ZIP archives bundle standalone scripts—execute the exact filename listed under each task.</p>'
+        : labIntro.dataset.zhHtml;
+    }
+    document.querySelectorAll('.lab-track-nav a').forEach(a => {
+      rememberZhHTML(a);
+      if (!isEn) { a.innerHTML = a.dataset.zhHtml; return; }
+      const cnt = a.querySelector('span')?.outerHTML || '';
+      const h = a.getAttribute('href') || '';
+      if (h.includes('#labs-all')) a.innerHTML = 'All Labs ' + cnt;
+      else if (h.includes('cloud')) a.innerHTML = '01-04 Systems &amp; Cloud ' + cnt;
+      else if (h.includes('ai')) a.innerHTML = '05 LLM &amp; RL Systems ' + cnt;
+      else if (h.includes('agent')) a.innerHTML = '06 Agent Systems ' + cnt;
+    });
+    document.querySelectorAll('.lab-track-section').forEach(sec => {
+      const h2 = sec.querySelector(':scope > h2'), lead = sec.querySelector(':scope > .lab-track-lead');
+      const sid = sec.id || '';
+      if (h2) {
+        rememberZhText(h2);
+        if (isEn) {
+          if (sid.includes('cloud')) h2.textContent = '01-04 Hardware, OS Kernel, Storage & Cloud-Native Labs';
+          else if (sid.includes('ai')) h2.textContent = '05 GPU Kernels, Distributed Training, AI Data, Serving & RL Labs';
+          else if (sid.includes('agent')) h2.textContent = '06 Agent Harnesses, Zero-Trust Gateways, Sandboxes & Eval Labs';
+        } else h2.textContent = h2.dataset.zhText;
+      }
+      if (lead) {
+        rememberZhText(lead);
+        if (isEn) {
+          if (sid.includes('cloud')) lead.textContent = 'Separate on-CPU work from off-CPU waits first, then verify WAL durability, consensus leases, container/MicroVM isolation, and multi-AZ recovery.';
+          else if (sid.includes('ai')) lead.textContent = 'Derive exact tensor shapes, online softmax tiling, 16-psi memory ledgers, DDP/FSDP collectives, Paged KV serving, and GRPO rollouts.';
+          else if (sid.includes('agent')) lead.textContent = 'Verify structured tool gateways, tenant ACL isolation, idempotency receipts across crashes, paired turn compaction, and Pass^k gates.';
+        } else lead.textContent = lead.dataset.zhText;
+      }
+    });
+    document.querySelectorAll('details.lab-optional > summary').forEach(sum => {
+      rememberZhText(sum);
+      sum.textContent = isEn ? 'Optional System Prerequisites: Virtual Memory, Concurrency, SQL & Caching' : sum.dataset.zhText;
+    });
     if (typeof infraEnglishEditions === 'object' && infraEnglishEditions) {
-      document.querySelectorAll('.lab-learning-unit').forEach(u => {
+      document.querySelectorAll('.lab-learning-unit').forEach((u, uIdx) => {
         const chLink = u.querySelector('a[href*="/article/"]');
         const chId = (chLink?.getAttribute('href') || '').match(/\/article\/([a-z0-9-]+)\//)?.[1];
         const ed = chId ? infraEnglishEditions[chId] : null;
-        if (!ed) return;
+        const ordEl = u.querySelector('.lab-order');
+        if (ordEl) {
+          rememberZhText(ordEl);
+          ordEl.textContent = isEn ? (ordEl.dataset.zhText.includes('选读') ? 'Opt' : ordEl.dataset.zhText) : ordEl.dataset.zhText;
+        }
+        u.querySelectorAll('.lab-unit-meta > span').forEach(sp => {
+          rememberZhText(sp);
+          if (!isEn) { sp.textContent = sp.dataset.zhText; return; }
+          sp.textContent = sp.dataset.zhText
+            .replace('按需先修', 'Optional Prereq')
+            .replace('本机执行', 'Local Execution')
+            .replace(/^本机\s+/, 'Local ')
+            .replace('隔离容器', 'Container / K8s')
+            .replace('基础机制', 'Core Mechanism')
+            .replace('基础模型与 SQL', 'Core Model & SQL')
+            .replace('目标环境手册', 'Cluster / GPU Runbook')
+            .replace('端到端综合', 'End-to-End Capstone')
+            .replace('原生算子与框架', 'Native Kernel & Runtime');
+        });
         const h3 = u.querySelector('h3');
-        if (h3 && ed.titleEn) { rememberZhText(h3); h3.textContent = isEn ? ('Lab: ' + ed.titleEn) : h3.dataset.zhText; }
+        const descP = u.querySelector('.lab-unit-body > p:not(.lab-environment):not(.lab-scope)');
+        if (h3 && ed?.titleEn) {
+          rememberZhText(h3);
+          const taskNo = (h3.dataset.zhText.match(/^[A-Z0-9.-]+\s*/) || [''])[0];
+          h3.textContent = isEn ? ('Lab ' + (taskNo || '#' + (uIdx + 1) + ' ') + ed.titleEn) : h3.dataset.zhText;
+        }
+        if (descP && ed?.subtitleEn) {
+          rememberZhText(descP);
+          descP.textContent = isEn ? ed.subtitleEn : descP.dataset.zhText;
+        }
+        const envP = u.querySelector('.lab-environment');
+        if (envP) {
+          rememberZhHTML(envP);
+          if (isEn) {
+            envP.innerHTML = envP.dataset.zhHtml
+              .replace('>环境<', '>Environment<')
+              .replace(/标准库/g, 'Zero-Dep Stdlib')
+              .replace(/无需 GPU/g, 'No GPU Required')
+              .replace(/本机/g, 'Local');
+          } else envP.innerHTML = envP.dataset.zhHtml;
+        }
+        const scopeP = u.querySelector('.lab-scope');
+        if (scopeP) {
+          rememberZhHTML(scopeP);
+          if (isEn) {
+            scopeP.innerHTML = '<strong>Verification Scope</strong> Deterministic execution trace, boundary invariants &amp; counterexample checks.';
+          } else scopeP.innerHTML = scopeP.dataset.zhHtml;
+        }
+        u.querySelectorAll('.lab-unit-actions a').forEach(a => {
+          rememberZhText(a);
+          if (!isEn) { a.textContent = a.dataset.zhText; return; }
+          if (a.hasAttribute('data-lab-mechanism')) a.textContent = 'Read Mechanism';
+          else if (a.hasAttribute('data-lab-run')) a.textContent = 'Run with Chapter →';
+          else if (a.hasAttribute('download')) a.textContent = 'Download Lab ZIP ↓';
+          else if ((a.getAttribute('href') || '').includes('validation.json') || a.dataset.zhText.includes('记录')) a.textContent = 'Execution Log ↗';
+          else if (a.classList.contains('lab-field-practice-return')) a.textContent = 'Concept Graph →';
+        });
+        const srcSum = u.querySelector('details.lab-source-list > summary');
+        if (srcSum) {
+          rememberZhText(srcSum);
+          if (isEn) {
+            const cnt = (srcSum.dataset.zhText.match(/（(\d+)）|\((\d+)\)/) || [])[1] || '';
+            srcSum.textContent = 'View Source & Input Files' + (cnt ? ' (' + cnt + ')' : '');
+          } else srcSum.textContent = srcSum.dataset.zhText;
+        }
       });
     }
   } else if (pathClean.startsWith('/roadmap')) {
@@ -25846,13 +25954,17 @@ function applyInfraLanguage(lang) {
     if (rlb) {
       const rInp = rlb.querySelector('.res-search-input');
       if (rInp) { if (!rInp.dataset.zhPh) rInp.dataset.zhPh = rInp.placeholder || ''; rInp.placeholder = isEn ? 'Search 33 primary papers, specs & docs (e.g. Transformer, Raft, FlashAttention)...' : rInp.dataset.zhPh; }
-      const rMap = { all: 'All (33)', cloud: 'Cloud & Kernel', ai: 'AI & LLM Systems', agent: 'Agent Systems', en: 'English Originals', zh: 'Chinese / Translations', video: 'With Video' };
-      rlb.querySelectorAll('button[data-res-dir], button[data-res-type]').forEach(b => {
+      const rMap = { all: 'All Resources', cloud: 'Cloud & Kernel', ai: 'AI & LLM', agent: 'Agent Systems', zh: '🇨🇳 Chinese Friendly', video: '🎥 With Video', ready: '✓ Prereqs Read' };
+      rlb.querySelectorAll('button[data-res-filter]').forEach(b => {
         rememberZhText(b);
         if (!isEn) { b.textContent = b.dataset.zhText; return; }
-        const key = b.dataset.resDir || b.dataset.resType || '';
-        if (rMap[key]) b.textContent = rMap[key];
+        const key = b.dataset.resFilter || '';
+        const cnt = (b.dataset.zhText.match(/\((\d+)\)/) || ['', ''])[1];
+        if (rMap[key]) b.textContent = rMap[key] + (cnt ? ' (' + cnt + ')' : '');
       });
+      const rTk = rlb.querySelector('[data-res-toolkit]'), rGl = rlb.querySelector('[data-open-glossary]');
+      if (rTk) { rememberZhText(rTk); rTk.textContent = isEn ? '🧮 Capacity Scale' : rTk.dataset.zhText; }
+      if (rGl) { rememberZhText(rGl); rGl.textContent = isEn ? 'Glossary (423)' : rGl.dataset.zhText; }
     }
     document.querySelectorAll('.resource-jumps a').forEach(a => {
       rememberZhText(a);
