@@ -24450,6 +24450,16 @@ function syncSidebarEnglish(sidebar, isEn) {
     rememberZhText(progLbl);
     progLbl.textContent = isEn ? ("Layer Progress (" + activePEn.shortName + ")") : progLbl.dataset.zhText;
   }
+  const progSub = sidebar.querySelector(".side-progress > span:last-child");
+  if (progSub) {
+    rememberZhText(progSub);
+    progSub.textContent = isEn ? "6-Layer Atlas · Cross-Stack Links" : progSub.dataset.zhText;
+  }
+  sidebar.querySelectorAll("a.side-home").forEach(a => {
+    const h = a.getAttribute("href") || "";
+    if (h.includes("/roadmap")) { rememberZhText(a); a.textContent = isEn ? "Career Tracks →" : a.dataset.zhText; }
+    else if (h.includes("/outline")) { rememberZhText(a); a.textContent = isEn ? "← Full 6-Layer Index" : a.dataset.zhText; }
+  });
 }
 
 
@@ -24867,6 +24877,28 @@ function applyInfraLanguage(lang) {
     if (!isEn) { btn.textContent = btn.dataset.zhText; return; }
     if (btn.textContent.trim() === "复制代码" || btn.textContent.trim() === "复制") btn.textContent = "Copy";
   });
+  document.querySelectorAll(".chapter-time-pill").forEach(el => {
+    rememberZhText(el);
+    if (!isEn) { el.textContent = el.dataset.zhText; return; }
+    const m = el.dataset.zhText.match(/(\d+)/);
+    if (m) el.textContent = "~" + m[1] + " min";
+  });
+  document.querySelectorAll(".chapter-scene-pill").forEach(el => {
+    rememberZhText(el);
+    if (!isEn) { el.textContent = el.dataset.zhText; return; }
+    el.textContent = el.dataset.zhText.replace(/^动画\s*/, "Studio ");
+  });
+  document.querySelectorAll(".chapter-status-pill").forEach(el => {
+    rememberZhText(el);
+    if (!isEn) { el.textContent = el.dataset.zhText; return; }
+    el.textContent = el.dataset.zhText.replace("✓ 已读", "✓ Read").replace("阅读中", "In Progress");
+  });
+  document.querySelectorAll(".chapter-interview-pitch-card > summary").forEach(sum => {
+    const titleSp = sum.querySelector(".eic-sum-left > span:last-child");
+    const hintSp = sum.querySelector(".eic-toggle-hint");
+    if (titleSp) { rememberZhText(titleSp); titleSp.textContent = isEn ? "🎤 Bilingual Systems Glossary & 60s System Design Pitch" : titleSp.dataset.zhText; }
+    if (hintSp) { rememberZhText(hintSp); hintSp.textContent = isEn ? "Expand 60s Spoken Pitch ▾" : hintSp.dataset.zhText; }
+  });
   const searchBtnSpan = document.querySelector("#search-open > span");
   if (searchBtnSpan) {
     rememberZhText(searchBtnSpan);
@@ -25261,6 +25293,10 @@ function applyInfraLanguage(lang) {
         a.textContent = '🎬 16:9 Studio (126 Ep) ↗';
       } else if ((a.getAttribute('href') || '').includes('/roadmap/')) {
         a.textContent = '🧭 7 Career Roadmaps →';
+      } else if ((a.getAttribute('href') || '').includes('/interview/')) {
+        a.textContent = '🎯 Interview Prep: 6-Step Review Sequence →';
+      } else if ((a.getAttribute('href') || '').includes('sample-readings')) {
+        a.textContent = '📖 New Here? Pick a 5-Min Sample Chapter →';
       }
     });
     const foH2 = document.querySelector('#full-outline > h2');
@@ -25748,13 +25784,28 @@ function applyInfraLanguage(lang) {
         }
       });
     }
+    const podEv = document.getElementById('pod-evidence');
+    if (podEv) {
+      rememberZhHTML(podEv);
+      if (isEn) {
+        podEv.innerHTML =
+          '<h2>Form a Hypothesis Before Opening the Next Piece of Evidence</h2>' +
+          '<p>Synthetic on-call drill: you only observe Pod phase <code>Pending</code>—does that prove kube-scheduler failed to place it? Name one decisive field before expanding:</p>' +
+          '<details><summary>Evidence 1: PodScheduled=True, nodeName=node-a, container waiting on ImagePullBackOff</summary><p>The Pod is already bound to <code>node-a</code>; inspect image digests, registry pull secrets, network egress, and kubelet events. <code>Pending</code> spans pre-start container setup—never equate it blindly with scheduling failure.</p>' +
+          '<details><summary>Evidence 2: UID=p-17 unchanged, app container restartCount 0 -> 1</summary><p>The exact same Pod sandbox stayed alive while kubelet restarted its container in-place. Inspect <code>lastState.terminated</code> exit code and previous logs rather than assuming Pod eviction.</p>' +
+          '<details><summary>Evidence 3: Original UID=p-17 replaced by new object UID=p-28</summary><p>A brand-new Pod object was created by the controller despite identical labels. Correlate ReplicaSet events to distinguish rolling updates, node eviction, or preemption.</p></details></details></details>' +
+          '<p><a href="' + hostedPath('/article/k8s-workloads/?lang=en') + '">Read Container States &amp; Controllers →</a> <a href="' + hostedPath('/article/kubernetes-basics/?lang=en') + '">Read Pod Lifecycle →</a></p>';
+      } else {
+        podEv.innerHTML = podEv.dataset.zhHtml;
+      }
+    }
   } else if (pathClean.startsWith('/resources')) {
     const h1El = document.querySelector('main.collection h1');
     const descEl = document.querySelector('main.collection > p.description');
     const bcEl = document.querySelector('main.collection .breadcrumb');
     if (h1El) { rememberZhText(h1El); h1El.textContent = isEn ? 'Primary Papers, System Specs & 16:9 Animated Studio' : h1El.dataset.zhText; }
     if (descEl) { rememberZhText(descEl); descEl.textContent = isEn ? 'Curated seminal systems papers, kernel/protocol specifications, and our 126-scene narrated visual studio.' : descEl.dataset.zhText; }
-    if (bcEl) { rememberZhHTML(bcEl); bcEl.innerHTML = isEn ? '<a href="' + hostedPath('/') + '">InfraAtlas</a> / <span>Papers, Specs &amp; Studio</span>' : bcEl.dataset.zhHtml; }
+    if (bcEl) { rememberZhHTML(bcEl); bcEl.innerHTML = isEn ? '<a href="' + hostedPath('/?lang=en') + '">InfraAtlas</a> / <span>Papers, Specs &amp; Studio</span>' : bcEl.dataset.zhHtml; }
     const ctb = document.querySelector('.course-theater-banner');
     if (ctb) {
       const topSpan = ctb.querySelector('.course-theater-top > span'), topA = ctb.querySelector('.course-theater-top > a');
@@ -25763,14 +25814,89 @@ function applyInfraLanguage(lang) {
       if (topA) { rememberZhText(topA); topA.textContent = isEn ? 'Instructor Teleprompter Mode ↗' : topA.dataset.zhText; }
       if (cH2) { rememberZhText(cH2); cH2.textContent = isEn ? 'Trace One Request End-to-End Across Hardware, Kernels, AI Data, 10k-GPU RL & Agents (126 Animated Scenes + 102 Voiceover Episodes)' : cH2.dataset.zhText; }
       if (cP) { rememberZhText(cP); cP.textContent = isEn ? '100% aligned with all 99 chapters — featuring beat-synced English & Chinese cinema subtitles, interactive timeline scrubbing, and one-click chapter deep links.' : cP.dataset.zhText; }
+      const ctbBtns = ctb.querySelectorAll('.path-links a');
+      const ctbEnLabels = ['30-Scene Overview →', 'Cloud & Kernel · 35 Ep ↗', 'LLM & Training · 26 Ep ↗', 'RL Post-Training · 4 Ep ↗', 'Agent Systems · 14 Ep ↗'];
+      ctbBtns.forEach((a, idx) => {
+        if (!ctbEnLabels[idx]) return;
+        rememberZhText(a);
+        a.textContent = isEn ? ctbEnLabels[idx] : a.dataset.zhText;
+      });
+      const fesLbl = ctb.querySelector('.featured-episodes-strip .fes-label');
+      if (fesLbl) {
+        rememberZhHTML(fesLbl);
+        fesLbl.innerHTML = isEn ? '🎬 <b>Not Sure Which Episode to Watch First? Start with These 6 Flagship Animations:</b>' : fesLbl.dataset.zhHtml;
+      }
+      const fesEn = [
+        ['LLM Foundations', 'How Text Becomes Tensor Shapes', 'Trace token IDs, positional rows & embedding lookups'],
+        ['GPU Kernels', 'FlashAttention & SRAM Tiling', 'Compute online softmax in SRAM without O(T^2) HBM tables'],
+        ['Distributed Training', 'DDP no_sync Gradient Accumulation', 'Accumulate 3 micro-batches locally to cut All-Reduce by 75%'],
+        ['RL Post-Training', 'PPO Clipping vs. Critic-Free GRPO', 'Eliminate the value critic to halve RLHF memory footprint'],
+        ['Consensus & SRE', 'Raft Quorum & Split-Brain Fencing', 'Require majority votes so network partitions never double-write'],
+        ['Agent Resilience', 'Idempotency Keys & Crash Recovery', 'Retry timed-out tool calls safely with zero duplicate charges']
+      ];
+      ctb.querySelectorAll('.featured-episodes-strip .fes-card').forEach((c, idx) => {
+        if (!fesEn[idx]) return;
+        const em = c.querySelector('.fes-top em'), st = c.querySelector('strong'), sm = c.querySelector('small');
+        if (em) { rememberZhText(em); em.textContent = isEn ? fesEn[idx][0] : em.dataset.zhText; }
+        if (st) { rememberZhText(st); st.textContent = isEn ? fesEn[idx][1] : st.dataset.zhText; }
+        if (sm) { rememberZhText(sm); sm.textContent = isEn ? fesEn[idx][2] : sm.dataset.zhText; }
+      });
     }
+    const rlb = document.querySelector('.resources-live-bar');
+    if (rlb) {
+      const rInp = rlb.querySelector('.res-search-input');
+      if (rInp) { if (!rInp.dataset.zhPh) rInp.dataset.zhPh = rInp.placeholder || ''; rInp.placeholder = isEn ? 'Search 33 primary papers, specs & docs (e.g. Transformer, Raft, FlashAttention)...' : rInp.dataset.zhPh; }
+      const rMap = { all: 'All (33)', cloud: 'Cloud & Kernel', ai: 'AI & LLM Systems', agent: 'Agent Systems', en: 'English Originals', zh: 'Chinese / Translations', video: 'With Video' };
+      rlb.querySelectorAll('button[data-res-dir], button[data-res-type]').forEach(b => {
+        rememberZhText(b);
+        if (!isEn) { b.textContent = b.dataset.zhText; return; }
+        const key = b.dataset.resDir || b.dataset.resType || '';
+        if (rMap[key]) b.textContent = rMap[key];
+      });
+    }
+    document.querySelectorAll('.resource-jumps a').forEach(a => {
+      rememberZhText(a);
+      if (!isEn) { a.textContent = a.dataset.zhText; return; }
+      const h = a.getAttribute('href') || '';
+      if (h.includes('#cloud')) a.textContent = '01-04 Systems & Cloud ↓';
+      else if (h.includes('#ai')) a.textContent = '05 LLM & RL Systems ↓';
+      else if (h.includes('#agent')) a.textContent = '06 Agent Systems ↓';
+    });
   } else if (pathClean.startsWith('/about')) {
     const h1El = document.querySelector('main.collection h1');
     const descEl = document.querySelector('main.collection > p.description');
     const bcEl = document.querySelector('main.collection .breadcrumb');
     if (h1El) { rememberZhText(h1El); h1El.textContent = isEn ? 'First-Principles Engineering & Verification Standards' : h1El.dataset.zhText; }
     if (descEl) { rememberZhText(descEl); descEl.textContent = isEn ? 'Every chapter in InfraAtlas follows a strict 4-step contract: Bottleneck -> Mechanism & Back-of-Envelope Ledger -> Runnable Verification -> Production Guardrail.' : descEl.dataset.zhText; }
-    if (bcEl) { rememberZhHTML(bcEl); bcEl.innerHTML = isEn ? '<a href="' + hostedPath('/') + '">InfraAtlas</a> / <span>Engineering &amp; Evidence Standards</span>' : bcEl.dataset.zhHtml; }
+    if (bcEl) { rememberZhHTML(bcEl); bcEl.innerHTML = isEn ? '<a href="' + hostedPath('/?lang=en') + '">InfraAtlas</a> / <span>Engineering &amp; Evidence Standards</span>' : bcEl.dataset.zhHtml; }
+    const mainAb = document.querySelector('main.collection');
+    if (mainAb) {
+      let enAb = mainAb.querySelector('.en-about-standards');
+      if (isEn) {
+        if (!enAb) {
+          enAb = document.createElement('section');
+          enAb.className = 'en-about-standards';
+          enAb.innerHTML =
+            '<div class="ewed-grid" style="margin:1.2rem 0">' +
+            '<article class="ewed-card"><h3>01 · Six-Layer Full-Stack Architecture</h3><p>99 original chapters and 838 sections spanning 01 Silicon &amp; Interconnects (6), 02 OS &amp; Network Kernels (8), 03 Storage &amp; AI Data (16), 04 Cloud-Native &amp; SRE (21), 05 LLM &amp; RL Systems (33), and 06 Agent Systems (15).</p></article>' +
+            '<article class="ewed-card"><h3>02 · Four-Step Pedagogical Contract</h3><p>Every concept begins with concrete physical bottlenecks, derives exact state transitions and back-of-envelope capacity/latency ledgers, verifies behavior via runnable code, and states explicit failure boundaries.</p></article>' +
+            '<article class="ewed-card"><h3>03 · Deterministic Execution Evidence</h3><p>199 lab tasks and 154 reproducible ZIP archives bind directly to verified execution traces across Linux namespaces/cgroups, SQLite/MySQL WAL, Kubernetes/Cilium/CSI, Metal/MPS GPU kernels, distributed DDP/FSDP, and MCP sandboxes.</p></article>' +
+            '</div>' +
+            '<section id="reader-trial" class="en-edition-blueprint" style="margin-top:1rem">' +
+            '<div class="eeb-head"><div><span class="eeb-kicker">15-MINUTE GUIDED TRIAL · VERIFY CLARITY FOR YOURSELF</span><h2 class="eeb-title">Three Representative Chapters Across Cloud, LLM Serving &amp; Agent Resilience</h2><p class="eeb-sub">Each chapter pairs bilingual prose with a dual-layer interactive sandbox, a live engineering calculator, and a 3-minute narrated 16:9 Studio episode.</p></div></div>' +
+            '<div class="eeb-sec-list">' +
+            '<a class="eeb-sec-card" href="' + hostedPath('/article/slo/?lang=en') + '" style="text-decoration:none"><span class="eeb-sec-num">C9.1</span><p class="eeb-sec-text"><strong>SLIs, SLOs &amp; Multi-Window Error-Budget Burn</strong><br>Derive availability math and 14.4x fast-burn mitigation thresholds from raw request histograms.</p></a>' +
+            '<a class="eeb-sec-card" href="' + hostedPath('/article/model-serving/?lang=en') + '" style="text-decoration:none"><span class="eeb-sec-num">A3.4</span><p class="eeb-sec-text"><strong>Prefill vs. Decode &amp; PagedAttention KV Cache</strong><br>Prove why prefill is compute-bound, decode is HBM bandwidth-bound, and virtual block tables eliminate fragmentation.</p></a>' +
+            '<a class="eeb-sec-card" href="' + hostedPath('/article/agent-recovery/?lang=en') + '" style="text-decoration:none"><span class="eeb-sec-num">G4</span><p class="eeb-sec-text"><strong>Durable Execution, Idempotency Receipts &amp; Crash Recovery</strong><br>Guarantee exactly-once external side effects across process crashes and network timeouts.</p></a>' +
+            '</div></section>';
+          descEl?.after(enAb);
+        }
+        enAb.hidden = false;
+      } else if (enAb) {
+        enAb.hidden = true;
+      }
+      mainAb.querySelectorAll(':scope > .quality-section, :scope > nav.path-links').forEach(sec => { sec.hidden = isEn; });
+    }
   } else if (pathClean.startsWith('/courses')) {
     const badgeEl = document.getElementById('deck-badge');
     if (badgeEl) { rememberZhText(badgeEl); badgeEl.textContent = isEn ? 'ANIMATED STUDIO' : badgeEl.dataset.zhText; }
@@ -25812,8 +25938,18 @@ function applyInfraLanguage(lang) {
         if (tb?.after) tb.after(modEnBanner);
       }
       modEnBanner.hidden = false;
+      article.querySelectorAll(':scope > :not(.breadcrumb):not(.eyebrow):not(h1):not(.reading-toolbar):not(.en-module-blueprint)').forEach(el => { el.hidden = true; });
+      const tocNav = document.querySelector('.toc');
+      if (tocNav) {
+        rememberZhHTML(tocNav);
+        const chLinks = [...new Set([...modEnBanner.querySelectorAll('a[href*="/article/"]')].map(a => [a.getAttribute('href'), a.querySelector('strong')?.textContent || '']))];
+        tocNav.innerHTML = '<div class="toc-title">Module Chapters (' + chLinks.length + ')</div>' + chLinks.map(([h, t], idx) => '<a href="' + escapeHTML(h) + '">' + (idx + 1) + '. ' + escapeHTML(t) + '</a>').join('');
+      }
     } else if (modEnBanner) {
       modEnBanner.hidden = true;
+      article.querySelectorAll(':scope > [hidden]').forEach(el => { if (el !== modEnBanner) el.hidden = false; });
+      const tocNav = document.querySelector('.toc');
+      if (tocNav && tocNav.dataset.zhHtml !== undefined) tocNav.innerHTML = tocNav.dataset.zhHtml;
     }
     return;
   }

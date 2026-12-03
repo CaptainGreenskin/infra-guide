@@ -2377,3 +2377,6 @@ details.en-zh-workshop-fold[open] > .en-zh-workshop-inner {
   padding-top: 0.85rem;
   border-top: 1px dashed var(--border, rgba(148, 163, 184, 0.3));
 }
+html[data-infra-lang="en"] .article:has(.en-module-blueprint:not([hidden])) > :not(.breadcrumb):not(.eyebrow):not(h1):not(.reading-toolbar):not(.en-module-blueprint) {
+  display: none !important;
+}
