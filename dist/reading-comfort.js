@@ -1422,9 +1422,9 @@ function exportStudyMarkdown(){
  const ivTotal=12+(typeof interviewBankData==='object'&&Array.isArray(interviewBankData?.questions)?interviewBankData.questions.length:0);
  const dateStr=new Date().toISOString().slice(0,10);
  const lines=[
-  '# InfraGuide 个人学习笔记与复习提纲',
+  '# InfraAtlas 六层全栈系统学习笔记与复习提纲',
   '',
-  '> 导出日期：'+dateStr+' · 覆盖 Cloud Infra / AI Infra / Agent Infra 全栈机制',
+  '> 导出日期：'+dateStr+' · 覆盖 InfraAtlas 六层全栈系统（01 硬件体系 → 06 智能体系统 · 99 章）',
   '',
   '## 📊 学习进度总览',
   '',
@@ -24830,6 +24830,7 @@ function applyInfraLanguage(lang) {
   const isEn = lang === "en";
   document.documentElement.dataset.infraLang = lang;
   ensureHeaderLangSwitch();
+  if (typeof syncSixLayerContinuationLabel === "function") syncSixLayerContinuationLabel(lang);
 
   // 1. Header Top Navigation (exact route & data-pillar-nav matching!)
   const exactRouteLabels = {
@@ -26469,11 +26470,72 @@ function initChapterInterviewPitchCard(article, signal) {
   signal?.addEventListener("abort", () => card.remove(), { once: true });
 }
 
+let _enEditionsLoading = null;
+function ensureEnglishEditionsLoaded(cb) {
+  if (typeof infraEnglishEditions === "object" && infraEnglishEditions) { cb?.(); return; }
+  if (globalThis.infraEnglishEditions && typeof globalThis.infraEnglishEditions === "object") {
+    try { infraEnglishEditions = globalThis.infraEnglishEditions; } catch {}
+    cb?.();
+    return;
+  }
+  if (typeof document.createElement !== "function" || !document.head) return;
+  if (!_enEditionsLoading) {
+    _enEditionsLoading = new Promise(resolve => {
+      const s = document.createElement("script");
+      s.src = hostedPath("/i18n-en-editions.js");
+      s.async = true;
+      s.onload = () => {
+        if (globalThis.infraEnglishEditions) {
+          try { infraEnglishEditions = globalThis.infraEnglishEditions; } catch {}
+        }
+        resolve(true);
+      };
+      s.onerror = () => resolve(false);
+      document.head.appendChild(s);
+    });
+  }
+  _enEditionsLoading.then(() => cb?.());
+}
+
+function syncSixLayerContinuationLabel(lang) {
+  const seqLbl = document.querySelector(".reading-sequence-label");
+  if (!seqLbl) return;
+  const curId = canonicalChapterFromPath(documentPathname());
+  const pId = curId ? chapterToPillarMap.get(curId) : null;
+  const pZh = pId ? infraSixPillars.find(p => p.id === pId) : null;
+  const pEn = pId ? infraPillarMetaEn[pId] : null;
+  if (!pZh || !pEn) return;
+  if (lang === "en") {
+    seqLbl.textContent = "Continue in Full-Stack Layer · " + pEn.title;
+  } else {
+    seqLbl.textContent = "按六层全栈主线连续精读 · " + pZh.code + " " + pZh.label;
+  }
+}
+
 function initBilingualEngine(article, signal) {
   if (typeof document.createElement !== "function") return;
   ensureHeaderLangSwitch();
-  if (article) initChapterInterviewPitchCard(article, signal);
-  applyInfraLanguage(getInfraLang()); setTimeout(() => { /* final-i18n-sync */ applyInfraLanguage(getInfraLang()); }, 0);
+  const curLang = getInfraLang();
+  syncSixLayerContinuationLabel(curLang);
+  if (curLang === "en") {
+    ensureEnglishEditionsLoaded(() => {
+      if (article) initChapterInterviewPitchCard(article, signal);
+      applyInfraLanguage("en");
+      setTimeout(() => { if (getInfraLang() === "en") applyInfraLanguage("en"); }, 0);
+    });
+  } else {
+    if (article && typeof infraEnglishEditions === "object" && infraEnglishEditions) {
+      initChapterInterviewPitchCard(article, signal);
+    } else if (article) {
+      setTimeout(() => {
+        if (signal?.aborted) return;
+        ensureEnglishEditionsLoaded(() => {
+          if (!signal?.aborted) initChapterInterviewPitchCard(article, signal);
+        });
+      }, 180);
+    }
+    applyInfraLanguage("zh");
+  }
 }
 
 function initReadingComfort(){

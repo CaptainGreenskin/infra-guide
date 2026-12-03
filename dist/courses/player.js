@@ -907,7 +907,10 @@
     const focusIdx = rows.findIndex(r => r.active);
     const shownIdx = focusIdx >= 0 ? focusIdx : Math.max(0, fallbackActive);
     const pct = rows.length > 1 ? Math.round(((shownIdx + 1) / rows.length) * 100) : 100;
-    const strip = `<div class="table-beat-strip" aria-hidden="true"><span>🎯 实时状态追踪：聚焦第 0${shownIdx + 1} / 0${rows.length} 行（${esc(rows[shownIdx]?.values?.[0] || '')}）</span><div class="tbs-bar"><i style="width:${pct}%"></i></div></div>`;
+    const isTblEn = typeof courseLang === 'string' && courseLang === 'en';
+    const strip = isTblEn
+      ? `<div class="table-beat-strip" aria-hidden="true"><span>🎯 Live State Trace: Focusing Row 0${shownIdx + 1} / 0${rows.length}</span><div class="tbs-bar"><i style="width:${pct}%"></i></div></div>`
+      : `<div class="table-beat-strip" aria-hidden="true"><span>🎯 实时状态追踪：聚焦第 0${shownIdx + 1} / 0${rows.length} 行（${esc(rows[shownIdx]?.values?.[0] || '')}）</span><div class="tbs-bar"><i style="width:${pct}%"></i></div></div>`;
     return `<div class="table-stage-wrap">${strip}<table class="diagram-table${matrix ? ' matrix-table' : ''}"><thead><tr>${
       columns.map(c => `<th scope="col">${esc(c)}</th>`).join('')
     }</tr></thead><tbody>${
@@ -3655,17 +3658,38 @@
       G05: ['真实例子：1000 词窗口精打细算，踢掉已撤回文件与过期的「37 元旧总结」', ['① 系统规则 200 + 当前提问 100 = 300', '② 有效带出处证据 400 + 留 300 给回答', '③ 发前严查权限与撤回，禁混入旧 37 缓存']],
       G06: ['真实例子：审批单必须绑死最新「42 元草稿」，拿旧 37 元批条一律拦截！', ['① 数据补录变 42 后，旧 37 批条自动作废', '② 真正落库前再验一次调用人此刻权限', '③ 写完拿回执并独立打开日报验真 42 元']]
     };
-    const item = map[sceneId];
+    const mapEn = {
+      A01: ['Concrete Trace: 2 Input Tokens -> Vocab Row IDs [0, 1] + Position IDs [0, 1]', ['1. Token Table 8x8 (64 params)', '2. Pos Table 4x8 (32 params)', '3. Sum -> [2 tokens, 8 dims]']],
+      A02: ['Concrete Trace: Causal Attention Weighs Prior Context to Predict Next Token', ['1. Context A: 55.5% attn -> ID 1', '2. Context B: 46.6% attn -> ID 7', '3. Append Top Token & Repeat']],
+      A03: ['Concrete Trace: Score 4 Valid Target Slots (Mask Padding) & Step Weights', ['1. 4 Valid Slots · Loss = 8.63', '2. Backprop Grad 0.0617 · lr 0.05', '3. Weight Step: 0.9265 -> 0.9235']],
+      A04: ['Concrete Trace: Why a 1B Model OOMs a 24 GB GPU on Step 1 (+1 GB Over)', ['1. Weights+Grad+Adam = 16 GB', '2. Activations 6 GB + Buf 3 GB', '3. Peak 25 GB -> Recompute/Shard']],
+      A05: ['Concrete Trace: Rank 0 Has 1 Token, Rank 1 Has 3 Tokens — Exact Global Mean', ['1. Rank 0 Sum=2 · Rank 1 Sum=18', '2. Divide by 4 -> 5 (Not /2=4!)', '3. Both Ranks Step Identically']],
+      A06: ['Concrete Trace: 70ms End-to-End Serving Timeline (Queue -> TTFT -> Decode)', ['1. 0-20ms Queue · 20-50ms Prefill', '2. 50ms First Token Emitted (TTFT)', '3. +10ms per Streamed Token (TPOT)']],
+      C01: ['Concrete Trace: 4-Hop Journey of Order Query O-104 (Paid $37)', ['1. Client -> L7 Gateway Routing', '2. Auth Check -> Indexed SQL Read', '3. Return "Paid $37" Over TLS']],
+      C02: ['Concrete Trace: 80ms Wall Time = Only 30ms On-CPU + 50ms Blocked on DB!', ['1. 10ms CPU -> 50ms DB Wait -> 20ms', '2. 30ms On-CPU vs. 50ms Off-CPU', '3. 2x Faster CPU Still Takes 65ms!']],
+      C03: ['Concrete Trace: DNS Lookup + Split External/Internal TLS Proxy Hops', ['1. Resolve DNS -> Ingress VIP', '2. Hop 1: Client <-> Proxy TLS', '3. Hop 2: Proxy <-> Pod Backend']],
+      C04: ['Concrete Trace: Reply Dropped Mid-Flight — Atomic Receipt Prevents Double Charge', ['1. Attach Key "pay-confirm-104"', '2. Commit Order + Receipt Atomically', '3. Retry Reads Receipt -> 0 Dupes']],
+      C05: ['Concrete Trace: Zero-Downtime Canary Rollout & Instant Safe Rollback', ['1. Pin Image Digest & Config Rev', '2. Shift Traffic Only After Readiness', '3. Drain In-Flight & Keep DB Compat']],
+      C06: ['Concrete Trace: 180 req/s Surge Hits 120 req/s Fleet (Scale-Out Takes 120s)', ['1. First 120s Builds 7,200 Backlog', '2. Scaled 200/s Drains +20/s Net', '3. Backlog Clears Exactly at 480s']],
+      G01: ['Concrete Trace: Summarize Daily Ledger (37 + 5 = 42) with Independent Verifier', ['1. Scope Read ACL & Exit Contract', '2. Read 37 + Addendum 5 = 42', '3. Independent Verifier Checks DB=42']],
+      G02: ['Concrete Trace: Untrusted LLM Proposes -> Policy Runtime Enforces Schema & ACL', ['1. LLM Emits Structured Tool Call', '2. Runtime Validates Schema & Quota', '3. Tool Server Re-Verifies Caller']],
+      G03: ['Concrete Trace: Timeout on Report Publish — Reconcile via Original Op Key', ['1. Persist Intent Key Before RPC', '2. Timeout -> Mark Unknown (Keep ID)', '3. Query Receiver Receipt -> Safe']],
+      G04: ['Concrete Trace: Worker Crashes Mid-Workflow — Resume from Checkpoint & Re-Check ACL', ['1. Checkpoint Draft=42 & Pending Gate', '2. Restart Skips Completed Steps', '3. Re-Verify Live Permission at Commit']],
+      G05: ['Concrete Trace: 1,000-Token Context Budget — Evict Revoked Docs & Stale 37 Cache', ['1. System 200 + User 100 = 300 tok', '2. Cited Evidence 400 + Gen 300 tok', '3. Purge Revoked Docs & Stale Summary']],
+      G06: ['Concrete Trace: Approval Must Bind Exact Draft Revision (Reject Stale v37 Token!)', ['1. Data Updates to 42 -> v37 Invalid', '2. Re-Check Caller ACL Before Write', '3. Commit & Verify Persisted 42']]
+    };
+    const isCompEn = typeof courseLang === 'string' && courseLang === 'en';
+    const item = (isCompEn && mapEn[sceneId]) ? mapEn[sceneId] : map[sceneId];
     if (!item) return '';
     const [head, steps] = item;
     const activeIdx = Math.min(2, stepIdx < 3 ? stepIdx : (clauseIdx % 3));
-    let svg = `<text x="20" y="24" fill="${C.terracotta}" font-size="16" font-weight="700" font-family="var(--font-sans)">💡 ${esc(head)}</text>`;
+    let svg = `<text x="20" y="24" fill="${C.terracotta}" font-size="15.5" font-weight="700" font-family="var(--font-sans)">💡 ${esc(head)}</text>`;
     steps.forEach((lbl, i) => {
       const x = 16 + i * 338;
       const on = i === activeIdx;
       const done = i < activeIdx;
       svg += `<rect x="${x}" y="44" width="314" height="96" rx="12" fill="${on ? 'rgba(237,130,84,0.16)' : done ? 'rgba(190,214,174,0.10)' : '#131614'}" stroke="${on ? C.terracotta : done ? C.sage : C.border}" stroke-width="${on ? 2.4 : 1.3}"/>`;
-      svg += `<text x="${x + 18}" y="74" fill="${on ? C.terracotta : done ? C.sage : C.subtle}" font-size="13" font-weight="700" font-family="var(--font-mono)">STEP 0${i + 1}${done ? ' ✓' : on ? ' · 当前' : ''}</text>`;
+      svg += `<text x="${x + 18}" y="74" fill="${on ? C.terracotta : done ? C.sage : C.subtle}" font-size="13" font-weight="700" font-family="var(--font-mono)">STEP 0${i + 1}${done ? ' ✓' : on ? (isCompEn ? ' · ACTIVE' : ' · 当前') : ''}</text>`;
       svg += `<text x="${x + 18}" y="110" fill="${on ? '#ffffff' : C.muted}" font-size="16" font-weight="${on ? 650 : 450}" font-family="var(--font-sans)">${esc(lbl)}</text>`;
       if (i < 2) svg += svgArrow(x + 316, 92, x + 336, 92, done || on ? C.terracotta : C.subtle, 2.2);
     });
@@ -4923,16 +4947,30 @@
     // Translate common visual stage status pills inside #diagram in EN mode
     const diagEl = $('diagram');
     if (diagEl && isEn) {
-      diagEl.querySelectorAll('.node-state, .budget-limit, .trace-head, .case-banner, th').forEach(el => {
-        if (!el.textContent) return;
+      if (scene) diagEl.innerHTML = drawVisual(currentStep().visual, clauseIndex, currentStep().clauses.length, scene.id, stepIndex);
+      const exactCellMap = {
+        '对象': 'Item', '词元编号': 'Token ID', '位置编号': 'Pos ID', '词向量': 'Embedding',
+        '第一格': 'Slot 0', '第二格': 'Slot 1', '第三格': 'Slot 2', '第四格': 'Slot 3',
+        '阶段': 'Stage', '状态': 'State', '耗时': 'Latency', '显存': 'VRAM', '说明': 'Mechanism',
+        '组件': 'Component', '职责': 'Role', '风险': 'Failure Mode', '指标': 'Metric',
+        '用户窗口（单条）': 'Single-Request Client', '12 位用户同时发送': '12 Concurrent Requests',
+        '服务入口': 'Serving Gateway', 'GPU 显存': 'GPU HBM', '双卡扩容': '2-GPU Scale-Out',
+        '请解释什么是 AI Infra？': 'Explain AI Infrastructure end-to-end'
+      };
+      diagEl.querySelectorAll('.node-state, .budget-limit, .table-beat-strip span, th, td, text').forEach(el => {
+        const raw = (el.textContent || '').trim();
+        if (!raw) return;
+        if (exactCellMap[raw]) { el.textContent = exactCellMap[raw]; return; }
         el.textContent = el.textContent
           .replace('⚡ 正在发生', '⚡ Active')
           .replace('✓ 已完成', '✓ Done')
           .replace('⏳ 等待', '⏳ Queued')
           .replace(/^超出\s+/, 'Over by ')
           .replace(/^剩余\s+/, 'Remaining ')
-          .replace('实时状态追踪：', 'Live State Trace: ')
-          .replace('💡 真实例子：', '💡 Concrete Trace: ');
+          .replace(/^取第(\d+)行:\s*(\d+)项$/, 'Row $1 ($2-dim vector)')
+          .replace(/^请求 #(\d+) · 等待中…$/, 'Req #$1 · Queued...')
+          .replace(/^… 共 (\d+) 条并发到达入口$/, '... $1 concurrent requests hit ingress')
+          .replace(/^(\d+) 并发$/, '$1 Concurrent');
       });
     }
 
