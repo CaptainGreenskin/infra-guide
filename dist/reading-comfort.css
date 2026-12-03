@@ -2291,3 +2291,89 @@ details.fp-outline-group > summary .fp-gcount-pill {
   border-color: #3b82f6 !important;
   transform: translateY(-1px);
 }
+
+/* wave53-en-workshops-and-roadmaps */
+.en-workshop-exec-deck {
+  margin: 1rem 0 1.25rem;
+  padding: 1.15rem 1.3rem;
+  border-radius: 14px;
+  border: 1px solid rgba(37, 99, 235, 0.22);
+  background: linear-gradient(180deg, rgba(239, 246, 255, 0.72), rgba(255, 255, 255, 0.96));
+  box-shadow: 0 6px 20px -12px rgba(15, 23, 42, 0.14);
+}
+html[data-theme="dark"] .en-workshop-exec-deck {
+  background: linear-gradient(180deg, rgba(30, 41, 59, 0.88), rgba(15, 23, 42, 0.94));
+  border-color: rgba(96, 165, 250, 0.28);
+}
+.ewed-head {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-bottom: 0.9rem;
+}
+.ewed-kicker {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #2563eb;
+}
+html[data-theme="dark"] .ewed-kicker { color: #60a5fa; }
+.ewed-head strong {
+  font-size: 0.96rem;
+  color: var(--ink, #0f172a);
+}
+.ewed-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+@media (max-width: 900px) {
+  .ewed-grid { grid-template-columns: 1fr; }
+}
+.ewed-card {
+  padding: 0.85rem 0.95rem;
+  border-radius: 10px;
+  background: var(--surface, #fff);
+  border: 1px solid var(--border, rgba(148, 163, 184, 0.26));
+}
+.ewed-card h3 {
+  margin: 0 0 0.4rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--ink, #0f172a);
+}
+.ewed-card p {
+  margin: 0;
+  font-size: 0.82rem;
+  line-height: 1.55;
+  color: var(--muted, #475569);
+}
+details.en-zh-workshop-fold {
+  margin-top: 0.75rem;
+  border: 1px solid var(--border, rgba(148, 163, 184, 0.28));
+  border-radius: 12px;
+  padding: 0.65rem 1rem;
+  background: var(--surface, #fff);
+}
+details.en-zh-workshop-fold > summary {
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.88rem;
+  color: var(--ink, #0f172a);
+  list-style: none;
+}
+details.en-zh-workshop-fold > summary::-webkit-details-marker { display: none; }
+details.en-zh-workshop-fold > summary em {
+  font-style: normal;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #2563eb;
+}
+details.en-zh-workshop-fold[open] > .en-zh-workshop-inner {
+  margin-top: 0.9rem;
+  padding-top: 0.85rem;
+  border-top: 1px dashed var(--border, rgba(148, 163, 184, 0.3));
+}

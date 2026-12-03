@@ -1766,18 +1766,19 @@ function initWorkshopCoachBar(signal){
   clockEl.textContent=m+':'+s;
   clockEl.classList.toggle('is-urgent',secs>0&&secs<=120);
  };
- const stopTimer=()=>{if(timerId){clearInterval(timerId);timerId=null;}toggleBtn.textContent=secs===0?'⏰ 时间到':(secs<900?'▶ 继续计时':'▶ 开始 15 分钟限时作答');};
+ const isWcEn=()=>typeof getInfraLang==='function'&&getInfraLang()==='en';
+ const stopTimer=()=>{if(timerId){clearInterval(timerId);timerId=null;}toggleBtn.textContent=isWcEn()?(secs===0?'⏰ Time Up':(secs<900?'▶ Resume Timer':'▶ Start 15-Min Timed Drill')):(secs===0?'⏰ 时间到':(secs<900?'▶ 继续计时':'▶ 开始 15 分钟限时作答'));};
  toggleBtn.addEventListener('click',()=>{
   if(timerId){stopTimer();return;}
   if(secs===0)secs=900;
-  toggleBtn.textContent='⏸ 暂停计时';
+  toggleBtn.textContent=isWcEn()?'⏸ Pause Timer':'⏸ 暂停计时';
   timerId=setInterval(()=>{
    secs=Math.max(0,secs-1);
    renderClock();
    if(secs===0)stopTimer();
   },1000);
  },{signal});
- bar.querySelector('[data-wc-reset]').addEventListener('click',()=>{stopTimer();secs=900;renderClock();toggleBtn.textContent='▶ 开始 15 分钟限时作答';},{signal});
+ bar.querySelector('[data-wc-reset]').addEventListener('click',()=>{stopTimer();secs=900;renderClock();toggleBtn.textContent=isWcEn()?'▶ Start 15-Min Timed Drill':'▶ 开始 15 分钟限时作答';},{signal});
  bar.querySelectorAll('[data-wc-step]').forEach(btn=>btn.addEventListener('click',()=>{
   const next=!btn.classList.contains('is-done');
   btn.classList.toggle('is-done',next);
@@ -1786,7 +1787,7 @@ function initWorkshopCoachBar(signal){
  expBtn.addEventListener('click',()=>{
   allOpen=!allOpen;
   document.querySelectorAll('main details').forEach(d=>{d.open=allOpen;});
-  expBtn.textContent=allOpen?'收起全部参考推导':'展开全部参考推导';
+  expBtn.textContent=isWcEn()?(allOpen?'Collapse Reference Derivations':'Expand Reference Derivations'):(allOpen?'收起全部参考推导':'展开全部参考推导');
  },{signal});
  bar.querySelector('[data-wc-toolkit]').addEventListener('click',()=>openInfraToolkitDialog('cloud'),{signal});
  bar.querySelector('[data-wc-glossary]').addEventListener('click',()=>openGlossaryDialog(''),{signal});
@@ -1881,7 +1882,54 @@ function initSearchGlossaryHook(){
    box.querySelector('[data-search-open-glossary]')?.addEventListener('click',()=>{dialog?.close?.();openGlossaryDialog(hit[0]);});
    box.querySelectorAll('.spc-item,.spc-video-pill').forEach(link=>link.addEventListener('click',()=>dialog?.close?.()));
   }
- input.addEventListener('input',updateHit);
+ const resultsBox=document.getElementById('search-results');
+ function translateLiveSearchResults(){
+  if(typeof getInfraLang!=='function'||getInfraLang()!=='en'||!resultsBox)return;
+  if(status){
+   const st=status.textContent||'';
+   if(st.includes('可搜'))status.textContent='Search across 99 chapters, 838 sections & 423 glossary terms — type any keyword above.';
+   else if(st.startsWith('找到 ')){
+    const m=st.match(/找到\s*(\d+)/);
+    status.textContent=m?('Found '+m[1]+' matches'+(Number(m[1])>24?' (showing top 24 — add keywords to narrow)':'')):st;
+   }else if(st.includes('没有找到匹配内容')){
+    status.textContent=box.hidden?'No exact matches — try GPU, RoCE, KV Cache, Raft, or GRPO.':'Direct English chapter & glossary matches found above:';
+   }
+  }
+  const emptyP=resultsBox.querySelector('p.search-empty');
+  if(emptyP){
+   emptyP.textContent=box.hidden?'Try "FlashAttention", "RoCE", "KV Cache", "Raft", or "GRPO". Separate multiple keywords with spaces.':'See instant English chapter & studio matches above.';
+  }
+  if(typeof infraEnglishEditions==='object'&&infraEnglishEditions){
+   resultsBox.querySelectorAll('a.search-result').forEach(a=>{
+    if(a.dataset.enTranslated==='1')return;
+    a.dataset.enTranslated='1';
+    const rawHref=a.getAttribute('href')||'';
+    if(rawHref&&!rawHref.includes('lang=en')){
+     const [baseH,hashH]=rawHref.split('#');
+     a.setAttribute('href',baseH+(baseH.includes('?')?'&':'?')+'lang=en'+(hashH?'#'+hashH:''));
+    }
+    const chId=rawHref.match(/\/article\/([a-z0-9-]+)\//)?.[1];
+    const ed=chId?infraEnglishEditions[chId]:null;
+    const meta=chId&&typeof articleById==='function'?articleById(chId):null;
+    const pId=chId?(chapterToPillarMap.get(chId)||'ai'):null;
+    const pLbl=pId&&infraPillarMetaEn[pId]?infraPillarMetaEn[pId].navLabel:'Systems';
+    const sm=a.querySelector('small'),stEl=a.querySelector('strong'),pEl=a.querySelector('p');
+    if(ed){
+     if(sm)sm.innerHTML='Chapter '+(meta?.number||chId)+' · '+escapeHTML(pLbl)+'<span>English Edition</span>';
+     if(stEl&&ed.titleEn)stEl.textContent=(meta?.number?meta.number+' ':'')+ed.titleEn;
+     if(pEl&&(ed.subtitleEn||ed.summaryEn))pEl.textContent=ed.subtitleEn||ed.summaryEn;
+    }else if(sm){
+     sm.innerHTML=sm.innerHTML.replace('系统知识点','System Concept').replace(/章节\s+/,'Chapter ');
+    }
+   });
+  }
+ }
+ if(resultsBox&&typeof MutationObserver==='function'&&!resultsBox.dataset.enObsBound){
+  resultsBox.dataset.enObsBound='1';
+  const obs=new MutationObserver(()=>translateLiveSearchResults());
+  obs.observe(resultsBox,{childList:true});
+ }
+ input.addEventListener('input',()=>{updateHit();setTimeout(translateLiveSearchResults,10);});
  dialog?.addEventListener?.('close',()=>{box.hidden=true;box.innerHTML='';});
 }
 
@@ -24412,6 +24460,153 @@ const infraModuleMetaEn = {
   'practice': ['End-to-End Full-Stack Capstone Labs & Production Readiness Gates', 'Validate cross-layer invariants under fault injection across Cloud networking, GPU serving pools, and auditable Agent workflows.']
 };
 
+
+const interviewWorkshopEnSpecs = {
+  plan: {
+    eyebrow: 'INTERVIEW WORKSHOP · 6-STEP PREPARATION SEQUENCE',
+    title: '6-Step System Design & Infrastructure Prep Plan',
+    desc: 'Build a Closed-Loop Preparation Workflow: Trace One Request -> Narrow via Evidence -> Implement Deterministically -> Specialize by Role -> Compose Full-Stack Design -> Blind Oral Recall.',
+    bc: '6-Step Prep Sequence',
+    guideHeadline: 'Never Cram Blindly: Master the 6-Step Closed Loop from Request Tracing to Blind Spoken Recall',
+    guideBody: 'Interviewers rapidly probe down to physical mechanisms when you recite memorized bullet points. Follow these 6 steps to trace one end-to-end request across DNS, TCP/TLS, K8s scheduling, WAL commit, GPU serving, and Agent sandboxes.',
+    guideTip: 'Spend the final 48 hours doing 90-second blind spoken drills out loud rather than passively re-reading notes—spoken fluency under follow-up pressure decides Staff/Principal leveling.',
+    cards: [
+      ['01 · Trace & Isolate', 'Draw one complete request path (DNS -> Gateway -> Compute -> Storage / GPU / Tool) and separate On-CPU busy time from Off-CPU queueing/lock waits.'],
+      ['02 · Verify & Specialize', 'Write runnable stdlib/SQL/concurrency reproducers and align your depth with one target role track (Cloud SRE, AI Training/Serving, or Agent Infra).'],
+      ['03 · Compose & Blind-Drill', 'Combine local mechanisms into N-1 multi-AZ designs with explicit RPO/RTO numbers, then practice 2-minute closed-book spoken pitches.']
+    ]
+  },
+  companies: {
+    eyebrow: 'INTERVIEW WORKSHOP · ROLE & LEVELING RUBRICS',
+    title: 'Big-Tech Infrastructure Role Comparison & Leveling Matrix',
+    desc: 'Map real Cloud SRE, Kubernetes Platform, Distributed LLM/RL Training, High-Throughput Inference, and Agent Runtime job descriptions to concrete technical competencies.',
+    bc: 'Role & Company Rubrics',
+    guideHeadline: 'Match Your Prep to the Exact Role Boundary: Cloud SRE vs. LLM Serving Kernel vs. Agent Sandbox Infra',
+    guideBody: 'Job titles like "AI Infra Engineer" or "Platform SRE" span vastly different day-to-day bottlenecks across teams. Compare concrete role expectations first so you invest 80% of your prep on the exact failure modes your panel owns.',
+    guideTip: 'Ask your recruiter upfront whether the team owns cluster scheduling/networking, training/inference engines, or Agent runtime/evaluation—tailoring your project stories to their exact layer doubles signal clarity.',
+    cards: [
+      ['01 · Cloud & Site Reliability', 'Evaluates Linux cgroups/page-cache accounting, K8s reconciliation & Pod lifecycle, multi-AZ N-1 capacity math, and evidence-driven outage triage.'],
+      ['02 · AI Training & Serving Systems', 'Evaluates Roofline arithmetic intensity, FlashAttention SRAM tiling, 3D parallelism (TP/PP/ZeRO), PagedAttention KV budgets, and collective goodput.'],
+      ['03 · Agent Runtime & Platform', 'Evaluates zero-trust tool gateways, microVM/namespace sandboxes, durable state machines with idempotency keys, and offline/online trajectory evaluation.']
+    ]
+  },
+  experiences: {
+    eyebrow: 'INTERVIEW WORKSHOP · 35 REAL-WORLD INTERVIEW DEBRIEFS',
+    title: '35 Real-World Infrastructure Interview Debriefs & Follow-Up Chains',
+    desc: 'Deconstruct real technical interview rounds across Cloud Backend/SRE, AI Compute Scheduling, LLM Inference, and Serverless/Agent platforms into verifiable follow-up chains.',
+    bc: '35 Interview Debriefs',
+    guideHeadline: 'Turn One Surface Question into a 3-Layer Follow-Up Defense',
+    guideBody: 'Strong panels rarely stop at your first answer: "Deleted a huge log file—why is disk still 100%?" leads straight to open file descriptors, page cache, and container overlayfs mounts. Practice answering three follow-ups deep.',
+    guideTip: 'Anchor every project story on one real production metric shift (e.g., p99 TTFT 1.8s -> 320ms or ETCD lease timeouts -> 0) and be ready to sketch the failure state machine on a whiteboard.',
+    cards: [
+      ['01 · OS, Network & Storage Roots', 'Unlinked open files (lsof), select/poll/epoll ET vs. LT, virtual memory page faults, TCP half-open power loss, and MySQL WAL/MVCC crash recovery.'],
+      ['02 · Containers, K8s & Multi-AZ', 'OverlayFS + namespaces + cgroups, kube-scheduler affinity vs. taints, Conntrack NAT return paths, PVC retention, and 3-AZ MQ/service routing.'],
+      ['03 · AI Compute & Agent Faults', 'Operator fusion vs. single-kernel tuning, FP16/BF16/FP32 master weight accumulation, FSDP activation OOM, P/D disaggregation, and crashed Agent sandbox recovery.']
+    ]
+  },
+  cloud: {
+    eyebrow: 'INTERVIEW WORKSHOP · CLOUD & KERNEL DEPTH AUDIT',
+    title: 'Cloud-Native, Kernel & Multi-AZ SRE Competency Deep Dive',
+    desc: 'Audit your mastery across Linux process/memory accounting, Kubernetes control loops, VPC/NAT packet paths, consensus leases, and multi-AZ disaster recovery.',
+    bc: 'Cloud & SRE Depth',
+    guideHeadline: 'Bridge the Gap Between "Knowing K8s YAML" and Production Kernel/Control-Plane Mastery',
+    guideBody: 'Senior Cloud & AI-SRE loops test what happens underneath abstractions: how cpu.max throttles multi-threaded bursts, why RSS double-counts shared pages vs. PSS, and how etcd Raft quorum interacts with split-brain fencing.',
+    guideTip: 'Whenever discussing Kubernetes scheduling or networking, state both the control-plane object transition (API Server / etcd revision) and the Linux kernel primitive enforcing it (cgroup v2 / netfilter / eBPF).',
+    cards: [
+      ['01 · Cloud / AI-SRE Track', 'Focus on Linux off-CPU/eBPF diagnostics, cgroup throttling & OOM-killer scores, multi-AZ N-1 failover budgets, and SLO burn-rate alerting.'],
+      ['02 · Cloud-Native Platform R&D', 'Focus on custom controllers, informer level-triggered reconciliation, optimistic concurrency (resourceVersion), webhook admission, and gang scheduling.'],
+      ['03 · IaaS, Virtualization & Storage', 'Focus on KVM/QEMU vCPU scheduling & two-stage EPT paging, virtio queues, VPC overlay encapsulation, and Raft/WAL replication durability.']
+    ]
+  },
+  coding: {
+    eyebrow: 'INTERVIEW WORKSHOP · LIVE SYSTEMS CODING DRILL',
+    title: 'Live Systems Coding: O(1) Max-Stack & DAG Job Dependency Scheduler',
+    desc: 'Practice bug-free systems data structures and topological concurrency scheduling with explicit invariants, edge-case self-tests, and complexity bounds.',
+    bc: 'Live Systems Coding',
+    guideHeadline: 'State Invariants & Edge Cases Before Writing Line 1 of Code',
+    guideBody: 'Most live-coding rejections come from rushing into loops while missing duplicate maximums, empty inputs, dependency cycles, or tie-breaking order. Define your state invariant and time/space bounds first, then write clean modular code.',
+    guideTip: 'Never say "Done!" on the last bracket—walk through empty input, single node, duplicate max values, and a 2-node cycle out loud before handing control back to the interviewer.',
+    cards: [
+      ['01 · Warmup: O(1) Max-Stack', 'Maintain paired value + running-maximum state (or <= / >= duplicate guard on auxiliary stack) so push, pop, top, and get_max all run in strict O(1) time.'],
+      ['02 · Core: DAG Topological Scheduler', 'Use Kahn in-degree queue + cycle detection (visited < total_nodes) to emit deterministic runnable batches and reject circular job dependencies cleanly.'],
+      ['03 · Black-Box Verification', 'Verify duplicate peaks (push 5, 5 -> pop -> max still 5), disconnected subgraphs, and deterministic tie-breaking under bounded worker concurrency.']
+    ]
+  },
+  database: {
+    eyebrow: 'INTERVIEW WORKSHOP · DATABASE & TRANSACTION DIAGNOSTICS',
+    title: 'Database Diagnostics: Composite Indexes, Sort Elimination & WAL Snapshots',
+    desc: 'Compare three execution plans on a 16,000-row multi-tenant job table, then verify MVCC snapshot visibility across two concurrent SQLite WAL connections.',
+    bc: 'Database Diagnostics',
+    guideHeadline: 'Never Guess on Slow Queries: Check Scanned Rows in EXPLAIN & Snapshot Boundaries in MVCC',
+    guideBody: 'Database loops always probe two classics: "Why is LIMIT 5 still slow with an index?" and "Why do two connections read different states?". Align composite index prefix/sort order with MVCC read-view creation to answer with surgical precision.',
+    guideTip: 'When told "a DB call took 700ms", split the latency budget first: 680ms waiting for an exhausted connection pool, 680ms blocked on a row lock, or 500,000 rows scanned + filesorted on disk?',
+    cards: [
+      ['01 · Composite Index Prefix & Order', 'Querying tenant_id=7 AND status="queued" ORDER BY created_at DESC, id DESC LIMIT 5: covering index (tenant_id, status, created_at DESC, id DESC) eliminates full scan + temp B-tree sort.'],
+      ['02 · Stale Read vs. Slow Query', 'Under WAL snapshot isolation, Connection A first SELECT pins its read view (queued -> queued) even after Connection B commits running; starting a new transaction sees running.'],
+      ['03 · Write Amplification Trade-Off', 'LIMIT 5 caps returned bytes, not scanned rows—yet every extra secondary index adds B+Tree page splits and WAL write amplification on high-throughput job updates.']
+    ]
+  },
+  design: {
+    eyebrow: 'INTERVIEW WORKSHOP · PRINCIPAL SYSTEM DESIGN DRILL',
+    title: 'System Design: 3-AZ N-1 Capacity Math & Atomic Training Job Submission',
+    desc: 'Prove why aggregate 3-AZ capacity still melts down on single-AZ loss, and design idempotent gang-scheduled GPU job submission with crash-safe recovery.',
+    bc: 'System Design',
+    guideHeadline: 'Calculate N-1 Capacity & Idempotency Receipts Before Drawing Boxes and Arrows',
+    guideBody: 'Resilient architectures are derived from back-of-envelope math and failure invariants: surviving 1-of-3 AZ loss requires <= 66.7% steady utilization across 3 AZs, atomic gang reservation prevents GPU deadlocks, and idempotency keys stop duplicate side effects.',
+    guideTip: 'Spend the first 3 minutes aligning QPS/GPU scale, consistency boundaries, and explicit RPO/RTO targets with your interviewer—this prevents 80% of mid-interview redesigns.',
+    cards: [
+      ['01 · 3-AZ N-1 Surviving Capacity', 'If peak load needs 90 pods and each AZ caps at 40 pods (120 total), losing 1 AZ leaves only 80 pods (< 90) -> overload cascade! Each surviving AZ must hold peak / (N - 1) headroom.'],
+      ['02 · Idempotent Training Submission', 'Client retries on timeout using client_request_id; API gateway + transactional state store guarantee exactly one queued gang job and return the original receipt without double-billing GPUs.'],
+      ['03 · Lease Heartbeats & Checkpoint Resume', 'Separate control-plane lease expiry from worker checkpoint lineage so preempted ranks fencing-stop stale writers before resuming from the latest committed step.']
+    ]
+  }
+};
+
+const careerRoleEnSpecs = {
+  'cloud-platform': {
+    title: 'Cloud-Native & Platform Engineering Roadmap',
+    desc: 'Master Linux process/cgroup isolation, Kubernetes declarative controllers, etcd consensus, VPC/Service networking, and safe progressive delivery.',
+    label: 'Cloud Platform & K8s',
+    tag: 'Containers · K8s · Control Plane'
+  },
+  'cloud-sre': {
+    title: 'SRE, Observability & Production Resilience Roadmap',
+    desc: 'Master tail-latency attribution, off-CPU/kernel bottlenecks, WAL/replication failover, multi-AZ N-1 capacity planning, and SLO error-budget governance.',
+    label: 'SRE & Resilience',
+    tag: 'Linux · Multi-AZ · On-Call Triage'
+  },
+  'ai-training': {
+    title: 'Distributed LLM & RL Training Systems Roadmap',
+    desc: 'Master Transformer memory math, 3D parallelism (DP/TP/PP/ZeRO/FSDP), RDMA/RoCE collectives, async checkpointing, 10k-GPU goodput, and GRPO post-training.',
+    label: 'Distributed LLM & RL Training',
+    tag: '3D Parallel · Collective · GRPO'
+  },
+  'ai-inference': {
+    title: 'High-Throughput LLM Serving & Gateway Roadmap',
+    desc: 'Master Prefill vs. Decode physics, PagedAttention KV Cache, continuous batching, speculative decoding, P/D disaggregation, quantization, and multi-tenant LLM gateways.',
+    label: 'LLM Serving & Inference',
+    tag: 'KV Cache · vLLM/SGLang · P/D Split'
+  },
+  'ai-operators': {
+    title: 'GPU Architecture, FlashAttention & Kernel Profiling Roadmap',
+    desc: 'Master GPU SIMT warps, HBM/SRAM Roofline bounds, tiling & online softmax in FlashAttention, Triton/CUDA kernel fusion, and Nsight profiling.',
+    label: 'GPU Kernels & Profiling',
+    tag: 'SIMT · SRAM Tiling · Roofline'
+  },
+  'agent-platform': {
+    title: 'Agent Runtime, Sandbox & Durable Execution Roadmap',
+    desc: 'Master ReAct/DAG state harnesses, zero-trust MCP/tool gateways, idempotency receipts, MicroVM/container sandboxes, and crash-recoverable durable execution.',
+    label: 'Agent Runtime & Sandbox Infra',
+    tag: 'Harness · MicroVM · Durable State'
+  },
+  'agent-app': {
+    title: 'Production Agent Context, Memory & Evaluation Roadmap',
+    desc: 'Master hybrid vector/BM25 RAG, context compaction, multi-agent browser/subagent orchestration, trajectory tracing, and regression evaluation gates.',
+    label: 'Production Agent & Eval',
+    tag: 'Context · Subagents · Eval Gates'
+  }
+};
+
 function applyInfraLanguage(lang) {
   if (typeof document.createElement !== "function") return;
   const isEn = lang === "en";
@@ -24449,6 +24644,26 @@ function applyInfraLanguage(lang) {
   }
 
   // Translate #search-open & Reading Toolbar buttons cleanly (restoring exact ZH on toggle back!)
+  const skipLinkEl = document.querySelector(".skip-link");
+  if (skipLinkEl) {
+    rememberZhText(skipLinkEl);
+    skipLinkEl.textContent = isEn ? "Skip to main content" : skipLinkEl.dataset.zhText;
+  }
+  const sDialogInp = document.getElementById("search-input");
+  if (sDialogInp) {
+    if (!sDialogInp.dataset.zhPh) sDialogInp.dataset.zhPh = sDialogInp.getAttribute("placeholder") || "";
+    sDialogInp.setAttribute("placeholder", isEn ? "Search 99 chapters, 838 sections, or 423 terms (e.g. FlashAttention, RoCE, KV Cache, GRPO)..." : sDialogInp.dataset.zhPh);
+  }
+  const sDialogHint = document.querySelector("#search-dialog .search-hint");
+  if (sDialogHint) {
+    rememberZhHTML(sDialogHint);
+    sDialogHint.innerHTML = isEn ? "99 Chapters · 838 Sections · 423 Terms <span>↑ ↓ Navigate · Enter Open</span>" : sDialogHint.dataset.zhHtml;
+  }
+  document.querySelectorAll("[data-copy-code]").forEach(btn => {
+    rememberZhText(btn);
+    if (!isEn) { btn.textContent = btn.dataset.zhText; return; }
+    if (btn.textContent.trim() === "复制代码" || btn.textContent.trim() === "复制") btn.textContent = "Copy";
+  });
   const searchBtnSpan = document.querySelector("#search-open > span");
   if (searchBtnSpan) {
     rememberZhText(searchBtnSpan);
@@ -24785,18 +25000,110 @@ function applyInfraLanguage(lang) {
       });
     }
   } else if (pathClean.startsWith('/roadmap')) {
+    const roleSlug = pathClean.match(/^\/roadmap\/([a-z0-9-]+)\/?$/)?.[1] || '';
+    const rSpec = roleSlug ? careerRoleEnSpecs[roleSlug] : null;
     const h1El = document.querySelector('main.collection h1');
     const descEl = document.querySelector('main.collection > p.description');
+    const eyeEl = document.querySelector('main.collection > .eyebrow');
     const bcEl = document.querySelector('main.collection .breadcrumb');
-    if (h1El) { rememberZhText(h1El); h1El.textContent = isEn ? 'Role-Based Systems & AI Infrastructure Roadmaps' : h1El.dataset.zhText; }
-    if (descEl) { rememberZhText(descEl); descEl.textContent = isEn ? 'Structured role-focused tracks spanning Cloud & Kernel Systems, AI Data & 10k-GPU LLM/RL Training/Serving, and Production Agent Runtimes. Every track can be entered independently.' : descEl.dataset.zhText; }
-    if (bcEl) { rememberZhHTML(bcEl); bcEl.innerHTML = isEn ? '<a href="' + hostedPath('/') + '">InfraAtlas</a> / <span>7 Role-Based Learning Roadmaps</span>' : bcEl.dataset.zhHtml; }
+    if (h1El) { rememberZhText(h1El); h1El.textContent = isEn ? (rSpec ? rSpec.title : 'Role-Based Systems & AI Infrastructure Roadmaps') : h1El.dataset.zhText; }
+    if (descEl) { rememberZhText(descEl); descEl.textContent = isEn ? (rSpec ? rSpec.desc : 'Structured role-focused tracks spanning Cloud & Kernel Systems, AI Data & 10k-GPU LLM/RL Training/Serving, and Production Agent Runtimes. Every track can be entered independently.') : descEl.dataset.zhText; }
+    if (eyeEl) { rememberZhText(eyeEl); eyeEl.textContent = isEn ? (rSpec ? ('ROLE SPRINT ROADMAP · ' + rSpec.tag.toUpperCase()) : 'SEVEN ENGINEERING TRACKS · FULL-STACK SYSTEMS & AI INFRA') : eyeEl.dataset.zhText; }
+    if (bcEl) {
+      rememberZhHTML(bcEl);
+      bcEl.innerHTML = isEn
+        ? (rSpec
+          ? ('<a href="' + hostedPath('/?lang=en') + '">InfraAtlas</a> / <a href="' + hostedPath('/roadmap/?lang=en') + '">Roadmaps</a> / <span>' + escapeHTML(rSpec.label) + '</span>')
+          : ('<a href="' + hostedPath('/?lang=en') + '">InfraAtlas</a> / <span>7 Role-Based Learning Roadmaps</span>'))
+        : bcEl.dataset.zhHtml;
+    }
     const mb = document.querySelector('.roadmap-mythbuster');
     if (mb) {
       rememberZhHTML(mb);
       mb.innerHTML = isEn
         ? '<div><strong>Enter Any Track Independently</strong><span>No need to read Chapters 1-99 linearly before building</span></div><ul><li><b>Cloud &amp; Kernel Track</b> — Processes, virtual memory, eBPF, storage engines, Kubernetes &amp; multi-AZ SRE</li><li><b>AI &amp; RL Systems Track</b> — Jump straight from tokens &amp; matrices into FlashAttention, 3D sharding, KV serving &amp; GRPO</li><li><b>Agent Systems Track</b> — Build zero-trust tool gateways, microVM sandboxes &amp; durable harnesses without training GPUs first</li></ul>'
         : mb.dataset.zhHtml;
+    }
+    // Translate .role-sprint-banner & .rsb-pill across /roadmap/ and /roadmap/<role>/
+    const rsb = document.querySelector('.role-sprint-banner');
+    if (rsb) {
+      const rBadge = rsb.querySelector('.rsb-head .dt-badge');
+      const rStrong = rsb.querySelector('.rsb-head strong');
+      const rAll = rsb.querySelector('.rsb-all');
+      if (rBadge) { rememberZhText(rBadge); rBadge.textContent = isEn ? 'ROLE TRACK NAVIGATOR' : rBadge.dataset.zhText; }
+      if (rStrong) { rememberZhText(rStrong); rStrong.textContent = isEn ? 'Jump Straight to Core Chapters Across 7 Engineering Specializations' : rStrong.dataset.zhText; }
+      if (rAll) { rememberZhText(rAll); rAll.textContent = isEn ? 'All 7 Role Tracks' : rAll.dataset.zhText; }
+      rsb.querySelectorAll('.rsb-pill').forEach(pill => {
+        const pHref = pill.getAttribute('href') || '';
+        const pSlug = pHref.match(/\/roadmap\/([a-z0-9-]+)\//)?.[1] || '';
+        const pSpec = careerRoleEnSpecs[pSlug];
+        if (!pSpec) return;
+        const pB = pill.querySelector('b, strong') || pill.firstElementChild;
+        const pSp = pill.querySelector('span:last-child, small');
+        if (pB && pSp && pB !== pSp) {
+          rememberZhText(pB); rememberZhText(pSp);
+          pB.textContent = isEn ? pSpec.label : pB.dataset.zhText;
+          pSp.textContent = isEn ? pSpec.tag : pSp.dataset.zhText;
+        } else {
+          rememberZhHTML(pill);
+          pill.innerHTML = isEn ? ('<strong>' + escapeHTML(pSpec.label) + '</strong><span>' + escapeHTML(pSpec.tag) + '</span>') : pill.dataset.zhHtml;
+        }
+      });
+      const rSprintStrong = rsb.querySelector('.rsb-info > strong');
+      const rSprintSpan = rsb.querySelector('.rsb-info > span');
+      const rSprintBtn = rsb.querySelector('.rsb-sprint > a.btn');
+      if (rSprintStrong) {
+        rememberZhText(rSprintStrong);
+        if (isEn) {
+          const m = rSprintStrong.dataset.zhText.match(/(\d+)\s*\/\s*(\d+)\s*章（(\d+)%）/);
+          rSprintStrong.textContent = m ? ('Role Mastery: ' + m[1] + ' / ' + m[2] + ' Core Chapters (' + m[3] + '%)') : rSprintStrong.dataset.zhText;
+        } else rSprintStrong.textContent = rSprintStrong.dataset.zhText;
+      }
+      if (rSprintSpan) {
+        rememberZhText(rSprintSpan);
+        if (isEn) {
+          const hm = rSprintSpan.dataset.zhText.match(/([0-9.]+)\s*小时/);
+          rSprintSpan.textContent = hm ? ('Estimated ~' + hm[1] + ' hrs of focused reading remaining') : '🎉 All core chapters for this role completed — ready for verification labs!';
+        } else rSprintSpan.textContent = rSprintSpan.dataset.zhText;
+      }
+      if (rSprintBtn) {
+        rememberZhText(rSprintBtn);
+        if (isEn) {
+          const chId = (rSprintBtn.getAttribute('href') || '').match(/\/article\/([a-z0-9-]+)\//)?.[1];
+          const ed = chId && typeof infraEnglishEditions === 'object' ? infraEnglishEditions[chId] : null;
+          const isResume = rSprintBtn.dataset.zhText.includes('继续');
+          rSprintBtn.textContent = '🚀 ' + (isResume ? 'Continue Next: ' : 'Start Chapter 1: ') + (ed?.dirTitleEn || ed?.titleEn || chId || 'Open') + ' →';
+        } else rSprintBtn.textContent = rSprintBtn.dataset.zhText;
+      }
+    }
+    document.querySelectorAll('.route-selector a').forEach(a => {
+      rememberZhText(a);
+      if (!isEn) { a.textContent = a.dataset.zhText; return; }
+      const h = a.getAttribute('href') || '';
+      if (h.includes('cloud')) a.textContent = 'Cloud & Kernel Track ↓';
+      else if (h.includes('ai')) a.textContent = 'AI & RL Systems Track ↓';
+      else if (h.includes('agent')) a.textContent = 'Agent Systems Track ↓';
+    });
+    document.querySelectorAll('.route-block > .route-title h2').forEach(h2 => {
+      rememberZhText(h2);
+      if (!isEn) { h2.textContent = h2.dataset.zhText; return; }
+      const t = h2.dataset.zhText.trim();
+      if (t === 'Cloud Infra') h2.textContent = 'Cloud, Kernel & Storage Infrastructure';
+      else if (t === 'AI Infra') h2.textContent = 'LLM Training, GPU Kernels & Serving Systems';
+      else if (t === 'Agent Infra') h2.textContent = 'Agent Runtime, Sandboxes & Evaluation';
+    });
+    document.querySelectorAll('.learning-goal-label').forEach(lbl => {
+      rememberZhText(lbl);
+      lbl.textContent = isEn ? 'Role Focus' : lbl.dataset.zhText;
+    });
+    document.querySelectorAll('details.complete-course > summary').forEach(sum => {
+      rememberZhText(sum);
+      sum.textContent = isEn ? 'Complete Track Curriculum, Concept Graph & Stage Milestones' : sum.dataset.zhText;
+    });
+    const goalH2 = document.querySelector('#learning-goal h2');
+    if (goalH2 && rSpec) {
+      rememberZhText(goalH2);
+      goalH2.textContent = isEn ? (rSpec.label + ' — Core Spine & Verification Gates') : goalH2.dataset.zhText;
     }
     const roleHrefMap = {
       'cloud-platform': 'Cloud Platform & K8s',
@@ -24815,16 +25122,21 @@ function applyInfraLanguage(lang) {
       a.textContent = slug ? roleHrefMap[slug] : 'Complete Track';
     });
     if (typeof infraEnglishEditions === 'object' && infraEnglishEditions) {
-      document.querySelectorAll('.roadmap-step a[id^="route-chapter-"]').forEach(a => {
+      document.querySelectorAll('.roadmap-step a[id^="route-chapter-"], #learning-goal a[id^="goal-chapter-"]').forEach(a => {
         const chId = (a.getAttribute('href') || '').match(/\/article\/([a-z0-9-]+)\//)?.[1];
         const ed = chId ? infraEnglishEditions[chId] : null;
         if (!ed) return;
         const tn = [...a.childNodes].find(n => n.nodeType === 3 && n.textContent.trim());
+        const spTitle = !tn ? a.querySelector(':scope > span:not(.chapter-meta-badges):not(.roadmap-plain-sub)') : null;
         const pSub = a.querySelector('.roadmap-plain-sub');
         if (tn && ed.titleEn) {
           if (a.dataset.zhLeadText === undefined) a.dataset.zhLeadText = tn.textContent;
           const num = (a.dataset.zhLeadText.match(/^[A-Z0-9.]+/) || [''])[0];
           tn.textContent = isEn ? ((num ? num + ' ' : '') + ed.titleEn + ' ↗ ') : a.dataset.zhLeadText;
+        } else if (spTitle && ed.titleEn) {
+          rememberZhText(spTitle);
+          const num = (spTitle.dataset.zhText.match(/^[A-Z0-9.]+/) || [''])[0];
+          spTitle.textContent = isEn ? ((num ? num + ' ' : '') + ed.titleEn) : spTitle.dataset.zhText;
         }
         if (pSub && ed.subtitleEn) {
           rememberZhText(pSub);
@@ -24833,14 +25145,119 @@ function applyInfraLanguage(lang) {
       });
     }
   } else if (pathClean.startsWith('/interview')) {
+    const unitSlug = pathClean.match(/^\/interview\/([a-z0-9-]+)\/?$/)?.[1] || '';
+    const wSpec = unitSlug ? interviewWorkshopEnSpecs[unitSlug] : null;
     const h1El = document.querySelector('main.collection h1');
     const descEl = document.querySelector('main.collection > p.description');
     const eyeEl = document.querySelector('main.collection > .eyebrow');
     const bcEl = document.querySelector('main.collection .breadcrumb');
-    if (h1El) { rememberZhText(h1El); h1El.textContent = isEn ? 'System Design & Infrastructure Interview Prep (110 Q&As)' : h1El.dataset.zhText; }
-    if (descEl) { rememberZhText(descEl); descEl.textContent = isEn ? 'Practice Principal-level architectural trade-offs using the Conclusion -> Mechanism -> Back-of-Envelope Math -> Production Guardrail framework.' : descEl.dataset.zhText; }
-    if (eyeEl) { rememberZhText(eyeEl); eyeEl.textContent = isEn ? 'INTERVIEW HUB · 110 PRINCIPAL SYSTEM DESIGN & INFRA Q&AS' : eyeEl.dataset.zhText; }
-    if (bcEl) { rememberZhHTML(bcEl); bcEl.innerHTML = isEn ? '<a href="' + hostedPath('/') + '">InfraAtlas</a> / <span>System Design &amp; Infra Interview Hub</span>' : bcEl.dataset.zhHtml; }
+    if (h1El) { rememberZhText(h1El); h1El.textContent = isEn ? (wSpec ? wSpec.title : 'System Design & Infrastructure Interview Prep (110 Q&As)') : h1El.dataset.zhText; }
+    if (descEl) { rememberZhText(descEl); descEl.textContent = isEn ? (wSpec ? wSpec.desc : 'Practice Principal-level architectural trade-offs using the Conclusion -> Mechanism -> Back-of-Envelope Math -> Production Guardrail framework.') : descEl.dataset.zhText; }
+    if (eyeEl) { rememberZhText(eyeEl); eyeEl.textContent = isEn ? (wSpec ? wSpec.eyebrow : 'INTERVIEW HUB · 110 PRINCIPAL SYSTEM DESIGN & INFRA Q&AS') : eyeEl.dataset.zhText; }
+    if (bcEl) {
+      rememberZhHTML(bcEl);
+      bcEl.innerHTML = isEn
+        ? (wSpec
+          ? ('<a href="' + hostedPath('/?lang=en') + '">InfraAtlas</a> / <a href="' + hostedPath('/interview/?lang=en') + '">Interview Hub</a> / <span>' + escapeHTML(wSpec.bc) + '</span>')
+          : ('<a href="' + hostedPath('/?lang=en') + '">InfraAtlas</a> / <span>System Design &amp; Infra Interview Hub</span>'))
+        : bcEl.dataset.zhHtml;
+    }
+    // Translate .workshop-nav tabs across all /interview/* pages
+    const wNavMap = {
+      '/interview/': 'Interview Hub',
+      '/interview/plan/': 'Prep Sequence',
+      '/interview/companies/': 'Role Rubrics',
+      '/interview/experiences/': '35 Debriefs',
+      '/interview/cloud/': 'Cloud Depth',
+      '/interview/coding/': 'Live Coding',
+      '/interview/database/': 'Database',
+      '/interview/design/': 'System Design'
+    };
+    document.querySelectorAll('.workshop-nav a').forEach(a => {
+      rememberZhText(a);
+      if (!isEn) { a.textContent = a.dataset.zhText; return; }
+      const cleanH = (a.getAttribute('href') || '').split('?')[0].replace(/^\/infra-guide(?=\/)/, '');
+      if (wNavMap[cleanH]) a.textContent = wNavMap[cleanH];
+    });
+    // Translate .workshop-plain-guide & .workshop-coach-bar on /interview/<unit>/ sub-routes
+    if (wSpec) {
+      const wpg = document.querySelector('.workshop-plain-guide');
+      if (wpg) {
+        const bEl = wpg.querySelector('.dt-badge'), stEl = wpg.querySelector('.wpg-head strong'), pEl = wpg.querySelector(':scope > p'), tipB = wpg.querySelector('.wpg-tip > b'), tipSp = wpg.querySelector('.wpg-tip > span');
+        if (bEl) { rememberZhText(bEl); bEl.textContent = isEn ? 'PLAIN-ENGLISH PREP GUIDE' : bEl.dataset.zhText; }
+        if (stEl) { rememberZhText(stEl); stEl.textContent = isEn ? ('🧭 ' + wSpec.guideHeadline) : stEl.dataset.zhText; }
+        if (pEl) { rememberZhText(pEl); pEl.textContent = isEn ? wSpec.guideBody : pEl.dataset.zhText; }
+        if (tipB) { rememberZhText(tipB); tipB.textContent = isEn ? '💡 Interviewer Bonus Rule: ' : tipB.dataset.zhText; }
+        if (tipSp) { rememberZhText(tipSp); tipSp.textContent = isEn ? wSpec.guideTip : tipSp.dataset.zhText; }
+      }
+      const wcBar = document.querySelector('.workshop-coach-bar');
+      if (wcBar) {
+        const wcBadge = wcBar.querySelector('.wc-badge'), wcTog = wcBar.querySelector('[data-wc-toggle]'), wcRes = wcBar.querySelector('[data-wc-reset]');
+        const wcExp = wcBar.querySelector('[data-wc-expand]'), wcTk = wcBar.querySelector('[data-wc-toolkit]'), wcGl = wcBar.querySelector('[data-wc-glossary]');
+        const wcRubSpan = wcBar.querySelector('.wc-rubric > span');
+        const wcSteps = wcBar.querySelectorAll('[data-wc-step]');
+        if (wcBadge) { rememberZhText(wcBadge); wcBadge.textContent = isEn ? 'Mock Interview Desk' : wcBadge.dataset.zhText; }
+        if (wcTog) {
+          rememberZhText(wcTog);
+          if (isEn) {
+            const t = wcTog.textContent;
+            if (t.includes('暂停')) wcTog.textContent = '⏸ Pause Timer';
+            else if (t.includes('继续')) wcTog.textContent = '▶ Resume Timer';
+            else if (t.includes('时间到')) wcTog.textContent = '⏰ Time Up';
+            else if (!t.includes('Timer') && !t.includes('Drill')) wcTog.textContent = '▶ Start 15-Min Timed Drill';
+          } else wcTog.textContent = wcTog.dataset.zhText;
+        }
+        if (wcRes) { rememberZhText(wcRes); wcRes.textContent = isEn ? '↺ Reset' : wcRes.dataset.zhText; }
+        if (wcExp) { rememberZhText(wcExp); wcExp.textContent = isEn ? (wcExp.textContent.includes('收起') || wcExp.textContent.includes('Collapse') ? 'Collapse Reference Derivations' : 'Expand Reference Derivations') : wcExp.dataset.zhText; }
+        if (wcTk) { rememberZhText(wcTk); wcTk.textContent = isEn ? '🧮 Capacity Scale' : wcTk.dataset.zhText; }
+        if (wcGl) { rememberZhText(wcGl); wcGl.textContent = isEn ? 'Glossary (423)' : wcGl.dataset.zhText; }
+        if (wcRubSpan) { rememberZhText(wcRubSpan); wcRubSpan.textContent = isEn ? '4-Step Spoken Self-Check:' : wcRubSpan.dataset.zhText; }
+        const stepEnLabels = ['① State Quantitative Conclusion', '② Split Data vs. Control Plane', '③ Back-of-Envelope Boundary Math', '④ Failure Degradation & Guardrail'];
+        wcSteps.forEach((st, idx) => {
+          if (!stepEnLabels[idx]) return;
+          rememberZhText(st);
+          st.textContent = isEn ? stepEnLabels[idx] : st.dataset.zhText;
+        });
+      }
+      // Inject clean English Workshop Executive Walkthrough & fold verbose Chinese reference prose cleanly
+      const wBody = document.querySelector('.workshop-body') || document.querySelector('main.collection > section:last-of-type');
+      if (wBody && Array.isArray(wSpec.cards)) {
+        let enDeck = document.querySelector('.en-workshop-exec-deck');
+        let zhFold = wBody.querySelector(':scope > details.en-zh-workshop-fold');
+        if (isEn) {
+          if (!enDeck) {
+            enDeck = document.createElement('section');
+            enDeck.className = 'en-workshop-exec-deck';
+            enDeck.innerHTML =
+              '<div class="ewed-head"><span class="ewed-kicker">ENGLISH MOCK WORKSHOP BRIEFING · KEY MECHANISMS &amp; SCORING ANCHORS</span><strong>Practice Out Loud with the 15-Minute Timer Above, Then Verify Against the Reference Traces Below</strong></div>' +
+              '<div class="ewed-grid">' + wSpec.cards.map(([ct, cb]) =>
+                '<article class="ewed-card"><h3>' + escapeHTML(ct) + '</h3><p>' + escapeHTML(cb) + '</p></article>'
+              ).join('') + '</div>';
+            wBody.before(enDeck);
+          }
+          if (!zhFold) {
+            zhFold = document.createElement('details');
+            zhFold.className = 'en-zh-workshop-fold';
+            zhFold.open = (unitSlug === 'coding' || unitSlug === 'database' || unitSlug === 'design');
+            const sum = document.createElement('summary');
+            sum.innerHTML = '<span>📖 <b>Verbatim SQL / Python Prompts, Execution Plans &amp; Step-by-Step Scoring Rubric</b></span><em>Toggle Reference ▾</em>';
+            const inner = document.createElement('div');
+            inner.className = 'en-zh-workshop-inner';
+            while (wBody.firstChild) inner.appendChild(wBody.firstChild);
+            zhFold.appendChild(sum);
+            zhFold.appendChild(inner);
+            wBody.appendChild(zhFold);
+          }
+        } else {
+          if (enDeck) enDeck.remove();
+          if (zhFold) {
+            const inner = zhFold.querySelector('.en-zh-workshop-inner');
+            if (inner) { while (inner.firstChild) wBody.insertBefore(inner.firstChild, zhFold); }
+            zhFold.remove();
+          }
+        }
+      }
+    }
     const ctrlH2 = document.querySelector('.interview-intro > strong, .interview-controls h2');
     const ctrlP = document.querySelector('.interview-intro > p:not(#interview-progress), .interview-controls > p:not(#interview-progress)');
     if (ctrlH2) { rememberZhText(ctrlH2); ctrlH2.textContent = isEn ? 'How to Run a 2-Minute Mock Interview Loop' : ctrlH2.dataset.zhText; }
@@ -24883,77 +25300,22 @@ function applyInfraLanguage(lang) {
         : sh.dataset.zhHtml;
     });
     if (typeof infraEnglishEditions === 'object' && infraEnglishEditions) {
-      document.querySelectorAll('.interview-card, .interview-bank-card').forEach((card, cIdx) => {
-        const artLink = card.querySelector('a[href*="/article/"]');
-        const m = (artLink?.getAttribute('href') || '').match(/\/article\/([a-z0-9-]+)\//);
-        const chId = m ? m[1] : '';
+      document.querySelectorAll('.interview-card').forEach(card => {
+        const chLink = card.querySelector('a[href*="/article/"]');
+        const chId = (chLink?.getAttribute('href') || '').match(/\/article\/([a-z0-9-]+)\//)?.[1];
         const ed = chId ? infraEnglishEditions[chId] : null;
         if (!ed || !ed.interviewPitchEn) return;
-        const ip = ed.interviewPitchEn;
         const h3 = card.querySelector('h3');
-        if (h3 && (ip.questionEn || ed.titleEn)) {
-          rememberZhText(h3);
-          const qBase = ip.questionEn || ed.titleEn;
-          const dupIdx = card.dataset.enVariantIdx || (() => {
-            const sameCards = [...document.querySelectorAll('.interview-card, .interview-bank-card')].filter(c => (c.querySelector('a[href*="/article/"]')?.getAttribute('href') || '').includes('/article/' + chId + '/'));
-            const pos = sameCards.indexOf(card);
-            card.dataset.enVariantIdx = String(pos);
-            return String(pos);
-          })();
-          h3.textContent = isEn
-            ? (Number(dupIdx) > 0 && ed.subtitleEn ? (ed.titleEn + ': ' + ed.subtitleEn) : qBase)
-            : h3.dataset.zhText;
-        }
-        const chkLbl = card.querySelector('.interview-bottom label');
-        if (chkLbl) {
-          const inp = chkLbl.querySelector('input');
-          if (!chkLbl.dataset.zhLabelText) {
-            chkLbl.dataset.zhLabelText = [...chkLbl.childNodes].filter(n => n.nodeType === 3).map(n => n.textContent).join('');
-          }
-          [...chkLbl.childNodes].filter(n => n.nodeType === 3).forEach(n => n.remove());
-          chkLbl.append(document.createTextNode(isEn ? ' Mastered spoken pitch & follow-up' : chkLbl.dataset.zhLabelText));
-        }
-        card.querySelectorAll('.interview-links a').forEach(a => {
-          rememberZhText(a);
-          if (!isEn) { a.textContent = a.dataset.zhText; return; }
-          const href = a.getAttribute('href') || '';
-          if (href.includes('/courses/')) {
-            const sm = a.dataset.zhText.match(/\(([A-Z0-9]+)\)/);
-            a.textContent = '16:9 Studio' + (sm ? ' (' + sm[1] + ')' : '') + ' ↗';
-          } else if (href.includes('/article/')) {
-            const nm = a.dataset.zhText.match(/\(([A-Z0-9.]+)\)/);
-            a.textContent = 'Deep-Dive Chapter' + (nm ? ' (' + nm[1] + ')' : '') + ' →';
-          }
-        });
-        let enPanel = card.querySelector('.ibc-en-pitch-panel');
-        if (isEn) {
-          if (!enPanel) {
-            enPanel = document.createElement('div');
-            enPanel.className = 'ibc-en-pitch-panel';
-            enPanel.innerHTML =
-              '<div class="ibc-en-head"><span class="ibc-en-tag">🎤 60s SPOKEN PITCH · ' + escapeHTML(ed.dirTitleEn || chId) + '</span>' +
-              '<button type="button" class="ibc-en-tts" data-iv-tts>🔊 Listen (en-US)</button></div>' +
-              '<p class="ibc-en-a">' + escapeHTML(ip.pitchEn || ed.summaryEn) + '</p>' +
-              (ip.followUpEn ? '<p class="ibc-en-f"><strong>⚡ Follow-Up Defense:</strong> ' + escapeHTML(ip.followUpEn) + '</p>' : '');
-            enPanel.querySelector('[data-iv-tts]')?.addEventListener('click', ev => {
-              const b = ev.currentTarget;
-              if (!('speechSynthesis' in window)) return;
-              if (window.speechSynthesis.speaking) { window.speechSynthesis.cancel(); b.textContent = '🔊 Listen (en-US)'; return; }
-              const u = new SpeechSynthesisUtterance((ip.questionEn || '') + '. ' + (ip.pitchEn || ''));
-              u.lang = 'en-US'; u.rate = 0.98;
-              u.onend = () => { b.textContent = '🔊 Listen (en-US)'; };
-              b.textContent = '⏹ Stop';
-              window.speechSynthesis.speak(u);
-            });
-            if (h3?.after) h3.after(enPanel);
-          }
-          enPanel.hidden = false;
-        } else if (enPanel) {
-          enPanel.hidden = true;
+        const lead = card.querySelector('.interview-core-lead');
+        if (h3 && ed.interviewPitchEn.questionEn) { rememberZhText(h3); h3.textContent = isEn ? ed.interviewPitchEn.questionEn : h3.dataset.zhText; }
+        if (lead && ed.interviewPitchEn.pitch60s) {
+          rememberZhHTML(lead);
+          lead.innerHTML = isEn
+            ? ('<b>🎙️ 60s English Pitch:</b> ' + escapeHTML(ed.interviewPitchEn.pitch60s) + (ed.interviewPitchEn.followUpTrap ? '<br><b>⚠️ Follow-Up Trap:</b> ' + escapeHTML(ed.interviewPitchEn.followUpTrap) : ''))
+            : lead.dataset.zhHtml;
         }
       });
     }
-    document.querySelector('.flashcard-deck-panel')?._rerenderDeck?.();
   } else if (pathClean.startsWith('/problems')) {
     const h1El = document.querySelector('main.collection h1');
     const descEl = document.querySelector('main.collection > p.description');
