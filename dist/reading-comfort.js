@@ -837,27 +837,144 @@ function initHomeInteractive(signal){
 }
 
 function initOutlineControls(signal){
- const firstTree=document.getElementById('outline-cloud');
+ const fullOutline=document.getElementById('full-outline');
+ if(!fullOutline)return;
+
+ // Upgrade /outline/ top title, description, quick-jump pills, and fold legacy 3-col panorama into a sleek 1-line beginner guide!
+ const mainCol=document.querySelector('main.collection');
+ if(mainCol&&!mainCol.dataset.sixPillarOutlineReady){
+  mainCol.dataset.sixPillarOutlineReady='1';
+  const bc=mainCol.querySelector('.breadcrumb'),eye=mainCol.querySelector(':scope > .eyebrow'),h1=mainCol.querySelector(':scope > h1'),desc=mainCol.querySelector(':scope > p.description');
+  if(bc){bc.innerHTML='<a href="'+escapeHTML(hostedPath('/'))+'">InfraAtlas</a><span>／ 六层全栈系统与智能底座大纲（99 章）</span>';bc.dataset.zhHtml=bc.innerHTML;}
+  if(eye){eye.textContent='SIX-LAYER FULL-STACK CURRICULUM · 六大系统支柱 · 26 个核心子域 · 99 章精讲';eye.dataset.zhText=eye.textContent;}
+  if(h1){h1.textContent='六层全栈系统与智能底座大纲';h1.dataset.zhText=h1.textContent;}
+  if(desc){desc.textContent='从硅片缓存与智算互连、操作系统与网络内核、分布式存储与 PB 级 AI Data，到云原生可靠性、万卡大模型训推强化与生产级智能体运行时——全站 99 章 · 838 节按六层架构全景展开。';desc.dataset.zhText=desc.textContent;}
+  const pathNav=mainCol.querySelector('.path-links');
+  if(pathNav){
+   pathNav.innerHTML=infraSixPillars.map(p=>{
+    const cnt=p.groups.reduce((s,g)=>s+g.ids.length,0);
+    return '<a href="#outline-pillar-'+p.id+'" data-jump-pillar="'+p.id+'">'+escapeHTML(p.code+' '+p.short)+' ('+cnt+') ↓</a>';
+   }).join('')+
+   '<a href="'+escapeHTML(hostedPath('/courses/?deck=overview'))+'">🎬 16:9 动画剧场 (126 幕) ↗</a>'+
+   '<a href="'+escapeHTML(hostedPath('/roadmap/'))+'">🧭 7 大岗位学习路线 →</a>';
+  }
+  const pano=mainCol.querySelector(':scope > .domain-panorama');
+  if(pano&&!pano.closest('details.outline-panorama-fold')){
+   const fold=document.createElement('details');
+   fold.className='interview-guide-fold outline-panorama-fold';
+   const sum=document.createElement('summary');
+   sum.innerHTML='<span>🧭 <b>零基础第一次看大纲？</b>点此展开「12 个生活直觉问题速览 · 3 分钟找准切入口」</span><em>展开新手导览 ▾</em>';
+   pano.before(fold);
+   fold.append(sum,pano);
+  }
+ }
+
+ // Physically reorganize #full-outline from legacy 3-track (Cloud/AI/Agent) into 6 Full-Stack Pillars & 26 Open Sub-Domains!
+ if(!fullOutline.dataset.sixPillarRebuilt){
+  const chapterNodeMap=new Map();
+  for(const a of fullOutline.querySelectorAll('.outline-chapter')){
+   const chId=new URL(a.href,location.href).pathname.match(/\/article\/([a-z0-9-]+)\/?$/)?.[1];
+   if(chId&&!chapterNodeMap.has(chId))chapterNodeMap.set(chId,a);
+  }
+  if(chapterNodeMap.size>=90){
+   fullOutline.dataset.sixPillarRebuilt='1';
+   const h2=fullOutline.querySelector(':scope > h2');
+   const introP=fullOutline.querySelector(':scope > p');
+   if(h2){h2.textContent='六层全栈课程目录（01 硬件底座 → 06 智能体系统 · 共 99 章）';h2.dataset.zhText=h2.textContent;}
+   if(introP){introP.textContent='全部 26 个核心子域默认展开以便直接扫读；可点击下方「01–06 系统层」或「基础必修 / 双层沙盘 / 收藏」胶囊一键聚焦目标章节。';introP.dataset.zhText=introP.textContent;}
+   fullOutline.querySelectorAll(':scope > .outline-tree').forEach(t=>t.remove());
+
+   infraSixPillars.forEach((p,pIdx)=>{
+    const sec=document.createElement('section');
+    sec.className='outline-tree pillar-outline-section pillar-tone-'+p.id;
+    sec.id='outline-pillar-'+p.id;
+    sec.dataset.pillarSection=p.id;
+    const pChaptersTotal=p.groups.reduce((s,g)=>s+g.ids.filter(id=>chapterNodeMap.has(id)).length,0);
+    const pDoneTotal=p.groups.reduce((s,g)=>s+g.ids.filter(id=>chapterNodeMap.get(id)?.dataset.readingState==='done').length,0);
+    const head=document.createElement('div');
+    head.className='pillar-outline-head';
+    if(pIdx===0)head.id='outline-cloud'; // preserve legacy anchor fallback
+    head.innerHTML=
+     '<div class="poh-main"><div class="poh-title-row"><span class="poh-code">'+escapeHTML(p.code)+'</span><h3 class="poh-title">'+escapeHTML(p.label)+'</h3><span class="poh-en">'+escapeHTML(p.en)+'</span></div>'+
+     '<p class="poh-desc">'+escapeHTML(p.desc)+'</p></div>'+
+     '<div class="poh-meta"><span class="poh-count" data-poh-count>'+(pDoneTotal>0?'已读 '+pDoneTotal+' / ':'共 ')+pChaptersTotal+' 章</span>'+
+     '<a class="poh-entry" href="'+escapeHTML(hostedPath(p.entry))+'">进入本层开篇 →</a></div>';
+    sec.appendChild(head);
+
+    const groupsWrap=document.createElement('div');
+    groupsWrap.className='pillar-outline-groups';
+    for(const g of p.groups){
+     const links=g.ids.map(id=>chapterNodeMap.get(id)).filter(Boolean);
+     if(!links.length)continue;
+     const det=document.createElement('details');
+     det.className='fp-outline-group';
+     det.dataset.directoryModule=g.code.toLowerCase();
+     det.dataset.fpGkey=p.id+':'+g.code;
+     det.open=true;
+     const doneInG=links.filter(l=>l.dataset.readingState==='done').length;
+     const actInG=links.filter(l=>l.dataset.readingState==='active').length;
+     const sum=document.createElement('summary');
+     sum.innerHTML='<span class="fp-gcode">'+escapeHTML(g.code)+'</span><strong class="fp-gname">'+escapeHTML(g.name)+'</strong>'+
+      ((doneInG||actInG)?'<em class="outline-module-progress">'+(doneInG?'已读 '+doneInG+'/'+links.length:'')+(doneInG&&actInG?' · ':'')+(actInG?'进行中 '+actInG:'')+'</em>':'')+
+      '<span class="fp-gcount-pill">'+links.length+' 章</span>';
+     det.appendChild(sum);
+     const grid=document.createElement('div');
+     grid.className='outline-group-grid';
+     for(const link of links){
+      const chId=new URL(link.href,location.href).pathname.match(/\/article\/([a-z0-9-]+)\/?$/)?.[1]||'';
+      link.dataset.pillar=p.id;
+      link.dataset.chId=chId;
+      const prioEl=link.querySelector('.chapter-priority');
+      if(prioEl&&!link.dataset.zhPrio)link.dataset.zhPrio=(prioEl.dataset.zhText||prioEl.textContent||'').trim();
+      // Clean main title text node while preserving .chapter-priority and .chapter-meta-badges!
+      const tn=[...link.childNodes].find(n=>n.nodeType===3&&n.textContent.trim());
+      if(tn){
+       const meta=typeof articleById==='function'?articleById(chId):null;
+       const cleanT=cleanPillarChapterTitles[chId];
+       if(cleanT&&meta?.number){
+        tn.textContent=' '+meta.number+' '+cleanT+' →';
+       }
+       link.dataset.zhMainText=tn.textContent;
+      }
+      grid.appendChild(link);
+     }
+     det.appendChild(grid);
+     groupsWrap.appendChild(det);
+    }
+    sec.appendChild(groupsWrap);
+    fullOutline.appendChild(sec);
+   });
+  }
+ }
+
+ const firstTree=fullOutline.querySelector('.outline-tree');
  if(!firstTree)return;
- const allChapters=[...document.querySelectorAll('#full-outline .outline-chapter')];
- const detailsList=[...document.querySelectorAll('#full-outline details[data-directory-module]')];
+ const allChapters=[...fullOutline.querySelectorAll('.outline-chapter')];
+ const detailsList=[...fullOutline.querySelectorAll('details[data-directory-module]')];
  if(!allChapters.length)return;
- if(typeof plainChapterGuides==='object'&&plainChapterGuides){
-  for(const link of allChapters){
-   if(link.querySelector('.outline-plain-sub'))continue;
-   const chId=new URL(link.href,location.href).pathname.match(/\/article\/([a-z0-9-]+)\/?$/)?.[1];
+
+ // Ensure data-pillar, data-deepsim & .outline-plain-sub are populated BEFORE counting!
+ for(const link of allChapters){
+  const chId=link.dataset.chId||new URL(link.href,location.href).pathname.match(/\/article\/([a-z0-9-]+)\/?$/)?.[1]||'';
+  if(!link.dataset.pillar&&chId)link.dataset.pillar=chapterToPillarMap.get(chId)||'cloud';
+  const prioEl=link.querySelector('.chapter-priority');
+  if(prioEl&&!link.dataset.zhPrio)link.dataset.zhPrio=(prioEl.dataset.zhText||prioEl.textContent||'').trim();
+  const hasDeepSim=Boolean(chId&&chapterMicroSimMap[chId]&&deepMicroSimDefinitions[chapterMicroSimMap[chId]]);
+  if(hasDeepSim)link.dataset.deepsim='1';
+  if(!link.querySelector('.outline-plain-sub')&&typeof plainChapterGuides==='object'&&plainChapterGuides){
    const sub=chId&&plainChapterGuides[chId]?.subtitle;
-   const hasDeepSim=Boolean(chId&&chapterMicroSimMap[chId]&&deepMicroSimDefinitions[chapterMicroSimMap[chId]]);
-   if(hasDeepSim)link.dataset.deepsim='1';
    if(sub){
     const span=document.createElement('span');
     span.className='outline-plain-sub';
-    span.textContent='白话：'+sub+(hasDeepSim?' · ⚡ 含深水区双层沙盘':'');
-    link.appendChild(span);
+    span.textContent='💡 '+sub+(hasDeepSim?' · ⚡ 双层沙盘':'');
+    span.dataset.zhText=span.textContent;
+    const badges=link.querySelector('.chapter-meta-badges');
+    if(badges)badges.before(span);else link.appendChild(span);
    }
   }
  }
- const getPrio=link=>(link.querySelector('.chapter-priority')?.textContent||'').trim();
+
+ const getPrio=link=>link.dataset.zhPrio||(link.querySelector('.chapter-priority')?.textContent||'').trim();
  const basicCount=allChapters.filter(l=>getPrio(l)==='基础必修').length;
  const spineCount=allChapters.filter(l=>{const p=getPrio(l);return p==='基础必修'||p==='岗位重点';}).length;
  const deepCount=allChapters.filter(l=>getPrio(l)==='专题深入').length;
@@ -867,59 +984,88 @@ function initOutlineControls(signal){
  const bar=document.createElement('div');
  bar.className='outline-controls';
  bar.setAttribute('role','region');
- bar.setAttribute('aria-label','大纲优先级筛选与快速检索');
- bar.innerHTML='<div class="outline-pillar-strip" role="group" aria-label="按六层系统架构筛选">'+'<button type="button" class="active" data-outline-pillar="all">🏛️ 全部六大系统层 ('+allChapters.length+')</button>'+infraSixPillars.map(p=>'<button type="button" data-outline-pillar="'+p.id+'">'+escapeHTML(p.code+' '+p.short)+' ('+allChapters.filter(l=>l.dataset.pillar===p.id).length+')</button>').join('')+'</div>'+'<div class="outline-filter-pills" role="group" aria-label="按阅读优先级筛选">'+
-  '<button type="button" class="active" data-outline-filter="all">全部 ('+allChapters.length+')</button>'+
-  '<button type="button" data-outline-filter="basic">新手必读 · 基础必修 ('+basicCount+')</button>'+
-  '<button type="button" data-outline-filter="spine">核心主干 ('+spineCount+')</button>'+
-  '<button type="button" data-outline-filter="deep">专题深入 ('+deepCount+')</button>'+
-  '<button type="button" data-outline-filter="deepsim">⚡ 双层推演沙盘 ('+deepSimCount+')</button>'+
-  '<button type="button" data-outline-filter="starred">⭐ 收藏与笔记 ('+starredCount+')</button></div>'+
-  '<div class="outline-tools-right"><input type="search" class="outline-search" placeholder="搜章节或编号（如 KV Cache）…" aria-label="按关键词筛选大纲章节"><button type="button" data-outline-expand>展开全部模块</button><button type="button" data-export-notes>📥 导出笔记</button><button type="button" data-open-toolkit>显存·容量速算尺</button><button type="button" data-open-glossary>术语词典 ('+beginnerGlossary.length+')</button></div>'+
+ bar.setAttribute('aria-label','六层系统架构筛选与快速检索');
+ bar.innerHTML=
+  '<div class="outline-pillar-strip" role="tablist" aria-label="按六层系统架构筛选">'+
+   '<button type="button" class="active" data-outline-pillar="all">🏛️ 全部六大系统层 ('+allChapters.length+')</button>'+
+   infraSixPillars.map(p=>'<button type="button" data-outline-pillar="'+p.id+'">'+escapeHTML(p.code+' '+p.short)+' ('+allChapters.filter(l=>l.dataset.pillar===p.id).length+')</button>').join('')+
+  '</div>'+
+  '<div class="outline-controls-row2">'+
+   '<div class="outline-filter-pills" role="group" aria-label="按阅读优先级筛选">'+
+    '<button type="button" class="active" data-outline-filter="all">全部 ('+allChapters.length+')</button>'+
+    '<button type="button" data-outline-filter="basic">新手必读 · 基础必修 ('+basicCount+')</button>'+
+    '<button type="button" data-outline-filter="spine">核心主干 ('+spineCount+')</button>'+
+    '<button type="button" data-outline-filter="deep">专题深入 ('+deepCount+')</button>'+
+    '<button type="button" data-outline-filter="deepsim">⚡ 双层推演沙盘 ('+deepSimCount+')</button>'+
+    '<button type="button" data-outline-filter="starred">⭐ 收藏与笔记 ('+starredCount+')</button>'+
+   '</div>'+
+   '<div class="outline-tools-right">'+
+    '<input type="search" class="outline-search" placeholder="🔍 搜 99 章标题、编号或概念（如 KV Cache、RoCE、AI Data、GRPO）…" aria-label="按关键词筛选大纲章节">'+
+    '<button type="button" data-outline-expand>收起全部子域</button>'+
+    '<button type="button" data-export-notes>📥 导出笔记</button>'+
+    '<button type="button" data-open-toolkit>显存·容量速算尺</button>'+
+    '<button type="button" data-open-glossary>术语词典</button>'+
+   '</div>'+
+  '</div>'+
   '<p class="outline-filter-status" aria-live="polite" hidden></p>';
  firstTree.before(bar);
 
- let mode='all',pillarFilter='all',allExpanded=false;
+ let mode='all',pillarFilter='all',allExpanded=true;
  const searchInput=bar.querySelector('.outline-search'),expandBtn=bar.querySelector('[data-outline-expand]'),statusEl=bar.querySelector('.outline-filter-status');
- const savedOpen=new Map(detailsList.map(d=>[d,d.open]));
 
  function applyFilter(){
+  const isEnNow=(typeof getInfraLang==='function'&&getInfraLang()==='en');
   const q=searchInput.value.trim().toLowerCase();
   const filtering=mode!=='all'||pillarFilter!=='all'||q.length>0;
   let shown=0;
   for(const link of allChapters){
    const prio=getPrio(link);
    const matchMode=mode==='all'||(mode==='basic'&&prio==='基础必修')||(mode==='spine'&&(prio==='基础必修'||prio==='岗位重点'))||(mode==='deep'&&prio==='专题深入')||(mode==='starred'&&link.dataset.starred==='1')||(mode==='deepsim'&&link.dataset.deepsim==='1');
-   const matchQuery=!q||link.textContent.toLowerCase().includes(q)||(link.getAttribute('title')||'').toLowerCase().includes(q);
+   const chId=link.dataset.chId||'';
+   const ed=chId&&typeof infraEnglishEditions==='object'?infraEnglishEditions[chId]:null;
+   const enHay=ed?(ed.titleEn+' '+ed.dirTitleEn+' '+(ed.subtitleEn||'')):'';
+   const matchQuery=!q||link.textContent.toLowerCase().includes(q)||(link.getAttribute('title')||'').toLowerCase().includes(q)||enHay.toLowerCase().includes(q);
    const matchPillar=pillarFilter==='all'||link.dataset.pillar===pillarFilter;
    const visible=matchMode&&matchPillar&&matchQuery;
    link.hidden=!visible;
    if(visible)shown++;
   }
-  for(const grp of document.querySelectorAll('#full-outline .outline-directory-group')){
-   grp.hidden=![...grp.querySelectorAll('.outline-chapter')].some(l=>!l.hidden);
-  }
   for(const d of detailsList){
    const hasVisible=[...d.querySelectorAll('.outline-chapter')].some(l=>!l.hidden);
-   d.hidden=filtering&&!hasVisible;
+   d.hidden=!hasVisible;
    if(filtering&&hasVisible)d.open=true;
-   else if(!filtering&&!allExpanded)d.open=Boolean(savedOpen.get(d));
+   else if(!filtering)d.open=allExpanded;
   }
-  for(const tree of document.querySelectorAll('#full-outline .outline-tree')){
-   tree.hidden=filtering&&![...tree.querySelectorAll('.outline-chapter')].some(l=>!l.hidden);
+  for(const tree of fullOutline.querySelectorAll('.outline-tree')){
+   tree.hidden=![...tree.querySelectorAll('.outline-chapter')].some(l=>!l.hidden);
   }
   if(filtering){
    statusEl.hidden=false;
-   const modeName={basic:'新手必读（基础必修）',spine:'核心主干（必修 + 岗位重点）',deep:'专题深入',starred:'重点收藏与笔记章节',all:'全部章节'}[mode];
-   const emptyHint=(mode==='starred'&&shown===0)?'（打开任意章节点击顶部「☆ 收藏本章」或「📝 随手笔记」即可加入此处）':'';
-   statusEl.innerHTML='<span>当前筛选：<b>'+escapeHTML(modeName+(q?' · 含“'+searchInput.value.trim()+'”':''))+'</b>，共匹配 <b>'+shown+'</b> / '+allChapters.length+' 章'+escapeHTML(emptyHint)+'</span><button type="button" data-outline-reset>清除筛选 ×</button>';
+   const pObj=infraSixPillars.find(x=>x.id===pillarFilter);
+   const pName=pillarFilter==='all'?'':(isEnNow?(infraPillarMetaEn[pillarFilter]?.navLabel||pillarFilter):(pObj?pObj.code+' '+pObj.label:''));
+   const modeNameZh={basic:'新手必读（基础必修）',spine:'核心主干（必修 + 岗位重点）',deep:'专题深入',deepsim:'双层推演沙盘',starred:'收藏与笔记章节',all:'全部优先级'}[mode]||'全部';
+   const modeNameEn={basic:'Core Foundations',spine:'Role Spine',deep:'Advanced Deep-Dives',deepsim:'Dual-Layer Sandboxes',starred:'Bookmarked & Notes',all:'All Priorities'}[mode]||'All';
+   const summaryParts=[pName,(mode!=='all'?(isEnNow?modeNameEn:modeNameZh):''),(q?(isEnNow?'matching "'+searchInput.value.trim()+'"':'含“'+searchInput.value.trim()+'”'):'')].filter(Boolean).join(' · ');
+   statusEl.innerHTML=isEnNow
+    ?('<span>Active Filter: <b>'+escapeHTML(summaryParts||'Filtered')+'</b> — Showing <b>'+shown+'</b> / '+allChapters.length+' chapters</span><button type="button" data-outline-reset>Reset Filters ×</button>')
+    :('<span>当前筛选：<b>'+escapeHTML(summaryParts||'全部')+'</b> — 共匹配 <b>'+shown+'</b> / '+allChapters.length+' 章</span><button type="button" data-outline-reset>清除筛选 ×</button>');
    statusEl.querySelector('[data-outline-reset]')?.addEventListener('click',()=>{
-    mode='all';pillarFilter='all';bar.querySelectorAll('[data-outline-pillar]').forEach(b=>b.classList.toggle('active',b.dataset.outlinePillar==='all'));searchInput.value='';
+    mode='all';pillarFilter='all';searchInput.value='';
+    bar.querySelectorAll('[data-outline-pillar]').forEach(b=>b.classList.toggle('active',b.dataset.outlinePillar==='all'));
     bar.querySelectorAll('[data-outline-filter]').forEach(b=>b.classList.toggle('active',b.dataset.outlineFilter==='all'));
     applyFilter();
    });
   }else statusEl.hidden=true;
  }
+
+ // Wire BOTH .outline-pillar-strip AND .outline-filter-pills!
+ bar.querySelector('.outline-pillar-strip').addEventListener('click',e=>{
+  const pBtn=e.target.closest('[data-outline-pillar]');
+  if(!pBtn)return;
+  pillarFilter=pBtn.dataset.outlinePillar;
+  bar.querySelectorAll('[data-outline-pillar]').forEach(b=>b.classList.toggle('active',b===pBtn));
+  applyFilter();
+ },{signal});
 
  bar.querySelector('.outline-filter-pills').addEventListener('click',e=>{
   const btn=e.target.closest('[data-outline-filter]');
@@ -928,17 +1074,32 @@ function initOutlineControls(signal){
   bar.querySelectorAll('[data-outline-filter]').forEach(b=>b.classList.toggle('active',b===btn));
   applyFilter();
  },{signal});
+
+ document.querySelector('.path-links')?.addEventListener('click',e=>{
+  const j=e.target.closest('[data-jump-pillar]');
+  if(!j)return;
+  const pid=j.dataset.jumpPillar;
+  if(pillarFilter!=='all'&&pillarFilter!==pid){
+   pillarFilter='all';
+   bar.querySelectorAll('[data-outline-pillar]').forEach(b=>b.classList.toggle('active',b.dataset.outlinePillar==='all'));
+   applyFilter();
+  }
+ },{signal});
+
  searchInput.addEventListener('input',applyFilter,{signal});
  expandBtn.addEventListener('click',()=>{
+  const isEnNow=(typeof getInfraLang==='function'&&getInfraLang()==='en');
   allExpanded=!allExpanded;
   detailsList.forEach(d=>{if(!d.hidden)d.open=allExpanded;});
-  expandBtn.textContent=allExpanded?'收起全部模块':'展开全部模块';
+  expandBtn.textContent=isEnNow?(allExpanded?'Collapse All Sub-Domains':'Expand All Sub-Domains'):(allExpanded?'收起全部子域':'展开全部子域');
  },{signal});
  bar.querySelector('[data-export-notes]')?.addEventListener('click',()=>exportStudyMarkdown(),{signal});
  bar.querySelector('[data-open-toolkit]')?.addEventListener('click',()=>openInfraToolkitDialog('ai'),{signal});
  bar.querySelector('[data-open-glossary]')?.addEventListener('click',()=>openGlossaryDialog(''),{signal});
-}
 
+ // Sync language if user arrived in EN mode!
+ if(typeof getInfraLang==='function'&&getInfraLang()==='en')applyInfraLanguage('en');
+}
 function initRoadmapJumpRail(done,signal){
  if(typeof plainChapterGuides==='object'&&plainChapterGuides){
   for(const link of document.querySelectorAll('.roadmap-step a[id^="route-chapter-"]')){
@@ -1641,94 +1802,159 @@ function initSearchGlossaryHook(){
  box.className='search-glossary-hit';
  box.hidden=true;
  status.after(box);
- function updateHit(){
-  const raw=(input.value||'').trim();
-  if(raw.length<2){box.hidden=true;box.innerHTML='';return;}
-  const q=raw.toLowerCase();
-  const hit=beginnerGlossary.find(([t])=>t.toLowerCase()===q)
-   ||beginnerGlossary.find(([t])=>t.toLowerCase().startsWith(q))
-   ||beginnerGlossary.find(([t])=>t.toLowerCase().includes(q))
-   ||beginnerGlossary.find(([, ,def])=>def.toLowerCase().includes(q));
-  const plainHits=[];
-  if(typeof plainChapterGuides==='object'&&plainChapterGuides&&typeof articles!=='undefined'){
-   for(const a of articles){
-    const g=plainChapterGuides[a.id];
-    if(!g)continue;
-    const hay=(a.number+' '+a.title+' '+g.subtitle+' '+(g.analogy?.title||'')+' '+(g.analogy?.body||'')+' '+(g.pain?.[0]||'')+' '+(g.calcTitle||'')).toLowerCase();
-    if(hay.includes(q)){
-     const score=(a.title.toLowerCase().includes(q)?4:0)+(g.subtitle.toLowerCase().includes(q)?3:0)+((g.analogy?.title||'').toLowerCase().includes(q)?2:1);
-     plainHits.push({a,g,score});
+  function updateHit(){
+   const isEnSearch=(typeof getInfraLang==='function'&&getInfraLang()==='en');
+   const raw=(input.value||'').trim();
+   if(raw.length<2){box.hidden=true;box.innerHTML='';return;}
+   const q=raw.toLowerCase();
+   if(isEnSearch&&typeof infraEnglishEditions==='object'&&infraEnglishEditions){
+    let enTermHit=null;
+    const enChHits=[];
+    for(const [chId,ed] of Object.entries(infraEnglishEditions)){
+     if(!enTermHit&&Array.isArray(ed.termsEn)){
+      const tm=ed.termsEn.find(([zhT,enT,defEn])=>String(enT||'').toLowerCase().includes(q)||String(zhT||'').toLowerCase()===q);
+      if(tm)enTermHit={enT:tm[1],zhT:tm[0],defEn:tm[2],chId};
+     }
+     const hay=((ed.titleEn||'')+' '+(ed.dirTitleEn||'')+' '+(ed.subtitleEn||'')+' '+(ed.summaryEn||'')+' '+chId).toLowerCase();
+     if(hay.includes(q)){
+      const score=((ed.titleEn||'').toLowerCase().includes(q)?5:0)+((ed.dirTitleEn||'').toLowerCase().includes(q)?4:0)+((ed.subtitleEn||'').toLowerCase().includes(q)?2:1);
+      enChHits.push({chId,ed,score});
+     }
     }
+    enChHits.sort((a,b)=>b.score-a.score);
+    const topEn=enChHits.slice(0,4);
+    if(!enTermHit&&!topEn.length){box.hidden=true;box.innerHTML='';return;}
+    let html='';
+    if(enTermHit){
+     const pId=chapterToPillarMap.get(enTermHit.chId)||'ai';
+     const pLbl=infraPillarMetaEn[pId]?.navLabel||'Systems';
+     html+='<div class="search-glossary-top"><span><b>Glossary · '+escapeHTML(enTermHit.enT)+'</b><em class="glossary-cat-pill">'+escapeHTML(pLbl)+'</em></span><button type="button" data-search-open-glossary>All 423 Terms ↗</button></div><p>'+escapeHTML(enTermHit.defEn)+'</p>';
+    }
+    if(topEn.length){
+     html+='<div class="search-plain-chapters"><div class="spc-label">📖 Instant English Chapter &amp; 16:9 Studio Matches</div>'+topEn.map(({chId,ed})=>{
+      const sc=chapterAnimatedScenes[chId];
+      const meta=typeof articleById==='function'?articleById(chId):null;
+      const num=meta?.number?meta.number+' ':'';
+      return '<div class="spc-row"><a class="spc-item" href="'+escapeHTML(hostedPath('/article/'+chId+'/?lang=en'))+'"><strong>'+escapeHTML(num+(ed.titleEn||chId))+'</strong><span>💡 '+escapeHTML(ed.subtitleEn||'')+'</span></a>'+
+       (sc?'<a class="spc-video-pill" href="'+escapeHTML(hostedPath('/courses/?lang=en#'+sc+'/0'))+'">🎬 Studio '+escapeHTML(sc)+' ↗</a>':'')+'</div>';
+     }).join('')+'</div>';
+    }
+    box.hidden=false;
+    box.innerHTML=html;
+    box.querySelector('[data-search-open-glossary]')?.addEventListener('click',()=>{dialog?.close?.();openGlossaryDialog(enTermHit.enT);});
+    box.querySelectorAll('.spc-item,.spc-video-pill').forEach(link=>link.addEventListener('click',()=>dialog?.close?.()));
+    return;
    }
-   plainHits.sort((x,y)=>y.score-x.score);
+   const hit=beginnerGlossary.find(([t])=>t.toLowerCase()===q)
+    ||beginnerGlossary.find(([t])=>t.toLowerCase().startsWith(q))
+    ||beginnerGlossary.find(([t])=>t.toLowerCase().includes(q))
+    ||beginnerGlossary.find(([, ,def])=>def.toLowerCase().includes(q));
+   const plainHits=[];
+   if(typeof plainChapterGuides==='object'&&plainChapterGuides&&typeof articles!=='undefined'){
+    for(const a of articles){
+     const g=plainChapterGuides[a.id];
+     if(!g)continue;
+     const hay=(a.number+' '+a.title+' '+g.subtitle+' '+(g.analogy?.title||'')+' '+(g.analogy?.body||'')+' '+(g.pain?.[0]||'')+' '+(g.calcTitle||'')).toLowerCase();
+     if(hay.includes(q)){
+      const score=(a.title.toLowerCase().includes(q)?4:0)+(g.subtitle.toLowerCase().includes(q)?3:0)+((g.analogy?.title||'').toLowerCase().includes(q)?2:1);
+      plainHits.push({a,g,score});
+     }
+    }
+    plainHits.sort((x,y)=>y.score-x.score);
+   }
+   const topChapters=plainHits.slice(0,3);
+   if(!hit&&!topChapters.length){box.hidden=true;box.innerHTML='';return;}
+   let html='';
+   if(hit){
+    const [term,cat,def]=hit;
+    html+='<div class="search-glossary-top"><span><b>术语速解 · '+escapeHTML(term)+'</b><em class="glossary-cat-pill">'+escapeHTML(beginnerGlossaryCategories[cat])+'</em></span><button type="button" data-search-open-glossary>词典全文 ↗</button></div><p>'+escapeHTML(def)+'</p>';
+   }
+   if(topChapters.length){
+    html+='<div class="search-plain-chapters"><div class="spc-label">📖 白话章节与配音动画秒懂直达</div>'+topChapters.map(({a,g})=>{
+     const sc=chapterAnimatedScenes[a.id];
+     return '<div class="spc-row"><a class="spc-item" href="'+escapeHTML(hostedPath('/article/'+a.id+'/'))+'"><strong>'+escapeHTML(a.number+' '+a.title)+'</strong><span>💡 '+escapeHTML(String(g.subtitle||'').replace(/`/g,''))+'</span></a>'+
+      (sc?'<a class="spc-video-pill" href="'+escapeHTML(hostedPath('/courses/#'+sc+'/0'))+'" title="直接打开 3 分钟配音动画剧场">🎬 动画 '+escapeHTML(sc)+' ↗</a>':'')+'</div>';
+    }).join('')+'</div>';
+   }
+   box.hidden=false;
+   box.innerHTML=html;
+   box.querySelector('[data-search-open-glossary]')?.addEventListener('click',()=>{dialog?.close?.();openGlossaryDialog(hit[0]);});
+   box.querySelectorAll('.spc-item,.spc-video-pill').forEach(link=>link.addEventListener('click',()=>dialog?.close?.()));
   }
-  const topChapters=plainHits.slice(0,3);
-  if(!hit&&!topChapters.length){box.hidden=true;box.innerHTML='';return;}
-  let html='';
-  if(hit){
-   const [term,cat,def]=hit;
-   html+='<div class="search-glossary-top"><span><b>术语速解 · '+escapeHTML(term)+'</b><em class="glossary-cat-pill">'+escapeHTML(beginnerGlossaryCategories[cat])+'</em></span><button type="button" data-search-open-glossary>词典全文 ↗</button></div><p>'+escapeHTML(def)+'</p>';
-  }
-  if(topChapters.length){
-   html+='<div class="search-plain-chapters"><div class="spc-label">📖 白话章节与配音动画秒懂直达</div>'+topChapters.map(({a,g})=>{
-    const sc=chapterAnimatedScenes[a.id];
-    return '<div class="spc-row"><a class="spc-item" href="'+escapeHTML(hostedPath('/article/'+a.id+'/'))+'"><strong>'+escapeHTML(a.number+' '+a.title)+'</strong><span>💡 '+escapeHTML(String(g.subtitle||'').replace(/`/g,''))+'</span></a>'+
-     (sc?'<a class="spc-video-pill" href="'+escapeHTML(hostedPath('/courses/#'+sc+'/0'))+'" title="直接打开 3 分钟配音动画剧场">🎬 动画 '+escapeHTML(sc)+' ↗</a>':'')+'</div>';
-   }).join('')+'</div>';
-  }
-  box.hidden=false;
-  box.innerHTML=html;
-  box.querySelector('[data-search-open-glossary]')?.addEventListener('click',()=>{dialog?.close?.();openGlossaryDialog(hit[0]);});
-  box.querySelectorAll('.spc-item,.spc-video-pill').forEach(link=>link.addEventListener('click',()=>dialog?.close?.()));
- }
  input.addEventListener('input',updateHit);
  dialog?.addEventListener?.('close',()=>{box.hidden=true;box.innerHTML='';});
 }
 
 const fullStackAtlasFloors=[
  {
-  floor:'三楼 · 顶层行动闭环',
+  floor:'06 · 智能体系统层',
   tone:'agent',
-  title:'Agent Infra · 智能体与安全执行层（11 章 + 实战）',
-  desc:'让大模型从“光会聊天的网友”升级成“能安全查库、调外部工具、断网不重复扣款的靠谱数字员工”',
-  connector:'⇅ 调二楼推理服务拿行动建议 · 借一楼网络与数据库落盘权威回执',
+  title:'06 · 智能体系统与运行时（Agent Systems · 15 章）',
+  desc:'把大模型锻造成可恢复、零越权、真验收的生产自治系统：覆盖主循环门禁、双网关保缓存协议、微虚机沙箱与工作流评测',
+  connector:'⇅ 调用 05 大模型推理网关拿行动建议 · 经 03/04 存储与沙箱落盘权威回执',
   blocks:[
-   {id:'ag-core',code:'G1–G3',name:'参谋大脑与安全插座',hook:'模型只提建议，门卫验权调工具',what:'把爱犯迷糊的大模型关在“参谋室”里只准写行动建议单；真正摸数据库密码和调接口的活交给铁面无私的门卫程序（Runtime），配合统一插座（MCP）与断网沙箱挡住恶意骗局。',trap:'最痛的坑：直接拿模型吐出的字符串拼命令或跑代码，网页里藏一句诱导话术就把线上库删了。',start:'agent-runtime',startLabel:'G1 Agent 任务、循环与工具执行',scene:'G01',mod:'/module/agent/',chapters:['agent-runtime','mcp-protocol','agent-security','agent-sandbox']},
-   {id:'ag-state',code:'G4–G6',name:'断网续传与长工作流',hook:'先领唯一小票号，崩溃重启不重扣',what:'调支付或写库接口最怕“其实已成功，回信半路断网”。提前发唯一流水号、把每步进展存盘，并给新接管者发递增代际号（栅栏令牌），跨天任务断电也能无缝接着跑。',trap:'最痛的坑：接口超时就傻乎乎换个新单号重发，或者旧僵尸进程醒来把新状态覆盖掉。',start:'agent-recovery',startLabel:'G4 持久化、幂等与崩溃恢复',scene:'G03',mod:'/module/agent/',chapters:['agent-recovery','durable-workflows','agent-memory']},
-   {id:'ag-eval',code:'G7–G11',name:'带权限检索与真实验收',hook:'翻对最新资料，看真实产物结案',what:'聊太长塞不下时精准摘重点，检索外部知识库时先卡租户权限与最新版本号；结案时不听模型口头吹嘘“已搞定”，而是拿全链路追踪树和数据库真实记录自动打分。',trap:'最痛的坑：把过期旧制度塞进上下文误导模型，或者看模型回了句“保存成功”就直接给用户弹绿勾。',start:'agent-retrieval',startLabel:'G7 检索、证据与上下文拼装',scene:'G09',mod:'/module/agent/',chapters:['agent-retrieval','agent-observability','agent-evaluation','kairo-practice']}
+   {id:'ag-core',code:'G1–G2',name:'主循环、双网关与安全沙箱',hook:'顶层常驻保缓存，零信任门卫管执行',what:'把大模型关在“参谋室”只提结构化工具请求；宿主用常驻核心工具 + search/execute 双网关守住 92% 前缀缓存，配合权限天花板与微虚机沙箱阻断越权。',trap:'最痛的坑：每轮动态改写顶层 tools 数组击穿 KV 缓存，或直接拼接模型字符串执行命令。',start:'agent-runtime',startLabel:'G1 智能体主循环与完成门禁',scene:'G01',mod:'/track/agent/',chapters:['agent-runtime','mcp-protocol','tool-gateway-discovery','agent-security','agent-sandbox']},
+   {id:'ag-state',code:'G3–G4',name:'断网续传、压缩与子代理工作流',hook:'先领唯一小票号，成对压缩不断单',what:'调支付或写库接口最怕“其实已成功，回信半路断网”。提前发唯一流水号、把每步进展存盘，并给新接管者发递增代际号（栅栏令牌），跨天任务断电也能无缝接着跑。',trap:'最痛的坑：接口超时就换新单号重发导致双倍扣款，或纯下标切片拆散 tool_use/result 触发 400 报错。',start:'agent-recovery',startLabel:'G4 幂等回执与崩溃恢复',scene:'G03',mod:'/module/agent/',chapters:['agent-memory','context-cache-compaction','agent-recovery','durable-workflows','subagent-browser-harness']},
+   {id:'ag-eval',code:'G5',name:'前置权限检索、追踪与四元组验收',hook:'索引内层先验权，Pass^3 全分母结案',what:'检索知识库时在向量与倒排内层前置下推租户位图；运行中支持安全边界插话转向（Steering），结案锁死四元组指纹按全分母与连续三次全绿 Pass^3 打分。',trap:'最痛的坑：先取全局 Top-10 再后置过滤权限导致小租户 0 召回，或把超时崩溃样本从评测分母里剔除。',start:'agent-evaluation',startLabel:'G9 四元组消融评测与 Pass^k',scene:'G09',mod:'/module/agent/',chapters:['agent-retrieval','agent-observability','agent-evaluation','kairo-practice','production-readiness']}
   ]
  },
  {
-  floor:'二楼 · 算力与智能引擎',
+  floor:'05 · 大模型与强化层',
   tone:'ai',
-  title:'AI Infra · 大模型训练、推理与强化层（33 章 + 实战）',
-  desc:'掀开大模型猜词黑盒，算清每一字节显存去向，组织几十张显卡合力训出并秒回大模型',
-  connector:'⇅ 运行在一楼容器集群、高速 RDMA 网络与共享存储底座之上',
+  title:'05 · 大模型系统与训推强化（LLM & RL Systems · 33 章）',
+  desc:'统合 Transformer/MLA 数学结构、FlashAttention 算子、万卡 3D 并行容错、PagedAttention 推理网关与 GRPO 强化后训练',
+  connector:'⇅ 吃进 03 PB 级装箱语料 · 跑在 01/04 NVLink + RoCEv2 与 K8s 拓扑集群之上',
   blocks:[
-   {id:'ai-arch',code:'A1.1–A1.6',name:'看前文猜下一词原理',hook:'切词查卡片 → 注意力抓重点 → 倒推改参数',what:'从“晚饭吃火锅配肥__”讲起：汉字怎么切成数字编号、查表变特征向量、靠注意力回头找上下文线索、过前馈层深加工，再拿猜错的误差反向微调全网参数。',trap:'最痛的坑：被一堆矩阵符号吓退，或者训练时漏遮标准答案导致模型“作弊抄后文”。',start:'transformer-model',startLabel:'A1.1 Transformer 全貌：下一词预测',scene:'A01',mod:'/module/model-foundations/',chapters:['transformer-model','tokenization-embedding','attention-mechanics','transformer-block','position-encoding','autograd-training']},
-   {id:'ai-gpu',code:'A1.7–A1.11',name:'显卡车间与省显存算子',hook:'分清卡算力还是卡搬运，分块免写巨表',what:'显卡算得飞快但“从仓库搬数据上桌”很慢！用屋顶线（Roofline）一眼看穿瓶颈，再用分块在线归一化（FlashAttention）把巨型注意力表留在芯片高速缓存里当场算完。',trap:'最痛的坑：序列一长显存直接原地爆炸，或者主机端异步掐秒表测出虚假的“5 微秒神速”。',start:'gpu-execution',startLabel:'A1.7 GPU 执行与存储层次',scene:'A07',mod:'/module/model-foundations/',chapters:['gpu-execution','roofline-model','flash-attention-io','tensor-parallel-math','operator-profiling']},
-   {id:'ai-train',code:'A2.1–A2.9',name:'多机多卡分工训练',hook:'算清 16 倍显存账，多卡同步与秒级续训',what:'70 亿参数模型光权重 14GB，开训却要 112GB！掰手指算清权重、梯度、优化器底账，搞懂数据并行（DDP）、全分片（FSDP）、高速集合通信与坏卡从存档点无缝续跑。',trap:'最痛的坑：单卡塞不下还盲目加数据并行副本，或者硬盘喂料太慢让百万级显卡饿着肚子干等。',start:'gpu-memory',startLabel:'A2.3 训练显存与混合精度账本',scene:'A04',mod:'/module/training/',chapters:['gpu-cluster','distributed-training','gpu-memory','ddp-code','training-communication','data-pipeline','multinode-lab','checkpoint-recovery','training-performance']},
-   {id:'ai-serve',code:'A3.1–A3.9',name:'高并发快吐字推理',hook:'显存草稿本分页复用 + 量化与投机提速',what:'聊天分“一口气读题（预填充）”和“逐字蹦答案（解码）”两步：用分页键值缓存（PagedAttention）消灭显存碎片，配合权重量化瘦身、混合专家路由与小模型猜词验稿成倍提速。',trap:'最痛的坑：模型权重明明放得下，一接几十个长对话并发就被显存草稿本撑爆崩掉。',start:'model-serving',startLabel:'A3.4 Prefill、Decode 与 KV Cache',scene:'A09',mod:'/module/platform/',chapters:['training-platform','gpu-scheduling','kubernetes-training','model-serving','quantization-serving','inference-performance','ai-lifecycle','moe-routing','speculative-decoding']},
-   {id:'ai-rl',code:'A3.10–A3.13',name:'强化学习与深度后训练',hook:'GRPO 组内比拼 + 训推共卡 + 沙箱防刷分',what:'想让模型学会长思维链推理，光抄标准答案不够：拆解四角色 36 倍显存墙、组相对策略优化（GRPO）砍掉评论家省显存、训推共卡消灭长尾空等，并用无网判题沙箱堵死投机刷分。',trap:'最痛的坑：训练奖励分一路狂飙，结果模型只是学会了写车轱辘套话或篡改测试脚本骗分。',start:'rl-post-training',startLabel:'A3.10 强化后训练系统与显存账本',scene:'A17',mod:'/module/platform/',chapters:['rl-post-training','ppo-dpo-grpo','rl-rollout-engine','rl-verifier-sandbox']}
+   {id:'ai-arch',code:'M1',name:'Transformer、注意力与微分账本',hook:'切词查卡片 → 因果注意力 → 反向激活账',what:'从“晚饭吃火锅配肥__”讲起：词元怎么查表变张量、靠因果掩码注意力融合上下文、经 RoPE 旋转位置编码与前馈层深加工，再算清反向传播激活显存。',trap:'最痛的坑：张量维度广播静默算错，或训练时漏遮未来词元导致模型偷看答案。',start:'transformer-model',startLabel:'A1.1 Transformer 全貌推导',scene:'A01',mod:'/track/ai/',chapters:['transformer-model','tokenization-embedding','attention-mechanics','transformer-block','position-encoding','autograd-training']},
+   {id:'ai-gpu',code:'M2',name:'IO 感知 FlashAttention 与算子剖析',hook:'片上 SRAM 分块在线归一化免写巨表',what:'利用在线最大值重缩放把 O(T²) 注意力矩阵锁在微秒级片上 SRAM 内流式算完，配合 Nsight 剖析器精准定位张量核利用率与寄存器溢出。',trap:'最痛的坑：把序列注意力中间表写回慢速 HBM 撑爆显存，或未同步流就用 CPU 秒表测 CUDA 耗时。',start:'flash-attention-io',startLabel:'A1.9 FlashAttention 分块推导',scene:'A08',mod:'/module/model-foundations/',chapters:['flash-attention-io','operator-profiling']},
+   {id:'ai-train',code:'M3',name:'万卡 3D 并行、通信与有效算力',hook:'16Ψ 显存分片 + 反向分桶重叠 + 秒级自愈',what:'掰手指算清 16Ψ 混合精度稳态账本，将高带宽张量并行（TP）锁在机内 NVLink、流水线与 FSDP 跨 RoCE 交换机，靠两阶段异步检查点守住万卡 90%+ 有效算力。',trap:'最痛的坑：跨 PCIe/万兆网硬跑逐层 TP 同步，或单节点坏卡导致全集群同步干等半小时。',start:'gpu-memory',startLabel:'A2.3 16Ψ 训练显存账本',scene:'A04',mod:'/module/training/',chapters:['gpu-cluster','distributed-training','gpu-memory','tensor-parallel-math','ddp-code','training-communication','multinode-lab','checkpoint-recovery','training-performance','megascale-goodput','training-lab']},
+   {id:'ai-serve',code:'M4',name:'分页 KV 推理、PD 分离与前缀网关',hook:'PagedAttention 零碎片 + 投机解码提速',what:'把首字计算密集型 Prefill 与逐字访存密集型 Decode 解耦分池，用虚拟页表管理 KV 缓存消灭碎片，叠加 FP8 量化、MoE 路由与前缀感知网关吞吐翻倍。',trap:'最痛的坑：长提示词大块预填充阻塞在线解码流导致 TPOT 尾延迟剧烈抖动。',start:'model-serving',startLabel:'A3.4 Prefill、Decode 与 KV 缓存',scene:'A09',mod:'/module/platform/',chapters:['training-platform','gpu-scheduling','kubernetes-training','model-serving','quantization-serving','inference-performance','moe-routing','speculative-decoding','llm-gateway-routing','ai-lifecycle']},
+   {id:'ai-rl',code:'M5',name:'强化学习后训练与判题沙箱（RL）',hook:'GRPO 砍评论家省半显存 + 训推共卡防刷分',what:'拆解经典 PPO 四模型 36Ψ 显存墙與组相对策略优化（GRPO）免价值网机制，靠混合共卡睡眠唤醒消除长尾采样空转，并用隔离验证器防奖励黑客。',trap:'最痛的坑：未修正长度归一化偏差导致模型狂写废话骗分，或推理引擎与训练器权重热同步失步。',start:'rl-post-training',startLabel:'A3.10 强化学习后训练系统全景',scene:'A17',mod:'/module/platform/',chapters:['rl-post-training','ppo-dpo-grpo','rl-rollout-engine','rl-verifier-sandbox']}
   ]
  },
  {
-  floor:'一楼 · 坚实地基底座',
+  floor:'04 · 云原生与容灾层',
   tone:'cloud',
-  title:'Cloud Infra · 云计算、容器编排与高可用底座（35 章 + 实战）',
-  desc:'管好成百上千台机器、网络寻址、数据库账本与自动容灾防线，让线上服务稳如磐石',
+  title:'04 · 云原生与可靠性工程（Cloud-Native & SRE · 21 章）',
+  desc:'通过微虚拟机隔离、Kubernetes 声明式控制面、GitOps 持续调谐与多窗口 SLO 容灾让大规模服务弹性演进',
+  connector:'⇅ 向下调度 02 内核 Cgroup/eBPF 与 03 持久存储 · 向上托举 AI 与微服务工作负载',
+  blocks:[
+   {id:'cl-k8s',code:'N1–N2',name:'微虚拟机、容器与 K8s 控制面编排',hook:'<5ms 快照微虚机 + 声明式调谐闭环',what:'分清共享内核容器与独立内核 Firecracker 微虚机的安全边界；顺着 etcd Watch、调度器打分、CNI 网络与三种探针吃透 Kubernetes 自愈机制。',trap:'最痛的坑：在存活探针（Liveness）里查下游慢库引发全站容器级联重启雪崩！',start:'kubernetes-basics',startLabel:'C4.2 Kubernetes 控制面与探针',scene:'C15',mod:'/module/native/',chapters:['cloud-overview','cloud-compute','container-runtime','firecracker-microvm','kubernetes-basics','k8s-workloads','scheduling-resources','k8s-networking','config-secrets','k8s-autoscaling']},
+   {id:'cl-sre',code:'N3–N4',name:'GitOps 交付、OIDC 零信任与 SLO 止血',hook:'短票无静默密钥 + 14.4× 燃烧率 15 分钟止血',what:'用不可变制品签名、Terraform 状态租约与 GitOps 控制器锁死线上环境；把可用性折算成月度错误预算，故障时遵循“先切流回滚止血、再深挖根因”铁律。',trap:'最痛的坑：把多实例各自的 p99 直接求平均掩盖单分片雪崩，或单可用区掉线后剩余容量雪崩过载。',start:'slo',startLabel:'C9.1 SLI、SLO 与错误预算燃烧率',scene:'C10',mod:'/module/sre/',chapters:['serverless-execution','delivery','terraform-state','gitops-reconciliation','iam-security','elasticity','slo','observability','incident','resilience','cloud-service-lab']}
+  ]
+ },
+ {
+  floor:'03 · 数据与 AI Data 层',
+  tone:'cloud',
+  title:'03 · 数据系统与 AI Data（Storage, DB & AI Data · 16 章）',
+  desc:'上半场打通 B+Tree/LSM 事务库、Raft 共识与十亿向量检索；下半场贯通大厂 PB 级语料去重、序列装箱与合成数据飞轮',
+  connector:'⇅ 落盘于 01 NVMe 闪存阵列 · 同时向在线微服务与万卡预训练集群高吞吐供数',
+  blocks:[
+   {id:'da-sys',code:'D1–D3',name:'事务引擎、LSM 列存、Raft 与向量检索',hook:'组提交零丢账 + DiskANN 省 48 倍主存',what:'对比 B+Tree 原地页改写与 LSM-Tree 顺序追加压缩，串起 MVCC 快照、Raft 法定多数派、事务发件箱以及前置位图过滤的混合向量检索。',trap:'最痛的坑：在数据库事务内夹杂外部慢 RPC 耗尽连接池，或向量后置过滤导致小租户搜出空白。',start:'database-index-locks',startLabel:'C3.2 B+Tree 索引、MVCC 与行锁',scene:'C04',mod:'/module/cloud-data/',chapters:['training-storage','storage-recovery','k8s-storage','database-index-locks','mysql-recovery','mysql-replication','lsm-columnar-storage','control-plane-consensus','cache-consistency','message-delivery','vector-hybrid-search']},
+   {id:'da-ai',code:'D4–D6',name:'AI Data：PB 级去重、装箱与合成飞轮',hook:'MinHash 去重防污染 + BFD 装箱省半算力',what:'揭秘大厂 AI Data 全链路：精细过滤与 LSH 近重复剔除、评测集 N-gram 防泄漏、变长序列 BFD 装箱消除 52% 填充空转，以及验证器闭环合成轨迹与多模态飞轮。',trap:'最痛的坑：评测题混入预训练语料制造虚假高分，或朴素定长 Padding 白烧一半万卡算力。',start:'ai-data-curation-dedup',startLabel:'D4.1 PB 级语料清洗、去重与防污染',scene:'A35',mod:'/article/ai-data-curation-dedup/',chapters:['ai-data-curation-dedup','ai-data-mixing-packing','data-pipeline','ai-synthetic-data','ai-multimodal-flywheel']}
+  ]
+ },
+ {
+  floor:'02 · 操作系统与网络内核层',
+  tone:'cloud',
+  title:'02 · 操作系统与网络内核（OS & Network Kernels · 8 章）',
+  desc:'把裸金属硬件抽象为受控计算与通信原语：覆盖进程调度、虚拟内存 OOM、并发锁、TCP/epoll、io_uring 与 eBPF',
+  connector:'⇅ 直接受控于 01 CPU 页表与中断控制器 · 支撑上层一切容器、存储与 RPC 通信',
+  blocks:[
+   {id:'sys-kern',code:'S1–S4',name:'CFS 调度、OOM 账本、io_uring 与 eBPF',hook:'分清在核忙与脱核等，双环批处理零拷贝',what:'用 cgroup 节流计数、缺页账本与六段网络时延拆解“机器空闲却巨慢”的悬案；用 io_uring 共享双环批处理与 eBPF 套接字直通旁路内核协议栈税。',trap:'最痛的坑：0.5 核容器开 16 线程瞬间刷爆配额被内核罚站 90ms，或短连接每次白交 3×RTT 握手税。',start:'linux-resource',startLabel:'P0.1 进程、线程与 CFS 配额记账',scene:'C02',mod:'/module/foundation/',chapters:['linux-resource','virtual-memory-oom','concurrency-pools','vpc-network','network-diagnosis','tcp-event-loop','io-uring-ebpf','distributed-systems']}
+  ]
+ },
+ {
+  floor:'01 · 硬件体系与智算互连层',
+  tone:'ai',
+  title:'01 · 硬件体系与智算互连（Silicon & Interconnects · 6 章）',
+  desc:'一切性能定律的物理起点：CPU 超标量与 NUMA/CXL、GPU 线程束与脉动阵列、NVLink/RoCEv2 智算无损网络及 NVMe 闪存介质',
   connector:'',
   blocks:[
-   {id:'cl-os',code:'P0 + C1',name:'进程、内存与云主机',hook:'看懂为什么机器很闲，程序却巨卡或被杀',what:'从点外卖等出餐看懂“真正在算”与“排队傻等”的天壤之别；搞懂虚拟内存按需发物理页、容器配额时间券，以及云虚拟机怎么把一台物理机安全切成多份。',trap:'最痛的坑：宿主机 90% 空闲就盲目把线程池调大十倍，结果全卡在锁和配额里互相踩踏。',start:'cloud-overview',startLabel:'C1.1 云的全局图：跟着一笔请求走完一圈',scene:'C01',mod:'/module/compute/',chapters:['linux-resource','virtual-memory-oom','concurrency-pools','distributed-systems','cloud-overview','cloud-compute']},
-   {id:'cl-net',code:'C2',name:'云网络与寻址排障',hook:'查地址 → 过门禁 → 建连接 → 原路回包',what:'跟着一笔 HTTPS 请求走完域名解析、私有子网路由、安全组门禁、内核事件循环与消息解帧，学会用“找最后成功那一跳”在 3 分钟内锁定断网真凶。',trap:'最痛的坑：去程路由放行了却忘了配回程路径，或者把 TCP 字节流误当成天然分好段的消息包。',start:'vpc-network',startLabel:'C2.1 云网络：DNS、路由与返回路径',scene:'C03',mod:'/module/network/',chapters:['vpc-network','network-diagnosis','tcp-event-loop']},
-   {id:'cl-db',code:'C3',name:'数据库、锁与断电不丢账',hook:'索引秒查、防死锁、预写日志保账本',what:'把索引想成字典检字表、行锁想成单人试衣间插销：吃透最左前缀、多版本快照读、缓存防脏回填，以及先写重做日志再改数据页的断电自愈铁律。',trap:'最痛的坑：在数据库事务里夹杂慢接口调用把整表连接池拖死，或者只做备份从不演练时间点恢复。',start:'database-index-locks',startLabel:'C3.2 索引、MVCC 与锁竞争',scene:'C04',mod:'/module/cloud-data/',chapters:['training-storage','database-index-locks','cache-consistency','storage-recovery','mysql-recovery','mysql-replication']},
-   {id:'cl-k8s',code:'C4',name:'容器与 K8s 全自动店长',hook:'只管提期望目标，店长自动排班自愈',what:'把程序连同依赖打成集装箱镜像，交给 Kubernetes 店长按实际空余净额排工位、分清“还在热身 / 暂时忙别派单 / 彻底卡死需重启”三种探针，用多数派账本守住控制面。',trap:'最痛的坑：在存活探针里查下游数据库，结果数据库抖一秒引发全站容器集体自杀重启！',start:'kubernetes-basics',startLabel:'C4.2 Kubernetes 全景与三种探针',scene:'C15',mod:'/module/native/',chapters:['container-runtime','kubernetes-basics','k8s-workloads','scheduling-resources','k8s-networking','k8s-storage','config-secrets','k8s-autoscaling','control-plane-consensus']},
-   {id:'cl-deliv',code:'C5–C7',name:'消息防丢、发布与权限',hook:'异步削峰不丢单，代码合并自动灰度上线',what:'用本地事务发件箱保证“改库与发通知同生共死”，用声明式代码锁住线上环境防手工乱改漂移，并按最小权限签发短时身份令牌。',trap:'最痛的坑：回滚了旧版代码却忘了新旧数据格式不兼容，或者多人同时改云配置把别人刚建的机器冲掉。',start:'delivery',startLabel:'C6.1 CI/CD、制品签名与安全回滚',scene:'C05',mod:'/module/cloud-delivery/',chapters:['serverless-execution','message-delivery','delivery','terraform-state','gitops-reconciliation','iam-security']},
-   {id:'cl-sre',code:'C8–C9',name:'容量弹性与黄金止血',hook:'算清 99.9% 容错账，洪峰限流先止血',what:'告别“绝对不出事”的空口号，把可用性换算成每月允许错几单的错误预算；学会合并多机真实尾延迟，并在故障爆发 15 分钟内先切流止血再深挖根因。',trap:'最痛的坑：把十台机器各自的 p99 直接求算术平均掩盖局部雪崩，或者单可用区断网后剩余机器扛不住全量流量。',start:'slo',startLabel:'C9.1 SLI、SLO 与错误预算账本',scene:'C10',mod:'/module/sre/',chapters:['elasticity','slo','observability','incident','resilience']}
+   {id:'hw-arch',code:'H1–H2',name:'CPU/GPU/TPU 芯片微架构与 NVLink/RoCE 互连',hook:'64B 缓存一致性 → Roofline 屋顶线 → 超节点互连',what:'从 64B 伪共享乒乓、HBM3e 带宽墙、GPU 线程束合并访存与 TPU 脉动阵列权重固定数据流，一路算清 NVLink 5 机柜级互连、RoCEv2 PFC/ECN 与 SSD 写放大。',trap:'最痛的坑：忽视 53× 的 NVLink 与 PCIe 带宽鸿沟乱摆并行策略，或随机小块覆写触发闪存垃圾回收尾延迟尖峰。',start:'cpu-cache-numa-cxl',startLabel:'P0.5 CPU 缓存一致性、NUMA 与 CXL',scene:'C36',mod:'/article/cpu-cache-numa-cxl/',chapters:['cpu-cache-numa-cxl','gpu-execution','tpu-npu-accelerators','roofline-model','nvlink-rdma-fabric','pcie-nvme-media']}
   ]
  }
 ];
-
 function initFullStackAtlas(beforeEl,done,signal){
  if(!beforeEl||typeof beforeEl.before!=='function')return;
  const allBlocks=fullStackAtlasFloors.flatMap(f=>f.blocks.map(b=>({...b,tone:f.tone,floor:f.floor})));
@@ -1808,7 +2034,7 @@ function initCollectionWorkbench(){
    signal?.addEventListener?.('abort',()=>{if(origParent.isConnected)origParent.insertBefore(finderEl,origNext);},{once:true});
   }
  }
- if(isOutline)initFullStackAtlas(document.querySelector('.domain-panorama'),done,signal);
+ // /outline/ renders the dedicated 6-Pillar 99-Chapter Curriculum Atlas directly above the fold
  if(isLabs)initLabsHub(done,inProgress,signal);
  if(isProblems){initProblemsHub(done,inProgress,signal);initDecisionTreeWidget(document.querySelector('.problem-triage-guide'),signal);}
  if(isInterview)initInterviewEnhancements(signal);
@@ -22371,8 +22597,6 @@ function initSixPillarSidebar(sidebar,signal){
  renderBody();
 
  sidebar.addEventListener('click',e=>{
-  const pBtn=e.target.closest('[data-outline-pillar]');
-  if(pBtn){pillarFilter=pBtn.dataset.outlinePillar;bar.querySelectorAll('[data-outline-pillar]').forEach(b=>b.classList.toggle('active',b===pBtn));applyFilter();return;}
   const tab=e.target.closest('[data-fp-tab]');
   if(tab){
    selectedPillar=tab.dataset.fpTab;
@@ -24169,6 +24393,25 @@ function syncSidebarEnglish(sidebar, isEn) {
   }
 }
 
+
+const infraModuleMetaEn = {
+  'foundation': ['OS Kernel, Processes, Virtual Memory & Concurrency', 'Master Linux CFS bandwidth quotas, demand paging, cgroup OOM ledgers, mutex contention, and bounded worker pools.'],
+  'network': ['VPC Boundaries, TCP/epoll, io_uring & eBPF Data Planes', 'Trace packets from DNS and TLS handshakes through Linux socket queues, shared-ring async I/O, and eBPF Sockmap bypass.'],
+  'cloud-data': ['Durable Storage, B+Tree/LSM Engines, Consensus & Vector Search', 'Connect NVMe media and atomic manifests to MVCC row locks, Raft majority quorums, cache leases, and DiskANN hybrid retrieval.'],
+  'compute': ['Cloud Virtualization, Containers & Firecracker MicroVMs', 'Compare KVM hardware virtualization, shared-kernel namespaces/cgroups, and <5ms CoW memory-snapshot microVMs.'],
+  'native': ['Kubernetes Declarative Control Plane, Scheduling & Networking', 'Walk etcd watch loops, multi-dimensional Pod bin-packing, CNI packet return paths, CSI volumes, and HPA stabilization.'],
+  'serverless': ['Event-Driven Serverless Runtimes & Transactional Messaging', 'Balance scale-to-zero cold starts against transactional outboxes, visibility leases, and idempotent consumer deduplication.'],
+  'cloud-delivery': ['Artifact Promotion, Terraform State Locks & GitOps Reconciliation', 'Eliminate configuration drift with immutable digests, remote state leases, and continuous controller convergence.'],
+  'cloud-security': ['Zero-Trust Identity, Short-Lived OIDC Credentials & RBAC', 'Replace static secrets with workload-attested tokens, explicit policy boundaries, and auditable admission gates.'],
+  'cloud-capacity': ['Little\'s Law Capacity Planning, Queue Backpressure & Multi-AZ Sizing', 'Size replica headroom for N-1 zone loss, bound cold-start queue backlog, and shed excess load before cascading timeouts.'],
+  'sre': ['Multi-Window SLO Burn Rates, Distributed Tracing & Incident Recovery', 'Quantify monthly error budgets, correlate tail-latency critical paths, and execute 15-minute rollback playbooks.'],
+  'model-foundations': ['Transformer Math, GPU Warp Hierarchy, Roofline & FlashAttention', 'Derive exact tensor shapes, RoPE/SwiGLU blocks, HBM vs SRAM arithmetic intensity, and tiled online-softmax kernels.'],
+  'training': ['10,000-GPU Distributed Training, 3D Parallelism, AI Data & Goodput', 'Account every byte of the 16Ψ AdamW ledger across DDP, FSDP/ZeRO-3, NVLink TP, BFD sequence packing, and async checkpoints.'],
+  'platform': ['GPU Cluster Scheduling, Paged KV Serving, Gateways & RL Post-Training', 'Unify gang-scheduled training queues, PagedAttention/MLA serving, prefix-aware routing, speculative decoding, and GRPO rollouts.'],
+  'agent': ['Production Agent Runtimes, Dual-Gateway MCP, Sandboxes & Context', 'Engineer headless state machines, prefix-safe tool gateways, zero-trust microVM sandboxes, paired compaction, and crash recovery.'],
+  'practice': ['End-to-End Full-Stack Capstone Labs & Production Readiness Gates', 'Validate cross-layer invariants under fault injection across Cloud networking, GPU serving pools, and auditable Agent workflows.']
+};
+
 function applyInfraLanguage(lang) {
   if (typeof document.createElement !== "function") return;
   const isEn = lang === "en";
@@ -24398,29 +24641,90 @@ function applyInfraLanguage(lang) {
     const eyeEl = document.querySelector('main.collection > .eyebrow');
     const bcEl = document.querySelector('main.collection .breadcrumb');
     if (h1El) { rememberZhText(h1El); h1El.textContent = isEn ? 'Full-Stack Systems & AI Infrastructure Curriculum (99 Chapters)' : h1El.dataset.zhText; }
-    if (descEl) { rememberZhText(descEl); descEl.textContent = isEn ? 'Navigate all 99 chapters and 838 sections across Hardware Architecture, OS & Network Kernels, Storage & AI Data, Cloud-Native SRE, 10k-GPU LLM/RL Systems, and Production Agent Runtimes.' : descEl.dataset.zhText; }
-    if (eyeEl) { rememberZhText(eyeEl); eyeEl.textContent = isEn ? 'CURRICULUM ATLAS · 6 FULL-STACK SYSTEM LAYERS' : eyeEl.dataset.zhText; }
-    if (bcEl) { rememberZhHTML(bcEl); bcEl.innerHTML = isEn ? '<a href="' + hostedPath('/') + '">InfraAtlas</a> / <span>Full 99-Chapter Curriculum</span>' : bcEl.dataset.zhHtml; }
-    const pathLinks = document.querySelectorAll('.path-links a');
-    if (pathLinks.length >= 5) {
-      const plEn = ['Cloud Systems ↓', 'AI & RL Systems ↓', 'Agent Systems ↓', '16:9 Overview Studio (30 Scenes) →', '7 Career Roadmaps →'];
-      pathLinks.forEach((a, idx) => { if (plEn[idx]) { rememberZhText(a); a.textContent = isEn ? plEn[idx] : a.dataset.zhText; } });
+    if (descEl) { rememberZhText(descEl); descEl.textContent = isEn ? 'From silicon caches & interconnects, OS/network kernels, durable storage & PB-scale AI Data to Cloud-Native SRE, 10k-GPU LLM/RL clusters, and Agent runtimes — all 99 chapters and 838 sections organized across 6 full-stack layers.' : descEl.dataset.zhText; }
+    if (eyeEl) { rememberZhText(eyeEl); eyeEl.textContent = isEn ? 'SIX-LAYER FULL-STACK CURRICULUM · 6 SYSTEM PILLARS · 26 SUB-DOMAINS · 99 CHAPTERS' : eyeEl.dataset.zhText; }
+    if (bcEl) { rememberZhHTML(bcEl); bcEl.innerHTML = isEn ? '<a href="' + hostedPath('/') + '">InfraAtlas</a> / <span>Full-Stack 6-Layer Curriculum (99 Chapters)</span>' : bcEl.dataset.zhHtml; }
+    const foldSum = document.querySelector('details.outline-panorama-fold > summary');
+    if (foldSum) {
+      rememberZhHTML(foldSum);
+      foldSum.innerHTML = isEn
+        ? '<span>🧭 <b>New to Systems &amp; AI Infrastructure?</b> Expand the 12 Everyday Intuition Questions to Pick Your Entry Point</span><em>Expand Guide ▾</em>'
+        : foldSum.dataset.zhHtml;
     }
+    document.querySelectorAll('.path-links a').forEach(a => {
+      rememberZhText(a);
+      if (!isEn) { a.textContent = a.dataset.zhText; return; }
+      const pid = a.dataset.jumpPillar;
+      if (pid && infraPillarMetaEn[pid]) {
+        const cntM = a.dataset.zhText.match(/\((\d+)\)/);
+        a.textContent = infraPillarMetaEn[pid].navLabel + (cntM ? ' (' + cntM[1] + ') ↓' : ' ↓');
+      } else if ((a.getAttribute('href') || '').includes('/courses/')) {
+        a.textContent = '🎬 16:9 Studio (126 Ep) ↗';
+      } else if ((a.getAttribute('href') || '').includes('/roadmap/')) {
+        a.textContent = '🧭 7 Career Roadmaps →';
+      }
+    });
+    const foH2 = document.querySelector('#full-outline > h2');
+    const foP = document.querySelector('#full-outline > p');
+    if (foH2) { rememberZhText(foH2); foH2.textContent = isEn ? 'Six-Layer Full-Stack Chapter Directory (01 Silicon -> 06 Agent Systems · 99 Chapters)' : foH2.dataset.zhText; }
+    if (foP) { rememberZhText(foP); foP.textContent = isEn ? 'All 26 sub-domains start expanded for instant scanning; filter by system layer (01-06), Core Foundations, Dual-Layer Sandboxes, or keyword below.' : foP.dataset.zhText; }
     const oSearch = document.querySelector('.outline-controls .outline-search');
-    if (oSearch) { if (!oSearch.dataset.zhPh) oSearch.dataset.zhPh = oSearch.placeholder || ''; oSearch.placeholder = isEn ? 'Filter 99 chapters by title, ID, or concept (e.g. KV Cache, Raft, RoCE)...' : oSearch.dataset.zhPh; }
+    if (oSearch) { if (!oSearch.dataset.zhPh) oSearch.dataset.zhPh = oSearch.placeholder || ''; oSearch.placeholder = isEn ? '🔍 Search all 99 chapters by title, ID, or concept (e.g. KV Cache, RoCE, AI Data, GRPO)...' : oSearch.dataset.zhPh; }
     const oExp = document.querySelector('[data-outline-expand]');
-    if (oExp) { rememberZhText(oExp); oExp.textContent = isEn ? 'Expand All Modules' : oExp.dataset.zhText; }
+    if (oExp) { rememberZhText(oExp); if (isEn) oExp.textContent = oExp.textContent.includes('展开') || oExp.textContent.includes('Expand') ? 'Expand All Sub-Domains' : 'Collapse All Sub-Domains'; else oExp.textContent = oExp.dataset.zhText; }
     const oNotes = document.querySelector('[data-export-notes]');
     if (oNotes) { rememberZhText(oNotes); oNotes.textContent = isEn ? '📥 Export Notes' : oNotes.dataset.zhText; }
     const oTk = document.querySelector('.outline-controls [data-open-toolkit]');
     if (oTk) { rememberZhText(oTk); oTk.textContent = isEn ? 'VRAM & Latency Scale' : oTk.dataset.zhText; }
     const oGl = document.querySelector('.outline-controls [data-open-glossary]');
-    if (oGl) { rememberZhText(oGl); oGl.textContent = isEn ? 'Glossary' : oGl.dataset.zhText; }
-    document.querySelectorAll('.outline-chapter .chapter-priority').forEach(pr => {
-      rememberZhText(pr);
-      if (!isEn) { pr.textContent = pr.dataset.zhText; return; }
-      const pMap = { '基础必修': 'Core', '岗位重点': 'Role Key', '专题深入': 'Deep-Dive' };
-      if (pMap[pr.dataset.zhText.trim()]) pr.textContent = pMap[pr.dataset.zhText.trim()];
+    if (oGl) { rememberZhText(oGl); oGl.textContent = isEn ? 'Glossary (423)' : oGl.dataset.zhText; }
+
+    // Translate all 6 Pillar Section Headers & 26 Sub-Domain Summaries
+    document.querySelectorAll('.pillar-outline-section').forEach(sec => {
+      const pid = sec.dataset.pillarSection;
+      const pEn = pid ? infraPillarMetaEn[pid] : null;
+      if (!pEn) return;
+      const tEl = sec.querySelector('.poh-title'), dEl = sec.querySelector('.poh-desc'), cntEl = sec.querySelector('[data-poh-count]'), entEl = sec.querySelector('.poh-entry');
+      if (tEl) { rememberZhText(tEl); tEl.textContent = isEn ? pEn.title : tEl.dataset.zhText; }
+      if (dEl) { rememberZhText(dEl); dEl.textContent = isEn ? pEn.desc : dEl.dataset.zhText; }
+      if (cntEl) { rememberZhText(cntEl); cntEl.textContent = isEn ? cntEl.dataset.zhText.replace('已读 ', 'Read ').replace('共 ', '').replace(' 章', ' Chapters') : cntEl.dataset.zhText; }
+      if (entEl) { rememberZhText(entEl); entEl.textContent = isEn ? 'Open Layer Lead →' : entEl.dataset.zhText; }
+      sec.querySelectorAll('details.fp-outline-group[data-fp-gkey]').forEach(det => {
+        const [, gcode] = (det.dataset.fpGkey || '').split(':');
+        const gMatch = pEn.groups.find(([c]) => c === gcode);
+        const gNameEl = det.querySelector('.fp-gname'), gCntEl = det.querySelector('.fp-gcount-pill');
+        if (gNameEl && gMatch) { rememberZhText(gNameEl); gNameEl.textContent = isEn ? gMatch[1] : gNameEl.dataset.zhText; }
+        if (gCntEl) { rememberZhText(gCntEl); gCntEl.textContent = isEn ? gCntEl.dataset.zhText.replace(' 章', ' Ch') : gCntEl.dataset.zhText; }
+      });
+    });
+
+    // Translate all 99 .outline-chapter titles, plain subtitles, priority pills & meta badges!
+    document.querySelectorAll('#full-outline .outline-chapter').forEach(link => {
+      const chId = link.dataset.chId || (link.getAttribute('href') || '').match(/\/article\/([a-z0-9-]+)\//)?.[1] || '';
+      const ed = chId && typeof infraEnglishEditions === 'object' ? infraEnglishEditions[chId] : null;
+      const pr = link.querySelector('.chapter-priority');
+      if (pr) {
+        rememberZhText(pr);
+        const pMap = { '基础必修': 'Core', '岗位重点': 'Role Key', '专题深入': 'Deep-Dive' };
+        pr.textContent = isEn ? (pMap[pr.dataset.zhText.trim()] || pr.dataset.zhText) : pr.dataset.zhText;
+      }
+      const tn = [...link.childNodes].find(n => n.nodeType === 3 && n.textContent.trim());
+      if (tn && ed?.titleEn) {
+        if (link.dataset.zhMainText === undefined) link.dataset.zhMainText = tn.textContent;
+        const num = (link.dataset.zhMainText.match(/[A-Z0-9.]+/) || [''])[0];
+        tn.textContent = isEn ? (' ' + (num ? num + ' ' : '') + ed.titleEn + ' →') : link.dataset.zhMainText;
+      }
+      const pSub = link.querySelector('.outline-plain-sub');
+      if (pSub && ed?.subtitleEn) {
+        rememberZhText(pSub);
+        pSub.textContent = isEn ? ('💡 ' + ed.subtitleEn + (link.dataset.deepsim === '1' ? ' · ⚡ Dual-Layer Sandbox' : '')) : pSub.dataset.zhText;
+      }
+      const tPill = link.querySelector('.chapter-time-pill');
+      if (tPill) { rememberZhText(tPill); const m = tPill.dataset.zhText.match(/(\d+)/); tPill.textContent = isEn && m ? (m[1] + ' min') : tPill.dataset.zhText; }
+      const sPill = link.querySelector('.chapter-scene-pill');
+      if (sPill) { rememberZhText(sPill); sPill.textContent = isEn ? sPill.dataset.zhText.replace('动画 ', '🎬 ') : sPill.dataset.zhText; }
+      const stPill = link.querySelector('.chapter-status-pill');
+      if (stPill) { rememberZhText(stPill); stPill.textContent = isEn ? (stPill.classList.contains('is-done') ? '✓ Read' : 'Reading') : stPill.dataset.zhText; }
     });
   } else if (pathClean.startsWith('/labs')) {
     const h1El = document.querySelector('main.collection h1');
@@ -24714,6 +25018,13 @@ function applyInfraLanguage(lang) {
       if (cH2) { rememberZhText(cH2); cH2.textContent = isEn ? 'Trace One Request End-to-End Across Hardware, Kernels, AI Data, 10k-GPU RL & Agents (126 Animated Scenes + 102 Voiceover Episodes)' : cH2.dataset.zhText; }
       if (cP) { rememberZhText(cP); cP.textContent = isEn ? '100% aligned with all 99 chapters — featuring beat-synced English & Chinese cinema subtitles, interactive timeline scrubbing, and one-click chapter deep links.' : cP.dataset.zhText; }
     }
+  } else if (pathClean.startsWith('/about')) {
+    const h1El = document.querySelector('main.collection h1');
+    const descEl = document.querySelector('main.collection > p.description');
+    const bcEl = document.querySelector('main.collection .breadcrumb');
+    if (h1El) { rememberZhText(h1El); h1El.textContent = isEn ? 'First-Principles Engineering & Verification Standards' : h1El.dataset.zhText; }
+    if (descEl) { rememberZhText(descEl); descEl.textContent = isEn ? 'Every chapter in InfraAtlas follows a strict 4-step contract: Bottleneck -> Mechanism & Back-of-Envelope Ledger -> Runnable Verification -> Production Guardrail.' : descEl.dataset.zhText; }
+    if (bcEl) { rememberZhHTML(bcEl); bcEl.innerHTML = isEn ? '<a href="' + hostedPath('/') + '">InfraAtlas</a> / <span>Engineering &amp; Evidence Standards</span>' : bcEl.dataset.zhHtml; }
   } else if (pathClean.startsWith('/courses')) {
     const badgeEl = document.getElementById('deck-badge');
     if (badgeEl) { rememberZhText(badgeEl); badgeEl.textContent = isEn ? 'ANIMATED STUDIO' : badgeEl.dataset.zhText; }
@@ -24722,6 +25033,44 @@ function applyInfraLanguage(lang) {
   // 5. Active Chapter Page
   const article = document.querySelector(".article");
   if (!article) return;
+  const modSlug = pathClean.match(/^\/module\/([a-z0-9-]+)\/?$/)?.[1] || "";
+  if (modSlug && infraModuleMetaEn[modSlug]) {
+    const [mTitleEn, mDescEn] = infraModuleMetaEn[modSlug];
+    const pId = moduleToPillarMap[modSlug] || "cloud";
+    const pEn = infraPillarMetaEn[pId];
+    const mH1 = article.querySelector("h1");
+    const mEye = article.querySelector(".eyebrow");
+    const mBc = article.querySelector(".breadcrumb");
+    if (mH1) { rememberZhText(mH1); mH1.textContent = isEn ? mTitleEn : mH1.dataset.zhText; }
+    if (mEye) { rememberZhText(mEye); mEye.textContent = isEn ? ((pEn ? pEn.label.toUpperCase() : "SYSTEMS") + " · MODULE DEEP DIVE") : mEye.dataset.zhText; }
+    if (mBc) { rememberZhHTML(mBc); mBc.innerHTML = isEn ? ('<a href="' + hostedPath('/') + '">InfraAtlas</a> / <span>' + escapeHTML(pEn ? pEn.label : "Systems") + '</span> / <span>' + escapeHTML(mTitleEn) + '</span>') : mBc.dataset.zhHtml; }
+    const tocHead = document.querySelector(".toc h2, .toc .toc-title, .toc strong");
+    if (tocHead && !tocHead.classList.contains("toc-read-meter")) { rememberZhText(tocHead); tocHead.textContent = isEn ? "Module Knowledge Map" : tocHead.dataset.zhText; }
+    let modEnBanner = article.querySelector(".en-module-blueprint");
+    if (isEn) {
+      if (!modEnBanner) {
+        modEnBanner = document.createElement("section");
+        modEnBanner.className = "en-edition-blueprint en-module-blueprint";
+        const chLinks = [...new Set([...article.querySelectorAll('a[href*="/article/"]')].map(a => (a.getAttribute("href") || "").match(/\/article\/([a-z0-9-]+)\//)?.[1]).filter(Boolean))];
+        const chCards = chLinks.map(cid => {
+          const ced = infraEnglishEditions?.[cid];
+          const cmeta = typeof articleById === "function" ? articleById(cid) : null;
+          if (!ced) return "";
+          return '<a class="eeb-sec-card" href="' + escapeHTML(hostedPath('/article/' + cid + '/?lang=en')) + '" style="text-decoration:none"><span class="eeb-sec-num">' + escapeHTML(cmeta?.number || cid) + '</span><p class="eeb-sec-text"><strong>' + escapeHTML(ced.titleEn) + '</strong><br>' + escapeHTML(ced.subtitleEn || "") + '</p></a>';
+        }).filter(Boolean).join("");
+        modEnBanner.innerHTML =
+          '<div class="eeb-head"><div><span class="eeb-kicker">MODULE ARCHITECTURE ATLAS · ' + escapeHTML((pEn ? pEn.label : "SYSTEMS").toUpperCase()) + '</span>' +
+          '<h2 class="eeb-title">' + escapeHTML(mTitleEn) + '</h2><p class="eeb-sub">' + escapeHTML(mDescEn) + '</p></div></div>' +
+          (chCards ? '<div class="eeb-sec-list">' + chCards + '</div>' : '');
+        const tb = article.querySelector(".reading-toolbar") || mH1;
+        if (tb?.after) tb.after(modEnBanner);
+      }
+      modEnBanner.hidden = false;
+    } else if (modEnBanner) {
+      modEnBanner.hidden = true;
+    }
+    return;
+  }
   const chId = canonicalChapterFromPath(documentPathname());
   const ed = chId && typeof infraEnglishEditions === "object" && infraEnglishEditions ? infraEnglishEditions[chId] : null;
   if (!ed) return;
