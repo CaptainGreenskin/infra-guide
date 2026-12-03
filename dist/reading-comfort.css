@@ -2051,3 +2051,11 @@ html[data-infra-lang="en"][data-en-view-mode="pure"] .chapter-human-lead > .chap
 .chl-pills a[href*="#chapter-mental-math"]:not([data-chl-calc]) {
   display: none !important;
 }
+
+/* track-entry-en-clean: hide legacy Chinese track-entry prose when Pure English mode is active (Subway + Cockpit + EN Blueprint take over) */
+html[data-infra-lang="en"][data-en-view-mode="pure"] .track-entry-overview > h2,
+html[data-infra-lang="en"][data-en-view-mode="pure"] .track-entry-overview > p,
+html[data-infra-lang="en"][data-en-view-mode="pure"] .track-entry-overview > ul,
+html[data-infra-lang="en"][data-en-view-mode="pure"] .track-entry-overview > .track-entry-grid {
+  display: none !important;
+}

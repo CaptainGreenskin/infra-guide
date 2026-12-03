@@ -569,7 +569,7 @@ function canonicalChapterFromPath(pathname){
  const m=clean.match(/^\/article\/([a-z0-9-]+)\/?$/);
  if(m)return m[1];
  const t=clean.match(/^\/track\/(cloud|ai|agent)\/?$/);
- return t&&typeof trackDefinitions!=='undefined'?trackDefinitions[t[1]]?.start||'':'';
+ if(!t)return '';return (typeof trackDefinitions!=='undefined'&&trackDefinitions[t[1]]?.start)||({cloud:'cloud-overview',ai:'transformer-model',agent:'agent-runtime'}[t[1]]||'');
 }
 function saveChapterReadingState(key,patch){
  const next=readingResumeStore(),prev=next[key]&&typeof next[key]==='object'?next[key]:{};
@@ -1266,7 +1266,7 @@ function exportStudyMarkdown(){
   '## 📊 学习进度总览',
   '',
   '- **章节深度阅读**：已读 '+done.size+' / '+totalChapters+' 章',
-  '- **16:9 配音动画课**：已看 '+courseDone+' / 109 幕',
+  '- **16:9 配音动画课**：已看 '+courseDone+' / 126 幕',
   '- **实战情境诊断题**：已答对 '+quizSum.correct+' / '+quizSum.answered+' 题（全站题库 '+quizSum.total+' 题）',
   '- **大厂高频面试题**：已掌握 '+ivDone+' / '+ivTotal+' 题',
   '- **重点收藏章节**：'+bookmarks.size+' 章 · **随手笔记**：'+Object.keys(notesObj).length+' 篇',
@@ -21412,7 +21412,7 @@ async def graceful_shutdown_handler(server):
  },
  'production-readiness':{
   title:'端到端工业级实景拆解：S3 终极架构设计评审（PRR）——让 Cloud、AI 与 Agent 贯通为一条可验证的生产工程大动脉',
-  lead:'站在全站 82 章知识体系的制高点俯瞰，现代智能基础设施早已不再是割裂的孤岛：公有云 VPC 与 Kubernetes 托举起 GPU 算力池，PagedAttention 推理引擎向持久工作流 Agent 输出词元，Agent 再经由零信任沙箱与幂等账本安全读写云数据库——用一套统一的容量、安全、SLO 与成本标尺完成终极合龙！',
+  lead:'站在全站 99 章知识体系的制高点俯瞰，现代智能基础设施早已不再是割裂的孤岛：公有云 VPC 与 Kubernetes 托举起 GPU 算力池，PagedAttention 推理引擎向持久工作流 Agent 输出词元，Agent 再经由零信任沙箱与幂等账本安全读写云数据库——用一套统一的容量、安全、SLO 与成本标尺完成终极合龙！',
   svg:`<svg viewBox="0 0 880 230" class="deep-arch-svg" role="img" aria-label="Cloud 云原生底座、AI 算力推理集群与 Agent 持久安全执行全栈贯通终极架构评审全景图">
    <rect x="14" y="20" width="272" height="190" rx="12" class="da-box da-blue"/>
    <text x="150" y="48" text-anchor="middle" class="da-title">① Cloud 底座：零信任与韧性承载</text>
@@ -21456,7 +21456,7 @@ async def graceful_shutdown_handler(server):
    ['🍎 第一性原理贯通三界：一切基础设施优化本质都在解“物理瓶颈 × 失败边界 × 成本效率”联立方程','无论是 Linux 页缓存、InnoDB WAL、GPU HBM 显存墙还是 Agent 上下文预算，底层全在运用批处理摊销、局部性缓存、异步流水重叠与确定性状态机这四把通用钥匙！'],
    ['🍎 把概率性的智能（AI/Agent）装进确定性的工程笼子（Cloud Systems）','大模型天生是概率发散的，唯有外层套上强类型 Schema、确定性权限网关、沙箱隔离、事件重放账本与回归评测集，才能交付出金融级可靠的智能产品。'],
    ['🍎 先算账再动工（Back-of-the-Envelope Estimation）是架构师的核心肌肉记忆','上评审会前 5 分钟先算清 QPS、峰值带宽、16Ψ 显存、KV 容量、单任务 Token 美元成本与 RPO/RTO，能直接淘汰掉 90% 不切实际的花哨设计。'],
-   ['❌ 背诵孤立组件参数却串不起端到端故障链 vs ✅ 顺着一条真实用户请求走完每一层字节与契约','恭喜通关全站 82 章深度体系——带着这套第一性原理标尺去构建经得起真实洪峰与断电考验的生产系统吧！']
+   ['❌ 背诵孤立组件参数却串不起端到端故障链 vs ✅ 顺着一条真实用户请求走完每一层字节与契约','恭喜通关全站 99 章深度体系——带着这套第一性原理标尺去构建经得起真实洪峰与断电考验的生产系统吧！']
   ]
  } ,
  'rl-post-training':{
@@ -21736,6 +21736,28 @@ function initChapterDeepWalkthrough(article,chapterId,injected,signal){
  initCodeBlockPolish(sec);
  injected.push(sec);
 }
+
+
+const trackSubwayMapsEn = {
+  cloud: [
+    ['Station 01 · Kernel, Processes & Network Edge', 'Diagnose why idle hosts suffer 500ms stalls, CFS quota throttling, OOM kills, and 6-segment TCP/TLS latency.', 'cloud-overview', 'C1.1 Cloud & Responsibility Model'],
+    ['Station 02 · Durable Storage, B+Tree/LSM & Consensus', 'Master covering indexes, MVCC row locks, group-commit WAL durability, Raft quorums, and vector hybrid search.', 'database-index-locks', 'C3.2 B+Tree Indexes & Locks'],
+    ['Station 03 · Containers, MicroVMs & Kubernetes Control Plane', 'Trace namespaces/cgroups, Firecracker snapshot restore, declarative Pod reconciliation, CNI routing, and HPA.', 'kubernetes-basics', 'C4.2 Kubernetes Architecture'],
+    ['Station 04 · GitOps Delivery, Multi-Window SLOs & Multi-AZ SRE', 'Prevent message loss with transactional outboxes, gate rollouts via OIDC canaries, and stop error-budget burn in 15 min.', 'slo', 'C9.1 SLOs & Error Budgets']
+  ],
+  ai: [
+    ['Station 01 · Transformer Math, RoPE & Autograd Ledger', 'Trace discrete token IDs [B, T] through causal QKV attention, RMSNorm/SwiGLU blocks, and backward activation memory.', 'transformer-model', 'A1.1 Transformer End-to-End'],
+    ['Station 02 · GPU Warps, Roofline & FlashAttention Kernels', 'Separate compute-bound vs HBM-bound regimes and keep O(T^2) attention scores fused inside on-chip SRAM.', 'gpu-execution', 'A1.7 GPU Execution Hierarchy'],
+    ['Station 03 · 10,000-GPU 3D Parallelism, AI Data & Goodput', 'Calculate the 16Ψ AdamW ledger, shard via FSDP/TP/PP over NVLink+RoCE, pack varlen tokens, and heal faults asynchronously.', 'gpu-memory', 'A2.3 16Ψ Training Memory Ledger'],
+    ['Station 04 · Paged KV Serving, PD Disaggregation & GRPO RL', 'Serve long contexts with PagedAttention, prefix-aware gateways, speculative decoding, and critic-free GRPO rollouts.', 'model-serving', 'A3.4 KV Cache & Continuous Batching']
+  ],
+  agent: [
+    ['Station 01 · Runtime Loop, Dual-Gateway MCP & MicroVM Sandboxes', 'Freeze top-level schemas for 92% KV cache hits, enforce zero-trust RBAC ceilings, and reap late handles on cancel.', 'agent-runtime', 'G1 Agent Runtime & Gates'],
+    ['Station 02 · Idempotent Side-Effects, Cursors & Subagent Trees', 'Bind slot op_ids to prevent duplicate writes on crash, resume SSE via snapshot+cursor, and isolate subagent worktrees.', 'agent-recovery', 'G4 Idempotency & Crash Recovery'],
+    ['Station 03 · 3-Zone Prefix Compaction & Pre-Filtered Hybrid RAG', 'Pair tool_use/tool_result cuts to prevent HTTP 400s and push tenant ACL bitmaps inside lexical+vector indexes.', 'agent-retrieval', 'G7 Hybrid Retrieval & ACLs'],
+    ['Station 04 · Causal Tracing, Steering & 4-Tuple Pass^k Evals', 'Steer mid-flight trajectories at safe tool boundaries and gate releases on Pass^3 across full denominators.', 'agent-evaluation', 'G9 4-Tuple Evals & Pass^k']
+  ]
+};
 
 const trackSubwayMaps={
  cloud:[
@@ -24628,6 +24650,70 @@ function applyInfraLanguage(lang) {
       });
     }
     document.querySelector('.flashcard-deck-panel')?._rerenderDeck?.();
+  } else if (pathClean.startsWith('/problems')) {
+    const h1El = document.querySelector('main.collection h1');
+    const descEl = document.querySelector('main.collection > p.description');
+    const bcEl = document.querySelector('main.collection .breadcrumb');
+    if (h1El) { rememberZhText(h1El); h1El.textContent = isEn ? 'Production Incident & Troubleshooting Symptom Index' : h1El.dataset.zhText; }
+    if (descEl) { rememberZhText(descEl); descEl.textContent = isEn ? 'Jump from observable on-call symptoms directly to the authoritative kernel, storage, GPU, or Agent telemetry check.' : descEl.dataset.zhText; }
+    if (bcEl) { rememberZhHTML(bcEl); bcEl.innerHTML = isEn ? '<a href="' + hostedPath('/') + '">InfraAtlas</a> / <span>Production Troubleshooting Index</span>' : bcEl.dataset.zhHtml; }
+    const triage = document.querySelector('.problem-triage-guide');
+    if (triage) {
+      rememberZhHTML(triage);
+      if (isEn) {
+        triage.innerHTML =
+          '<div class="triage-head"><strong>First-Principles On-Call Triage: Narrow Any Outage in 3 Steps</strong><span>Isolate the boundary and wait state before scaling or restarting</span></div>' +
+          '<div class="triage-steps">' +
+          '<div class="triage-step"><span>01</span><div><b>Find the Last Successful Hop</b><p>Walk DNS -> TCP/TLS -> Gateway -> Worker -> Storage to pinpoint the exact boundary where requests stop advancing.</p></div></div>' +
+          '<div class="triage-step"><span>02</span><div><b>Separate On-CPU Busy vs. Off-CPU Wait</b><p>Low host CPU + high p99 points to CFS quota throttling, lock contention, exhausted connection pools, or downstream I/O stalls.</p></div></div>' +
+          '<div class="triage-step"><span>03</span><div><b>Check Durable Receipts Over Verbal Status</b><p>Never trust HTTP 200 or an LLM claiming "Done!"—verify Pod UIDs, committed WAL LSNs, and idempotent receiver receipts.</p></div></div></div>';
+      } else {
+        triage.innerHTML = triage.dataset.zhHtml;
+      }
+    }
+    document.querySelectorAll('[data-problem-filter]').forEach(btn => {
+      rememberZhText(btn);
+      if (!isEn) { btn.textContent = btn.dataset.zhText; return; }
+      const cnt = (btn.dataset.zhText.match(/\((\d+)\)/) || ['', ''])[1];
+      const pMap = { all: 'All Symptoms', cloud: 'Cloud & Kernel', ai: 'LLM Training & Serving', agent: 'Agent Runtime & Auth' };
+      const lbl = pMap[btn.dataset.problemFilter];
+      if (lbl) btn.textContent = lbl + (cnt ? ' (' + cnt + ')' : '');
+    });
+    const pInp = document.querySelector('.problem-search-input');
+    if (pInp) { if (!pInp.dataset.zhPh) pInp.dataset.zhPh = pInp.placeholder || ''; pInp.placeholder = isEn ? 'Search symptoms (e.g. OOM, p99, 403, deadlock, KV Cache)...' : pInp.dataset.zhPh; }
+    const pGl = document.querySelector('.problem-controls [data-open-glossary]');
+    if (pGl) { rememberZhText(pGl); pGl.textContent = isEn ? 'Glossary' : pGl.dataset.zhText; }
+    if (typeof infraEnglishEditions === 'object' && infraEnglishEditions) {
+      document.querySelectorAll('.problem-list a').forEach(a => {
+        const chId = (a.getAttribute('href') || '').match(/\/article\/([a-z0-9-]+)\//)?.[1];
+        const ed = chId ? infraEnglishEditions[chId] : null;
+        if (!ed) return;
+        const h3 = a.querySelector('h3'), p = a.querySelector('p'), chPill = a.querySelector('.problem-ch-pill');
+        if (h3 && (ed.interviewPitchEn?.questionEn || ed.titleEn)) { rememberZhText(h3); h3.textContent = isEn ? (ed.interviewPitchEn?.questionEn || ed.titleEn) : h3.dataset.zhText; }
+        if (p && ed.subtitleEn) { rememberZhText(p); p.textContent = isEn ? ed.subtitleEn : p.dataset.zhText; }
+        if (chPill && ed.dirTitleEn) {
+          rememberZhText(chPill);
+          const num = (chPill.dataset.zhText.match(/^[A-Z0-9.]+/) || [''])[0];
+          chPill.textContent = isEn ? ((num ? num + ' ' : '') + ed.dirTitleEn) : chPill.dataset.zhText;
+        }
+      });
+    }
+  } else if (pathClean.startsWith('/resources')) {
+    const h1El = document.querySelector('main.collection h1');
+    const descEl = document.querySelector('main.collection > p.description');
+    const bcEl = document.querySelector('main.collection .breadcrumb');
+    if (h1El) { rememberZhText(h1El); h1El.textContent = isEn ? 'Primary Papers, System Specs & 16:9 Animated Studio' : h1El.dataset.zhText; }
+    if (descEl) { rememberZhText(descEl); descEl.textContent = isEn ? 'Curated seminal systems papers, kernel/protocol specifications, and our 126-scene narrated visual studio.' : descEl.dataset.zhText; }
+    if (bcEl) { rememberZhHTML(bcEl); bcEl.innerHTML = isEn ? '<a href="' + hostedPath('/') + '">InfraAtlas</a> / <span>Papers, Specs &amp; Studio</span>' : bcEl.dataset.zhHtml; }
+    const ctb = document.querySelector('.course-theater-banner');
+    if (ctb) {
+      const topSpan = ctb.querySelector('.course-theater-top > span'), topA = ctb.querySelector('.course-theater-top > a');
+      const cH2 = ctb.querySelector('h2'), cP = ctb.querySelector('p');
+      if (topSpan) { rememberZhText(topSpan); topSpan.textContent = isEn ? 'ORIGINAL 16:9 VISUAL STUDIO · SYNCHRONIZED VOICEOVER & SUBTITLES' : topSpan.dataset.zhText; }
+      if (topA) { rememberZhText(topA); topA.textContent = isEn ? 'Instructor Teleprompter Mode ↗' : topA.dataset.zhText; }
+      if (cH2) { rememberZhText(cH2); cH2.textContent = isEn ? 'Trace One Request End-to-End Across Hardware, Kernels, AI Data, 10k-GPU RL & Agents (126 Animated Scenes + 102 Voiceover Episodes)' : cH2.dataset.zhText; }
+      if (cP) { rememberZhText(cP); cP.textContent = isEn ? '100% aligned with all 99 chapters — featuring beat-synced English & Chinese cinema subtitles, interactive timeline scrubbing, and one-click chapter deep links.' : cP.dataset.zhText; }
+    }
   } else if (pathClean.startsWith('/courses')) {
     const badgeEl = document.getElementById('deck-badge');
     if (badgeEl) { rememberZhText(badgeEl); badgeEl.textContent = isEn ? 'ANIMATED STUDIO' : badgeEl.dataset.zhText; }
@@ -24689,6 +24775,40 @@ function applyInfraLanguage(lang) {
   document.querySelectorAll(".chapter-quiz-card").forEach(b => b._syncQuizLang?.());
   const trm = document.querySelector(".toc .toc-read-meter");
   if (trm) { const m = trm.textContent.match(/(\d+)\s*\/\s*(\d+)/); if (m) trm.textContent = isEn ? ("Read " + m[1] + " / " + m[2] + " sections") : ("本页已读 " + m[1] + " / " + m[2] + " 节"); }
+  const trackOv = article.querySelector(':scope > .track-entry-overview');
+  if (trackOv) {
+    const tKey = trackOv.querySelector('h2[id^="track-overview-"]')?.id.replace('track-overview-', '') || 'cloud';
+    const subGrid = trackOv.querySelector('.track-subway-grid');
+    if (subGrid && trackSubwayMapsEn[tKey]) {
+      rememberZhHTML(subGrid);
+      if (isEn) {
+        const cards = [...subGrid.querySelectorAll('.tsg-card')];
+        trackSubwayMapsEn[tKey].forEach(([stTitle, stDesc, startId, startLabel], idx) => {
+          const c = cards[idx];
+          if (!c) return;
+          const st = c.querySelector('.tsg-top strong'), cnt = c.querySelector('.tsg-count'), p = c.querySelector('p'), a = c.querySelector('.tsg-link');
+          if (st) st.textContent = stTitle;
+          if (cnt) cnt.textContent = cnt.textContent.replace('已读 ', 'Read ').replace(/^共\s*(\d+)\s*章$/, '$1 Ch');
+          if (p) p.textContent = stDesc;
+          if (a) { a.textContent = 'Start: ' + startLabel + ' →'; a.href = hostedPath('/article/' + startId + '/?lang=en'); }
+        });
+      } else {
+        subGrid.innerHTML = subGrid.dataset.zhHtml;
+      }
+    }
+    const strip = trackOv.querySelector('.track-cockpit-strip');
+    if (strip) {
+      const tcStrong = strip.querySelector('.tc-top strong'), tcSpan = strip.querySelector('.tc-top span');
+      if (tcStrong) { rememberZhText(tcStrong); if (isEn) { const m = tcStrong.dataset.zhText.match(/(\d+)\s*\/\s*(\d+)\s*章（(\d+%)）/); tcStrong.textContent = m ? ('Track Mastery Progress: ' + m[1] + ' / ' + m[2] + ' Chapters (' + m[3] + ')') : 'Track Mastery Progress'; } else tcStrong.textContent = tcStrong.dataset.zhText; }
+      if (tcSpan) { rememberZhText(tcSpan); if (isEn) { const hm = tcSpan.dataset.zhText.match(/([0-9.]+)\s*小时/); tcSpan.textContent = hm ? ('~' + hm[1] + ' hours of core reading remaining') : '🎉 All chapters in this track completed!'; } else tcSpan.textContent = tcSpan.dataset.zhText; }
+      const studioA = strip.querySelector('.tc-actions a[href*="/courses/"]');
+      if (studioA) { rememberZhText(studioA); studioA.textContent = isEn ? '🎬 Watch 10-Scene Track Studio ↗' : studioA.dataset.zhText; }
+      const tkBtn = strip.querySelector('[data-tc-toolkit]');
+      if (tkBtn) { rememberZhText(tkBtn); tkBtn.textContent = isEn ? '🧮 Capacity & Latency Scale' : tkBtn.dataset.zhText; }
+      const glBtn = strip.querySelector('[data-tc-glossary]');
+      if (glBtn) { rememberZhText(glBtn); glBtn.textContent = isEn ? 'Glossary' : glBtn.dataset.zhText; }
+    }
+  }
   // Translate Chapter Top Action Pills & Right-TOC Extra Jump Links reversibly
   const starBtn = article.querySelector("[data-chl-star]");
   if (starBtn) { rememberZhText(starBtn); if (isEn) starBtn.textContent = starBtn.classList.contains("is-starred") ? "⭐ Bookmarked" : "☆ Bookmark"; else starBtn.textContent = starBtn.dataset.zhText; }
