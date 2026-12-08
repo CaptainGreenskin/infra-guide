@@ -1,32 +1,32 @@
 {
   "schema": 1,
-  "staticReadingVersion": "ace2cce4bcc4c9bf4b4d2aa67a0685b295f4bb381610937cfbeacff2adc73e4b",
+  "staticReadingVersion": "e63e60bddf5826e6476b477ef64c8484cd7b0a652c8fa86fbbcf34fdfbeba302",
   "articles": 99,
   "initialExecutableScripts": 2,
   "normalReaderScriptRequests": 2,
   "fullFallbackScripts": 9,
-  "initialReaderJSBytes": 5829816,
+  "initialReaderJSBytes": 597872,
   "initialInlineFigureBytes": 5399,
   "metadataBytes": 48426,
   "metadataSha256": "0d38413331f9ce23fba56dad8521a2b5f43924e617236ba183f721444c1aa603",
   "assets": [
     {
-      "file": "reader-assets/reader-bootstrap.63a265bcf539.js",
-      "url": "/reader-assets/reader-bootstrap.63a265bcf539.js",
+      "file": "reader-assets/reader-bootstrap.593c5244c4bd.js",
+      "url": "/reader-assets/reader-bootstrap.593c5244c4bd.js",
       "bytes": 4967,
-      "sha256": "63a265bcf5398df70a8dd45ff4a73f89aae91fc0e2909b5901ba183c84ab0521"
+      "sha256": "593c5244c4bdab3a13b725d1035869ac3844aa63eb0ad9254c6435b14ac90ff8"
     },
     {
-      "file": "reader-assets/reader-runtime.43052b2d6fb1.js",
-      "url": "/reader-assets/reader-runtime.43052b2d6fb1.js",
-      "bytes": 5819450,
-      "sha256": "43052b2d6fb10b481ef54a77e47bd04ff1c438ce93e314bc15467e60b19a0fe4"
+      "file": "reader-assets/reader-runtime.93d6775fac59.js",
+      "url": "/reader-assets/reader-runtime.93d6775fac59.js",
+      "bytes": 587506,
+      "sha256": "93d6775fac599c61150bd791c21389a54017920caa7167805f1cd2881416a0c2"
     },
     {
-      "file": "reader-assets/search-catalog.40ce78216005.json",
-      "url": "/reader-assets/search-catalog.40ce78216005.json",
+      "file": "reader-assets/search-catalog.98a67a831448.json",
+      "url": "/reader-assets/search-catalog.98a67a831448.json",
       "bytes": 20363,
-      "sha256": "40ce782160059756969572acb8418fc9b48c92d5967254f011211e206cfd2ed3"
+      "sha256": "98a67a8314483cffc32d5a78839f0819b3f5b0fdd9d161559f41a7e20b064d31"
     },
     {
       "file": "reader-assets/search-routes.07c1c8c1c5f7.json",
@@ -1050,11 +1050,11 @@
     },
     {
       "name": "sloCalculation",
-      "sha256": "66ed9a0ec86399d57c53364c58ad7f645acb12fda469ee10713b56a9a9dc3110"
+      "sha256": "c8c31877b3603cf75b54bd6578d2703752379072ca0529b4888264c5d3ffebd1"
     },
     {
       "name": "kvCalculation",
-      "sha256": "41d40bbe66b126a3ec76bfe4c1f9ebaf26e11416b23a95143898be18de76fdde"
+      "sha256": "b8b0f63a85844b2464597cc3e88e98e2a163d0607e80cca48d1e1baf8129c2ea"
     },
     {
       "name": "sinusoidalPositionPair",
@@ -1062,23 +1062,23 @@
     },
     {
       "name": "sinusoidalPositionGraphic",
-      "sha256": "a81261e05d6f9f8b674728b3e58a9253fc9d724c1cb66df2f9d0b665f7d48c96"
+      "sha256": "a457c8e67d45c82713d4414d9f6ebe553563b439886e4a9612e078e19eb6e6e3"
     },
     {
       "name": "sinusoidalPositionReading",
-      "sha256": "d24bf51ab6733b2fb64ac89d9516a5559cfbbe062def4a237cd35376f7647103"
+      "sha256": "b71c7fc3836e4ef08a4dd120340e3a6de1e735719be142923d3c4231a2f8cf00"
     },
     {
       "name": "sinusoidalPositionOptions",
-      "sha256": "88c65dceb69b98d26e63aa9aa491cac2f19c179887468f4e25c04dcc2d8bb5f2"
+      "sha256": "933b7c1c8e73f21c5e7cb52996c50dc6f572fef64e75abc95ec7cec1c4f874e0"
     },
     {
       "name": "initSinusoidalPositionDemo",
-      "sha256": "6c3eb1730912e13cc9518af749b76915b30a6bba195da81d7d68c32aca6d58cd"
+      "sha256": "c82a7a9c7ad84dee45e5400826a49af0fca865c3ed8f711a99f9b8292c0b528f"
     },
     {
       "name": "initSystemInteractive",
-      "sha256": "4bede0478f7b2b1e877fb7af98bbf6decd1791f2fcbd5ec72c718c088afb15cd"
+      "sha256": "3d665f209cd6705abf6904ed4479ee7c6c076b5e56acd8cea51d5ea6aa31a8f9"
     },
     {
       "name": "readStore",
@@ -1132,7 +1132,7 @@
   "searchEntries": 195,
   "searchLayout": {
     "schema": 2,
-    "catalog": "reader-assets/search-catalog.40ce78216005.json",
+    "catalog": "reader-assets/search-catalog.98a67a831448.json",
     "routes": 64,
     "shards": 62
   }

@@ -10,14 +10,18 @@ const path = require('path');
 const vm = require('vm');
 
 const root = path.resolve(__dirname, '..');
-const c = { URLSearchParams, location: { search: '' }, articleURL: id => '/article/' + id + '/' };
+const c = { URLSearchParams, location: { search: '' }, articleURL: id => '/article/' + id + '/', globalThis: {} };
+c.globalThis = c;
 vm.createContext(c);
 for (const [, f] of fs.readFileSync(path.join(root, 'src', 'page-shell.html'), 'utf8').matchAll(/<script defer src="([^"]+)"/g)) {
   if (f !== 'app.js') vm.runInContext(fs.readFileSync(path.join(root, 'dist', f), 'utf8'), c, { filename: f });
 }
+if (!c.infraEnglishEditions) {
+  vm.runInContext(fs.readFileSync(path.join(root, 'dist', 'i18n-en-editions.js'), 'utf8'), c, { filename: 'i18n-en-editions.js' });
+}
 
 const articles = JSON.parse(JSON.stringify(vm.runInContext('articles', c)));
-const enMap = JSON.parse(JSON.stringify(vm.runInContext('infraEnglishEditions', c)));
+const enMap = JSON.parse(JSON.stringify(vm.runInContext('typeof infraEnglishEditions !== "undefined" ? infraEnglishEditions : globalThis.infraEnglishEditions', c)));
 
 assert.equal(articles.length, 99, 'Expected 99 canonical chapters');
 assert(enMap && typeof enMap === 'object', 'infraEnglishEditions must be loaded');

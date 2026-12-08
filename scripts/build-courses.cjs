@@ -80,6 +80,10 @@ function buildCourses() {
   fs.mkdirSync(output, { recursive: true });
   fs.writeFileSync(path.join(output, 'index.html'), html);
   for (const [file, content] of bytes) fs.writeFileSync(path.join(output, file), content);
+  const enSrc = path.join(source, 'course-en-data.js');
+  if (fs.existsSync(enSrc)) {
+    fs.writeFileSync(path.join(root, 'dist', 'course-en-data.js'), fs.readFileSync(enSrc));
+  }
   console.log('Built independent animated course: 3 directions / 18 scenes / 72 steps with readable HTML fallback.');
   return data;
 }

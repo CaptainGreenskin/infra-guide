@@ -1,0 +1,3241 @@
+{
+  "reviewed_on": "2026-12-08",
+  "base_source_commit": "63123f894fce96719cab68e2eaa42f5cd6713957",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE60_STUDIO_126EP_ZERO_CJK_LAZY_EN_AND_WORKSHOPS_2026-12-08.json": "b91222d5d6935d604ce5dc660e07d3d04c2ad13b7ce47e602199f3c48d72b768"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "032d99c9d6f3345d5a697a06dbe18735c0fd8d1500f92053931d7aa5084dc7b8",
+      "reviewed_sha256": "77691d4595a80b66dcc9e5dd3957e77a0cdd16df9158d8c67d4f2a4272d5cbbb",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "348d79a512ed7f532f1a3444dab6a83a8889cf874f1fb24f91bd401f656281eb",
+      "reviewed_sha256": "4f567e3570e7b2e92efa560edc06545ad7cb328319f4d3b7fb8a70ca6171e3b7",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "e031376092ddd322b2793c01a39d1f7c9f5da1af95ec450127154ac8740424bc",
+      "reviewed_sha256": "d1226bd4cc067693f2dcb6fa6d840df62d0e9c3b7d71250b62d152d2854b1c1a",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "cb78a022759c35e7e2fcbb4a6df81f25e34008d1e9b4c08ec97c6a1c32f64a6e",
+      "reviewed_sha256": "79fe395f04f0cc207285262893c303e25edbe577d26cd9bfa3ebcdaac840228d",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "355625425d985ef28351b69d548531026bd28012e8b39bc00a96035c27c9a26e",
+      "reviewed_sha256": "32dc03a6947ffd4beb0dba9041b22caf43569f05b0a2af0d181ba89d12fdd546",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "397b1a32f1bf33a266d9870a430aae9051f612f005a05930f08edfd2dc44f994",
+      "reviewed_sha256": "a4e3f21cde273a9ce01995a8f0ef7ca93fffa7813929779b343b7683f12054a5",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "a26e469cb22b127424b7220d5b1862e339763c407f4220cedcdc103b066479cb",
+      "reviewed_sha256": "011c1105a0453e29ebf0e91959fb9fc2d5b511f93d343465a2df4ffca4811e69",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "62338289808afb1c404d8e39aad2a70c4aa7991840f936f99e10f02768eeca91",
+      "reviewed_sha256": "b12832d0d4e21abc10fc7614b4dda4be52ab38d89ca86d388653a83845d0ba85",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "a4bf22877fcaabf546bca6206278210bbf9a1a360fe36e4f7462fcd37378cf4c",
+      "reviewed_sha256": "2eda7718e521a10e9e6f8b9ae4d0e99dad37bea098137eb76131321d3b25e60b",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "793ff37c14da795a4ba7ecdd64420e16fb5ce3de077850b0fcfcf7687ba65438",
+      "reviewed_sha256": "e3d46e24e46a669775642325286eb46685e7fdbee49d27aedab92ca13d4ffcfc",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "07fb6e376da728dcbb9ba0162c5e8e25dde615bf7a290456abb676d4c4b5476a",
+      "reviewed_sha256": "dac30f87610cfe8cb3acb5326bc34eadb090143187a5ce8dd06663859cb72da1",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "44a5a418505c5bd607a73ac45f4b7dddb3ca8c32a184340074e19d88cdccbd24",
+      "reviewed_sha256": "6b6fbdfa5dbc2e9e1242d8d4de2c126a79b8c63c68f2500fcfeee42ef3012c09",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "d38585da2ac6c4c8c770056ea2efe39ecc133f897375bc14ec5ba86a99c88388",
+      "reviewed_sha256": "7f7ebdd154710de60dd9f5bfb8a9b2b1caa6d8611dc8499a3b108e1e65da9fe3",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "37d6747b2af7daf531ce01aac738f8d6ec434175aeba4b84d032adfbabb0ad02",
+      "reviewed_sha256": "a51f63b6e74019a47adf6d6cbb5bc5904a92257c46891c7d4c37ba774ae1aa07",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "571b7d9a26fdff0a33e3f112632ad1a0f74cde1150aead2c324a9ceb19b17005",
+      "reviewed_sha256": "7e79df16b0c0664944c650e0eb781e3fa3292f350f48dc848d30358f384c4c4a",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "d7d459ac100f0b5c7a1cb2f952111b529362dd859b0792e0666b63420d834159",
+      "reviewed_sha256": "debd501cbc6e5a8b6d2d35bf30b49fb5212875e33937072d2ba6f23bf3f069c9",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "cb14dcb2cb2f1675e90fd9de3af3c62424d5b186ba51c8e32ab3e401cf08bb7d",
+      "reviewed_sha256": "c75b55306efd2282b77b47eac498ba549acc5ae8c03814267b6cc35f134d5a42",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "477f76dbfc198274c0a5ccad241ddf15920fd71e2e30566684023a2f0d641dc2",
+      "reviewed_sha256": "13d59b6d37f95ea760658b956fc17c6b5205e4ad0084e0a626244702b6262ce8",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "5ad093d996e4898d698cd9f87f08b5bde19779ca6d8bfa88ace069cea50e9b2c",
+      "reviewed_sha256": "af305677345e72fe0bd97ba962e93c008b39aee0ce7fac38d5b44484ed341d61",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "7954d1f0f0a5dd3e52bcf98123ea9cca24d755d67a9fea3f19a2f624763af8b4",
+      "reviewed_sha256": "87e27a47b88d7e6810b55f89232a59422b93208992e8ec654882864d0ab5480f",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "2efcd9171d1824ca66e9d84211dc834bc5022a640a6c811a725cdd109bc3c4b1",
+      "reviewed_sha256": "5f37ccb13c543c38a7fc89bb2fab4625d55914175e4364797f08847c7746bb63",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "6df822477fe3d769383e381830c7c0f18c3c758bfdb65649fd95c1c40eacbd29",
+      "reviewed_sha256": "2c7da12758f9d7540ee0c1f3ff182b59b6233e13bb313130d2ba5a1ddbd6692c",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "a11a400faf74d4744b0f4aac0460fad79c6863f9b1574fa07c20b47b1d5a8a91",
+      "reviewed_sha256": "208bebd056513052333df708ef82602d2d8e5094efdb9e3a5c4608f4a7d4c218",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "44bbfa8b85ac87d3262780403a67b4f44125f63dde7178cff5e3345efb16e0a2",
+      "reviewed_sha256": "fa845db1c87e1736b14404adc40fe63938c2a9163dec0bf368991d3ce7b5943d",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "e8dae8382754ef3f8a2b966fea9f35b282f4e4fea15361284d594a396f70a590",
+      "reviewed_sha256": "d9e6423df9bf50da78264ad7a6e4935a5b32a144331b8cc15b6aeeda3ca5b157",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "6303e928ddcd2c04c068833eda34b7154e410914c4fc998b6d8662b256bb0429",
+      "reviewed_sha256": "a0e636891343fbb674b408b5608d86a213d1c73ee1cbfe74c2e8497788c149bc",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "ab7283bcc07969af67c76bdc2f528b6d2155111882bdbc1358bd88e7e51a430c",
+      "reviewed_sha256": "764540d25d309443b6b142a80ae19e4def4e8b8ce6ad55da8eeb314ae06cc8a1",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "141048e085cd8e5273709e6c1581876aa6180718daec76386bc124e0195a43ce",
+      "reviewed_sha256": "9cedaddbb59df3b2b1bce7def8dc3519da667fbec7897dae0192da92e7ce8a89",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "84654c361847f6bc57b97bbba1b1634b9416d6a57f4c6ef80f39042a32dd7c4d",
+      "reviewed_sha256": "706037731de131e971b5bebf7ae3a4a81d1cda53d555ea528c3c0b457029dadd",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "6a5a51396183b1e75299f0ba337583f41aeac8b303f03b1e6f86e7e2dbc670c1",
+      "reviewed_sha256": "c85994db9133c7eadfd3fb863d2c018830d54cca555608ca84db271620d18e22",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "9d80626377591000cc37e44b4db198fff73dc3812259e9400f6b5c01dd098d66",
+      "reviewed_sha256": "003b6350462d98bb3ebea483442e77d4d0c91d309b0ecfcec1c1a05e11ced6c0",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "f0e4f6216c72db892bc25c4b8c9a870d483f4b1369e8d4effd3f6e58c0ba2b46",
+      "reviewed_sha256": "13cf1a060f629e9eb41a1cdbe8b0d0a500787bef141d18928140909c6d3f124a",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "7b8767348df546355fd35ff2b7cdcd35f442524c21da6fc083cc2c4d94a6eb71",
+      "reviewed_sha256": "169d80e778d95edd944403c4bf2aa9b1c7d3fe5b4269cc031e80eb32fc153605",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "c6fb47440a109a38fdb8371346dd601c2ca9e0595acc79b895cfa3ab75f40cd3",
+      "reviewed_sha256": "9648d345095ad06e6e3090a34dd428efaf04780791c4674e9ce1a02c6f1f5130",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "c101ff3b958f8ce43e1098404b16b6ebdbc96e30cd7f8302c4c608ea8c539152",
+      "reviewed_sha256": "f3ae01f33c18c892b26d0476d852f676c8c2bc8b5dcb61c15ddf294765b1ab1f",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "1a78c2adbd8a30d724a6590e8695d01b69dce63e1bf3e59429b9f29c07a0ff1c",
+      "reviewed_sha256": "26600f0ccd337d880d1f4057fed8a30463481b031b462dff8fc3b4bbcf708f70",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "7ccb553bd39de95f29f1c5262bc982219bc915098835cc9c793f8e24699dcdd0",
+      "reviewed_sha256": "1efbe2f435ec4c9cc230a30e3ade2c7d2030658f07ac2502cc41f810d90d53dc",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "6d873aaf7c51a910149e7b97171cc11a33a6f7b3d3c515c32f1c087fb5781bb0",
+      "reviewed_sha256": "dcdac92ca7df26b0c42d7e04d9498b12e4a48db2b62da61c6b3085d90fce051a",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "e8e7636d5602a6f5c33a34f4d68be53c66e82d2f5efaf15214c25321cb1e8ea0",
+      "reviewed_sha256": "b2a75c7f874c6f6b8a2443e91595bf4586f7e1040893ba371b7be997874db578",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "8db51ddb1c5337e448f292ce20af1e0e1f47fdf42a59748c2b9687100f4d3e31",
+      "reviewed_sha256": "c0220df8783dc88ccb49ba633aef47bdf3c01c17a8cab282e8da5201b2a97c4c",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "88c447af45de1f6d9dd3aa6fe323cb723a16b8468d2e30086958107c1305f23f",
+      "reviewed_sha256": "99f36ab33d10e175de4f2b9b04671663da8efa14d28aa9f2d4314bb7b78d988a",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "ece7e85a414bbcf88edd307cba3b0794232335ff53ec2294ee0526276de27034",
+      "reviewed_sha256": "0b7dda14c29d4681d02a5a5bc52a388133cfe53a21381001d34146af3c5c3671",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "b1ae18f053062964494229cb7148b667ed1edc49ec22a28ba4d8fcd8fc8a0f07",
+      "reviewed_sha256": "a634078242b6f066b8b55f5e08f9c525de631c75d43f2380f8d7a8e7f681fbaf",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "9ecf5ad80758589f2f738d4c16d2e4a2f0848c855efe0d432476ee90aa48e177",
+      "reviewed_sha256": "658b89f722312ae64ccf9797bab48ce06dedefd61984fab70f43333a0965b6d0",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "7954e2812b12b8f950d3c50d21e51c74bf3f73159e1f014b09ce24b46e01639a",
+      "reviewed_sha256": "1251561b25b68a7b3ff208606837450354f3858f172dbb2117dfc81068fd3163",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "b2318f2b099cee4204ddde520bca6171b86fa95f39271e18d8b279bdb35fce95",
+      "reviewed_sha256": "800bd40258487b23748ca56709b32d932b52cdd8460665aee7907d4c5a29bb28",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "136055794e425de933041626e6ab2df12d80930fd0a5015830ee8e5a0d1c8bdc",
+      "reviewed_sha256": "2a2c72a36e8f6d1da13da55c8e806baabeb7efdc9726bfe1ee45894d98279900",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "a74c59411c377aec0e33bfd955f4e217031ffda7799a082fbf83131ed8f1a51b",
+      "reviewed_sha256": "5066593c9cd7efd3861190d705cb883ccba3d44de2f742db2bbd8b1d2ca396d8",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "278ab6659a2c90c45767b3258c428d11439a5a91e042ede33a08e591be967bd0",
+      "reviewed_sha256": "d33e825f321a9e7df7533a7d711acb7fed73112a1444af039141b4a36c37e6c4",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "86a81bc5743c3a56fed2c5e1bf93e97c4642ca7f47c4989265738fe0b6fc6c66",
+      "reviewed_sha256": "792c65687024e741b1f7f77db1c428b3723187fab320b3edea9c0435126ab619",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "4cf4afbaafcdfb4d878231d6f3592037b579bdcfcd653a9e14fc4e8de45ee29e",
+      "reviewed_sha256": "f9b3008dc09e0cf0e46e3ba79c58dd3d23be5429a0981b79a53cf53af8795f0e",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "dabd70bd8e96e0ac39b83b035e87e91e7c6a8201f13b67ddece682008fb4d07e",
+      "reviewed_sha256": "2929ac024c65176463f346967c277c7c87231698651da7cf2fffb4a93ea33356",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "ee09c41feae56f98f2429dbdc4895944e3d6187ce3931b2db2df09e71baf8efd",
+      "reviewed_sha256": "8e009ed7f91c63966084a04d6e727cc36b86e212b483bdafddf22fe5cb931bcc",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "f7aab6ef6e4169b7556c7db1c229cac0a45ae57111377581c78527105eb54d4a",
+      "reviewed_sha256": "c4bd432d06509aca8f9abe014e7a71c2f50211077c8cfeb8bfbdee51a029f0c7",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "350e857da19a4c7dc809f85e88de3d54b1afa57975f4a385e5fc394ff01213bf",
+      "reviewed_sha256": "a6ec763fcaba4d11bfeb6f2ac136d2d270d1ce37cd717eb49fdf698d7a533502",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "81a148587b11f3b78b880b6872994a95e3691017266c5f8fbd3c7884d80cefe6",
+      "reviewed_sha256": "4b86a60b758a46536021da39682daa1dcb6212ee0ba16a0c4c8f73af38c7c3cf",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "dd60e3a1bc17e47d07ddd3941cc74724fb61cd519265a55996ae2eeb1b292123",
+      "reviewed_sha256": "9dc3221c8d00a1b15a4ed965566fc7d7de391c6d8a4d2222652615b827cdb61a",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "a1b6fbb25c6fc984f896c72264effba895e0ed9b640350724fdf3e8a70a01cc6",
+      "reviewed_sha256": "3f06f08da82886ff9ad905164fc29f7adbb834043467c1699f7be81d49d69d49",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "8f443cf4f1b205c6c6e9218e355778f540f25c1547c890b226ffc865f8816dae",
+      "reviewed_sha256": "f9c20da859e4d2fe05702eebce7cafe163faa71f5a1028a0450e089725d7be32",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "9ab14599165483cffd3d1073877642065d01b45ab13305ba116ab2e0abb1954b",
+      "reviewed_sha256": "315e5f190adbe0c6ccf2b1b3e85b18dd6e9dc36e2cda5b620d99747f7fe16c39",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "91531bf1e24a2f5faaefc1315a3dfa9450f9078881212c408360a357bad41b4a",
+      "reviewed_sha256": "5d74d898f446547de7d873ecca1e0e9d940f54ec2fc67e18497261250947a006",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "43627b5327cbb3a07dbcfe2c131778276d0b4852bc714a35d49076c112640d7a",
+      "reviewed_sha256": "44420ca135584859a52c34b0c121032a3dcba1e8d909d2a4a02bd91709f90807",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "ee309af7c2618dea76b29e4c1bc698576fcf37c0b11aa83d94d52c867c932ef1",
+      "reviewed_sha256": "0c7dd84ca19657dca95a46efc470dc2d279bcac052bffa27ea7e505467573a65",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "1d317eb6669b62fe445c23cb91bcd4c3d47b5e67438005edb95c60b01f52de0f",
+      "reviewed_sha256": "7495b9b6f1477d94c52f366ebd682c70848d3080ce33c2ea176c4e908332d9ed",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "d30c5dc6124eab2b99fbe7294eeba68b36c51342793fa6dd1f5afa5fcc2626ab",
+      "reviewed_sha256": "6221c94b2071931c6f97d9cd8c34c1d789658ba6f572979a8ff1bcb8305ebc7e",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "f31857c282cf4562905e21f3c5398780d8c0967f04fdcbfef6e60a32ba054466",
+      "reviewed_sha256": "7f5d7a7ff10ded218ed13ed2e69e375eadcd00d2f1ba02626258e8c6b8a3b642",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "6d4f831c6a152bd2348d8a1a895cfeb1d1db8f6ba594e5e9e89dde277d9c06ea",
+      "reviewed_sha256": "304be67074cad3b563ff5295f104e893e422db505b2737cc5a9c5bdcca288f46",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "803ad511043bcc93331cb99f65784c33a0393f02976d6661c2104997b2999d30",
+      "reviewed_sha256": "c7971ec98e78a153ff5c26b9f781a24dd160324b2c79e7d9a3592fe74f2bb30d",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "1914aa97028b43fab31ecb4bf35bb404106b935f4903c7043a8989fcd483b14f",
+      "reviewed_sha256": "6aa00111737dbc4562715cb65bd125a9a81c646336dbf851428f56d24aed95ff",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "dcd58be8b8448f842a45775e058061e619be06df146158f4f93896a9ee693b19",
+      "reviewed_sha256": "b17368fd1c4907656e54185b4145daf48a2b32ede701b64714082f7cbc512ac3",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "6c36303439b07acae7f0618ced187d472f14f18776978ae4a4ee04147744f224",
+      "reviewed_sha256": "d5c465aad9e7f033c9aecf9a3665443b7521a4bbce5f9ef35a7c753820fa120a",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "e7e1c02d4b2ade4ba201680efc1da893964d0991c3c728caa514c673235008dc",
+      "reviewed_sha256": "613a9b019fb141590e37c91805006b0b32c50ef3051ca6195a515aa9ca829fbe",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "859ecea3335cc831637c851d84acedaf395a5cd3a98b4466d7be4a83381e3704",
+      "reviewed_sha256": "7708f784622be2e60fada8a7f21fd7ba9b25cc54226ad49909292894e292bd74",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "2e890268ade41f975612bd27855ef54a634e4e2ca6b8ddccb65601cfda596f9d",
+      "reviewed_sha256": "39bdb994e7ad5d06e974fc05073bc9ad771d9b5107d76a6b2999379e17dc2aa9",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "1efc41fe3c5c533d240e2624089f3a7db88746cee10cc61076dd5ed97e6dbc2a",
+      "reviewed_sha256": "1d9181bdf4f4ba53f5acd179ddad0bcae7df624459920088008d561f3772cc0b",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "1a3124363598f8d39502164ede281ce451453b3fe7761d82b5922080245088ec",
+      "reviewed_sha256": "b05c96957806dd29aa5fc3c49567bedc5dbd73d2de7106a1dc236c1e90c065b8",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "abd120b3c6aa7a00c134ee9b7547c08301a2615afb1554bce776103afc7363dd",
+      "reviewed_sha256": "ae548c34a969eba399915ca4f0f32d78e937eae883c63a39c22acc7fdf6ac66b",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "c6b8bb76b66936ebd16283beec1fb4b2713da5c0cc1b598f3c268e3d12038a86",
+      "reviewed_sha256": "2636e0662ad17d5e63dc538ee313646a92153f111feb2219d03f3027d1549a2c",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "5655cc4e239dc1efbe62de65e40a1f5456ecb949be094cbe08005fc23fb463bb",
+      "reviewed_sha256": "263103bd5d12ffe6e5bfd71f6751437c298b45e9a08ebec57a73dac3bfbfdc23",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "289b62ea5d04281c03001cf03108b6bba6da1362de0511712ee6ee2431c01a60",
+      "reviewed_sha256": "e821a3f009fe573fb6bd325b289c95033ef0ced0616f91c012a220703768dfa6",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "b673b8266c5c18b510067b0a39ac727e10ce7cc96de1360d28ee785b7173be9f",
+      "reviewed_sha256": "de9f10a36fbc1d0ec01ce401803bb634994cd1aadec20d8c5b60d42a7b93ac06",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "40602bd12a26ffa8a55944d0de8d57fdd99072cc260201d5fe70391d76496e4b",
+      "reviewed_sha256": "311caa94cb50a39f756284c9d441f9a92b505b6d13bc9773be1b767debbf7d04",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "80c73083d0bede7f9c70d2ef281010955c589005a9d03c8f05201a1e44e0668d",
+      "reviewed_sha256": "640754c896bf8a2823cf68070a70e6846a40561f93be3b1b90a6696e42163dd8",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "b6eef30a9abb976cddbb843c7b0c12deff6182659dd188ca032bc7614ec88b56",
+      "reviewed_sha256": "1e250b3f0bdd97f1ed86ff073970acaba2c0e1dd5867c4ed34f8e34abf7121f9",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "f62fdf7d0a10573d91ed26ee55a8b06421dd0711374be2d26e9d363600ec3594",
+      "reviewed_sha256": "574cdffe5b7e3ae8f522e7aedb5fc6c2a3a9cced7cd353a53addf3e690159034",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "fb7c2bec19a747043f5101723572c5040f2dbb86f249a9e9de8359a0836256dd",
+      "reviewed_sha256": "253153033fb2801b2f05b5760e0bca9942264904d143d69a8e9fe69f941512da",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "34a4d7cf980e4d6f3626a27a37f8b92f20b53b2356e1801773030ebff4c3db66",
+      "reviewed_sha256": "61aba95930251ae3750d8b6770119914ca7926333ab3abb777deec967d23fbdc",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "50c068b494608ef31126eb59133d0ba0e7b72e4f02779b6f7e8117dcb76720df",
+      "reviewed_sha256": "553e99adfae335953ab62b8da86b5648e0dcaec8eae94666545c28472d803a80",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "56a73638bd7c8a5013ca8075c90598daf9b8961b1288807a266f70ee35e4b505",
+      "reviewed_sha256": "9ee4d6629f696d180158d4939d9cdafc4e398a496c1b37fcd9d71356525443b0",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "2df90cc13f40c2ceca04cc78bd432331aaa43ada11a7e1b56edc8015b65b0d76",
+      "reviewed_sha256": "d9bed9cd916a593932a4f9a154ff7cd231ff4754b1890939e1b56a369bdd1d54",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "42e33690a54c277bd0ab00f1fa1ace5c9ba46bd1582e0d117947b1b1a4dbe084",
+      "reviewed_sha256": "3709c3ef3865ed3b59d9d7f0dc230ee5c1c3785695a9b6718beb7cfaeecc3911",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "0122d0ae7ac2a05db1fb52eba794988c2e82b229826272129f5cef89afdde641",
+      "reviewed_sha256": "943f596362042a1d06459af0e2b0efa6b98968c672f10cd62c3851de956c658c",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "e1a008900ec5d78cba7d223e0fb4fdced4321dc6e011703ac7e10877c58f38c1",
+      "reviewed_sha256": "ff3ca8b922aafc7ea85ba2613a0a0494897510630ddf455c849354f5cae7e489",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "5260ad41fb3c8a4a4cc5a3bdb2de7c34da04bce6cb85c5600db7c50ab2dffe86",
+      "reviewed_sha256": "5d546d46a8a954a4dfa6040c20a971a42a8c1f0b12d8c868f9abf1457f3a4a04",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "c7972c9ffd27896d6a48abdd7856e43b36412aaf15f3aeb4ef9411c68cd11327",
+      "reviewed_sha256": "14f991077ecc524a534fd2fa6d6d845f978803f38825214e94afcbe3c4650cff",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "be595c45135908630b2a7d37be990b916f24d9c1dd25881603eb81a30a0ad706",
+      "reviewed_sha256": "cb1a6f06ffe6be81f1ba17e575004f389e7da9823a6321ae64fa656c6093b5ce",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "a54c7960d393c3bb2138f3432583f998d917c20d54dc76ac2c7beb85478c507f",
+      "reviewed_sha256": "cc7726b80ed4433dc384f72e088c044a2da55592552f21e63e63fb9712fa9011",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "bdf45678d776d888d330768ce5783e02d7a56553c04c4be220b925af2e48734c",
+      "reviewed_sha256": "af7b3d080c4330602b804ff90303baff1718be6ac2b97e9a2c03b3a1d115ad20",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "4f296f1c5027ece9833c6a134d7f249f07ffe861176bf9a33ae870ef7623094a",
+      "reviewed_sha256": "cd529d3e388ffa5e9535c5a2a289e63721924f362af40ac32421b9011ead22fa",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "787c158673025d4fa616f85375ba112b3d53962a31d51443c7e91c875029a85a",
+      "reviewed_sha256": "f18a2c321cce3f52484635d650237308c734ed3ceef868ea169d7af9a2196565",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/courses/player.js": {
+      "previous_sha256": "0c9014ee0f822ecc52ae868a32b57f7ef3c33c7d6da7d1f59e91fdd6f0f6a230",
+      "reviewed_sha256": "d05b323c62660c4272f8b0381fb99a03dea10316c657a0c0f260e012536cfcec",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/i18n-en-ui.js": {
+      "previous_sha256": null,
+      "reviewed_sha256": "e74a90d0d809e14cd2d4f42b11309861e9bd93303cd6ef92508478f418b66de0",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/index.html": {
+      "previous_sha256": "bb28b5c2244c49f1ac16f22969e4afead78693ca58e3f905de901b9d622edcc1",
+      "reviewed_sha256": "1e9b94c6f0263925512834bcc02b562f2b4f803426dfa37761f4168fc8c7b0cb",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "29c00629640732f3ef77716965aa0d44ed9cd81ea608cf2bb96c0cb06e1e2f5e",
+      "reviewed_sha256": "720e5f1ec27d45793c136a7a3388e404336be8d560322edf2853a304f7da4058",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "83d6004559f580e7192870377f1d0ee91cb9c0570c4828dacf1a2cabf613980b",
+      "reviewed_sha256": "09331a334081ffaf596db33c894fc3cc549f7e401ad271849ae1ef44c236e4d2",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "164042796de226dcdab597ff00939831e00a90a6012b3afd707c43b6c79c3131",
+      "reviewed_sha256": "bda468903625942e99b8696fcee0b5c724a3760721161f84da3e1caf59390a15",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "68dfae73ce1d848917eed03e8ff1a1126e30222842fc38a3b1a8add0059592ce",
+      "reviewed_sha256": "9ce88cb2be98d207de797ce6f87a3256febb65efde8514c0b39e53e944ab6b07",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "bc9b5fc5f0c1966ec297f8f6b6dc8e6eb18cc692a5f086541249a58e43578a33",
+      "reviewed_sha256": "cd6dd4f0209980e426ee7f4d6e3826c081cfa44f2f69a7c4bc359f1ec1aff768",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "14d0a62cbf4cb433aa94fb1be823db584a74e9448b772014b4c2691442ed5eb2",
+      "reviewed_sha256": "832d69d5cb027794de63cf04a8154ee1c13393a8b2633c1f0df83a5a94d1b78a",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "ad50e0a07dca8a1f09156a2716bcfe3ae60fd46562f50525f545f437ae8f8a38",
+      "reviewed_sha256": "48815dda78637cf7c1d49dc785dae70e63dde98277382422b2b1dcffa15a6f97",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "5eba7d8d193d1c9b320280ed6e84de57a26045462514a987858f18258729f355",
+      "reviewed_sha256": "a3a5cd52e228138e028e56f93e7e2e572de7b915058e13af1e084b554eca4c4b",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "ab8212fc114c3b311ad8a5ad406a4c9247224f3c350e2d3763c62d3e72b876a3",
+      "reviewed_sha256": "28285d3dab08c78bf86d70020c7854b7c86c4a2782d5cdfe8165c876bc0126a5",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "fc0dba05b9c8a71400ec465a9a8e830547a03c11163482b723d25a834ff1a842",
+      "reviewed_sha256": "b28cfbf70015eaa2491cb3c0146ce72c1846c243fc798653a65443399827f2d5",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "6ff3d104a2f5d9a98b38bc5285f9a7b71318834418394ca502c88ea146c593ec",
+      "reviewed_sha256": "96e8a5ade86566e72fef33738b2aa9dc703e3393b9064335792f36fac125c168",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "ccf1127f7fedb87ecd7dd8a5758226d46a6a0d8b66520ae17726c23daac35c09",
+      "reviewed_sha256": "709bf239795e51dec211cb12c0931510a6e4b583239a79016256775161e09127",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "6a99a4973ebea72f4be3f44977c9e1a67fc09e95e7a56dc59515ee295cd3b26f",
+      "reviewed_sha256": "7053f24bd8a6e210a51e3314bb084cfe9a8acf28cd6d538aa8e79dd17977b7a3",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "59f0b6bea3a93143cc7801b8aa217899ad0d00b8da8382c93e965b91d24c65b5",
+      "reviewed_sha256": "97f95813ad006a66d31a7d7754d2dc6771b74e1e025a268be46ff7ea181095d4",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "25fc9ecdeeae088750aea307011f26df1bee5519f13e569f291d1a875add7cc0",
+      "reviewed_sha256": "39558d7bf14fa8d70300f92146ada3b32cfa6ae8e6dd236a42f1c66ee9a2d064",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "c0de450d7aade3005a85f6796b1acb62393d9a2689313d186f689ce8b5ecb65d",
+      "reviewed_sha256": "cd3d9ff3dd3b3faa8c55856fde57d46e6dc5dad18dae1c8b5217e6394f16ae4a",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "d68000607b23d248a8b108fb50bbaae10739f3c5cc009ddd4d0da25a6888c493",
+      "reviewed_sha256": "c6ce5dd51d612520cb5f077b8f7ed5a3ab4e0cc5a751d8ee3efcceb197243b11",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "c3f6ddfbba13645cc9778735042ea7f16db3dc74511760b2f4da58429efe2c00",
+      "reviewed_sha256": "fa345b53f787fee807390608477a287a28f19364cb2a43549c10a6c06adb9fa5",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "f79b76ed40722641fc4022bdbeece6ef0ee1988bc54784066b3740f9e3c4de70",
+      "reviewed_sha256": "642159b33ef8550053642eeb0f4bcd3c45f32c43817f8c2cd2b6003362170f36",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "f3d7a90fb62eda5cb7d2ccf7c693a061146c50a4aab0c599911eebeb1e8e4070",
+      "reviewed_sha256": "34e308f36b3f3ba1ea8c5984b4f97cf88cfff8c91532ed6a0b97ebf38a35dbe2",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "01918379797b160f551f69d3ce80d9ae6da6cdc045213ef64d7f206a53e9025e",
+      "reviewed_sha256": "763c30a25d572d8f2d1e563845f06ff44bbe9a217b1257f48bfe9c6fdab15bb9",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "b5aa8eee0929fbbab6b34e29e92c8522eb611a0ccae8e6a64008822df7228254",
+      "reviewed_sha256": "f1b0678ca82a9fce1a295084289c45dfbb9ae5b253424993db6518942dff4eae",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "9d1316d3be513d23ea30a4d90bc03fc6019837a60ee47cf5417bc666f40e4ced",
+      "reviewed_sha256": "e730871410a666d7677500307ff9a4ee8acf7f9a9f4b7a3c90cf6daee86b504a",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "b3ce3a94289e518742fdcf601e170168f2ba0a399cefdab89872db6f8a1d0902",
+      "reviewed_sha256": "8330446277887cbe308bcb91015a30400afee357e26f85a627e99d30461c2ce5",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "64ff36d095d84a045735a78bd79cebb9dff7f1528c44ebae18e47e4858043823",
+      "reviewed_sha256": "33cb72342199475d2851301448f41cf1803246e98ffad0305533059513c57eda",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "eeb89fe1181e226f8138d57b72b0299ece79703deef0cc77addb9986937e5e72",
+      "reviewed_sha256": "88a36f835f4b3ffcb2fce0f775b3cd2cd5b4e3b09d9d182b63b1a511f4aa758b",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "6a2c056b14cba1f9869168e089fbaa2c61f3b0ee5f2f1ea173d1a9fccbdad1e7",
+      "reviewed_sha256": "efd431375831c8547436cbc2425528ac7247e9227c60bf3bd4eda4a9119b8aea",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "5317890574a762139ba2aae7a27284aff79fb820ca6a9da6c6039d1e7bd26d8a",
+      "reviewed_sha256": "fd7ae969228976e9448d7e27710b79c8e26ecf35bde97ed5a1314c2e06f8de86",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/reading-comfort.css": {
+      "previous_sha256": "db6eba101b71375edb3a19f6675b3072b5b1c3af71d06fc7daa48cd4fe851690",
+      "reviewed_sha256": "9be14eb99cd2e59ef990357465e3cb7d03d328c6cf80632af0c345ecdebeb5de",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "f5c1c0cd773940590052bd20921276edaa4ab809d2c5333ebe14d56dd7b2b51f",
+      "reviewed_sha256": "ddadb4da736c80de31dcc582e727debde7083f20acc523fe2ebd278c4a651ff6",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "92293977bcfbadbf04c2a36ad9901cac7dfedb073857016807ca404ab3d57952",
+      "reviewed_sha256": "24d9e76fb731aaefd46510e1047deabfec470a3bf494675e53584497c5b13caf",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "58418120dd0fd03fc5b7e31d8b51d6f474871055040570a95185fc75519b6e77",
+      "reviewed_sha256": "487b3ef403cab2ae94ccdc373c3b4a977055c6eae5cf81363643971abc2bfe9d",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "a094e70c2b0875d8257edbaa343cec1457f4d03fbdf547767819bcb6ed099b5c",
+      "reviewed_sha256": "6404a04bebba3c2287a541f6e50415417b9d9f20954a6693b99a1df3139b8976",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "b12210c5de518b004ea3e24150ae03acabf3ba8a1ccc4b1c97aec3ca9a56abb7",
+      "reviewed_sha256": "c4663ef4232f1028487ddef180565e585623534ba7bd50bfc563195257db6a18",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "aff14128a245e7de1b911e5089fadd714ffe9233b0bfa7d207e0db38a7459c39",
+      "reviewed_sha256": "349776351a95e8953300fad2562ddeae7feaa6001eb7df96cd65a62313e56e7c",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "ad8264f6663d2c2648b5d9b49e4ccc6b5e59c939b3b8fa93a30f248796a4cfb4",
+      "reviewed_sha256": "1f4e13dbecd6d2ff69ccfb2ae8a27d6bff2ce7bec096f3e7fab4ba49659d368c",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "ed191d6872b9cc6d6b2cd7e7b16e487959d42e005a0de156af60adf51965d942",
+      "reviewed_sha256": "f966c08e6bdefe3cacf7eaddf22637abfdd0485c2a9446e8e1296c18c3679361",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "0ab17625bba246a1aa511417e0267624de9a551fcb64554324ef71b11f5bf1af",
+      "reviewed_sha256": "91a487440f603af67b46cd12b3fac4e53df68bcc61a91e76d8f83a2f2313751a",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "d2e0484bd6be972eaa39f0398ae6768b7df7284b38ee7587094e422ea5a3d333",
+      "reviewed_sha256": "5bc96708ada6abdd4af8f28042fb18983196afef5f345105f94e7d490a2dc5d8",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "302d4c2ed09922af525f37d41382b9dc7b378c257184c5230af01ae0b0833ef5",
+      "reviewed_sha256": "cbef63ccc89ffd1c5a96f6bfb696e17099be2a8eadfa4ccca985a66f85137e78",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "700c2ee79f40255611044ed68f52213e2ed610ade8c88f66b518f66610e716f8",
+      "reviewed_sha256": "0cd13ae23552ae3382db4d5e99dd70e17ac6cccb33bff34dc659614289ee66ed",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "dcf6caa1bf10d7bab86c4c81a357c904cd3c11935cb2fe95eb20da43ddfe2644",
+      "reviewed_sha256": "994805c06a7cce39f95c1bb39264e28ddc30f97537709ad8ab330f5e4b99261b",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "8a26b6f351aacd32100671d2deadd0a833a4ba41cd910618e757b3a3d3bc21b3",
+      "reviewed_sha256": "5c0735bc605edd039c2fb2827b3150941bd8781dbcf2191168e56979b87293d7",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "0596ed1d4fd95941dd2b7c7cf1adafac04ddd14bdd4f85dcb5214585fd20f88f",
+      "reviewed_sha256": "7f4665f12ee9997983712a172e39ce6214f3d1acce3d0d43acbb79a1ed4d4a1d",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "171189d739a2c0b393ee0d98b6f9ae01086d11d3980e361736976d4d9c73fa43",
+      "reviewed_sha256": "edc2d66b7eb119496ad646d297979e37097f06add0e28dfa718a11820f273dbd",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "scripts/build-chapter-packs.cjs": {
+      "previous_sha256": "29599979c5d526f1fe94f2d5ffdb43a692988cdda7ed12e15473ed3d2f2825bf",
+      "reviewed_sha256": "b713bc4aab38b2277352c3f7e03c9c0cdeb21baf36803913f8bf62c9b361c9a0",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "scripts/check-chapter-packs-perf.cjs": {
+      "previous_sha256": "0c85cb415c55d0016b41b6d2695d7ef7ef99c15f93f521aca426943251e63395",
+      "reviewed_sha256": "3d4aa756cdda6438d07a0f595ffd7822e2179123c071c9786b98467a691746d2",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "scripts/render-pages.cjs": {
+      "previous_sha256": "aa266e86bb624bd87750300f170ad3b113401de83f5be38fd086abb56179786d",
+      "reviewed_sha256": "74a2d5a50e6d3bf9ec8a9dc90552bb07b31f5d0cc8d863f8e07de0bc8464eb13",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    },
+    "src/course/player.js": {
+      "previous_sha256": "0c9014ee0f822ecc52ae868a32b57f7ef3c33c7d6da7d1f59e91fdd6f0f6a230",
+      "reviewed_sha256": "d05b323c62660c4272f8b0381fb99a03dea10316c657a0c0f260e012536cfcec",
+      "scope": "Wave 61: Shard 231KB i18n-en-ui.js on demand (cutting reading-comfort.js by 37% to 390KB and reader-runtime.js by 28% to 573.7KB), localize chapter study notes drawer, en-US Web Speech TTS audio bar, track links, Studio resume toast, and full-site live search/glossary modals to 0-CJK across 60 routes + 12 interactive modals"
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 99,
+    "reader_mastery_claims_added": 0
+  }
+}

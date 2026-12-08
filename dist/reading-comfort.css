@@ -2380,3 +2380,47 @@ details.en-zh-workshop-fold[open] > .en-zh-workshop-inner {
 html[data-infra-lang="en"] .article:has(.en-module-blueprint:not([hidden])) > :not(.breadcrumb):not(.eyebrow):not(h1):not(.reading-toolbar):not(.en-module-blueprint) {
   display: none !important;
 }
+
+/* Wave 59: Pure English inline table/figure parity, EN search keyboard selection & clean @media print / Save-as-PDF layout */
+html[data-infra-lang="en"][data-en-view-mode="pure"] .article[data-has-full-en="1"] .article-section .table-wrap,
+html[data-infra-lang="en"][data-en-view-mode="pure"] .article[data-has-full-en="1"] .article-section .sec-inline-table-head,
+html[data-infra-lang="en"][data-en-view-mode="pure"] .article[data-has-full-en="1"] .article-section .code-block[data-has-cjk-code="1"],
+html[data-infra-lang="en"][data-en-view-mode="pure"] .article[data-has-full-en="1"] .article-section .sec-inline-code-head[data-has-cjk-code="1"],
+html[data-infra-lang="en"][data-en-view-mode="pure"] .article[data-has-full-en="1"] .fig-human-guide > p,
+html[data-infra-lang="en"]:not([data-en-view-mode="bilingual"]) .eic-term-zh {
+  display: none !important;
+}
+#search-glossary-hit a.spc-item.selected {
+  outline: 2px solid #2563eb;
+  background: rgba(37, 99, 235, 0.08);
+  border-radius: 8px;
+}
+@media print {
+  header.header,
+  .sidebar,
+  aside.toc,
+  .reading-toolbar,
+  .back-to-top-btn,
+  .chapter-video-card,
+  .chapter-tts-bar,
+  .chapter-note-drawer,
+  .chl-pills,
+  .reader-resume,
+  .completion,
+  dialog,
+  #toast {
+    display: none !important;
+  }
+  .doc-layout {
+    display: block !important;
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+  .doc-layout .article {
+    max-width: 100% !important;
+    margin: 0 !important;
+  }
+  pre, blockquote, table, figure, .en-edition-blueprint {
+    break-inside: avoid;
+  }
+}

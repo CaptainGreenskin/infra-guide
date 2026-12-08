@@ -196,7 +196,8 @@ python dist/labs/ai-agent-systems/token_ddp.py
 | 路径 | 用途 |
 | --- | --- |
 | `src/page-shell.html` | 页面外壳与脚本依赖顺序 |
-| `dist/*.js`（除 `runtime-*.js`） | 课程数据、知识正文、渲染与交互规范源码 |
+| `src/chapter-companion-source.json` | 99 章白话精讲、双层推演沙盘、工业级拆解与情境小测规范数据源（构建时拆分为 `dist/chapter-packs/<id>.js` 按章按需加载） |
+| `dist/*.js`（除 `runtime-*.js`） | 课程数据、知识正文、渲染与交互规范源码（`i18n-en-editions.js` 按需加载） |
 | `dist/diagrams/` | SVG图 |
 | `dist/labs/` | 实验源码、下载包、执行记录 |
 | `scripts/` | 页面生成、内容检查与实验验证 |

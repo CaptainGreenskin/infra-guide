@@ -49,7 +49,7 @@ function buildReader({context,staticReadingVersion,root,readSource,assetDirector
   "// Sharing keeps the canonical deployment origin and project prefix, including in local preview.\nconst publicSiteOrigin=(()=>{try{const canonical=new URL(document.querySelector('link[rel=canonical]').href);return canonical.origin+canonical.pathname.replace(/\\/(?:article|track)\\/[^/]+\\/?$/,'').replace(/\\/$/,'')}catch{return location.origin}})();\n",
   names.map(fn).join(''),"const learningProfileRoute=profile=>profile.route;\n",
   "let progress=readStore('cloudinfra-progress',{});if(!progress||typeof progress!=='object'||Array.isArray(progress))progress={};\nlet checks=readStore('cloudinfra-checks',{});if(!checks||typeof checks!=='object'||Array.isArray(checks))checks={};\nlet searchIndex=-1,searchItems=[],toastTimer,currentPath='';\nconst ordered=modules.flatMap(m=>articles.filter(a=>a.module===m.id));\n",
-  readSource('dist/plain-human-guides.js').replace(/const interviewBankData\s*=\s*\{[\s\S]*?\n\};/, 'const interviewBankData={questions:[],workshopGuides:{}};'),
+  readSource('dist/plain-human-guides.js').replace(/^const interviewBankData\s*=(?:\{[\s\S]*?\n\};|[^\n]+;)/m, 'const interviewBankData={questions:[],workshopGuides:{}};'),
   "var infraEnglishEditions = globalThis.infraEnglishEditions || undefined;",
   readSource('dist/reading-comfort.js'),
   "// Module field-map widgets are explicitly unsupported on the article path.\nfunction initFieldConceptMaps(){if(document.querySelector('[data-field-map]'))throw Error('unsupported article field map');}\n",
