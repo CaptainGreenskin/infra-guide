@@ -22,6 +22,7 @@ globalThis.__infraBuildChapterCalculators = function(env = {}) {
  const chapterAnimatedScenes = env.chapterAnimatedScenes || globalThis.chapterAnimatedScenes || {};
  const plainChapterGuides = env.plainChapterGuides || globalThis.plainChapterGuides;
  const chapterDeepWalkthroughs = env.chapterDeepWalkthroughs || globalThis.chapterDeepWalkthroughs || {};
+ const chapterLecturePrimers = env.chapterLecturePrimers || globalThis.chapterLecturePrimers || {};
  const chapterQuizzes = env.chapterQuizzes || globalThis.chapterQuizzes;
  const openInfraToolkitDialog = env.openInfraToolkitDialog || globalThis.openInfraToolkitDialog;
  const openGlossaryDialog = env.openGlossaryDialog || globalThis.openGlossaryDialog;
@@ -1793,6 +1794,486 @@ function mountChapterTailWidgets(article,chapterId,injected,signal){
  }
 }
 
+const INLINE_TACTILE_CHAPTER_MAP = {
+ 'position-encoding': ['rope-phase-dial', 2],
+ 'mla-dualpipe-kv-pool': ['rope-phase-dial', 2],
+ 'transformer-block': ['rope-phase-dial', 2],
+ 'attention-mechanics': ['packed-causal-mask', 2],
+ 'transformer-model': ['packed-causal-mask', 4],
+ 'flash-attention-io': ['packed-causal-mask', 2],
+ 'ai-data-mixing-packing': ['packed-causal-mask', 3],
+ 'cpu-cache-numa-cxl': ['cacheline-false-sharing', 2],
+ 'concurrency-pools': ['cacheline-false-sharing', 2],
+ 'operator-profiling': ['cacheline-false-sharing', 2],
+ 'sched-ext-hugepages': ['pagetable-hugepage-slicer', 2],
+ 'virtual-memory-oom': ['pagetable-hugepage-slicer', 2],
+ 'linux-resource': ['pagetable-hugepage-slicer', 3],
+ 'serverless-wal-pageserver': ['wal-pageserver-lsn', 3],
+ 'mysql-recovery': ['wal-pageserver-lsn', 2],
+ 'lsm-columnar-storage': ['wal-pageserver-lsn', 2],
+ 'cilium-ebpf-cell-architecture': ['maglev-shuffle-ring', 6],
+ 'k8s-networking': ['maglev-shuffle-ring', 2],
+ 'resilience': ['maglev-shuffle-ring', 3],
+ 'cpo-ocs-liquid-power': ['cpo-power-step-cdu', 4],
+ 'nvlink-rdma-fabric': ['cpo-power-step-cdu', 5],
+ 'gpu-cluster': ['cpo-power-step-cdu', 2],
+ 'multimodal-computer-use-cascades': ['som-verifier-cascade', 6],
+ 'agent-runtime': ['som-verifier-cascade', 3],
+ 'subagent-browser-harness': ['som-verifier-cascade', 4]
+};
+
+function mountInlineTactileWidget(chapterId, secNum, signal) {
+ const spec = INLINE_TACTILE_CHAPTER_MAP[chapterId];
+ if (!spec || spec[1] !== secNum || typeof document.createElement !== 'function') return null;
+ const kind = spec[0];
+ const box = document.createElement('div');
+ box.className = 'inline-tactile-widget';
+ box.dataset.tactileKind = kind;
+ box.setAttribute('role', 'region');
+
+ const isEn = () => typeof getInfraLang === 'function' && getInfraLang() === 'en';
+ let renderFn = null;
+
+ if (kind === 'rope-phase-dial') {
+  const st = { m: 7, n: 2, shift: 0, decoupled: true };
+  const omega = 0.34;
+  renderFn = () => {
+   const en = isEn();
+   box.setAttribute('aria-label', en ? 'Interactive RoPE Phase Dial & MLA Decoupling Probe' : 'RoPE 旋转相位不变性与 MLA 解耦旁路交互拨盘');
+   const angM = (st.m + st.shift) * omega;
+   const angN = (st.n + st.shift) * omega;
+   const rel = (st.m - st.n) * omega;
+   const dotVal = Math.cos(rel);
+   const cx = 110, cy = 100, r = 68;
+   const qx = (cx + r * Math.cos(-angM)).toFixed(1), qy = (cy + r * Math.sin(-angM)).toFixed(1);
+   const kx = (cx + r * Math.cos(-angN)).toFixed(1), ky = (cy + r * Math.sin(-angN)).toFixed(1);
+   const arcR = 34;
+   const a1x = (cx + arcR * Math.cos(-angN)).toFixed(1), a1y = (cy + arcR * Math.sin(-angN)).toFixed(1);
+   const a2x = (cx + arcR * Math.cos(-angM)).toFixed(1), a2y = (cy + arcR * Math.sin(-angM)).toFixed(1);
+   const sweep = angM >= angN ? 0 : 1;
+   const large = Math.abs(angM - angN) % (Math.PI * 2) > Math.PI ? 1 : 0;
+   const kvBytes = st.decoupled ? 1152 : 65536;
+   box.innerHTML =
+    '<div class="itw-head"><div><span class="itw-badge">' + (en ? 'Tactile Math' : '可触摸物理微件') + '</span><span class="itw-title">' +
+    (en ? 'RoPE Relative Phase Dial & MLA Absorption Gate' : 'RoPE 双指针旋转不变性与 MLA 解耦吸收拨盘') + '</span></div><span class="itw-hint">' +
+    (en ? 'Drag +Δk or click the unit circle' : '拖动 +Δk 平移或直接点击圆盘拨动指针') + '</span></div>' +
+    '<div class="itw-body"><div class="itw-stage"><svg viewBox="0 0 320 200" data-itw-circle>' +
+    '<circle cx="' + cx + '" cy="' + cy + '" r="' + r + '" fill="none" stroke="#64748b" stroke-width="1.5" stroke-dasharray="4 3"/>' +
+    '<line x1="28" y1="' + cy + '" x2="192" y2="' + cy + '" stroke="#94a3b8" stroke-opacity="0.35"/>' +
+    '<line x1="' + cx + '" y1="18" x2="' + cx + '" y2="182" stroke="#94a3b8" stroke-opacity="0.35"/>' +
+    '<path d="M ' + cx + ' ' + cy + ' L ' + a1x + ' ' + a1y + ' A ' + arcR + ' ' + arcR + ' 0 ' + large + ' ' + sweep + ' ' + a2x + ' ' + a2y + ' Z" fill="rgba(245,158,11,0.24)" stroke="#f59e0b" stroke-width="1.4"/>' +
+    '<line x1="' + cx + '" y1="' + cy + '" x2="' + kx + '" y2="' + ky + '" stroke="#10b981" stroke-width="3.2" stroke-linecap="round"/>' +
+    '<circle cx="' + kx + '" cy="' + ky + '" r="5.5" fill="#10b981"/><text x="' + kx + '" y="' + (Number(ky) - 8) + '" font-size="10.5" font-weight="700" fill="#10b981" text-anchor="middle">k(' + (st.n + st.shift) + ')</text>' +
+    '<line x1="' + cx + '" y1="' + cy + '" x2="' + qx + '" y2="' + qy + '" stroke="#2563eb" stroke-width="3.2" stroke-linecap="round"/>' +
+    '<circle cx="' + qx + '" cy="' + qy + '" r="5.5" fill="#2563eb"/><text x="' + qx + '" y="' + (Number(qy) - 8) + '" font-size="10.5" font-weight="700" fill="#2563eb" text-anchor="middle">q(' + (st.m + st.shift) + ')</text>' +
+    '<rect x="202" y="24" width="110" height="152" rx="9" fill="rgba(37,99,235,0.07)" stroke="#64748b" stroke-opacity="0.35"/>' +
+    '<text x="257" y="46" font-size="10" font-weight="700" fill="#64748b" text-anchor="middle">' + (en ? 'MLA KV PATH' : 'MLA 结合律通路') + '</text>' +
+    '<rect x="212" y="56" width="90" height="34" rx="6" fill="' + (st.decoupled ? 'rgba(16,185,129,0.18)' : 'rgba(239,68,68,0.18)') + '" stroke="' + (st.decoupled ? '#10b981' : '#ef4444') + '"/>' +
+    '<text x="257" y="77" font-size="10" font-weight="700" fill="' + (st.decoupled ? '#10b981' : '#ef4444') + '" text-anchor="middle">' + (st.decoupled ? 'c_KV(512) Free!' : 'R_{m-n} Blocks!') + '</text>' +
+    '<text x="257" y="114" font-size="9.5" fill="#64748b" text-anchor="middle">' + (en ? 'HBM Read / Token' : '每词元 HBM 读取') + '</text>' +
+    '<text x="257" y="134" font-size="13" font-weight="800" fill="' + (st.decoupled ? '#10b981' : '#ef4444') + '" text-anchor="middle">' + kvBytes.toLocaleString() + ' B</text>' +
+    '<text x="257" y="158" font-size="9.5" font-weight="700" fill="#f59e0b" text-anchor="middle">Δ = m - n = ' + (st.m - st.n) + '</text>' +
+    '</svg></div>' +
+    '<div class="itw-controls">' +
+    '<div class="itw-slider-row"><label><span>' + (en ? 'Query Token Pos m' : '查询词位置 m') + '</span><code>m = ' + st.m + '</code></label><input type="range" min="0" max="16" value="' + st.m + '" data-itw-m></div>' +
+    '<div class="itw-slider-row"><label><span>' + (en ? 'Key Token Pos n' : '历史键位置 n') + '</span><code>n = ' + st.n + '</code></label><input type="range" min="0" max="16" value="' + st.n + '" data-itw-n></div>' +
+    '<div class="itw-slider-row"><label><span>' + (en ? 'Global Prefix Shift +Δk' : '同加前缀偏移 +Δk（验证旋转不变性）') + '</span><code>+' + st.shift + '</code></label><input type="range" min="0" max="16" value="' + st.shift + '" data-itw-shift></div>' +
+    '<div class="itw-pills">' +
+    '<button type="button" class="itw-pill ' + (st.decoupled ? 'is-active' : '') + '" data-itw-mla="1">' + (en ? 'Decoupled 64d RoPE (Absorbed)' : '解耦 64维 RoPE（矩阵直吸✓）') + '</button>' +
+    '<button type="button" class="itw-pill ' + (!st.decoupled ? 'is-active' : '') + '" data-itw-mla="0">' + (en ? 'Coupled RoPE (Unabsorbed!)' : '耦合 RoPE（结合律失效!）') + '</button></div>' +
+    '<div class="itw-readout">' +
+    '<div class="itw-metric tone-good"><span>' + (en ? 'Inner Product <R_q, R_k>' : '旋转后内积 <R_q, R_k>') + '</span><strong>' + dotVal.toFixed(6) + ' (Invariant)</strong></div>' +
+    '<div class="itw-metric ' + (st.decoupled ? 'tone-good' : 'tone-bad') + '"><span>' + (en ? 'Decode KV Expansion' : 'Decode 历史缓存展开') + '</span><strong>' + (st.decoupled ? (en ? '0× (56.89× Saved)' : '免展开 · 省 56.89×') : (en ? 'Full 32,768d Unpack!' : '被迫解压 32,768 维!')) + '</strong></div>' +
+    '</div></div></div>' +
+    '<div class="itw-foot">' + (en
+     ? 'Notice: Dragging <b>+Δk</b> spins both vectors around the circle, yet the amber relative sector <code>(m - n)ω</code> and dot product <b>' + dotVal.toFixed(6) + '</b> stay frozen! Splitting off a shared 64-d Decoupled RoPE keeps <code>R_{m-n}</code> out of the 512-d latent path so <code>W_UK</code> absorbs cleanly into <code>W_Q</code>.'
+     : '亲手验证：拖动 <b>+Δk</b> 让两个词同时往后平移，蓝绿指针虽在圆盘上同步飞旋，但夹在中间的琥珀色扇区 <code>(m - n)ω</code> 与内积 <b>' + dotVal.toFixed(6) + '</b> 纹丝不动！切出 64 维解耦 RoPE 旁路后，<code>R_{m-n}</code> 不再挡在 512 维潜向量中间，矩阵吸收畅通无阻。') + '</div>';
+  };
+  box.addEventListener('input', e => {
+   if (e.target.matches('[data-itw-m]')) { st.m = Number(e.target.value); renderFn(); }
+   else if (e.target.matches('[data-itw-n]')) { st.n = Number(e.target.value); renderFn(); }
+   else if (e.target.matches('[data-itw-shift]')) { st.shift = Number(e.target.value); renderFn(); }
+  }, { signal });
+  box.addEventListener('click', e => {
+   const btn = e.target.closest('[data-itw-mla]');
+   if (btn) { st.decoupled = btn.dataset.itwMla === '1'; renderFn(); return; }
+   const svg = e.target.closest('[data-itw-circle]');
+   if (svg) {
+    const rect = svg.getBoundingClientRect();
+    const vx = ((e.clientX - rect.left) / Math.max(1, rect.width)) * 320;
+    const vy = ((e.clientY - rect.top) / Math.max(1, rect.height)) * 200;
+    if (vx < 195) {
+     let ang = -Math.atan2(vy - 100, vx - 110);
+     if (ang < 0) ang += Math.PI * 2;
+     st.m = Math.max(0, Math.min(16, Math.round(ang / omega - st.shift)));
+     renderFn();
+    }
+   }
+  }, { signal });
+ } else if (kind === 'packed-causal-mask') {
+  const st = { blockMask: false, qRow: 6, temp: 1.0 };
+  const toks = ['SELECT', 'uid', 'FROM', 'orders;', 'def', 'calc', '(uid):', 'return'];
+  const rawScores = [
+   [1.4,0,0,0,0,0,0,0],
+   [0.9,1.5,0,0,0,0,0,0],
+   [0.8,0.7,1.4,0,0,0,0,0],
+   [1.1,1.2,0.9,1.5,0,0,0,0],
+   [1.2,0.6,0.5,0.8,1.6,0,0,0],
+   [0.9,1.3,0.4,0.7,1.2,1.5,0,0],
+   [1.1,1.6,0.6,0.9,1.0,1.2,1.4,0],
+   [0.7,0.8,0.5,0.6,1.3,1.4,1.1,1.5]
+  ];
+  renderFn = () => {
+   const en = isEn();
+   box.setAttribute('aria-label', en ? 'Interactive Causal vs Packed Document Block-Diagonal Attention Mask' : '因果掩码与序列装箱块对角隔离交互矩阵');
+   const docOf = i => i < 4 ? 0 : 1;
+   const allowed = (r, c) => c <= r && (!st.blockMask || docOf(r) === docOf(c));
+   const rowProbs = [];
+   for (let r = 0; r < 8; r++) {
+    let maxS = -1e9;
+    for (let c = 0; c < 8; c++) if (allowed(r, c)) maxS = Math.max(maxS, rawScores[r][c] / st.temp);
+    let sum = 0;
+    const exps = [];
+    for (let c = 0; c < 8; c++) {
+     const v = allowed(r, c) ? Math.exp(rawScores[r][c] / st.temp - maxS) : 0;
+     exps.push(v); sum += v;
+    }
+    rowProbs.push(exps.map(v => sum ? v / sum : 0));
+   }
+   const activeP = rowProbs[st.qRow];
+   const leakPct = docOf(st.qRow) === 1 ? (activeP.slice(0, 4).reduce((a, b) => a + b, 0) * 100) : 0;
+   let gridHTML = '<div class="itw-mask-hdr">Q\\K</div>' + toks.map((t, c) => '<div class="itw-mask-hdr" title="' + t + '">' + (c < 4 ? 'A' : 'B') + c + '</div>').join('');
+   for (let r = 0; r < 8; r++) {
+    gridHTML += '<div class="itw-mask-hdr" style="font-weight:700;color:' + (r === st.qRow ? '#2563eb' : '') + '">' + (r < 4 ? 'A' : 'B') + r + '</div>';
+    for (let c = 0; c < 8; c++) {
+     const ok = allowed(r, c);
+     const p = rowProbs[r][c];
+     const isLeak = ok && docOf(r) !== docOf(c);
+     const bg = !ok ? 'rgba(148,163,184,0.12)' : isLeak ? ('rgba(239,68,68,' + (0.2 + p * 0.75).toFixed(2) + ')') : ('rgba(37,99,235,' + (0.14 + p * 0.78).toFixed(2) + ')');
+     const ring = r === st.qRow ? 'outline:1.5px solid #f59e0b;' : '';
+     gridHTML += '<div class="itw-mask-cell" data-itw-qrow="' + r + '" style="background:' + bg + ';' + ring + '" title="Q=' + toks[r] + ' → K=' + toks[c] + '">' + (ok ? Math.round(p * 100) : '×') + '</div>';
+    }
+   }
+   box.innerHTML =
+    '<div class="itw-head"><div><span class="itw-badge">' + (en ? 'Tactile Matrix' : '可触摸注意力矩阵') + '</span><span class="itw-title">' +
+    (en ? 'Causal Mask vs Document-Packing Block-Diagonal Isolation' : '朴素下三角掩码串味 vs 装箱块对角掩码隔离') + '</span></div><span class="itw-hint">' +
+    (en ? 'Click any row A0..B7 to inspect Softmax weights' : '点击任意行 A0..B7 观察跨文档注意力串味') + '</span></div>' +
+    '<div class="itw-body"><div class="itw-stage"><div class="itw-mask-grid">' + gridHTML + '</div></div>' +
+    '<div class="itw-controls">' +
+    '<div class="itw-pills">' +
+    '<button type="button" class="itw-pill ' + (!st.blockMask ? 'is-active' : '') + '" data-itw-bmask="0">' + (en ? 'Naive Lower-Triangular (Leaks!)' : '朴素下三角掩码（跨文串味!）') + '</button>' +
+    '<button type="button" class="itw-pill ' + (st.blockMask ? 'is-active' : '') + '" data-itw-bmask="1">' + (en ? 'cu_seqlens Block-Diagonal ✓' : 'cu_seqlens 块对角隔离 ✓') + '</button></div>' +
+    '<div class="itw-slider-row"><label><span>' + (en ? 'Inspect Query Token Row' : '当前观察 Query 词元行') + '</span><code>' + (st.qRow < 4 ? 'DocA' : 'DocB') + '[' + st.qRow + '] "' + toks[st.qRow] + '"</code></label><input type="range" min="0" max="7" value="' + st.qRow + '" data-itw-qslider></div>' +
+    '<div class="itw-slider-row"><label><span>' + (en ? 'Softmax Temperature τ' : 'Softmax 温度系数 τ') + '</span><code>τ = ' + st.temp.toFixed(1) + '</code></label><input type="range" min="4" max="20" value="' + Math.round(st.temp * 10) + '" data-itw-temp></div>' +
+    '<div class="itw-readout">' +
+    '<div class="itw-metric ' + (leakPct > 0.1 ? 'tone-bad' : 'tone-good') + '"><span>' + (en ? 'Cross-Document Attention Leak' : '跨文档虚假注意力串味占比') + '</span><strong>' + leakPct.toFixed(1) + '% ' + (leakPct > 0.1 ? (en ? '(Corrupted!)' : '(严重污染!)') : '(0% Pure ✓)') + '</strong></div>' +
+    '<div class="itw-metric tone-good"><span>' + (en ? 'Row Softmax Sum Σp' : '当前行 Softmax 概率和') + '</span><strong>100.0% (PAD Waste 0%)</strong></div>' +
+    '</div></div></div>' +
+    '<div class="itw-foot">' + (en
+     ? 'Packing <b>Doc A (SQL 0..3)</b> and <b>Doc B (Python 4..7)</b> into one 8-token row eliminates PAD waste—but under a naive causal mask, Python token <code>' + toks[st.qRow] + '</code> leaks <b>' + leakPct.toFixed(1) + '%</b> of its attention onto SQL tokens! Switching to <code>cu_seqlens</code> block-diagonal masking enforces 0.0% cross-document leakage.'
+     : '将 <b>文档 A（SQL 词 0..3）</b> 与 <b>文档 B（Python 词 4..7）</b> 无损装箱进同一序列省去了 Padding 空转；但在朴素下三角掩码下，Python 词元 <code>' + toks[st.qRow] + '</code> 竟有 <b>' + leakPct.toFixed(1) + '%</b> 的注意力死死盯在上一篇 SQL 语句上（红色格）！开启 <code>cu_seqlens</code> 块对角掩码瞬间实现 0.0% 物理隔离。') + '</div>';
+  };
+  box.addEventListener('click', e => {
+   const cell = e.target.closest('[data-itw-qrow]');
+   if (cell) { st.qRow = Number(cell.dataset.itwQrow); renderFn(); return; }
+   const bm = e.target.closest('[data-itw-bmask]');
+   if (bm) { st.blockMask = bm.dataset.itwBmask === '1'; if (st.qRow < 4) st.qRow = 6; renderFn(); }
+  }, { signal });
+  box.addEventListener('input', e => {
+   if (e.target.matches('[data-itw-qslider]')) { st.qRow = Number(e.target.value); renderFn(); }
+   else if (e.target.matches('[data-itw-temp]')) { st.temp = Number(e.target.value) / 10; renderFn(); }
+  }, { signal });
+ } else if (kind === 'cacheline-false-sharing') {
+  const st = { offsetB: 16 };
+  renderFn = () => {
+   const en = isEn();
+   box.setAttribute('aria-label', en ? 'Interactive 64-Byte Cache Line False Sharing & MESI Bounce Probe' : '64 字节缓存行伪共享与 MESI 核间乒乓碰撞探针');
+   const collide = st.offsetB < 64;
+   const latNs = collide ? 68.4 : 1.8;
+   const mops = collide ? 14.6 : 555.6;
+   const bxB = 20 + Math.round((st.offsetB / 128) * 280);
+   box.innerHTML =
+    '<div class="itw-head"><div><span class="itw-badge">' + (en ? 'Silicon Probe' : '硅片缓存微件') + '</span><span class="itw-title">' +
+    (en ? '64-Byte Cache Line False Sharing & alignas(64) Isolation' : '64B 缓存行伪共享碰撞与 alignas(64) 物理隔离') + '</span></div><span class="itw-hint">' +
+    (en ? 'Slide Core 1 field offset across the 64-byte boundary' : '拖动 Core 1 字段字节偏移越过 64B 分界线') + '</span></div>' +
+    '<div class="itw-body"><div class="itw-stage"><svg viewBox="0 0 320 190">' +
+    '<rect x="20" y="24" width="140" height="48" rx="7" fill="' + (collide ? 'rgba(239,68,68,0.20)' : 'rgba(16,185,129,0.16)') + '" stroke="' + (collide ? '#ef4444' : '#10b981') + '" stroke-width="2"/>' +
+    '<rect x="160" y="24" width="140" height="48" rx="7" fill="' + (!collide ? 'rgba(16,185,129,0.16)' : 'rgba(148,163,184,0.10)') + '" stroke="' + (!collide ? '#10b981' : '#64748b') + '" stroke-width="1.6"/>' +
+    '<text x="90" y="17" font-size="9.5" font-weight="700" fill="#64748b" text-anchor="middle">Cache Line 0 [0..63 B]</text>' +
+    '<text x="230" y="17" font-size="9.5" font-weight="700" fill="#64748b" text-anchor="middle">Cache Line 1 [64..127 B]</text>' +
+    '<rect x="24" y="32" width="22" height="32" rx="4" fill="#2563eb"/><text x="35" y="52" font-size="9" font-weight="700" fill="#fff" text-anchor="middle">C0</text>' +
+    '<rect x="' + bxB + '" y="32" width="22" height="32" rx="4" fill="#d97706"/><text x="' + (bxB + 11) + '" y="52" font-size="9" font-weight="700" fill="#fff" text-anchor="middle">C1</text>' +
+    '<rect x="28" y="116" width="106" height="52" rx="8" fill="rgba(37,99,235,0.12)" stroke="#2563eb"/>' +
+    '<text x="81" y="136" font-size="10.5" font-weight="700" fill="#2563eb" text-anchor="middle">Core 0 L1d</text>' +
+    '<text x="81" y="154" font-size="9.5" font-weight="700" fill="' + (collide ? '#ef4444' : '#10b981') + '" text-anchor="middle">' + (collide ? 'MESI: Invalidated!' : 'MESI: Exclusive (M)') + '</text>' +
+    '<rect x="186" y="116" width="106" height="52" rx="8" fill="rgba(217,119,6,0.12)" stroke="#d97706"/>' +
+    '<text x="239" y="136" font-size="10.5" font-weight="700" fill="#d97706" text-anchor="middle">Core 1 L1d</text>' +
+    '<text x="239" y="154" font-size="9.5" font-weight="700" fill="' + (collide ? '#ef4444' : '#10b981') + '" text-anchor="middle">' + (collide ? 'RFO Ping-Pong!' : 'MESI: Exclusive (M)') + '</text>' +
+    (collide
+     ? '<path d="M 136 135 L 184 135 M 184 149 L 136 149" stroke="#ef4444" stroke-width="2.4" stroke-dasharray="4 2"/><text x="160" y="104" font-size="10" font-weight="800" fill="#ef4444" text-anchor="middle">⚡ HITM Invalidate Storm</text>'
+     : '<text x="160" y="104" font-size="10" font-weight="800" fill="#10b981" text-anchor="middle">✓ Zero Inter-Core Traffic</text>') +
+    '</svg></div>' +
+    '<div class="itw-controls">' +
+    '<div class="itw-slider-row"><label><span>' + (en ? 'Core 1 Counter Byte Offset' : 'Core 1 变量字节偏移 offsetof') + '</span><code>' + st.offsetB + ' Bytes</code></label><input type="range" min="8" max="104" step="8" value="' + st.offsetB + '" data-itw-off></div>' +
+    '<div class="itw-pills">' +
+    '<button type="button" class="itw-pill ' + (collide ? 'is-active' : '') + '" data-itw-align="16">' + (en ? 'Adjacent struct fields (16 B)' : '紧邻结构体字段 (16 B)') + '</button>' +
+    '<button type="button" class="itw-pill ' + (!collide ? 'is-active' : '') + '" data-itw-align="64">' + (en ? 'alignas(64) Padded (64 B)' : 'alignas(64) 填充对齐 ✓') + '</button></div>' +
+    '<div class="itw-readout">' +
+    '<div class="itw-metric ' + (collide ? 'tone-bad' : 'tone-good') + '"><span>' + (en ? 'Store Latency / Op' : '单次原子写延迟') + '</span><strong>' + latNs + ' ns (' + (collide ? 'Cross-Core' : 'L1d Hit') + ')</strong></div>' +
+    '<div class="itw-metric ' + (collide ? 'tone-bad' : 'tone-good') + '"><span>' + (en ? 'Counter Throughput' : '双核并发写吞吐') + '</span><strong>' + mops + ' Mops/s' + (!collide ? ' (38×)' : '') + '</strong></div>' +
+    '</div></div></div>' +
+    '<div class="itw-foot">' + (en
+     ? 'Even though Core 0 writes bytes <code>[0..7]</code> and Core 1 writes <code>[' + st.offsetB + '..' + (st.offsetB + 7) + ']</code> with zero logical lock, hardware coherence operates on whole <b>64-byte Cache Lines</b>. Crossing <code>64 B</code> eliminates RFO invalidations and boosts throughput <b>38.0×</b>.'
+     : '尽管 Core 0 只改 <code>[0..7 B]</code>、Core 1 只改 <code>[' + st.offsetB + '..' + (st.offsetB + 7) + ' B]</code> 在代码上毫无交集，但 CPU 缓存一致性最小单位是整条 <b>64B Cache Line</b>！将偏移推过 <code>64 B</code> 分界线后，核间作废风暴瞬间归零，吞吐暴涨 <b>38.0×</b>。') + '</div>';
+  };
+  box.addEventListener('input', e => { if (e.target.matches('[data-itw-off]')) { st.offsetB = Number(e.target.value); renderFn(); } }, { signal });
+  box.addEventListener('click', e => { const b = e.target.closest('[data-itw-align]'); if (b) { st.offsetB = Number(b.dataset.itwAlign); renderFn(); } }, { signal });
+ } else if (kind === 'pagetable-hugepage-slicer') {
+  const st = { mode: '4k', wsGib: 128 };
+  renderFn = () => {
+   const en = isEn();
+   box.setAttribute('aria-label', en ? 'Interactive 48-Bit Virtual Address Slicer & HugePage Walk Short-Circuit' : '48位虚拟地址切片与大页页表短路交互器');
+   const hops = st.mode === '4k' ? 4 : st.mode === '2m' ? 3 : 2;
+   const reachMib = st.mode === '4k' ? 8 : st.mode === '2m' ? 4096 : 131072;
+   const wsMib = st.wsGib * 1024;
+   const covPct = Math.min(100, (reachMib / wsMib) * 100);
+   const ptMib = st.mode === '4k' ? (st.wsGib * 2).toFixed(1) + ' MiB' : st.mode === '2m' ? (st.wsGib * 4 / 1024).toFixed(2) + ' MiB' : '0.001 MiB';
+   const offBits = st.mode === '4k' ? 12 : st.mode === '2m' ? 21 : 30;
+   const stages = [
+    ['PGD', '47:39', true],
+    ['PUD', '38:30', true],
+    ['PMD', '29:21', st.mode !== '1g'],
+    ['PTE', '20:12', st.mode === '4k']
+   ];
+   box.innerHTML =
+    '<div class="itw-head"><div><span class="itw-badge">' + (en ? 'MMU Slicer' : '内核 MMU 微件') + '</span><span class="itw-title">' +
+    (en ? '48-Bit Virtual Address Bit-Slicer & Page-Walk Short-Circuit' : '48 位虚拟地址位切片与 2M/1G 大页硬件短路器') + '</span></div><span class="itw-hint">' +
+    (en ? 'Toggle PS=1 huge-page short-circuiting' : '切换页粒度观察硬件 MMU 短路砍树') + '</span></div>' +
+    '<div class="itw-body"><div class="itw-stage"><svg viewBox="0 0 320 185">' +
+    stages.map((s, i) => {
+     const x = 14 + i * 75, active = s[2];
+     return '<rect x="' + x + '" y="26" width="64" height="52" rx="8" fill="' + (active ? 'rgba(37,99,235,0.15)' : 'rgba(148,163,184,0.10)') + '" stroke="' + (active ? '#2563eb' : '#94a3b8') + '" stroke-dasharray="' + (active ? '' : '4 3') + '"/>' +
+      '<text x="' + (x + 32) + '" y="48" font-size="11" font-weight="800" fill="' + (active ? '#2563eb' : '#94a3b8') + '" text-anchor="middle">' + s[0] + '</text>' +
+      '<text x="' + (x + 32) + '" y="65" font-size="9" fill="#64748b" text-anchor="middle">[' + s[1] + ']</text>';
+    }).join('') +
+    '<rect x="14" y="106" width="294" height="56" rx="9" fill="rgba(16,185,129,0.12)" stroke="#10b981"/>' +
+    '<text x="161" y="128" font-size="11" font-weight="800" fill="#10b981" text-anchor="middle">' +
+    (en ? ('Direct Page Offset [' + (offBits - 1) + ':0] → ' + (st.mode === '4k' ? '4 KiB' : st.mode === '2m' ? '2 MiB (PMD.PS=1)' : '1 GiB (PUD.PS=1)')) : ('页内物理直达偏移 [' + (offBits - 1) + ':0] → ' + (st.mode === '4k' ? '4 KiB 标准页' : st.mode === '2m' ? '2 MiB 大页 (PMD.PS=1 短路)' : '1 GiB 巨页 (PUD.PS=1 短路)'))) + '</text>' +
+    '<text x="161" y="148" font-size="10" fill="#64748b" text-anchor="middle">' +
+    (en ? ('TLB Miss Penalty: ' + hops + ' sequential DRAM page-table walks') : ('快表未命中代价：串行翻查 ' + hops + ' 级内存页表')) + '</text>' +
+    '</svg></div>' +
+    '<div class="itw-controls">' +
+    '<div class="itw-pills">' +
+    '<button type="button" class="itw-pill ' + (st.mode === '4k' ? 'is-active' : '') + '" data-itw-pg="4k">4 KiB (4-Level)</button>' +
+    '<button type="button" class="itw-pill ' + (st.mode === '2m' ? 'is-active' : '') + '" data-itw-pg="2m">2 MiB (PMD PS=1)</button>' +
+    '<button type="button" class="itw-pill ' + (st.mode === '1g' ? 'is-active' : '') + '" data-itw-pg="1g">1 GiB (PUD PS=1)</button></div>' +
+    '<div class="itw-slider-row"><label><span>' + (en ? 'Process Working Set' : '进程随机访存工作集') + '</span><code>' + st.wsGib + ' GiB</code></label><input type="range" min="8" max="128" step="8" value="' + st.wsGib + '" data-itw-ws></div>' +
+    '<div class="itw-readout">' +
+    '<div class="itw-metric ' + (covPct < 5 ? 'tone-bad' : 'tone-good') + '"><span>' + (en ? '2048-Entry STLB Coverage' : '2048 项快表直接覆盖率') + '</span><strong>' + (covPct < 1 ? covPct.toFixed(4) : covPct.toFixed(1)) + '% (' + (reachMib >= 1024 ? (reachMib / 1024) + ' GiB' : reachMib + ' MiB') + ')</strong></div>' +
+    '<div class="itw-metric tone-good"><span>' + (en ? 'Page-Table RAM Overhead' : '页表自身消耗内存') + '</span><strong>' + ptMib + ' (' + hops + ' Hops)</strong></div>' +
+    '</div></div></div>' +
+    '<div class="itw-foot">' + (en
+     ? 'Setting <code>PS=1</code> in PMD (2 MiB) or PUD (1 GiB) physically short-circuits the MMU tree: low <code>' + offBits + '</code> address bits pass straight through as page offset, shrinking page tables to <b>' + ptMib + '</b> and lifting STLB coverage to <b>' + (covPct < 1 ? covPct.toFixed(4) : covPct.toFixed(1)) + '%</b>.'
+     : '将页目录项 <code>PS=1</code> 置位后，硬件 MMU 直接砍掉后续页表层级，低 <code>' + offBits + '</code> 位虚拟地址直通物理偏移：页表体积缩至 <b>' + ptMib + '</b>，单核快表覆盖率从万分之六跃升至 <b>' + (covPct < 1 ? covPct.toFixed(4) : covPct.toFixed(1)) + '%</b>。') + '</div>';
+  };
+  box.addEventListener('click', e => { const b = e.target.closest('[data-itw-pg]'); if (b) { st.mode = b.dataset.itwPg; renderFn(); } }, { signal });
+  box.addEventListener('input', e => { if (e.target.matches('[data-itw-ws]')) { st.wsGib = Number(e.target.value); renderFn(); } }, { signal });
+ } else if (kind === 'wal-pageserver-lsn') {
+  const st = { lsn: 1050, forked: true };
+  const deltas = [1012, 1028, 1044, 1062, 1076];
+  renderFn = () => {
+   const en = isEn();
+   box.setAttribute('aria-label', en ? 'Interactive GetPage@LSN Materializer & Zero-Copy Branch Fork' : 'GetPage@LSN 多版本拼页与零拷贝秒级分支交互器');
+   const applied = deltas.filter(d => d <= st.lsn);
+   box.innerHTML =
+    '<div class="itw-head"><div><span class="itw-badge">' + (en ? 'Storage Timeline' : '存算分离微件') + '</span><span class="itw-title">' +
+    (en ? 'GetPage(blk=42, @LSN) & O(1) Copy-on-Write Branching' : 'Pageserver GetPage@LSN 时间轴拼页与 O(1) 秒级分支') + '</span></div><span class="itw-hint">' +
+    (en ? 'Scrub request_lsn along the immutable WAL timeline' : '拖动请求 LSN 观察不可变基线层与增量层按需合成') + '</span></div>' +
+    '<div class="itw-body"><div class="itw-stage"><svg viewBox="0 0 320 185">' +
+    '<rect x="18" y="34" width="66" height="44" rx="7" fill="rgba(37,99,235,0.18)" stroke="#2563eb" stroke-width="2"/>' +
+    '<text x="51" y="54" font-size="10" font-weight="800" fill="#2563eb" text-anchor="middle">Image@1000</text>' +
+    '<text x="51" y="68" font-size="8.5" fill="#64748b" text-anchor="middle">8 KiB Base</text>' +
+    deltas.map((d, i) => {
+     const x = 94 + i * 43, hit = d <= st.lsn;
+     return '<rect x="' + x + '" y="38" width="37" height="36" rx="6" fill="' + (hit ? 'rgba(16,185,129,0.20)' : 'rgba(148,163,184,0.10)') + '" stroke="' + (hit ? '#10b981' : '#94a3b8') + '"/>' +
+      '<text x="' + (x + 18.5) + '" y="55" font-size="8.8" font-weight="700" fill="' + (hit ? '#10b981' : '#94a3b8') + '" text-anchor="middle">Δ' + d + '</text>' +
+      '<text x="' + (x + 18.5) + '" y="67" font-size="8" fill="#64748b" text-anchor="middle">128B</text>';
+    }).join('') +
+    (st.forked
+     ? '<path d="M 198 76 L 198 128 L 288 128" fill="none" stroke="#f59e0b" stroke-width="2.2" stroke-dasharray="4 2"/>' +
+       '<rect x="206" y="108" width="94" height="42" rx="7" fill="rgba(245,158,11,0.16)" stroke="#f59e0b"/>' +
+       '<text x="253" y="126" font-size="9.5" font-weight="800" fill="#d97706" text-anchor="middle">Branch@1044</text>' +
+       '<text x="253" y="141" font-size="8.5" fill="#64748b" text-anchor="middle">0 B Copied ✓</text>'
+     : '') +
+    '<text x="16" y="168" font-size="9.8" font-weight="700" fill="#2563eb">GetPage(blk=42, LSN=' + st.lsn + ') = Image@1000 + ' + applied.length + ' Deltas</text>' +
+    '</svg></div>' +
+    '<div class="itw-controls">' +
+    '<div class="itw-slider-row"><label><span>' + (en ? 'Query Snapshot request_lsn' : '查询快照时间点 request_lsn') + '</span><code>LSN = ' + st.lsn + '</code></label><input type="range" min="1000" max="1080" step="2" value="' + st.lsn + '" data-itw-lsn></div>' +
+    '<div class="itw-pills">' +
+    '<button type="button" class="itw-pill ' + (st.forked ? 'is-active' : '') + '" data-itw-fork="1">' + (en ? 'Fork 2.4 TiB Dev Branch @1044' : '在 LSN=1044 秒级 Fork 2.4TiB 分支') + '</button>' +
+    '<button type="button" class="itw-pill ' + (!st.forked ? 'is-active' : '') + '" data-itw-fork="0">' + (en ? 'Single Main Timeline' : '仅看主库时间线') + '</button></div>' +
+    '<div class="itw-readout">' +
+    '<div class="itw-metric tone-good"><span>' + (en ? 'Compute Egress Write Amp' : '计算层写流量削减') + '</span><strong>128 B vs 8 KiB (64.0×)</strong></div>' +
+    '<div class="itw-metric tone-good"><span>' + (en ? '50-Branch Storage Saved' : '50 套分支克隆省盘') + '</span><strong>' + (st.forked ? '97.99% (< 1s Fork)' : 'Image + ' + applied.length + ' Δ Redo') + '</strong></div>' +
+    '</div></div></div>' +
+    '<div class="itw-foot">' + (en
+     ? 'Stateless compute streams only <code>128 B</code> WAL records (64× less egress than 8 KiB dirty pages). Pageserver materializes <code>GetPage@' + st.lsn + '</code> from <b>Image@1000 + ' + applied.length + ' Delta records</b>, so branching 2.4 TiB is just an <code>ancestor_lsn</code> pointer.'
+     : '无状态计算节点只发 <code>128 B</code> 纯 WAL（相比 8 KiB 刷脏减负 64×）；Pageserver 按需把 <b>Image@1000 底图 + ' + applied.length + ' 条命中增量</b> 毫秒级拼成 <code>LSN=' + st.lsn + '</code> 数据页，建 2.4 TiB 分支仅需记一行分叉指针。') + '</div>';
+  };
+  box.addEventListener('input', e => { if (e.target.matches('[data-itw-lsn]')) { st.lsn = Number(e.target.value); renderFn(); } }, { signal });
+  box.addEventListener('click', e => { const b = e.target.closest('[data-itw-fork]'); if (b) { st.forked = b.dataset.itwFork === '1'; renderFn(); } }, { signal });
+ } else if (kind === 'maglev-shuffle-ring') {
+  const st = { shuffle: true, n: 64, k: 4 };
+  const comb = (n, k) => { let r = 1; for (let i = 1; i <= k; i++) r = r * (n - i + 1) / i; return Math.round(r); };
+  renderFn = () => {
+   const en = isEn();
+   box.setAttribute('aria-label', en ? 'Interactive Shuffle Sharding C(N,k) Blast-Radius Simulator' : '混洗分片 C(N,k) 组合爆炸半径隔离模拟器');
+   const hardShards = Math.floor(st.n / st.k);
+   const virtShards = comb(st.n, st.k);
+   const gain = Math.round(virtShards / Math.max(1, hardShards));
+   const poisonNodes = new Set([0, 3, 7, 11].slice(0, st.k));
+   const victimNodes = st.shuffle ? new Set([3, 5, 9, 14].slice(0, st.k)) : poisonNodes;
+   let overlap = 0;
+   for (const x of victimNodes) if (poisonNodes.has(x)) overlap++;
+   let ringSVG = '';
+   for (let i = 0; i < 16; i++) {
+    const a = (i / 16) * Math.PI * 2 - Math.PI / 2;
+    const x = (160 + 66 * Math.cos(a)).toFixed(1), y = (94 + 66 * Math.sin(a)).toFixed(1);
+    const dead = poisonNodes.has(i), vic = victimNodes.has(i);
+    const fill = dead ? '#ef4444' : vic ? '#10b981' : 'rgba(148,163,184,0.22)';
+    const ring = vic ? ' stroke="#2563eb" stroke-width="2.6"' : '';
+    ringSVG += '<circle cx="' + x + '" cy="' + y + '" r="10" fill="' + fill + '"' + ring + '/><text x="' + x + '" y="' + (Number(y) + 3.5) + '" font-size="8.5" font-weight="700" fill="' + (dead || vic ? '#fff' : '#64748b') + '" text-anchor="middle">' + i + '</text>';
+   }
+   box.innerHTML =
+    '<div class="itw-head"><div><span class="itw-badge">' + (en ? 'Blast-Radius Math' : '容灾组合数学微件') + '</span><span class="itw-title">' +
+    (en ? 'Hard Sharding vs Shuffle Sharding C(N, k) Isolation' : '固定硬分片连坐 vs 混洗分片 C(N, k) 虚拟舱隔离') + '</span></div><span class="itw-hint">' +
+    (en ? 'Red = Poison-killed nodes · Blue ring = Innocent tenant' : '红点=被坏邻居打挂节点 · 蓝圈=普通租户存活副本') + '</span></div>' +
+    '<div class="itw-body"><div class="itw-stage"><svg viewBox="0 0 320 188">' + ringSVG +
+    '<text x="160" y="90" font-size="11" font-weight="800" fill="' + (overlap === st.k ? '#ef4444' : '#10b981') + '" text-anchor="middle">' +
+    (overlap === st.k ? (en ? '100% DOWN!' : '4副本全灭!') : (en ? (st.k - overlap) + '/' + st.k + ' Healthy ✓' : (st.k - overlap) + '/' + st.k + ' 副本健康存活✓')) + '</text>' +
+    '<text x="160" y="106" font-size="9" fill="#64748b" text-anchor="middle">C(' + st.n + ',' + st.k + ') = ' + virtShards.toLocaleString() + '</text>' +
+    '</svg></div>' +
+    '<div class="itw-controls">' +
+    '<div class="itw-pills">' +
+    '<button type="button" class="itw-pill ' + (!st.shuffle ? 'is-active' : '') + '" data-itw-shuf="0">' + (en ? 'Fixed Hard Shards (' + hardShards + ')' : '传统固定硬分片 (' + hardShards + ' 组)') + '</button>' +
+    '<button type="button" class="itw-pill ' + (st.shuffle ? 'is-active' : '') + '" data-itw-shuf="1">' + (en ? 'Shuffle Sharding ✓' : 'Shuffle 混洗分片 ✓') + '</button></div>' +
+    '<div class="itw-slider-row"><label><span>' + (en ? 'Cluster Worker Pool N' : '网关工作节点总数 N') + '</span><code>N = ' + st.n + '</code></label><input type="range" min="16" max="64" step="16" value="' + st.n + '" data-itw-n></div>' +
+    '<div class="itw-slider-row"><label><span>' + (en ? 'Per-Tenant Endpoints k' : '每租户分配副本数 k') + '</span><code>k = ' + st.k + '</code></label><input type="range" min="2" max="4" step="1" value="' + st.k + '" data-itw-k></div>' +
+    '<div class="itw-readout">' +
+    '<div class="itw-metric ' + (!st.shuffle ? 'tone-bad' : 'tone-good') + '"><span>' + (en ? 'Full-Outage Blast Radius' : '坏邻居连累全灭概率') + '</span><strong>' + (!st.shuffle ? (100 / hardShards).toFixed(2) + '% (1/' + hardShards + ')' : (100 / virtShards).toFixed(5) + '%') + '</strong></div>' +
+    '<div class="itw-metric tone-good"><span>' + (en ? 'Combinatorial Gain' : '零加机器隔离度增益') + '</span><strong>' + (st.shuffle ? gain.toLocaleString() + '×' : '1× (Baseline)') + '</strong></div>' +
+    '</div></div></div>' +
+    '<div class="itw-foot">' + (en
+     ? 'With <code>N=' + st.n + ', k=' + st.k + '</code>, hard sharding creates only <b>' + hardShards + '</b> rooms—a poison tenant takes down <b>' + (100 / hardShards).toFixed(2) + '%</b> of customers. Shuffle sharding deals <b>' + virtShards.toLocaleString() + '</b> unique combinations (<b>' + gain.toLocaleString() + '×</b> isolation) with zero extra servers!'
+     : '同样是 <code>N=' + st.n + '</code> 台节点给每租户分 <code>k=' + st.k + '</code> 台，固定硬分片只有 <b>' + hardShards + '</b> 间房（一人发疯连累 <b>' + (100 / hardShards).toFixed(2) + '%</b> 客户全挂）；混洗分片零成本变出 <b>' + virtShards.toLocaleString() + '</b> 种专属组合，全重叠概率暴降 <b>' + gain.toLocaleString() + '×</b>！') + '</div>';
+  };
+  box.addEventListener('click', e => { const b = e.target.closest('[data-itw-shuf]'); if (b) { st.shuffle = b.dataset.itwShuf === '1'; renderFn(); } }, { signal });
+  box.addEventListener('input', e => {
+   if (e.target.matches('[data-itw-n]')) { st.n = Number(e.target.value); renderFn(); }
+   else if (e.target.matches('[data-itw-k]')) { st.k = Number(e.target.value); renderFn(); }
+  }, { signal });
+ } else if (kind === 'cpo-power-step-cdu') {
+  const st = { supercap: true, tin: 32 };
+  const dew = 17.6;
+  renderFn = () => {
+   const en = isEn();
+   box.setAttribute('aria-label', en ? 'Interactive 122.4kW Rack dI/dt Supercap & Dew-Point Liquid Cooling Probe' : '百千瓦机柜 80微秒功率阶跃超级电容削峰与露点防凝露探针');
+   const condense = st.tin < dew + 3.0;
+   const vmin = st.supercap ? 53.1 : 41.2;
+   const flowLpm = (122.4 * 0.88 / (4.184 * 11.5) * 60).toFixed(1);
+   const wavePath = st.supercap
+    ? 'M 24 56 L 105 56 L 114 63 L 145 58 L 296 58'
+    : 'M 24 56 L 105 56 L 112 138 L 132 126 L 160 142 L 296 142';
+   box.innerHTML =
+    '<div class="itw-head"><div><span class="itw-badge">' + (en ? 'Electro-Thermal' : '机电热力学微件') + '</span><span class="itw-title">' +
+    (en ? '72-GPU 68.4 kW dI/dt Busbar Clamp & Cold-Plate Dew-Point Guard' : '72 卡 68.4kW 微秒阶跃削峰与冷板露点防凝露探针') + '</span></div><span class="itw-hint">' +
+    (en ? 'Toggle Supercap & scrub inlet water temperature' : '开关超级电容并拨动进液水温观察母排与凝露红线') + '</span></div>' +
+    '<div class="itw-body"><div class="itw-stage"><svg viewBox="0 0 320 185">' +
+    '<line x1="24" y1="112" x2="296" y2="112" stroke="#ef4444" stroke-dasharray="4 3"/><text x="292" y="107" font-size="8.5" font-weight="700" fill="#ef4444" text-anchor="end">44V UVLO Trip Line</text>' +
+    '<path d="' + wavePath + '" fill="none" stroke="' + (st.supercap ? '#10b981' : '#ef4444') + '" stroke-width="3" stroke-linecap="round"/>' +
+    '<text x="28" y="44" font-size="10" font-weight="700" fill="' + (st.supercap ? '#10b981' : '#ef4444') + '">54V Busbar → Min ' + vmin + ' V ' + (st.supercap ? '(Clamped ✓)' : '(RACK TRIP!)') + '</text>' +
+    '<rect x="24" y="148" width="272" height="24" rx="6" fill="' + (condense ? 'rgba(239,68,68,0.18)' : 'rgba(37,99,235,0.13)') + '" stroke="' + (condense ? '#ef4444' : '#2563eb') + '"/>' +
+    '<text x="160" y="164" font-size="9.5" font-weight="700" fill="' + (condense ? '#ef4444' : '#2563eb') + '" text-anchor="middle">' +
+    (condense ? (en ? '💧 CONDENSATION SHORT-CIRCUIT! T_in < Dew(17.6°C)+3°C' : '💧 管壁结露短路报警！进液低于露点(17.6°C)+3°C') : (en ? '✓ Dry Warm-Water Loop (' + st.tin + '°C → ' + (st.tin + 11.5).toFixed(1) + '°C · ' + flowLpm + ' L/min)' : '✓ 安全无凝露温水冷板 (' + st.tin + '°C 进 → ' + (st.tin + 11.5).toFixed(1) + '°C 出 · ' + flowLpm + ' L/min)')) + '</text>' +
+    '</svg></div>' +
+    '<div class="itw-controls">' +
+    '<div class="itw-pills">' +
+    '<button type="button" class="itw-pill ' + (st.supercap ? 'is-active' : '') + '" data-itw-cap="1">' + (en ? '54V Supercap Shelf ON ✓' : '并联超级电容抽屉 ON ✓') + '</button>' +
+    '<button type="button" class="itw-pill ' + (!st.supercap ? 'is-active' : '') + '" data-itw-cap="0">' + (en ? 'Supercap OFF (AC Only!)' : '无超级电容（母排塌陷!）') + '</button></div>' +
+    '<div class="itw-slider-row"><label><span>' + (en ? 'CDU Supply Coolant Temp' : 'CDU 二次侧进液温度 T_in') + '</span><code>' + st.tin + ' °C</code></label><input type="range" min="12" max="38" step="1" value="' + st.tin + '" data-itw-tin></div>' +
+    '<div class="itw-readout">' +
+    '<div class="itw-metric ' + (st.supercap ? 'tone-good' : 'tone-bad') + '"><span>' + (en ? '80μs +68.4kW Step Voltage' : '80μs 同步唤醒母排最低电压') + '</span><strong>' + vmin + ' V (' + (st.supercap ? '1267A Buffered' : 'UVLO Reset!') + ')</strong></div>' +
+    '<div class="itw-metric ' + (!condense ? 'tone-good' : 'tone-bad') + '"><span>' + (en ? 'Dew-Point Safety Margin' : '距机房露点安全裕度') + '</span><strong>' + (st.tin - dew >= 0 ? '+' : '') + (st.tin - dew).toFixed(1) + ' °C ' + (condense ? '(< +3°C!)' : '(Safe ✓)') + '</strong></div>' +
+    '</div></div></div>' +
+    '<div class="itw-foot">' + (en
+     ? 'When 72 GPUs exit <code>All-Reduce</code> into GEMM within <code>80 μs</code>, current jumps <b>+1,267 A</b>—faster than AC rectifiers can react. Local supercapacitors clamp busbar droop while <b>32°C warm water</b> stays safely above the <code>17.6°C + 3°C</code> condensation line (PUE ~1.09).'
+     : '72 张卡结束通信屏障齐开矩阵乘的 <code>80 μs</code> 内母排猛抽 <b>+1,267 A</b>，工频整流环路根本来不及响应，必须靠本地超级电容兜底；同时试着把水温拉到 <code>15°C</code>，管壁立即跌穿 <code>17.6°C + 3°C</code> 防凝露红线触发短路告警！') + '</div>';
+  };
+  box.addEventListener('click', e => { const b = e.target.closest('[data-itw-cap]'); if (b) { st.supercap = b.dataset.itwCap === '1'; renderFn(); } }, { signal });
+  box.addEventListener('input', e => { if (e.target.matches('[data-itw-tin]')) { st.tin = Number(e.target.value); renderFn(); } }, { signal });
+ } else if (kind === 'som-verifier-cascade') {
+  const st = { step: 2, waitMs: 180, mode: 'verifier' };
+  renderFn = () => {
+   const en = isEn();
+   box.setAttribute('aria-label', en ? 'Interactive Set-of-Mark Quiescence & Verifier-Guided Cascade Probe' : 'Set-of-Mark 静默屏障与外部验证器级联路由交互探针');
+   const race = st.waitMs < 120;
+   const isWrite = st.step === 3;
+   const isHard = st.step === 2;
+   const modelUsed = isWrite ? 'Frontier Pro + Human Gate' : (st.mode === 'pro' ? 'Frontier Pro ($5/1M)' : (st.mode === 'verifier' && isHard ? 'Flash → Verifier → Pro ✓' : 'Fast Flash ($0.35/1M)'));
+   const costStr = st.mode === 'pro' ? '$0.2700' : '$0.0783 (-71.0%)';
+   const passOk = !race && !(st.mode === 'self' && isHard);
+   box.innerHTML =
+    '<div class="itw-head"><div><span class="itw-badge">' + (en ? 'Agent Harness' : '智能体运行时微件') + '</span><span class="itw-title">' +
+    (en ? 'Set-of-Mark GUI Quiescence & External Verifier Cascade' : 'SoM 视觉锚定、180ms 静默屏障与外部验证器级联探针') + '</span></div><span class="itw-hint">' +
+    (en ? 'Click GUI marks [#1]..[#3] & test routing modes' : '点击模拟屏幕上的 [#1]..[#3] 角标测试竞态与级联拦截') + '</span></div>' +
+    '<div class="itw-body"><div class="itw-stage"><svg viewBox="0 0 320 186">' +
+    '<rect x="14" y="14" width="292" height="158" rx="10" fill="rgba(15,23,42,0.06)" stroke="#64748b"/>' +
+    '<rect x="26" y="38" width="124" height="42" rx="6" fill="' + (st.step === 1 ? 'rgba(37,99,235,0.20)' : 'rgba(148,163,184,0.12)') + '" stroke="#2563eb" style="cursor:pointer" data-itw-mark="1"/>' +
+    '<text x="88" y="63" font-size="10" font-weight="700" fill="#2563eb" text-anchor="middle" style="pointer-events:none">[#1] ' + (en ? 'Next Page (Easy)' : '下一页翻表 (常规步)') + '</text>' +
+    '<rect x="168" y="38" width="126" height="42" rx="6" fill="' + (st.step === 2 ? 'rgba(245,158,11,0.22)' : 'rgba(148,163,184,0.12)') + '" stroke="#d97706" style="cursor:pointer" data-itw-mark="2"/>' +
+    '<text x="231" y="63" font-size="10" font-weight="700" fill="#d97706" text-anchor="middle" style="pointer-events:none">[#2] ' + (en ? 'Tax Diff (Ambiguous)' : '跨表税差归因 (高难步)') + '</text>' +
+    '<rect x="26" y="96" width="268" height="40" rx="6" fill="' + (st.step === 3 ? 'rgba(239,68,68,0.20)' : 'rgba(148,163,184,0.10)') + '" stroke="#ef4444" style="cursor:pointer" data-itw-mark="3"/>' +
+    '<text x="160" y="120" font-size="10" font-weight="800" fill="#ef4444" text-anchor="middle" style="pointer-events:none">[#3] ' + (en ? 'Wire Transfer $50,000 (Irreversible Write!)' : '确认对外打款 ¥50,000（不可逆高危写动作!）') + '</text>' +
+    '<text x="160" y="158" font-size="9.5" font-weight="700" fill="' + (passOk ? '#10b981' : '#ef4444') + '" text-anchor="middle">' +
+    (race ? (en ? '⚠ DOM Mid-Animation Race (' + st.waitMs + 'ms < 180ms Quiescence)!' : '⚠ 动画未稳抢跑误点 (' + st.waitMs + 'ms < 180ms 静默屏障)!') : isWrite ? (en ? '🔒 Pre-Click Human Approval Fence Triggered ✓' : '🔒 点击前已被不可逆副作用门禁拦截转人工审批 ✓') : (!passOk ? (en ? '❌ Flash Hallucinated 0.96 Self-Confidence!' : '❌ 小模型盲目自信 0.96 漏检致整单走偏!') : ('✓ ' + modelUsed))) + '</text>' +
+    '</svg></div>' +
+    '<div class="itw-controls">' +
+    '<div class="itw-pills">' +
+    '<button type="button" class="itw-pill ' + (st.mode === 'verifier' ? 'is-active' : '') + '" data-itw-cmode="verifier">' + (en ? 'External Verifier Cascade ✓' : '外部确定性验证器级联 ✓') + '</button>' +
+    '<button type="button" class="itw-pill ' + (st.mode === 'self' ? 'is-active' : '') + '" data-itw-cmode="self">' + (en ? 'Model Self-Logprob (Trap!)' : '小模型自评置信度 (陷阱!)') + '</button>' +
+    '<button type="button" class="itw-pill ' + (st.mode === 'pro' ? 'is-active' : '') + '" data-itw-cmode="pro">' + (en ? 'All Frontier Pro' : '全程旗舰大模型') + '</button></div>' +
+    '<div class="itw-slider-row"><label><span>' + (en ? 'Post-Action UI Quiescence Wait' : '动作后界面静默采样窗口') + '</span><code>' + st.waitMs + ' ms</code></label><input type="range" min="10" max="240" step="10" value="' + st.waitMs + '" data-itw-wait></div>' +
+    '<div class="itw-readout">' +
+    '<div class="itw-metric ' + (passOk ? 'tone-good' : 'tone-bad') + '"><span>' + (en ? '18-Step Trajectory Outcome' : '18 步任务端到端状态') + '</span><strong>' + (passOk ? (isWrite ? 'Fenced Pre-Click ✓' : '90.8% Verified Pass ✓') : (race ? 'Menu Race Loop!' : '54% Silent Drift!')) + '</strong></div>' +
+    '<div class="itw-metric tone-good"><span>' + (en ? '18-Step LLM Bill & Vision' : '整单模型账单与视觉减负') + '</span><strong>' + costStr + ' · 3.21× SoM</strong></div>' +
+    '</div></div></div>' +
+    '<div class="itw-foot">' + (en
+     ? 'Click <code>[#1]</code>, <code>[#2]</code>, <code>[#3]</code>: External AST/DOM verifiers catch Flash errors on <code>[#2]</code> before state drift (saving <b>71.0%</b> vs All-Pro), whereas irreversible <code>[#3]</code> never allows trial clicks—blocking pre-execution for human sign-off.'
+     : '点击上方屏幕里的 <code>[#1]</code>、<code>[#2]</code>、<code>[#3]</code>：常规步 <code>[#1]</code> 小模型秒过；高歧义步 <code>[#2]</code> 若信小模型自评会盲信翻车，靠外部确定性验证器秒级升级旗舰模型立省 <b>71.0%</b> 成本；高危打款步 <code>[#3]</code> 则在点击发生前直接强制挂起转人工确认！') + '</div>';
+  };
+  box.addEventListener('click', e => {
+   const m = e.target.closest('[data-itw-mark]');
+   if (m) { st.step = Number(m.dataset.itwMark); renderFn(); return; }
+   const c = e.target.closest('[data-itw-cmode]');
+   if (c) { st.mode = c.dataset.itwCmode; renderFn(); }
+  }, { signal });
+  box.addEventListener('input', e => { if (e.target.matches('[data-itw-wait]')) { st.waitMs = Number(e.target.value); renderFn(); } }, { signal });
+ }
+
+ if (!renderFn) return null;
+ renderFn();
+ if (typeof MutationObserver === 'function' && document.documentElement) {
+  let lastLang = document.documentElement.dataset.infraLang || '';
+  const mo = new MutationObserver(() => {
+   const cur = document.documentElement.dataset.infraLang || '';
+   if (cur !== lastLang) { lastLang = cur; renderFn(); }
+  });
+  mo.observe(document.documentElement, { attributes: true, attributeFilter: ['data-infra-lang'] });
+  signal?.addEventListener?.('abort', () => mo.disconnect(), { once: true });
+ }
+ return box;
+}
+
 function initUnifiedBookChapter(article,toolbar,signal){
  const chapterId=canonicalChapterFromPath(documentPathname());
  const guide=chapterId&&typeof plainChapterGuides==='object'&&plainChapterGuides?plainChapterGuides[chapterId]:null;
@@ -1903,6 +2384,29 @@ function initUnifiedBookChapter(article,toolbar,signal){
  sec1.before(bridge);
  sec1.before(lead);
  inserted.push(bridge,lead);
+ const primerData=chapterLecturePrimers?.[chapterId];
+ const primerNotesBySec=new Map();
+ if(primerData&&primerData.headline){
+  if(Array.isArray(primerData.notes)){
+   for(const row of primerData.notes){
+    if(Array.isArray(row)&&row.length>=2)primerNotesBySec.set(Number(row[0]),String(row[1]));
+   }
+  }
+  const pCard=document.createElement('section');
+  pCard.className='lecture-primer';
+  pCard.setAttribute('aria-label','教学小算例与工业界生产规格对照导引');
+  const tblHTML=(Array.isArray(primerData.headers)&&Array.isArray(primerData.rows)&&primerData.rows.length)
+   ?'<details class="lecture-map-details" open><summary>📐 '+escapeHTML(primerData.mapTitle||'教学算例 ↔ 工业界真实规格对照表')+'</summary><div class="table-wrap"><table><thead><tr>'+
+    primerData.headers.map(h=>'<th>'+formatLectureInline(h)+'</th>').join('')+'</tr></thead><tbody>'+
+    primerData.rows.map(r=>'<tr>'+r.map(c=>'<td>'+formatLectureInline(c)+'</td>').join('')+'</tr>').join('')+
+    '</tbody></table></div></details>':'';
+  pCard.innerHTML='<div class="lecture-primer-head"><span class="lecture-primer-badge">系统工程视角导引</span><span>'+escapeHTML(primerData.headline)+'</span></div>'+
+   (primerData.why?'<p>'+formatLectureInline(primerData.why)+'</p>':'')+
+   (primerData.analogy?'<div class="lecture-analogy"><b>直觉拆解：</b>'+formatLectureInline(primerData.analogy)+'</div>':'')+
+   tblHTML;
+  sec1.before(pCard);
+  inserted.push(pCard);
+ }
  lead.addEventListener('click',e=>{
   const calcLink=e.target.closest('[data-chl-calc]');
   if(calcLink&&!e.metaKey&&!e.ctrlKey&&!e.shiftKey&&!e.altKey){
@@ -2014,6 +2518,8 @@ function initUnifiedBookChapter(article,toolbar,signal){
   };
   appendPara(secData.paras[0],0);
   if(secData.paras.length>1)appendPara(secData.paras[1],1);
+  const inlineTactileEl=mountInlineTactileWidget(chapterId,idx+1,signal);
+  if(inlineTactileEl)proseBox.appendChild(inlineTactileEl);
   for(const vEl of visualEls){
    if(vEl.tagName==='FIGURE'&&!vEl.querySelector('.fig-human-guide')){
     const imgSrc=vEl.querySelector('img')?.getAttribute('src')||'';
@@ -2059,6 +2565,13 @@ function initUnifiedBookChapter(article,toolbar,signal){
     restores.push(()=>cHead.remove());
    }
    proseBox.appendChild(primaryCodeBlock);
+  }
+  const secMarginNote=primerNotesBySec.get(idx+1);
+  if(secMarginNote){
+   const mn=document.createElement('aside');
+   mn.className='infra-insight-note';
+   mn.innerHTML='<strong>🧭 架构师实战批注：</strong><span>'+formatLectureInline(secMarginNote)+'</span>';
+   proseBox.appendChild(mn);
   }
   if(secData.callout){
    const co=document.createElement('aside');
@@ -2320,7 +2833,7 @@ function initReaderKeyboardShortcuts(article,signal,openDirectory){
 }
 function initLectureEnhancements(article,signal){
  if(!article||typeof article.querySelector!=='function')return;
- article.querySelectorAll('.lecture-primer,.infra-insight-note,.chapter-video-card,.deep-walkthrough-section,.chapter-advanced-drawer,.chapter-quiz-card').forEach(el=>el.remove());
+ article.querySelectorAll('.chapter-video-card,.deep-walkthrough-section,.chapter-advanced-drawer,.chapter-quiz-card').forEach(el=>el.remove());
  const chapterId=canonicalChapterFromPath(documentPathname());
  if(!chapterId)return;
  const injected=[];

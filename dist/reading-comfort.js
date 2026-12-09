@@ -241,7 +241,7 @@ function getChapterCalculatorsApi(){
  _chapterCalcsApi=globalThis.__infraBuildChapterCalculators(Object.assign(_baseShardEnv(),{
   getInfraEnglishEditions:()=>typeof infraEnglishEditions==='object'?infraEnglishEditions:globalThis.infraEnglishEditions,
   getLiveCalcEnSpecs:()=>liveCalcEnSpecs,getBuildEnglishMicroSim:()=>buildEnglishMicroSim,getBuildEnglishScenarioQuiz:()=>buildEnglishScenarioQuiz,
-  microSimDefinitions,chapterDeepWalkthroughs,initCodeBlockPolish,openInfraToolkitDialog,
+  microSimDefinitions,chapterDeepWalkthroughs,chapterLecturePrimers,initCodeBlockPolish,openInfraToolkitDialog,
   getBeginnerGlossaryMap:()=>beginnerGlossaryMap,getArticles:()=>typeof articles!=='undefined'?articles:undefined,
   resolveActivePillarId,readingArticleURL:typeof readingArticleURL==='function'?readingArticleURL:undefined,
   ensureCollectionWorkbenchLoaded,getSyncSidebarEnglish:()=>syncSidebarEnglish,getInfraPillarMetaEn:()=>infraPillarMetaEn,

@@ -2507,3 +2507,232 @@ html[data-infra-lang="en"]:not([data-en-view-mode="bilingual"]) .eic-term-zh {
     overflow-x: clip;
   }
 }
+
+/* Wave 102: Bartosz Ciechanowski-Style Inline Tactile Physics Micro-Widgets & EN Primer Guard */
+html[data-infra-lang="en"] .lecture-primer,
+html[data-infra-lang="en"] .infra-insight-note {
+  display: none !important;
+}
+.inline-tactile-widget {
+  margin: 14px 0 16px;
+  border: 1.5px solid color-mix(in srgb, var(--blue) 32%, var(--line));
+  border-radius: 14px;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--blue-soft) 36%, var(--surface)) 0%, var(--surface) 100%);
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+  overflow: hidden;
+  min-width: 0;
+  max-width: 100%;
+}
+:root.dark .inline-tactile-widget {
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.35);
+}
+.itw-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 12px;
+  padding: 10px 15px;
+  border-bottom: 1px solid var(--line);
+  background: color-mix(in srgb, var(--blue-soft) 50%, var(--surface));
+}
+.itw-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--blue);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+:root.dark .itw-badge {
+  color: #0f172a;
+}
+.itw-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text);
+  margin-left: 6px;
+}
+.itw-hint {
+  font-size: 12px;
+  color: var(--muted);
+  font-weight: 500;
+}
+.itw-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1.18fr) minmax(0, 1fr);
+  gap: 14px;
+  padding: 14px 16px;
+  align-items: center;
+}
+.itw-stage {
+  background: color-mix(in srgb, var(--surface) 88%, #0f172a 4%);
+  border: 1px solid var(--line);
+  border-radius: 11px;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+}
+:root.dark .itw-stage {
+  background: #0b1220;
+}
+.itw-stage svg {
+  width: 100%;
+  height: auto;
+  max-height: 220px;
+  display: block;
+  touch-action: none;
+  user-select: none;
+}
+.itw-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+.itw-slider-row {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.itw-slider-row label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--text);
+  gap: 8px;
+}
+.itw-slider-row label code {
+  font: 700 12px/1.35 ui-monospace, SFMono-Regular, Menlo, monospace;
+  color: var(--blue);
+  background: color-mix(in srgb, var(--blue-soft) 55%, var(--surface));
+  padding: 1px 6px;
+  border-radius: 5px;
+}
+.itw-slider-row input[type="range"] {
+  width: 100%;
+  accent-color: var(--blue);
+  cursor: grab;
+  margin: 2px 0;
+}
+.itw-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.itw-pill {
+  padding: 5px 10px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.14s ease;
+}
+.itw-pill:hover {
+  border-color: var(--blue);
+  color: var(--blue);
+}
+.itw-pill.is-active {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #fff;
+}
+:root.dark .itw-pill.is-active {
+  color: #0f172a;
+}
+.itw-readout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+.itw-metric {
+  padding: 7px 9px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  min-width: 0;
+}
+.itw-metric span {
+  display: block;
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.3;
+}
+.itw-metric strong {
+  display: block;
+  margin-top: 2px;
+  font: 700 12.8px/1.35 ui-monospace, SFMono-Regular, Menlo, monospace;
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+.itw-metric.tone-good {
+  border-color: color-mix(in srgb, var(--green) 42%, var(--line));
+  background: color-mix(in srgb, var(--green) 8%, var(--surface));
+}
+.itw-metric.tone-good strong {
+  color: var(--green);
+}
+.itw-metric.tone-bad {
+  border-color: rgba(239, 68, 68, 0.45);
+  background: rgba(239, 68, 68, 0.08);
+}
+.itw-metric.tone-bad strong {
+  color: #dc2626;
+}
+:root.dark .itw-metric.tone-bad strong {
+  color: #f87171;
+}
+.itw-foot {
+  padding: 8px 15px 10px;
+  border-top: 1px dashed var(--line);
+  font-size: 12.6px;
+  line-height: 1.65;
+  color: var(--text);
+  background: color-mix(in srgb, var(--surface) 94%, var(--blue-soft));
+}
+.itw-mask-grid {
+  display: grid;
+  grid-template-columns: repeat(9, minmax(0, 1fr));
+  gap: 3px;
+  width: 100%;
+  max-width: 330px;
+  font: 600 10.5px/1.2 ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.itw-mask-cell {
+  aspect-ratio: 1;
+  border-radius: 4px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--line);
+  cursor: pointer;
+  padding: 1px;
+  font-size: 9.5px;
+  user-select: none;
+}
+.itw-mask-hdr {
+  display: grid;
+  place-items: center;
+  font-size: 9.5px;
+  color: var(--muted);
+  padding: 2px 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+@media (max-width: 780px) {
+  .itw-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
