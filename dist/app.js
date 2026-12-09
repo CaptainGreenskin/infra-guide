@@ -114,7 +114,7 @@ function hydrateStaticArticle(){
   roadmap.textContent=label;
  }
  const read=document.querySelector('[data-read="'+id+'"]');
- if(read){read.classList.toggle('done',!!progress[id]);read.textContent=progress[id]?'✓ 已读 · 点击取消':'标记为已读';}
+ if(read){const _enRd=typeof getInfraLang==='function'&&getInfraLang()==='en';read.classList.toggle('done',!!progress[id]);read.textContent=progress[id]?(_enRd?'✓ Completed · Click to undo':'✓ 已读 · 点击取消'):(_enRd?'Mark as Completed':'标记为已读');}
  let changedChecks=false;
  for(const input of document.querySelectorAll('input[data-check]')){
   const key=input.dataset.check;
@@ -144,8 +144,48 @@ function hydrateStaticArticle(){
 
  return true;
 }
-function initInteractive(){initReaderActions();initAttentionDemo();initSystemInteractive();
-if($('#scaling-demo')){$('#scaling-demo').innerHTML=`<div class="interactive"><p class="demo-caption">计算示例：初始数值仅演示公式，不是实测基准。可填入同口径的真实结果。</p><div class="calc-fields"><label>单卡吞吐（样本/秒）<input id="base-throughput" type="number" min="0.01" step="any" value="100"></label><label>多卡吞吐（样本/秒）<input id="multi-throughput" type="number" min="0.01" step="any" value="620"></label><label>GPU 数量<input id="gpu-count" type="number" min="1" max="100000" step="1" value="8"></label></div><div id="calc-result" aria-live="polite"></div></div>`;const calc=()=>{const a=Number($('#base-throughput').value),b=Number($('#multi-throughput').value),n=Number($('#gpu-count').value);$('#calc-result').innerHTML=(!Number.isFinite(a)||!Number.isFinite(b)||a<=0||b<=0||!Number.isInteger(n)||n<1||n>100000)?'<p class="calc-error">请输入正数吞吐和有效的整数 GPU 数量。</p>':`<div class="calc-output"><div><strong>${(b/a).toFixed(2)}×</strong><small>吞吐加速比</small></div><div><strong>${(b/a/n*100).toFixed(1)}%</strong><small>扩展效率</small></div></div>${b/a/n>1?'<p class="demo-caption">效率超过 100%，请检查比较口径；缓存和工作负载变化也可能带来超线性结果。</p>':''}`};document.querySelectorAll('.calc-fields input').forEach(i=>i.addEventListener('input',calc));calc()}}
+function hydrateStaticCollection(){
+ const shell=$('#app'),path=documentPathname();
+ if(!shell||shell.getAttribute?.('data-static-path')!==path||shell.getAttribute?.('data-static-article'))return false;
+ if(typeof staticReadingVersion==='undefined'||shell.getAttribute('data-static-version')!==staticReadingVersion)return false;
+ if(!shell.innerHTML||!$('#main'))return false;
+ const parts=path.split('/').filter(Boolean),params=new URLSearchParams(location.search||'');
+ const isHome=!parts.length;
+ const isSimple=parts.length===1&&['outline','start','about','problems','interview'].includes(parts[0]);
+ const isWorkshop=parts[0]==='interview'&&parts.length===2&&Object.hasOwn(interviewUnits,parts[1]);
+ const isRoadmap=parts[0]==='roadmap'&&(parts.length===1||parts.length===2&&Object.hasOwn(learningProfiles,parts[1]))&&!params.has('track')&&!(parts.length===1&&selectedLearningProfile())&&!Object.keys(progress).some(k=>progress[k]);
+ const isLabs=parts[0]==='labs'&&parts.length===1&&!params.has('track')&&!params.has('goal')&&!selectedLearningProfile();
+ const isResources=parts[0]==='resources'&&parts.length===1&&![...params.keys()].some(k=>k!=='lang'&&k!=='pillar');
+ const isFieldMod=parts[0]==='module'&&parts.length===2&&parts[1]!=='practice'&&Boolean(moduleFor(parts[1]))&&!location.search&&!Object.keys(progress).some(k=>progress[k]);
+ if(!isHome&&!isSimple&&!isWorkshop&&!isRoadmap&&!isLabs&&!isResources&&!isFieldMod)return false;
+ currentPath=path;
+ let changedChecks=false;
+ for(const input of document.querySelectorAll('input[data-check]')){
+  const key=input.dataset.check;
+  if(input.checked!==input.defaultChecked){checks[key]=input.checked;changedChecks=true;}
+  else input.checked=!!checks[key];
+ }
+ if(changedChecks)writeStore('cloudinfra-checks',checks);
+ if(isRoadmap&&typeof document.createElement==='function'){
+  const sel=parts[1]?learningProfiles[parts[1]].track:'cloud';
+  document.querySelectorAll('.route-block').forEach(b=>{b.hidden=b.id!=='route-'+sel;});
+ }
+ if(parts[0]==='interview'&&parts.length===1)initStudyControls();
+ document.querySelectorAll('.top-nav a').forEach(a=>a.classList.remove('active'));
+ if(isFieldMod)document.querySelector(`.top-nav a[href="#/module/${parts[1]}"]`)?.classList.add('active');
+ let navHref=isFieldMod?'#/track/'+trackForModule(parts[1]):'#/'+(parts[0]||'');
+ if(navHref==='#/track/shared')navHref='#/labs';
+ normalizeInternalLinks();
+ if(!isHome)document.querySelector('.top-nav a[href="'+publicRoute(navHref)+'"]')?.classList.add('active');
+ if($('.doc-layout .article'))initInteractive();
+ initReadingComfort();initFieldConceptMaps();
+ shell.setAttribute('data-hydrated-static','true');
+ restoreDocumentFragment();
+ return true;
+}
+function initScalingDemo(){const host=$('#scaling-demo');if(!host)return;const en=typeof getInfraLang==='function'&&getInfraLang()==='en';const prevA=$('#base-throughput')?.value||'100',prevB=$('#multi-throughput')?.value||'620',prevN=$('#gpu-count')?.value||'8';host.innerHTML=`<div class="interactive"><p class="demo-caption">${en?'Formula sandbox: default numbers illustrate scaling math rather than a hardware benchmark. Plug in your measured throughput under identical batch/precision settings.':'计算示例：初始数值仅演示公式，不是实测基准。可填入同口径的真实结果。'}</p><div class="calc-fields"><label>${en?'1-GPU Throughput (samples/s)':'单卡吞吐（样本/秒）'}<input id="base-throughput" type="number" min="0.01" step="any" value="${escapeHTML(prevA)}"></label><label>${en?'Multi-GPU Throughput (samples/s)':'多卡吞吐（样本/秒）'}<input id="multi-throughput" type="number" min="0.01" step="any" value="${escapeHTML(prevB)}"></label><label>${en?'GPU Count':'GPU 数量'}<input id="gpu-count" type="number" min="1" max="100000" step="1" value="${escapeHTML(prevN)}"></label></div><div id="calc-result" aria-live="polite"></div></div>`;const calc=()=>{const enNow=typeof getInfraLang==='function'&&getInfraLang()==='en';const a=Number($('#base-throughput').value),b=Number($('#multi-throughput').value),n=Number($('#gpu-count').value);$('#calc-result').innerHTML=(!Number.isFinite(a)||!Number.isFinite(b)||a<=0||b<=0||!Number.isInteger(n)||n<1||n>100000)?`<p class="calc-error">${enNow?'Enter positive throughput values and a valid integer GPU count.':'请输入正数吞吐和有效的整数 GPU 数量。'}</p>`:`<div class="calc-output"><div><strong>${(b/a).toFixed(2)}×</strong><small>${enNow?'Throughput Speedup':'吞吐加速比'}</small></div><div><strong>${(b/a/n*100).toFixed(1)}%</strong><small>${enNow?'Scaling Efficiency':'扩展效率'}</small></div></div>${b/a/n>1?`<p class="demo-caption">${enNow?'Efficiency > 100%: double-check measurement parity; cache-fit effects can occasionally yield superlinear scaling.':'效率超过 100%，请检查比较口径；缓存和工作负载变化也可能带来超线性结果。'}</p>`:''}`};host.querySelectorAll('.calc-fields input').forEach(i=>i.addEventListener('input',calc));calc();}
+globalThis.initScalingDemo=initScalingDemo;
+function initInteractive(){initReaderActions();initAttentionDemo();initSystemInteractive();initScalingDemo();}
 function clearSearchSelection(){
  searchItems=[];searchIndex=-1;
  $('#search-input').removeAttribute('aria-activedescendant');
@@ -204,13 +244,13 @@ $('#search-input').addEventListener('keydown',e=>{
  }
 });
 document.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();if($('#search-dialog').open)$('#search-dialog').close();else startSearch()}});
-function applyTheme(dark){document.documentElement.classList.toggle('dark',dark);$('#theme').setAttribute('aria-label',dark?'切换浅色模式':'切换深色模式')}
+function applyTheme(dark){const en=typeof getInfraLang==='function'&&getInfraLang()==='en';document.documentElement.classList.toggle('dark',dark);$('#theme').setAttribute('aria-label',dark?(en?'Switch to light mode':'切换浅色模式'):(en?'Switch to dark mode':'切换深色模式'))}
 applyTheme(readStore('cloudinfra-dark',false)===true);$('#theme').onclick=()=>{const dark=!document.documentElement.classList.contains('dark');applyTheme(dark);writeStore('cloudinfra-dark',dark)};
 $('#mobile-menu').onclick=()=>{const open=$('.top-nav').classList.toggle('mobile-open');$('#mobile-menu').setAttribute('aria-expanded',open)};
-document.addEventListener('click',e=>{const f=e.target.closest('[data-filter]');if(f){filter=f.dataset.filter;renderModuleGrid()}const r=e.target.closest('[data-read]');if(r){progress[r.dataset.read]=!progress[r.dataset.read];const saved=writeStore('cloudinfra-progress',progress);r.classList.toggle('done',progress[r.dataset.read]);r.textContent=progress[r.dataset.read]?'✓ 已读 · 点击取消':'标记为已读';const a=articles.find(a=>a.id===r.dataset.read);$('.sidebar').outerHTML=sidebar(a.module,a.id);normalizeInternalLinks();toast(saved?(progress[a.id]?'已保存阅读进度':'已取消已读标记'):'本次进度已更新，浏览器存储不可用')}});
-document.addEventListener('change',e=>{if(e.target.matches('[data-check]')){checks[e.target.dataset.check]=e.target.checked;if(!writeStore('cloudinfra-checks',checks))toast('浏览器存储不可用，勾选仅在本次会话保留')}});
+document.addEventListener('click',e=>{const f=e.target.closest('[data-filter]');if(f){filter=f.dataset.filter;renderModuleGrid()}const r=e.target.closest('[data-read]');if(r){progress[r.dataset.read]=!progress[r.dataset.read];const saved=writeStore('cloudinfra-progress',progress);r.classList.toggle('done',progress[r.dataset.read]);const _enR=typeof getInfraLang==='function'&&getInfraLang()==='en';r.textContent=progress[r.dataset.read]?(_enR?'✓ Completed · Click to undo':'✓ 已读 · 点击取消'):(_enR?'Mark as Completed':'标记为已读');const a=articles.find(a=>a.id===r.dataset.read);$('.sidebar').outerHTML=sidebar(a.module,a.id);normalizeInternalLinks();if(_enR&&typeof applyInfraLanguage==='function')applyInfraLanguage('en');toast(saved?(progress[a.id]?(_enR?'Reading progress saved':'已保存阅读进度'):(_enR?'Completion mark cleared':'已取消已读标记')):(_enR?'Updated for this session (storage unavailable)':'本次进度已更新，浏览器存储不可用'))}});
+document.addEventListener('change',e=>{if(e.target.matches('[data-check]')){checks[e.target.dataset.check]=e.target.checked;if(!writeStore('cloudinfra-checks',checks))toast((typeof getInfraLang==='function'&&getInfraLang()==='en')?'Storage unavailable — checkmarks kept for this session only':'浏览器存储不可用，勾选仅在本次会话保留')}});
 $('.skip').onclick=e=>{e.preventDefault();$('#main')?.focus();$('#main')?.scrollIntoView()};
-document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy-code]');if(!b)return;const code=b.closest('.code-block').querySelector('code').textContent;try{await navigator.clipboard.writeText(code);b.textContent='已复制';toast('代码已复制');setTimeout(()=>b.textContent='复制代码',1800)}catch{toast('无法访问剪贴板，请选中代码复制')}});
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-copy-code]');if(!b)return;const _enCp=typeof getInfraLang==='function'&&getInfraLang()==='en';const code=b.closest('.code-block').querySelector('code').textContent;try{await navigator.clipboard.writeText(code);b.textContent=_enCp?'Copied!':'已复制';toast(_enCp?'Code copied to clipboard':'代码已复制');setTimeout(()=>{b.textContent=(typeof getInfraLang==='function'&&getInfraLang()==='en')?'Copy':'复制代码';},1800)}catch{toast(_enCp?'Clipboard unavailable — select code to copy':'无法访问剪贴板，请选中代码复制')}});
 function followCourseRedirect(){
  const destination=courseRedirectFor(documentPathname(),location.search||'',location.hash||'');
  if(!destination)return false;
@@ -224,4 +264,4 @@ function followCourseRedirect(){
  return true;
 }
 window.addEventListener('popstate',()=>{if(document.querySelector('[data-field-map]')){initFieldConceptMaps();restoreDocumentFragment()}});
-window.addEventListener('hashchange',()=>{if(followCourseRedirect())return;if(location.hash.startsWith('#/'))location.replace(publicRoute(location.hash));else{initFieldConceptMaps();restoreDocumentFragment()}});if(followCourseRedirect()){}else if(location.hash.startsWith('#/'))location.replace(publicRoute(location.hash));else{if(!hydrateStaticArticle())route();document.documentElement.setAttribute?.('data-site-ready','true');window.dispatchEvent?.(new Event('infra-ready'));}
+window.addEventListener('hashchange',()=>{if(followCourseRedirect())return;if(location.hash.startsWith('#/'))location.replace(publicRoute(location.hash));else{initFieldConceptMaps();restoreDocumentFragment()}});if(followCourseRedirect()){}else if(location.hash.startsWith('#/'))location.replace(publicRoute(location.hash));else{if(!hydrateStaticArticle()&&!hydrateStaticCollection())route();document.documentElement.setAttribute?.('data-site-ready','true');window.dispatchEvent?.(new Event('infra-ready'));}

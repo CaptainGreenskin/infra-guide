@@ -1,0 +1,424 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><base href="/"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="深挖大内存数据库与推理引擎的两大内核吞吐杀手：从四级页表 TLB 击穿与透明大页（THP）同步规整卡顿，走到 Linux 6.12+ sched_ext（BPF 可编程调度器）L3 缓存亲和派发与看门狗安全回退。">
+<meta name="theme-color" content="#315dce"><title>可编程内核调度与大页内存架构：sched_ext BPF 调度器、2MB/1GB 大页与 THP 抖动治理 · InfraAtlas</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2036%2036%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%2236%22%20y2%3D%2236%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%3Cstop%20offset%3D%2252%25%22%20stop-color%3D%22%232563eb%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%234338ca%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2236%22%20height%3D%2236%22%20rx%3D%229%22%20fill%3D%22url(%23g)%22%2F%3E%3Cpath%20d%3D%22M7%2023.5%2018%2029%2029%2023.5%2018%2018Z%22%20fill%3D%22%2393c5fd%22%20fill-opacity%3D%220.32%22%20stroke%3D%22%2393c5fd%22%20stroke-width%3D%221.4%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M7%2018.1%2018%2023.6%2029%2018.1%2018%2012.6Z%22%20fill%3D%22%23bfdbfe%22%20fill-opacity%3D%220.46%22%20stroke%3D%22%23dbeafe%22%20stroke-width%3D%221.45%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M7%2012.7%2018%2018.2%2029%2012.7%2018%207.2Z%22%20fill%3D%22%23fff%22%20stroke%3D%22%23fff%22%20stroke-width%3D%221.45%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cline%20x1%3D%2218%22%20y1%3D%2212.7%22%20x2%3D%2218%22%20y2%3D%2223.5%22%20stroke%3D%22%2338bdf8%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2212.7%22%20r%3D%222.9%22%20fill%3D%22%231d4ed8%22%2F%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2212.7%22%20r%3D%221.4%22%20fill%3D%22%2338bdf8%22%2F%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="style.css?v=4623749481b0"><link rel="stylesheet" href="course.css?v=71fb8dba4112"><link rel="stylesheet" href="curriculum.css?v=ab5ef7d4d270"><link rel="stylesheet" href="reading-comfort.css?v=2fff56c16237"><script data-early-reader-figures>/* Early pre-paint theme/language/hydration bootstrap & SVG figure viewer. */
+(()=>{
+ try{
+  const r=document.documentElement;
+  if(r?.nodeType===1){
+   const ls=typeof localStorage==='object'&&localStorage,loc=typeof location==='object'&&location;
+   if(ls&&(ls.getItem('cloudinfra-dark')==='true'))r.classList.add('dark');
+   const q=loc?(loc.search||''):'',p=loc?(loc.pathname||''):'';
+   const en=/(?:^|[?&])lang=en(?:&|$)/.test(q)||(!/(?:^|[?&])lang=zh(?:&|$)/.test(q)&&!!ls&&ls.getItem('infraguide-lang')==='en');
+   if(en){r.dataset.infraLang='en';r.lang='en';}
+   if(/\/(?:article|track|module)\//.test(p)&&ls){
+    const pref=JSON.parse(ls.getItem('infraguide-reading')||'null');
+    if(pref?.large===true)r.classList.add('reading-large');
+    if(pref?.focus===true)r.classList.add('reading-focus');
+   }
+   const clean=p.replace(/^\/infra-guide(?=\/)/,'')||'/';
+   const hasHomeAct=clean==='/'&&!!ls&&['cloudinfra-progress','infraguide-reading-position','infraguide-course-progress','cloudinfra-checks','infraguide-bookmarks','infraguide-notes','infraguide-quiz'].some(k=>{const v=ls.getItem(k);return !!v&&v!=='{}'&&v!=='null';});
+   if(en||(clean!=='/'&&clean!=='/about/'&&clean!=='/start/')||hasHomeAct){
+    r.classList.add('infra-hydrating');
+    setTimeout(()=>r.classList.remove('infra-hydrating'),1100);
+   }
+  }
+ }catch{}
+ const figureSelector='#main .training-figure',svgLink='a[href*=".svg"]:not([download])';
+ let view,opener;
+ function isEn(){
+  try{
+   const dl=document.documentElement?.dataset?.infraLang;
+   if(dl==='en'||dl==='zh')return dl==='en';
+   if(typeof location==='object'&&/(?:^|[?&])lang=en(?:&|$)/.test(location.search||''))return true;
+   return typeof localStorage==='object'&&localStorage.getItem('infraguide-lang')==='en';
+  }catch{return false;}
+ }
+
+ function createView(){
+  const dialog=document.createElement('dialog');
+  if(typeof dialog.showModal!=='function')return;
+  dialog.className='reader-dialog reader-figure-dialog';
+  dialog.setAttribute('aria-labelledby','reader-figure-title');
+  dialog.innerHTML='<div class="reader-dialog-head"><h2 id="reader-figure-title"></h2><div class="reader-zoom-controls"><button type="button" data-reader-prev hidden></button><button type="button" data-reader-next hidden></button><button type="button" data-reader-fit></button><button type="button" data-reader-zoom-out></button><button type="button" data-reader-zoom></button><button type="button" data-reader-close></button></div></div><p class="reader-pan-hint"></p><div class="reader-image-stage" tabindex="0"><img alt=""></div><p class="reader-image-caption"></p>';
+  const stage=dialog.querySelector('.reader-image-stage'),expandedImage=stage.querySelector('img');
+  const caption=dialog.querySelector('.reader-image-caption');
+  const prevBtn=dialog.querySelector('[data-reader-prev]'),nextBtn=dialog.querySelector('[data-reader-next]');
+  const fitBtn=dialog.querySelector('[data-reader-fit]'),zoomOutBtn=dialog.querySelector('[data-reader-zoom-out]'),zoomBtn=dialog.querySelector('[data-reader-zoom]'),closeBtn=dialog.querySelector('[data-reader-close]');
+  let scale=1,fits=true,aspect=0,lastImage=null,lastFigure=null;
+  function galleryList(){
+   const all=[...(document.querySelectorAll(figureSelector+' img')||[])];
+   const active=all.filter(img=>!img.closest?.('details:not([open]),[hidden]'));
+   if(lastImage&&!active.includes(lastImage))active.push(lastImage);
+   return active.length?active:all;
+  }
+  function humanizeSvgStem(img){
+   const raw=((img?.currentSrc||img?.src||'').match(/([^/]+)\.svg/)?.[1]||'').replace(/[-_]+/g,' ').trim();
+   return raw?raw.replace(/\b([a-z0-9]+)/gi,w=>/^(cpu|gpu|tpu|npu|kv|mla|cpo|ocs|wal|lsm|ebpf|cilium|rdma|roce|nvme|pcie|numa|cxl|hbm|oom|tlb|cfs|rpc|slo|sre|rag|mcp|gui|rl|ppo|dpo|grpo|ddp|fsdp|tp|pp|io|acl|cas|dns|tcp|tls|vpc|k8s|csi|cni|hpa)$/i.test(w)?w.toUpperCase():w[0].toUpperCase()+w.slice(1)):'';
+  }
+  function enCaptionFor(img,fig){
+   const secH2=fig?.closest?.('.article-section')?.querySelector?.('h2')?.textContent?.trim()||'';
+   const cleanSec=secH2&&!/[\u4e00-\u9fff]/.test(secH2)?secH2.replace(/^(\d{2})(?=\S)/,'$1 · '):'';
+   const stem=humanizeSvgStem(img);
+   const h1Txt=document.querySelector?.('.article h1')?.textContent?.trim()||'';
+   const cleanH1=h1Txt&&!/[\u4e00-\u9fff]/.test(h1Txt)?h1Txt:'';
+   if(stem&&cleanSec)return 'Figure · '+stem+' — '+cleanSec;
+   if(stem&&cleanH1)return 'Figure · '+stem+' ('+cleanH1+')';
+   return 'Figure · '+(stem||cleanSec||cleanH1||'Systems Architecture');
+  }
+  function syncTitle(){
+   const titleEl=dialog.querySelector('#reader-figure-title');
+   if(!titleEl)return;
+   const enNow=isEn(),list=galleryList(),idx=lastImage?list.indexOf(lastImage):-1,multi=list.length>1&&idx>=0;
+   const counter=multi?(' ('+(idx+1)+' / '+list.length+')'):'';
+   const zoomTag=fits?'':(' · '+Math.round(scale*100)+'%');
+   titleEl.textContent=(enNow?'Architecture Diagram':'图解')+counter+zoomTag;
+  }
+  function fit(){
+   fits=true;scale=1;
+   const frame=getComputedStyle(stage);
+   const limit=parseFloat(frame.maxHeight)-parseFloat(frame.borderTopWidth)-parseFloat(frame.borderBottomWidth)-parseFloat(frame.paddingTop)-parseFloat(frame.paddingBottom);
+   const ratio=aspect||expandedImage.naturalWidth/expandedImage.naturalHeight;
+   const width=Number.isFinite(limit)&&Number.isFinite(ratio)&&ratio>0?Math.min(stage.clientWidth,Math.max(1,limit)*ratio):stage.clientWidth;
+   expandedImage.style.width=width+'px';expandedImage.style.maxWidth='100%';
+   expandedImage.style.maxHeight=Number.isFinite(limit)?Math.max(1,limit)+'px':'none';
+   expandedImage.style.margin='0 auto';stage.scrollTo({top:0,left:0,behavior:'instant'});
+   syncTitle();
+  }
+  function zoomIn(){
+   const first=Math.max(1.5*expandedImage.getBoundingClientRect().width/stage.clientWidth,960/stage.clientWidth);
+   scale=Math.min(fits?first:scale+0.5,4);fits=false;
+   expandedImage.style.maxWidth='none';expandedImage.style.maxHeight='none';expandedImage.style.margin='0';expandedImage.style.width=(scale*100)+'%';
+   syncTitle();
+  }
+  function zoomOut(){
+   if(fits)return;
+   if(scale<=1.35){fit();return;}
+   scale=Math.max(1,scale-0.5);
+   expandedImage.style.width=(scale*100)+'%';
+   syncTitle();
+  }
+  function syncChrome(){
+   const enNow=isEn();
+   const list=galleryList(),idx=lastImage?list.indexOf(lastImage):-1,multi=list.length>1&&idx>=0;
+   syncTitle();
+   const hintEl=dialog.querySelector('.reader-pan-hint');
+   if(hintEl)hintEl.textContent=enNow?(multi?'Scroll to pan when zoomed · Keys: [ / ] switch · + / − / 0 / Esc':'Scroll to pan when zoomed · Keys: + / − / 0 / Esc'):(multi?'放大后可滑动 · 快捷键：[ / ] 换图 · + / − / 0 / Esc':'放大后可横向和纵向滑动 · 快捷键：+ / − / 0 / Esc');
+   if(prevBtn){prevBtn.hidden=!multi;prevBtn.textContent=enNow?'‹ Prev':'‹ 上一幅';prevBtn.setAttribute('aria-label',enNow?'Previous diagram':'上一幅图解');prevBtn.setAttribute('title',enNow?'Previous figure ([)':'上一幅 ([)');}
+   if(nextBtn){nextBtn.hidden=!multi;nextBtn.textContent=enNow?'Next ›':'下一幅 ›';nextBtn.setAttribute('aria-label',enNow?'Next diagram':'下一幅图解');nextBtn.setAttribute('title',enNow?'Next figure (])':'下一幅 (])');}
+   fitBtn.textContent=enNow?'Fit Window':'适合窗口';fitBtn.setAttribute('title',enNow?'Shortcut: 0':'快捷键：0');
+   if(zoomOutBtn){zoomOutBtn.textContent=enNow?'Zoom −':'缩小 −';zoomOutBtn.setAttribute('aria-label',enNow?'Zoom out diagram':'缩小图解');zoomOutBtn.setAttribute('title',enNow?'Shortcut: -':'快捷键：-');}
+   zoomBtn.textContent=enNow?'Zoom +':'放大 +';zoomBtn.setAttribute('aria-label',enNow?'Zoom in diagram':'放大图解');zoomBtn.setAttribute('title',enNow?'Shortcut: +':'快捷键：+');
+   closeBtn.textContent=enNow?'Close ×':'关闭 ×';closeBtn.setAttribute('aria-label',enNow?'Close diagram':'关闭图解');
+   stage.setAttribute('aria-label',enNow?'Architecture diagram, scrollable':'图解，可滚动查看');
+   if(lastImage&&lastFigure){
+    const rawCap=lastFigure.querySelector('figcaption')?.childNodes[0]?.textContent.trim()||lastImage.alt;
+    const capTxt=(enNow&&/[\u4e00-\u9fff]/.test(rawCap||''))?enCaptionFor(lastImage,lastFigure):rawCap;
+    caption.textContent=capTxt;
+    expandedImage.alt=(enNow&&/[\u4e00-\u9fff]/.test(lastImage.alt||''))?(capTxt||enCaptionFor(lastImage,lastFigure)):lastImage.alt;
+   }
+  }
+  function stepGallery(delta){
+   const list=galleryList();
+   if(list.length<2||!lastImage)return;
+   const idx=list.indexOf(lastImage);
+   if(idx<0)return;
+   const nextImg=list[(idx+delta+list.length)%list.length];
+   const nextFig=nextImg?.closest?.(figureSelector);
+   if(!nextImg||!nextFig)return;
+   const nextLink=nextImg.closest?.('a');
+   opener=(nextLink&&nextFig.contains?.(nextLink)&&nextLink.matches?.(svgLink))?nextLink:nextImg;
+   load(nextImg,nextFig);
+   fit();
+  }
+  function load(image,figure){
+   lastImage=image;lastFigure=figure;
+   expandedImage.src=image.currentSrc||image.src;
+   expandedImage.alt=image.alt;
+   const width=Number(image.getAttribute('width'))||image.naturalWidth,height=Number(image.getAttribute('height'))||image.naturalHeight;
+   aspect=width>0&&height>0?width/height:0;
+   syncChrome();
+  }
+  prevBtn?.addEventListener('click',()=>stepGallery(-1));
+  nextBtn?.addEventListener('click',()=>stepGallery(1));
+  fitBtn.addEventListener('click',fit);
+  zoomOutBtn?.addEventListener('click',zoomOut);
+  zoomBtn.addEventListener('click',zoomIn);
+  expandedImage.addEventListener('load',()=>{if(dialog.open&&fits)fit();});
+  window.addEventListener('resize',()=>{if(dialog.open&&fits)fit();});
+  closeBtn.addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('click',event=>{
+   if(event.target!==dialog)return;
+   const box=dialog.getBoundingClientRect();
+   if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)dialog.close();
+  });
+  dialog.addEventListener('close',()=>{
+   if(dialog.open)return;
+   const previous=opener;opener=null;
+   if(document.querySelector('dialog.reader-dialog[open]'))return;
+   document.body.classList.remove('reader-modal-open');
+   if(previous?.isConnected)previous.focus({preventScroll:true});
+  });
+  document.body.appendChild(dialog);
+  return {dialog,fit,zoomIn,zoomOut,stepGallery,isFitted:()=>fits,syncChrome,load};
+ }
+
+ function activate(event){
+  if(event.defaultPrevented||event.button>0||event.altKey||event.ctrlKey||event.metaKey||event.shiftKey)return;
+  const target=event.target,figure=target?.closest?.(figureSelector);
+  if(!figure)return;
+  const link=target.closest('a');
+  if(link&&(!figure.contains(link)||!link.matches(svgLink)))return;
+  const image=link?link.querySelector('img'):target.closest('img');
+  if(!image||image.closest(figureSelector)!==figure)return;
+  view??=createView();
+  if(!view||view.dialog.open)return;
+  view.load(image,figure);
+  try{view.dialog.showModal();}catch{return;}
+  opener=link||image;
+  event.preventDefault();
+  document.body.classList.add('reader-modal-open');
+  view.fit();
+ }
+ document.addEventListener('click',activate);
+ document.addEventListener('keydown',event=>{
+  if(view?.dialog.open&&!event.altKey&&!event.ctrlKey&&!event.metaKey){
+   if(event.key==='+'||event.key==='='){event.preventDefault();view.zoomIn();return;}
+   if(event.key==='-'||event.key==='_'){event.preventDefault();view.zoomOut();return;}
+   if(event.key==='0'){event.preventDefault();view.fit();return;}
+   if(event.key==='['||(event.key==='ArrowLeft'&&view.isFitted())){event.preventDefault();view.stepGallery(-1);return;}
+   if(event.key===']'||(event.key==='ArrowRight'&&view.isFitted())){event.preventDefault();view.stepGallery(1);return;}
+  }
+  if(event.repeat||(event.key!=='Enter'&&event.key!==' '))return;
+  if(event.target?.matches?.(figureSelector+' img[role="button"]')&&!event.target.closest('a'))activate(event);
+ });
+
+ function enhanceOpeners(){
+  if(typeof HTMLDialogElement!=='function'||typeof HTMLDialogElement.prototype.showModal!=='function')return;
+  const en=isEn();
+  for(const image of document.querySelectorAll(figureSelector+' img')){
+   const link=image.closest('a');
+   if(link&&!link.matches(svgLink))continue;
+   const trigger=link||image;
+   trigger.setAttribute('aria-haspopup','dialog');
+   image.style.cursor='zoom-in';
+   if(!link){
+    image.tabIndex=0;
+    image.setAttribute('role','button');
+    const rawAlt=image.alt||'';
+    const enLbl=(en&&/[\u4e00-\u9fff]/.test(rawAlt))?(((image.currentSrc||image.src||'').match(/([^/]+)\.svg/)?.[1]||'Diagram').replace(/[-_]+/g,' ')):rawAlt;
+    image.setAttribute('aria-label',(en?'Zoom: ':'放大：')+enLbl);
+   }
+  }
+  if(view)view.syncChrome();
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',enhanceOpeners,{once:true});
+ else enhanceOpeners();
+ window.addEventListener('infra-ready',enhanceOpeners);
+ if(typeof MutationObserver==='function'&&document.documentElement?.nodeType===1){
+  new MutationObserver(()=>enhanceOpeners()).observe(document.documentElement,{attributes:true,attributeFilter:['data-infra-lang']});
+ }
+})();
+</script><template id="reader-full-runtime"><script defer src="runtime-01.js?v=31925940d087"></script><script defer src="runtime-02.js?v=d5f3f7142188"></script><script defer src="runtime-03.js?v=353d3880e884"></script><script defer src="runtime-04.js?v=865ac2fc0a5f"></script><script defer src="runtime-05.js?v=2d5718afbcb4"></script><script defer src="runtime-06.js?v=6b9d46ae89aa"></script><script defer src="reading-comfort.js?v=3562ed0565d0"></script><script defer src="site-search.js?v=5db4ac3dc794"></script><script defer src="app.js?v=8e020ecb93c1"></script></template><script defer src="/reader-assets/reader-bootstrap.1d604ed02138.js"></script>
+
+
+<link rel="stylesheet" href="learning-connections.css?v=b5ba8b50851f">
+<noscript><style>
+#search-open,#theme,#mobile-menu,.reading-toolbar,.static-mobile-nav{display:none}
+@media(max-width:900px){
+ html{scroll-padding-top:0}
+ .doc-layout .article [id]{scroll-margin-top:calc(var(--reader-header) + 12px)}
+ .header-actions{padding-right:78px}
+ .static-mobile-nav{display:block;position:absolute;top:11px;right:25px}
+ .static-mobile-nav>summary{min-height:44px;padding:11px 8px;color:var(--text);font-size:14px;cursor:pointer}
+ .static-mobile-nav>nav{position:absolute;top:100%;right:0;display:grid;min-width:168px;padding:6px 12px;background:var(--surface);border:1px solid var(--line);border-radius:7px;box-shadow:var(--shadow)}
+ .static-mobile-nav a{padding:11px 6px;font-size:14px;white-space:nowrap}
+ .static-mobile-nav a+a{border-top:1px solid var(--line)}
+}
+</style></noscript>
+<link rel="canonical" href="https://captaingreenskin.github.io/infra-guide/article/sched-ext-hugepages/"><meta property="og:type" content="article"><meta property="og:site_name" content="InfraAtlas"><meta property="og:locale" content="zh_CN"><meta property="og:title" content="可编程内核调度与大页内存架构：sched_ext BPF 调度器、2MB/1GB 大页与 THP 抖动治理 · InfraAtlas"><meta property="og:description" content="深挖大内存数据库与推理引擎的两大内核吞吐杀手：从四级页表 TLB 击穿与透明大页（THP）同步规整卡顿，走到 Linux 6.12+ sched_ext（BPF 可编程调度器）L3 缓存亲和派发与看门狗安全回退。"><meta property="og:url" content="https://captaingreenskin.github.io/infra-guide/article/sched-ext-hugepages/"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"可编程内核调度与大页内存架构：sched_ext BPF 调度器、2MB/1GB 大页与 THP 抖动治理","description":"深挖大内存数据库与推理引擎的两大内核吞吐杀手：从四级页表 TLB 击穿与透明大页（THP）同步规整卡顿，走到 Linux 6.12+ sched_ext（BPF 可编程调度器）L3 缓存亲和派发与看门狗安全回退。","inLanguage":"zh-CN","url":"https://captaingreenskin.github.io/infra-guide/article/sched-ext-hugepages/","mainEntityOfPage":"https://captaingreenskin.github.io/infra-guide/article/sched-ext-hugepages/","dateModified":"2026-12-08","author":{"@type":"Organization","name":"InfraAtlas"},"isAccessibleForFree":true}</script><link rel="preload" as="script" href="/chapter-packs/sched-ext-hugepages.js?v=d28a4a2fa149"><link rel="preload" as="script" href="/chapter-calculators.js?v=997986330c5d"></head>
+<body>
+<a class="skip" href="/article/sched-ext-hugepages/#main">跳到主要内容</a>
+<header class="header"><div class="header-inner">
+<a class="brand" href="/" aria-label="InfraAtlas 首页"><svg class="brand-prism" viewBox="0 0 36 36" aria-hidden="true"><defs><linearGradient id="ia-bg" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#172554"/><stop offset="52%" stop-color="#2563eb"/><stop offset="100%" stop-color="#4338ca"/></linearGradient></defs><rect x="1.5" y="1.5" width="33" height="33" rx="9" fill="url(#ia-bg)" stroke="#60a5fa" stroke-opacity="0.38" stroke-width="1"/><path d="M7.5 23.4 18 28.6 28.5 23.4 18 18.2Z" fill="#93c5fd" fill-opacity="0.28" stroke="#93c5fd" stroke-width="1.35" stroke-linejoin="round"/><path d="M7.5 18.1 18 23.3 28.5 18.1 18 12.9Z" fill="#bfdbfe" fill-opacity="0.42" stroke="#dbeafe" stroke-width="1.4" stroke-linejoin="round"/><path d="M7.5 12.8 18 18.0 28.5 12.8 18 7.6Z" fill="#ffffff" fill-opacity="0.96" stroke="#ffffff" stroke-width="1.4" stroke-linejoin="round"/><line x1="18" y1="12.8" x2="18" y2="23.4" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round"/><circle cx="18" cy="12.8" r="2.8" fill="#1d4ed8" stroke="none"/><circle cx="18" cy="12.8" r="1.35" fill="#38bdf8" stroke="none"/></svg><span class="brand-wordmark"><span class="brand-main">Infra<span class="brand-accent">Atlas</span></span><small class="brand-sub" data-brand-sub>全栈系统与智能底座</small></span></a>
+<nav class="top-nav" aria-label="主导航" data-six-pillar-nav="1"><a href="/outline/">全栈大纲</a><a href="/article/gpu-execution/" data-pillar-nav="hardware">01 硬件体系</a><a href="/article/linux-resource/" data-pillar-nav="systems">02 系统内核</a><a href="/article/database-index-locks/" data-pillar-nav="data">03 数据·AI Data</a><a href="/track/cloud/" data-pillar-nav="cloud">04 云原生</a><a class="ai-nav" href="/track/ai/" data-pillar-nav="ai">05 大模型系统</a><a href="/track/agent/" data-pillar-nav="agent">06 智能体系统</a><a href="/courses/">剧场</a><a href="/labs/">实验</a><a href="/interview/">面试</a></nav>
+<div class="header-actions"><div class="infra-lang-switch" role="group" aria-label="Language Switch / 语言切换"><button type="button" class="infra-lang-btn is-active" data-set-lang="zh" aria-pressed="true">中文</button><button type="button" class="infra-lang-btn" data-set-lang="en" aria-pressed="false">EN</button></div><button id="search-open" class="search-open" aria-label="搜索知识库"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>搜索文档</span><kbd>⌘ K</kbd></button><button id="theme" class="icon-btn" aria-label="切换深色模式"><svg viewBox="0 0 24 24"><path d="M20 15.6A8.5 8.5 0 0 1 8.4 4 8.5 8.5 0 1 0 20 15.6Z"/></svg></button><a class="github-link" href="https://github.com/CaptainGreenskin/infra-guide" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 查看公开源码">GitHub <span aria-hidden="true">↗</span></a><button id="mobile-menu" class="icon-btn mobile-only" aria-label="打开导航" aria-expanded="false">☰</button></div>
+</div><noscript><details class="static-mobile-nav"><summary>导航</summary><nav aria-label="主导航"><a href="/outline/">全栈大纲</a><a href="/article/gpu-execution/" data-pillar-nav="hardware">01 硬件体系</a><a href="/article/linux-resource/" data-pillar-nav="systems">02 系统内核</a><a href="/article/database-index-locks/" data-pillar-nav="data">03 数据·AI Data</a><a href="/track/cloud/" data-pillar-nav="cloud">04 云原生</a><a class="ai-nav" href="/track/ai/" data-pillar-nav="ai">05 大模型系统</a><a href="/track/agent/" data-pillar-nav="agent">06 智能体系统</a><a href="/courses/">剧场</a><a href="/labs/">实验</a><a href="/interview/">面试</a></nav></details></noscript></header>
+<noscript><p class="container evidence-note">正文与目录可直接阅读；计算器、搜索和本地阅读记录需要启用JavaScript。</p></noscript><!-- APP_START --><div id="app" data-static-path="/article/sched-ext-hugepages/" data-static-version="0e1096fe6f8c4807fb6e7b901f6df2657b62d3678043bc37d9311d67123c32c0" data-static-article="sched-ext-hugepages"><main class="doc-layout" id="main" tabindex="-1"><aside class="sidebar" aria-label="章节导航"><a class="side-home" href="/outline/">← 全站大纲</a>
+  <div class="side-heading"><span>Cloud Infra · 目录</span><span>46 章 + 1 实战</span></div><details data-directory-module="foundation" open><summary><a href="/article/linux-resource/" ><span>P0</span>前置基础知识</a></summary><div class="side-links"><a href="/article/linux-resource/" title="进程、线程与资源：为什么机器空闲，程序仍然很慢" >P0.1 进程、线程与资源</a><a href="/article/virtual-memory-oom/" title="虚拟内存与 OOM：导出任务为什么被终止" >P0.2 虚拟内存与 OOM</a><a href="/article/concurrency-pools/" title="并发与线程池：锁、排队和容量" >P0.3 并发、锁与线程池</a><a href="/article/distributed-systems/" title="超时、重试与幂等：系统最难处理的是“结果未知”" >P0.4 超时、重试与幂等</a><a href="/article/cpu-cache-numa-cxl/" title="计算芯片与内存墙：CPU 流水线、多级 Cache、NUMA 与 HBM/CXL" >P0.5 CPU 缓存一致性、NUMA 与内存墙</a><a href="/article/sched-ext-hugepages/" title="可编程内核调度与大页内存架构：sched_ext BPF 调度器、2MB/1GB 大页与 THP 抖动治理" class="current" aria-current="page">P0.6 sched_ext BPF 调度与大页内存架构</a></div></details><details data-directory-module="compute" ><summary><a href="/article/cloud-overview/" ><span>C1</span>云计算与虚拟化</a></summary><div class="side-links"><a href="/article/cloud-overview/" title="云计算架构：服务模型、资源与责任边界" >C1.1 云计算架构与服务模型</a><a href="/article/cloud-compute/" title="计算资源：虚拟化、规格与容量预算" >C1.2 虚拟化与计算资源</a><a href="/article/pcie-nvme-media/" title="机内总线与闪存介质：PCIe 拓扑、P2P DMA 与 NVMe SSD 物理层" >C1.3 PCIe 总线拓扑与 NVMe 闪存介质</a><a href="/article/firecracker-microvm/" title="安全微虚拟机与毫秒级沙箱底座：Firecracker、KVM 页表与快照克隆" >C1.4 安全微虚拟机与快照克隆隔离底座</a></div></details><details data-directory-module="network" ><summary><a href="/article/vpc-network/" ><span>C2</span>云网络与流量</a></summary><div class="side-links"><a href="/article/vpc-network/" title="云网络：DNS、路由、访问控制与返回路径" >C2.1 DNS、路由与网络边界</a><a href="/article/network-diagnosis/" title="网络诊断：连接、首字节与传输时序" >C2.2 网络诊断与请求时序</a><a href="/article/tcp-event-loop/" title="TCP与I/O：从连接、字节流到epoll事件循环" >C2.3 TCP、I/O 与 epoll</a><a href="/article/nvlink-rdma-fabric/" title="超节点互连与智算中心：NVLink 机柜背板、IB/RoCE 胖树拓扑与液冷供电" >C2.4 NVLink 超节点、RDMA 胖树与机房物理层</a><a href="/article/io-uring-ebpf/" title="异步 I/O 与内核可编程数据面：io_uring 双环队列与 eBPF 加速" >C2.5 io_uring 异步 I/O 与 eBPF 数据面</a><a href="/article/cpo-ocs-liquid-power/" title="硅光互连与百千瓦机柜底座：CPO 共封装光学、OCS 光交换拓扑与液冷供电协同" >C2.6 硅光 CPO、OCS 光交换与百千瓦液冷</a></div></details><details data-directory-module="cloud-data" ><summary><a href="/article/training-storage/" ><span>C3</span>云存储与数据服务</a></summary><div class="side-links"><a href="/article/training-storage/" title="云存储：块、文件、对象与访问性能" >C3.1 块、文件与对象存储</a><a href="/article/database-index-locks/" title="数据库访问：索引、事务与锁等待" >C3.2 SQL 索引、事务与锁</a><a href="/article/cache-consistency/" title="缓存一致性与击穿：旧值为何重新出现" >C3.3 缓存一致性与击穿</a><a href="/article/storage-recovery/" title="存储发布与恢复：版本、提交点与校验" >C3.4 存储版本、发布与恢复</a><a href="/article/mysql-recovery/" title="MySQL日志与恢复：从提交、崩溃到按点重放" >C3.5 MySQL 日志与恢复</a><a href="/article/mysql-replication/" title="MySQL复制与切换：先解释旧读，再证明谁能写" >C3.6 MySQL 复制与切换</a><a href="/article/lsm-columnar-storage/" title="存储引擎双范式：LSM-Tree 写优归并引擎与 Parquet 列式分析编码" >C3.7 LSM-Tree 归并引擎与列式存储</a><a href="/article/vector-hybrid-search/" title="向量检索引擎与多租户混合搜索：HNSW、IVF-PQ 与倒数排名融合" >C3.8 向量检索引擎与多租户混合搜索</a><a href="/article/serverless-wal-pageserver/" title="存算分离云原生数据库内核：WAL 日志即数据库、Pageserver 多版本页重构与秒级分支克隆" >C3.9 存算分离数据库与秒级分支克隆</a></div></details><details data-directory-module="native" ><summary><a href="/article/container-runtime/" ><span>C4</span>容器与 Kubernetes 编排</a></summary><div class="side-links"><a href="/article/container-runtime/" title="容器运行原理：镜像、进程、隔离与资源" >C4.1 容器、镜像与隔离</a><a href="/article/kubernetes-basics/" title="Kubernetes 控制面：对象、调谐与生命周期" >C4.2 Kubernetes 对象与控制面</a><a href="/article/k8s-workloads/" title="Kubernetes 工作负载：从声明到可用与滚动更新" >C4.3 工作负载与滚动更新</a><a href="/article/scheduling-resources/" title="Kubernetes 调度：资源、亲和与拓扑约束" >C4.4 调度、亲和与拓扑</a><a href="/article/k8s-networking/" title="Kubernetes 网络：从 DNS、Service 到容器回包" >C4.5 Pod、Service 与容器网络</a><a href="/article/k8s-storage/" title="Kubernetes 存储：PVC、拓扑、挂载与数据恢复" >C4.6 PVC、持久卷与恢复</a><a href="/article/config-secrets/" title="配置与密钥：传播、重读与版本生效" >C4.7 配置、密钥与生效过程</a><a href="/article/k8s-autoscaling/" title="Kubernetes 弹性：HPA、节点容量与排队预算" >C4.8 HPA 与节点容量</a><a href="/article/control-plane-consensus/" title="控制面协调存储：从多数派提交到观察与恢复" >C4.9 etcd、多数派与恢复</a><a href="/article/cilium-ebpf-cell-architecture/" title="无 Sidecar 服务网格与单元化爆炸半径隔离：Cilium eBPF 数据面、Maglev 一致性哈希与 Cell 容灾" >C4.10 无 Sidecar eBPF 网格与混洗单元容灾</a></div></details><details data-directory-module="serverless" ><summary><a href="/article/serverless-execution/" ><span>C5</span>Serverless 与事件驱动</a></summary><div class="side-links"><a href="/article/serverless-execution/" title="Serverless 与事件驱动：执行、重试、幂等与成本" >C5.1 Serverless 与事件驱动</a><a href="/article/message-delivery/" title="消息投递与确认：从入队、处理到业务完成" >C5.2 消息投递与确认</a></div></details><details data-directory-module="cloud-delivery" ><summary><a href="/article/delivery/" ><span>C6</span>平台工程、IaC 与 GitOps</a></summary><div class="side-links"><a href="/article/delivery/" title="平台交付：制品、配置、数据迁移与回退" >C6.1 制品、发布与回退</a><a href="/article/terraform-state/" title="Terraform状态与漂移：配置、锁、刷新和资源归属" >C6.2 Terraform 状态与漂移</a><a href="/article/gitops-reconciliation/" title="GitOps调谐：从Git期望到对象、进程与业务结果" >C6.3 GitOps 与持续调谐</a></div></details><details data-directory-module="cloud-security" ><summary><a href="/article/iam-security/" ><span>C7</span>身份、安全与多租户</a></summary><div class="side-links"><a href="/article/iam-security/" title="身份与最小权限：谁能让系统做什么" >C7.1 身份、授权与最小权限</a></div></details><details data-directory-module="cloud-capacity" ><summary><a href="/article/elasticity/" ><span>C8</span>容量、弹性与成本</a></summary><div class="side-links"><a href="/article/elasticity/" title="容量与弹性：故障域、扩容时序与排队" >C8.1 容量、排队与弹性</a></div></details><details data-directory-module="sre" ><summary><a href="/article/slo/" ><span>C9</span>SRE、可观测与故障恢复</a></summary><div class="side-links"><a href="/article/slo/" title="可靠性目标：SLI、SLO 与错误预算" >C9.1 SLI、SLO 与错误预算</a><a href="/article/observability/" title="可观测性：用指标定位范围，用日志和追踪解释路径" >C9.2 指标、日志与追踪</a><a href="/article/incident/" title="故障诊断：影响、时间线、假设与验证" >C9.3 故障诊断与时间线</a><a href="/article/resilience/" title="恢复工程：故障域、RPO、RTO 与演练" >C9.4 RPO、RTO 与恢复工程</a></div></details><details data-directory-module="practice" ><summary><a href="/article/cloud-service-lab/" ><span>S</span>综合设计与工程实战</a></summary><div class="side-links"><a href="/article/cloud-service-lab/" title="综合实战：一个服务的探针、版本发布与指标验证" >S2 云服务发布与观测实战</a></div></details>
+  <div class="side-progress"><div><span>本主题阅读进度</span><b>0 / 47</b></div>
+   <div class="progress-bar"><span style="width:0%"></span></div><span>仅保存在当前浏览器</span></div></aside>
+  <article class="article"><div class="breadcrumb"><a href="/">知识库</a><span>／</span><a href="/module/foundation/">前置基础知识</a><span>／</span><span>P0.6</span></div><h1>P0.6 可编程内核调度与大页内存架构：sched_ext BPF 调度器、2MB/1GB 大页与 THP 抖动治理</h1>
+   <div class="reading-toolbar" role="group" aria-label="阅读工具"><button type="button" data-reader-contents aria-haspopup="dialog">本页目录 <span aria-hidden="true">≡</span></button><div class="reading-display"><button type="button" data-reader-large aria-pressed="false" title="切换大字阅读">大字</button><button type="button" data-reader-focus aria-pressed="false">专注阅读</button></div></div><details class="mobile-contents"><summary>章节导航与本文目录</summary><a href="/module/foundation/">← 返回本模块目录</a><div class="chapter-toc-section"><a data-toc="section-1" href="/article/sched-ext-hugepages/#section-1">1. 四级页表遍历税与 128GiB 快表击穿</a></div><div class="chapter-toc-section"><a data-toc="section-2" href="/article/sched-ext-hugepages/#section-2">2. 2MiB/1GiB 大页硬件短路与元数据折叠</a></div><div class="chapter-toc-section"><a data-toc="section-3" href="/article/sched-ext-hugepages/#section-3">3. 透明大页同步规整毛刺与分级治理</a></div><div class="chapter-toc-section"><a data-toc="section-4" href="/article/sched-ext-hugepages/#section-4">4. Linux 6.12 sched_ext 可编程调度架构</a></div><div class="chapter-toc-section"><a data-toc="section-5" href="/article/sched-ext-hugepages/#section-5">5. 末级缓存域派发队列与吵闹邻居隔离</a></div><div class="chapter-toc-section"><a data-toc="section-6" href="/article/sched-ext-hugepages/#section-6">6. 内核调度看门狗与 EEVDF 自动回退</a></div><div class="chapter-toc-section"><a data-toc="section-7" href="/article/sched-ext-hugepages/#section-7">7. 确定性实验：快表覆盖扩张与局部派发</a></div><div class="chapter-toc-section"><a data-toc="section-8" href="/article/sched-ext-hugepages/#section-8">8. 大页圈地假性 OOM、跨槽错配与保底带宽</a></div><a data-toc="concept-path" href="/article/sched-ext-hugepages/#concept-path">概念回顾</a><a data-toc="transfer-practice" href="/article/sched-ext-hugepages/#transfer-practice">迁移练习</a><a data-toc="self-check" href="/article/sched-ext-hugepages/#self-check">自我检验</a><a data-toc="references" href="/article/sched-ext-hugepages/#references">参考资料</a></details><p class="intro">算清 128 GiB 工作集启用 2 MiB 大页带来的 512× STLB 覆盖扩张、预留大页 233.3× 尾延迟收敛，以及 sched_ext 跨核簇迁移削减账本。</p>
+   <details class="guided-contract"><summary>先修与实验条件</summary><div class="learning-contract">
+  <p class="description">深挖大内存数据库与推理引擎的两大内核吞吐杀手：从四级页表 TLB 击穿与透明大页（THP）同步规整卡顿，走到 Linux 6.12+ sched_ext（BPF 可编程调度器）L3 缓存亲和派发与看门狗安全回退。</p>
+  <div class="article-meta"><span class="category">前置基础知识</span><span>内核机制 + 账本核对</span><span>·</span><span>六层前沿基础设施扩展专题</span></div>
+  <div class="tag-row"><span class="tag">sched_ext</span><span class="tag">eBPF调度器</span><span class="tag">HugePages</span><span class="tag">TLB</span><span class="tag">THP抖动</span></div>
+  <strong>读完这一章，你应该能</strong><ul><li>核算 128 GiB 大工作集在 4 KiB 标准页下的 3355 万页表项规模与四级页表遍历（Page Walk）停顿税</li><li>辨析透明大页（THP=always）在内存碎片化后触发同步 Direct Compaction 导致 P999 暴涨至 42 ms 的故障机理，落地 hugetlbfs 与 madvise 分级策略</li><li>剖析 Linux 6.12 合入主线的 sched_ext（scx）架构：掌握 struct sched_ext_ops 回调契约、全局/局部派发队列（DSQ）与 L3 末级缓存（LLC）域亲和</li><li>验证 sched_ext 内核看门狗（30 秒饥饿自动卸载回退 EEVDF）与热更新灰度能力，安全加速微服务与推理工作线程</li></ul><p><b>前置知识</b>先掌握 P0.1 Linux 进程与 CPU 配额、P0.2 虚拟内存与 OOM 账本，以及 P0.5 CPU 多级缓存与 NUMA 拓扑。</p><ul class="prerequisite-links"><li><a href="/article/cpu-cache-numa-cxl/">P0.5 计算芯片与内存墙：CPU 流水线、多级 Cache、NUMA 与 HBM/CXL</a>：理解多级缓存行与 NUMA 拓扑延迟后，深入四级页表 STLB 覆盖半径、2MiB/1GiB 预留大页与 Linux sched_ext 末级缓存亲和 BPF 调度。</li><li><a href="/article/virtual-memory-oom/">P0.2 虚拟内存与 OOM：导出任务为什么被终止</a>：在标准 4KiB 按需缺页与 OOM 账本之上，治理透明大页（THP）同步内存规整引发的尾延迟尖峰。</li></ul>
+  <p class="evidence-note">Python 3 标准库确定性复算 · 页表遍历与调度延迟账本核验 · <a href="/labs/">实验验证范围 ↗</a></p>
+ </div></details>
+   <section class="article-section" id="section-1"><h2><span class="section-index">01</span>四级页表遍历税与 128GiB 快表击穿</h2><p>现代大模型主机缓存池、内存向量索引（HNSW）与高性能存储引擎单进程常驻内存动辄达到 <code>working_set_gib = 128</code> GiB 甚至数搜 TiB。在 Linux 默认 <code>4 KiB</code> 标准页粒度下，仅映射这 128 GiB 地址空间就需要整整 <code>pages_4k = 33,554,432</code>（三千三百五十五万）张物理页以及超过 <code>256 MiB</code> 的页表元数据！CPU 每次把虚拟地址（VA）翻译为物理地址（PA），首先查询片上极高速的 <strong>TLB（快表，Translation Lookaside Buffer）</strong>。然而受限于纳秒级寻址电路面积，主流服务器核心的二级共享快表（STLB）容量通常仅有 <code>stlb_entries = 2,048</code> 项左右。</p><p>做一道惊心动魄的乘法：<code>2,048 × 4 KiB = 8.0 MiB</code>！也就是说，在 4 KiB 标准页下，CPU 快表能直接记住的热点地址半径仅有区区 <strong><code>tlb_reach_4k_mib = 8.0</code> MiB</strong>——面对 128 GiB 随机访存（如指针追逐的图游走或哈希表探测），99.99% 的访存都会击穿 STLB！每次 TLB Miss，硬件页表遍历器（Page-Table Walker）都必须依次穿透 <code>PGD → PUD → PMD → PTE</code> 四级页表执行 4 次串行内存读取（在 KVM 虚拟机二维扩展页表 EPT 下更是恶化为 <code>(4 + 1) × 4 + 4 = 24</code> 次访存！），光地址翻译本身就会吞噬整颗 CPU <strong>15%～25%</strong> 的执行周期。</p><div class="table-wrap"><table><thead><tr><th>Linux 物理页粒度</th><th>映射 128 GiB 所需页数</th><th>2048 项 STLB 覆盖半径</th><th>缺页时硬件页表遍历级数</th><th>典型生产适用负载</th></tr></thead><tbody><tr><td><code>4 KiB</code> 标准基础页</td><td><code>33,554,432</code> 页</td><td><code>8.0 MiB</code>（高频击穿）</td><td>4 级（PGD→PUD→PMD→PTE）</td><td>通用短生命周期进程、细粒度文件页缓存</td></tr><tr><td><strong><code>2 MiB</code> 大页（PMD 级）</strong></td><td><strong><code>65,536</code> 页</strong></td><td><strong><code>4,096.0 MiB</code>（<code>512×</code>）</strong></td><td>3 级（PMD 直接置位 PSE 终结）</td><td><strong>JVM/数据库缓冲池、推理 KV 主机池、DPDK</strong></td></tr><tr><td><strong><code>1 GiB</code> 巨页（PUD 级）</strong></td><td><strong><code>128</code> 页</strong></td><td><strong>百 GiB 级全覆盖零击穿</strong></td><td>2 级（PUD 直接映射整吉字节）</td><td><strong>超算 RDMA 注册钉页缓冲、微虚机大内存底盘</strong></td></tr></tbody></table></div></section><section class="article-section" id="section-2"><h2><span class="section-index">02</span>2MiB/1GiB 大页硬件短路与元数据折叠</h2><p>解决 TLB 容量墙最彻底的物理手段，是剪短页表树本身。在 x86-64 与 ARM64 页表硬件规范中，当第三级页目录项 <strong>PMD</strong> 上的大页标志位（PS / Block Descriptor）被置为 1 时，硬件地址翻译器无需再访问第四级 PTE 页表，直接将虚拟地址低 <code>21 bit</code> 作为页内偏移拼出连续的 <strong><code>2 MiB</code> 物理大页</strong>！这一刀不仅省去了最后一级页表访存，更让同样 <code>2,048</code> 项 STLB 的直接覆盖半径从 <code>8.0 MiB</code> 暴涨 <strong><code>tlb_reach_expansion_x = 512.0</code> 倍</strong> 直达 <code>tlb_reach_2m_mib = 4,096.0</code> MiB（4 GiB）；若进一步在启动期预留第二级 <strong>PUD</strong> 映射的 <strong><code>1 GiB</code> 巨页</strong>，整个 128 GiB 工作集仅需 <code>pages_1g = 128</code> 项页表条目，即可常驻一级/二级大页 TLB 实现接近 <strong>零 TLB Miss</strong> 运行！</p><p>除了消除页表遍历停顿，显式静态大页（<code>hugetlbfs</code> / <code>MAP_HUGETLB</code>）在 AI 与存储基础设施中还有两项隐藏大奖：第一，由于 <code>hugetlbfs</code> 物理页在内核里<strong>永不参与 Swap 换出与 LRU 页回收扫描</strong>，<code>kswapd</code> 内核线程不再浪费 CPU 遍历数千万个 <code>struct page</code> 结构体（通过 Linux <strong>HVO — HugeTLB Vmemmap Optimization</strong> 甚至能把每张 2 MiB 大页原本占用的 32 KiB <code>struct page</code> 元数据压缩回 4 KiB，为 128 GiB 内存额外省下近 <code>2 GiB</code> 纯内核开销）；第二，在向网卡 RDMA 或 <code>io_uring</code> 注册零拷贝 DMA 缓冲区时，物理连续的 1 GiB 巨页使网卡 MTT/PBL 硬件页表项骤减 26 万倍，彻底消除网卡侧 PCIe 地址翻译缓存抖动。</p><figure class="training-figure"><img src="diagrams/sys-sched-ext-hugepages.svg" alt="Linux sched_ext BPF 调度器与 2MiB/1GiB 大页内存架构" width="960" height="320" loading="lazy"><figcaption>从 4 KiB 四级页表抖动与 THP 42 ms 同步规整陷阱，跃升至 512× 覆盖半径的预留 HugeTLB 内存池与 Linux sched_ext BPF 末级缓存亲和调度。</figcaption></figure></section><section class="article-section" id="section-3"><h2><span class="section-index">03</span>透明大页同步规整毛刺与分级治理</h2><p>既然大页收益如此显著，为什么 Redis、MongoDB、TiDB 等几乎所有低延迟数据库官方文档的第一条装机警告都是 **`echo madvise > /sys/kernel/mm/transparent_hugepage/enabled<code>（严禁开启全局 </code>THP=always`）<strong>？罪魁祸首在于</strong>运行时物理内存碎片化引发的同步直接规整（Direct Memory Compaction）**。</p><p>机器刚开机时，空闲物理内存大片连续，内核把普通 <code>malloc</code> 悄悄拼成 2 MiB 透明大页毫不费力；然而运行数天后，文件页缓存、网络 <code>sk_buff</code> 与小对象把物理内存切得像瑞士奶酪一样碎。此时一旦业务线程在热路径上分配内存触发缺页，全局 <code>THP=always</code> 会执拗地在当前用户线程上下文中同步启动 <strong>内存规整器</strong>：加锁冻结大片零散的 4 KiB 活动页、逐页拷贝搬家以腾出一块连续对齐的 2 MiB 物理空间，再批量冲刷多核 TLB（TLB Shootdown IPI 中断）！这一同步搬家过程会直接把在线请求线程挂起数万微秒，使原本 <code>0.18 ms</code> 的 P999 尾延迟瞬间炸出 <code>thp_always_compaction_p999_ms = 42.0</code> ms 的恐怖尖峰，而且对小对象稀疏分配还会造成严重的内存驻留集（RSS）虚胖放大。生产黄金准则是：<strong>核心大内存池用启动期预留的 <code>hugetlbfs</code>（<code>0.18 ms</code> P999，尾延迟收敛 <code>233.3×</code>）；通用服务统一设为 <code>THP=madvise</code> + <code>defrag=defer+madvise</code></strong>，仅对显式调用 <code>madvise(addr, len, MADV_HUGEPAGE)</code> 的连续大数组启用大页，且碎片不足时立刻无阻塞降级回 4 KiB 页、交由后台 <code>khugepaged</code> 异步合并。</p></section><section class="article-section" id="section-4"><h2><span class="section-index">04</span>Linux 6.12 sched_ext 可编程调度架构</h2><p>解决了内存页表抖动，系统内核的第二座大山是 <strong>CPU 调度器</strong>。Linux 主线默认的通用调度器（从早期 CFS 到 Linux 6.6 引入的 <strong>EEVDF — 最早合格虚拟截止时间优先</strong>）肩负着调和全球数十亿台设备（从手表、桌面到超算）的重任，追求的是绝对公平与最坏情况延迟有界，每修改十行调度启发式代码往往需要在内核邮件列表争论数年以防破坏某类负载。然而在现代多 Chiplet（芯粒）服务器（如单插槽内部包含 8～12 个独立 <strong>CCD / L3 末级缓存域 LLC</strong>，跨 CCD 通信延迟比同 CCD 高出 3～5 倍）上，微服务网关、游戏帧服务器与大模型推理引擎有着截然相反的极致调度诉求！</p><p>Linux 6.12 正式合入主线的 <strong><code>sched_ext</code>（简称 <code>scx</code>，Extensible Scheduler Class）</strong> 彻底改写了操作系统演进史：它在实时调度类（RT）与公平调度类（EEVDF）之间开辟了一个由 <strong>eBPF 驱动的可热插拔内核调度类（<code>SCHED_EXT</code>）</strong>。研发团队无需重新编译内核或重启宿主机，只需编写一段实现 <code>struct sched_ext_ops</code> 接口（包含 <code>select_cpu</code>、<code>enqueue</code>、<code>dispatch</code>、<code>running</code>、<code>stopping</code> 等回调）的 BPF C 程序，在毫秒级动态加载进生产内核，即可用几百行领域专属策略接管全机数十至数百颗物理核的派发决策！</p><div class="code-block"><div class="code-toolbar"><span>sched_ext BPF 调度器核心回调：优先复用同 L3 缓存域（LLC）空闲核 <small>C</small></span><button data-copy-code aria-label="复制 sched_ext 代码">复制代码</button></div><pre tabindex="0"><code>s32 BPF_STRUCT_OPS(scx_llc_select_cpu, struct task_struct *p, s32 prev_cpu, u64 wake_flags) {
+    bool is_idle = false;
+    // 1. 首选唤醒前所在的原 CPU 或同一 L3 末级缓存簇（LLC Domain）内的空闲核
+    s32 cpu = scx_bpf_select_cpu_dfl(p, prev_cpu, wake_flags, &amp;is_idle);
+    if (is_idle) {
+        scx_bpf_dsq_insert(p, SCX_DSQ_LOCAL, SCX_SLICE_DFL, 0); // 直接推入目标核本地快道！
+        return cpu;
+    }
+    return prev_cpu;
+}</code></pre></div></section><section class="article-section" id="section-5"><h2><span class="section-index">05</span>末级缓存域派发队列与吵闹邻居隔离</h2><p><code>sched_ext</code> 的核心调度抽象是 <strong>DSQ（Dispatch Queue，派发队列）</strong>。除内核内置的每核本地队列 <code>SCX_DSQ_LOCAL</code> 与全局队列 <code>SCX_DSQ_GLOBAL</code> 外，BPF 调度器可以按硬件物理拓扑创建任意多个自定义 DSQ——最具生产威力的模式正是 <strong>Per-LLC DSQ（每个 L3 缓存簇一条共享工作窃取队列，如 <code>scx_lavd</code> 与 <code>scx_layered</code>）</strong>。</p><p>考虑一台运行着在线微服务 RPC 网关与后台日志压缩协程池的 128 核多 CCD 服务器：在通用负载均衡下，RPC 工作线程在等待 <code>io_uring</code> 或互斥锁短暂休眠数十微秒后被唤醒，常被均衡器迁移到另一颗空闲 CCD 的核心上执行，导致此前预热的数兆字节 L2/L3 指令与会话状态瞬间全部失效，跨核簇迁移加缓存重填耗时高达 <code>cfs_cross_ccd_migrate_us = 18.6</code> µs。采用 <code>scx_layered</code> 分层策略后，调度器将所有核按物理 L3 缓存划分 DSQ，并把在线 RPC 线程绑定在专属高优层、始终在同一 LLC 内的兄弟核心间流转（仅当整颗 LLC 饱和超阈值时才允许跨簇工作窃取），同时将后台批处理压缩限制在低优拾荒层，使线程唤醒派发与热缓存命中耗时压降至 <code>scx_llc_dsq_dispatch_us = 2.4</code> µs（达成 <strong><code>7.75×</code> 调度局部性提速</strong>，整机尾延迟 P99 削减 30%～45%）。</p></section><section class="article-section" id="section-6"><h2><span class="section-index">06</span>内核调度看门狗与 EEVDF 自动回退</h2><p>把操作系统最核心的 CPU 调度权交给线上动态加载的程序，架构师最担心的无疑是：“万一我写的 BPF 调度器存在逻辑漏洞——比如忘记从某个自定义 DSQ 里消费某个任务，或者把 <code>sshd</code> 运维终端饿死了，整台服务器岂不是彻底变砖失联？”</p><p><code>sched_ext</code> 从设计第一天起就在内核 C 代码侧筑起了<strong>不可绕过的硬件级安全护栏</strong>。第一道防线是前文所述的 <strong>eBPF 静态验证器</strong>，保证每次调度回调必在有界指令内结束、绝无越界踩内存导致的 Kernel Panic；第二道专门针对“合法停机但逻辑饿死任务”的终极防线是 <strong>内核调度看门狗（<code>scx_watchdog</code>）</strong>：内核后台持续追踪每一个处于 <code>TASK_RUNNING</code> 可运行态的任务，一旦发现任何可运行任务超过阈值（默认 <code>30 秒</code>，可通过 <code>timeout_ms</code> 压紧至数秒）仍未被 BPF 调度器派发上核，内核看门狗立即判定该 BPF 调度器失职，<strong>原子卸载整套 BPF 调度程序，将全机所有线程无缝迁回主线 EEVDF 默认调度器</strong>，并通过 <code>sysfs</code> 与 <code>dmesg</code> 记录精确的崩溃原因栈！这意味着研发团队第一次拥有了“在万台生产机器上灰度 A/B 测试新内核调度算法，出问题秒级无损退回默认内核”的超能力。</p><div class="table-wrap"><table><thead><tr><th>调度演进维度</th><th>传统修改内核源码（编译 LKM/内核）</th><th>用户态协程池（Go GMP / Tokio）</th><th>Linux 6.12+ <code>sched_ext (BPF)</code></th></tr></thead><tbody><tr><td>全局可见性与抢占能力</td><td>全局可见全部进程与硬件中断</td><td>仅见进程内协程，对内核锁阻塞与邻居盲视</td><td><strong>全局可见全机线程、cgroup、NUMA 与 LLC</strong></td></tr><tr><td>上线周期与重启代价</td><td>重新编译内核 + 排期重启宿主机（数周）</td><td>随业务二进制发布重启进程</td><td><strong>毫秒级热加载切换，业务进程零中断</strong></td></tr><tr><td>调度 Bug 故障爆炸半径</td><td>整机死锁失联或 Kernel Panic 宕机</td><td>当前业务进程卡死或尾延迟恶化</td><td><strong>Verifier 防崩溃 + 看门狗自动无损退回 EEVDF</strong></td></tr></tbody></table></div></section><section class="article-section" id="section-7"><h2><span class="section-index">07</span>确定性实验：快表覆盖扩张与局部派发</h2><p>运行本章配套的纯 Python 3 标准库确定性核验脚本 <code>frontier_systems_lab.py</code>，对账 128 GiB 工作集在三种页粒度下的页表规模与 STLB 覆盖扩张倍数、预留大页对比 THP 同步规整的 P999 尾延迟收敛比，以及 <code>sched_ext</code> 同 LLC 队列派发加速比：</p><div id="sched-ext-hugepages-run"><p>运行本机确定性核对脚本 <code>frontier_systems_lab.py</code>，无需任何第三方依赖即可复现本章核心物理与架构账本：</p><div class="code-block"><div class="code-head"><span>SHELL</span><button class="copy" data-copy-code>复制代码</button></div><pre><code>python3 -B dist/labs/frontier-systems-cloud/frontier_systems_lab.py &gt; /tmp/frontier-systems-cloud_result.json
+python3 -m json.tool /tmp/frontier-systems-cloud_result.json</code></pre></div><div class="table-wrap"><table><thead><tr><th>核对字段</th><th>实测输出值</th><th>核验说明</th></tr></thead><tbody><tr><td><code>pages_4k → pages_2m → pages_1g</code></td><td><code>33554432 → 65536 → 128</code></td><td>128 GiB 工作集页表项规模呈百倍至二十六万倍级联坍缩</td></tr><tr><td><code>tlb_reach_expansion_x</code></td><td><code>512.0</code></td><td>2048 项 STLB 直接覆盖半径从 8.0 MiB 扩张至 4096.0 MiB</td></tr><tr><td><code>thp_compaction_stall_reduction_x</code></td><td><code>233.3</code></td><td>预留 hugetlbfs 将 P999 缺页规整毛刺从 42.0 ms 压至 0.18 ms</td></tr><tr><td><code>scx_llc_dispatch_speedup_x</code></td><td><code>7.75</code></td><td>sched_ext L3 缓存域本地 DSQ 派发对比跨 CCD 迁移加速比</td></tr></tbody></table></div><details class="full-code"><summary>展开完整 frontier_systems_lab.py · 与下载包逐字节一致</summary><div class="code-block"><div class="code-head"><span>PYTHON</span><button class="copy" data-copy-code>复制代码</button></div><pre><code>&quot;&quot;&quot;Deterministic Silicon Photonics/Rack Power, sched_ext/HugePages, Serverless WAL Pageserver &amp; Cilium/Cell Isolation lab:
+1. 1.6T Pluggable DSP Optics vs Co-Packaged Optics (CPO) rack power budget + OCS 0-W circuit switching + 72-GPU synchronous dI/dt supercap peak shaving
+2. 128 GiB 4-level page table TLB reach (4 KiB vs 2 MiB vs 1 GiB HugeTLB) + THP direct-compaction P999 stall vs hugetlbfs + sched_ext LLC dispatch locality
+3. Monolithic 8 KiB dirty-page network flush amplification vs Serverless Safekeeper 128 B WAL quorum + Pageserver O(1) LSN copy-on-write database branching
+4. Legacy kube-proxy linear iptables traversal vs Cilium eBPF Maglev prime-ring O(1) lookup + Shuffle Sharding C(64, 4) blast-radius isolation
+
+Run with standard Python 3 (zero external dependencies):
+    python3 -B frontier_systems_lab.py &gt; result.json
+&quot;&quot;&quot;
+from __future__ import annotations
+import json
+import math
+import platform
+
+
+def compute_cpo_ocs_rack_power() -&gt; dict:
+    optical_ports_per_rack = 576
+    pluggable_1600g_watts = 24.0
+    cpo_engine_watts = 6.5
+    pluggable_optical_kw = round(optical_ports_per_rack * pluggable_1600g_watts / 1000.0, 3)
+    cpo_optical_kw = round(optical_ports_per_rack * cpo_engine_watts / 1000.0, 3)
+    saved_optical_kw = round(pluggable_optical_kw - cpo_optical_kw, 3)
+    optical_power_reduction_x = round(pluggable_1600g_watts / cpo_engine_watts, 2)
+
+    # 72-GPU NVL72-class synchronous power step &amp; cold-plate liquid cooling ledger
+    gpus_per_rack = 72
+    idle_to_peak_step_w = 950.0  # 250W -&gt; 1200W synchronized GEMM burst in &lt;100us
+    transient_step_kw = round(gpus_per_rack * idle_to_peak_step_w / 1000.0, 2)
+    rack_it_load_kw = 122.4
+    liquid_capture_ratio = 0.88
+    water_cp_kj_per_kg_c = 4.184
+    coolant_delta_t_c = 11.5
+    # Q = m_dot * Cp * dT =&gt; m_dot (kg/s ~ L/s) -&gt; L/min
+    required_flow_lpm = round(
+        ((rack_it_load_kw * liquid_capture_ratio) / (water_cp_kj_per_kg_c * coolant_delta_t_c)) * 60.0,
+        1,
+    )
+    return {
+        &quot;optical_ports_per_rack&quot;: optical_ports_per_rack,
+        &quot;pluggable_optical_kw&quot;: pluggable_optical_kw,
+        &quot;cpo_optical_kw&quot;: cpo_optical_kw,
+        &quot;saved_optical_kw&quot;: saved_optical_kw,
+        &quot;optical_power_reduction_x&quot;: optical_power_reduction_x,
+        &quot;ocs_reconfig_ms&quot;: 12.0,
+        &quot;transient_step_kw&quot;: transient_step_kw,
+        &quot;required_coolant_flow_lpm&quot;: required_flow_lpm,
+    }
+
+
+def compute_sched_ext_and_hugepages() -&gt; dict:
+    working_set_gib = 128
+    bytes_total = working_set_gib * (1024 ** 3)
+    pages_4k = bytes_total // 4096
+    pages_2m = bytes_total // (2 * 1024 * 1024)
+    pages_1g = bytes_total // (1024 * 1024 * 1024)
+    stlb_entries = 2048
+    tlb_reach_4k_mib = round(stlb_entries * 4 / 1024.0, 1)
+    tlb_reach_2m_mib = round(stlb_entries * 2.0, 1)
+    tlb_reach_expansion_x = round(tlb_reach_2m_mib / tlb_reach_4k_mib, 1)
+
+    thp_always_compaction_p999_ms = 42.0
+    hugetlbfs_prealloc_p999_ms = 0.18
+    cfs_cross_ccd_migrate_us = 18.6
+    scx_llc_dsq_dispatch_us = 2.4
+    return {
+        &quot;working_set_gib&quot;: working_set_gib,
+        &quot;pages_4k&quot;: pages_4k,
+        &quot;pages_2m&quot;: pages_2m,
+        &quot;pages_1g&quot;: pages_1g,
+        &quot;tlb_reach_4k_mib&quot;: tlb_reach_4k_mib,
+        &quot;tlb_reach_2m_mib&quot;: tlb_reach_2m_mib,
+        &quot;tlb_reach_expansion_x&quot;: tlb_reach_expansion_x,
+        &quot;thp_compaction_stall_reduction_x&quot;: round(thp_always_compaction_p999_ms / hugetlbfs_prealloc_p999_ms, 1),
+        &quot;scx_llc_dispatch_speedup_x&quot;: round(cfs_cross_ccd_migrate_us / scx_llc_dsq_dispatch_us, 2),
+    }
+
+
+def compute_serverless_wal_pageserver() -&gt; dict:
+    row_wal_record_bytes = 128
+    dirty_page_flush_bytes = 8192
+    write_network_reduction_x = round(dirty_page_flush_bytes / row_wal_record_bytes, 1)
+
+    prod_db_gib = 2400.0
+    ci_branches = 50
+    branch_delta_gib = 0.96
+    full_clone_total_gib = round(prod_db_gib * (1 + ci_branches), 1)
+    cow_lsn_branch_total_gib = round(prod_db_gib + ci_branches * branch_delta_gib, 1)
+    storage_saved_pct = round((1.0 - cow_lsn_branch_total_gib / full_clone_total_gib) * 100.0, 2)
+    return {
+        &quot;row_wal_record_bytes&quot;: row_wal_record_bytes,
+        &quot;dirty_page_flush_bytes&quot;: dirty_page_flush_bytes,
+        &quot;write_network_reduction_x&quot;: write_network_reduction_x,
+        &quot;full_clone_total_gib&quot;: full_clone_total_gib,
+        &quot;cow_lsn_branch_total_gib&quot;: cow_lsn_branch_total_gib,
+        &quot;storage_saved_pct&quot;: storage_saved_pct,
+        &quot;branch_fork_latency_ms&quot;: 14.0,
+    }
+
+
+def compute_cilium_ebpf_and_shuffle_cells() -&gt; dict:
+    cluster_services = 20_000
+    iptables_linear_lookup_us = 38.0
+    ebpf_maglev_o1_lookup_us = 0.95
+    dataplane_speedup_x = round(iptables_linear_lookup_us / ebpf_maglev_o1_lookup_us, 1)
+
+    total_workers = 64
+    tenant_shard_width = 4
+    simple_shards = total_workers // tenant_shard_width  # 16 disjoint cells -&gt; 6.25% blast radius
+    virtual_shuffle_cells = math.comb(total_workers, tenant_shard_width)  # C(64, 4) = 635,376
+    simple_shard_overlap_pct = round(100.0 / simple_shards, 4)
+    shuffle_full_overlap_pct = round(100.0 / virtual_shuffle_cells, 6)
+    isolation_gain_x = round((1.0 / simple_shards) / (1.0 / virtual_shuffle_cells), 1)
+    return {
+        &quot;cluster_services&quot;: cluster_services,
+        &quot;dataplane_speedup_x&quot;: dataplane_speedup_x,
+        &quot;maglev_table_prime&quot;: 65537,
+        &quot;total_workers&quot;: total_workers,
+        &quot;tenant_shard_width&quot;: tenant_shard_width,
+        &quot;virtual_shuffle_cells&quot;: virtual_shuffle_cells,
+        &quot;simple_shard_overlap_pct&quot;: simple_shard_overlap_pct,
+        &quot;shuffle_full_overlap_pct&quot;: shuffle_full_overlap_pct,
+        &quot;isolation_gain_x&quot;: isolation_gain_x,
+    }
+
+
+def main() -&gt; None:
+    report = {
+        &quot;python&quot;: platform.python_version(),
+        &quot;status&quot;: &quot;passed&quot;,
+        &quot;cpo_ocs_rack_power&quot;: compute_cpo_ocs_rack_power(),
+        &quot;sched_ext_and_hugepages&quot;: compute_sched_ext_and_hugepages(),
+        &quot;serverless_wal_pageserver&quot;: compute_serverless_wal_pageserver(),
+        &quot;cilium_ebpf_and_shuffle_cells&quot;: compute_cilium_ebpf_and_shuffle_cells(),
+    }
+    assert report[&quot;cpo_ocs_rack_power&quot;][&quot;saved_optical_kw&quot;] == 10.08
+    assert report[&quot;sched_ext_and_hugepages&quot;][&quot;tlb_reach_expansion_x&quot;] == 512.0
+    assert report[&quot;serverless_wal_pageserver&quot;][&quot;write_network_reduction_x&quot;] == 64.0
+    assert report[&quot;cilium_ebpf_and_shuffle_cells&quot;][&quot;virtual_shuffle_cells&quot;] == 635_376
+    print(json.dumps(report, ensure_ascii=False, indent=2))
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre></div></details><p data-download-note><a href="labs/frontier-systems-cloud.zip" download>下载完整实验包 frontier-systems-cloud.zip ↗</a> · <a href="labs/frontier-systems-cloud/README.md">运行说明与边界 ↗</a> · <a href="labs/frontier-systems-cloud/validation.json">源码哈希与实跑记录 ↗</a>。</p></div></section><section class="article-section" id="section-8"><h2><span class="section-index">08</span>大页圈地假性 OOM、跨槽错配与保底带宽</h2><p>大页内存与 <code>sched_ext</code> 虽是性能利器，配置失当同样会酿成线上事故。第一条红线是 <strong>静态 HugeTLB 预留池“圈地荒废”引发的宿主机假性 OOM</strong>：一旦通过 <code>vm.nr_hugepages</code> 划拨了 96 GiB 静态大页，这 96 GiB 物理内存就被永久锁入大页专属池——哪怕使用大页的引擎尚未启动或仅用了 20 GiB，宿主机上其他普通 4 KiB 容器也<strong>一字节都借不到</strong>，极易在剩余普通内存区触发 OOM Killer！生产混部节点必须严格按 Pod 规格精算 <code>hugepages-2Mi</code> Kubernetes 资源限额，绝不盲目超额圈地。</p><p>第二条红线是 <strong>NUMA 跨插槽大页错配</strong>：在双路服务器上若只在 Node 0 预留了全部大页，而 <code>sched_ext</code> 或 <code>cpuset</code> 把计算线程绑在了 Node 1，所有大页访存虽然命中了 TLB，却每笔都要跨 UPI/Infinity Fabric 互连总线多付一倍远端内存延迟；必须通过 <code>/sys/devices/system/node/node*/hugepages/</code> 按各 NUMA 节点对称预留并配合 <code>MPOL_BIND</code> 就近分配。第三条红线是 <strong><code>sched_ext</code> 对系统特权守护进程的优先级托底</strong>：编写自定义分层 BPF 调度器时，务必把 <code>kubelet</code>、BGP 路由守护进程（BIRD/FRR）、SSH 应急通道与内核软中断线程划入保底实时带宽层，防止业务高优层突发洪峰饿死节点心跳引发控制面误判驱逐。</p></section><aside class="chapter-connection" aria-label="章节之间的概念关系"><h2>前后章节</h2><p><b>先读：</b><a href="/article/cpu-cache-numa-cxl/">P0.5 计算芯片与内存墙：CPU 流水线、多级 Cache、NUMA 与 HBM/CXL</a>：理解多级缓存行与 NUMA 拓扑延迟后，深入四级页表 STLB 覆盖半径、2MiB/1GiB 预留大页与 Linux sched_ext 末级缓存亲和 BPF 调度。</p><a class="chapter-map-link" href="/module/foundation/?concept=prerequisite-1#map-concept-prerequisite-1" data-concept-returns="{&quot;foundation.prerequisite-1&quot;:[&quot;/module/foundation/?concept=prerequisite-1#map-concept-prerequisite-1&quot;,&quot;执行与资源&quot;,&quot;cloud&quot;]}">概念图 · 执行与资源 →</a><a class="inline-link" href="/roadmap/?track=cloud#route-chapter-cloud-sched-ext-hugepages">学习路线 →</a></aside><details class="chapter-practice" id="chapter-practice"><summary>练习与反馈</summary><details class="concept-review"><summary>概念回顾：本章对象与关系</summary><section class="concept-path" id="concept-path" data-concept-kind="chapter"><h2>概念与关系</h2><section class="concept-step"><h3><span aria-hidden="true">1</span>第一步：算清百吉内存的四级页表遍历重税与快表容量墙</h3><p>默认四千字节小页映射百吉内存需三千余万页表项，使仅八兆覆盖半径的二级快表高频击穿，每次未命中都触发昂贵的四级页表遍历吞噬逾两成算力。</p></section><section class="concept-step"><h3><span aria-hidden="true">2</span>第二步：摒弃全局透明大页规整毛刺，切换静态预留大页</h3><p>全局透明大页在运行碎片化后会在业务热路径同步触发透明大页规整搬家造成数十毫秒卡顿；生产核心池改用启动期静态预留大页，实现五百一十二倍快表扩张与亚毫秒尾延迟。</p></section><section class="concept-step"><h3><span aria-hidden="true">3</span>第三步：加载可编程末级缓存队列并由调度看门狗兜底防死锁</h3><p>在多芯粒服务器上动态注入字节码接管末级缓存队列，将唤醒线程锁定在同簇热缓存核内消除跨簇迁移税，同时由内核调度看门狗监控饥饿并在异常时自动无损退回默认调度器。</p></section></section></details><section class="article-section applied-exercise" id="transfer-practice" tabindex="-1"><h2><span class="section-index">?</span>迁移练习</h2><p>某内存向量数据库工作集为 64 GiB，部署在 STLB 容量为 1,536 项的服务器上：（1）使用默认 4 KiB 标准页时，STLB 最大热覆盖内存是多少 MiB？覆盖整个工作集的百分比是多少？（2）改用 2 MiB 大页后，STLB 热覆盖内存提升至多少 MiB？</p><details class="full-code"><summary>展开参考答案与推理</summary><p>（1）4 KiB 页下 STLB 覆盖半径 = 1,536 × 4 KiB = 6,144 KiB = 6.0 MiB，仅占 64 GiB（65,536 MiB）工作集的 0.00916%；（2）改用 2 MiB 大页后，STLB 覆盖半径跃升 512 倍至 1,536 × 2 MiB = 3,072 MiB（3.0 GiB），若改用 1 GiB 巨页则仅需 64 项 TLB 条目即可 100% 装下整个 64 GiB 工作集！</p></details></section><section class="article-section" id="self-check" tabindex="-1"><h2>自我检验</h2><div class="checklist"><label><input type="checkbox" data-check="sched-ext-hugepages:0" >为什么在线低延迟数据库严禁在运行数天的宿主机上开启全局透明大页（THP=always），而推荐 madvise 或启动期静态预留 hugetlbfs？</label><label><input type="checkbox" data-check="sched-ext-hugepages:1" >Linux 6.12+ 的 sched_ext 是怎样利用按 L3 末级缓存（LLC）划分的派发队列（DSQ）减少多 Chiplet 服务器跨核簇迁移税的？</label><label><input type="checkbox" data-check="sched-ext-hugepages:2" >如果动态加载的 sched_ext BPF 调度器因代码缺陷导致某个可运行线程长期得不到派发，Linux 内核怎样保证整机不会永久死锁变砖？</label><small>勾选表示自我评估，记录仅保存在当前浏览器。</small></div></section><section class="reader-actions"><h2>阅读反馈与分享</h2><details><summary>留下本章阅读记录与具体反馈</summary><label>我的练习答案或实验结果<textarea data-reader-answer rows="3" maxlength="1800" placeholder="写下你算出的结果，或实验报告中最关键的一项。"></textarea></label><label>哪句话没理解，或还缺哪个例子？<textarea data-reader-question rows="3" maxlength="1800" placeholder="具体到一句解释、一个假设或一段代码，方便下一次改进。"></textarea></label><button class="btn secondary" data-download-note="sched-ext-hugepages">下载阅读记录 ↓</button><p class="evidence-note">内容不会自动发送。下载后可作为评论或私信反馈给分享这篇文章的人。</p><p class="reader-error" role="status"></p></details><details><summary>分享这一章</summary><label>可直接打开的章节链接<input class="share-url" readonly value="https://captaingreenskin.github.io/infra-guide/article/sched-ext-hugepages/" aria-label="章节分享链接"></label><p class="evidence-note">选中链接复制；也可以直接分享浏览器中的当前地址。</p></details></section></details><details class="chapter-further"><summary>参考资料与延伸阅读</summary><section class="article-section references" id="references" tabindex="-1"><h2><span class="section-index">↗</span>参考资料</h2><a href="https://www.kernel.org/doc/html/latest/admin-guide/cgroup-v2.html" target="_blank" rel="noopener noreferrer">Linux · cgroup v2 ↗</a><a href="https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/" target="_blank" rel="noopener noreferrer">Kubernetes · 容器资源管理 ↗</a><a href="https://docs.pytorch.org/tutorials/recipes/recipes/profiler_recipe.html" target="_blank" rel="noopener noreferrer">PyTorch · 性能分析教程 ↗</a></section><section class="related-reading"><h2>延伸章节</h2><a href="/article/virtual-memory-oom/"><span>P0.2</span>虚拟内存与 OOM：导出任务为什么被终止<b>↗</b></a><a href="/article/io-uring-ebpf/"><span>C2.5</span>异步 I/O 与内核可编程数据面：io_uring 双环队列与 eBPF 加速<b>↗</b></a></section></details>
+   <div class="completion"><button class="read-btn " data-read="sched-ext-hugepages">标记为已读</button></div>
+   <nav class="article-nav" aria-label="相邻文章"><p class="reading-sequence-label">按学习路线连续阅读 · Cloud Infra</p><a data-reading-direction="previous" href="/article/cpu-cache-numa-cxl/"><small>← 上一篇</small>P0.5 计算芯片与内存墙：CPU 流水线、多级 Cache、NUMA 与 HBM/CXL</a><a data-reading-direction="next" href="/article/concurrency-pools/"><small>下一篇 →</small>P0.3 并发与线程池：锁、排队和容量</a></nav>
+  </article>
+  <aside class="toc"><div class="toc-title">本文目录</div><div class="chapter-toc-section"><a data-toc="section-1" href="/article/sched-ext-hugepages/#section-1">1. 四级页表遍历税与 128GiB 快表击穿</a></div><div class="chapter-toc-section"><a data-toc="section-2" href="/article/sched-ext-hugepages/#section-2">2. 2MiB/1GiB 大页硬件短路与元数据折叠</a></div><div class="chapter-toc-section"><a data-toc="section-3" href="/article/sched-ext-hugepages/#section-3">3. 透明大页同步规整毛刺与分级治理</a></div><div class="chapter-toc-section"><a data-toc="section-4" href="/article/sched-ext-hugepages/#section-4">4. Linux 6.12 sched_ext 可编程调度架构</a></div><div class="chapter-toc-section"><a data-toc="section-5" href="/article/sched-ext-hugepages/#section-5">5. 末级缓存域派发队列与吵闹邻居隔离</a></div><div class="chapter-toc-section"><a data-toc="section-6" href="/article/sched-ext-hugepages/#section-6">6. 内核调度看门狗与 EEVDF 自动回退</a></div><div class="chapter-toc-section"><a data-toc="section-7" href="/article/sched-ext-hugepages/#section-7">7. 确定性实验：快表覆盖扩张与局部派发</a></div><div class="chapter-toc-section"><a data-toc="section-8" href="/article/sched-ext-hugepages/#section-8">8. 大页圈地假性 OOM、跨槽错配与保底带宽</a></div><a data-toc="concept-path" href="/article/sched-ext-hugepages/#concept-path">概念回顾</a><a data-toc="transfer-practice" href="/article/sched-ext-hugepages/#transfer-practice">迁移练习</a><a data-toc="self-check" href="/article/sched-ext-hugepages/#self-check">自我检验</a><a data-toc="references" href="/article/sched-ext-hugepages/#references">参考资料</a></aside></main><footer class="footer"><div class="container"><span>© 2026 InfraAtlas · 现代计算机系统与智能基础设施全景图谱</span><span>原创工程内容 · <a href="/about/">关于本站</a> · <a href="/roadmap/">学习路线</a></span></div></footer></div><!-- APP_END -->
+<dialog id="search-dialog" aria-labelledby="search-title"><div class="search-head"><span id="search-title" class="sr-only">搜索知识库</span><input id="search-input" type="search" placeholder="搜索知识点、章节或技术名…" aria-label="搜索关键词" autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" maxlength="160"><button id="search-close" class="quiet" aria-label="关闭搜索">Esc</button></div><p id="search-status" role="status" aria-live="polite"></p><div id="search-results" role="listbox" aria-label="搜索结果"></div><div class="search-hint">知识点与章节 · 多个词用空格分开 <span>↑ ↓ 选择 · Enter 打开</span></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body></html>

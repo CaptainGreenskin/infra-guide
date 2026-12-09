@@ -1455,3 +1455,157 @@ html.is-embed .player-dock kbd { display: none; }
 @media (max-width: 820px) {
   .course-lang-switch .cls-btn { padding: 3px 6px; font-size: 10.5px; }
 }
+
+/* Cinema 2.0 SVG Stage & Interactive Director Takeover HUD */
+.cinema-svg { width: 100%; height: auto; display: block; border-radius: 12px; }
+.stage-right { position: relative; }
+.stage-takeover-pill {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  z-index: 8;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 13px;
+  border-radius: 999px;
+  border: 1px solid rgba(237, 130, 84, 0.55);
+  background: rgba(16, 17, 19, 0.88);
+  backdrop-filter: blur(8px);
+  color: var(--terracotta);
+  font-size: 13px;
+  font-weight: 700;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+  transition: transform 0.16s ease, background 0.16s ease, border-color 0.16s ease;
+}
+.stage-takeover-pill:hover,
+.stage-takeover-pill[aria-pressed="true"] {
+  background: rgba(237, 130, 84, 0.2);
+  border-color: var(--terracotta);
+  color: #fff;
+  transform: translateY(-1px);
+}
+.stage-takeover-pill kbd {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  padding: 1px 6px;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+body.recording .stage-takeover-pill,
+body.recording .director-takeover-hud { display: none !important; }
+.director-takeover-hud {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 12px;
+  z-index: 9;
+  padding: 16px 18px;
+  border-radius: 14px;
+  border: 1.5px solid rgba(237, 130, 84, 0.65);
+  background: rgba(16, 18, 17, 0.96);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.68);
+  display: grid;
+  gap: 12px;
+  color: var(--ink);
+}
+.dth-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+.dth-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: var(--terracotta);
+  background: var(--terracotta-soft);
+  padding: 3px 9px;
+  border-radius: 999px;
+}
+.dth-title { font-size: 15px; font-weight: 700; color: var(--ink); margin-left: 8px; }
+.dth-close {
+  padding: 4px 10px;
+  border-radius: 7px;
+  border: 1px solid var(--border-strong);
+  background: var(--surface-2);
+  color: var(--muted);
+  font-size: 12.5px;
+}
+.dth-close:hover { color: #fff; border-color: var(--terracotta); }
+.dth-controls {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+}
+.dth-ctrl {
+  display: grid;
+  gap: 5px;
+  padding: 9px 11px;
+  border-radius: 10px;
+  background: #141816;
+  border: 1px solid var(--border);
+}
+.dth-ctrl label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12.5px;
+  color: var(--muted);
+}
+.dth-ctrl label b { color: var(--sky); font-family: var(--font-mono); font-size: 13px; }
+.dth-ctrl input[type="range"] { width: 100%; accent-color: var(--terracotta); cursor: pointer; }
+.dth-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+.dth-pill {
+  padding: 4px 9px;
+  border-radius: 7px;
+  border: 1px solid var(--border-strong);
+  background: #1a1f1c;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 600;
+}
+.dth-pill.is-on {
+  border-color: var(--terracotta);
+  background: var(--terracotta-soft);
+  color: #fff;
+}
+.dth-meter {
+  display: grid;
+  gap: 7px;
+  padding: 10px 13px;
+  border-radius: 10px;
+  background: #121514;
+  border: 1px solid var(--border-strong);
+}
+.dth-meter-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  font-family: var(--font-mono);
+}
+.dth-bar {
+  height: 12px;
+  border-radius: 999px;
+  background: #1e2420;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+.dth-bar > i {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+  transition: width 0.18s ease, background 0.18s ease;
+}
+.dth-verdict { font-size: 13px; line-height: 1.5; color: var(--sage); }
+.dth-verdict.is-danger { color: var(--danger); }

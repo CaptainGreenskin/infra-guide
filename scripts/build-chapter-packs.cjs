@@ -24,7 +24,7 @@ function loadEnEditions(dist) {
 function loadCanonicalArticles(root, dist) {
   const shell = fs.readFileSync(path.join(root, 'src', 'page-shell.html'), 'utf8');
   const scripts = [...shell.matchAll(/<script defer src="([^"]+)"/g)].map(m => m[1]);
-  const skip = new Set(['plain-human-guides.js', 'i18n-en-editions.js', 'i18n-en-ui.js', 'reading-comfort.js', 'site-search.js', 'app.js', 'static-reading-version.js']);
+  const skip = new Set(['plain-human-guides.js', 'i18n-en-editions.js', 'i18n-en-ui.js', 'glossary-data.js', 'reading-comfort.js', 'site-search.js', 'app.js', 'static-reading-version.js']);
   const ctx = { URLSearchParams, location: { search: '' }, articleURL: id => '/article/' + id + '/' };
   vm.createContext(ctx);
   for (const file of scripts) {
@@ -32,7 +32,7 @@ function loadCanonicalArticles(root, dist) {
     const fp = path.join(dist, file);
     if (fs.existsSync(fp)) vm.runInContext(fs.readFileSync(fp, 'utf8'), ctx, { filename: file });
   }
-  return JSON.parse(vm.runInContext('JSON.stringify({ articles, conceptPaths: typeof chapterConceptPaths === "object" ? chapterConceptPaths : {} })', ctx));
+  return JSON.parse(vm.runInContext('JSON.stringify({ articles, modules: typeof modules !== "undefined" ? modules : [], conceptPaths: typeof chapterConceptPaths === "object" ? chapterConceptPaths : {}, learningProfiles: typeof learningProfiles === "object" ? learningProfiles : {} })', ctx));
 }
 
 function buildChapterPacks(root = path.resolve(__dirname, '..')) {
@@ -40,7 +40,11 @@ function buildChapterPacks(root = path.resolve(__dirname, '..')) {
   const srcPath = path.join(root, 'src', 'chapter-companion-source.json');
   const source = JSON.parse(fs.readFileSync(srcPath, 'utf8'));
   const { enMap, enHash } = loadEnEditions(dist);
-  const { articles, conceptPaths } = loadCanonicalArticles(root, dist);
+  const { articles, modules, conceptPaths, learningProfiles } = loadCanonicalArticles(root, dist);
+  const orderedIds = (Array.isArray(modules) && modules.length
+    ? modules.flatMap(m => articles.filter(a => a.module === m.id))
+    : articles
+  ).map(a => a.id);
 
   const packDir = path.join(dist, 'chapter-packs');
   fs.mkdirSync(packDir, { recursive: true });
@@ -48,6 +52,10 @@ function buildChapterPacks(root = path.resolve(__dirname, '..')) {
   const expectedFiles = new Set();
   const packHashes = {};
   const enBriefs = {};
+  const ivCountsByChapter = {};
+  for (const q of (source.interviewBankData?.questions || [])) {
+    if (q?.article) ivCountsByChapter[q.article] = (ivCountsByChapter[q.article] || 0) + 1;
+  }
 
   for (const art of articles) {
     const id = art.id;
@@ -67,8 +75,36 @@ function buildChapterPacks(root = path.resolve(__dirname, '..')) {
       if (stem === id || scanBlob.includes(stem + '.svg')) diagrams[stem] = guideText;
     }
 
+    const ordIdx = orderedIds.indexOf(id);
+    const artIdx = articles.findIndex(a => a.id === id);
+    const neighborCandidates = new Set([orderedIds[ordIdx - 1], orderedIds[ordIdx + 1], articles[artIdx - 1]?.id, articles[artIdx + 1]?.id]);
+    for (const prof of Object.values(learningProfiles || {})) {
+      const seq = Array.isArray(prof?.chapters) ? prof.chapters : (Array.isArray(prof?.path) ? prof.path : []);
+      const pIdx = seq.indexOf(id);
+      if (pIdx >= 0) {
+        if (seq[pIdx - 1]) neighborCandidates.add(seq[pIdx - 1]);
+        if (seq[pIdx + 1]) neighborCandidates.add(seq[pIdx + 1]);
+      }
+    }
+    const neighborSubs = {};
+    const neighborMins = {};
+    if (source.chapterReadingMinutes?.[id]) neighborMins[id] = source.chapterReadingMinutes[id];
+    for (const cand of neighborCandidates) {
+      if (!cand) continue;
+      if (cand !== id && source.plainChapterGuides[cand]?.subtitle) {
+        neighborSubs[cand] = source.plainChapterGuides[cand].subtitle;
+      }
+      if (source.chapterReadingMinutes?.[cand]) {
+        neighborMins[cand] = source.chapterReadingMinutes[cand];
+      }
+    }
+
     const pack = {
       guide: source.plainChapterGuides[id] || null,
+      neighborSubs,
+      neighborMins,
+      sceneId: source.chapterAnimatedScenes?.[id] || null,
+      ivCnt: ivCountsByChapter[id] || 0,
       secRewrites: source.fullSectionRewrites[id] || null,
       quizzes: source.chapterQuizzes[id] || null,
       genealogy: source.conceptGenealogyCards[id] || null,
@@ -136,18 +172,58 @@ function buildChapterPacks(root = path.resolve(__dirname, '..')) {
   const ivHash = hash12(ivBankJS);
   const ivCount = Array.isArray(source.interviewBankData?.questions) ? source.interviewBankData.questions.length : 0;
 
-  const enUiRaw = fs.readFileSync(path.join(dist, 'i18n-en-ui.js'), 'utf8');
+  const enUiFile = path.join(dist, 'i18n-en-ui.js');
+  let enUiRaw = fs.readFileSync(enUiFile, 'utf8');
+  const briefsBlock = '/*__INFRA_EN_BRIEFS_START__*/\nglobalThis.__infraEnChapterBriefs=' + JSON.stringify(enBriefs) + ';\n/*__INFRA_EN_BRIEFS_END__*/';
+  if (/\/\*__INFRA_EN_BRIEFS_START__\*\/[\s\S]*?\/\*__INFRA_EN_BRIEFS_END__\*\//.test(enUiRaw)) {
+    const nextEnUi = enUiRaw.replace(/\/\*__INFRA_EN_BRIEFS_START__\*\/[\s\S]*?\/\*__INFRA_EN_BRIEFS_END__\*\//, () => briefsBlock);
+    if (nextEnUi !== enUiRaw) {
+      fs.writeFileSync(enUiFile, nextEnUi);
+      enUiRaw = nextEnUi;
+    }
+  }
   const enUiHash = hash12(enUiRaw);
-  const manifest = { hashes: packHashes, enHash, enUiHash, ivHash, ivCount, briefs: enBriefs, deepSims: deepSimSummary };
+  const glRaw = fs.readFileSync(path.join(dist, 'glossary-data.js'), 'utf8');
+  const glHash = hash12(glRaw);
+  const cwFile = path.join(dist, 'collection-workbench.js');
+  let cwRaw = fs.readFileSync(cwFile, 'utf8');
+  const qzBlock = '/*__INFRA_QUIZ_SUMMARY_START__*/\n' +
+    'globalThis.__infraQuizAnswerSummary=' + JSON.stringify(quizzesSummary) + ';\n' +
+    'globalThis.__infraChapterSubtitles=' + JSON.stringify(guidesSummary) + ';\n' +
+    'globalThis.__infraPlainModuleGuides=' + JSON.stringify(source.plainModuleGuides) + ';\n' +
+    'globalThis.__infraGenealogySummary=' + JSON.stringify(genealogySummary) + ';\n' +
+    'globalThis.__infraChapterMicroSimMap=' + JSON.stringify(source.chapterMicroSimMap || {}) + ';\n' +
+    'globalThis.__infraChapterAnimatedScenes=' + JSON.stringify(source.chapterAnimatedScenes || {}) + ';\n' +
+    'globalThis.__infraChapterReadingMinutes=' + JSON.stringify(source.chapterReadingMinutes || {}) + ';\n' +
+    'globalThis.__infraChapterIvCounts=' + JSON.stringify(ivCountsByChapter) + ';\n' +
+    '/*__INFRA_QUIZ_SUMMARY_END__*/';
+  if (/\/\*__INFRA_QUIZ_SUMMARY_START__\*\/[\s\S]*?\/\*__INFRA_QUIZ_SUMMARY_END__\*\//.test(cwRaw)) {
+    const nextCw = cwRaw.replace(/\/\*__INFRA_QUIZ_SUMMARY_START__\*\/[\s\S]*?\/\*__INFRA_QUIZ_SUMMARY_END__\*\//, () => qzBlock);
+    if (nextCw !== cwRaw) { fs.writeFileSync(cwFile, nextCw); cwRaw = nextCw; }
+  }
+  const courseDataFile = path.join(root, 'src', 'course', 'course-data.js');
+  if (fs.existsSync(courseDataFile)) {
+    const cdRaw = fs.readFileSync(courseDataFile, 'utf8');
+    const stBlock = '/*__INFRA_STUDIO_IV_COUNTS_START__*/\n  globalThis.__infraChapterIvCounts = ' + JSON.stringify(ivCountsByChapter) + ';\n  /*__INFRA_STUDIO_IV_COUNTS_END__*/';
+    if (/\/\*__INFRA_STUDIO_IV_COUNTS_START__\*\/[\s\S]*?\/\*__INFRA_STUDIO_IV_COUNTS_END__\*\//.test(cdRaw)) {
+      const nextCd = cdRaw.replace(/\/\*__INFRA_STUDIO_IV_COUNTS_START__\*\/[\s\S]*?\/\*__INFRA_STUDIO_IV_COUNTS_END__\*\//, () => stBlock);
+      if (nextCd !== cdRaw) fs.writeFileSync(courseDataFile, nextCd);
+    }
+  }
+  const cwHash = hash12(cwRaw);
+  const calcRaw = fs.readFileSync(path.join(dist, 'chapter-calculators.js'), 'utf8');
+  const calcHash = hash12(calcRaw);
+  const enBriefCount = Object.keys(enBriefs).length;
+  const manifest = { hashes: packHashes, enHash, enUiHash, glHash, cwHash, calcHash, ivHash, ivCount, enBriefCount };
   const slimGuidesJS = [
     '/* Generated slim index from src/chapter-companion-source.json; full per-chapter payloads load on demand from chapter-packs/<id>.js */',
-    'const plainChapterGuides=' + JSON.stringify(guidesSummary) + ';',
-    'const plainModuleGuides=' + JSON.stringify(source.plainModuleGuides) + ';',
+    'const plainChapterGuides={};',
+    'const plainModuleGuides={};',
     'const fullSectionRewrites={};',
-    'const chapterQuizzes=' + JSON.stringify(quizzesSummary) + ';',
+    'const chapterQuizzes={};',
     'const interviewBankData={questions:[],workshopGuides:{},totalBankCount:' + ivCount + '};',
     'const plainDiagramGuides={};',
-    'const conceptGenealogyCards=' + JSON.stringify(genealogySummary) + ';',
+    'const conceptGenealogyCards={};',
     'const infraChapterPackManifest=' + JSON.stringify(manifest) + ';'
   ].join('\n') + '\n';
 

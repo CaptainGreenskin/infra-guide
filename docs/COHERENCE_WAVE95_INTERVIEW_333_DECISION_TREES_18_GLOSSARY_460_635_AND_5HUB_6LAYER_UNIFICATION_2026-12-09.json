@@ -1,0 +1,3486 @@
+{
+  "reviewed_on": "2026-12-09",
+  "base_source_commit": "e690d9cad76274d3496af1c6b711178f5af9fb63",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE94_INTERVIEW_315_DECISION_TREES_16_GLOSSARY_445_620_AND_6LAYER_PROBLEMS_LABS_PARITY_2026-12-09.json": "9400e8d4ade47ca9c31559e2204a57d031010dbbd7f861eb7d1699155ac78ec8"
+  },
+  "source_revisions": {
+    "dist/404.html": {
+      "previous_sha256": "b5538362167f4fb73637a03e993f6f37062ad6231427f62ab612e404cafae939",
+      "reviewed_sha256": "c6cf5b24f9c730195dbc9ad59c7ac594aef852df8c22052c92ef6b37e72eb9ff",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/about/index.html": {
+      "previous_sha256": "85bd8c056c4d63722d5c276adf36d237190ea9fbc104a33321552d033f0aee50",
+      "reviewed_sha256": "974a9b51767d001b1f423104ba077bdae6f876c248d1183628fa71c5bf2478db",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "9c0f576e8ca0d3ed9598614f720305ecb6055148dba6320aeeb97e9315e6826a",
+      "reviewed_sha256": "0a9682f729a87f618377936d0bcbdb42ebd6aacc901bf03c68ba76d63198baf7",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "0011edd102a1c0e6e6a5094a404d96b3a193b91209ea05b08defde6c80b0a0dc",
+      "reviewed_sha256": "dd6ecc03ce02ba07a751de17035c4cc45fed03676dee40df0546540243057ed5",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "29c6851bd4c5221a0299ca8422c2da2bd0f6ce9936ada1d94b28cc242faa4082",
+      "reviewed_sha256": "d537cc1c2557d6a5814b0974ca9330eceb839640c5bfffb8b2a1948757c70c13",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "7db99970b6d47b60776707e9d240061cd65bff4a7f84c182bd9f12c26ad5945d",
+      "reviewed_sha256": "64ba5b7d0b8590f07f95bd829c1225b3464a5c6be8998dfb9081abf49ebc67e8",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "b1d452d90ada265f3168141f8681c1d046739b894d1781a70949744ad5316b58",
+      "reviewed_sha256": "0c49fcf01439b083605136873f6798558c7fd0c73b182d40905008774e2ab461",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "8f44236518c01682d5fd7279beb8f93542e60581c48df3746a070315c8db8196",
+      "reviewed_sha256": "2e8864753ef82930f590ba2089adf835344792f27544af48fbfa2c9a53cdf828",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "1b1cebcecb42e21a30614cfe79b56e951d160226248c2d8dfbdf0f0c973e7973",
+      "reviewed_sha256": "bc0f6c9d5baf70f61a02165944fba0182d04ba78dda8a2300d2abdf1d06288ff",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "fa87e16b4197aa52324ac4585a7fde23b8845ce4728fdfefec5f03a5c184c3f1",
+      "reviewed_sha256": "7e25ad30509ab8285525008716faa699e87b3e9eaf05a9982b2b516122108cbb",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "3bfcc08c6fb4c562bcd880f7ef470aee128c8bfb616746aeaa291cefb9910a31",
+      "reviewed_sha256": "84d9063c6da41088beb5e3c2315118d3cd4a78a8346e6945d5ea9008cb14f6c1",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "6ed96cb5461b47e7e803f4225912b399d6d65e4599291a2f7d217ae636073706",
+      "reviewed_sha256": "94d5ad35c7fc8dda1e612f839aef0158dcfcdd575db32e24b1aa803f86213b49",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "816f067b758acc30bb33c81fa03922cdbaecccef960debdd2deec0eb3a3e4321",
+      "reviewed_sha256": "d0326f041d5d1879d87f01ee0a036c6537c070666250167385c53fe2b716f7b8",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "e175bd06c58a3d7164b09b6ad17d78cb88d8e05172813e6e71a4e5ec81efc228",
+      "reviewed_sha256": "6c76059f5068ffdffabe7b9035d7706ce5cb143edd8630a3c5f81e68ae3fa773",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "435cea7bdd11bb119f979c5174c7f0d438f2a032ff631fabe350ca42e22e815c",
+      "reviewed_sha256": "6e315e87521e7ed903b076da3bb5a98b8a7ebab9dcb64ecd7a2f4be685864e99",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "eba413c6807cf51929af7705574f9cb1c7b2656dfd55d89b11bed0e0e080fb85",
+      "reviewed_sha256": "eb98fb8ec4eb933bb75d7491f7ebeeb8342e72de41315499f9ade20676e1598f",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "2a001b8d91b8562ffd0fd24a5638b2da9afdd28d457ebf41a49c1e513bba99b3",
+      "reviewed_sha256": "ea66a88c89442a7a6a8e37be3586a9cdb5b4b8b21e7d688ddc78d0ea1806bd00",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "00295cb0c52c7c81f2b64aaa1c0aa81c0bbc35fba12960c5633e93b11720b2ea",
+      "reviewed_sha256": "07cca4bd317c3ec7bdc0714a55a22026e4321b916b56b6eaeeb1d749a6ca08d4",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "37c7aea62d3e678ff1bbccabc04c202647b19a2cc5b5df013df49e53e936aaf7",
+      "reviewed_sha256": "aebf39985fe64d370b1a43264e65d7a5a96081b5e27759bf0580dc18641d844b",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "eff0fb6b18a81b359cf0721a9084a613b47de7c0d9088122dc47ca780e3a389c",
+      "reviewed_sha256": "b5d0e61b6c56618819e7a8e202dd85191ce1ec90895c38c6011bbde86064ab3a",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "87019c3f80565905937ac9b262b9907817f2cfcc500b9492a5df6b409c34a253",
+      "reviewed_sha256": "d86062ad4f6efc8327b6f61a9fea522657bf01d49480eea6c911d78ddbef83b3",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "e74ce9c8dc91273d47a1be219b2c56d6b6d6807f081895a8b8f0e79ecac5f1a6",
+      "reviewed_sha256": "3a24c0a05aa8ad1f1bb29a7cf972ec1fba3f56e579c73c5665b7bee37d6f3d16",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "dc52d212f9e6960e0502127adcc04d59f57fbb2d45ef8ca3a58d7c42feaa59a3",
+      "reviewed_sha256": "67dcf0182b949e6dc4c0f8900420bd2d6e312b2cb93641422becc10df5b552d8",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "3c2146166cdb136e99c180f35a70ece9885507b0c976fab7e64bb473ac222324",
+      "reviewed_sha256": "95efd9124afeef65f011c26f28bd4fb37c2d603d54e753bc25e365705c589fdb",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "300534418fd7f3b1bb4a86c7d934057171c992d606e2cead1dc8b1d2eed69755",
+      "reviewed_sha256": "94d58adbaf118cb87c0cb21da69a675b623028772882ac50fbddadc193a71875",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "c3e51a0633aa86d6a2c4145b8caacb31b4363463a8f1a9bb5afe9bad59c7a793",
+      "reviewed_sha256": "2afe08d4bc92fb196ea089e4349b897974e6e5f298f7f9ce13fe70d0bea95795",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "8881b807ced054ccad1310e40c059dfca121e927790e6cb1673de59721f1f5a7",
+      "reviewed_sha256": "03c48bca05e7c0d09924d14c0e2f71f2e737dd3a5c8f44d16d3e3c546866b180",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "8108086052334138314302140e83b4a3710e15386dacd669b9741c2284c485eb",
+      "reviewed_sha256": "92440edf84f89ce2e9925774678f7c0514de4b695e0a12876688cd188cc5ca5e",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "e66a7de633759e528718066c5963caaef407ae271b5d2b80e4b2941b34d28cf4",
+      "reviewed_sha256": "0961e56897cb2ace046500caf1e4a00eb0a96e9f939633bbe4d2aec183199d54",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "a177e427b465adf0b30db7b93a40820a458f9c8e6a169db1a9fe98457fd75b12",
+      "reviewed_sha256": "dc28cda58f53510d733cb623ebf0a1c5f748ab6c6d43d833693320ea1cf5360d",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "edd8c7b59417d2f8f0b83d7838c3bf7bf6bb07e32f2e1d08706b437374f4dcc3",
+      "reviewed_sha256": "4e63be276798f8cfa5acea1e8ecd7184f0dd289dcb2f3165816bf165d0482d54",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "bbed3dbe7d4ab321e7c7e2e26f7193024c298af8c15e2489f26dcf1f4dfd7083",
+      "reviewed_sha256": "bfe9df0672d7a5e30ee584b58244757a3e8ba5d1c4178d36f76aed29f41bc2bc",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "8e8953b749973463f9ac0fd2f4834257cc7e3385b47c8d1681103abbbe5ed1e5",
+      "reviewed_sha256": "2f54a1e2edb6f8ffe5abe7daf2ab0366d54350cc4ccad37facaee867b174e523",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "0ddc68766b48628b9ca53634f0a4e716ecc6fd6c2a610b69c8b98467d4dff07f",
+      "reviewed_sha256": "97ac2da6bfe6966dfc0669341b9cfcaa3625d9eaa6ed4c74cb730b6e6c4b5e10",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "d817fd0f16f70c604dd07908bb1a150cba457ad3608edb3f6539b43354bdfab9",
+      "reviewed_sha256": "62df17480f9d625b80557b945378ccf579241fdf22e1ca6e67a7f559992aa741",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "f27fe1ec10ae779c2d07d8cdf7100954b3756ab142c8c3188a9730b7cde53766",
+      "reviewed_sha256": "1b0b82a1210c02b8def91ee501c14003427ed2b145e9484ca714f7801581fb35",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "f912b138434d45e31fa47d702488b1d4b0fa2e686d5f45abd93f64a633422931",
+      "reviewed_sha256": "865a9dc4e0ae14e5edec3553519db6a380a2ec2334ab67cb59c31a05cd772da1",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "2ca346c0e27620b18b8bd3bf059225dd6cd3671be719ea6221cb50058f8d53c4",
+      "reviewed_sha256": "88e8d3b475d2c3cf573fdd7e9fcb62d7d64f18c6e2492225184ad7c82ee14068",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "b50689bdbb7cd5972510cd68b1ecb0fa94a571b5e71a24549eb3114cff52949e",
+      "reviewed_sha256": "85daf2a840d1faf6f3dec36ca7ca96995235f49515c6c4a665190380f6a07fb8",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "287c3d1561db1feb57aaf8ae7568e761a0c363c2bc2e0cf96f0f9ac9fa7665ee",
+      "reviewed_sha256": "9da60105d99089441fd4789d0260b2267bd81a5f6d4175e9bf165b2cced54b10",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "a8d7020df5fdf14ff70fc6ff0b3be9ae29726a75799fcbc0224708fa4615b37f",
+      "reviewed_sha256": "c6c96b948db60c17223fb0954c6081c5759f5a68faaad357da7aa61195dd709d",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "80e1a3c96a09a29661997c8c734dd6621ddeba89eeb471fc9e2c3a8870021795",
+      "reviewed_sha256": "8bf921592f2cb4e7432e604842b99f018651f21cec8ac73b931cbc4c4f957ca2",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "0dcaae40df700ce5cd8650cb44277aedcf379e94325ee42525c9edb5ffc5705a",
+      "reviewed_sha256": "05378a751a7b0be31b0a901020418f24090cdeb203f81faebb1f3cd208f5ec3c",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "bccfc0b10b3c54692b515410f2f01923350383219caee87b1ce2c0a7b40c5620",
+      "reviewed_sha256": "cb47de7d5db815bfbfb4cb5ee479f0abb93c727991ea13605f44e95f0989d253",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "2dc4b51e529f380b1e5a534dd4b7b47bca202ac804825f51414162564dd7afbb",
+      "reviewed_sha256": "4c818504508ee728dbf9e950121c5295af21bf895e5c34c6dc56e54889407f87",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "07d11bea4a6a4faa3d73b82ee2c4d0f4410f7345d4257ce6be33a6054140abc4",
+      "reviewed_sha256": "e5ebbf9a3d647659646ca9630cd2068a2f89385cbbdce40a6822ae2507c28978",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "43f1fd41a8e1f9182e73ce194b435a109fe7792f6517239cec54e6a36251d2d3",
+      "reviewed_sha256": "57294ca011ec4aedd18bc7013ba3118693f9dfc4c12ea216ee2d0ca9f6505256",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "1c09d0ff459dc404869cdfa8df0b1b6e097c8c44b07cf8c3e5332610aa4e387b",
+      "reviewed_sha256": "d9c92b1bab80e89944afcccd6fcc3d9c28c0675ab46274a6b706aa6ac949e09a",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "ed6a7bf5d1fbc43bb9a4f90c1f825dd3c8c89f38d489b8afbc5d5ed718424344",
+      "reviewed_sha256": "6e35f29bced7901a2684e0c88ca745839d8e913b333eefbdd58bf82f77305373",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "80fb5da9909b0d0969e36083c721173530f67efeef3aabd9ba8a19d38b3982a3",
+      "reviewed_sha256": "a378786b2f6cf921afa3052ff92444246a9451195094d7b38fe41877d728f14e",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "9fbfaa8948edebab462d4a8767fcb4afbbc87f9a580be47b621155ff1a7d570f",
+      "reviewed_sha256": "37075a4548a89b323db578ea1d7562581a28fa1b6ba57e8ed73d8168008c7f09",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "8f6e5d28351b218bde4f8bc79f68413d0691d522cf43c0eeb12dab707765bc16",
+      "reviewed_sha256": "f92a850a9b43aaa9491da074eca70cdf448d702076706b1bc72d5b377b9af3c2",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "6f0eed0ae96c979f62a971b99dac00d86e26dfb8e614be1d0649cafe205a3e00",
+      "reviewed_sha256": "c6c788d6a05037ad9c213866a5715cc517ae191c0575b44c2fc156646d46c22b",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "eb4ec9e95f0f936d642b43ad7b7bb3575635cefc7a992605ca2c8ea1e8e6e8ba",
+      "reviewed_sha256": "62246f794cf683e25c0c75712d0621d25f37fc5004069f46d0a888840ab41f8d",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "b9b85add11acaa222c3ca0a913aeedbce52a81baead9e51cfd906cf47248de4d",
+      "reviewed_sha256": "e4c528832a7299854c1fbe291a013e42194fc1f710c2f9d245867359f03f0b4a",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "07405c875d441a5b52f748a385d9312510e70a6767894a8b702985b5141af28d",
+      "reviewed_sha256": "cdd08ad8f438efd92da7f248b840c8267b13ccf04074761ca18aa655705bd26b",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "745303435c6f03c3c752ea35972fdc702e609dec963b34f315481d97d8f268e0",
+      "reviewed_sha256": "cecd1072efc1e2b7c5b50a823e582268640fb6fbc209d5e7abe9148725a4fc2f",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "1f081a13ac0d8a8ae63afc28aa059f8abac111b8fe0601cdd56ec97335ad1628",
+      "reviewed_sha256": "e16e96f5d6a923e799410e490be0db8729bcd588189a76eec38564c1e07e7ea7",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "dd48b0a3ed9559f709619d43eb6bcfcd3f5cc208e5b7930206e6df6b0b77b192",
+      "reviewed_sha256": "600bf816642d4ff14b808ce9f94732063ed78b9bf1364806b432581e13c2859b",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "8ab21fbda045a9bee5e5c43f669e78d8dfe7636515a7c314ae236462ffb049ec",
+      "reviewed_sha256": "a9e650b42c3ce9aa93ce2e8a65bbeae1d9fcf0b2f6f22a4acd29bc93f7f16384",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "e1004b889638896e4d660074eee9f9bb70d30c6cf948d7495073cb6d0d2ae37a",
+      "reviewed_sha256": "f1f4216d0481828ba12eac72e719e0a51c732315c378d859d2902a995b52e99c",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "438d1ced71553d89cf17ae1319fedaf7dc4419ca334bf3942c5c46dfddc51f0d",
+      "reviewed_sha256": "7bc16ab255fae2c33d44ea0c5a1e99569116fdedec668a72412f10685ac4e0b8",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "715de4e70a475527b77dbc98331d8347fc06d3e3b9a9aebbb6e909020105cc26",
+      "reviewed_sha256": "ec2c025edefcf217039073bda85f8877cab479d1b4093b53095d8337a4048d39",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "4ea5b125181adb583a035a3050e9abeebe23855155b030adbc72e163d017717d",
+      "reviewed_sha256": "42142c6edaa1655740d6ae58e383b9ba278f09e1e17cefbb3a8e9f0f75ef6645",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "8aca85a7c5236617ab2110b378e42ef60e6387b67d5f6639a95b96be9cb9e985",
+      "reviewed_sha256": "16b7464e3063a95a0391c11c740a80ea47c015f28ec6b0bd61014c17b3403588",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "1eca2583f5a70463c5896337189c2a4c31fd5eb429c49c0e3c299ac7c148c96e",
+      "reviewed_sha256": "cf1f742359fd696e85d59483f1140647363075a45db0c1b99759fe62320a7380",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "a8289a8978f2d06957c15f8080eb9bdebf662dbf8ee8c96e83ce48ac888649db",
+      "reviewed_sha256": "855c31162428e9961898729acf0d8d54372c345296a1a2b4426d19b6420452be",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "9b3040212923be529f5c91aa0c06269e91a0001e66f85fe78b98d229b58bd6d9",
+      "reviewed_sha256": "a719dd988a1b046e241adacca283d6be3e159434426a8f54ddb11277db7fd863",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "973da91b59bfa39ef38404f9e83a7b812d3f6a43155c476e189a3b591356d2cf",
+      "reviewed_sha256": "c47b4c9dcf581faf81a16b093aefe61a3679d08cb55a1c764bbcafb3076352d0",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "688ab955ea3ed8ce2e47483b3b4617c77e38decc19eaa2d9945d55aef71287b0",
+      "reviewed_sha256": "a069be6072580b38e90f1bc8fff10fe286caa10fe2e3e184d6a619153e6d8c03",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "4ff94dbd0b7b140e91af6a695794f9496e1fc0af42acb43e2895e2176418c897",
+      "reviewed_sha256": "5c0de9cc9139bd81f17d96c0cb52026e77bfaa0fa27ffe7d998a6aeba078e6c6",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "bbcb994bf0a998b425c7e69baf7fbc9c4035c22789ce0581d054a8d9dee79cb7",
+      "reviewed_sha256": "6b87a88c374d3365a24df3e91a66e6bc2068eb1e4c8f72236f5e5caba0e5ef89",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "b0bd04652ea02402a8a0f1114ab31d8a2c52466f777ff21e968058717eaa41bd",
+      "reviewed_sha256": "37773abeaa757ae4b5ff91b16e43371f05c566c3ed473396059b3b804756cf45",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "33bad10a4e1dda08d52c8b01e174b868de356c4234eb0ee3c7bc9a6de01dbdea",
+      "reviewed_sha256": "4f60618f0674d76467a5070e10b603f19e6fcf8fe0d8fe0791ae2cb09cf9cc5e",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "7e762a0603a682b5705e39c11122a880cc0dff879f8e9e493553f6efdac56ebe",
+      "reviewed_sha256": "ec950efdad1f719d0c039cb1fa6d1c22c5582d1b4b213197aeeb6f5a17245ebb",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "105cfb26e2306be76a5d026c471a0724b29f38254dbe4eadd34cb679b8670923",
+      "reviewed_sha256": "aa98ce57bc6610fea8f0607eced46988abf3c1a865945897211fa037b8268ac0",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "77b9c48d055751ffcd7910836c8835fd1f5a76c936f1d636deb0eacc8d048819",
+      "reviewed_sha256": "c05b43c62486c6cee505e81b4e6191594e9b8057fc837a366fac4821a91327b1",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "b537b5efd46ae5b4b00910d5ff132adc5bf0da97b85b4ebf97343679116fee14",
+      "reviewed_sha256": "fa981fb4139e7b1c94ce64165a1d60b1814a77502e72df9dc95c5f6e24ceaef5",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "81df3ac055c4e445445be010f7d47bf168811f32d20dfdcade486e285b65ede9",
+      "reviewed_sha256": "02ce98d6870ebf3e8d9a13de54400ad4d5fed6fd8b7252997d2ba5e7f85f87a2",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "c693ba0b28f66b498e74b4315ef756efa8c787115949f9ad25a993f17f535c72",
+      "reviewed_sha256": "0f52766a70552d609719eb4ee1d2f52e38c39be4e6989fe6e61ebaa828439037",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "e5488189744a0f8a8033aa13fc2d8ca07a9b08bed9f7c523e5c36d6fa75576d1",
+      "reviewed_sha256": "e677238724024d43b7aa5c342ab865d9a6022f917377986708d3940b52a2b54b",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "2d043732bf29bda8f46b2f87469d199a265add0bb1500367b5d50620066c6ec1",
+      "reviewed_sha256": "f93fb037978ada9ecc2ff4081c3fb97860cb2fa0d3c93be03b7537dcfb0013fc",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "501b7935637b6160abe01aee80597bf602922d288a37d27801efbd9d06f05224",
+      "reviewed_sha256": "551952dfc4c7c10acb3fc671d282ec5006fcf2f79fc020b12cf24559dea522af",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "f2a269a026ac9e1f105d1cb666186073f1bc3e07ad8ec5c33085e360dadd4635",
+      "reviewed_sha256": "07cf13e784149d8d95b25ddc523d5c4e36b724f597703904582ae3b1a0f33a42",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "7abdd78c2065fc3c8fb57c944dd4fc0eebf0e65da7d619a2470cf99438677367",
+      "reviewed_sha256": "4de663d15b9483fb7cd73508666683a305eb0997ef8f34332f148a291f8e3bed",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "e2bc86433d5ecb7123f09c5aa114aff02e6f379d2e83363b1e531842a3581caa",
+      "reviewed_sha256": "07d45acc35f62968514165e0f70ede25eedd80497d9ecc5fc2f69c72c0fdf27f",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "89deac296b34a1163f9925a130658b764aef73d65dc9707a4fd4e119bdbfa5fb",
+      "reviewed_sha256": "692175b02a0def3bcc31f1ffe9510daf242fe71912eaedf3006c0611c6061b28",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "e7efbdc96e431d97099efe49c7eed17b870191ec772a1493e48ba3cab66d0791",
+      "reviewed_sha256": "795e78df4bc035467333ef59c292b61622c2e83f2f3cf8855c3163ed08b50141",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "0c1e890391f3d4362654d023ae7c3e05458cde68cd95bee4c68b30deb0005937",
+      "reviewed_sha256": "005a6976123eb0c0a8f7dcef15517676c7f40891664cbb6bf9a4d09e95ca9c17",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "6071d5d3326f5ecd63ab710b8cd79c614f42f9db734573a45617f6eecc50ddf9",
+      "reviewed_sha256": "0334df1889146ec3261f006689a12e4067c5caa50f88ae9c774379446027da13",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "a7f62428989a815d3b54711abc190ce19512247c29446a3adcd74c6aa4bd949f",
+      "reviewed_sha256": "00958b81d6355b629e7c4d63da9a95f1ed118e7f7b9f80337bbb9bbe462b2cb2",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "fd6f6ac371cbf44ac4cdff94a6cfa1490ffae730341166115f68ed7795fcd419",
+      "reviewed_sha256": "5f31837feb55c289af7e6feda12fe0f50256e9fd6835c83cb641190936db62bd",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "e5ecc7d752b74513cfce87e60f6b8cfdd296d3a8b721119e029a733c6b00251f",
+      "reviewed_sha256": "98d67ac1372442e364bb5cbb9f11ef030bcedba7679dcee4280220e4ce9461fa",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "ddeef4f050805a801fa2fe810bdc719a4857d317cc00af7d7a1abca57ec27672",
+      "reviewed_sha256": "a50e5bf90a9e0ae0b7a7a501e683607f8e8f0748f661ce00db2ba1052a19b254",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "53b7571d5fae416934ca8c89456708e3169ea86ac9d8c2a64d4822f3488b86fd",
+      "reviewed_sha256": "3f9c3c361cfcb9f93b9e433856f6c2866b4b7c5dea9716bd066b8757fd26357a",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "e56373fedd56bf605ff8339340f99036cebb09453d54f32b9addd4d9f45fa139",
+      "reviewed_sha256": "790c9536830db49403318b7efcc5b3cb8ab0a45030468d5ddea894ed26afd4c9",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "c009b397aaa1f75cff29b95ba2f370d84337f9fd09d4301977ef58d44a890ed0",
+      "reviewed_sha256": "8135792e1b252035b1237b8bc2e5fd0f1fb35d0766cc1fa2e649a1402fbb25d0",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "1b2ec83ce88e594e4bce7ae630367f4babbb88d333991371576a4c5a2ac159ad",
+      "reviewed_sha256": "cef3e4580b924d7009913f2c1ec423fb5c1b0efdd876b7992d78b602c8e17c1e",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "e1e09a2b5100303ea3ee82d2f24325eeab273587ef6dc193622c1f7cb2e9b01c",
+      "reviewed_sha256": "67cd4dd0412f04ba3b83670de97f67fcef5611c0e09711517a34b3d608d3758b",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "deef184fbf8ba0b72473094ddfddc9c23c155b9e772b6407f2f8a98d91452e84",
+      "reviewed_sha256": "92ce4059a660bc3be0bd82f953206419fe7650274cbcb0213a6b7586293e2977",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "511a49fa397263730eca97ca133bed8309e014aa4dc396a1faf5e1debbf66481",
+      "reviewed_sha256": "b73de56d89887b9d07a5881c6e28a2c4ea7a7fc4369c44772d57a7f88d17e65b",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/chapter-calculators.js": {
+      "previous_sha256": "867a6ef03e48d723999abc7813e751b498ff5ab45f7b17a5ec599e954e6fa331",
+      "reviewed_sha256": "e86c7af409e7f6632f280a663bc1ddab0db3aa2e8e5d9584243996b206d35916",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/chapter-packs/autograd-training.js": {
+      "previous_sha256": "d0bbb82c4011aa73acdb1a6b0a3caf623b465e4543ee8e18a358eb1d503d14e0",
+      "reviewed_sha256": "2f67342deec303572dbea72c6c3f52b154963661369fb47241c02f200b659d4d",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/chapter-packs/config-secrets.js": {
+      "previous_sha256": "d25fa30f6a7516ba401bb057d15dc5afe05032a3fcb6c9efce4d4602b1cd1de3",
+      "reviewed_sha256": "aa8d18b2bd0cca3eb76c3766ceae2e662453ee1732be62ac1a27eb55485fd4cd",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/chapter-packs/container-runtime.js": {
+      "previous_sha256": "59ea3472346c693103c87387e7986f45a74381c028a7e3da8847d717fa9c183c",
+      "reviewed_sha256": "2100ccf324f935e60e7b6bb22c6657c8104a94901443b4b237779a821cf39978",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/chapter-packs/data-pipeline.js": {
+      "previous_sha256": "2657c3ef61237cc8888f0259b2f1565961a7381bf9854e17ebb925eb70b4e7f1",
+      "reviewed_sha256": "9b131ea272d3ecfb8eff74e405b4c5611ac35b7b631c18f60a603562633d82f6",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/chapter-packs/ddp-code.js": {
+      "previous_sha256": "bc1505a653a52b904f7d4ee4453d91e79d886243decf191919e78f5521405d15",
+      "reviewed_sha256": "a7d21fc93267840f849c9d8e853b290becc7011f32c8bf6672fd7a03fb2e9150",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/chapter-packs/elasticity.js": {
+      "previous_sha256": "fa444dd2a84f195d6e9b38019f6ff98b00561159d49ff075304fd711528322c6",
+      "reviewed_sha256": "993e7c432a088824582ba3f8c4e53063208a936d0e6117f7aca0e153693d17ba",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/chapter-packs/gpu-scheduling.js": {
+      "previous_sha256": "4f45ece294bd03a191001f0449b0c8a1cf440c4c589b8541a6ae81149ec1242c",
+      "reviewed_sha256": "c8c659c1937fba129da9d72e966ee978187fb76f5350c48a16cf0c847f20262c",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/chapter-packs/iam-security.js": {
+      "previous_sha256": "f8c6b74c3132df42f2e342f77775ec27d8edb45d59c2e681d74d9fab594da3db",
+      "reviewed_sha256": "56b0adfd57e706e42372e02a9167928267c409c74015d057fbf57075eda38d5d",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/chapter-packs/incident.js": {
+      "previous_sha256": "137f82811a051496ed9c6cd6e0bd78a51d49590e0c979e710f5c90fd931e854b",
+      "reviewed_sha256": "06190c1e12bbebc0b5171be082697106cb0a0a8b4c0097fbf17daaafb461df6b",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/chapter-packs/k8s-storage.js": {
+      "previous_sha256": "66fa42a5b4bac1900d143565c6dfcb84184acbe605f21563f880e9b73419e2a8",
+      "reviewed_sha256": "c1a5de32e9f1ac60b8dda05f8aba6e455f93c1e5d6552417ecb15dc336e1a11a",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/chapter-packs/llm-gateway-routing.js": {
+      "previous_sha256": "eeddf849274e63df81d1f997d1abf36094bbb40b8a66de5b544cd5857742128d",
+      "reviewed_sha256": "e08a0c607f098d19db748681d85632d640c2986d85d851254570707249352824",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/chapter-packs/message-delivery.js": {
+      "previous_sha256": "f328c905db1a17b520d4e2ff2ccf4dba6f1d0abcc2b2a2e5cec2788c9992cd0e",
+      "reviewed_sha256": "c59f3731de1017edf2410a0ed49668359fb2940a1dcc09588b73bd1a3d15f9dc",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/chapter-packs/observability.js": {
+      "previous_sha256": "79a635526719c1ba9c5469eff7af859673b29bc779fd2095d22cb0ee7c5f821c",
+      "reviewed_sha256": "cf5ea79c2fa4ee823a94e9d70c2b5ce8590c22122511a1c705c4cb9f3fd71208",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/chapter-packs/operator-profiling.js": {
+      "previous_sha256": "8270639a1db8e8cd9c17af6ac21c549702dfd3ed1d697af44489210950217ec2",
+      "reviewed_sha256": "64620854f4acdda628128787ba065e2edafe5a37f6306effdb1856e673ec942a",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/chapter-packs/position-encoding.js": {
+      "previous_sha256": "4c6df8de3cac761185932357ad57b758857ded122ee31ac9775b76cc55de4c5d",
+      "reviewed_sha256": "4d77897a7c1deb0706d8f634d14311175761340826eab46885510c9b05fab66f",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/chapter-packs/production-readiness.js": {
+      "previous_sha256": "efadd19df6e23bc8bc71db78f460b6b68fb58e36748d336cfb762ffa0bcd0ff0",
+      "reviewed_sha256": "804c4258d43415db7ef5026fd7acf3d9bebc8f65a0e4513b7da8e6641c3def81",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/chapter-packs/speculative-decoding.js": {
+      "previous_sha256": "e2aaf59286a46dd06c55f75d7163184ee59974643ad535d6c23a29ae1081c7d2",
+      "reviewed_sha256": "b4e9592e9c96ff86ccd0ebf8cc9a9745a5b43a06c92aff76652cd42551852598",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/chapter-packs/terraform-state.js": {
+      "previous_sha256": "e8a03fc245983d45ef5de46a10c5e6de018b224c33b4087ada76949428d49658",
+      "reviewed_sha256": "c17db059d35e2390ec0280d57c2918278bf18bd0843ff932ab51b4ed927c768b",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/collection-workbench.js": {
+      "previous_sha256": "07ea35e9f450d2f1ff49b01fa4c0a8fded6ffad6404eae46f74b2eb0e4b22614",
+      "reviewed_sha256": "66c89f3726cf8ba3884a7a21f08082e6ccab9cbd7d78c15bd71b6bc303b44965",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/courses/course-data.js": {
+      "previous_sha256": "fc02049973f765519dff40a5fabcb84de3c85e0f06d063c9911691ef0ba7363b",
+      "reviewed_sha256": "bada89b25bc421d399ed418c056374656fd9afe5c74b500d92cac74ecefb7bfa",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/courses/player.js": {
+      "previous_sha256": "b665e9118826de20f4461096068b0ac9e3527f775b2aa4a763f7e3a6479a60a2",
+      "reviewed_sha256": "88f1f3f48c09f2793bd29065f257ade058cfb317a7e1a5ad2f9158045df77ab0",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/glossary-data.js": {
+      "previous_sha256": "25ea3d9ecd8a1bcc65dc6ff72bea9f03ad872e3feb8dec603301396eb4a9107d",
+      "reviewed_sha256": "7d847ca9ef5a414d2a40234c123b7beed50b97ed93ebf1d7b29460606f715ab3",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/i18n-en-ui.js": {
+      "previous_sha256": "fe1940e8587959f2fefad8554cee79bec7f302b9aaf299b8e10267ee4406f50c",
+      "reviewed_sha256": "d86d1d3ebd1afa668f750cac2c10adc16c42cdbeb6f25e4349769c70f555c99d",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/index.html": {
+      "previous_sha256": "15b4858e9b48a2880deb2acd594a6bee6c26b206740202daa8a4f841a2375d81",
+      "reviewed_sha256": "10e98b0250fbfa155095990acbd438859b91c30a221cd96fff7790beede651b7",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/interview-bank-data.js": {
+      "previous_sha256": "836689e9ddbb818642d6c818ea13f027404da233e221b064c98dc438fd1b3c83",
+      "reviewed_sha256": "9660f686ae87a59b7ccc08c29881ea624abb7cd5b4b609771e2424e27ae21944",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "37fbb8125a910e7f3ed4e11f0def68426a56081b57b840f53639a28f0d495494",
+      "reviewed_sha256": "c6405f04d7cdb929eefeb2a16dff868434bc80e0334fd912860874f85c24629d",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "0242784467eb077ddf0dabbba44a07232c4f8359b54ddbb180309ebb4e195ae2",
+      "reviewed_sha256": "d3665063934a183ef70d7621634b6df99341ef4938e05c952d562cbc6699f784",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "1510e3f77dadcdeb7c18156f63f5dd2d6905d2a0de3e2e84199818e102a1c3b8",
+      "reviewed_sha256": "730cd94ed98c0803e0195af38471ad6c3aeb75989b6e2b35f223b24bfc2c734b",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "de84126932efed5f8c808af7f7d31524dea560db6d6b2624771398c11258eed0",
+      "reviewed_sha256": "cfa205431d012a84429150710f9f91d4eb0d6c606345e66b89c434783d6bdfe7",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "7596caeb15ee68e1a9286f4f2fe7eaadebb5d9d83247a4b7e82b3b178f913884",
+      "reviewed_sha256": "0b9afbce2528a81aa40443fb76a6f58fe9c31bc44961dfe08ef91c1114eddc9a",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "e721f8ac784757570782bc772da900d9b0c5851b18ecd2cbf18d665ad28dbdfe",
+      "reviewed_sha256": "92a827d6a9ffd0dbfa500571a7c278933ae2d967a082a25834206388940efc9a",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "a66f9e1bba38af708317dc68f495578d2f97b64a1f356bddaddc6d1a8ee888f7",
+      "reviewed_sha256": "91b24519c3227fcdfcbd7f7e3775b6676878e86367cf76981c7a8b0f0e4005b9",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "3ec035f284034848d1e037b24191b261974d1bd88999a9c6e0de83617f0e98e7",
+      "reviewed_sha256": "e5898ae1e97d428f6bb4df4a3c75a1d86cd10cd894f332822d085eba65a8b9a0",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "8d54a3933058beb11499fd5009c3a7419f2455f21ddc12669c2239aa0eb3f9c3",
+      "reviewed_sha256": "f043c6312db9022c29e8c23d67db2cec72c9e0c11e2c36314860d6ba854d2f21",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "45e71c1b789d1b6c7c6f0c6b2e8e1fac37744364ff826632875c1113268b2efc",
+      "reviewed_sha256": "b7cc9f1692a290d066326e168ec92043cf8890ce8f6b95b16a4ddaf63e51a9dd",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "7f16afe9df447880e48459fdc987bb7eaee46bc0a6cb978a4c665e7239c995f3",
+      "reviewed_sha256": "a5194ac71819da83b27c334aedb7c79a11183588b1e38f26eca6c1d7193c522b",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "5a8e471d8207aecfaa6969a57e379eb9abbd52d029fee21168b2aab59b504204",
+      "reviewed_sha256": "0ff95a8e6c0e6747ab672a5498f78f3fd303aa96ad914d638b7279d722faa9a7",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "3b948f421b8785b4bf9c6d3f509e0c858975b409733096f4733a2dbe7d72ee6d",
+      "reviewed_sha256": "c3f3d36f2816dfb72764c0fdfe9be37e3267a8a2ccf28d6d6d7bb96b5641002c",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "8ff6dac15f957c747c2127d65d59440dd62dd58973954c9af255638d719533ab",
+      "reviewed_sha256": "852f9551d6e27dd36a709b76b1cbdd7a73edf1d614eec8547a5b0ca084aef323",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "53d0ab6abffae5d6d8e0c58b58565ba8f21b2237bfaae8355388f9f0375e2ec7",
+      "reviewed_sha256": "fd5a88da9f9cddd2a845b61ecaedaaf2b6596e402f2f6edbddffae30f7e6a05c",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "b8430c265f40c46e839a61b05d5764a42944d38453b1004b68737e0ec953baf2",
+      "reviewed_sha256": "efebbbdabe275c64784aa473a246de3653bc3d8b50ae5bd3314c0959a92ec4d9",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "27a27dba957141187eb7985a12082852facfcb82c1b2ec9e54ed7c0e1b1aa76e",
+      "reviewed_sha256": "aa0e72b6ede81ff47c7a92cfae63baeabb72a55cb5022c077f1bc03cf1063ad0",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "9e534d49e201aaa2a379c5666d0d55de7b9664b45733662e2f4a8ff468e2dcac",
+      "reviewed_sha256": "cef6fa1e8cf17b6eee2c0c739670038becaffa31ec194438e5b90ec047fa214d",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "c433998e423d762940f2d9fbc8b89dad734f375c003b50645129e5717b689dc8",
+      "reviewed_sha256": "e902bf559c0883684108288d53509f9485e991c019e07c3ed48348f0d58dc21f",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "1a640860251f7f611da717b0bb05aee7d6971184e3a372129ecf725e943ea72a",
+      "reviewed_sha256": "78ba581910520493a6b48f94a8fd4a4955a80e5eac5d6680a4071f1d3038a08e",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "ff9e81641fdad8932e51c4605385677c80ee98c8298169fc2b7cc2b646662859",
+      "reviewed_sha256": "730145bac66c5608489008d42d0a1b0eb9eab0192573ce16cb7823e982d741f9",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "1f6d005c91b1baf4c02f32dc6a83bf3c64accfc4cbe1ede860ed1f6986b11181",
+      "reviewed_sha256": "4485ef9ff9e4d9b91a29e75d1fa56be1ae7a48d15be9d106bf0129fa0d66c804",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "d2b6aac359a20e7ca124975a8f61efbf78677bb27a961df88e2f0855498c658e",
+      "reviewed_sha256": "b7adb788762e608f2564bd5289a2741c443b18c82f07a303482bdaaded22e8ab",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "b81a5effbcc627376d2f0b6975a2e22fef24bbd619c086e3034ba15646496034",
+      "reviewed_sha256": "9910a813b29a870654487d99583674a6fbb0d60d48b29516db6dc77b21a47c1d",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "adcd933c1c741bcc4887a7fc2c110d586884da6521e8e9158658510596351db4",
+      "reviewed_sha256": "39b49eda0e7e903fb04fa8f172579d58ccc01531e78b7715914b9a4b9ffb97d0",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "c2c4ab499239784624d7238ef7fc8aa523ab0011bb414d69df3057bf556c6ac9",
+      "reviewed_sha256": "4f434bd15a1f06158b143e89116f24aef1cc179f1707b7fd55b3c7e598f0a17b",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "50fd24512f5bcaee581de48d5332470d8456cb59792c1c98ff7fb4dab291b1f7",
+      "reviewed_sha256": "56cc279da37adda9690611b40fbc77148fa55ba736fef6b0a3dea48df4d656de",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "9a93c77a01ecd8ad432a8b5fbb541ced3611dc32b198e3bc126cea5c5884dba4",
+      "reviewed_sha256": "b2d16493a7ae21ce79f7ae32d2bd4cfcf916d5a86b2ea35fcbdf774633d446da",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "67107da244932e47a3266e7f18230ddd56c3fc900dfbd6649691e38285fbc39a",
+      "reviewed_sha256": "90c6d043dc24664f230c717956885ead958a5d5b7173936f6b97b0d0b8ce8e1f",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "300be28016989b136975330369350f26cd950c0d8375fb1d7fa6bee49dce7538",
+      "reviewed_sha256": "5eb3a91d641a36cb9caadef8026077913d81881247afe6233086378cb10b0aef",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "842d96c3fae7aea1c1df565dfc5696f719a70baeddf3257be7e717f1b2ccaf36",
+      "reviewed_sha256": "74a8bfd760351957efb4db9c11582a567d4817659efee027f5a29f7b1eea655f",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "3c420ea71f32f9ea54cb6304473fab1c11c6a63f65b42944a124752dfb530726",
+      "reviewed_sha256": "58cfafa73e5186537ede8d80e62bf7c4580c885ab60b9b4a1b4c35bb844364de",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "1130b16b137720baa02a4e628f6572be43ade448a197eae43e5759834ee662ac",
+      "reviewed_sha256": "7a4cf52cbeca43f2304114b890ab162125e445a1de24534179136d3ac58d37a2",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "ab309c58b580203b1398da6665911dda7602188ea68c6200a7e6043c75976e9d",
+      "reviewed_sha256": "05f5dfae252f76b706a9b79f0b738a133697a558aabc92e47de054529c8368fa",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "c9c4a543f83d6936dd8ea2ff4f153c37d7709f30c678aa5393f2efa30643a6a5",
+      "reviewed_sha256": "59dd41236327b5b1d8d2c21962e4847743b57b5b6fce8a81a73502bc58d646c5",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "2b28b0b54943270364af83f9b5ce37a6b09fc93b8a34ca46573c79d5ea215755",
+      "reviewed_sha256": "58717f309e980f18ee94770daeb98cb7cd62a65bae4ff85e104f2e63c354fba3",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "278d660f9d4057adb40bc82545ef1c2b1ecda3bd3ad0865a3da5ae3671741826",
+      "reviewed_sha256": "e9f68191ae5c67b005ab5e9f0cc201d6649d0ca8067282eddc460689663cc6a3",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "6907ceb5056db565288145f9528b4289eea56e23bb4e1ef3a02d824867da691c",
+      "reviewed_sha256": "2c036e649707f58aae1a75a5b8276abcdc5cdc165a81b0e9f003c8aff23a9dba",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "a5f839b9921e1abf33247794d53a18eb43fe7b88f05cc8ed067f8c938fb35a0b",
+      "reviewed_sha256": "bd54df2ca555aa6b42d59d0074e29715dca351bfa2a6a4585b5d65424ebcfb36",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "4ce2a78d5fda4404734c39a8004b97441bce63e6450b3fd0c2869ad7d43cee70",
+      "reviewed_sha256": "df1d1b108d8d2bb85d544fc654ae67cc77dcab51173e91d77ebbcb4df691fab2",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "dbf5b743a9bdb68c0796b23301d6be50a426c7f9b9c5ebd2510d260dccfb17a3",
+      "reviewed_sha256": "197a90dfad677b129136b2f8f59a0fe642615c4116f8c236a924d7962f3c2be3",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "85e98e6488d94166cdc02b0f48efb8162aaedcef823ed9f3c8aa0e8f24334401",
+      "reviewed_sha256": "29a27eb6c21e211313665e821cb59ebed2ac717a3967c0e90408e192c0c07ab7",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "d7e0e6ec03a37d7fe18c4c1fd637095edf9f2e3679d176a4e66813f1f71e5877",
+      "reviewed_sha256": "28326f259a1cfa01c424da67ed3a71d4cbfe6fba731122d6a9f4cc964d18a6bc",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "6ce54f29094b27ac833e7d9c76177d75e8317d2a4be46e249e820000a017f76f",
+      "reviewed_sha256": "9b2ca536339a34c2a9a17d0eca145a64dbf349ef536b2a7f52440b36a4f55139",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "scripts/check-chapter-packs-perf.cjs": {
+      "previous_sha256": "d09076c643296a619d0ae93e5c075c621a24725471ccd1153b0fc38540601e7b",
+      "reviewed_sha256": "5d34cc5df66c45a20b4472dfbcd5cfb6d4e35a265c28b5dec7f1a4c4a27a1a9d",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "scripts/render-pages.cjs": {
+      "previous_sha256": "9470f7530f977b539798b835ec13b0307114ffb2391a252045b3f8f3a79b318f",
+      "reviewed_sha256": "6f759792aeed5c88a54d1df1493d16e481f5800fe266848b7c21d688d3686bf9",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "src/chapter-companion-source.json": {
+      "previous_sha256": "1d2578ff853b65e3ba8bb91657ae0d5f070acd01dc84c04c04b8d38882bf98be",
+      "reviewed_sha256": "393f12a48b5225553a3ef3603e63ba0044515e70aba5786ba107fb7b63c63fd6",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "src/course/course-data.js": {
+      "previous_sha256": "fc02049973f765519dff40a5fabcb84de3c85e0f06d063c9911691ef0ba7363b",
+      "reviewed_sha256": "bada89b25bc421d399ed418c056374656fd9afe5c74b500d92cac74ecefb7bfa",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    },
+    "src/course/player.js": {
+      "previous_sha256": "b665e9118826de20f4461096068b0ac9e3527f775b2aa4a763f7e3a6479a60a2",
+      "reviewed_sha256": "88f1f3f48c09f2793bd29065f257ade058cfb317a7e1a5ad2f9158045df77ab0",
+      "scope": "Plain-Chinese big-picture architecture maps and section readability enhancement."
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": [
+          [
+            "sched-ext-hugepages",
+            "当通用 CFS/EEVDF 配额调度在多 Chiplet 大内存机器上遭遇跨簇缓存失效时，进入 sched_ext BPF 专属队列与大页治理。"
+          ]
+        ]
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "sched-ext-hugepages",
+        "prereq": "先掌握 P0.1 Linux 进程与 CPU 配额、P0.2 虚拟内存与 OOM 账本，以及 P0.5 CPU 多级缓存与 NUMA 拓扑。",
+        "required": [
+          [
+            "cpu-cache-numa-cxl",
+            "理解多级缓存行与 NUMA 拓扑延迟后，深入四级页表 STLB 覆盖半径、2MiB/1GiB 预留大页与 Linux sched_ext 末级缓存亲和 BPF 调度。"
+          ],
+          [
+            "virtual-memory-oom",
+            "在标准 4KiB 按需缺页与 OOM 账本之上，治理透明大页（THP）同步内存规整引发的尾延迟尖峰。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cpo-ocs-liquid-power",
+        "prereq": "先掌握 C2.4 超节点互连与智算中心（NVLink 机柜背板、RoCE 胖树与液冷基础）。",
+        "required": [
+          [
+            "nvlink-rdma-fabric",
+            "掌握超节点铜缆背板、RoCEv2 胖树与基础液冷账本后，进一步拆解 1.6T CPO 硅光引擎、MEMS OCS 光电路交换与 120 kW 机柜同步功率脉冲治理。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": [
+          [
+            "serverless-wal-pageserver",
+            "对比共享无状态主从复制与新一代云原生“WAL 即数据库 + 多版本 Pageserver”存算分离架构及秒级克隆分支。"
+          ]
+        ]
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-wal-pageserver",
+        "prereq": "先掌握 C3.6 LSM-Tree 与列式存储引擎、C3.4 存储备份与时间点恢复（PITR），以及 C3.5 主从复制与故障切换。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解不可变分层归并存储结构后，拆解 Pageserver 基于 LSN 时间轴的 Image/Delta 多版本页物化引擎。"
+          ],
+          [
+            "storage-recovery",
+            "将传统全量备份加 WAL 时间点恢复演进为“日志即数据库”的无状态计算分离与 O(1) 秒级写时复制分支。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cilium-ebpf-cell-architecture",
+        "prereq": "先掌握 C4.5 Kubernetes 网络与 Service/CNI 机制，以及 C2.5 io_uring 与 eBPF 内核可编程数据面。",
+        "required": [
+          [
+            "k8s-networking",
+            "看清 Pod CNI 与 ClusterIP iptables 转发瓶颈后，升级至 Cilium eBPF connect() 原地翻译、Maglev 素数环与无 Sidecar 分层网格。"
+          ],
+          [
+            "io-uring-ebpf",
+            "将 eBPF 验证器、XDP 与套接字钩子原语落地到万级微服务负载均衡与 C(64,4) 混洗分片爆炸半径隔离。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": [
+          [
+            "cilium-ebpf-cell-architecture",
+            "跨可用区架构仍可能因控制面毒丸全局覆灭，延伸学习单元化密封架构（Cells）与组合数学混洗分片（Shuffle Sharding）。"
+          ]
+        ]
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": [
+          [
+            "mla-dualpipe-kv-pool",
+            "在跨机专家并行 All-to-All 通信瓶颈之上，引入 DualPipe 双向对称微批重叠与 MLA 低秩潜注意力协同加速。"
+          ]
+        ]
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mla-dualpipe-kv-pool",
+        "prereq": "先掌握 A1.9 FlashAttention 与 IO 复杂度、A3.8 MoE 专家路由，以及 A3.18 多租户推理网关与前缀亲和路由。",
+        "required": [
+          [
+            "flash-attention-io",
+            "在分块在线 Softmax IO 优化之上，用 MLA 低秩潜投影、矩阵吸收与解耦 RoPE 将长上下文 KV 显存再压缩 56.89 倍。"
+          ],
+          [
+            "llm-gateway-routing",
+            "将网关层前缀亲和路由下沉至跨机 RDMA 全局 DRAM/NVMe KV 记忆池，并用 DualPipe 双向流水掩盖 MoE 跨机通信。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "multimodal-computer-use-cascades",
+        "prereq": "先掌握 G13 多智能体窄契约与浏览器沙箱，以及 G7 智能体任务评估与独立产物验收。",
+        "required": [
+          [
+            "subagent-browser-harness",
+            "在单向分仓浏览器沙箱与宿主事实核验底座之上，构建无障碍树 Set-of-Mark 视觉锚定与 180 ms 界面静默防竞态屏障。"
+          ],
+          [
+            "agent-evaluation",
+            "将离线确定性评分器前移至运行时在线门禁，驱动高性价比的大小模型级联路由（省 71% 成本）与时间旅行轨迹回放。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "sched-ext-hugepages",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "cpo-ocs-liquid-power",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search",
+            "serverless-wal-pageserver"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "cilium-ebpf-cell-architecture",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing",
+            "mla-dualpipe-kv-pool"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness",
+            "multimodal-computer-use-cascades"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 105,
+    "reader_mastery_claims_added": 0,
+    "body_baseline_commit": "e690d9cad76274d3496af1c6b711178f5af9fb63",
+    "changed_bodies": [],
+    "changed_titles": {},
+    "new_chapters": [
+      "sched-ext-hugepages",
+      "cpo-ocs-liquid-power",
+      "serverless-wal-pageserver",
+      "cilium-ebpf-cell-architecture",
+      "mla-dualpipe-kv-pool",
+      "multimodal-computer-use-cascades"
+    ],
+    "added_code_blocks": {},
+    "revised_code_blocks": {}
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "reviewed_on": "2026-12-08",
+  "base_source_commit": "e690d9cad76274d3496af1c6b711178f5af9fb63",
+  "status": "reviewed",
+  "historical_eight_hour_counts_unchanged": true,
+  "preserved_previous_records": {
+    "docs/CONTENT_BATCH2_SYSTEMS_AI_AGENT_2026-12-02.json": "6d2de1b58446d09c20ddf3902ef92a35b650c370a431f855b87e02dba8ec0812"
+  },
+  "new_chapter_reviews": [
+    {
+      "id": "cpo-ocs-liquid-power",
+      "module": "network",
+      "title": "硅光互连与百千瓦机柜底座：CPO 共封装光学、OCS 光交换拓扑与液冷供电协同",
+      "track": "cloud",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-12-08",
+      "review_scope": "Six Wave 64 Six-Layer Frontier Infrastructure chapters (cpo-ocs-liquid-power, sched-ext-hugepages, serverless-wal-pageserver, cilium-ebpf-cell-architecture, mla-dualpipe-kv-pool, multimodal-computer-use-cascades) expanding the curriculum past the 100-chapter milestone to 105 canonical chapters.",
+      "observation": "Verified against deterministic Python 3 stdlib labs (frontier_systems_lab.py, frontier_ai_agent_lab.py): 1.6T CPO 10.08 kW savings & 134.5 L/min cold-plate cooling, 2MiB HugeTLB 512x STLB reach & sched_ext LLC DSQ, Safekeeper 64x WAL network reduction & 14ms LSN branching, Cilium eBPF Maglev 40x lookup & C(64,4)=635,376 Shuffle Sharding, MLA 56.89x KV compression + DualPipe 8.57% bubble + RDMA KV Pool, and SoM 3.21x vision grounding + Verifier Cascade 71% cost reduction.",
+      "reviewed_content_sha256": "764506fa79d26fde9c5e21e5e150a8c7a15cdfcfb80ddc147d8b2e71db475b67"
+    },
+    {
+      "id": "sched-ext-hugepages",
+      "module": "foundation",
+      "title": "可编程内核调度与大页内存架构：sched_ext BPF 调度器、2MB/1GB 大页与 THP 抖动治理",
+      "track": "cloud",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-12-08",
+      "review_scope": "Six Wave 64 Six-Layer Frontier Infrastructure chapters (cpo-ocs-liquid-power, sched-ext-hugepages, serverless-wal-pageserver, cilium-ebpf-cell-architecture, mla-dualpipe-kv-pool, multimodal-computer-use-cascades) expanding the curriculum past the 100-chapter milestone to 105 canonical chapters.",
+      "observation": "Verified against deterministic Python 3 stdlib labs (frontier_systems_lab.py, frontier_ai_agent_lab.py): 1.6T CPO 10.08 kW savings & 134.5 L/min cold-plate cooling, 2MiB HugeTLB 512x STLB reach & sched_ext LLC DSQ, Safekeeper 64x WAL network reduction & 14ms LSN branching, Cilium eBPF Maglev 40x lookup & C(64,4)=635,376 Shuffle Sharding, MLA 56.89x KV compression + DualPipe 8.57% bubble + RDMA KV Pool, and SoM 3.21x vision grounding + Verifier Cascade 71% cost reduction.",
+      "reviewed_content_sha256": "e04cbdbe5064dc6f73631a82def7a98b634758b97acb7f89f046eccda149ebb8"
+    },
+    {
+      "id": "serverless-wal-pageserver",
+      "module": "cloud-data",
+      "title": "存算分离云原生数据库内核：WAL 日志即数据库、Pageserver 多版本页重构与秒级分支克隆",
+      "track": "cloud",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-12-08",
+      "review_scope": "Six Wave 64 Six-Layer Frontier Infrastructure chapters (cpo-ocs-liquid-power, sched-ext-hugepages, serverless-wal-pageserver, cilium-ebpf-cell-architecture, mla-dualpipe-kv-pool, multimodal-computer-use-cascades) expanding the curriculum past the 100-chapter milestone to 105 canonical chapters.",
+      "observation": "Verified against deterministic Python 3 stdlib labs (frontier_systems_lab.py, frontier_ai_agent_lab.py): 1.6T CPO 10.08 kW savings & 134.5 L/min cold-plate cooling, 2MiB HugeTLB 512x STLB reach & sched_ext LLC DSQ, Safekeeper 64x WAL network reduction & 14ms LSN branching, Cilium eBPF Maglev 40x lookup & C(64,4)=635,376 Shuffle Sharding, MLA 56.89x KV compression + DualPipe 8.57% bubble + RDMA KV Pool, and SoM 3.21x vision grounding + Verifier Cascade 71% cost reduction.",
+      "reviewed_content_sha256": "77e713f40db41836f64208c039c41b3096d690f83499f3df4988437d5f247f7b"
+    },
+    {
+      "id": "cilium-ebpf-cell-architecture",
+      "module": "native",
+      "title": "无 Sidecar 服务网格与单元化爆炸半径隔离：Cilium eBPF 数据面、Maglev 一致性哈希与 Cell 容灾",
+      "track": "cloud",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-12-08",
+      "review_scope": "Six Wave 64 Six-Layer Frontier Infrastructure chapters (cpo-ocs-liquid-power, sched-ext-hugepages, serverless-wal-pageserver, cilium-ebpf-cell-architecture, mla-dualpipe-kv-pool, multimodal-computer-use-cascades) expanding the curriculum past the 100-chapter milestone to 105 canonical chapters.",
+      "observation": "Verified against deterministic Python 3 stdlib labs (frontier_systems_lab.py, frontier_ai_agent_lab.py): 1.6T CPO 10.08 kW savings & 134.5 L/min cold-plate cooling, 2MiB HugeTLB 512x STLB reach & sched_ext LLC DSQ, Safekeeper 64x WAL network reduction & 14ms LSN branching, Cilium eBPF Maglev 40x lookup & C(64,4)=635,376 Shuffle Sharding, MLA 56.89x KV compression + DualPipe 8.57% bubble + RDMA KV Pool, and SoM 3.21x vision grounding + Verifier Cascade 71% cost reduction.",
+      "reviewed_content_sha256": "83caa0703615cb6cad07764645365b198cdc8e4a2c5105a9c57521292580a431"
+    },
+    {
+      "id": "mla-dualpipe-kv-pool",
+      "module": "platform",
+      "title": "低秩潜空间注意力与跨机 KV 缓存池：MLA 键值压缩、DualPipe 双向重叠与 RDMA 远端记忆层",
+      "track": "ai",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-12-08",
+      "review_scope": "Six Wave 64 Six-Layer Frontier Infrastructure chapters (cpo-ocs-liquid-power, sched-ext-hugepages, serverless-wal-pageserver, cilium-ebpf-cell-architecture, mla-dualpipe-kv-pool, multimodal-computer-use-cascades) expanding the curriculum past the 100-chapter milestone to 105 canonical chapters.",
+      "observation": "Verified against deterministic Python 3 stdlib labs (frontier_systems_lab.py, frontier_ai_agent_lab.py): 1.6T CPO 10.08 kW savings & 134.5 L/min cold-plate cooling, 2MiB HugeTLB 512x STLB reach & sched_ext LLC DSQ, Safekeeper 64x WAL network reduction & 14ms LSN branching, Cilium eBPF Maglev 40x lookup & C(64,4)=635,376 Shuffle Sharding, MLA 56.89x KV compression + DualPipe 8.57% bubble + RDMA KV Pool, and SoM 3.21x vision grounding + Verifier Cascade 71% cost reduction.",
+      "reviewed_content_sha256": "687b4b001a966795f25ed3e8ca959984cc068f0f50fd83adc9ce51c6fa6ea825"
+    },
+    {
+      "id": "multimodal-computer-use-cascades",
+      "module": "agent",
+      "title": "多模态计算机操控与模型级联路由：GUI 视觉坐标锚定、确定性轨迹回放与置信度成本级联",
+      "track": "agent",
+      "review": "new_teaching_unit",
+      "reviewed_at": "2026-12-08",
+      "review_scope": "Six Wave 64 Six-Layer Frontier Infrastructure chapters (cpo-ocs-liquid-power, sched-ext-hugepages, serverless-wal-pageserver, cilium-ebpf-cell-architecture, mla-dualpipe-kv-pool, multimodal-computer-use-cascades) expanding the curriculum past the 100-chapter milestone to 105 canonical chapters.",
+      "observation": "Verified against deterministic Python 3 stdlib labs (frontier_systems_lab.py, frontier_ai_agent_lab.py): 1.6T CPO 10.08 kW savings & 134.5 L/min cold-plate cooling, 2MiB HugeTLB 512x STLB reach & sched_ext LLC DSQ, Safekeeper 64x WAL network reduction & 14ms LSN branching, Cilium eBPF Maglev 40x lookup & C(64,4)=635,376 Shuffle Sharding, MLA 56.89x KV compression + DualPipe 8.57% bubble + RDMA KV Pool, and SoM 3.21x vision grounding + Verifier Cascade 71% cost reduction.",
+      "reviewed_content_sha256": "9f866f2c198e28dda0036e5700eaf2b639e10734f7ee15e8fddc875618e2dddd"
+    }
+  ],
+  "new_concept_reviews": [
+    {
+      "id": "cpo-ocs-liquid-power",
+      "reviewed_at": "2026-12-08",
+      "scope": "Three staged concept relationships precede each Wave 64 Frontier chapter; body explains the same physical/kernel/storage/cloud/AI/agent objects, invariants and verification boundaries.",
+      "observation": "Each declared term is introduced in sequence; prior 99 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "34e2ef265aed64c5d7660ad803ae2f69cd63e41d0acdb8bba2b95e4a038c7f16"
+    },
+    {
+      "id": "sched-ext-hugepages",
+      "reviewed_at": "2026-12-08",
+      "scope": "Three staged concept relationships precede each Wave 64 Frontier chapter; body explains the same physical/kernel/storage/cloud/AI/agent objects, invariants and verification boundaries.",
+      "observation": "Each declared term is introduced in sequence; prior 99 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "9f66d18ac6ba609e5067705de4f318e867dab3fe6aa2ace4b745d202a0c1a5b6"
+    },
+    {
+      "id": "serverless-wal-pageserver",
+      "reviewed_at": "2026-12-08",
+      "scope": "Three staged concept relationships precede each Wave 64 Frontier chapter; body explains the same physical/kernel/storage/cloud/AI/agent objects, invariants and verification boundaries.",
+      "observation": "Each declared term is introduced in sequence; prior 99 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "e36e24d685c6b493e90fffaf59810b05ad40ccabf03ab3e7b78ffdba58c6b044"
+    },
+    {
+      "id": "cilium-ebpf-cell-architecture",
+      "reviewed_at": "2026-12-08",
+      "scope": "Three staged concept relationships precede each Wave 64 Frontier chapter; body explains the same physical/kernel/storage/cloud/AI/agent objects, invariants and verification boundaries.",
+      "observation": "Each declared term is introduced in sequence; prior 99 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "03d0b834c8e612dc808b7632b849907b78a511b7b09014ea0b725464fbae4a91"
+    },
+    {
+      "id": "mla-dualpipe-kv-pool",
+      "reviewed_at": "2026-12-08",
+      "scope": "Three staged concept relationships precede each Wave 64 Frontier chapter; body explains the same physical/kernel/storage/cloud/AI/agent objects, invariants and verification boundaries.",
+      "observation": "Each declared term is introduced in sequence; prior 99 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "c0b43caae74a9b49343a348e200f2ce8cabd97c6553ee6de048fd362ebe09863"
+    },
+    {
+      "id": "multimodal-computer-use-cascades",
+      "reviewed_at": "2026-12-08",
+      "scope": "Three staged concept relationships precede each Wave 64 Frontier chapter; body explains the same physical/kernel/storage/cloud/AI/agent objects, invariants and verification boundaries.",
+      "observation": "Each declared term is introduced in sequence; prior 99 concept paths remain byte-for-byte unchanged.",
+      "reviewed_path_sha256": "89ee1f3408737bef41c742cda652180db2ac2eee42faa1c46268adf37cf7ddbf"
+    }
+  ],
+  "knowledge_revisions": [],
+  "body_revisions": [],
+  "revised_teaching_units": []
+}

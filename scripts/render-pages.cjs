@@ -24,7 +24,7 @@ const shell=fs.readFileSync(path.join(root,'src/page-shell.html'),'utf8');
 const scripts=[...shell.matchAll(/<script defer src="([^"]+)"/g)].map(m=>m[1]);
 // Match the preserved HTML to the exact canonical reading implementation. Exclude
 // the generated token itself so repeated builds do not change it recursively.
-const versionInputs=['src/page-shell.html','src/chapter-companion-source.json','scripts/build-chapter-packs.cjs','scripts/render-pages.cjs','dist/reader-figures.js','dist/i18n-en-ui.js',...['build.cjs','search-data.cjs','reader-bootstrap.js','reader-glue.js','reader-startup.js'].map(f=>'scripts/article-reader/'+f),...scripts.filter(f=>f!=='static-reading-version.js').map(f=>'dist/'+f)];
+const versionInputs=['src/page-shell.html','src/chapter-companion-source.json','scripts/build-chapter-packs.cjs','scripts/render-pages.cjs','dist/reader-figures.js','dist/i18n-en-ui.js','dist/glossary-data.js','dist/collection-workbench.js','dist/chapter-calculators.js',...['build.cjs','search-data.cjs','reader-bootstrap.js','reader-glue.js','reader-startup.js'].map(f=>'scripts/article-reader/'+f),...scripts.filter(f=>f!=='static-reading-version.js').map(f=>'dist/'+f)];
 const staticVersion=require('crypto').createHash('sha256');
 for(const file of versionInputs)staticVersion.update(file+'\0').update(fs.readFileSync(path.join(root,file)));
 const staticReadingVersion=staticVersion.digest('hex');
@@ -48,7 +48,7 @@ const document={title:'',documentElement:{classList:{toggle:noop}},addEventListe
 const context={document,window:{addEventListener:noop,scrollTo:noop},location:{pathname:'/',search:'',hash:'',replace:noop},history:{},localStorage:{getItem:()=>null},URLSearchParams,requestAnimationFrame:noop,IntersectionObserver:class{observe(){}disconnect(){}}};
 vm.createContext(context);
 for(const file of scripts)vm.runInContext(fs.readFileSync(path.join(dist,file),'utf8'),context,{filename:file});
-const data=vm.runInContext('({articles,modules,sources,trackDefinitions,publicSiteOrigin,interviewUnits,learningProfiles})',context);
+const data=vm.runInContext('({articles,modules,sources,trackDefinitions,publicSiteOrigin,interviewUnits,learningProfiles,packManifest:typeof infraChapterPackManifest==="object"?infraChapterPackManifest:null})',context);
 const reader=require('./article-reader/build.cjs').buildReader({context,staticReadingVersion,root,assetDirectory:path.join(dist,'reader-assets'),assetPublicPath:'/reader-assets/'});
 // Keep practice links in the selected course before the full runtime loads.
 function restoreInitialPracticeRole(roles,fieldTracks,gateRunsByRole,restoreConceptReturn){
@@ -103,12 +103,12 @@ const lastModified=route=>{
 };
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const pageDescriptions={
- '/':'InfraAtlas 六层全栈计算机系统、AI Data、大模型训推强化与智能体基础设施双语开源指南：共 99 章 838 节，含 126 幕 16:9 配音动画剧场、99 台双层推演沙盘与 199 项可复现实验。',
+ '/':`InfraAtlas 六层全栈计算机系统、AI Data、大模型训推强化与智能体基础设施双语开源指南：共 105 章 886 节，含 132 幕 16:9 配音动画剧场、105 台双层推演沙盘与 202 项可复现实验。`,
  '/start/':'学习入口已合并到首页，旧链接继续提供首页、六层全栈大纲与岗位路线入口。',
- '/outline/':'按六层全栈知识体系（硬件互连、系统内核、存储与 AI Data、云原生可靠性、大模型训推强化、智能体系统）展开全部 99 章 838 节知识地图、先修关系与中英双语目录。',
- '/interview/':'110 道计算机系统、云原生 SRE、大模型训推强化与智能体基础设施高频系统设计面试题库：含 60 秒双语表达卡、盲测闪卡与 7 个限时模拟工作台。',
+ '/outline/':'按六层全栈知识体系（硬件互连、系统内核、存储与 AI Data、云原生可靠性、大模型训推强化、智能体系统）展开全部 105 章 886 节知识地图、先修关系与中英双语目录。',
+ '/interview/':'402 道计算机系统、云原生 SRE、大模型训推强化与智能体基础设施高频系统设计面试题库：100% 满贯覆盖全部 105 章（每章至少 3 道首席架构师真题，60 章即 57.1% 达 4+ 题深挖），含六层架构与 7 大岗位双维筛选、实时掌握度计分板、随机抽题盲测与 7 个限时模拟工作台。',
  '/roadmap/':'7 条工程岗位实战学习路线（云平台、SRE 可靠性、分布式训练与 RL、高吞吐推理、GPU 算子剖析、Agent 平台与 Agent 应用），配套通关实验验收。',
- '/labs/':'199 项零黑盒可复现系统与 AI 基础设施实验目录（154 个独立源码 ZIP 包），覆盖 Python 标准库确定性复现、容器集群与硬件剖析手册。',
+ '/labs/':'202 项零黑盒可复现系统与 AI 基础设施实验目录（156 个独立源码 ZIP 包），覆盖 Python 标准库确定性复现、容器集群与硬件剖析手册。',
  '/problems/':'生产故障与线上排障症状索引：从延迟毛刺、OOM、死锁、显存碎片与工具重试风暴直达内核、存储、GPU 与 Agent 权威观测证据。',
  '/resources/':'权威论文、RFC 规范、官方手册与公开课程精选索引，支持按语言、视频导览与六层技术领域筛选。',
  '/about/':'InfraAtlas 编写规范、多环境实测证据边界与 15 分钟公开引导试读方案。',
@@ -132,6 +132,17 @@ for(const entry of routes){
  const head='<link rel="canonical" href="'+url+'"><meta property="og:type" content="'+(entry.article?'article':'website')+'"><meta property="og:site_name" content="InfraAtlas"><meta property="og:locale" content="zh_CN"><meta property="og:title" content="'+esc(title)+'"><meta property="og:description" content="'+esc(description)+'"><meta property="og:url" content="'+url+'"><meta name="twitter:card" content="summary"><script type="application/ld+json">'+JSON.stringify(schema).replace(/</g,'\\u003c')+'</script>';
  html=html.replace('</head>',head+(entry.alias?'<meta name="robots" content="noindex,follow">':'')+'</head>').replace('href="#main"','href="'+entry.route+'#main"');
  context.renderedHTML=html;html=vm.runInContext('cleanInternalHTML(renderedHTML)',context);
+ const pm=data.packManifest,preloads=[];
+ if(pm){
+  if(staticArticle){
+   if(pm.hashes?.[staticArticle])preloads.push('/chapter-packs/'+staticArticle+'.js?v='+pm.hashes[staticArticle]);
+   if(pm.calcHash)preloads.push('/chapter-calculators.js?v='+pm.calcHash);
+  }else if(entry.route!=='/about/'&&entry.route!=='/start/'){
+   if(pm.cwHash)preloads.push('/collection-workbench.js?v='+pm.cwHash);
+   if(entry.route==='/interview/'&&pm.ivHash)preloads.push('/interview-bank-data.js?v='+pm.ivHash);
+  }
+ }
+ if(preloads.length)html=html.replace('</head>',()=>preloads.map(u=>'<link rel="preload" as="script" href="'+u+'">').join('')+'</head>');
  html=reader.patchArticleHTML(html,entry.route);
  const target=path.join(dist,entry.route.slice(1),'index.html');fs.mkdirSync(path.dirname(target),{recursive:true});fs.writeFileSync(target,html);
 }
@@ -141,10 +152,10 @@ fs.writeFileSync(path.join(dist,'404.html'),[
  '<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">',
  '<title>章节未找到 · InfraAtlas</title><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2036%2036%22%3E%3Crect%20width%3D%2236%22%20height%3D%2236%22%20rx%3D%229%22%20fill%3D%22%232563eb%22%2F%3E%3C%2Fsvg%3E">',
  '<style>:root{--bg:#f8fafc;--card:#ffffff;--text:#0f172a;--muted:#475569;--line:#e2e8f0;--accent:#2563eb;--accent-bg:#eff6ff}@media(prefers-color-scheme:dark){:root{--bg:#0b1120;--card:#111827;--text:#f1f5f9;--muted:#94a3b8;--line:#1e293b;--accent:#60a5fa;--accent-bg:#172554}}html.dark{--bg:#0b1120;--card:#111827;--text:#f1f5f9;--muted:#94a3b8;--line:#1e293b;--accent:#60a5fa;--accent-bg:#172554}*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:24px;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"PingFang SC","Microsoft YaHei",sans-serif;background:var(--bg);color:var(--text);line-height:1.6}.card{max-width:580px;width:100%;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:32px;box-shadow:0 12px 32px rgba(15,23,42,.08)}.badge{display:inline-block;padding:4px 10px;border-radius:999px;background:var(--accent-bg);color:var(--accent);font-size:12px;font-weight:700;letter-spacing:.04em}h1{margin:14px 0 8px;font-size:26px;line-height:1.3}p{margin:0 0 20px;color:var(--muted);font-size:15px}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:20px}.btn{display:inline-flex;align-items:center;padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600;font-size:14px;border:1px solid var(--line);color:var(--text);background:var(--card)}.btn.primary{background:#2563eb;border-color:#2563eb;color:#fff}.links{display:flex;flex-wrap:wrap;gap:8px 16px;padding-top:16px;border-top:1px solid var(--line);font-size:13px}.links a{color:var(--accent);text-decoration:none;font-weight:500}.links a:hover{text-decoration:underline}</style>',
- '</head><body><main class="card"><span class="badge" id="e-badge">404 · ROUTE NOT FOUND</span><h1 id="e-title">没有找到这个章节或页面</h1><p id="e-desc">链接可能已调整或拼写有误。你可以直接返回 InfraAtlas 六层全栈首页、浏览 99 章完整大纲，或进入 16:9 配音动画剧场。</p>',
- '<div class="actions"><a class="btn primary" id="e-home" href="/">返回知识库首页 →</a><a class="btn" id="e-outline" href="/outline/">99 章全栈大纲</a><a class="btn" id="e-studio" href="/courses/">16:9 动画剧场</a></div>',
- '<nav class="links" aria-label="快捷入口"><a id="e-sample" href="/#sample-readings">从一个样章开始</a><a id="e-labs" href="/labs/">199 项实战实验</a><a id="e-iv" href="/interview/">110 题面试题库</a><a id="e-road" href="/roadmap/">7 条岗位路线</a><a href="https://github.com/CaptainGreenskin/infra-guide" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav></main>',
- '<script>(function(){try{if(JSON.parse(localStorage.getItem("cloudinfra-dark"))===true)document.documentElement.classList.add("dark");var en=location.search.indexOf("lang=en")>=0||localStorage.getItem("infraguide-lang")==="en";if(en){document.documentElement.lang="en";document.title="Page Not Found · InfraAtlas";document.getElementById("e-title").textContent="Chapter or Page Not Found";document.getElementById("e-desc").textContent="This URL may have moved or contains a typo. Jump straight into the 6-Layer Systems & AI Infrastructure Atlas, 99-chapter curriculum, or 16:9 Animated Studio:";document.getElementById("e-home").textContent="Back to InfraAtlas Home →";document.getElementById("e-outline").textContent="99-Chapter Curriculum";document.getElementById("e-studio").textContent="16:9 Animated Studio";document.getElementById("e-sample").textContent="Try a 5-Min Sample Chapter";document.getElementById("e-labs").textContent="199 Verification Labs";document.getElementById("e-iv").textContent="110-Q Interview Bank";document.getElementById("e-road").textContent="7 Career Roadmaps";document.querySelectorAll("a[href]").forEach(function(a){var h=a.getAttribute("href");if(h&&h.indexOf("http")!==0&&h.indexOf("lang=en")<0){var p=h.split("#");a.setAttribute("href",p[0]+(p[0].indexOf("?")>=0?"&":"?")+"lang=en"+(p[1]?"#"+p[1]:""));}});}}catch(e){}})();</script>',
+ '</head><body><main class="card"><span class="badge" id="e-badge">404 · ROUTE NOT FOUND</span><h1 id="e-title">没有找到这个章节或页面</h1><p id="e-desc">链接可能已调整或拼写有误。你可以直接返回 InfraAtlas 六层全栈首页、浏览 105 章完整大纲，或进入 16:9 配音动画剧场。</p>',
+ '<div class="actions"><a class="btn primary" id="e-home" href="/">返回知识库首页 →</a><a class="btn" id="e-outline" href="/outline/">105 章全栈大纲</a><a class="btn" id="e-studio" href="/courses/">16:9 动画剧场</a></div>',
+ '<nav class="links" aria-label="快捷入口"><a id="e-sample" href="/#sample-readings">从一个样章开始</a><a id="e-labs" href="/labs/">202 项实战实验</a><a id="e-iv" href="/interview/">402 题面试题库</a><a id="e-road" href="/roadmap/">7 条岗位路线</a><a href="https://github.com/CaptainGreenskin/infra-guide" target="_blank" rel="noopener noreferrer">GitHub ↗</a></nav></main>',
+ '<script>(function(){try{if(JSON.parse(localStorage.getItem("cloudinfra-dark"))===true)document.documentElement.classList.add("dark");var en=location.search.indexOf("lang=en")>=0||localStorage.getItem("infraguide-lang")==="en";if(en){document.documentElement.lang="en";document.title="Page Not Found · InfraAtlas";document.getElementById("e-title").textContent="Chapter or Page Not Found";document.getElementById("e-desc").textContent="This URL may have moved or contains a typo. Jump straight into the 6-Layer Systems & AI Infrastructure Atlas, 105-chapter curriculum, or 16:9 Animated Studio:";document.getElementById("e-home").textContent="Back to InfraAtlas Home →";document.getElementById("e-outline").textContent="105-Chapter Curriculum";document.getElementById("e-studio").textContent="16:9 Animated Studio";document.getElementById("e-sample").textContent="Try a 5-Min Sample Chapter";document.getElementById("e-labs").textContent="202 Verification Labs";document.getElementById("e-iv").textContent="402-Q Interview Bank";document.getElementById("e-road").textContent="7 Career Roadmaps";document.querySelectorAll("a[href]").forEach(function(a){var h=a.getAttribute("href");if(h&&h.indexOf("http")!==0&&h.indexOf("lang=en")<0){var p=h.split("#");a.setAttribute("href",p[0]+(p[0].indexOf("?")>=0?"&":"?")+"lang=en"+(p[1]?"#"+p[1]:""));}});}}catch(e){}})();</script>',
  '</body></html>\n'
 ].join(''));
 console.log('Rendered '+routes.length+' independent pages with full initial HTML, canonical metadata and sitemap.');

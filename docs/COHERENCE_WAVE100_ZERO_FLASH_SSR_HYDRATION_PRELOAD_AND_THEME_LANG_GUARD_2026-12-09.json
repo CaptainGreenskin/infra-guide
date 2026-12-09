@@ -1,0 +1,3376 @@
+{
+  "reviewed_on": "2026-12-09",
+  "base_source_commit": "e690d9cad76274d3496af1c6b711178f5af9fb63",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE99_402Q_HISTORIC_MILESTONE_705_EN_530_ZH_GLOSSARY_DECISION_TREES_24_AND_MASTERY_SCOREBOARD_2026-12-09.json": "f5c6e237f405be9728c26626fbc66fb4d3770f91161ea4a9af80b0b1bdc707a4"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "c4df91651343f6d0b44f408a8d363bb4adf52dbda5ed219460edf4da66da9801",
+      "reviewed_sha256": "5e422fac773d29733244acb41021dc20ef93e57996ff1c861dd9788f3ee7981e",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/app.js": {
+      "previous_sha256": "079497891b8c0acc2590896ef0ff9d569e4575b05965ee08518ec1f1555543a6",
+      "reviewed_sha256": "8e020ecb93c19f3350055400ecb2940834b4945b4fc9596344f573030522fb33",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "7cc17dfb6eace2227103041be3130a92d9e90a79cbf83fa2ab5a359ff8db92b1",
+      "reviewed_sha256": "c2e803b9df8ae73c722943ec1ca8173db167b920ce275ee8c68998e48a718511",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "e0d798a1a832233d8c46c701c4896a955397cd4a9999e3fb726ce212cf736d7d",
+      "reviewed_sha256": "974a3a8c7d233879a439093311b7835a4c15037d6b713dbbe58349ecc607ed39",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "3ef9e674ed928495912d730e8b0eb43867e34e24433cb426cf8ccaea4aff9d2d",
+      "reviewed_sha256": "24d4438bfefe5bdcab9d674daf47bbfff16d622649b8d1ebde71ae32daffb8c4",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "7e1e5f820ccc7acff11dda6a3b77b1cd703de66d14c001b5b11bd34a9a252175",
+      "reviewed_sha256": "76364785aab52f23f142f9287d424a1360a99fd70d96345bfecb39cd19fbdfa6",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "1973b8734db60721f9546eb7ae2fe425a6257c730ffbb9e96c1f370129090cea",
+      "reviewed_sha256": "bfbd64a92f999bfd3ddffe24eee80a625cba9837a72bd9f0f7584ba1b0c9e07e",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "58dac69526124aec35ac7580d97c9039ab71c62079bb0b30fe8244f511ce4c6a",
+      "reviewed_sha256": "0d812d6c7725df14b5e98b1de10ba134a353010f9c53ffcb5e025039e324119f",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "7d36c5b00c341bcccbea8b03fd933d7f120d140f1ca53295d32d55c6f876a649",
+      "reviewed_sha256": "320863e9c4f256073b3f5265508559da26da3aabc6ae34d3cfaf977d84c5d033",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "524c95e52d974d26d67ca2a1baac44d9f2f10636130e44f8b9709133b93db89f",
+      "reviewed_sha256": "d2a0a637f610c6fa5530f804f0248c48a066607111a4d9d160bd2193ace84815",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "74223cf4845e59c622c49aa57deea45663a2c5896cc1e6f897f2cf1b2a1d6f45",
+      "reviewed_sha256": "fb1ebc89283ce2bbbeeaf64abe531a18f1a3c556465ffc91a8087d4f9906ebca",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "913ba4e9c1eea7c141c69f9b412d5db3de184a49f6aaaab0e405b261f3f1ac6f",
+      "reviewed_sha256": "269f550d2bb9640e03b3170402231ff156b93000ef8e4df0eae7fd6926cf9716",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "bbe8dab6cd5b7b91dfc8f7b8464832e60322b12e3b931cf4f050e33736e41650",
+      "reviewed_sha256": "66514b103e7383b1687f1a126bd5bba610dcce5e67918eedb1605c4a942195cf",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "6904d168540b5200a0faee47120a963fba38f8c7339a0f89f3b54b90864fd2f9",
+      "reviewed_sha256": "7d15bf07d1c4d7deb1510935e2ab5c2c81d8e0746201a610b9b55e4780be1674",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "c120ca695c8cdf249f753f9b3a9b720500d83e8021728c65bde4643553221eea",
+      "reviewed_sha256": "644d1d1094b2419c1e4ce571d203964074d70e83cae54c43759be95dfc8fcf27",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "6f6f6653891fff58c137c0a4814f479f7cd59cfe60c6f80fb29dd139a407a7aa",
+      "reviewed_sha256": "ab7600b9730ce6e88eef852a63621b438813cf7bcd96f81c67161632555970c1",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "0c077eb512a63741e0ad01f109de164c46b24e89dc255feb9d3167be9f017d15",
+      "reviewed_sha256": "480e593192749ed62148008ba3824a3734c75905ac851ac6ffb29a528f5989db",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "2e99f6420fbd942dce9fe7477be25671a8cb803d61d03183327a4290ac2c1bf1",
+      "reviewed_sha256": "d22702b87a3cd81e5a32077d6310da02d5a166719a781a91f3bf040a7b67cbe6",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "a2cd95859403a6f44b79cf048443f88cc2b7fbe779296f430b104cb3ea045b48",
+      "reviewed_sha256": "1c733cf76ede73d1ff43c86ec5ec6b9be70af8b22e4e77a18ee96c11cb48f4fe",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "b99ab963aaaa54b924886c6cd7cc87f22a03aabc0c794ae6429047ea01349e6d",
+      "reviewed_sha256": "dbc4e1a233d43ab6361311e47011eb4f31dc045dcee1a8683a71d47b2d680f2a",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "9c4bf303aa69274f21ccdeffd7f18db6c084f7ce831b7142e8d7e065ac9cbdbf",
+      "reviewed_sha256": "96f826f7572aa70d22d01bf5984a3df17f9ec3f303eeaa28c1509f90ce3c4772",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "1558dcb0a26ebed372eeb3dc2945250e4a0063986d9f9987fd127b02ee320ffa",
+      "reviewed_sha256": "d91f61d512c406f50d3642bd2017f1993028ed58b19b0b19e1b7f2a69f373909",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "8bf97271f84f2f1b496d90e4b6aafa3ab08dce5d0cf012850c97eb46a203ce3a",
+      "reviewed_sha256": "cb84b64f634eb525031065ee8a3ce53b391866e78c77dc7e3ed15cfe2d9dca28",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "ac2ca0db4c8d5a9ea8b09ad57de51b7858afaba0051c254b7643d46c92f46a6c",
+      "reviewed_sha256": "4df8fd2b020a32db8568aaff4b6f8db8b46a12c962cc50b37fdd967f40f5f0f4",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "29cb4d126bbff2360725c86a76f2c73665da4933d792829299ff2d0096d7abbe",
+      "reviewed_sha256": "7ae803e9c1da438b0fa931ae3a6aa83b0d615c11baaddb5d10cb3bf32143483c",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "25e38b60544cd9e0ccc1e87370c499daaa7ed7105e02278bfaeef51740f50f12",
+      "reviewed_sha256": "d752d6e31465506cccd437e2574018ecd33a60af9b9586c10423c3d3413cc5da",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "14d07e9af6fd821b3ebfa3cc93a943f4e3928b485054dcfc37ce755fbb20f4eb",
+      "reviewed_sha256": "e8237189b1e82f7c1cdb5d90b45bbdfc0151bece6a5f2186a42eee74df5686de",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "d3bc1ccabab6b675bd6910439493f90aae29b2f6aef9221930f6d2108f4704bc",
+      "reviewed_sha256": "bb145dd29d6cfdd4b1ec7cf1af657d7b8066ed71aa2ef3d6908365809d6481ae",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "ad85ce08cc5677fa8e9028f23b1b3a8a9d822de73e3218d823b1bfdf7698a5a6",
+      "reviewed_sha256": "cf8c58585917e729ceb25fc56e90d5d72cb7b69b0b2995e3499b4be5f9726f14",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "b756d26c43ee94ef20c0becc8780a7132a58226b299709c5e7f1ad92ca622742",
+      "reviewed_sha256": "be660a9a63462a0330bf626cf87e781382d5ebef1fc4c3a4f37581c90631aeb2",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "625d5366a1128fd389ce5d13d9350429bd8c42449c87f837fe74ba645c58f27c",
+      "reviewed_sha256": "3a54221a8a997424f817d5695a94dd1c8e5a523655579f41b5716c7d114092c4",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "494396c8934beaa59c0a4d8531d35be3536604aa79ce4c66b3739e1ddc711fa0",
+      "reviewed_sha256": "5c344888984b6e19389f0f02672349b1f971754e81d20dc5197d6f9a4dc1f15f",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "0cceb3507197c08b9b409269ece1d85f40034b8b865e961037c710656a11b3d0",
+      "reviewed_sha256": "00febbf27c859ecca55d7f4d3655a77c2171facfd390c7fda4dff9b6ccfb42da",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "44b946492a44d55f9ec5719bb1f6ff8866510d8e6a437c6f94a9a5e83f5eef83",
+      "reviewed_sha256": "56c6c661127de2f9628c4c48bbd97a6fbf5479e672245209e1311c4abea7960f",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "5591348f98f2e7b5a42fb484cfc53a2d4311d0b8eab28a35a3dd2afb3fc6e41c",
+      "reviewed_sha256": "76ef3fbc4e6cf342bff14ab5993f89f94b5429035f7e9b3d10071f35c12c639d",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "14b1799954de32b06f23cea425ec4a4c61e96ee2d130ef31f23fd173405318b2",
+      "reviewed_sha256": "5bb439decf2f2a36a952d4ce7ca6e11b55022193f5f8e86aeeffc93a7b6d1575",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "552de79d9441e6ac8a27d8f7a7f5a0a2bbb6f4579114fe60468a866ebd2dcbc6",
+      "reviewed_sha256": "3fe84a85fcdbe547aa4b8b30ed24e8f78584eee57fb4e56caba16b659294268f",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "45ed81b0fc2fdb1e44f1711146e13aac0b47f2d45d73569f438e1c0fc5b0472e",
+      "reviewed_sha256": "f5d1f8e1c88f85e0bd23bce007a9cbc671e20cd2178c263a91049a16734bf24a",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "fa587f357d2c729394187fe18866591802be649895846c54d68b7a14a52d5ef5",
+      "reviewed_sha256": "4ff65948b982166dd081f597079adaa3cbb981d7c9bbe69b2cd70a5901cd78cd",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "43330f28b757a321e56f9d48edde09f151449b21772cb14ed3d2e6e9297fbbe8",
+      "reviewed_sha256": "1b55ba5389d21bfcb0934346f061568ed1bd6e02773bfa987d1e01fc90f64ca4",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "06d88e25f18dbe7e2f069502d027f8eebd049c4d3988e8d9baa357e62d3e9e73",
+      "reviewed_sha256": "c612173b7a07e5a5fcd7e344da3467f783a5fa23c259076eec96363e5a6b1eb7",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "71c4e497c63eb515a7a9d0a2efae401a41884cfa12e48e575d6448e68581913d",
+      "reviewed_sha256": "ee95ceba0ff3f42656ee9065109add4f312f333008c51a8b837c4462f1857fd8",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "f09374661628b2549541585eafef4283c40201777a40d569b0c67f2dc73c9630",
+      "reviewed_sha256": "8ef0af515e13d66610fdbf8ab5bc99c27fb360765dd4ea5295fa872ab1178714",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "83048d55bac9bdda12709a36812795362abe096dcad546663240070fe31cd911",
+      "reviewed_sha256": "38780946de4cbad33ad6d946e356c73d9cd0b69152659a9156dc134744a2c1c4",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "5cee5cebf940e42123c9665356bf8e46b1c5859e8928d0c648fdd58e1d1e3970",
+      "reviewed_sha256": "b582a661426cb91ed98099aa4c36eafdbbc44913d6deab53d9fcf1726ac25294",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "6a51615455c4d98355d6626cc38f7101f2f4ace97b4fcf86880df41300f98c3a",
+      "reviewed_sha256": "62d3651eb8b244149682c185a9ff7a4c6716abd15a9a3945c6901d5617ae00b4",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "370111bd35db6ad974a973c276cc4af4dc9fbcd43086de2ad94d723339d24cd4",
+      "reviewed_sha256": "9e96ab44613595c60fd5868a426c4ffdc39400c6e3b0a2a770a7764aa8a0fe65",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "9192b9f0ac1e9ddcec86c0ca5f6d6ef89e92cce238aeed2267000f2e730ca9eb",
+      "reviewed_sha256": "cf80edd5b436cdcf0a7a657267780a8207f169cffbc46f337b82657ba3038fb3",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "21f8b50baa5a0e0ca2dc39ab61fe01ee286aea75f0298e14b1d8c880b9017111",
+      "reviewed_sha256": "4aa912d672c925da6b7e1406340edab086f3fa6b04844b5d9fedc2010fc13a87",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "2bf859896b00f98694e8ecfe4f78e459c3e2e04917f47e7769324938b81a3802",
+      "reviewed_sha256": "0f7d7fa4edc16b9af0269ba46dc29f3ecbb30bac464e0203395fc06caae7db3f",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "6140890b252ffa9204bd69597ccb48c674ed194acee6d178f604c6811a79e5d3",
+      "reviewed_sha256": "499f3876331bc9b2290d402a8dab94c0e02724cbaef2dcd928899865304cf1a5",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "a1d9f9fe54c153177e0a629bb4a08d2ff945619d35e5a294e9962f53f1cf0129",
+      "reviewed_sha256": "970edfd6ef27dabba3c8fff1a6872f32978f95afc8bb2a03a1969e494f79dd07",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "77385e13a720b9accd626641545091a84f62114be80d3c8b0cb64aed1f2814d0",
+      "reviewed_sha256": "b78f1045e31309a94cd3e954d2c41c64ebfeb4c18d15b3767b9e4cf8bcd8359d",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "b972704ad72a7ba1d5e1fe69e5308cf755ef05ba0c80dfe77b94893c349b5e63",
+      "reviewed_sha256": "eb8a2e096707b3f5ede2c5df98964787b7c592b575dda763e025e4d2bfbb1f6e",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "2e3eaf0eddffe8fb6837a2d924fcdd3f76550810f54317c0438285360b25708a",
+      "reviewed_sha256": "7f1daedd713183a7e8813e6a57f29f584c58bbf3537c26abbb9a6cf5d0c5dd70",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "08b866212942650ece57aa4bac1b3ae2928083524035affc0de53e240a8e01b2",
+      "reviewed_sha256": "10695011c4bf0607eebb4ea4cb6be15c1a07a58b5dfe15847ac04847594f208c",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "a191ab2b4141ee6fbc4874e1fea8f2bc61d7513be4bce6de51679dc919afb9da",
+      "reviewed_sha256": "62f50939529d9c216bc98c294b67ae04ef4c49c8bef17031162c253a1c53c42e",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "4aac28241b6e5e5391db9da623f0250fdaa36d0c88b052f01e024cd9f197df0b",
+      "reviewed_sha256": "2db40539ef573450632b441ecc1ddabd0260efd76d368255b7cc9368dbc997db",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "32de4cdf0018fdd2fd7b64d44098e5fe0561a237722724dde1d29fdd17fce14a",
+      "reviewed_sha256": "ea2d72f661aa1ddff162b9fd4d07a7c816a20a03f47ce6d9f52cebe477244413",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "bf752c6959cb24f8196d4503d0fc097b45bbb6aafdcd7ff4d0c819afdb61f313",
+      "reviewed_sha256": "54a82693710fa2831ca61ff4d7b1b9c53988a9cd42b8943087e39a1ebe1718a1",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "a4395d7bf73ed4ea33d5617f81e2013f927f293720873c6f301a51df01f29703",
+      "reviewed_sha256": "35f4bc544eef9119dc835290db292c22a8d29e82eec5f07ccb978912614e72f7",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "d88492a3f6650b68da27e0a51673329a7153ae1396c9cef7920070e7de632719",
+      "reviewed_sha256": "c4d185780e459366273e065f9ec71a02b47c9172ef7a8196ae5f08722ec5360c",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "6f8326d4fc1b3a6dd912df7f9f45703b26c93332727f783432273b44987d1681",
+      "reviewed_sha256": "32d8c8237d9f4abab5b31d5cff97600b74b824b0450d9d0f5cabd8899bbeb5df",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "83ec705f37c53b4c260a0495b23930223481fe8d52e639f5b707a803701e2c6e",
+      "reviewed_sha256": "ce3d156dfa71ee9f18f1723ef35391981d69e8d8dbd885020715e683dbc7716c",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "a9bc6817724744ef9f735710f2406766b1619915b5513794c544ab4e7acebac4",
+      "reviewed_sha256": "80610f39de6b9264d1f7c5a6ceac5bc9ea944c622f4a18e60ca2e38f1ac9af85",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "27687f7f0115dd9c968bdb0d2cd499f69be98c6e14368e9c374f1b041e8eb486",
+      "reviewed_sha256": "4717847bfda4d3887a2bc9aa1e2a25ed516692dcc2a707c89b324a5e0d3964db",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "b64a16147b2e50651f9e75128f97f8a8ae240daaa830623954bc46b4269424be",
+      "reviewed_sha256": "c97f3f3de7782b70adb81f07f99bb9bd1c3768e69aee449341d48ce82ff1e8de",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "eea0ba6c6e7d706379a44b8c069bb4a9a27f4b5721c5ad04081a9bb9e7d93bdf",
+      "reviewed_sha256": "b6ad074104555d9462aef39931b59dcd151eaadd4f4404b87b62bbcd60f19b37",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "6d029ab3cd7341184f6e2f39c78349d26307654ffc6e92270b281db86f698103",
+      "reviewed_sha256": "9e79f19690b48d1a5093d93503ee963fc10fe00c43b89fe8c6d85e2533da82e0",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "673c0fd7b8c8e4306997caaeff1391977293842ead96f776f7a75571b36e7bfd",
+      "reviewed_sha256": "e8d29b6d8857802c38337c699a661a47433c5a217f1dd447bf82905d4f6313c4",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "c0f98668f5afd7f430b9bea75f01198c062215b3d24b62260a0f1b57d9a0b5cd",
+      "reviewed_sha256": "2502d4e7b0f9e9994f10724bd804ef9a63c1caadc6337873a39f8e523294975b",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "9d8efafa0043555757bbd76c8d3759186f343c329c208e50eee2c9feba8d0e39",
+      "reviewed_sha256": "00437b2a8a989a467683c86118969a7180064fa74909dc40d662ba1618bfb7e0",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "10f765dada11776d14b7db43d717d862e45d7696520b2c16595a262e8e76659a",
+      "reviewed_sha256": "09283b23a65087702fc5cc3d098f76a396414b4305cbbb414fc71aaa679f58c7",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "d66a88f8853d7551775d5cb5674be57447a4a814e0a804d798f5f004239856f7",
+      "reviewed_sha256": "8ded1df7866823f425c1d37bb5f7d4e4aae0a176cf4649901532b059b05dae7b",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "06d14ddb616b4516ad1717af6e5d7457e3bf73583109b7fef9edecf1cd9a84c7",
+      "reviewed_sha256": "0b4356997b87c98bfa04fe79d7fcf11790984df9a5f0c07a0a1c108db5698c96",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "5e09a1dd5ffc6b966caedc6edabdf88817692c7feea7eadfc2cfcbae5283a211",
+      "reviewed_sha256": "aeb30e971aedfd747495bf48ad8ad902a789d6051776284bc861e2af754c0b84",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "28d949e4a94ae847a84bbcdee0ce35ba4aed98f4e726994029e81a9285428f0b",
+      "reviewed_sha256": "d4f8efeba8c5f170e479fe11416101a020e2cd10ed98f3e2dee03d4a9ec95327",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "2d829efde762234cd21792f1db128afee76fb72ec9c353a9efa19da43cc783ed",
+      "reviewed_sha256": "06bde88c40b6529d8c614b3af8f9bd422dc7fc6453ccdba2774494d30840d4fc",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "391b028876469ec56240f3957c40e56522e5a0d9440ad9d5e451dc2fea031ce3",
+      "reviewed_sha256": "6f48d322c640b3684c0676ce345a8e2f57e1efb7ba8403f0e3967143c3aa05fd",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "79108f68c7ef7d46a27eb713e31c96e10850db66c56b347b2d97a0172769806f",
+      "reviewed_sha256": "0ae67eaa718713795f8ebed109c4247b08d4b4de41f58649f24859886a45827f",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "2a582a1017492b624e85b0ed6b51dea7abce4e91b4f5284963fc463137084ef7",
+      "reviewed_sha256": "54f387124ffe59db6159eb775614e330783aa3c71d7a651f33bf35233fa3f91e",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "bc856f88a2dc1c5e2e933daa288e2f6db0b87bad99e9e105c7fb74ede1c836ba",
+      "reviewed_sha256": "28e6dd35d78eaa4bab459d129c5813d97a81360ba1638c58c29765e11477f571",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "fbbcd88207737ef67c85ab0cd253cdc3090e5de47590c651738429de7ee99d79",
+      "reviewed_sha256": "5952d3323de8d768decb1403bff72bf3669be641ac9811b2e0d036ee628bc742",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "c2cf0fbec13167a3bf6efe5f253c9e1954cd2ea6993c71fdf33606d12caecd52",
+      "reviewed_sha256": "b1cdba74aceb994da138b373dfc5beb98d7b7a35a7d67a97bc0475abe1380b16",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "23e34c11d7ff5c10dcc395298098d016acf858dc12021a49bd1bf3be9f224029",
+      "reviewed_sha256": "3acec5de5b70be635c4e99bddc3d07478863aa12b756fbb959eb6ca1d3bb6055",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "12567f2f3ceb16efb2e49cae827eee2aa80a7469e71496d5cf5a3078bed7ba30",
+      "reviewed_sha256": "7c3136329e5710de6f5b8231ba5336a71e3b7b38bf00308e8646c9093468b14a",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "63f65f55cf4ccce498733ca58fd31526f34433e90361123d4b0a4ca6d2bf8dfc",
+      "reviewed_sha256": "812f448d5fde21cf1bb5df8c0be9134614bc09e4aaebb70c242c936839176943",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "f4c456e5dafee551a70e891288a9cf61496bbedac48ece93dfb73674b1bdb556",
+      "reviewed_sha256": "f9d345f89216736f573723ffbc8f0797f59bf00ca2fdc25d9fc533bc7c87d6c1",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "2b330b1c5ca2eb574d582643dffcd5bb38e37ffd2e022e0745e2340dbac1799a",
+      "reviewed_sha256": "43685e88e3ff9d78b40f108661b0dfa4389a1ae6b094821627d27e5367cb3e4c",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "c16b6673188be07a584eda5f4aa9fbe4c43f9f4e059768dc91ae20a6ec53aa19",
+      "reviewed_sha256": "990198d2c488d97174bb2a5d4cb76b46aa91d2c2261e10cb6c697e795bcccdd8",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "778ede235f98241f8e3b88104819db48610155a44c0f6f46884cbd7341cd063b",
+      "reviewed_sha256": "f390d3783723a1291d367c46bbc2902425d494f86972e220f466e627d3976a1a",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "64094a9f2228e72b86d0844730fa75532e925bfce96a81ee80aa105eb59ce4aa",
+      "reviewed_sha256": "8558d84f7d950204f7eba2ac9ed59ab74838f6e3f5a5703ff06e9f0b3224c9e7",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "4fb570a7ac5e2056742ddd1a1bc2abddf698f190059e01f296e182be4d9c3de9",
+      "reviewed_sha256": "95c8f6e933dc9b5fab60ec1d3125720055c1d4673864ec1e7bfe5c462d866b1d",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "8694a18615076393268b2749c09fc99952ae1e5aaf3753ea890709f76fae550b",
+      "reviewed_sha256": "bf386539dab909340d5febf246e254d64038079f877d965d83a4a998a2deeff9",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "7531e0e02d4dc38e87602477d4eafc8bbc530a38894f1acbc4a08b4006218183",
+      "reviewed_sha256": "f1a1427e4ab65d867d8b5a91ac2af7bf371bcecb70432a9796ab423aa19be182",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "a4caedfd02c3e3aefb069253ddf0fc943040813cec8e1d738a144a3ca13f0c65",
+      "reviewed_sha256": "5b5901a8302cef4e50199e2d718f2e9a18eedad2719a54e5345259062d10f60a",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "6383bc780c617013e25e0ed36cdfdce58b40d8a41d29a91f890d35b543d10003",
+      "reviewed_sha256": "6ba29f2046aa3020bef842a59be74346da71865241937d3f413fa27eb2b13d2c",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "03f4d91b32197795a4c75f71181fe3493047afbf8b6267cd46e7fa177048b919",
+      "reviewed_sha256": "4bfe6d74277690ba5e30f1a283f05509154c8f2a7c104142de611d7af835b448",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "9c3dd5d9f15fde312ccd5d26bb8c0d37bf9cebb9f664e417865c773b98700a69",
+      "reviewed_sha256": "85a956aef883a62296476d73ae4525ff524025f0e5bf3853f035aeb38d0c403a",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "e349998ba9eae7595ec94de56f5d93888746da8526b7f567851fe8ad7bbac085",
+      "reviewed_sha256": "aa0f8a446c4769a7f867322c49665b412a35f033180d443807d6fec6ff5e708a",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "5a09cc57a794d15ea3d58a71505ffd44e5f7d9516f0a2e03feb4caaa6a2a3bcd",
+      "reviewed_sha256": "4d0249a4926dfc9e4d716e76c12f2d013842a2ee503bcb83571c8cfb595ced80",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/collection-workbench.js": {
+      "previous_sha256": "db9c91cab0c271ced76dd0d491fb02f7e5635b18c550c6f87c1ba3c3ac5410b9",
+      "reviewed_sha256": "ab07ac57fa7560b51e99eb4107d779d2d8780cc7e997a2d2487d93705cfdacaa",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/index.html": {
+      "previous_sha256": "7cf488a7b2c29a965e8b8238df83952277604529a5ab717bdcb2588a8a166f1b",
+      "reviewed_sha256": "c35164e3c823e6856dd11e367bfbeeb3364a29da11951e0758be115acb2bd3a8",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "f0766ad980f9e27f51baa14a2de4755dcd3e948e3acaf75e2634034872d764b0",
+      "reviewed_sha256": "195a57dec5be25a9927164a31d1fc66eb9ca7d25dd85811ad3ff8c76e79e004c",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "2394693c2309830b30304b23c1600246b42bcb70c7e152ff3940a4e4d6146612",
+      "reviewed_sha256": "8cdafb70841ab7773bea442ea6b46ed1f671c0b71afff8300d4b014b5493172e",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "bcbee6a1cf8dcec7e4d6563fe13e97e0af822b4223fb19b47902a5f7554a22bc",
+      "reviewed_sha256": "c67235d4b2d45e9f91767986df9039ff5411c86f1ba4a2661792683a9f6233ba",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "96e72af2eb83fa8a74e60d1eb545d7828593ce94fa83c1cd7008eced072b877c",
+      "reviewed_sha256": "8fe731d9b9068b2df66a38f6c838572c6ec71110c5fa9fc890c0e21e249cd388",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "c134f139b01cbc54a6d8927f57cc62f175c0b2455eeb2b4c4e9ebecd79a2e9d9",
+      "reviewed_sha256": "7af679e88d9481f773e0545b04d1eb05356a81a0f925df679f0654ce41da73e4",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "ab95f6535c88b00920820762d93209f37bfb759952fae36199c3a90174a6d133",
+      "reviewed_sha256": "6e6a4d0e31e64ca6ae253f264201d6c041a0f16625034f782c380bfb5f53ea7c",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "fc93cb4e4428ed1030a5d64da42f573a7115beea5a4321dd18e4360ecf812f78",
+      "reviewed_sha256": "e1475384a693661ecd27c34e1a99d45a8e47bd2157e20efb98458a95b71bf099",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "244316848d6c77dea0c0332ca2b562b1b92c5d87165d167422a6f2ddae9857a9",
+      "reviewed_sha256": "eabe63a02ea6db989d26918104ab9a08e41b0fe1fd3d9d4fb68aa147f37c0f32",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "a53fce33de93e67b0de23a33ba1a249d340fd9d60f08e5df9ea4c5a9be248b99",
+      "reviewed_sha256": "ceeab4264b06c2dfa5f7f0d423f393fb1b34d15d4cf71655bc12b9cd74dcc84a",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "ea6c2bb460f314f718c36fbf371f62f0ee44f75406e5fe2eb4c081e7b87bf873",
+      "reviewed_sha256": "7341e8fb3e60517c95c66d9f3831eafaf6fd65fcdad03e1732f7726c39f93e13",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "75feb1188a7fe8d4ae5103960a4142c1e7529767f075ba250a766edc00996f58",
+      "reviewed_sha256": "c78c86bbd0e2346627a10c6299ad9edead265569741b82a57f5996917c34bb6e",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "6d02078ca6d15245df7be15f3234d7423578e66d2110d7af6ecfd95da5e0da76",
+      "reviewed_sha256": "de9c0a50a07980206317a64b076481f21789160d0a17531f9ce6ba66447dd96c",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "dbb00c911eabea816632e2f2a4d88086b3de61df7cf0bbb7801b8e28c1794724",
+      "reviewed_sha256": "707a8a87d9b391173eee4d936a72040656d5d1c8a99277a86c1abb7dbd49e2cf",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "e2b23671e83ddb883c3ec2e40ece53006f6b2fa6ecc2ae2d73e082f496c29e18",
+      "reviewed_sha256": "d9f25b1e4f3d2cc1c89fb87caad871c096566576a34bac2a02ef438db0ddf352",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "53613d6cdef8d904ec78f5d93b728a48a33a0c0e3cd63bfd993530de0d4bb27e",
+      "reviewed_sha256": "bbd042af54b4f1ff665023b03c8971db02af32909beba495f92f0fcb52d214a8",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "4e4eacf85cfe6b58c966e7c8d3926fd1156d1c40ecc9ea779cd3ad996e0bb203",
+      "reviewed_sha256": "9dd1a3cb5e309372a09df6a6a745b360f69d1d2b87873b4ec1b55c9d838c63ec",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "532097e7238557bf108fc380a3d569e36c51c8b0fc87ce7dc630acad97607619",
+      "reviewed_sha256": "c808ac253ede9c9bf4ae3e611fb3841e687971cc1c028d36fd813b5de1316c39",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "4a2c9c13d04ba452e8e46eb40e9bf42bed50dc2817a7ce7d3b8756b5c80a9d85",
+      "reviewed_sha256": "721dfbeeee05e920ea409bdffd8f3bc7a7c1a28736d9815796fee0e52a72d219",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "870cf58149907ed62e5a12522cd5ce11e9e2bd3a703322548dc5f5d131306a6a",
+      "reviewed_sha256": "e511e88cff80c67f49e7a8811271c2512e4770bf5bb1060912f0f70a7e6b30c6",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "9d6c852a539043f9916a2ef2e7d0c36fc4d2d09d7efa12d2835500652789d6ea",
+      "reviewed_sha256": "55c24554518f5e8a599c5b700956d6968dc96701b28e9911ab46ad85274409f2",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "90a98a94760e82c6f4428cd11c66df39c6cb7f2a28fd1cb7611836fcab76aa73",
+      "reviewed_sha256": "5344589ce9ae1380a188c88b20060befe92bcf6348f0240db09c348c1ddf08f8",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "3b53b747b1641713e468f05a78dd95e1786cb2c66e1c789f46a301f58295342c",
+      "reviewed_sha256": "35741691eefc96c0dff42edff7fa3874d9def5673bbe84fe33fd6c4a370bf67f",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "4330d30b17410a6871cbc78d822bbf54d5983d43283495b4727340575f865c83",
+      "reviewed_sha256": "139df5109c9e04d9a21a180d70f7a9927aea78bfd716a822cd9b9d4c16b01671",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "d1325347cf9d4be1ad9ae84c672273d629fbd6fb842e19b312f6f75f37a865ab",
+      "reviewed_sha256": "94f3191003454c5612089059c2548bba3a0cb353b7d3024fd9b76b137b85d2cf",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "b051f3952d77acdc19afc4974052260c47c22edd4f0223cd3042e0c2b124e507",
+      "reviewed_sha256": "7856a96f9ff15a80d19a178fbcd5df95ae140b30da002eeece8ef12b5e7cd00a",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "fb514a032a640fed84daa379cbba3154277ee602557c1b82eb4eb1ff250c6711",
+      "reviewed_sha256": "20414ecbef6665a2abf83a788c903c2cb3557e6f8bbfc51e062ec5e219500aca",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "e155dbd4aef82e6b1bb01955d01be0ff887cdee3061b1bb2ed83ceb84405eedb",
+      "reviewed_sha256": "7c0277fe7d1269cfd7f8cd65e3793f3f67541936046eb40769a17758fd2870eb",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/reader-figures.js": {
+      "previous_sha256": "a7c87cf386aa2ca9dca67892df4ee58799f24c4b0fd1e6072de4fae64fde843a",
+      "reviewed_sha256": "d4c2f129a1374f0e1a85f041ce0e413cb5568da3326eb0dfd2768424f96c4eb3",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "3af93c6675a521b5a512f8048496110861825442cf896387fb956f14930d1deb",
+      "reviewed_sha256": "c4c8ab2be32209db946faee9ea83d6e2b09f8818c975254111de1fd5b767f4ea",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/reading-comfort.css": {
+      "previous_sha256": "0144b745ee0537430c793d201e0cb3469f56370758a3376dd8d8d6e4cd4ed103",
+      "reviewed_sha256": "2fff56c1623730e79a2c4982078d2ee1316e5b65b109f5f508ce296c63263d18",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "25a59a236e74072360d7ac83c893e1e901b4b204449a015ba5403366908e3556",
+      "reviewed_sha256": "3562ed0565d007eeb583008b166d691a013d2c63c3e5e37cd53b7252e778546d",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "2d25be136f0c208fbc9a0ecf405b21c137b02004aa3b05bdf401f9f0dae0213e",
+      "reviewed_sha256": "46f37dfc48399d38db001a259bba3abe599c1251da03fe8e512b56b41a12e8b4",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "2ecff5dec3131f4ce36f1eb378234529a3b722183aec7aa9ab007d33e5f994d2",
+      "reviewed_sha256": "ba976b5c839b43985c2dbf7fb4dfca401311b2a201bb19246f9de58cb708ac32",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "c2dc823bfbb8131cda99d507bb194936d52bcb3a15b9f497544af1ca573d6c89",
+      "reviewed_sha256": "dff4cf26585ca9aa631109c1d0c3a98d1e64d9ebc12ec9aecdc3cb02154c311f",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "5da8dc228d889fdd111d42d23ea1a13311a8c415d5770453b49d0f2b2a512625",
+      "reviewed_sha256": "871dd67758236333c115b9c01ee6a8043fea748464456a43a1eca378dc3f458d",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "4eaa513f4d53b3e7974f7cfa5685bb7a242dea3c71ed6d567c3d62fe2932a1ea",
+      "reviewed_sha256": "601a35372cbb111308c0b04533fef65cbd0221ff5b8b89a899662add31caefb8",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "b72d0e924138cb1e5d1d3de4fc9d28cf22e638a9ad66988e22dbd1c3fdcbc33a",
+      "reviewed_sha256": "04aad00cd8086a3c8f4a688fd193bece4057552c031aea69d594ee39cef724c7",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "5a0ae313a76327148b6efc358190b6ed57897f2ef251647f949697722be7f9a4",
+      "reviewed_sha256": "885d428d73008116d03d7e17d0ad0489c0673a072ea931a4941b699ef2b4130e",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "05fa05abdd572b625374fc2abc7ea8550dc924507ab45a15cc0563403b2cac50",
+      "reviewed_sha256": "ef2ad14b2b42333ba2e4ff83d46cb018fbfe32043f94cedacc552b4b157972f9",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "cf8d97aaa3777234adbcc77f24799c18247b4382829f2dc272bf23b5bf8839d0",
+      "reviewed_sha256": "a9b5208421b8cc16edecf59d9b29e0a83679ade583276c0335425c99e92bc0e4",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "99eab889c011083da4d1999ba9e8156267359bafa83320b5f17038b5cb691649",
+      "reviewed_sha256": "b9ecd641ee7d198231e53dd49e03477b40d49181a6d6f7621da475c130eee1c5",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/site-pages.js": {
+      "previous_sha256": "94b8212db7452f76152bd3505c960e11cc6a58e4af8be8299e3f48b1b07961a2",
+      "reviewed_sha256": "d03512a1dd8968f5ad4504b943fe4a8bbdf003518c2acd376e1a548eff9440c8",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "35bc6474b379e7e9c933ec56fe59f1b065f64db582f3a1391ae8a4edf736196c",
+      "reviewed_sha256": "fec9bf39129f68a62cd22a30fbcf3dc980d12773f49c66bf22dc63e1da2865e3",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "12347bf52ceef7ecbbfaff3a86a26ab2b88e5d7cface9573d56d3a2ab86601e2",
+      "reviewed_sha256": "239375da7af91e6c717632a9fcc1287b4faab23c5f76696bc788f3dcd8bf8303",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/study-guides.js": {
+      "previous_sha256": "0283e519747343761cbe774c75ba1541ee4437d31db7462f19767b6d19e576bd",
+      "reviewed_sha256": "d44fa116d796a662d45880d39348bd0577d6b15243e5a3e9f160e118c9e916cc",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "e6406d93493c293720b9eca3c6b7bd4db31b4762161819c0956104429a145831",
+      "reviewed_sha256": "f31bb90f3f970871c7e1fee1415afbfdcd830544865d1809fdacc1f978e6eb87",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "fde7e43056d36e052577c10ed8ec6131eedb8688b1676a966f2632506fad5229",
+      "reviewed_sha256": "24047e507900519e21b90c8395cf7ca375c62686f66d7cd328ae0e4a0481968a",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "e20f310375e7f53454a4e1bc4d6b253a4fee7cec39f4a0fd20061e369b05cc3d",
+      "reviewed_sha256": "81ef987f265b1a96d5019b571ddcca8d118c2a794008ef89b2a37b4dd1d88331",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "scripts/check-course-migration.cjs": {
+      "previous_sha256": "ba830fb184909f393e054dbad40bceab2dc7d1e37b94a59bdbd1d1cac134fea7",
+      "reviewed_sha256": "eafbbe9f25064671f5aa1602a18aa0521b81ddcdbf704a0a932e0ab439ef5abc",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "scripts/check-public-pages.cjs": {
+      "previous_sha256": "4c171ae59889603fb978fef24c650aeec12fe862a1eaa2958af74e0dd8eeb12f",
+      "reviewed_sha256": "7818a16508586aae4416873aff529bc98dfeb19984fbe7292ed80862ba4ff330",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    },
+    "scripts/render-pages.cjs": {
+      "previous_sha256": "a26661f62129ca741e9c5f3c770a50a247b563c6f8a4c4740fabb314c95d4f80",
+      "reviewed_sha256": "ae7de9289a9603f6abca8838554a382af6821275fc32d91f4d37b99ed80c5438",
+      "scope": "Wave 100: Eliminate initial-load old-page flash across all 146 routes via 6-Layer canonical static SSR on Home/Outline/Interview/Role-Roadmaps, non-destructive hydrateStaticCollection in app.js, parallel head link-preload for page shards, and synchronous head dark-mode/language/hydration pre-paint guard."
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": [
+          [
+            "sched-ext-hugepages",
+            "当通用 CFS/EEVDF 配额调度在多 Chiplet 大内存机器上遭遇跨簇缓存失效时，进入 sched_ext BPF 专属队列与大页治理。"
+          ]
+        ]
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "sched-ext-hugepages",
+        "prereq": "先掌握 P0.1 Linux 进程与 CPU 配额、P0.2 虚拟内存与 OOM 账本，以及 P0.5 CPU 多级缓存与 NUMA 拓扑。",
+        "required": [
+          [
+            "cpu-cache-numa-cxl",
+            "理解多级缓存行与 NUMA 拓扑延迟后，深入四级页表 STLB 覆盖半径、2MiB/1GiB 预留大页与 Linux sched_ext 末级缓存亲和 BPF 调度。"
+          ],
+          [
+            "virtual-memory-oom",
+            "在标准 4KiB 按需缺页与 OOM 账本之上，治理透明大页（THP）同步内存规整引发的尾延迟尖峰。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cpo-ocs-liquid-power",
+        "prereq": "先掌握 C2.4 超节点互连与智算中心（NVLink 机柜背板、RoCE 胖树与液冷基础）。",
+        "required": [
+          [
+            "nvlink-rdma-fabric",
+            "掌握超节点铜缆背板、RoCEv2 胖树与基础液冷账本后，进一步拆解 1.6T CPO 硅光引擎、MEMS OCS 光电路交换与 120 kW 机柜同步功率脉冲治理。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": [
+          [
+            "serverless-wal-pageserver",
+            "对比共享无状态主从复制与新一代云原生“WAL 即数据库 + 多版本 Pageserver”存算分离架构及秒级克隆分支。"
+          ]
+        ]
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-wal-pageserver",
+        "prereq": "先掌握 C3.6 LSM-Tree 与列式存储引擎、C3.4 存储备份与时间点恢复（PITR），以及 C3.5 主从复制与故障切换。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解不可变分层归并存储结构后，拆解 Pageserver 基于 LSN 时间轴的 Image/Delta 多版本页物化引擎。"
+          ],
+          [
+            "storage-recovery",
+            "将传统全量备份加 WAL 时间点恢复演进为“日志即数据库”的无状态计算分离与 O(1) 秒级写时复制分支。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cilium-ebpf-cell-architecture",
+        "prereq": "先掌握 C4.5 Kubernetes 网络与 Service/CNI 机制，以及 C2.5 io_uring 与 eBPF 内核可编程数据面。",
+        "required": [
+          [
+            "k8s-networking",
+            "看清 Pod CNI 与 ClusterIP iptables 转发瓶颈后，升级至 Cilium eBPF connect() 原地翻译、Maglev 素数环与无 Sidecar 分层网格。"
+          ],
+          [
+            "io-uring-ebpf",
+            "将 eBPF 验证器、XDP 与套接字钩子原语落地到万级微服务负载均衡与 C(64,4) 混洗分片爆炸半径隔离。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": [
+          [
+            "cilium-ebpf-cell-architecture",
+            "跨可用区架构仍可能因控制面毒丸全局覆灭，延伸学习单元化密封架构（Cells）与组合数学混洗分片（Shuffle Sharding）。"
+          ]
+        ]
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": [
+          [
+            "mla-dualpipe-kv-pool",
+            "在跨机专家并行 All-to-All 通信瓶颈之上，引入 DualPipe 双向对称微批重叠与 MLA 低秩潜注意力协同加速。"
+          ]
+        ]
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mla-dualpipe-kv-pool",
+        "prereq": "先掌握 A1.9 FlashAttention 与 IO 复杂度、A3.8 MoE 专家路由，以及 A3.18 多租户推理网关与前缀亲和路由。",
+        "required": [
+          [
+            "flash-attention-io",
+            "在分块在线 Softmax IO 优化之上，用 MLA 低秩潜投影、矩阵吸收与解耦 RoPE 将长上下文 KV 显存再压缩 56.89 倍。"
+          ],
+          [
+            "llm-gateway-routing",
+            "将网关层前缀亲和路由下沉至跨机 RDMA 全局 DRAM/NVMe KV 记忆池，并用 DualPipe 双向流水掩盖 MoE 跨机通信。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "multimodal-computer-use-cascades",
+        "prereq": "先掌握 G13 多智能体窄契约与浏览器沙箱，以及 G7 智能体任务评估与独立产物验收。",
+        "required": [
+          [
+            "subagent-browser-harness",
+            "在单向分仓浏览器沙箱与宿主事实核验底座之上，构建无障碍树 Set-of-Mark 视觉锚定与 180 ms 界面静默防竞态屏障。"
+          ],
+          [
+            "agent-evaluation",
+            "将离线确定性评分器前移至运行时在线门禁，驱动高性价比的大小模型级联路由（省 71% 成本）与时间旅行轨迹回放。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "sched-ext-hugepages",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "cpo-ocs-liquid-power",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search",
+            "serverless-wal-pageserver"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "cilium-ebpf-cell-architecture",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing",
+            "mla-dualpipe-kv-pool"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness",
+            "multimodal-computer-use-cascades"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 105,
+    "reader_mastery_claims_added": 0,
+    "body_baseline_commit": "e690d9cad76274d3496af1c6b711178f5af9fb63",
+    "changed_bodies": [],
+    "changed_titles": {},
+    "new_chapters": [
+      "sched-ext-hugepages",
+      "cpo-ocs-liquid-power",
+      "serverless-wal-pageserver",
+      "cilium-ebpf-cell-architecture",
+      "mla-dualpipe-kv-pool",
+      "multimodal-computer-use-cascades"
+    ],
+    "added_code_blocks": {},
+    "revised_code_blocks": {}
+  }
+}

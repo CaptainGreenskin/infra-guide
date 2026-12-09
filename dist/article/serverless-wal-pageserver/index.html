@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><base href="/"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="解构 Aurora 与 Neon 代表的新一代 Serverless 关系数据库内核：剥离无状态计算节点的脏页刷盘职责，用 Paxos/Raft Safekeeper 日志仲裁与 LSN 分层 Pageserver 兑现秒级扩缩容与零拷贝数据库分支（Branching）。">
+<meta name="theme-color" content="#315dce"><title>存算分离云原生数据库内核：WAL 日志即数据库、Pageserver 多版本页重构与秒级分支克隆 · InfraAtlas</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2036%2036%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%2236%22%20y2%3D%2236%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%3Cstop%20offset%3D%2252%25%22%20stop-color%3D%22%232563eb%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%234338ca%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2236%22%20height%3D%2236%22%20rx%3D%229%22%20fill%3D%22url(%23g)%22%2F%3E%3Cpath%20d%3D%22M7%2023.5%2018%2029%2029%2023.5%2018%2018Z%22%20fill%3D%22%2393c5fd%22%20fill-opacity%3D%220.32%22%20stroke%3D%22%2393c5fd%22%20stroke-width%3D%221.4%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M7%2018.1%2018%2023.6%2029%2018.1%2018%2012.6Z%22%20fill%3D%22%23bfdbfe%22%20fill-opacity%3D%220.46%22%20stroke%3D%22%23dbeafe%22%20stroke-width%3D%221.45%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M7%2012.7%2018%2018.2%2029%2012.7%2018%207.2Z%22%20fill%3D%22%23fff%22%20stroke%3D%22%23fff%22%20stroke-width%3D%221.45%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cline%20x1%3D%2218%22%20y1%3D%2212.7%22%20x2%3D%2218%22%20y2%3D%2223.5%22%20stroke%3D%22%2338bdf8%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2212.7%22%20r%3D%222.9%22%20fill%3D%22%231d4ed8%22%2F%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2212.7%22%20r%3D%221.4%22%20fill%3D%22%2338bdf8%22%2F%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="style.css?v=4623749481b0"><link rel="stylesheet" href="course.css?v=71fb8dba4112"><link rel="stylesheet" href="curriculum.css?v=ab5ef7d4d270"><link rel="stylesheet" href="reading-comfort.css?v=2fff56c16237"><script data-early-reader-figures>/* Early pre-paint theme/language/hydration bootstrap & SVG figure viewer. */
+(()=>{
+ try{
+  const r=document.documentElement;
+  if(r?.nodeType===1){
+   const ls=typeof localStorage==='object'&&localStorage,loc=typeof location==='object'&&location;
+   if(ls&&(ls.getItem('cloudinfra-dark')==='true'))r.classList.add('dark');
+   const q=loc?(loc.search||''):'',p=loc?(loc.pathname||''):'';
+   const en=/(?:^|[?&])lang=en(?:&|$)/.test(q)||(!/(?:^|[?&])lang=zh(?:&|$)/.test(q)&&!!ls&&ls.getItem('infraguide-lang')==='en');
+   if(en){r.dataset.infraLang='en';r.lang='en';}
+   if(/\/(?:article|track|module)\//.test(p)&&ls){
+    const pref=JSON.parse(ls.getItem('infraguide-reading')||'null');
+    if(pref?.large===true)r.classList.add('reading-large');
+    if(pref?.focus===true)r.classList.add('reading-focus');
+   }
+   const clean=p.replace(/^\/infra-guide(?=\/)/,'')||'/';
+   const hasHomeAct=clean==='/'&&!!ls&&['cloudinfra-progress','infraguide-reading-position','infraguide-course-progress','cloudinfra-checks','infraguide-bookmarks','infraguide-notes','infraguide-quiz'].some(k=>{const v=ls.getItem(k);return !!v&&v!=='{}'&&v!=='null';});
+   if(en||(clean!=='/'&&clean!=='/about/'&&clean!=='/start/')||hasHomeAct){
+    r.classList.add('infra-hydrating');
+    setTimeout(()=>r.classList.remove('infra-hydrating'),1100);
+   }
+  }
+ }catch{}
+ const figureSelector='#main .training-figure',svgLink='a[href*=".svg"]:not([download])';
+ let view,opener;
+ function isEn(){
+  try{
+   const dl=document.documentElement?.dataset?.infraLang;
+   if(dl==='en'||dl==='zh')return dl==='en';
+   if(typeof location==='object'&&/(?:^|[?&])lang=en(?:&|$)/.test(location.search||''))return true;
+   return typeof localStorage==='object'&&localStorage.getItem('infraguide-lang')==='en';
+  }catch{return false;}
+ }
+
+ function createView(){
+  const dialog=document.createElement('dialog');
+  if(typeof dialog.showModal!=='function')return;
+  dialog.className='reader-dialog reader-figure-dialog';
+  dialog.setAttribute('aria-labelledby','reader-figure-title');
+  dialog.innerHTML='<div class="reader-dialog-head"><h2 id="reader-figure-title"></h2><div class="reader-zoom-controls"><button type="button" data-reader-prev hidden></button><button type="button" data-reader-next hidden></button><button type="button" data-reader-fit></button><button type="button" data-reader-zoom-out></button><button type="button" data-reader-zoom></button><button type="button" data-reader-close></button></div></div><p class="reader-pan-hint"></p><div class="reader-image-stage" tabindex="0"><img alt=""></div><p class="reader-image-caption"></p>';
+  const stage=dialog.querySelector('.reader-image-stage'),expandedImage=stage.querySelector('img');
+  const caption=dialog.querySelector('.reader-image-caption');
+  const prevBtn=dialog.querySelector('[data-reader-prev]'),nextBtn=dialog.querySelector('[data-reader-next]');
+  const fitBtn=dialog.querySelector('[data-reader-fit]'),zoomOutBtn=dialog.querySelector('[data-reader-zoom-out]'),zoomBtn=dialog.querySelector('[data-reader-zoom]'),closeBtn=dialog.querySelector('[data-reader-close]');
+  let scale=1,fits=true,aspect=0,lastImage=null,lastFigure=null;
+  function galleryList(){
+   const all=[...(document.querySelectorAll(figureSelector+' img')||[])];
+   const active=all.filter(img=>!img.closest?.('details:not([open]),[hidden]'));
+   if(lastImage&&!active.includes(lastImage))active.push(lastImage);
+   return active.length?active:all;
+  }
+  function humanizeSvgStem(img){
+   const raw=((img?.currentSrc||img?.src||'').match(/([^/]+)\.svg/)?.[1]||'').replace(/[-_]+/g,' ').trim();
+   return raw?raw.replace(/\b([a-z0-9]+)/gi,w=>/^(cpu|gpu|tpu|npu|kv|mla|cpo|ocs|wal|lsm|ebpf|cilium|rdma|roce|nvme|pcie|numa|cxl|hbm|oom|tlb|cfs|rpc|slo|sre|rag|mcp|gui|rl|ppo|dpo|grpo|ddp|fsdp|tp|pp|io|acl|cas|dns|tcp|tls|vpc|k8s|csi|cni|hpa)$/i.test(w)?w.toUpperCase():w[0].toUpperCase()+w.slice(1)):'';
+  }
+  function enCaptionFor(img,fig){
+   const secH2=fig?.closest?.('.article-section')?.querySelector?.('h2')?.textContent?.trim()||'';
+   const cleanSec=secH2&&!/[\u4e00-\u9fff]/.test(secH2)?secH2.replace(/^(\d{2})(?=\S)/,'$1 · '):'';
+   const stem=humanizeSvgStem(img);
+   const h1Txt=document.querySelector?.('.article h1')?.textContent?.trim()||'';
+   const cleanH1=h1Txt&&!/[\u4e00-\u9fff]/.test(h1Txt)?h1Txt:'';
+   if(stem&&cleanSec)return 'Figure · '+stem+' — '+cleanSec;
+   if(stem&&cleanH1)return 'Figure · '+stem+' ('+cleanH1+')';
+   return 'Figure · '+(stem||cleanSec||cleanH1||'Systems Architecture');
+  }
+  function syncTitle(){
+   const titleEl=dialog.querySelector('#reader-figure-title');
+   if(!titleEl)return;
+   const enNow=isEn(),list=galleryList(),idx=lastImage?list.indexOf(lastImage):-1,multi=list.length>1&&idx>=0;
+   const counter=multi?(' ('+(idx+1)+' / '+list.length+')'):'';
+   const zoomTag=fits?'':(' · '+Math.round(scale*100)+'%');
+   titleEl.textContent=(enNow?'Architecture Diagram':'图解')+counter+zoomTag;
+  }
+  function fit(){
+   fits=true;scale=1;
+   const frame=getComputedStyle(stage);
+   const limit=parseFloat(frame.maxHeight)-parseFloat(frame.borderTopWidth)-parseFloat(frame.borderBottomWidth)-parseFloat(frame.paddingTop)-parseFloat(frame.paddingBottom);
+   const ratio=aspect||expandedImage.naturalWidth/expandedImage.naturalHeight;
+   const width=Number.isFinite(limit)&&Number.isFinite(ratio)&&ratio>0?Math.min(stage.clientWidth,Math.max(1,limit)*ratio):stage.clientWidth;
+   expandedImage.style.width=width+'px';expandedImage.style.maxWidth='100%';
+   expandedImage.style.maxHeight=Number.isFinite(limit)?Math.max(1,limit)+'px':'none';
+   expandedImage.style.margin='0 auto';stage.scrollTo({top:0,left:0,behavior:'instant'});
+   syncTitle();
+  }
+  function zoomIn(){
+   const first=Math.max(1.5*expandedImage.getBoundingClientRect().width/stage.clientWidth,960/stage.clientWidth);
+   scale=Math.min(fits?first:scale+0.5,4);fits=false;
+   expandedImage.style.maxWidth='none';expandedImage.style.maxHeight='none';expandedImage.style.margin='0';expandedImage.style.width=(scale*100)+'%';
+   syncTitle();
+  }
+  function zoomOut(){
+   if(fits)return;
+   if(scale<=1.35){fit();return;}
+   scale=Math.max(1,scale-0.5);
+   expandedImage.style.width=(scale*100)+'%';
+   syncTitle();
+  }
+  function syncChrome(){
+   const enNow=isEn();
+   const list=galleryList(),idx=lastImage?list.indexOf(lastImage):-1,multi=list.length>1&&idx>=0;
+   syncTitle();
+   const hintEl=dialog.querySelector('.reader-pan-hint');
+   if(hintEl)hintEl.textContent=enNow?(multi?'Scroll to pan when zoomed · Keys: [ / ] switch · + / − / 0 / Esc':'Scroll to pan when zoomed · Keys: + / − / 0 / Esc'):(multi?'放大后可滑动 · 快捷键：[ / ] 换图 · + / − / 0 / Esc':'放大后可横向和纵向滑动 · 快捷键：+ / − / 0 / Esc');
+   if(prevBtn){prevBtn.hidden=!multi;prevBtn.textContent=enNow?'‹ Prev':'‹ 上一幅';prevBtn.setAttribute('aria-label',enNow?'Previous diagram':'上一幅图解');prevBtn.setAttribute('title',enNow?'Previous figure ([)':'上一幅 ([)');}
+   if(nextBtn){nextBtn.hidden=!multi;nextBtn.textContent=enNow?'Next ›':'下一幅 ›';nextBtn.setAttribute('aria-label',enNow?'Next diagram':'下一幅图解');nextBtn.setAttribute('title',enNow?'Next figure (])':'下一幅 (])');}
+   fitBtn.textContent=enNow?'Fit Window':'适合窗口';fitBtn.setAttribute('title',enNow?'Shortcut: 0':'快捷键：0');
+   if(zoomOutBtn){zoomOutBtn.textContent=enNow?'Zoom −':'缩小 −';zoomOutBtn.setAttribute('aria-label',enNow?'Zoom out diagram':'缩小图解');zoomOutBtn.setAttribute('title',enNow?'Shortcut: -':'快捷键：-');}
+   zoomBtn.textContent=enNow?'Zoom +':'放大 +';zoomBtn.setAttribute('aria-label',enNow?'Zoom in diagram':'放大图解');zoomBtn.setAttribute('title',enNow?'Shortcut: +':'快捷键：+');
+   closeBtn.textContent=enNow?'Close ×':'关闭 ×';closeBtn.setAttribute('aria-label',enNow?'Close diagram':'关闭图解');
+   stage.setAttribute('aria-label',enNow?'Architecture diagram, scrollable':'图解，可滚动查看');
+   if(lastImage&&lastFigure){
+    const rawCap=lastFigure.querySelector('figcaption')?.childNodes[0]?.textContent.trim()||lastImage.alt;
+    const capTxt=(enNow&&/[\u4e00-\u9fff]/.test(rawCap||''))?enCaptionFor(lastImage,lastFigure):rawCap;
+    caption.textContent=capTxt;
+    expandedImage.alt=(enNow&&/[\u4e00-\u9fff]/.test(lastImage.alt||''))?(capTxt||enCaptionFor(lastImage,lastFigure)):lastImage.alt;
+   }
+  }
+  function stepGallery(delta){
+   const list=galleryList();
+   if(list.length<2||!lastImage)return;
+   const idx=list.indexOf(lastImage);
+   if(idx<0)return;
+   const nextImg=list[(idx+delta+list.length)%list.length];
+   const nextFig=nextImg?.closest?.(figureSelector);
+   if(!nextImg||!nextFig)return;
+   const nextLink=nextImg.closest?.('a');
+   opener=(nextLink&&nextFig.contains?.(nextLink)&&nextLink.matches?.(svgLink))?nextLink:nextImg;
+   load(nextImg,nextFig);
+   fit();
+  }
+  function load(image,figure){
+   lastImage=image;lastFigure=figure;
+   expandedImage.src=image.currentSrc||image.src;
+   expandedImage.alt=image.alt;
+   const width=Number(image.getAttribute('width'))||image.naturalWidth,height=Number(image.getAttribute('height'))||image.naturalHeight;
+   aspect=width>0&&height>0?width/height:0;
+   syncChrome();
+  }
+  prevBtn?.addEventListener('click',()=>stepGallery(-1));
+  nextBtn?.addEventListener('click',()=>stepGallery(1));
+  fitBtn.addEventListener('click',fit);
+  zoomOutBtn?.addEventListener('click',zoomOut);
+  zoomBtn.addEventListener('click',zoomIn);
+  expandedImage.addEventListener('load',()=>{if(dialog.open&&fits)fit();});
+  window.addEventListener('resize',()=>{if(dialog.open&&fits)fit();});
+  closeBtn.addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('click',event=>{
+   if(event.target!==dialog)return;
+   const box=dialog.getBoundingClientRect();
+   if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)dialog.close();
+  });
+  dialog.addEventListener('close',()=>{
+   if(dialog.open)return;
+   const previous=opener;opener=null;
+   if(document.querySelector('dialog.reader-dialog[open]'))return;
+   document.body.classList.remove('reader-modal-open');
+   if(previous?.isConnected)previous.focus({preventScroll:true});
+  });
+  document.body.appendChild(dialog);
+  return {dialog,fit,zoomIn,zoomOut,stepGallery,isFitted:()=>fits,syncChrome,load};
+ }
+
+ function activate(event){
+  if(event.defaultPrevented||event.button>0||event.altKey||event.ctrlKey||event.metaKey||event.shiftKey)return;
+  const target=event.target,figure=target?.closest?.(figureSelector);
+  if(!figure)return;
+  const link=target.closest('a');
+  if(link&&(!figure.contains(link)||!link.matches(svgLink)))return;
+  const image=link?link.querySelector('img'):target.closest('img');
+  if(!image||image.closest(figureSelector)!==figure)return;
+  view??=createView();
+  if(!view||view.dialog.open)return;
+  view.load(image,figure);
+  try{view.dialog.showModal();}catch{return;}
+  opener=link||image;
+  event.preventDefault();
+  document.body.classList.add('reader-modal-open');
+  view.fit();
+ }
+ document.addEventListener('click',activate);
+ document.addEventListener('keydown',event=>{
+  if(view?.dialog.open&&!event.altKey&&!event.ctrlKey&&!event.metaKey){
+   if(event.key==='+'||event.key==='='){event.preventDefault();view.zoomIn();return;}
+   if(event.key==='-'||event.key==='_'){event.preventDefault();view.zoomOut();return;}
+   if(event.key==='0'){event.preventDefault();view.fit();return;}
+   if(event.key==='['||(event.key==='ArrowLeft'&&view.isFitted())){event.preventDefault();view.stepGallery(-1);return;}
+   if(event.key===']'||(event.key==='ArrowRight'&&view.isFitted())){event.preventDefault();view.stepGallery(1);return;}
+  }
+  if(event.repeat||(event.key!=='Enter'&&event.key!==' '))return;
+  if(event.target?.matches?.(figureSelector+' img[role="button"]')&&!event.target.closest('a'))activate(event);
+ });
+
+ function enhanceOpeners(){
+  if(typeof HTMLDialogElement!=='function'||typeof HTMLDialogElement.prototype.showModal!=='function')return;
+  const en=isEn();
+  for(const image of document.querySelectorAll(figureSelector+' img')){
+   const link=image.closest('a');
+   if(link&&!link.matches(svgLink))continue;
+   const trigger=link||image;
+   trigger.setAttribute('aria-haspopup','dialog');
+   image.style.cursor='zoom-in';
+   if(!link){
+    image.tabIndex=0;
+    image.setAttribute('role','button');
+    const rawAlt=image.alt||'';
+    const enLbl=(en&&/[\u4e00-\u9fff]/.test(rawAlt))?(((image.currentSrc||image.src||'').match(/([^/]+)\.svg/)?.[1]||'Diagram').replace(/[-_]+/g,' ')):rawAlt;
+    image.setAttribute('aria-label',(en?'Zoom: ':'放大：')+enLbl);
+   }
+  }
+  if(view)view.syncChrome();
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',enhanceOpeners,{once:true});
+ else enhanceOpeners();
+ window.addEventListener('infra-ready',enhanceOpeners);
+ if(typeof MutationObserver==='function'&&document.documentElement?.nodeType===1){
+  new MutationObserver(()=>enhanceOpeners()).observe(document.documentElement,{attributes:true,attributeFilter:['data-infra-lang']});
+ }
+})();
+</script><template id="reader-full-runtime"><script defer src="runtime-01.js?v=31925940d087"></script><script defer src="runtime-02.js?v=d5f3f7142188"></script><script defer src="runtime-03.js?v=353d3880e884"></script><script defer src="runtime-04.js?v=865ac2fc0a5f"></script><script defer src="runtime-05.js?v=2d5718afbcb4"></script><script defer src="runtime-06.js?v=6b9d46ae89aa"></script><script defer src="reading-comfort.js?v=3562ed0565d0"></script><script defer src="site-search.js?v=5db4ac3dc794"></script><script defer src="app.js?v=8e020ecb93c1"></script></template><script defer src="/reader-assets/reader-bootstrap.1d604ed02138.js"></script>
+
+
+<link rel="stylesheet" href="learning-connections.css?v=b5ba8b50851f">
+<noscript><style>
+#search-open,#theme,#mobile-menu,.reading-toolbar,.static-mobile-nav{display:none}
+@media(max-width:900px){
+ html{scroll-padding-top:0}
+ .doc-layout .article [id]{scroll-margin-top:calc(var(--reader-header) + 12px)}
+ .header-actions{padding-right:78px}
+ .static-mobile-nav{display:block;position:absolute;top:11px;right:25px}
+ .static-mobile-nav>summary{min-height:44px;padding:11px 8px;color:var(--text);font-size:14px;cursor:pointer}
+ .static-mobile-nav>nav{position:absolute;top:100%;right:0;display:grid;min-width:168px;padding:6px 12px;background:var(--surface);border:1px solid var(--line);border-radius:7px;box-shadow:var(--shadow)}
+ .static-mobile-nav a{padding:11px 6px;font-size:14px;white-space:nowrap}
+ .static-mobile-nav a+a{border-top:1px solid var(--line)}
+}
+</style></noscript>
+<link rel="canonical" href="https://captaingreenskin.github.io/infra-guide/article/serverless-wal-pageserver/"><meta property="og:type" content="article"><meta property="og:site_name" content="InfraAtlas"><meta property="og:locale" content="zh_CN"><meta property="og:title" content="存算分离云原生数据库内核：WAL 日志即数据库、Pageserver 多版本页重构与秒级分支克隆 · InfraAtlas"><meta property="og:description" content="解构 Aurora 与 Neon 代表的新一代 Serverless 关系数据库内核：剥离无状态计算节点的脏页刷盘职责，用 Paxos/Raft Safekeeper 日志仲裁与 LSN 分层 Pageserver 兑现秒级扩缩容与零拷贝数据库分支（Branching）。"><meta property="og:url" content="https://captaingreenskin.github.io/infra-guide/article/serverless-wal-pageserver/"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"存算分离云原生数据库内核：WAL 日志即数据库、Pageserver 多版本页重构与秒级分支克隆","description":"解构 Aurora 与 Neon 代表的新一代 Serverless 关系数据库内核：剥离无状态计算节点的脏页刷盘职责，用 Paxos/Raft Safekeeper 日志仲裁与 LSN 分层 Pageserver 兑现秒级扩缩容与零拷贝数据库分支（Branching）。","inLanguage":"zh-CN","url":"https://captaingreenskin.github.io/infra-guide/article/serverless-wal-pageserver/","mainEntityOfPage":"https://captaingreenskin.github.io/infra-guide/article/serverless-wal-pageserver/","dateModified":"2026-12-08","author":{"@type":"Organization","name":"InfraAtlas"},"isAccessibleForFree":true}</script><link rel="preload" as="script" href="/chapter-packs/serverless-wal-pageserver.js?v=b27ea92583f8"><link rel="preload" as="script" href="/chapter-calculators.js?v=997986330c5d"></head>
+<body>
+<a class="skip" href="/article/serverless-wal-pageserver/#main">跳到主要内容</a>
+<header class="header"><div class="header-inner">
+<a class="brand" href="/" aria-label="InfraAtlas 首页"><svg class="brand-prism" viewBox="0 0 36 36" aria-hidden="true"><defs><linearGradient id="ia-bg" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#172554"/><stop offset="52%" stop-color="#2563eb"/><stop offset="100%" stop-color="#4338ca"/></linearGradient></defs><rect x="1.5" y="1.5" width="33" height="33" rx="9" fill="url(#ia-bg)" stroke="#60a5fa" stroke-opacity="0.38" stroke-width="1"/><path d="M7.5 23.4 18 28.6 28.5 23.4 18 18.2Z" fill="#93c5fd" fill-opacity="0.28" stroke="#93c5fd" stroke-width="1.35" stroke-linejoin="round"/><path d="M7.5 18.1 18 23.3 28.5 18.1 18 12.9Z" fill="#bfdbfe" fill-opacity="0.42" stroke="#dbeafe" stroke-width="1.4" stroke-linejoin="round"/><path d="M7.5 12.8 18 18.0 28.5 12.8 18 7.6Z" fill="#ffffff" fill-opacity="0.96" stroke="#ffffff" stroke-width="1.4" stroke-linejoin="round"/><line x1="18" y1="12.8" x2="18" y2="23.4" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round"/><circle cx="18" cy="12.8" r="2.8" fill="#1d4ed8" stroke="none"/><circle cx="18" cy="12.8" r="1.35" fill="#38bdf8" stroke="none"/></svg><span class="brand-wordmark"><span class="brand-main">Infra<span class="brand-accent">Atlas</span></span><small class="brand-sub" data-brand-sub>全栈系统与智能底座</small></span></a>
+<nav class="top-nav" aria-label="主导航" data-six-pillar-nav="1"><a href="/outline/">全栈大纲</a><a href="/article/gpu-execution/" data-pillar-nav="hardware">01 硬件体系</a><a href="/article/linux-resource/" data-pillar-nav="systems">02 系统内核</a><a href="/article/database-index-locks/" data-pillar-nav="data">03 数据·AI Data</a><a href="/track/cloud/" data-pillar-nav="cloud">04 云原生</a><a class="ai-nav" href="/track/ai/" data-pillar-nav="ai">05 大模型系统</a><a href="/track/agent/" data-pillar-nav="agent">06 智能体系统</a><a href="/courses/">剧场</a><a href="/labs/">实验</a><a href="/interview/">面试</a></nav>
+<div class="header-actions"><div class="infra-lang-switch" role="group" aria-label="Language Switch / 语言切换"><button type="button" class="infra-lang-btn is-active" data-set-lang="zh" aria-pressed="true">中文</button><button type="button" class="infra-lang-btn" data-set-lang="en" aria-pressed="false">EN</button></div><button id="search-open" class="search-open" aria-label="搜索知识库"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>搜索文档</span><kbd>⌘ K</kbd></button><button id="theme" class="icon-btn" aria-label="切换深色模式"><svg viewBox="0 0 24 24"><path d="M20 15.6A8.5 8.5 0 0 1 8.4 4 8.5 8.5 0 1 0 20 15.6Z"/></svg></button><a class="github-link" href="https://github.com/CaptainGreenskin/infra-guide" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 查看公开源码">GitHub <span aria-hidden="true">↗</span></a><button id="mobile-menu" class="icon-btn mobile-only" aria-label="打开导航" aria-expanded="false">☰</button></div>
+</div><noscript><details class="static-mobile-nav"><summary>导航</summary><nav aria-label="主导航"><a href="/outline/">全栈大纲</a><a href="/article/gpu-execution/" data-pillar-nav="hardware">01 硬件体系</a><a href="/article/linux-resource/" data-pillar-nav="systems">02 系统内核</a><a href="/article/database-index-locks/" data-pillar-nav="data">03 数据·AI Data</a><a href="/track/cloud/" data-pillar-nav="cloud">04 云原生</a><a class="ai-nav" href="/track/ai/" data-pillar-nav="ai">05 大模型系统</a><a href="/track/agent/" data-pillar-nav="agent">06 智能体系统</a><a href="/courses/">剧场</a><a href="/labs/">实验</a><a href="/interview/">面试</a></nav></details></noscript></header>
+<noscript><p class="container evidence-note">正文与目录可直接阅读；计算器、搜索和本地阅读记录需要启用JavaScript。</p></noscript><!-- APP_START --><div id="app" data-static-path="/article/serverless-wal-pageserver/" data-static-version="0e1096fe6f8c4807fb6e7b901f6df2657b62d3678043bc37d9311d67123c32c0" data-static-article="serverless-wal-pageserver"><main class="doc-layout" id="main" tabindex="-1"><aside class="sidebar" aria-label="章节导航"><a class="side-home" href="/outline/">← 全站大纲</a>
+  <div class="side-heading"><span>Cloud Infra · 目录</span><span>46 章 + 1 实战</span></div><details data-directory-module="foundation" ><summary><a href="/article/linux-resource/" ><span>P0</span>前置基础知识</a></summary><div class="side-links"><a href="/article/linux-resource/" title="进程、线程与资源：为什么机器空闲，程序仍然很慢" >P0.1 进程、线程与资源</a><a href="/article/virtual-memory-oom/" title="虚拟内存与 OOM：导出任务为什么被终止" >P0.2 虚拟内存与 OOM</a><a href="/article/concurrency-pools/" title="并发与线程池：锁、排队和容量" >P0.3 并发、锁与线程池</a><a href="/article/distributed-systems/" title="超时、重试与幂等：系统最难处理的是“结果未知”" >P0.4 超时、重试与幂等</a><a href="/article/cpu-cache-numa-cxl/" title="计算芯片与内存墙：CPU 流水线、多级 Cache、NUMA 与 HBM/CXL" >P0.5 CPU 缓存一致性、NUMA 与内存墙</a><a href="/article/sched-ext-hugepages/" title="可编程内核调度与大页内存架构：sched_ext BPF 调度器、2MB/1GB 大页与 THP 抖动治理" >P0.6 sched_ext BPF 调度与大页内存架构</a></div></details><details data-directory-module="compute" ><summary><a href="/article/cloud-overview/" ><span>C1</span>云计算与虚拟化</a></summary><div class="side-links"><a href="/article/cloud-overview/" title="云计算架构：服务模型、资源与责任边界" >C1.1 云计算架构与服务模型</a><a href="/article/cloud-compute/" title="计算资源：虚拟化、规格与容量预算" >C1.2 虚拟化与计算资源</a><a href="/article/pcie-nvme-media/" title="机内总线与闪存介质：PCIe 拓扑、P2P DMA 与 NVMe SSD 物理层" >C1.3 PCIe 总线拓扑与 NVMe 闪存介质</a><a href="/article/firecracker-microvm/" title="安全微虚拟机与毫秒级沙箱底座：Firecracker、KVM 页表与快照克隆" >C1.4 安全微虚拟机与快照克隆隔离底座</a></div></details><details data-directory-module="network" ><summary><a href="/article/vpc-network/" ><span>C2</span>云网络与流量</a></summary><div class="side-links"><a href="/article/vpc-network/" title="云网络：DNS、路由、访问控制与返回路径" >C2.1 DNS、路由与网络边界</a><a href="/article/network-diagnosis/" title="网络诊断：连接、首字节与传输时序" >C2.2 网络诊断与请求时序</a><a href="/article/tcp-event-loop/" title="TCP与I/O：从连接、字节流到epoll事件循环" >C2.3 TCP、I/O 与 epoll</a><a href="/article/nvlink-rdma-fabric/" title="超节点互连与智算中心：NVLink 机柜背板、IB/RoCE 胖树拓扑与液冷供电" >C2.4 NVLink 超节点、RDMA 胖树与机房物理层</a><a href="/article/io-uring-ebpf/" title="异步 I/O 与内核可编程数据面：io_uring 双环队列与 eBPF 加速" >C2.5 io_uring 异步 I/O 与 eBPF 数据面</a><a href="/article/cpo-ocs-liquid-power/" title="硅光互连与百千瓦机柜底座：CPO 共封装光学、OCS 光交换拓扑与液冷供电协同" >C2.6 硅光 CPO、OCS 光交换与百千瓦液冷</a></div></details><details data-directory-module="cloud-data" open><summary><a href="/article/training-storage/" ><span>C3</span>云存储与数据服务</a></summary><div class="side-links"><a href="/article/training-storage/" title="云存储：块、文件、对象与访问性能" >C3.1 块、文件与对象存储</a><a href="/article/database-index-locks/" title="数据库访问：索引、事务与锁等待" >C3.2 SQL 索引、事务与锁</a><a href="/article/cache-consistency/" title="缓存一致性与击穿：旧值为何重新出现" >C3.3 缓存一致性与击穿</a><a href="/article/storage-recovery/" title="存储发布与恢复：版本、提交点与校验" >C3.4 存储版本、发布与恢复</a><a href="/article/mysql-recovery/" title="MySQL日志与恢复：从提交、崩溃到按点重放" >C3.5 MySQL 日志与恢复</a><a href="/article/mysql-replication/" title="MySQL复制与切换：先解释旧读，再证明谁能写" >C3.6 MySQL 复制与切换</a><a href="/article/lsm-columnar-storage/" title="存储引擎双范式：LSM-Tree 写优归并引擎与 Parquet 列式分析编码" >C3.7 LSM-Tree 归并引擎与列式存储</a><a href="/article/vector-hybrid-search/" title="向量检索引擎与多租户混合搜索：HNSW、IVF-PQ 与倒数排名融合" >C3.8 向量检索引擎与多租户混合搜索</a><a href="/article/serverless-wal-pageserver/" title="存算分离云原生数据库内核：WAL 日志即数据库、Pageserver 多版本页重构与秒级分支克隆" class="current" aria-current="page">C3.9 存算分离数据库与秒级分支克隆</a></div></details><details data-directory-module="native" ><summary><a href="/article/container-runtime/" ><span>C4</span>容器与 Kubernetes 编排</a></summary><div class="side-links"><a href="/article/container-runtime/" title="容器运行原理：镜像、进程、隔离与资源" >C4.1 容器、镜像与隔离</a><a href="/article/kubernetes-basics/" title="Kubernetes 控制面：对象、调谐与生命周期" >C4.2 Kubernetes 对象与控制面</a><a href="/article/k8s-workloads/" title="Kubernetes 工作负载：从声明到可用与滚动更新" >C4.3 工作负载与滚动更新</a><a href="/article/scheduling-resources/" title="Kubernetes 调度：资源、亲和与拓扑约束" >C4.4 调度、亲和与拓扑</a><a href="/article/k8s-networking/" title="Kubernetes 网络：从 DNS、Service 到容器回包" >C4.5 Pod、Service 与容器网络</a><a href="/article/k8s-storage/" title="Kubernetes 存储：PVC、拓扑、挂载与数据恢复" >C4.6 PVC、持久卷与恢复</a><a href="/article/config-secrets/" title="配置与密钥：传播、重读与版本生效" >C4.7 配置、密钥与生效过程</a><a href="/article/k8s-autoscaling/" title="Kubernetes 弹性：HPA、节点容量与排队预算" >C4.8 HPA 与节点容量</a><a href="/article/control-plane-consensus/" title="控制面协调存储：从多数派提交到观察与恢复" >C4.9 etcd、多数派与恢复</a><a href="/article/cilium-ebpf-cell-architecture/" title="无 Sidecar 服务网格与单元化爆炸半径隔离：Cilium eBPF 数据面、Maglev 一致性哈希与 Cell 容灾" >C4.10 无 Sidecar eBPF 网格与混洗单元容灾</a></div></details><details data-directory-module="serverless" ><summary><a href="/article/serverless-execution/" ><span>C5</span>Serverless 与事件驱动</a></summary><div class="side-links"><a href="/article/serverless-execution/" title="Serverless 与事件驱动：执行、重试、幂等与成本" >C5.1 Serverless 与事件驱动</a><a href="/article/message-delivery/" title="消息投递与确认：从入队、处理到业务完成" >C5.2 消息投递与确认</a></div></details><details data-directory-module="cloud-delivery" ><summary><a href="/article/delivery/" ><span>C6</span>平台工程、IaC 与 GitOps</a></summary><div class="side-links"><a href="/article/delivery/" title="平台交付：制品、配置、数据迁移与回退" >C6.1 制品、发布与回退</a><a href="/article/terraform-state/" title="Terraform状态与漂移：配置、锁、刷新和资源归属" >C6.2 Terraform 状态与漂移</a><a href="/article/gitops-reconciliation/" title="GitOps调谐：从Git期望到对象、进程与业务结果" >C6.3 GitOps 与持续调谐</a></div></details><details data-directory-module="cloud-security" ><summary><a href="/article/iam-security/" ><span>C7</span>身份、安全与多租户</a></summary><div class="side-links"><a href="/article/iam-security/" title="身份与最小权限：谁能让系统做什么" >C7.1 身份、授权与最小权限</a></div></details><details data-directory-module="cloud-capacity" ><summary><a href="/article/elasticity/" ><span>C8</span>容量、弹性与成本</a></summary><div class="side-links"><a href="/article/elasticity/" title="容量与弹性：故障域、扩容时序与排队" >C8.1 容量、排队与弹性</a></div></details><details data-directory-module="sre" ><summary><a href="/article/slo/" ><span>C9</span>SRE、可观测与故障恢复</a></summary><div class="side-links"><a href="/article/slo/" title="可靠性目标：SLI、SLO 与错误预算" >C9.1 SLI、SLO 与错误预算</a><a href="/article/observability/" title="可观测性：用指标定位范围，用日志和追踪解释路径" >C9.2 指标、日志与追踪</a><a href="/article/incident/" title="故障诊断：影响、时间线、假设与验证" >C9.3 故障诊断与时间线</a><a href="/article/resilience/" title="恢复工程：故障域、RPO、RTO 与演练" >C9.4 RPO、RTO 与恢复工程</a></div></details><details data-directory-module="practice" ><summary><a href="/article/cloud-service-lab/" ><span>S</span>综合设计与工程实战</a></summary><div class="side-links"><a href="/article/cloud-service-lab/" title="综合实战：一个服务的探针、版本发布与指标验证" >S2 云服务发布与观测实战</a></div></details>
+  <div class="side-progress"><div><span>本主题阅读进度</span><b>0 / 47</b></div>
+   <div class="progress-bar"><span style="width:0%"></span></div><span>仅保存在当前浏览器</span></div></aside>
+  <article class="article"><div class="breadcrumb"><a href="/">知识库</a><span>／</span><a href="/module/cloud-data/">云存储与数据服务</a><span>／</span><span>C3.9</span></div><h1>C3.9 存算分离云原生数据库内核：WAL 日志即数据库、Pageserver 多版本页重构与秒级分支克隆</h1>
+   <div class="reading-toolbar" role="group" aria-label="阅读工具"><button type="button" data-reader-contents aria-haspopup="dialog">本页目录 <span aria-hidden="true">≡</span></button><div class="reading-display"><button type="button" data-reader-large aria-pressed="false" title="切换大字阅读">大字</button><button type="button" data-reader-focus aria-pressed="false">专注阅读</button></div></div><details class="mobile-contents"><summary>章节导航与本文目录</summary><a href="/module/cloud-data/">← 返回本模块目录</a><div class="chapter-toc-section"><a data-toc="section-1" href="/article/serverless-wal-pageserver/#section-1">1. 单体云数据库全页写与脏页刷盘放大</a></div><div class="chapter-toc-section"><a data-toc="section-2" href="/article/serverless-wal-pageserver/#section-2">2. 日志即数据库契约与 Safekeeper 仲裁</a></div><div class="chapter-toc-section"><a data-toc="section-3" href="/article/serverless-wal-pageserver/#section-3">3. Pageserver 多版本分层与按位点拼页</a></div><div class="chapter-toc-section"><a data-toc="section-4" href="/article/serverless-wal-pageserver/#section-4">4. 14ms 零拷贝写时复制数据库分支</a></div><div class="chapter-toc-section"><a data-toc="section-5" href="/article/serverless-wal-pageserver/#section-5">5. Scale-to-Zero 冷启与本地文件页缓存</a></div><div class="chapter-toc-section"><a data-toc="section-6" href="/article/serverless-wal-pageserver/#section-6">6. 单主写一致性、LSN 追尾与回收地平线</a></div><div class="chapter-toc-section"><a data-toc="section-7" href="/article/serverless-wal-pageserver/#section-7">7. 确定性实验：64 倍写减负与分支存储账</a></div><div class="chapter-toc-section"><a data-toc="section-8" href="/article/serverless-wal-pageserver/#section-8">8. 长增量链读雪崩、孤儿锁 GC 与连接风暴</a></div><a data-toc="concept-path" href="/article/serverless-wal-pageserver/#concept-path">概念回顾</a><a data-toc="transfer-practice" href="/article/serverless-wal-pageserver/#transfer-practice">迁移练习</a><a data-toc="self-check" href="/article/serverless-wal-pageserver/#self-check">自我检验</a><a data-toc="references" href="/article/serverless-wal-pageserver/#references">参考资料</a></details><p class="intro">算清 128 B 纯日志落盘相对 8 KiB 脏页刷盘的 64.0× 网络写放大削减，以及 2.4 TiB 生产库派生 50 个 CI 测试分支节省 97.99% 存储账本。</p>
+   <details class="guided-contract"><summary>先修与实验条件</summary><div class="learning-contract">
+  <p class="description">解构 Aurora 与 Neon 代表的新一代 Serverless 关系数据库内核：剥离无状态计算节点的脏页刷盘职责，用 Paxos/Raft Safekeeper 日志仲裁与 LSN 分层 Pageserver 兑现秒级扩缩容与零拷贝数据库分支（Branching）。</p>
+  <div class="article-meta"><span class="category">云存储与数据服务</span><span>数据内核 + 账本核对</span><span>·</span><span>六层前沿基础设施扩展专题</span></div>
+  <div class="tag-row"><span class="tag">存算分离</span><span class="tag">The Log is the Database</span><span class="tag">Pageserver</span><span class="tag">数据库分支</span><span class="tag">Serverless DB</span></div>
+  <strong>读完这一章，你应该能</strong><ul><li>剖析传统单体共享无状态（Shared-Nothing）PostgreSQL/MySQL 在云盘架构下的双重写放大（WAL + Full Page Writes + 8 KiB 脏页检查点刷盘）</li><li>掌握“The Log is the Database”核心契约：无状态计算节点仅吐出 128 B 级 Redo WAL，交由三副本 Safekeeper 仲裁持久化（64× 网络写减负）</li><li>拆解多版本存储引擎 Pageserver 的内存与对象存储分层结构（Image Layer 基线镜像层 + Delta Layer 增量日志层）及 GetPage@LSN 按需物化</li><li>推导基于 LSN 指针的 O(1) 写时复制数据库分支（Database Branching for CI/Agent Sandboxes）与 Scale-to-Zero 本地文件缓存（LFC）唤醒热身机制</li></ul><p><b>前置知识</b>先掌握 C3.6 LSM-Tree 与列式存储引擎、C3.4 存储备份与时间点恢复（PITR），以及 C3.5 主从复制与故障切换。</p><ul class="prerequisite-links"><li><a href="/article/lsm-columnar-storage/">C3.7 存储引擎双范式：LSM-Tree 写优归并引擎与 Parquet 列式分析编码</a>：理解不可变分层归并存储结构后，拆解 Pageserver 基于 LSN 时间轴的 Image/Delta 多版本页物化引擎。</li><li><a href="/article/storage-recovery/">C3.4 存储发布与恢复：版本、提交点与校验</a>：将传统全量备份加 WAL 时间点恢复演进为“日志即数据库”的无状态计算分离与 O(1) 秒级写时复制分支。</li></ul>
+  <p class="evidence-note">Python 3 标准库确定性复算 · 存算分离写放大与写时复制分支账本 · <a href="/labs/">实验验证范围 ↗</a></p><p class="article-context-link" id="core-knowledge"><a href="/module/cloud-data/">本领域系统知识：云存储与数据服务 →</a></p>
+ </div></details>
+   <section class="article-section" id="section-1"><h2><span class="section-index">01</span>单体云数据库全页写与脏页刷盘放大</h2><p>如果只是简单地把一台标准单机 PostgreSQL 或 MySQL 容器挂载到分布式网络云盘（如 AWS EBS）上，看似实现了“计算与存储网络化连接”，实则陷入了极度昂贵的 <strong>多层写放大（Write Amplification）泥潭</strong>。追踪一笔仅修改了某行一个计数字段（有效变更仅 <code>row_wal_record_bytes = 128</code> B）的在线事务：第一刀，为防止宿主机在写 8 KiB 数据页到一半时断电产生“撕裂页（Torn Page）”，PostgreSQL 在每次 Checkpoint 之后首次触碰某页时，必须把整张 <strong>8,192 字节全页镜像（Full-Page Write, FPW）</strong> 塞进 WAL 日志流；第二刀，后台 Checkpointer 与 BgWriter 进程每隔数分钟又必须把缓冲池里被标脏的整张 <strong><code>dirty_page_flush_bytes = 8,192</code> B 数据页</strong> 跨网络写回云盘；第三刀，底层分布式云盘自身为了三副本容灾，把收到的每笔 8 KiB 块写再在网络上复制 3 份！</p><p>更糟糕的是弹性被彻底锁死：在这套传统耦合架构里，崩溃恢复依赖计算节点重启时单线程重放漫长的磁盘 WAL，且主从只读副本要么各自维护一份昂贵的完整物理磁盘拷贝，要么共享底层块设备却受限于页面锁一致性，根本无法像无状态容器或智能体沙箱那样在毫秒内“按需派生 50 套完全隔离的测试数据库、用完即焚”。</p><div class="table-wrap"><table><thead><tr><th>数据库存储引擎范式</th><th>128 B 行更新跨网传输载荷</th><th>只读副本扩容成本</th><th>2.4 TiB 库克隆新测试环境耗时</th><th>空闲缩容至零（Scale-to-Zero）</th></tr></thead><tbody><tr><td>传统主从实例 + 独立本地/云盘</td><td>WAL + FPW + <code>8,192 B</code> 脏页 × N 副本</td><td>全量拷贝 TB 级磁盘（数十分钟）</td><td>物理拷贝数小时，存储成本翻倍</td><td>不支持（存储与实例强绑定计费）</td></tr><tr><td>第一代共享分布式块（Aurora 类）</td><td>仅发 <code>128 B</code> Redo 日志至 6 副本存储池</td><td>秒级挂载同一底层存储卷</td><td>Fast Clone 块级写时复制（分钟级）</td><td>早期受限，冷启动缓冲池预热慢</td></tr><tr><td><strong>分层日志+对象存储（Neon Pageserver 类）</strong></td><td><strong>仅发 <code>128 B</code> WAL 至 Safekeeper（<code>64×</code> 减负）</strong></td><td><strong>毫秒级无状态计算节点直连同一 LSN</strong></td><td><strong><code>14 ms</code> 建 LSN 分支指针，省 <code>97.99%</code> 容量</strong></td><td><strong>百毫秒冷启唤醒 + LFC 热点工作集保持</strong></td></tr></tbody></table></div></section><section class="article-section" id="section-2"><h2><span class="section-index">02</span>日志即数据库契约与 Safekeeper 仲裁</h2><p>以 Amazon Aurora 开创、并由开源云原生引擎 <strong>Neon</strong> 推向极致多租户分层的核心架构哲学只有一句话：<strong>“The Log is the Database（预写日志即数据库本身，数据页只是日志在特定时间点上的物化缓存）”</strong>。在这一范式下，上层 PostgreSQL 计算节点（Compute Node）经历了一场彻底的外科瘦身手术：它的 Checkpointer 与刷脏页逻辑被完全切除！当计算节点内存缓冲池（Shared Buffers）空间不足需要淘汰某张脏页时，只要该脏页对应的最后一条变更日志序列号（<code>LSN</code>）已被持久化确认，计算节点<strong>直接丢弃内存里的脏页而无需写回任何字节</strong>——仅发送 <code>128 B</code> 紧凑 WAL 记录，相比刷写 <code>8,192 B</code> 脏页将跨网写入有效载荷整整压缩了 <strong><code>write_network_reduction_x = 64.0</code> 倍</strong>（同时因底层不再原地覆写数据块，彻底免除了昂贵的 Full-Page Writes 全页写日志税）！</p><p>那么这唯一承载持久性命脉的 WAL 流交给了谁？答案是一组极度轻量、搭载高速本地 NVMe 的 <strong>Safekeeper（日志安全守卫）集群</strong>。每个数据库时间线（Timeline）对应 3～5 个跨可用区部署的 Safekeeper 节点，运行定制的 <strong>Paxos / Raft 共识协议</strong>：计算节点流式推出 WAL 记录，只要跨可用区多数派（例如 3 节点中的 2 个）落盘确认推进了 <code>commit_lsn</code>，事务即可向客户端返回成功；紧接着 Safekeeper 将已提交的有序 WAL 异步推流给下游存储引擎 Pageserver 消化并归档至对象存储，一旦归档落定即可在本地截断回收 NVMe 空间。</p><figure class="training-figure"><img src="diagrams/data-serverless-wal-pageserver.svg" alt="存算分离 WAL-is-the-Database 架构、Safekeeper 共识与多版本 Pageserver" width="960" height="320" loading="lazy"><figcaption>无状态计算节点免刷脏页（64.0× 网络写减负）、Paxos Safekeeper 三副本日志仲裁、Pageserver Image/Delta 多版本分层以及 14 ms 零拷贝 LSN 分支克隆。</figcaption></figure></section><section class="article-section" id="section-3"><h2><span class="section-index">03</span>Pageserver 多版本分层与按位点拼页</h2><p>如果计算节点本地没有磁盘，当查询发生缓存未命中（Buffer Miss）时该向谁要数据页？传统单机引擎调用 POSIX <code>pread(fd, 8192, block_id * 8192)</code> 读盘；而存算分离计算节点的存储管理器（SMGR）则通过高速 RPC 向后端多租户存储引擎 <strong>Pageserver</strong> 发起一条带有精确时间坐标的请求：<strong><code>GetPage@LSN(RelTag, BlockNum, Request_LSN)</code></strong>——含义是“请把这张表第 <code>BlockNum</code> 号页截止到日志位点 <code>Request_LSN</code> 为止的最新完整 8 KiB 页面交给我”！</p><p>为了在亚毫秒内回答任意历史或当前 <code>LSN</code> 的读页请求，同时把海量冷数据廉价卸载到 S3/GCS 对象存储上，Pageserver 在内部设计了一套精妙的二维（键空间 Key-Range × 日志时间轴 LSN-Range）不可变 LSM 变体结构，包含两类不可变层文件：第一类是 <strong>Delta Layer（增量重做层）</strong>，按页面键有序存放某一段 <code>[start_lsn, end_lsn)</code> 区间内所有的紧凑 WAL Redo 记录；第二类是 <strong>Image Layer（全量基线镜像层）</strong>，由后台 Compaction 协程定期将累积过长的增量链合并物化为某个确定 <code>LSN</code> 横截面上的完整 8 KiB 页面快照。当收到 <code>GetPage@LSN</code> 请求时，Pageserver 顺着内存层索引定位到离请求位点最近的一张底层 <code>Image Layer</code> 基线页，再在微秒内顺序涂抹（Replay）其上方寥寥几条 <code>Delta Layer</code> 里的页面级 Redo 算子，即刻拼出精确一致的 8 KiB 页面返回计算节点，并将生成的不可变层切片持久上传至 11 个 9 可靠性的对象存储。</p><div class="code-block"><div class="code-toolbar"><span>Pageserver 按 LSN 坐标结合基线镜像与增量算子物化数据页的核心逻辑 <small>Python</small></span><button data-copy-code aria-label="复制 Pageserver 物化代码">复制代码</button></div><pre tabindex="0"><code>def get_page_at_lsn(base_images: list[tuple[int, bytes]], deltas: list[tuple[int, callable]], req_lsn: int) -&gt; bytes:
+    # 1. 选取不晚于 req_lsn 的最新基线 Image Layer 快照
+    base_lsn, page = max((lsn, img) for lsn, img in base_images if lsn &lt;= req_lsn)
+    # 2. 仅重放 (base_lsn, req_lsn] 窗口内的页面级 WAL Redo 增量算子
+    for d_lsn, apply_redo in sorted(deltas, key=lambda x: x[0]):
+        if base_lsn &lt; d_lsn &lt;= req_lsn:
+            page = apply_redo(page)
+    return page</code></pre></div></section><section class="article-section" id="section-4"><h2><span class="section-index">04</span>14ms 零拷贝写时复制数据库分支</h2><p>由于 Pageserver 原生保留了沿 <code>LSN</code> 轴演进的多版本不可变层（在垃圾回收保留窗口内从不原地覆写历史层），一项过去在传统关系数据库上近乎天方夜谭的能力自然涌现了出来——<strong>O(1) 零拷贝数据库分支（Copy-on-Write Database Branching）</strong>。就像 Git 创建新分支只需写入一个指向父 Commit SHA 的 41 字节引用文件一样，在 Pageserver 中为一套容量高达 <code>prod_db_gib = 2,400.0</code> GiB（2.4 TiB）的生产数据库创建一条新分支，控制面只需新建一个子 Timeline 元数据对象，记录 <strong><code>ancestor_timeline_id</code> 与分叉瞬间的 <code>ancestor_lsn</code></strong>，全程零数据搬运，端到端建库耗时仅需 <strong><code>branch_fork_latency_ms = 14.0</code> ms</strong>！</p><p>此后，新分支启动自己独立的无状态计算节点与新 Timeline：凡是读取分叉后尚未修改过的表页，Pageserver 自动穿透回父 Timeline 读取 `<= ancestor_lsn<code> 的共享只读层；凡是新分支执行的 </code>INSERT / UPDATE / DDL<code> 迁移，其新生成的 WAL 只追加在新分支自己的独立 Delta Layer 上，与父生产库双向物理隔离。算一笔极具震撼力的研发与 AI Agent 基础设施经济账：假设团队每天为 50 个 Pull Request 预览环境或 50 个并发数据库改表 Agent 各自克隆一套完整仿真库、每个分支平均仅产生 </code>branch_delta_gib = 0.96<code> GiB 的测试脏数据。传统全量物理克隆需要 </code>2,400 × (1 + 50) = 122,400.0 GiB<code>（逾 122 TiB）天价存储；而基于 LSN 的写时复制分支总占用仅为 </code>2,400 + 50 × 0.96 = 2,448.0 GiB`，<strong>一举省下 <code>storage_saved_pct = 97.99%</code> 的存储成本</strong>，同时让“每次自动化评测都在真实 TB 级结构上实跑并在 1 秒内销毁回滚”成为日常标配！</p></section><section class="article-section" id="section-5"><h2><span class="section-index">05</span>Scale-to-Zero 冷启与本地文件页缓存</h2><p>无状态计算层赋予了 Serverless 数据库<strong>空闲自动缩容至零（Scale-to-Zero）</strong> 与负载突增时毫秒级纵向弹性扩核（Autoscaling Compute CU）的自由：当夜间开发库或长尾 SaaS 租户库连续 5 分钟无连接时，控制面直接销毁或冻结计算微虚机，租户此时只需为 S3 对象存储上的冷静态切片买单，计算账单归零；当次日第一条 SQL 连接抵达网关（如支持连接池代理的 SNI Proxy）时，网关先挂起客户端握手包，后台在 300～500 ms 内拉起计算微虚机直连 Pageserver 恢复服务。</p><p>但存算分离在高性能 OLTP 场景下必须克服一道延迟关口：哪怕本机房千兆/万兆网络到 Pageserver 的 <code>GetPage@LSN</code> 仅需 <code>0.45 ms</code>，也比单机本地 NVMe 直读慢数倍，若计算节点每次缩容或内存受限时都打穿到远端 Pageserver，复杂关联查询延迟就会抖动。工程解药是在计算节点宿主机本地高速 NVMe 盘上开辟二级缓存——<strong>LFC（Local File Cache，本地文件页缓存）</strong>，其容量可达内存 <code>shared_buffers</code> 的 8～16 倍，专门缓存已物化的 <code>(Rel, Block, LSN)</code> 干净页；同时利用微虚拟机内存快照或热工作集清单（Working-Set Manifest），在实例唤醒瞬间并发异步预取挂起前最热的数千张索引根页与字典页，将冷启动后的“慢查询冰河期”缩短十倍以上。</p></section><section class="article-section" id="section-6"><h2><span class="section-index">06</span>单主写一致性、LSN 追尾与回收地平线</h2><p>存算分离绝不意味着“无需分片即可免费获得无限多主并发写”。必须清醒认识其分布式一致性边界：同一条 Timeline 在同一时刻依然严格遵循 <strong>单主写（Single Primary Writer）+ 多只读计算副本（Read Replicas）</strong> 模型。只读副本本身完全无状态，它通过直接订阅 Safekeeper 广播出的实时 WAL 流，在本地内存中即时推进已失效缓存页的淘汰或重放更新，从而无需像传统流复制那样维护独立的整套底层磁盘，即可在数秒内横向弹出十几个只读计算节点分担报表洪峰。若业务要求“写后必读（Read-Your-Writes）”强一致，应用可在会话令牌中携带主库刚返回的 <code>commit_lsn</code>，网关自动确保所路由的只读副本已重放至 `replica_lsn >= commit_lsn` 后再执行查询。</p><p>在后台存储治理侧，Pageserver 的 Compaction 与 <strong>GC（垃圾回收地平线 <code>gc_horizon_lsn</code>）</strong> 必须兼顾两头约束：任何早于 <code>now() - pitr_interval</code>（例如 7 天时间点恢复窗口）的历史 Delta/Image 层本可合并回收以节省对象存储容量，但<strong>只要有任意一条存活的子分支（Child Branch）锚定在某个古老的 <code>ancestor_lsn</code> 上，父分支在该分叉点之前的被引用历史层就严禁被 GC 物理删除</strong>！这也是生产平台必须为临时 CI 测试分支配置自动 TTL 过期回收策略的根本内核原因。</p></section><section class="article-section" id="section-7"><h2><span class="section-index">07</span>确定性实验：64 倍写减负与分支存储账</h2><p>运行本章配套的纯 Python 3 标准库确定性脚本 <code>frontier_systems_lab.py</code>，对账无状态计算节点直发 128 B WAL 相对传统 8 KiB 脏页刷盘的网络减负倍数，以及 2.4 TiB 生产库派生 50 个 CI 测试分支时的容量节省率：</p><div id="serverless-wal-pageserver-run"><p>运行本机确定性核对脚本 <code>frontier_systems_lab.py</code>，无需任何第三方依赖即可复现本章核心物理与架构账本：</p><div class="code-block"><div class="code-head"><span>SHELL</span><button class="copy" data-copy-code>复制代码</button></div><pre><code>python3 -B dist/labs/frontier-systems-cloud/frontier_systems_lab.py &gt; /tmp/frontier-systems-cloud_result.json
+python3 -m json.tool /tmp/frontier-systems-cloud_result.json</code></pre></div><div class="table-wrap"><table><thead><tr><th>核对字段</th><th>实测输出值</th><th>核验说明</th></tr></thead><tbody><tr><td><code>write_network_reduction_x</code></td><td><code>64.0</code></td><td>128 B 纯 WAL 日志仲裁替代 8,192 B 脏页跨网刷盘的写带宽压缩比</td></tr><tr><td><code>full_clone_total_gib</code></td><td><code>122400.0</code></td><td>2.4 TiB 生产库加 50 套传统物理全量克隆所需的总存储容量（GiB）</td></tr><tr><td><code>cow_lsn_branch_total_gib</code></td><td><code>2448.0</code></td><td>基于 LSN 指针写时复制分支（每分支 0.96 GiB 增量）的实际总占用（GiB）</td></tr><tr><td><code>storage_saved_pct</code></td><td><code>97.99</code></td><td>50 分支并发开发/Agent 沙箱场景节省的存储百分比（%）</td></tr></tbody></table></div><details class="full-code"><summary>展开完整 frontier_systems_lab.py · 与下载包逐字节一致</summary><div class="code-block"><div class="code-head"><span>PYTHON</span><button class="copy" data-copy-code>复制代码</button></div><pre><code>&quot;&quot;&quot;Deterministic Silicon Photonics/Rack Power, sched_ext/HugePages, Serverless WAL Pageserver &amp; Cilium/Cell Isolation lab:
+1. 1.6T Pluggable DSP Optics vs Co-Packaged Optics (CPO) rack power budget + OCS 0-W circuit switching + 72-GPU synchronous dI/dt supercap peak shaving
+2. 128 GiB 4-level page table TLB reach (4 KiB vs 2 MiB vs 1 GiB HugeTLB) + THP direct-compaction P999 stall vs hugetlbfs + sched_ext LLC dispatch locality
+3. Monolithic 8 KiB dirty-page network flush amplification vs Serverless Safekeeper 128 B WAL quorum + Pageserver O(1) LSN copy-on-write database branching
+4. Legacy kube-proxy linear iptables traversal vs Cilium eBPF Maglev prime-ring O(1) lookup + Shuffle Sharding C(64, 4) blast-radius isolation
+
+Run with standard Python 3 (zero external dependencies):
+    python3 -B frontier_systems_lab.py &gt; result.json
+&quot;&quot;&quot;
+from __future__ import annotations
+import json
+import math
+import platform
+
+
+def compute_cpo_ocs_rack_power() -&gt; dict:
+    optical_ports_per_rack = 576
+    pluggable_1600g_watts = 24.0
+    cpo_engine_watts = 6.5
+    pluggable_optical_kw = round(optical_ports_per_rack * pluggable_1600g_watts / 1000.0, 3)
+    cpo_optical_kw = round(optical_ports_per_rack * cpo_engine_watts / 1000.0, 3)
+    saved_optical_kw = round(pluggable_optical_kw - cpo_optical_kw, 3)
+    optical_power_reduction_x = round(pluggable_1600g_watts / cpo_engine_watts, 2)
+
+    # 72-GPU NVL72-class synchronous power step &amp; cold-plate liquid cooling ledger
+    gpus_per_rack = 72
+    idle_to_peak_step_w = 950.0  # 250W -&gt; 1200W synchronized GEMM burst in &lt;100us
+    transient_step_kw = round(gpus_per_rack * idle_to_peak_step_w / 1000.0, 2)
+    rack_it_load_kw = 122.4
+    liquid_capture_ratio = 0.88
+    water_cp_kj_per_kg_c = 4.184
+    coolant_delta_t_c = 11.5
+    # Q = m_dot * Cp * dT =&gt; m_dot (kg/s ~ L/s) -&gt; L/min
+    required_flow_lpm = round(
+        ((rack_it_load_kw * liquid_capture_ratio) / (water_cp_kj_per_kg_c * coolant_delta_t_c)) * 60.0,
+        1,
+    )
+    return {
+        &quot;optical_ports_per_rack&quot;: optical_ports_per_rack,
+        &quot;pluggable_optical_kw&quot;: pluggable_optical_kw,
+        &quot;cpo_optical_kw&quot;: cpo_optical_kw,
+        &quot;saved_optical_kw&quot;: saved_optical_kw,
+        &quot;optical_power_reduction_x&quot;: optical_power_reduction_x,
+        &quot;ocs_reconfig_ms&quot;: 12.0,
+        &quot;transient_step_kw&quot;: transient_step_kw,
+        &quot;required_coolant_flow_lpm&quot;: required_flow_lpm,
+    }
+
+
+def compute_sched_ext_and_hugepages() -&gt; dict:
+    working_set_gib = 128
+    bytes_total = working_set_gib * (1024 ** 3)
+    pages_4k = bytes_total // 4096
+    pages_2m = bytes_total // (2 * 1024 * 1024)
+    pages_1g = bytes_total // (1024 * 1024 * 1024)
+    stlb_entries = 2048
+    tlb_reach_4k_mib = round(stlb_entries * 4 / 1024.0, 1)
+    tlb_reach_2m_mib = round(stlb_entries * 2.0, 1)
+    tlb_reach_expansion_x = round(tlb_reach_2m_mib / tlb_reach_4k_mib, 1)
+
+    thp_always_compaction_p999_ms = 42.0
+    hugetlbfs_prealloc_p999_ms = 0.18
+    cfs_cross_ccd_migrate_us = 18.6
+    scx_llc_dsq_dispatch_us = 2.4
+    return {
+        &quot;working_set_gib&quot;: working_set_gib,
+        &quot;pages_4k&quot;: pages_4k,
+        &quot;pages_2m&quot;: pages_2m,
+        &quot;pages_1g&quot;: pages_1g,
+        &quot;tlb_reach_4k_mib&quot;: tlb_reach_4k_mib,
+        &quot;tlb_reach_2m_mib&quot;: tlb_reach_2m_mib,
+        &quot;tlb_reach_expansion_x&quot;: tlb_reach_expansion_x,
+        &quot;thp_compaction_stall_reduction_x&quot;: round(thp_always_compaction_p999_ms / hugetlbfs_prealloc_p999_ms, 1),
+        &quot;scx_llc_dispatch_speedup_x&quot;: round(cfs_cross_ccd_migrate_us / scx_llc_dsq_dispatch_us, 2),
+    }
+
+
+def compute_serverless_wal_pageserver() -&gt; dict:
+    row_wal_record_bytes = 128
+    dirty_page_flush_bytes = 8192
+    write_network_reduction_x = round(dirty_page_flush_bytes / row_wal_record_bytes, 1)
+
+    prod_db_gib = 2400.0
+    ci_branches = 50
+    branch_delta_gib = 0.96
+    full_clone_total_gib = round(prod_db_gib * (1 + ci_branches), 1)
+    cow_lsn_branch_total_gib = round(prod_db_gib + ci_branches * branch_delta_gib, 1)
+    storage_saved_pct = round((1.0 - cow_lsn_branch_total_gib / full_clone_total_gib) * 100.0, 2)
+    return {
+        &quot;row_wal_record_bytes&quot;: row_wal_record_bytes,
+        &quot;dirty_page_flush_bytes&quot;: dirty_page_flush_bytes,
+        &quot;write_network_reduction_x&quot;: write_network_reduction_x,
+        &quot;full_clone_total_gib&quot;: full_clone_total_gib,
+        &quot;cow_lsn_branch_total_gib&quot;: cow_lsn_branch_total_gib,
+        &quot;storage_saved_pct&quot;: storage_saved_pct,
+        &quot;branch_fork_latency_ms&quot;: 14.0,
+    }
+
+
+def compute_cilium_ebpf_and_shuffle_cells() -&gt; dict:
+    cluster_services = 20_000
+    iptables_linear_lookup_us = 38.0
+    ebpf_maglev_o1_lookup_us = 0.95
+    dataplane_speedup_x = round(iptables_linear_lookup_us / ebpf_maglev_o1_lookup_us, 1)
+
+    total_workers = 64
+    tenant_shard_width = 4
+    simple_shards = total_workers // tenant_shard_width  # 16 disjoint cells -&gt; 6.25% blast radius
+    virtual_shuffle_cells = math.comb(total_workers, tenant_shard_width)  # C(64, 4) = 635,376
+    simple_shard_overlap_pct = round(100.0 / simple_shards, 4)
+    shuffle_full_overlap_pct = round(100.0 / virtual_shuffle_cells, 6)
+    isolation_gain_x = round((1.0 / simple_shards) / (1.0 / virtual_shuffle_cells), 1)
+    return {
+        &quot;cluster_services&quot;: cluster_services,
+        &quot;dataplane_speedup_x&quot;: dataplane_speedup_x,
+        &quot;maglev_table_prime&quot;: 65537,
+        &quot;total_workers&quot;: total_workers,
+        &quot;tenant_shard_width&quot;: tenant_shard_width,
+        &quot;virtual_shuffle_cells&quot;: virtual_shuffle_cells,
+        &quot;simple_shard_overlap_pct&quot;: simple_shard_overlap_pct,
+        &quot;shuffle_full_overlap_pct&quot;: shuffle_full_overlap_pct,
+        &quot;isolation_gain_x&quot;: isolation_gain_x,
+    }
+
+
+def main() -&gt; None:
+    report = {
+        &quot;python&quot;: platform.python_version(),
+        &quot;status&quot;: &quot;passed&quot;,
+        &quot;cpo_ocs_rack_power&quot;: compute_cpo_ocs_rack_power(),
+        &quot;sched_ext_and_hugepages&quot;: compute_sched_ext_and_hugepages(),
+        &quot;serverless_wal_pageserver&quot;: compute_serverless_wal_pageserver(),
+        &quot;cilium_ebpf_and_shuffle_cells&quot;: compute_cilium_ebpf_and_shuffle_cells(),
+    }
+    assert report[&quot;cpo_ocs_rack_power&quot;][&quot;saved_optical_kw&quot;] == 10.08
+    assert report[&quot;sched_ext_and_hugepages&quot;][&quot;tlb_reach_expansion_x&quot;] == 512.0
+    assert report[&quot;serverless_wal_pageserver&quot;][&quot;write_network_reduction_x&quot;] == 64.0
+    assert report[&quot;cilium_ebpf_and_shuffle_cells&quot;][&quot;virtual_shuffle_cells&quot;] == 635_376
+    print(json.dumps(report, ensure_ascii=False, indent=2))
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre></div></details><p data-download-note><a href="labs/frontier-systems-cloud.zip" download>下载完整实验包 frontier-systems-cloud.zip ↗</a> · <a href="labs/frontier-systems-cloud/README.md">运行说明与边界 ↗</a> · <a href="labs/frontier-systems-cloud/validation.json">源码哈希与实跑记录 ↗</a>。</p></div></section><section class="article-section" id="section-8"><h2><span class="section-index">08</span>长增量链读雪崩、孤儿锁 GC 与连接风暴</h2><p>运维存算分离云原生数据库集群必须严防三类线上反模式。第一类是 <strong>写入洪峰压垮 Pageserver Compaction 引发的读延迟雪崩</strong>：当计算节点以每秒数百兆字节的速度疯狂导入数据（如大批量 <code>COPY</code> 或全表无索引更新）时，Pageserver 收到海量 L0 Delta Layers；若后台将 Delta 折叠物化为 Image Layer 的归并速度跟不上写入速度，一次 <code>GetPage@LSN</code> 读页请求可能被迫在路径上串行重放上百条历史日志算子，使读延迟从 <code>0.5 ms</code> 恶化至数百毫秒！内核必须实施写侧背压（当未归并 L0 层数超阈值时主动对计算节点 WAL 发送窗口施加微秒级节流）。</p><p>第二类是 <strong>长寿孤儿测试分支锁死父库 GC 地平线</strong>：曾有团队创建的某条测试分支忘了清理、挂在三个月前的 <code>ancestor_lsn</code> 上，导致日增百 GiB 变更的主生产库三个月内的历史被覆盖切片全部无法垃圾回收，对象存储账单暴增数十倍；平台侧必须强制区分“短期开发分支（默认 24～72h TTL）”与“长期归档快照”。第三类是 <strong>冷启动连接风暴</strong>：当 <code>Scale-to-Zero</code> 实例在休眠态瞬间涌入两千条业务短连接时，若不在前置无状态连接池代理（如 PgBouncer / Proxy 层）做排队复用与合并唤醒，计算微虚机刚启动瞬间就会被两千个后端进程撑爆内存，因此前置事务级连接池是 Serverless 数据库不可或缺的标配大门。</p></section><aside class="chapter-connection" aria-label="章节之间的概念关系"><h2>前后章节</h2><p><b>先读：</b><a href="/article/lsm-columnar-storage/">C3.7 存储引擎双范式：LSM-Tree 写优归并引擎与 Parquet 列式分析编码</a>：理解不可变分层归并存储结构后，拆解 Pageserver 基于 LSN 时间轴的 Image/Delta 多版本页物化引擎。</p><a class="chapter-map-link" href="/module/cloud-data/?concept=backup-restore#map-concept-backup-restore" data-concept-returns="{&quot;cloud-data.backup-restore&quot;:[&quot;/module/cloud-data/?concept=backup-restore#map-concept-backup-restore&quot;,&quot;恢复材料&quot;,&quot;cloud&quot;]}">概念图 · 恢复材料 →</a><a class="inline-link" href="/roadmap/?track=cloud#route-chapter-cloud-serverless-wal-pageserver">学习路线 →</a></aside><details class="chapter-practice" id="chapter-practice"><summary>练习与反馈</summary><details class="concept-review"><summary>概念回顾：本章对象与关系</summary><section class="concept-path" id="concept-path" data-concept-kind="chapter"><h2>概念与关系</h2><section class="concept-step"><h3><span aria-hidden="true">1</span>第一步：奉行日志即数据库，由日志安全守卫仲裁六十四倍减负</h3><p>彻底切除无状态计算节点的全页写与脏页刷盘逻辑，事务提交仅向跨可用区日志安全守卫发送百字节级重做记录完成多数派仲裁，将跨网写入带宽压缩六十四倍。</p></section><section class="concept-step"><h3><span aria-hidden="true">2</span>第二步：经分层页服务器合并基线镜像与增量算子按需供页</h3><p>后端分层页服务器消费提交日志构建基线镜像层与增量重做层并归档至对象存储，收到带日志序列号的读页请求时微秒级重放增量算子返回精确历史或最新页面。</p></section><section class="concept-step"><h3><span aria-hidden="true">3</span>第三步：凭位点指针秒建写时复制分支并以本地文件页缓存热启</h3><p>借不可变多版本层仅用一条祖先位点指针即可在十四毫秒内派生零拷贝写时复制分支省下九成八存储，同时利用宿主机高速盘上的本地文件页缓存消除缩容唤醒后的慢查询抖动。</p></section></section></details><section class="article-section applied-exercise" id="transfer-practice" tabindex="-1"><h2><span class="section-index">?</span>迁移练习</h2><p>某 SaaS 平台主生产库容量为 800 GiB，设置 7 天 PITR 窗口。平台每天为自动化回归测试与 AI 编程智能体并发拉起 40 个隔离数据库分支，每个分支平均运行 2 小时产生 0.5 GiB 新变更：（1）40 个并发分支期间，传统物理全量克隆与 Pageserver LSN 写时复制分支各自占用多少 GiB 存储？（2）若其中 1 个分支被遗忘未删达 60 天，对主库历史层 GC 会产生什么影响？</p><details class="full-code"><summary>展开参考答案与推理</summary><p>（1）传统全量克隆总占用 = 800 × (1 + 40) = 32,800 GiB；LSN 写时复制分支总占用 = 800 + 40 × 0.5 = 820 GiB（节省 97.5% 存储！）；（2）该被遗忘分支的 ancestor_lsn 会将父 Timeline 在分叉点之前的被引用层锁在 GC 保护地平线之上，阻碍主库正常清理 60 天内被新写入覆写的旧版本历史层，因此平台必须对非生产分支实施硬性 TTL 自动回收。</p></details></section><section class="article-section" id="self-check" tabindex="-1"><h2>自我检验</h2><div class="checklist"><label><input type="checkbox" data-check="serverless-wal-pageserver:0" >在“The Log is the Database”存算分离架构下，为什么无状态计算节点在内存缓冲池淘汰脏页时可以直接丢弃而无需写回磁盘？</label><label><input type="checkbox" data-check="serverless-wal-pageserver:1" >Pageserver 内部是如何协同 Image Layer 与 Delta Layer 来响应任意位点的 GetPage@LSN 请求的？</label><label><input type="checkbox" data-check="serverless-wal-pageserver:2" >为什么基于 LSN 的数据库分支（Branching）能在 14 毫秒内克隆一套 2.4 TiB 的数据库而无需拷贝一字节表数据？</label><small>勾选表示自我评估，记录仅保存在当前浏览器。</small></div></section><section class="reader-actions"><h2>阅读反馈与分享</h2><details><summary>留下本章阅读记录与具体反馈</summary><label>我的练习答案或实验结果<textarea data-reader-answer rows="3" maxlength="1800" placeholder="写下你算出的结果，或实验报告中最关键的一项。"></textarea></label><label>哪句话没理解，或还缺哪个例子？<textarea data-reader-question rows="3" maxlength="1800" placeholder="具体到一句解释、一个假设或一段代码，方便下一次改进。"></textarea></label><button class="btn secondary" data-download-note="serverless-wal-pageserver">下载阅读记录 ↓</button><p class="evidence-note">内容不会自动发送。下载后可作为评论或私信反馈给分享这篇文章的人。</p><p class="reader-error" role="status"></p></details><details><summary>分享这一章</summary><label>可直接打开的章节链接<input class="share-url" readonly value="https://captaingreenskin.github.io/infra-guide/article/serverless-wal-pageserver/" aria-label="章节分享链接"></label><p class="evidence-note">选中链接复制；也可以直接分享浏览器中的当前地址。</p></details></section></details><details class="chapter-further"><summary>参考资料与延伸阅读</summary><section class="article-section references" id="references" tabindex="-1"><h2><span class="section-index">↗</span>参考资料</h2><a href="https://www.sqlite.org/lang_transaction.html" target="_blank" rel="noopener noreferrer">SQLite · Transactions ↗</a><a href="https://docs.aws.amazon.com/AmazonS3/latest/userguide/Welcome.html#ConsistencyModel" target="_blank" rel="noopener noreferrer">AWS · S3 一致性模型 ↗</a><a href="https://docs.python.org/3/library/sqlite3.html" target="_blank" rel="noopener noreferrer">Python · sqlite3 ↗</a></section><section class="related-reading"><h2>延伸章节</h2><a href="/article/mysql-replication/"><span>C3.6</span>MySQL复制与切换：先解释旧读，再证明谁能写<b>↗</b></a><a href="/article/storage-recovery/"><span>C3.4</span>存储发布与恢复：版本、提交点与校验<b>↗</b></a></section></details>
+   <div class="completion"><button class="read-btn " data-read="serverless-wal-pageserver">标记为已读</button></div>
+   <nav class="article-nav" aria-label="相邻文章"><p class="reading-sequence-label">按学习路线连续阅读 · Cloud Infra</p><a data-reading-direction="previous" href="/article/vector-hybrid-search/"><small>← 上一篇</small>C3.8 向量检索引擎与多租户混合搜索：HNSW、IVF-PQ 与倒数排名融合</a><a data-reading-direction="next" href="/article/container-runtime/"><small>下一篇 →</small>C4.1 容器运行原理：镜像、进程、隔离与资源</a></nav>
+  </article>
+  <aside class="toc"><div class="toc-title">本文目录</div><div class="chapter-toc-section"><a data-toc="section-1" href="/article/serverless-wal-pageserver/#section-1">1. 单体云数据库全页写与脏页刷盘放大</a></div><div class="chapter-toc-section"><a data-toc="section-2" href="/article/serverless-wal-pageserver/#section-2">2. 日志即数据库契约与 Safekeeper 仲裁</a></div><div class="chapter-toc-section"><a data-toc="section-3" href="/article/serverless-wal-pageserver/#section-3">3. Pageserver 多版本分层与按位点拼页</a></div><div class="chapter-toc-section"><a data-toc="section-4" href="/article/serverless-wal-pageserver/#section-4">4. 14ms 零拷贝写时复制数据库分支</a></div><div class="chapter-toc-section"><a data-toc="section-5" href="/article/serverless-wal-pageserver/#section-5">5. Scale-to-Zero 冷启与本地文件页缓存</a></div><div class="chapter-toc-section"><a data-toc="section-6" href="/article/serverless-wal-pageserver/#section-6">6. 单主写一致性、LSN 追尾与回收地平线</a></div><div class="chapter-toc-section"><a data-toc="section-7" href="/article/serverless-wal-pageserver/#section-7">7. 确定性实验：64 倍写减负与分支存储账</a></div><div class="chapter-toc-section"><a data-toc="section-8" href="/article/serverless-wal-pageserver/#section-8">8. 长增量链读雪崩、孤儿锁 GC 与连接风暴</a></div><a data-toc="concept-path" href="/article/serverless-wal-pageserver/#concept-path">概念回顾</a><a data-toc="transfer-practice" href="/article/serverless-wal-pageserver/#transfer-practice">迁移练习</a><a data-toc="self-check" href="/article/serverless-wal-pageserver/#self-check">自我检验</a><a data-toc="references" href="/article/serverless-wal-pageserver/#references">参考资料</a></aside></main><footer class="footer"><div class="container"><span>© 2026 InfraAtlas · 现代计算机系统与智能基础设施全景图谱</span><span>原创工程内容 · <a href="/about/">关于本站</a> · <a href="/roadmap/">学习路线</a></span></div></footer></div><!-- APP_END -->
+<dialog id="search-dialog" aria-labelledby="search-title"><div class="search-head"><span id="search-title" class="sr-only">搜索知识库</span><input id="search-input" type="search" placeholder="搜索知识点、章节或技术名…" aria-label="搜索关键词" autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" maxlength="160"><button id="search-close" class="quiet" aria-label="关闭搜索">Esc</button></div><p id="search-status" role="status" aria-live="polite"></p><div id="search-results" role="listbox" aria-label="搜索结果"></div><div class="search-hint">知识点与章节 · 多个词用空格分开 <span>↑ ↓ 选择 · Enter 打开</span></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body></html>

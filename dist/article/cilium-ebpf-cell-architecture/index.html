@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><base href="/"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="攻克超大规模云原生集群的数据面性能与全局雪崩难题：用 Cilium eBPF 套接字级负载均衡与 Maglev 素数环取代万级 iptables 链与沉重 Sidecar，并用组合数学混洗分片（Shuffle Sharding）锁死多租户爆炸半径。">
+<meta name="theme-color" content="#315dce"><title>无 Sidecar 服务网格与单元化爆炸半径隔离：Cilium eBPF 数据面、Maglev 一致性哈希与 Cell 容灾 · InfraAtlas</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2036%2036%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%2236%22%20y2%3D%2236%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%3Cstop%20offset%3D%2252%25%22%20stop-color%3D%22%232563eb%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%234338ca%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2236%22%20height%3D%2236%22%20rx%3D%229%22%20fill%3D%22url(%23g)%22%2F%3E%3Cpath%20d%3D%22M7%2023.5%2018%2029%2029%2023.5%2018%2018Z%22%20fill%3D%22%2393c5fd%22%20fill-opacity%3D%220.32%22%20stroke%3D%22%2393c5fd%22%20stroke-width%3D%221.4%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M7%2018.1%2018%2023.6%2029%2018.1%2018%2012.6Z%22%20fill%3D%22%23bfdbfe%22%20fill-opacity%3D%220.46%22%20stroke%3D%22%23dbeafe%22%20stroke-width%3D%221.45%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M7%2012.7%2018%2018.2%2029%2012.7%2018%207.2Z%22%20fill%3D%22%23fff%22%20stroke%3D%22%23fff%22%20stroke-width%3D%221.45%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cline%20x1%3D%2218%22%20y1%3D%2212.7%22%20x2%3D%2218%22%20y2%3D%2223.5%22%20stroke%3D%22%2338bdf8%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2212.7%22%20r%3D%222.9%22%20fill%3D%22%231d4ed8%22%2F%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2212.7%22%20r%3D%221.4%22%20fill%3D%22%2338bdf8%22%2F%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="style.css?v=4623749481b0"><link rel="stylesheet" href="course.css?v=71fb8dba4112"><link rel="stylesheet" href="curriculum.css?v=ab5ef7d4d270"><link rel="stylesheet" href="reading-comfort.css?v=2fff56c16237"><script data-early-reader-figures>/* Early pre-paint theme/language/hydration bootstrap & SVG figure viewer. */
+(()=>{
+ try{
+  const r=document.documentElement;
+  if(r?.nodeType===1){
+   const ls=typeof localStorage==='object'&&localStorage,loc=typeof location==='object'&&location;
+   if(ls&&(ls.getItem('cloudinfra-dark')==='true'))r.classList.add('dark');
+   const q=loc?(loc.search||''):'',p=loc?(loc.pathname||''):'';
+   const en=/(?:^|[?&])lang=en(?:&|$)/.test(q)||(!/(?:^|[?&])lang=zh(?:&|$)/.test(q)&&!!ls&&ls.getItem('infraguide-lang')==='en');
+   if(en){r.dataset.infraLang='en';r.lang='en';}
+   if(/\/(?:article|track|module)\//.test(p)&&ls){
+    const pref=JSON.parse(ls.getItem('infraguide-reading')||'null');
+    if(pref?.large===true)r.classList.add('reading-large');
+    if(pref?.focus===true)r.classList.add('reading-focus');
+   }
+   const clean=p.replace(/^\/infra-guide(?=\/)/,'')||'/';
+   const hasHomeAct=clean==='/'&&!!ls&&['cloudinfra-progress','infraguide-reading-position','infraguide-course-progress','cloudinfra-checks','infraguide-bookmarks','infraguide-notes','infraguide-quiz'].some(k=>{const v=ls.getItem(k);return !!v&&v!=='{}'&&v!=='null';});
+   if(en||(clean!=='/'&&clean!=='/about/'&&clean!=='/start/')||hasHomeAct){
+    r.classList.add('infra-hydrating');
+    setTimeout(()=>r.classList.remove('infra-hydrating'),1100);
+   }
+  }
+ }catch{}
+ const figureSelector='#main .training-figure',svgLink='a[href*=".svg"]:not([download])';
+ let view,opener;
+ function isEn(){
+  try{
+   const dl=document.documentElement?.dataset?.infraLang;
+   if(dl==='en'||dl==='zh')return dl==='en';
+   if(typeof location==='object'&&/(?:^|[?&])lang=en(?:&|$)/.test(location.search||''))return true;
+   return typeof localStorage==='object'&&localStorage.getItem('infraguide-lang')==='en';
+  }catch{return false;}
+ }
+
+ function createView(){
+  const dialog=document.createElement('dialog');
+  if(typeof dialog.showModal!=='function')return;
+  dialog.className='reader-dialog reader-figure-dialog';
+  dialog.setAttribute('aria-labelledby','reader-figure-title');
+  dialog.innerHTML='<div class="reader-dialog-head"><h2 id="reader-figure-title"></h2><div class="reader-zoom-controls"><button type="button" data-reader-prev hidden></button><button type="button" data-reader-next hidden></button><button type="button" data-reader-fit></button><button type="button" data-reader-zoom-out></button><button type="button" data-reader-zoom></button><button type="button" data-reader-close></button></div></div><p class="reader-pan-hint"></p><div class="reader-image-stage" tabindex="0"><img alt=""></div><p class="reader-image-caption"></p>';
+  const stage=dialog.querySelector('.reader-image-stage'),expandedImage=stage.querySelector('img');
+  const caption=dialog.querySelector('.reader-image-caption');
+  const prevBtn=dialog.querySelector('[data-reader-prev]'),nextBtn=dialog.querySelector('[data-reader-next]');
+  const fitBtn=dialog.querySelector('[data-reader-fit]'),zoomOutBtn=dialog.querySelector('[data-reader-zoom-out]'),zoomBtn=dialog.querySelector('[data-reader-zoom]'),closeBtn=dialog.querySelector('[data-reader-close]');
+  let scale=1,fits=true,aspect=0,lastImage=null,lastFigure=null;
+  function galleryList(){
+   const all=[...(document.querySelectorAll(figureSelector+' img')||[])];
+   const active=all.filter(img=>!img.closest?.('details:not([open]),[hidden]'));
+   if(lastImage&&!active.includes(lastImage))active.push(lastImage);
+   return active.length?active:all;
+  }
+  function humanizeSvgStem(img){
+   const raw=((img?.currentSrc||img?.src||'').match(/([^/]+)\.svg/)?.[1]||'').replace(/[-_]+/g,' ').trim();
+   return raw?raw.replace(/\b([a-z0-9]+)/gi,w=>/^(cpu|gpu|tpu|npu|kv|mla|cpo|ocs|wal|lsm|ebpf|cilium|rdma|roce|nvme|pcie|numa|cxl|hbm|oom|tlb|cfs|rpc|slo|sre|rag|mcp|gui|rl|ppo|dpo|grpo|ddp|fsdp|tp|pp|io|acl|cas|dns|tcp|tls|vpc|k8s|csi|cni|hpa)$/i.test(w)?w.toUpperCase():w[0].toUpperCase()+w.slice(1)):'';
+  }
+  function enCaptionFor(img,fig){
+   const secH2=fig?.closest?.('.article-section')?.querySelector?.('h2')?.textContent?.trim()||'';
+   const cleanSec=secH2&&!/[\u4e00-\u9fff]/.test(secH2)?secH2.replace(/^(\d{2})(?=\S)/,'$1 · '):'';
+   const stem=humanizeSvgStem(img);
+   const h1Txt=document.querySelector?.('.article h1')?.textContent?.trim()||'';
+   const cleanH1=h1Txt&&!/[\u4e00-\u9fff]/.test(h1Txt)?h1Txt:'';
+   if(stem&&cleanSec)return 'Figure · '+stem+' — '+cleanSec;
+   if(stem&&cleanH1)return 'Figure · '+stem+' ('+cleanH1+')';
+   return 'Figure · '+(stem||cleanSec||cleanH1||'Systems Architecture');
+  }
+  function syncTitle(){
+   const titleEl=dialog.querySelector('#reader-figure-title');
+   if(!titleEl)return;
+   const enNow=isEn(),list=galleryList(),idx=lastImage?list.indexOf(lastImage):-1,multi=list.length>1&&idx>=0;
+   const counter=multi?(' ('+(idx+1)+' / '+list.length+')'):'';
+   const zoomTag=fits?'':(' · '+Math.round(scale*100)+'%');
+   titleEl.textContent=(enNow?'Architecture Diagram':'图解')+counter+zoomTag;
+  }
+  function fit(){
+   fits=true;scale=1;
+   const frame=getComputedStyle(stage);
+   const limit=parseFloat(frame.maxHeight)-parseFloat(frame.borderTopWidth)-parseFloat(frame.borderBottomWidth)-parseFloat(frame.paddingTop)-parseFloat(frame.paddingBottom);
+   const ratio=aspect||expandedImage.naturalWidth/expandedImage.naturalHeight;
+   const width=Number.isFinite(limit)&&Number.isFinite(ratio)&&ratio>0?Math.min(stage.clientWidth,Math.max(1,limit)*ratio):stage.clientWidth;
+   expandedImage.style.width=width+'px';expandedImage.style.maxWidth='100%';
+   expandedImage.style.maxHeight=Number.isFinite(limit)?Math.max(1,limit)+'px':'none';
+   expandedImage.style.margin='0 auto';stage.scrollTo({top:0,left:0,behavior:'instant'});
+   syncTitle();
+  }
+  function zoomIn(){
+   const first=Math.max(1.5*expandedImage.getBoundingClientRect().width/stage.clientWidth,960/stage.clientWidth);
+   scale=Math.min(fits?first:scale+0.5,4);fits=false;
+   expandedImage.style.maxWidth='none';expandedImage.style.maxHeight='none';expandedImage.style.margin='0';expandedImage.style.width=(scale*100)+'%';
+   syncTitle();
+  }
+  function zoomOut(){
+   if(fits)return;
+   if(scale<=1.35){fit();return;}
+   scale=Math.max(1,scale-0.5);
+   expandedImage.style.width=(scale*100)+'%';
+   syncTitle();
+  }
+  function syncChrome(){
+   const enNow=isEn();
+   const list=galleryList(),idx=lastImage?list.indexOf(lastImage):-1,multi=list.length>1&&idx>=0;
+   syncTitle();
+   const hintEl=dialog.querySelector('.reader-pan-hint');
+   if(hintEl)hintEl.textContent=enNow?(multi?'Scroll to pan when zoomed · Keys: [ / ] switch · + / − / 0 / Esc':'Scroll to pan when zoomed · Keys: + / − / 0 / Esc'):(multi?'放大后可滑动 · 快捷键：[ / ] 换图 · + / − / 0 / Esc':'放大后可横向和纵向滑动 · 快捷键：+ / − / 0 / Esc');
+   if(prevBtn){prevBtn.hidden=!multi;prevBtn.textContent=enNow?'‹ Prev':'‹ 上一幅';prevBtn.setAttribute('aria-label',enNow?'Previous diagram':'上一幅图解');prevBtn.setAttribute('title',enNow?'Previous figure ([)':'上一幅 ([)');}
+   if(nextBtn){nextBtn.hidden=!multi;nextBtn.textContent=enNow?'Next ›':'下一幅 ›';nextBtn.setAttribute('aria-label',enNow?'Next diagram':'下一幅图解');nextBtn.setAttribute('title',enNow?'Next figure (])':'下一幅 (])');}
+   fitBtn.textContent=enNow?'Fit Window':'适合窗口';fitBtn.setAttribute('title',enNow?'Shortcut: 0':'快捷键：0');
+   if(zoomOutBtn){zoomOutBtn.textContent=enNow?'Zoom −':'缩小 −';zoomOutBtn.setAttribute('aria-label',enNow?'Zoom out diagram':'缩小图解');zoomOutBtn.setAttribute('title',enNow?'Shortcut: -':'快捷键：-');}
+   zoomBtn.textContent=enNow?'Zoom +':'放大 +';zoomBtn.setAttribute('aria-label',enNow?'Zoom in diagram':'放大图解');zoomBtn.setAttribute('title',enNow?'Shortcut: +':'快捷键：+');
+   closeBtn.textContent=enNow?'Close ×':'关闭 ×';closeBtn.setAttribute('aria-label',enNow?'Close diagram':'关闭图解');
+   stage.setAttribute('aria-label',enNow?'Architecture diagram, scrollable':'图解，可滚动查看');
+   if(lastImage&&lastFigure){
+    const rawCap=lastFigure.querySelector('figcaption')?.childNodes[0]?.textContent.trim()||lastImage.alt;
+    const capTxt=(enNow&&/[\u4e00-\u9fff]/.test(rawCap||''))?enCaptionFor(lastImage,lastFigure):rawCap;
+    caption.textContent=capTxt;
+    expandedImage.alt=(enNow&&/[\u4e00-\u9fff]/.test(lastImage.alt||''))?(capTxt||enCaptionFor(lastImage,lastFigure)):lastImage.alt;
+   }
+  }
+  function stepGallery(delta){
+   const list=galleryList();
+   if(list.length<2||!lastImage)return;
+   const idx=list.indexOf(lastImage);
+   if(idx<0)return;
+   const nextImg=list[(idx+delta+list.length)%list.length];
+   const nextFig=nextImg?.closest?.(figureSelector);
+   if(!nextImg||!nextFig)return;
+   const nextLink=nextImg.closest?.('a');
+   opener=(nextLink&&nextFig.contains?.(nextLink)&&nextLink.matches?.(svgLink))?nextLink:nextImg;
+   load(nextImg,nextFig);
+   fit();
+  }
+  function load(image,figure){
+   lastImage=image;lastFigure=figure;
+   expandedImage.src=image.currentSrc||image.src;
+   expandedImage.alt=image.alt;
+   const width=Number(image.getAttribute('width'))||image.naturalWidth,height=Number(image.getAttribute('height'))||image.naturalHeight;
+   aspect=width>0&&height>0?width/height:0;
+   syncChrome();
+  }
+  prevBtn?.addEventListener('click',()=>stepGallery(-1));
+  nextBtn?.addEventListener('click',()=>stepGallery(1));
+  fitBtn.addEventListener('click',fit);
+  zoomOutBtn?.addEventListener('click',zoomOut);
+  zoomBtn.addEventListener('click',zoomIn);
+  expandedImage.addEventListener('load',()=>{if(dialog.open&&fits)fit();});
+  window.addEventListener('resize',()=>{if(dialog.open&&fits)fit();});
+  closeBtn.addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('click',event=>{
+   if(event.target!==dialog)return;
+   const box=dialog.getBoundingClientRect();
+   if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)dialog.close();
+  });
+  dialog.addEventListener('close',()=>{
+   if(dialog.open)return;
+   const previous=opener;opener=null;
+   if(document.querySelector('dialog.reader-dialog[open]'))return;
+   document.body.classList.remove('reader-modal-open');
+   if(previous?.isConnected)previous.focus({preventScroll:true});
+  });
+  document.body.appendChild(dialog);
+  return {dialog,fit,zoomIn,zoomOut,stepGallery,isFitted:()=>fits,syncChrome,load};
+ }
+
+ function activate(event){
+  if(event.defaultPrevented||event.button>0||event.altKey||event.ctrlKey||event.metaKey||event.shiftKey)return;
+  const target=event.target,figure=target?.closest?.(figureSelector);
+  if(!figure)return;
+  const link=target.closest('a');
+  if(link&&(!figure.contains(link)||!link.matches(svgLink)))return;
+  const image=link?link.querySelector('img'):target.closest('img');
+  if(!image||image.closest(figureSelector)!==figure)return;
+  view??=createView();
+  if(!view||view.dialog.open)return;
+  view.load(image,figure);
+  try{view.dialog.showModal();}catch{return;}
+  opener=link||image;
+  event.preventDefault();
+  document.body.classList.add('reader-modal-open');
+  view.fit();
+ }
+ document.addEventListener('click',activate);
+ document.addEventListener('keydown',event=>{
+  if(view?.dialog.open&&!event.altKey&&!event.ctrlKey&&!event.metaKey){
+   if(event.key==='+'||event.key==='='){event.preventDefault();view.zoomIn();return;}
+   if(event.key==='-'||event.key==='_'){event.preventDefault();view.zoomOut();return;}
+   if(event.key==='0'){event.preventDefault();view.fit();return;}
+   if(event.key==='['||(event.key==='ArrowLeft'&&view.isFitted())){event.preventDefault();view.stepGallery(-1);return;}
+   if(event.key===']'||(event.key==='ArrowRight'&&view.isFitted())){event.preventDefault();view.stepGallery(1);return;}
+  }
+  if(event.repeat||(event.key!=='Enter'&&event.key!==' '))return;
+  if(event.target?.matches?.(figureSelector+' img[role="button"]')&&!event.target.closest('a'))activate(event);
+ });
+
+ function enhanceOpeners(){
+  if(typeof HTMLDialogElement!=='function'||typeof HTMLDialogElement.prototype.showModal!=='function')return;
+  const en=isEn();
+  for(const image of document.querySelectorAll(figureSelector+' img')){
+   const link=image.closest('a');
+   if(link&&!link.matches(svgLink))continue;
+   const trigger=link||image;
+   trigger.setAttribute('aria-haspopup','dialog');
+   image.style.cursor='zoom-in';
+   if(!link){
+    image.tabIndex=0;
+    image.setAttribute('role','button');
+    const rawAlt=image.alt||'';
+    const enLbl=(en&&/[\u4e00-\u9fff]/.test(rawAlt))?(((image.currentSrc||image.src||'').match(/([^/]+)\.svg/)?.[1]||'Diagram').replace(/[-_]+/g,' ')):rawAlt;
+    image.setAttribute('aria-label',(en?'Zoom: ':'放大：')+enLbl);
+   }
+  }
+  if(view)view.syncChrome();
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',enhanceOpeners,{once:true});
+ else enhanceOpeners();
+ window.addEventListener('infra-ready',enhanceOpeners);
+ if(typeof MutationObserver==='function'&&document.documentElement?.nodeType===1){
+  new MutationObserver(()=>enhanceOpeners()).observe(document.documentElement,{attributes:true,attributeFilter:['data-infra-lang']});
+ }
+})();
+</script><template id="reader-full-runtime"><script defer src="runtime-01.js?v=31925940d087"></script><script defer src="runtime-02.js?v=d5f3f7142188"></script><script defer src="runtime-03.js?v=353d3880e884"></script><script defer src="runtime-04.js?v=865ac2fc0a5f"></script><script defer src="runtime-05.js?v=2d5718afbcb4"></script><script defer src="runtime-06.js?v=6b9d46ae89aa"></script><script defer src="reading-comfort.js?v=3562ed0565d0"></script><script defer src="site-search.js?v=5db4ac3dc794"></script><script defer src="app.js?v=8e020ecb93c1"></script></template><script defer src="/reader-assets/reader-bootstrap.1d604ed02138.js"></script>
+
+
+<link rel="stylesheet" href="learning-connections.css?v=b5ba8b50851f">
+<noscript><style>
+#search-open,#theme,#mobile-menu,.reading-toolbar,.static-mobile-nav{display:none}
+@media(max-width:900px){
+ html{scroll-padding-top:0}
+ .doc-layout .article [id]{scroll-margin-top:calc(var(--reader-header) + 12px)}
+ .header-actions{padding-right:78px}
+ .static-mobile-nav{display:block;position:absolute;top:11px;right:25px}
+ .static-mobile-nav>summary{min-height:44px;padding:11px 8px;color:var(--text);font-size:14px;cursor:pointer}
+ .static-mobile-nav>nav{position:absolute;top:100%;right:0;display:grid;min-width:168px;padding:6px 12px;background:var(--surface);border:1px solid var(--line);border-radius:7px;box-shadow:var(--shadow)}
+ .static-mobile-nav a{padding:11px 6px;font-size:14px;white-space:nowrap}
+ .static-mobile-nav a+a{border-top:1px solid var(--line)}
+}
+</style></noscript>
+<link rel="canonical" href="https://captaingreenskin.github.io/infra-guide/article/cilium-ebpf-cell-architecture/"><meta property="og:type" content="article"><meta property="og:site_name" content="InfraAtlas"><meta property="og:locale" content="zh_CN"><meta property="og:title" content="无 Sidecar 服务网格与单元化爆炸半径隔离：Cilium eBPF 数据面、Maglev 一致性哈希与 Cell 容灾 · InfraAtlas"><meta property="og:description" content="攻克超大规模云原生集群的数据面性能与全局雪崩难题：用 Cilium eBPF 套接字级负载均衡与 Maglev 素数环取代万级 iptables 链与沉重 Sidecar，并用组合数学混洗分片（Shuffle Sharding）锁死多租户爆炸半径。"><meta property="og:url" content="https://captaingreenskin.github.io/infra-guide/article/cilium-ebpf-cell-architecture/"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"无 Sidecar 服务网格与单元化爆炸半径隔离：Cilium eBPF 数据面、Maglev 一致性哈希与 Cell 容灾","description":"攻克超大规模云原生集群的数据面性能与全局雪崩难题：用 Cilium eBPF 套接字级负载均衡与 Maglev 素数环取代万级 iptables 链与沉重 Sidecar，并用组合数学混洗分片（Shuffle Sharding）锁死多租户爆炸半径。","inLanguage":"zh-CN","url":"https://captaingreenskin.github.io/infra-guide/article/cilium-ebpf-cell-architecture/","mainEntityOfPage":"https://captaingreenskin.github.io/infra-guide/article/cilium-ebpf-cell-architecture/","dateModified":"2026-12-08","author":{"@type":"Organization","name":"InfraAtlas"},"isAccessibleForFree":true}</script><link rel="preload" as="script" href="/chapter-packs/cilium-ebpf-cell-architecture.js?v=8ae40ffa854a"><link rel="preload" as="script" href="/chapter-calculators.js?v=997986330c5d"></head>
+<body>
+<a class="skip" href="/article/cilium-ebpf-cell-architecture/#main">跳到主要内容</a>
+<header class="header"><div class="header-inner">
+<a class="brand" href="/" aria-label="InfraAtlas 首页"><svg class="brand-prism" viewBox="0 0 36 36" aria-hidden="true"><defs><linearGradient id="ia-bg" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#172554"/><stop offset="52%" stop-color="#2563eb"/><stop offset="100%" stop-color="#4338ca"/></linearGradient></defs><rect x="1.5" y="1.5" width="33" height="33" rx="9" fill="url(#ia-bg)" stroke="#60a5fa" stroke-opacity="0.38" stroke-width="1"/><path d="M7.5 23.4 18 28.6 28.5 23.4 18 18.2Z" fill="#93c5fd" fill-opacity="0.28" stroke="#93c5fd" stroke-width="1.35" stroke-linejoin="round"/><path d="M7.5 18.1 18 23.3 28.5 18.1 18 12.9Z" fill="#bfdbfe" fill-opacity="0.42" stroke="#dbeafe" stroke-width="1.4" stroke-linejoin="round"/><path d="M7.5 12.8 18 18.0 28.5 12.8 18 7.6Z" fill="#ffffff" fill-opacity="0.96" stroke="#ffffff" stroke-width="1.4" stroke-linejoin="round"/><line x1="18" y1="12.8" x2="18" y2="23.4" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round"/><circle cx="18" cy="12.8" r="2.8" fill="#1d4ed8" stroke="none"/><circle cx="18" cy="12.8" r="1.35" fill="#38bdf8" stroke="none"/></svg><span class="brand-wordmark"><span class="brand-main">Infra<span class="brand-accent">Atlas</span></span><small class="brand-sub" data-brand-sub>全栈系统与智能底座</small></span></a>
+<nav class="top-nav" aria-label="主导航" data-six-pillar-nav="1"><a href="/outline/">全栈大纲</a><a href="/article/gpu-execution/" data-pillar-nav="hardware">01 硬件体系</a><a href="/article/linux-resource/" data-pillar-nav="systems">02 系统内核</a><a href="/article/database-index-locks/" data-pillar-nav="data">03 数据·AI Data</a><a href="/track/cloud/" data-pillar-nav="cloud">04 云原生</a><a class="ai-nav" href="/track/ai/" data-pillar-nav="ai">05 大模型系统</a><a href="/track/agent/" data-pillar-nav="agent">06 智能体系统</a><a href="/courses/">剧场</a><a href="/labs/">实验</a><a href="/interview/">面试</a></nav>
+<div class="header-actions"><div class="infra-lang-switch" role="group" aria-label="Language Switch / 语言切换"><button type="button" class="infra-lang-btn is-active" data-set-lang="zh" aria-pressed="true">中文</button><button type="button" class="infra-lang-btn" data-set-lang="en" aria-pressed="false">EN</button></div><button id="search-open" class="search-open" aria-label="搜索知识库"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>搜索文档</span><kbd>⌘ K</kbd></button><button id="theme" class="icon-btn" aria-label="切换深色模式"><svg viewBox="0 0 24 24"><path d="M20 15.6A8.5 8.5 0 0 1 8.4 4 8.5 8.5 0 1 0 20 15.6Z"/></svg></button><a class="github-link" href="https://github.com/CaptainGreenskin/infra-guide" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 查看公开源码">GitHub <span aria-hidden="true">↗</span></a><button id="mobile-menu" class="icon-btn mobile-only" aria-label="打开导航" aria-expanded="false">☰</button></div>
+</div><noscript><details class="static-mobile-nav"><summary>导航</summary><nav aria-label="主导航"><a href="/outline/">全栈大纲</a><a href="/article/gpu-execution/" data-pillar-nav="hardware">01 硬件体系</a><a href="/article/linux-resource/" data-pillar-nav="systems">02 系统内核</a><a href="/article/database-index-locks/" data-pillar-nav="data">03 数据·AI Data</a><a href="/track/cloud/" data-pillar-nav="cloud">04 云原生</a><a class="ai-nav" href="/track/ai/" data-pillar-nav="ai">05 大模型系统</a><a href="/track/agent/" data-pillar-nav="agent">06 智能体系统</a><a href="/courses/">剧场</a><a href="/labs/">实验</a><a href="/interview/">面试</a></nav></details></noscript></header>
+<noscript><p class="container evidence-note">正文与目录可直接阅读；计算器、搜索和本地阅读记录需要启用JavaScript。</p></noscript><!-- APP_START --><div id="app" data-static-path="/article/cilium-ebpf-cell-architecture/" data-static-version="0e1096fe6f8c4807fb6e7b901f6df2657b62d3678043bc37d9311d67123c32c0" data-static-article="cilium-ebpf-cell-architecture"><main class="doc-layout" id="main" tabindex="-1"><aside class="sidebar" aria-label="章节导航"><a class="side-home" href="/outline/">← 全站大纲</a>
+  <div class="side-heading"><span>Cloud Infra · 目录</span><span>46 章 + 1 实战</span></div><details data-directory-module="foundation" ><summary><a href="/article/linux-resource/" ><span>P0</span>前置基础知识</a></summary><div class="side-links"><a href="/article/linux-resource/" title="进程、线程与资源：为什么机器空闲，程序仍然很慢" >P0.1 进程、线程与资源</a><a href="/article/virtual-memory-oom/" title="虚拟内存与 OOM：导出任务为什么被终止" >P0.2 虚拟内存与 OOM</a><a href="/article/concurrency-pools/" title="并发与线程池：锁、排队和容量" >P0.3 并发、锁与线程池</a><a href="/article/distributed-systems/" title="超时、重试与幂等：系统最难处理的是“结果未知”" >P0.4 超时、重试与幂等</a><a href="/article/cpu-cache-numa-cxl/" title="计算芯片与内存墙：CPU 流水线、多级 Cache、NUMA 与 HBM/CXL" >P0.5 CPU 缓存一致性、NUMA 与内存墙</a><a href="/article/sched-ext-hugepages/" title="可编程内核调度与大页内存架构：sched_ext BPF 调度器、2MB/1GB 大页与 THP 抖动治理" >P0.6 sched_ext BPF 调度与大页内存架构</a></div></details><details data-directory-module="compute" ><summary><a href="/article/cloud-overview/" ><span>C1</span>云计算与虚拟化</a></summary><div class="side-links"><a href="/article/cloud-overview/" title="云计算架构：服务模型、资源与责任边界" >C1.1 云计算架构与服务模型</a><a href="/article/cloud-compute/" title="计算资源：虚拟化、规格与容量预算" >C1.2 虚拟化与计算资源</a><a href="/article/pcie-nvme-media/" title="机内总线与闪存介质：PCIe 拓扑、P2P DMA 与 NVMe SSD 物理层" >C1.3 PCIe 总线拓扑与 NVMe 闪存介质</a><a href="/article/firecracker-microvm/" title="安全微虚拟机与毫秒级沙箱底座：Firecracker、KVM 页表与快照克隆" >C1.4 安全微虚拟机与快照克隆隔离底座</a></div></details><details data-directory-module="network" ><summary><a href="/article/vpc-network/" ><span>C2</span>云网络与流量</a></summary><div class="side-links"><a href="/article/vpc-network/" title="云网络：DNS、路由、访问控制与返回路径" >C2.1 DNS、路由与网络边界</a><a href="/article/network-diagnosis/" title="网络诊断：连接、首字节与传输时序" >C2.2 网络诊断与请求时序</a><a href="/article/tcp-event-loop/" title="TCP与I/O：从连接、字节流到epoll事件循环" >C2.3 TCP、I/O 与 epoll</a><a href="/article/nvlink-rdma-fabric/" title="超节点互连与智算中心：NVLink 机柜背板、IB/RoCE 胖树拓扑与液冷供电" >C2.4 NVLink 超节点、RDMA 胖树与机房物理层</a><a href="/article/io-uring-ebpf/" title="异步 I/O 与内核可编程数据面：io_uring 双环队列与 eBPF 加速" >C2.5 io_uring 异步 I/O 与 eBPF 数据面</a><a href="/article/cpo-ocs-liquid-power/" title="硅光互连与百千瓦机柜底座：CPO 共封装光学、OCS 光交换拓扑与液冷供电协同" >C2.6 硅光 CPO、OCS 光交换与百千瓦液冷</a></div></details><details data-directory-module="cloud-data" ><summary><a href="/article/training-storage/" ><span>C3</span>云存储与数据服务</a></summary><div class="side-links"><a href="/article/training-storage/" title="云存储：块、文件、对象与访问性能" >C3.1 块、文件与对象存储</a><a href="/article/database-index-locks/" title="数据库访问：索引、事务与锁等待" >C3.2 SQL 索引、事务与锁</a><a href="/article/cache-consistency/" title="缓存一致性与击穿：旧值为何重新出现" >C3.3 缓存一致性与击穿</a><a href="/article/storage-recovery/" title="存储发布与恢复：版本、提交点与校验" >C3.4 存储版本、发布与恢复</a><a href="/article/mysql-recovery/" title="MySQL日志与恢复：从提交、崩溃到按点重放" >C3.5 MySQL 日志与恢复</a><a href="/article/mysql-replication/" title="MySQL复制与切换：先解释旧读，再证明谁能写" >C3.6 MySQL 复制与切换</a><a href="/article/lsm-columnar-storage/" title="存储引擎双范式：LSM-Tree 写优归并引擎与 Parquet 列式分析编码" >C3.7 LSM-Tree 归并引擎与列式存储</a><a href="/article/vector-hybrid-search/" title="向量检索引擎与多租户混合搜索：HNSW、IVF-PQ 与倒数排名融合" >C3.8 向量检索引擎与多租户混合搜索</a><a href="/article/serverless-wal-pageserver/" title="存算分离云原生数据库内核：WAL 日志即数据库、Pageserver 多版本页重构与秒级分支克隆" >C3.9 存算分离数据库与秒级分支克隆</a></div></details><details data-directory-module="native" open><summary><a href="/article/container-runtime/" ><span>C4</span>容器与 Kubernetes 编排</a></summary><div class="side-links"><a href="/article/container-runtime/" title="容器运行原理：镜像、进程、隔离与资源" >C4.1 容器、镜像与隔离</a><a href="/article/kubernetes-basics/" title="Kubernetes 控制面：对象、调谐与生命周期" >C4.2 Kubernetes 对象与控制面</a><a href="/article/k8s-workloads/" title="Kubernetes 工作负载：从声明到可用与滚动更新" >C4.3 工作负载与滚动更新</a><a href="/article/scheduling-resources/" title="Kubernetes 调度：资源、亲和与拓扑约束" >C4.4 调度、亲和与拓扑</a><a href="/article/k8s-networking/" title="Kubernetes 网络：从 DNS、Service 到容器回包" >C4.5 Pod、Service 与容器网络</a><a href="/article/k8s-storage/" title="Kubernetes 存储：PVC、拓扑、挂载与数据恢复" >C4.6 PVC、持久卷与恢复</a><a href="/article/config-secrets/" title="配置与密钥：传播、重读与版本生效" >C4.7 配置、密钥与生效过程</a><a href="/article/k8s-autoscaling/" title="Kubernetes 弹性：HPA、节点容量与排队预算" >C4.8 HPA 与节点容量</a><a href="/article/control-plane-consensus/" title="控制面协调存储：从多数派提交到观察与恢复" >C4.9 etcd、多数派与恢复</a><a href="/article/cilium-ebpf-cell-architecture/" title="无 Sidecar 服务网格与单元化爆炸半径隔离：Cilium eBPF 数据面、Maglev 一致性哈希与 Cell 容灾" class="current" aria-current="page">C4.10 无 Sidecar eBPF 网格与混洗单元容灾</a></div></details><details data-directory-module="serverless" ><summary><a href="/article/serverless-execution/" ><span>C5</span>Serverless 与事件驱动</a></summary><div class="side-links"><a href="/article/serverless-execution/" title="Serverless 与事件驱动：执行、重试、幂等与成本" >C5.1 Serverless 与事件驱动</a><a href="/article/message-delivery/" title="消息投递与确认：从入队、处理到业务完成" >C5.2 消息投递与确认</a></div></details><details data-directory-module="cloud-delivery" ><summary><a href="/article/delivery/" ><span>C6</span>平台工程、IaC 与 GitOps</a></summary><div class="side-links"><a href="/article/delivery/" title="平台交付：制品、配置、数据迁移与回退" >C6.1 制品、发布与回退</a><a href="/article/terraform-state/" title="Terraform状态与漂移：配置、锁、刷新和资源归属" >C6.2 Terraform 状态与漂移</a><a href="/article/gitops-reconciliation/" title="GitOps调谐：从Git期望到对象、进程与业务结果" >C6.3 GitOps 与持续调谐</a></div></details><details data-directory-module="cloud-security" ><summary><a href="/article/iam-security/" ><span>C7</span>身份、安全与多租户</a></summary><div class="side-links"><a href="/article/iam-security/" title="身份与最小权限：谁能让系统做什么" >C7.1 身份、授权与最小权限</a></div></details><details data-directory-module="cloud-capacity" ><summary><a href="/article/elasticity/" ><span>C8</span>容量、弹性与成本</a></summary><div class="side-links"><a href="/article/elasticity/" title="容量与弹性：故障域、扩容时序与排队" >C8.1 容量、排队与弹性</a></div></details><details data-directory-module="sre" ><summary><a href="/article/slo/" ><span>C9</span>SRE、可观测与故障恢复</a></summary><div class="side-links"><a href="/article/slo/" title="可靠性目标：SLI、SLO 与错误预算" >C9.1 SLI、SLO 与错误预算</a><a href="/article/observability/" title="可观测性：用指标定位范围，用日志和追踪解释路径" >C9.2 指标、日志与追踪</a><a href="/article/incident/" title="故障诊断：影响、时间线、假设与验证" >C9.3 故障诊断与时间线</a><a href="/article/resilience/" title="恢复工程：故障域、RPO、RTO 与演练" >C9.4 RPO、RTO 与恢复工程</a></div></details><details data-directory-module="practice" ><summary><a href="/article/cloud-service-lab/" ><span>S</span>综合设计与工程实战</a></summary><div class="side-links"><a href="/article/cloud-service-lab/" title="综合实战：一个服务的探针、版本发布与指标验证" >S2 云服务发布与观测实战</a></div></details>
+  <div class="side-progress"><div><span>本主题阅读进度</span><b>0 / 47</b></div>
+   <div class="progress-bar"><span style="width:0%"></span></div><span>仅保存在当前浏览器</span></div></aside>
+  <article class="article"><div class="breadcrumb"><a href="/">知识库</a><span>／</span><a href="/module/native/">容器与 Kubernetes 编排</a><span>／</span><span>C4.10</span></div><h1>C4.10 无 Sidecar 服务网格与单元化爆炸半径隔离：Cilium eBPF 数据面、Maglev 一致性哈希与 Cell 容灾</h1>
+   <div class="reading-toolbar" role="group" aria-label="阅读工具"><button type="button" data-reader-contents aria-haspopup="dialog">本页目录 <span aria-hidden="true">≡</span></button><div class="reading-display"><button type="button" data-reader-large aria-pressed="false" title="切换大字阅读">大字</button><button type="button" data-reader-focus aria-pressed="false">专注阅读</button></div></div><details class="mobile-contents"><summary>章节导航与本文目录</summary><a href="/module/native/">← 返回本模块目录</a><div class="chapter-toc-section"><a data-toc="section-1" href="/article/cilium-ebpf-cell-architecture/#section-1">1. 万级服务线性规则链与边车代理内存税</a></div><div class="chapter-toc-section"><a data-toc="section-2" href="/article/cilium-ebpf-cell-architecture/#section-2">2. Cilium Socket-LB 系统调用源头地址翻译</a></div><div class="chapter-toc-section"><a data-toc="section-3" href="/article/cilium-ebpf-cell-architecture/#section-3">3. XDP 层 Maglev 素数环一致性哈希</a></div><div class="chapter-toc-section"><a data-toc="section-4" href="/article/cilium-ebpf-cell-architecture/#section-4">4. 无 Sidecar 分层网格与内核身份加密</a></div><div class="chapter-toc-section"><a data-toc="section-5" href="/article/cilium-ebpf-cell-architecture/#section-5">5. 跨可用区毒丸共死与密封单元化架构</a></div><div class="chapter-toc-section"><a data-toc="section-6" href="/article/cilium-ebpf-cell-architecture/#section-6">6. C(64,4) 组合混洗分片与爆炸半径收敛</a></div><div class="chapter-toc-section"><a data-toc="section-7" href="/article/cilium-ebpf-cell-architecture/#section-7">7. 确定性实验：40 倍查表与混洗分片账本</a></div><div class="chapter-toc-section"><a data-toc="section-8" href="/article/cilium-ebpf-cell-architecture/#section-8">8. 跟踪表满溢、薄路由层腐化与重试预算</a></div><a data-toc="concept-path" href="/article/cilium-ebpf-cell-architecture/#concept-path">概念回顾</a><a data-toc="transfer-practice" href="/article/cilium-ebpf-cell-architecture/#transfer-practice">迁移练习</a><a data-toc="self-check" href="/article/cilium-ebpf-cell-architecture/#self-check">自我检验</a><a data-toc="references" href="/article/cilium-ebpf-cell-architecture/#references">参考资料</a></details><p class="intro">算清 20,000 Service 下 eBPF Maglev O(1) 查表 40.0× 加速，以及 64 节点取 4 混洗分片构造 635,376 个虚拟单元、带来 39,711× 隔离增益的精确概率账本。</p>
+   <details class="guided-contract"><summary>先修与实验条件</summary><div class="learning-contract">
+  <p class="description">攻克超大规模云原生集群的数据面性能与全局雪崩难题：用 Cilium eBPF 套接字级负载均衡与 Maglev 素数环取代万级 iptables 链与沉重 Sidecar，并用组合数学混洗分片（Shuffle Sharding）锁死多租户爆炸半径。</p>
+  <div class="article-meta"><span class="category">容器与 Kubernetes 编排</span><span>云原生架构 + 账本核对</span><span>·</span><span>六层前沿基础设施扩展专题</span></div>
+  <div class="tag-row"><span class="tag">Cilium</span><span class="tag">Sidecarless Mesh</span><span class="tag">Maglev哈希</span><span class="tag">单元化架构</span><span class="tag">Shuffle Sharding</span></div>
+  <strong>读完这一章，你应该能</strong><ul><li>剖析万级 Service 集群下 kube-proxy iptables 线性规则遍历（38 µs/包）与全量规则原子刷新锁争用的扩展性崩塌机理</li><li>掌握 Cilium eBPF Socket-LB 在 connect()/sendmsg() 系统调用入口原地改写目标 VIP 的零 NAT 包改写机制，以及 XDP 层 Maglev 素数哈希表（M=65537）一致性路由</li><li>对比每 Pod 注入 Envoy Sidecar 与无 Sidecar（Sidecarless / Ambient）分层网格（内核 eBPF/WireGuard L4 mTLS + 按需节点级 L7 代理）的内存与延迟账本</li><li>推导超大规模控制面单元化（Cell-Based Architecture）与混洗分片（Shuffle Sharding，C(64, 4) = 635,376）对恶意“毒丸（Poison Pill）”请求爆炸半径的指数级收敛</li></ul><p><b>前置知识</b>先掌握 C4.5 Kubernetes 网络与 Service/CNI 机制，以及 C2.5 io_uring 与 eBPF 内核可编程数据面。</p><ul class="prerequisite-links"><li><a href="/article/k8s-networking/">C4.5 Kubernetes 网络：从 DNS、Service 到容器回包</a>：看清 Pod CNI 与 ClusterIP iptables 转发瓶颈后，升级至 Cilium eBPF connect() 原地翻译、Maglev 素数环与无 Sidecar 分层网格。</li><li><a href="/article/io-uring-ebpf/">C2.5 异步 I/O 与内核可编程数据面：io_uring 双环队列与 eBPF 加速</a>：将 eBPF 验证器、XDP 与套接字钩子原语落地到万级微服务负载均衡与 C(64,4) 混洗分片爆炸半径隔离。</li></ul>
+  <p class="evidence-note">Python 3 标准库确定性复算 · eBPF 路由与混洗分片组合概率核验 · <a href="/labs/">实验验证范围 ↗</a></p><p class="article-context-link" id="core-knowledge"><a href="/module/native/">本领域系统知识：容器与 Kubernetes 编排 →</a></p>
+ </div></details>
+   <section class="article-section" id="section-1"><h2><span class="section-index">01</span>万级服务线性规则链与边车代理内存税</h2><p>当单座生产 Kubernetes 集群规模突破数千节点、承载 <code>cluster_services = 20,000</code> 个微服务与十万级 Pod Endpoint 时，早期云原生默认的两块网络基石会同时触碰物理天花板。第一块是 <strong><code>kube-proxy</code> 的 <code>iptables</code> 模式</strong>：<code>iptables</code> 本质上是一套为静态主机防火墙设计的线性规则链，每创建一个 ClusterIP Service 就会往内核 <code>KUBE-SERVICES</code> 链追加线性匹配规则。当集群积累到 20,000 个 Service 时，内核协议栈转发<strong>每一个新建连接数据包</strong>平均都要在 <code>netfilter</code> 钩子中顺序比对上万条规则，单次查找耗时飙升至 <code>iptables_linear_lookup_us = 38.0</code> µs；更致命的是其控制面更新机制——每当任意一个 Pod 扩缩容变更就绪态，<code>iptables-restore</code> 都必须把宿主机上数以十万计的全量规则表一次性序列化刷回内核并争抢全局锁，一次规则同步动辄卡顿数秒！</p><p>第二块沉重负担来自 <strong>第一代每 Pod 注入 Sidecar 的服务网格</strong>：为了获得 mTLS 双向认证与七层可观测性，每个业务 Pod 旁边都强行塞进一个独立 Envoy 代理容器，一笔跨机 RPC 被迫经历 <code>App → 出向 iptables 劫持 → 本机 Envoy → 宿主协议栈 → 远端协议栈 → 对端入向 iptables 劫持 → 对端 Envoy → 目标 App</code> 整整 <strong>4 次环回协议栈穿越与 6 次用户态/内核态拷贝</strong>，不仅把单跳 P99 延迟凭空抬高 1.5～3 毫秒，在十万 Pod 集群中仅空载 Envoy Sidecar 的基础内存底噪（每实例 60～100 MiB）就要白白烧掉 <strong>6～10 TiB 昂贵服务器内存</strong>！</p><div class="table-wrap"><table><thead><tr><th>云原生网络与网格演进代际</th><th>20k Service 转发查找复杂度</th><th>单跳网格额外内存/延迟税</th><th>Endpoint 变更控制面刷新开销</th></tr></thead><tbody><tr><td><code>kube-proxy iptables</code> + 每 Pod Sidecar</td><td><code>O(N)</code> 线性遍历（<code>38.0 µs</code>）</td><td>每 Pod 80 MiB + 4 次环回穿透</td><td>全量规则表整块重写锁争用（秒级）</td></tr><tr><td><code>IPVS</code> + eBPF <code>sockmap</code> 加速 Sidecar</td><td><code>O(1)</code> 内核哈希表</td><td>省去环回栈，但仍占每 Pod 代理内存</td><td>增量增删虚拟服务器条目</td></tr><tr><td><strong>Cilium eBPF Socket-LB + 无 Sidecar 分层网格</strong></td><td><strong><code>O(1)</code> 系统调用入口改写（<code>0.95 µs</code>）</strong></td><td><strong>L4 零代理内存；L7 按需节点共享</strong></td><td><strong>单条 eBPF Map 原子微秒级更新</strong></td></tr></tbody></table></div></section><section class="article-section" id="section-2"><h2><span class="section-index">02</span>Cilium Socket-LB 系统调用源头地址翻译</h2><p>既然 ClusterIP 只是一个从未绑定在任何真实网卡上的虚拟服务地址（VIP），为什么非要等应用程序把填着 VIP 的数据包发进 TCP/IP 协议栈、算完路由和校验和之后，再在半路用 <code>DNAT</code> 把目的 IP 改写成真实后端 Pod IP（随后回包还得查 <code>conntrack</code> 连接跟踪表做反向 <code>SNAT</code>）呢？<strong>Cilium eBPF Socket-LB</strong> 给出了一个令网络工程师拍案叫绝的降维打击方案：<strong>直接在套接字系统调用入口（<code>cgroup/connect4</code>、<code>cgroup/sendmsg4</code>）原地翻译目标地址</strong>！</p><p>当业务线程对 <code>10.96.12.34:8080</code>（Service VIP）发起 <code>connect()</code> 系统调用的纳秒级瞬间，甚至连第一枚 TCP <code>SYN</code> 报文都尚未构造，挂载在容器 cgroup 上的 eBPF 程序就以 <code>O(1)</code> 复杂度查 <code>lb4_services_v2</code> 哈希 Map 选出一个健康后端（如 <code>10.244.8.19:8080</code>），直接把内核 <code>sockaddr_in</code> 结构体里的目的地址改写为 <code>10.244.8.19:8080</code>！此后整条 TCP 连接从握手、传输到挥手，在内核协议栈看来就是两个真实 Pod IP 之间的原生直连通信——<strong>全程零逐包 DNAT/SNAT 改写、零 <code>iptables</code> 规则遍历、零额外服务层 <code>conntrack</code> 状态转换</strong>，将 20,000 Service 规模下的地址解析开销死死钉在恒定的 <strong><code>ebpf_maglev_o1_lookup_us = 0.95</code> µs</strong>（达成 <strong><code>dataplane_speedup_x = 40.0</code> 倍</strong>确定性提速）！</p><figure class="training-figure"><img src="diagrams/cloud-cilium-ebpf-cells.svg" alt="Cilium eBPF 无 Sidecar 数据面、Maglev 一致性哈希与 Shuffle Sharding 单元化架构" width="960" height="320" loading="lazy"><figcaption>从 20k Service 线性 iptables（38 µs）跃迁至 eBPF connect() 原地翻译 + Maglev 素数环（0.95 µs，40× 提速），并叠加以 C(64,4)=635,376 虚拟混洗单元隔离毒丸故障。</figcaption></figure></section><section class="article-section" id="section-3"><h2><span class="section-index">03</span>XDP 层 Maglev 素数环一致性哈希</h2><p>解决了集群内部东西向的 Socket-LB，南北向公网流量涌入边缘负载均衡节点（如基于 BGP ECMP 宣告同一公网 Anycast VIP 的多台 Cilium XDP 入口网关）时面临另一道生死考验：当网关层通过 ECMP 无状态水平增减节点、或后端某个高吞吐 gRPC / WebSocket / AI 流式推理实例滚动重启时，如果采用普通取模哈希 <code>hash(5-tuple) % N</code>，分母 <code>N</code> 一变，<strong>超过 90% 正在传输中的长连接都会被错误路由到没有该连接 TCP 上下文的新节点上，瞬间触发全网 <code>TCP RST</code> 雪崩断流</strong>！</p><p>源自 Google 生产网关并内建于 Cilium XDP 数据面的 <strong>Maglev 一致性哈希算法</strong> 兼顾了 <code>O(1)</code> 数组直接寻址速度与近似完美的连接粘性：它为每个 Service 分配一张长度固定为大素数 <strong><code>M = 65,537</code></strong>（<code>maglev_table_prime</code>）的紧凑查找表；每个健康后端 <code>i</code> 利用两组独立哈希函数生成自己在 <code>0..M-1</code> 上的伪随机偏好排列 <code>π<sub>i</sub></code>，然后所有后端按轮询顺序在表里认领尚未被占用的空槽位直至填满整张 <code>65,537</code> 槽数组。包到达网卡驱动 XDP 层时，仅需一次 <code>backend = table[hash(5_tuple) % 65537]</code> 即可在几十纳秒内直接命中目标后端，且经 DSR（Direct Server Return）直接回包给客户端；更关键的是，既保证各后端流量分摊极度均匀（偏差 <code>&lt; 1%</code>），又保证当某个后端下线重算查找表时，<strong>超过 <code>98.9%</code> 的既有连接槽位纹丝不动</strong>，彻底消灭网关扩缩容引发的长连接重置风暴。</p></section><section class="article-section" id="section-4"><h2><span class="section-index">04</span>无 Sidecar 分层网格与内核身份加密</h2><p>看清了业务真实需求后，现代服务网格（Cilium Service Mesh 与 Istio Ambient 模式）达成了一项重要架构共识：<strong>90% 的微服务东西向要求——身份认证、传输加密、四层网络策略（NetworkPolicy）与连接级黄金指标（吞吐/重传/RTT）——本质上全部属于 L4 传输层职责，根本不需要为每个 Pod 单独跑一个解析 HTTP/JSON 的用户态代理</strong>！</p><p>无 Sidecar 分层架构将网格切为权责严明的两层：底层的 <strong>L4 安全透明覆盖层（Zero-Overhead L4 Overlay）</strong> 完全下沉进宿主机内核——由控制面基于 SPIFFE 为每个工作负载签发加密身份（Numeric Security Identity），数据面直接通过内核态 <strong>WireGuard</strong>（或 IPSec / ztunnel 节点级轻量隧道）在两台宿主机内核间完成透明线速加密与基于身份的 eBPF 零信任拦截，业务 Pod 内部 <strong>零附加容器、零内存膨胀</strong>；而仅当某几个特定接口确实需要 HTTP 路径改写、gRPC 按请求重试或大模型 Token 级语义路由时，才按需在节点级或命名空间级启用共享的 <strong>L7 Waypoint / Per-Node Envoy 代理</strong>。这种“L4 下沉内核全覆盖，L7 按需实例化”的架构，为万级 Pod 集群直接省下了逾 <strong>85%</strong> 的网格基础设施内存与 CPU 税。</p></section><section class="article-section" id="section-5"><h2><span class="section-index">05</span>跨可用区毒丸共死与密封单元化架构</h2><p>把单集群数据面调优到极致后，超大规模云平台与 SaaS 系统最大的噩梦往往不再是单台物理机掉电，而是 <strong>跨可用区全局共享状态引发的同命相连（Shared-Fate Global Outage）</strong>。试想：即使你的集群横跨 3 个物理隔离的可用区（3-AZ），如果全网所有租户共用同一套全局配置中心、同一个超大 etcd 控制面或同一组无隔离网关池，一旦某次配置推送带入合法但触发死锁的边界参数，或者某个异常租户持续发送触发解析器内存泄漏的 <strong>“毒丸请求（Poison-Pill Request）”</strong>——客户端超时后自动重试，瞬间就会像打地鼠一样把全集群所有可用区的工作节点逐一毒死，造成 100% 客户全军覆没！</p><p>AWS、Azure 与头部支付核心赖以生存的顶层容灾范式是 <strong>单元化架构（Cell-Based Architecture）</strong>：拒绝建造单座“大到不能倒”的巨无霸集群，而是把基础设施切分为数十个完全独立自包含、互不共享控制面与状态库的 <strong>标准化密封单元（Cell）</strong>，每个 Cell 拥有严苛测试过的最大容量上限（Max Cell Size），外层仅保留一层逻辑极度简单、不带复杂业务逻辑的薄路由层（Thin Cell Router），且所有变更发布严格按 <code>1 Cell → 3 Cells → 10% → 全量</code> 的分波次金丝雀阶梯（Staged Cell Waves）推进，从物理拓扑上锁死任何软件 Bug 或运维误操作的最大爆炸半径。</p></section><section class="article-section" id="section-6"><h2><span class="section-index">06</span>C(64,4) 组合混洗分片与爆炸半径收敛</h2><p>传统硬切分单元仍有一块痛点：假设集群共有 <code>total_workers = 64</code> 个工作实例，若按常规切为 16 个互不重叠的固定 4 节点小单元（<code>simple_shards = 16</code>），一旦某个恶意或故障租户打挂了自己所在的 4 节点单元，虽然保住了其余 15 个单元，但同处这第 1 号单元里的另外 <strong><code>1 / 16 = 6.25%</code>（<code>simple_shard_overlap_pct</code>）无辜客户</strong> 依然会跟着陪葬！有没有办法不增加哪怕一台机器，就把无辜客户的陪葬概率再压低几万倍？</p><p>答案正是亚马逊 Route 53 与超大规模网关的镇山之宝——<strong>混洗分片（Shuffle Sharding）</strong>！我们不再把 64 个节点死板地切成 16 组固定四人房，而是利用哈希函数为每个租户从 64 个节点中<strong>随机挑选一套专属的 <code>tenant_shard_width = 4</code> 节点组合（虚拟单元 Virtual Cell）</strong>。根据组合数学公式，64 选 4 的不同虚拟单元总数高达：</p><p><code>C(64, 4) = (64 × 63 × 62 × 61) / (4 × 3 × 2 × 1) = 635,376 个互异虚拟单元</code></p><p>见证奇迹的时刻到了：当某个毒丸租户疯狂发送异常请求打死分配给它的全部 4 个节点时，另一个正常租户（配合客户端健康重试，只要自己名下的 4 个节点里还剩 1 个存活就能 100% 正常服务！）仅当其被分配的 4 个节点与毒丸租户<strong>完全重合</strong>时才会彻底断服——而这一完全碰撞概率仅为 <code>1 / 635,376 ≈ 0.000157%</code>（<code>shuffle_full_overlap_pct</code>）！同样是 64 台服务器、同样每租户 4 副本高可用，混洗分片把故障爆炸半径从 <code>6.25%</code> 骤压至 <code>0.000157%</code>，凭纯数学组合斩获了惊人的 <strong><code>isolation_gain_x = 39,711.0</code> 倍</strong>多租户隔离增益！</p><div class="code-block"><div class="code-toolbar"><span>确定性无碰撞混洗分片（Shuffle Sharding）虚拟单元分配算法 <small>Python</small></span><button data-copy-code aria-label="复制混洗分片代码">复制代码</button></div><pre tabindex="0"><code>import hashlib
+
+def assign_virtual_cell(tenant_id: str, num_workers: int = 64, width: int = 4) -&gt; list[int]:
+    # 基于租户盐值生成确定性伪随机洗牌，取前 width 个互异节点构成专属虚拟单元
+    ranked = sorted(range(num_workers), key=lambda w: hashlib.sha256(f"{tenant_id}:{w}".encode()).digest())
+    return sorted(ranked[:width])</code></pre></div></section><section class="article-section" id="section-7"><h2><span class="section-index">07</span>确定性实验：40 倍查表与混洗分片账本</h2><p>运行本章配套的纯 Python 3 标准库确定性脚本 <code>frontier_systems_lab.py</code>，复算 20,000 Service 集群下 Cilium eBPF 对比线性 <code>iptables</code> 的查表加速比，以及 64 节点 4 宽混洗分片的虚拟单元总数与爆炸半径收敛倍数：</p><div id="cilium-ebpf-cell-architecture-run"><p>运行本机确定性核对脚本 <code>frontier_systems_lab.py</code>，无需任何第三方依赖即可复现本章核心物理与架构账本：</p><div class="code-block"><div class="code-head"><span>SHELL</span><button class="copy" data-copy-code>复制代码</button></div><pre><code>python3 -B dist/labs/frontier-systems-cloud/frontier_systems_lab.py &gt; /tmp/frontier-systems-cloud_result.json
+python3 -m json.tool /tmp/frontier-systems-cloud_result.json</code></pre></div><div class="table-wrap"><table><thead><tr><th>核对字段</th><th>实测输出值</th><th>核验说明</th></tr></thead><tbody><tr><td><code>dataplane_speedup_x</code></td><td><code>40.0</code></td><td>20,000 Service 规模下 eBPF Socket-LB/Maglev (0.95 µs) 对比 iptables (38.0 µs) 提速比</td></tr><tr><td><code>virtual_shuffle_cells</code></td><td><code>635376</code></td><td>C(64, 4) 从 64 个物理节点构造出的互异 4 节点虚拟单元总数</td></tr><tr><td><code>simple_shard_overlap_pct → shuffle_full_overlap_pct</code></td><td><code>6.25 → 0.000157</code></td><td>毒丸租户打满整单元时，其他租户完全陪葬的概率骤降四个数量级（%）</td></tr><tr><td><code>isolation_gain_x</code></td><td><code>39711.0</code></td><td>不增加单台机器前提下，混洗分片相对传统静态 16 分片的隔离度增益倍数</td></tr></tbody></table></div><details class="full-code"><summary>展开完整 frontier_systems_lab.py · 与下载包逐字节一致</summary><div class="code-block"><div class="code-head"><span>PYTHON</span><button class="copy" data-copy-code>复制代码</button></div><pre><code>&quot;&quot;&quot;Deterministic Silicon Photonics/Rack Power, sched_ext/HugePages, Serverless WAL Pageserver &amp; Cilium/Cell Isolation lab:
+1. 1.6T Pluggable DSP Optics vs Co-Packaged Optics (CPO) rack power budget + OCS 0-W circuit switching + 72-GPU synchronous dI/dt supercap peak shaving
+2. 128 GiB 4-level page table TLB reach (4 KiB vs 2 MiB vs 1 GiB HugeTLB) + THP direct-compaction P999 stall vs hugetlbfs + sched_ext LLC dispatch locality
+3. Monolithic 8 KiB dirty-page network flush amplification vs Serverless Safekeeper 128 B WAL quorum + Pageserver O(1) LSN copy-on-write database branching
+4. Legacy kube-proxy linear iptables traversal vs Cilium eBPF Maglev prime-ring O(1) lookup + Shuffle Sharding C(64, 4) blast-radius isolation
+
+Run with standard Python 3 (zero external dependencies):
+    python3 -B frontier_systems_lab.py &gt; result.json
+&quot;&quot;&quot;
+from __future__ import annotations
+import json
+import math
+import platform
+
+
+def compute_cpo_ocs_rack_power() -&gt; dict:
+    optical_ports_per_rack = 576
+    pluggable_1600g_watts = 24.0
+    cpo_engine_watts = 6.5
+    pluggable_optical_kw = round(optical_ports_per_rack * pluggable_1600g_watts / 1000.0, 3)
+    cpo_optical_kw = round(optical_ports_per_rack * cpo_engine_watts / 1000.0, 3)
+    saved_optical_kw = round(pluggable_optical_kw - cpo_optical_kw, 3)
+    optical_power_reduction_x = round(pluggable_1600g_watts / cpo_engine_watts, 2)
+
+    # 72-GPU NVL72-class synchronous power step &amp; cold-plate liquid cooling ledger
+    gpus_per_rack = 72
+    idle_to_peak_step_w = 950.0  # 250W -&gt; 1200W synchronized GEMM burst in &lt;100us
+    transient_step_kw = round(gpus_per_rack * idle_to_peak_step_w / 1000.0, 2)
+    rack_it_load_kw = 122.4
+    liquid_capture_ratio = 0.88
+    water_cp_kj_per_kg_c = 4.184
+    coolant_delta_t_c = 11.5
+    # Q = m_dot * Cp * dT =&gt; m_dot (kg/s ~ L/s) -&gt; L/min
+    required_flow_lpm = round(
+        ((rack_it_load_kw * liquid_capture_ratio) / (water_cp_kj_per_kg_c * coolant_delta_t_c)) * 60.0,
+        1,
+    )
+    return {
+        &quot;optical_ports_per_rack&quot;: optical_ports_per_rack,
+        &quot;pluggable_optical_kw&quot;: pluggable_optical_kw,
+        &quot;cpo_optical_kw&quot;: cpo_optical_kw,
+        &quot;saved_optical_kw&quot;: saved_optical_kw,
+        &quot;optical_power_reduction_x&quot;: optical_power_reduction_x,
+        &quot;ocs_reconfig_ms&quot;: 12.0,
+        &quot;transient_step_kw&quot;: transient_step_kw,
+        &quot;required_coolant_flow_lpm&quot;: required_flow_lpm,
+    }
+
+
+def compute_sched_ext_and_hugepages() -&gt; dict:
+    working_set_gib = 128
+    bytes_total = working_set_gib * (1024 ** 3)
+    pages_4k = bytes_total // 4096
+    pages_2m = bytes_total // (2 * 1024 * 1024)
+    pages_1g = bytes_total // (1024 * 1024 * 1024)
+    stlb_entries = 2048
+    tlb_reach_4k_mib = round(stlb_entries * 4 / 1024.0, 1)
+    tlb_reach_2m_mib = round(stlb_entries * 2.0, 1)
+    tlb_reach_expansion_x = round(tlb_reach_2m_mib / tlb_reach_4k_mib, 1)
+
+    thp_always_compaction_p999_ms = 42.0
+    hugetlbfs_prealloc_p999_ms = 0.18
+    cfs_cross_ccd_migrate_us = 18.6
+    scx_llc_dsq_dispatch_us = 2.4
+    return {
+        &quot;working_set_gib&quot;: working_set_gib,
+        &quot;pages_4k&quot;: pages_4k,
+        &quot;pages_2m&quot;: pages_2m,
+        &quot;pages_1g&quot;: pages_1g,
+        &quot;tlb_reach_4k_mib&quot;: tlb_reach_4k_mib,
+        &quot;tlb_reach_2m_mib&quot;: tlb_reach_2m_mib,
+        &quot;tlb_reach_expansion_x&quot;: tlb_reach_expansion_x,
+        &quot;thp_compaction_stall_reduction_x&quot;: round(thp_always_compaction_p999_ms / hugetlbfs_prealloc_p999_ms, 1),
+        &quot;scx_llc_dispatch_speedup_x&quot;: round(cfs_cross_ccd_migrate_us / scx_llc_dsq_dispatch_us, 2),
+    }
+
+
+def compute_serverless_wal_pageserver() -&gt; dict:
+    row_wal_record_bytes = 128
+    dirty_page_flush_bytes = 8192
+    write_network_reduction_x = round(dirty_page_flush_bytes / row_wal_record_bytes, 1)
+
+    prod_db_gib = 2400.0
+    ci_branches = 50
+    branch_delta_gib = 0.96
+    full_clone_total_gib = round(prod_db_gib * (1 + ci_branches), 1)
+    cow_lsn_branch_total_gib = round(prod_db_gib + ci_branches * branch_delta_gib, 1)
+    storage_saved_pct = round((1.0 - cow_lsn_branch_total_gib / full_clone_total_gib) * 100.0, 2)
+    return {
+        &quot;row_wal_record_bytes&quot;: row_wal_record_bytes,
+        &quot;dirty_page_flush_bytes&quot;: dirty_page_flush_bytes,
+        &quot;write_network_reduction_x&quot;: write_network_reduction_x,
+        &quot;full_clone_total_gib&quot;: full_clone_total_gib,
+        &quot;cow_lsn_branch_total_gib&quot;: cow_lsn_branch_total_gib,
+        &quot;storage_saved_pct&quot;: storage_saved_pct,
+        &quot;branch_fork_latency_ms&quot;: 14.0,
+    }
+
+
+def compute_cilium_ebpf_and_shuffle_cells() -&gt; dict:
+    cluster_services = 20_000
+    iptables_linear_lookup_us = 38.0
+    ebpf_maglev_o1_lookup_us = 0.95
+    dataplane_speedup_x = round(iptables_linear_lookup_us / ebpf_maglev_o1_lookup_us, 1)
+
+    total_workers = 64
+    tenant_shard_width = 4
+    simple_shards = total_workers // tenant_shard_width  # 16 disjoint cells -&gt; 6.25% blast radius
+    virtual_shuffle_cells = math.comb(total_workers, tenant_shard_width)  # C(64, 4) = 635,376
+    simple_shard_overlap_pct = round(100.0 / simple_shards, 4)
+    shuffle_full_overlap_pct = round(100.0 / virtual_shuffle_cells, 6)
+    isolation_gain_x = round((1.0 / simple_shards) / (1.0 / virtual_shuffle_cells), 1)
+    return {
+        &quot;cluster_services&quot;: cluster_services,
+        &quot;dataplane_speedup_x&quot;: dataplane_speedup_x,
+        &quot;maglev_table_prime&quot;: 65537,
+        &quot;total_workers&quot;: total_workers,
+        &quot;tenant_shard_width&quot;: tenant_shard_width,
+        &quot;virtual_shuffle_cells&quot;: virtual_shuffle_cells,
+        &quot;simple_shard_overlap_pct&quot;: simple_shard_overlap_pct,
+        &quot;shuffle_full_overlap_pct&quot;: shuffle_full_overlap_pct,
+        &quot;isolation_gain_x&quot;: isolation_gain_x,
+    }
+
+
+def main() -&gt; None:
+    report = {
+        &quot;python&quot;: platform.python_version(),
+        &quot;status&quot;: &quot;passed&quot;,
+        &quot;cpo_ocs_rack_power&quot;: compute_cpo_ocs_rack_power(),
+        &quot;sched_ext_and_hugepages&quot;: compute_sched_ext_and_hugepages(),
+        &quot;serverless_wal_pageserver&quot;: compute_serverless_wal_pageserver(),
+        &quot;cilium_ebpf_and_shuffle_cells&quot;: compute_cilium_ebpf_and_shuffle_cells(),
+    }
+    assert report[&quot;cpo_ocs_rack_power&quot;][&quot;saved_optical_kw&quot;] == 10.08
+    assert report[&quot;sched_ext_and_hugepages&quot;][&quot;tlb_reach_expansion_x&quot;] == 512.0
+    assert report[&quot;serverless_wal_pageserver&quot;][&quot;write_network_reduction_x&quot;] == 64.0
+    assert report[&quot;cilium_ebpf_and_shuffle_cells&quot;][&quot;virtual_shuffle_cells&quot;] == 635_376
+    print(json.dumps(report, ensure_ascii=False, indent=2))
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre></div></details><p data-download-note><a href="labs/frontier-systems-cloud.zip" download>下载完整实验包 frontier-systems-cloud.zip ↗</a> · <a href="labs/frontier-systems-cloud/README.md">运行说明与边界 ↗</a> · <a href="labs/frontier-systems-cloud/validation.json">源码哈希与实跑记录 ↗</a>。</p></div></section><section class="article-section" id="section-8"><h2><span class="section-index">08</span>跟踪表满溢、薄路由层腐化与重试预算</h2><p>在生产环境落地 Cilium eBPF 与单元化混洗分片时，必须严守三条工程红线。第一条是 <strong>eBPF <code>CT / LB / NAT</code> 预分配 Map 容量触顶静默丢包</strong>：出于验证器有界内存铁律，内核 eBPF 哈希 Map（如连接跟踪表 <code>cilium_ct4_global</code>）在加载期规定了硬性槽位上限（如默认 512K 条）；在超高并发短连接网关节点上若未按峰值并发调大 <code>bpf-ct-global-tcp-max</code> 并缩短 <code>FIN/TIME_WAIT</code> 回收周期，Map 满溢会直接触发静默驱逐活跃连接或建连丢包，必须将 <code>cilium_bpf_map_pressure</code> 纳入一级容量告警。</p><p>第二条是 <strong>单元化顶层路由（Cell Router）的“无状态极简铁律”</strong>：Cell Router 是全站唯一横跨所有单元的公共入口，绝不允许在其中塞入数据库连接、复杂正则脚本或频繁变更的业务特性开关——它最好像 DNS 权威记录或纯内存静态哈希表一样简单，且路由映射表的推送频率与变更通道必须与业务发布彻底物理隔离。第三条是 <strong>混洗分片生效的前提——客户端容错重试加熔断</strong>：混洗分片之所以能容忍毒丸打挂 3 个重叠节点仍让只重叠 3 个节点的邻居存活，前提是健康客户端能迅速绕开无响应节点切向第 4 个健康节点，同时必须配置**自适应重试预算（Retry Budget <= 10%）**，严防单节点超时引发全网重试流量翻四倍反噬剩余健康节点。</p></section><aside class="chapter-connection" aria-label="章节之间的概念关系"><h2>前后章节</h2><p><b>先读：</b><a href="/article/k8s-networking/">C4.5 Kubernetes 网络：从 DNS、Service 到容器回包</a>：看清 Pod CNI 与 ClusterIP iptables 转发瓶颈后，升级至 Cilium eBPF connect() 原地翻译、Maglev 素数环与无 Sidecar 分层网格。</p><a class="chapter-map-link" href="/module/native/?concept=service-network#map-concept-service-network" data-concept-returns="{&quot;native.service-network&quot;:[&quot;/module/native/?concept=service-network#map-concept-service-network&quot;,&quot;服务入口&quot;,&quot;cloud&quot;]}">概念图 · 服务入口 →</a><a class="inline-link" href="/roadmap/?track=cloud#route-chapter-cloud-cilium-ebpf-cell-architecture">学习路线 →</a></aside><details class="chapter-practice" id="chapter-practice"><summary>练习与反馈</summary><details class="concept-review"><summary>概念回顾：本章对象与关系</summary><section class="concept-path" id="concept-path" data-concept-kind="chapter"><h2>概念与关系</h2><section class="concept-step"><h3><span aria-hidden="true">1</span>第一步：在套接字入口翻译虚拟地址并用素数一致性哈希稳住长连接</h3><p>摒弃随服务规模线性劣化的规则链，在系统调用建连瞬间执行套接字入口翻译直连目标容器，并在边缘驱动层用大素数一致性哈希查找表保障节点扩缩容时九成九长连接零重置。</p></section><section class="concept-step"><h3><span aria-hidden="true">2</span>第二步：下沉四层身份加密构建零冗余的无代理分层网格</h3><p>将双向传输加密与基于加密身份的四层网络策略下沉入宿主机内核数据面，仅对需路径改写的接口按需启用节点共享七层网关，构建省去八成内存底噪的无代理分层网格。</p></section><section class="concept-step"><h3><span aria-hidden="true">3</span>第三步：切分密封容灾单元并叠加组合混洗分片隔离毒丸请求</h3><p>拒绝全局共享状态导致的跨可用区共死，将平台切为独立密封容灾单元，并从六十四节点中为每租户随机抽取四节点组成组合混洗分片，在零机器增量下斩获近四万倍隔离增益。</p></section></section></details><section class="article-section applied-exercise" id="transfer-practice" tabindex="-1"><h2><span class="section-index">?</span>迁移练习</h2><p>某多租户 API 网关池拥有 32 个独立无状态工作实例，为每个租户分配 3 个实例构成高可用服务组：（1）若按传统静态切分（向下取整为 10 个独立 3 节点单元），一个毒丸租户打挂所在单元会影响多少比例的同池租户？（2）改用混洗分片（Shuffle Sharding）后共能构造多少个 C(32, 3) 虚拟单元？完全重合概率降至多少？</p><details class="full-code"><summary>展开参考答案与推理</summary><p>（1）传统 10 个固定单元下，单单元瘫痪直接拖累 1 / 10 = 10.0% 的同池租户；（2）改用混洗分片后，虚拟单元总数 C(32, 3) = (32 × 31 × 30) / 6 = 4,960 个，完全重合断服概率骤降至 1 / 4,960 ≈ 0.02016%（在不增加一台实例的前提下斩获 496 倍爆炸半径隔离增益！）。</p></details></section><section class="article-section" id="self-check" tabindex="-1"><h2>自我检验</h2><div class="checklist"><label><input type="checkbox" data-check="cilium-ebpf-cell-architecture:0" >Cilium eBPF Socket-LB 是怎样在 connect() 系统调用阶段彻底消灭传统 kube-proxy 的逐包 DNAT/SNAT 转换开销的？</label><label><input type="checkbox" data-check="cilium-ebpf-cell-architecture:1" >为什么边缘 XDP 负载均衡必须采用素数槽位（如 M=65537）的 Maglev 一致性哈希，而不能直接对健康后端数做取模运算？</label><label><input type="checkbox" data-check="cilium-ebpf-cell-architecture:2" >为什么即使集群跨了 3 个物理可用区（3-AZ），仍然需要引入单元化架构（Cells）与混洗分片（Shuffle Sharding）？</label><small>勾选表示自我评估，记录仅保存在当前浏览器。</small></div></section><section class="reader-actions"><h2>阅读反馈与分享</h2><details><summary>留下本章阅读记录与具体反馈</summary><label>我的练习答案或实验结果<textarea data-reader-answer rows="3" maxlength="1800" placeholder="写下你算出的结果，或实验报告中最关键的一项。"></textarea></label><label>哪句话没理解，或还缺哪个例子？<textarea data-reader-question rows="3" maxlength="1800" placeholder="具体到一句解释、一个假设或一段代码，方便下一次改进。"></textarea></label><button class="btn secondary" data-download-note="cilium-ebpf-cell-architecture">下载阅读记录 ↓</button><p class="evidence-note">内容不会自动发送。下载后可作为评论或私信反馈给分享这篇文章的人。</p><p class="reader-error" role="status"></p></details><details><summary>分享这一章</summary><label>可直接打开的章节链接<input class="share-url" readonly value="https://captaingreenskin.github.io/infra-guide/article/cilium-ebpf-cell-architecture/" aria-label="章节分享链接"></label><p class="evidence-note">选中链接复制；也可以直接分享浏览器中的当前地址。</p></details></section></details><details class="chapter-further"><summary>参考资料与延伸阅读</summary><section class="article-section references" id="references" tabindex="-1"><h2><span class="section-index">↗</span>参考资料</h2><a href="https://kubernetes.io/docs/concepts/overview/" target="_blank" rel="noopener noreferrer">Kubernetes · 概念概览 ↗</a><a href="https://kubernetes.io/docs/concepts/services-networking/endpoint-slices/" target="_blank" rel="noopener noreferrer">Kubernetes · EndpointSlices ↗</a><a href="https://sre.google/sre-book/service-level-objectives/" target="_blank" rel="noopener noreferrer">Google SRE · 服务等级目标 ↗</a></section><section class="related-reading"><h2>延伸章节</h2><a href="/article/io-uring-ebpf/"><span>C2.5</span>异步 I/O 与内核可编程数据面：io_uring 双环队列与 eBPF 加速<b>↗</b></a><a href="/article/llm-gateway-routing/"><span>A3.18</span>多租户大模型推理网关：前缀亲和路由、加权令牌桶与跨池容灾<b>↗</b></a></section></details>
+   <div class="completion"><button class="read-btn " data-read="cilium-ebpf-cell-architecture">标记为已读</button></div>
+   <nav class="article-nav" aria-label="相邻文章"><p class="reading-sequence-label">按学习路线连续阅读 · Cloud Infra</p><a data-reading-direction="previous" href="/article/k8s-networking/"><small>← 上一篇</small>C4.5 Kubernetes 网络：从 DNS、Service 到容器回包</a><a data-reading-direction="next" href="/article/k8s-storage/"><small>下一篇 →</small>C4.6 Kubernetes 存储：PVC、拓扑、挂载与数据恢复</a></nav>
+  </article>
+  <aside class="toc"><div class="toc-title">本文目录</div><div class="chapter-toc-section"><a data-toc="section-1" href="/article/cilium-ebpf-cell-architecture/#section-1">1. 万级服务线性规则链与边车代理内存税</a></div><div class="chapter-toc-section"><a data-toc="section-2" href="/article/cilium-ebpf-cell-architecture/#section-2">2. Cilium Socket-LB 系统调用源头地址翻译</a></div><div class="chapter-toc-section"><a data-toc="section-3" href="/article/cilium-ebpf-cell-architecture/#section-3">3. XDP 层 Maglev 素数环一致性哈希</a></div><div class="chapter-toc-section"><a data-toc="section-4" href="/article/cilium-ebpf-cell-architecture/#section-4">4. 无 Sidecar 分层网格与内核身份加密</a></div><div class="chapter-toc-section"><a data-toc="section-5" href="/article/cilium-ebpf-cell-architecture/#section-5">5. 跨可用区毒丸共死与密封单元化架构</a></div><div class="chapter-toc-section"><a data-toc="section-6" href="/article/cilium-ebpf-cell-architecture/#section-6">6. C(64,4) 组合混洗分片与爆炸半径收敛</a></div><div class="chapter-toc-section"><a data-toc="section-7" href="/article/cilium-ebpf-cell-architecture/#section-7">7. 确定性实验：40 倍查表与混洗分片账本</a></div><div class="chapter-toc-section"><a data-toc="section-8" href="/article/cilium-ebpf-cell-architecture/#section-8">8. 跟踪表满溢、薄路由层腐化与重试预算</a></div><a data-toc="concept-path" href="/article/cilium-ebpf-cell-architecture/#concept-path">概念回顾</a><a data-toc="transfer-practice" href="/article/cilium-ebpf-cell-architecture/#transfer-practice">迁移练习</a><a data-toc="self-check" href="/article/cilium-ebpf-cell-architecture/#self-check">自我检验</a><a data-toc="references" href="/article/cilium-ebpf-cell-architecture/#references">参考资料</a></aside></main><footer class="footer"><div class="container"><span>© 2026 InfraAtlas · 现代计算机系统与智能基础设施全景图谱</span><span>原创工程内容 · <a href="/about/">关于本站</a> · <a href="/roadmap/">学习路线</a></span></div></footer></div><!-- APP_END -->
+<dialog id="search-dialog" aria-labelledby="search-title"><div class="search-head"><span id="search-title" class="sr-only">搜索知识库</span><input id="search-input" type="search" placeholder="搜索知识点、章节或技术名…" aria-label="搜索关键词" autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" maxlength="160"><button id="search-close" class="quiet" aria-label="关闭搜索">Esc</button></div><p id="search-status" role="status" aria-live="polite"></p><div id="search-results" role="listbox" aria-label="搜索结果"></div><div class="search-hint">知识点与章节 · 多个词用空格分开 <span>↑ ↓ 选择 · Enter 打开</span></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body></html>

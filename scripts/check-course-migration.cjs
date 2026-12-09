@@ -136,7 +136,7 @@ c.html=numericalFixture+'<a href="/article/ai-lifecycle/">7.5 模型发布</a>';
 assert.equal(vm.runInContext('courseRenumberLinks(html)',c),numericalFixture+'<a href="/article/ai-lifecycle/">A3.7 模型发布</a>','renumber only the actual target chapter label');
 const home=read('dist/index.html'),outline=read('dist/outline/index.html'),start=read('dist/start/index.html');
 assert.equal((home.match(/class="start-card"/g)||[]).length,3,'one sample collection');
-assert(home.includes('<section class="track-grid" id="module-grid" aria-label="三条学习路线">'),'the old home catalog fragment lands on the current learning tracks');
+assert(home.includes('<section class="track-grid six-pillar-home-grid" id="module-grid" aria-label="六层现代计算机系统与智能基础设施架构">'),'the home catalog grid presents the six-layer architecture');
 assert(!home.includes('class="module-grid"'),'the full catalog belongs to the outline');
 assert(!outline.includes('class="start-card"')&&!outline.includes('class="sample-paths"'));
 assert(!start.includes('class="start-card"')&&start.includes('noindex,follow'));

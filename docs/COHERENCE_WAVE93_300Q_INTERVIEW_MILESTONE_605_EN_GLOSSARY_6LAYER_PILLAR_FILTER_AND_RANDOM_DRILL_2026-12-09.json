@@ -1,0 +1,3521 @@
+{
+  "reviewed_on": "2026-12-09",
+  "base_source_commit": "e690d9cad76274d3496af1c6b711178f5af9fb63",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE92_INTERVIEW_275_DECISION_TREES_14_GLOSSARY_415_590_AND_SYLLABUS_STUDIO_IV_PILLS_2026-12-09.json": "156cdda13781d57d3765c2e1e638ec3382ec3e599675aace5b40b351394f5a5e"
+  },
+  "source_revisions": {
+    "dist/404.html": {
+      "previous_sha256": "291041eef39db1043973d660edadb6184039247e9f93d037b7b49e54f5feadc2",
+      "reviewed_sha256": "1948e71997c36f5596e57676d35bb6e061c45bfcdb3fee78429dbe12ffa2edab",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/about/index.html": {
+      "previous_sha256": "22a7fbaf6334f013836d27a03e1f3ad8b38ab3e0fb164ec5b0657548e1dda82e",
+      "reviewed_sha256": "7cc09c249aad2cf623c88d14d3b9e00c8870fe8d12a8ff163db9b64211a13e27",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "6b1c5a95cc25fcf49966a74133ca4c39706c8ec360718998e7df76775ff9b00c",
+      "reviewed_sha256": "1541958af6c7dc0b6fd77605a4d9a06f9d8284f8a7172ce2b26f4746413f9d59",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "7b0b1bd72cadd7cc3fbb767d5685a89c7ec3cc21bcdba57b67c88b75ecf658b1",
+      "reviewed_sha256": "3e5748b825a611e94d009278d72d673df3b2b0c5d5393194a2b870835a1ad0a3",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "ac7914f6a627e4d3214ea3b097c8ba247bedaa573f9b7303455a5145bb501be4",
+      "reviewed_sha256": "cc324cb77aaf99bab267109d9618cf9dec41472a1b4b0d2a5bf7ecafc6076e43",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "33a2c53f2817c49402dc121fd70d04c4428400dc2084333c6bab7279dbace819",
+      "reviewed_sha256": "fcea1388278e239849bda0e3715fce1fceda615bed8c099f07ad5f668ce601db",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "165f660e1eb836a33c9682199998358dc255a81077f60a4da6d0268245c3c5b8",
+      "reviewed_sha256": "7d2bb05ea070b8e163e2bdbf24a4eff577667f272b2bc02894e8e8ec19528001",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "8e0d911a16ecfb161806fc7edb274e05a25e06411247af494c5d5bcb3a4eabc5",
+      "reviewed_sha256": "54aa5e9b8b546ef903ac17399323becb0b996a76eaef519e60a09d634d75203b",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "c39fae7f884558cb792fb86ad56452f9205c7f6a3d20e03f4c896bde6a34a7a8",
+      "reviewed_sha256": "b8546b237673e0d32a13ac50357c38b33011a9865ae3bd2d91c822a954a032f9",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "3e1f539d59804bf02d26b892a83e1819e993100945f71d2d0c96cd61a323d56a",
+      "reviewed_sha256": "69630fc41ac54d0ae62186ab8f9641a95fb91726fac62d389009adf461b000ba",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "7a1e3749f41d16a3bb7e7c6cbda82275d3622f8b2ca5da4f7ef87f9cb1cfd75c",
+      "reviewed_sha256": "f86992647beb041b57917fe7649c63f2efeb7e3937e1f04d6ec7ab1768f562cb",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "f75693438b6d69f2acb6826aaa85fafaed605c2e3edf2cd4d49626ca1c2f83a5",
+      "reviewed_sha256": "4db6bd6a3981962d6ffc770eef633eaa582a4228844132335c91400bc687e95b",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "64fc816ea13380bf5977e2b1ba892ba0cb496fc6d0a196e717e58d8dbd933e31",
+      "reviewed_sha256": "3c7a8ff6386385cfa0d11d56f20fc8466330eb23f5baf03294edefa233a54f7a",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "e5efaa227e38d60a02ccdd5cb21108f5ff878b6e2e45f60dee7c9559ebd7f7e5",
+      "reviewed_sha256": "5d59caf9e95d45113def0cd880494779b9693ac799fb5fd589ce6e678f7a692f",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "b490a24b6afd1be7a88ea9b024383ba376f8616eeded0322d3e98df80c5e8f69",
+      "reviewed_sha256": "32e7430b6a6ee555765623db8efc87ef6a2e241bb61ab546f752c237032d7435",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "70c8cf4abec9812853c479437e28961075f5199721f8356c79a31d299bbe1831",
+      "reviewed_sha256": "267a9cbdc6a728c98050804ff13c9dbe537f7d92bde7131a197ad5ce978502f5",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "e9da2668f7c067418937eb4cda6912c011ae2d774211e30a1840c1713b09f4ac",
+      "reviewed_sha256": "b8593090deb093860bf24f27b3178606c9108286d9204b0fdbbad77fe852e141",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "37b98d040ef1fc5c770effaef3422d56bb4366410058b6d92914fd2702ca04cd",
+      "reviewed_sha256": "913195df919ef6cd044f2bf4ff7820bc6462ce5dfae3fea08071a3685fa9e3bc",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "9dc2f141639f8972fd6dad64bdace502aef26ff595adbd1516134311558f3d01",
+      "reviewed_sha256": "f538ac2146918fda21efa8d0aa86a41406ff8914331411c26f8b6c596841ce1c",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "0a6e03cc516bfb694382fdaad4da3f344928c675a532960a66db038a16cf6e62",
+      "reviewed_sha256": "3e86d6305c72e16c9c0fc054673ec2c71535998835b4947db3edbef8ddb357f4",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "5290f37b13e22e9c3abefd493931bfd26767007f7129a26c0bde53ea23fd5f50",
+      "reviewed_sha256": "e854d9b903169ad7cad0372679cacb34db75b314be6ba080e5ab89479f35f562",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "0e95a41531071ee89590ab0d80759f0cfdf5b2e1b588c487a8cfd86400150c82",
+      "reviewed_sha256": "36456914df677f1c38990e25e609b5ebf93a89c62e28c1c978aba37060166ff2",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "3cd56eed4d2d80d8cf9b450b0be727def55695abe81f13e90bd3ec852f8c8099",
+      "reviewed_sha256": "4dd943e1b3efb12892a816fcece4a267c40e3af6f0c9a4f1e5f5b432edb98874",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "819fc736187d8eb4e2ee5ce298f70f1f172635b41d8189fbdcfb960cb60177a9",
+      "reviewed_sha256": "97700c01441ffc0a8b9fb3c467719d9e854f588cd29168412be877314499e3c9",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "8b7c5c5e45528edb56184f322bbabeb0836c94aa7530fed8b66c5796a88faa2a",
+      "reviewed_sha256": "ed21bde1f6f325cd0c17cad85e14328c209afeba04880a80893b7ae17a2a137e",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "f2ea59ba8d6e96357128ff5a4c4e004831533d142fff1043da4b173e2330f875",
+      "reviewed_sha256": "c8dcbdfe109c4bb6eeb70f0313f6064401f2e8808f420d47c7f5968fbe31c9b4",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "770a12535e58514d76f31793bca5cf0f782187ae2943d38d2a813547689d2c6d",
+      "reviewed_sha256": "c5867fef9c76f3f7dcf7ed1e695682e83f76303ad313fd3eb47034cf188beb3d",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "0c5c0e091179a7a4a9fe58d29d094c2c64beed80acf1abcc882f8da86318c158",
+      "reviewed_sha256": "b84139beecd04939e6e79860faca888b11aaf99b11698871bdf1bd798bcb2c21",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "9d905f798e7b310810fdce37ffd48b6b32cdb2080d5d2e727b6c93ee01c268fc",
+      "reviewed_sha256": "c3ff32a202f246388f5f00534dbd5343c87e3e65ea3a3dd4e4ec05fca393e8f0",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "ae45d5250d687b1a4f5008d60e21ca49cf07055b5f0185deb55b38acd72c2db2",
+      "reviewed_sha256": "4154e65ff77a876674aa96a650d23cea13297049f60b08b91cc4e5b0a7bb6c11",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "62c74e60db015443a911c4fc347cd62c7d49f003066c5ec2c67bc2b34e5bf7d6",
+      "reviewed_sha256": "f734d083ad966569432e1c9f0299d36df1c0674287d720df34e2d069ab0b35b4",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "3a68a60ec73126312c3def24ba7943b4e169a73b7ff2722c05ec3ec310afe7b3",
+      "reviewed_sha256": "64035aa5e4135e91d26e03a8a328d1cd4d9dd4b86752c6631820f9b2f74ec1fe",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "1039de91dd44b768d5ee8346ff3a852725ecd5391504f3ed04f74b2f51aa26d6",
+      "reviewed_sha256": "52343359877b36677474b019abf6fb8ad61a511abe993530b6ef281d8d8b23c8",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "dd6c97196e032ff955c69154a4bceae0b7b5aea06439462479557e3ce738ba2e",
+      "reviewed_sha256": "ffe5c924c4cd4711a0cf56ce84b71a2179c8cba4aee735f05d4c3eb66f714b53",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "5de73ceb799be6a4600466e32b062f1012039f8ca9ab89fb56b712af8ec0eda6",
+      "reviewed_sha256": "9473c64fed56042e32723a63d982881fe82baebfa23093d0a5ec5e79a7b60278",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "672ff148af5d577b4e3c862ca4248590cc29618b9ee2988fc4fd9ed5d90a02e3",
+      "reviewed_sha256": "9c4ccf4405e199ec5d12ae61fca9b20e5d55a3e1fd87015de795ed842f583f12",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "f2f1e6e5b0dedeaf1c355871a6f9c3da93be9d024ab5e6e9a54abcbebcd6ea88",
+      "reviewed_sha256": "6f93f8aebeaeb7beaf2f86dfa6c1f5d48d06ac7f27c03ac7f1992415e7c0e4ab",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "dff26f65c85b22773defe9bcd6d0d9a46e767a15014ae33b2e3dd0bb43207c25",
+      "reviewed_sha256": "e7899e9bac6c1db93692d13d948058a45fb5b39f9d39b367b32429242b023b5e",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "923da832af5dd70ff1407b9d483734f5e568f8f8a0ab792c607c7af81d9612ba",
+      "reviewed_sha256": "50b038f20ed2e21e410807f72634d533d83d7c1fa709a3722745f4144d1331b0",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "fe6df20e82cf9f6b728d052e701e7f91aff5d6056fce64ffd9191290088df47c",
+      "reviewed_sha256": "97ad5094cf333f1b51ea7ccdf0e63fca204fc634ce3d0a71ca7f83338abcf638",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "ed968681b09ab2c02c4f5a66da0880504713bb8fa460a846dc2e45d5a325d166",
+      "reviewed_sha256": "4bb233becb1a595661271f86a9de8ca09f858ea89454a5f53dad0699f23db2a7",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "bca6b2585369164c5d043745a715c512e80a4f76c895513f4990e502b133d0b4",
+      "reviewed_sha256": "3717a6ce4b1c35f5f4e56e45e1312ecdd22441f39ffc74ca25e026b54277536c",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "3a165b9060413eabb7419d2361c1aa601526e5318aab9f7ac61464f89b18f57b",
+      "reviewed_sha256": "53b2e0bd65ecf8ae84ae2fa704f8dcb930ee38aaab60030f30fd595c7c3f45c5",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "7eec56c4baf7fdb77c9971f3156f151c827d5b4a4e96034d6e18721d51740c67",
+      "reviewed_sha256": "4a6c95e470afa53d7da6343ff0cd1e4d4ef0d0c2f8e9387a74dde0d54be1aeaf",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "59e6d79b967da0280e3b8be601d36d31155851f02e34c785c38159d6575c364d",
+      "reviewed_sha256": "015349e16c57139be160cdefc39c5a0af9e255ec3935f15d1aefbd6869b307fb",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "52cfc14972d664af41d302896c53ef5477ca9b5878c91cc583a82aec413489c0",
+      "reviewed_sha256": "7d8908e50a29124c92f2c9092e020340aba32d12db4068fdb2059c1b7289b6b1",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "d3fd0d5c436fa460b0b2d79fb9213e2a6a32c17f23992324fc5f7ed77a5718df",
+      "reviewed_sha256": "9d9acbe21913be3789f7432e89a2c58b50cdc725fa678ce36fb3545ca3291580",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "673fef24fff12bb110f606646ede504c154ae60782f022cab7308f9fa5c2c2cb",
+      "reviewed_sha256": "6253086c2d99e5e27d6ef7b5df066703b2e9866d96c5a5bad5ddfc0bfdb3fda3",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "ca8a9ec8ff34dcb93076af3664a6314764505e306cc2665168ef31a7230ca421",
+      "reviewed_sha256": "751e5aa56f507ce9cfeabe2e0b96f76d2c01785a04c968ab1a8027a429dfee4d",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "3108d517b6ae6987e62ebff6ce881353cd27f632f0055f4ab248743093917fbd",
+      "reviewed_sha256": "bbe827aee0a9706315499d8429f93b47fde9cb63e504a9c646adc5cbc59cc9a5",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "599f04aa42b39ce0019ccb491bb5c6bf3dbcd5f8cf31a881bac694adc1e72f5a",
+      "reviewed_sha256": "62c0f1525688b1ad8299a37c1fb9adc4f0002bbafc4df0e155628b1f88441143",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "dba93631d134403028d6b327a19a5eba8e0b20aa76b29835587debb9af3145f2",
+      "reviewed_sha256": "e25f2f879f047aa332071635007d53c455e082d371bc3ae694b473ae910e89af",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "9dfdeca2a9ca54b2c1302a1f422a0fd44ef36fce10342e2267b675de87ce6b71",
+      "reviewed_sha256": "84850bc3cac09635f38c19d485fd7eb5f26371608c2e69238a75e5321e088d0c",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "8614a636773b50fbe9e455b6dd39dd4fc54fef510ce076b02d2f84db17b3ffc9",
+      "reviewed_sha256": "ecc3f8bead7e56c038a928d376e6b9f5f29827827aba3779f788e506061d5101",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "cc9721e8bb0619aaacc6816a24e6a8dbb5ad5122ac8a25be7d7a8b8211f05013",
+      "reviewed_sha256": "14ebc70bc1527563e26b610ac10562888b9bb753e9955e99f611470bd18063ba",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "1bae46be754f4d42689967a9d85e889317c989a781096b30a8a882ce363afabc",
+      "reviewed_sha256": "a25a8961db28a4028e640ad319fbdde25d08e410553d90c8e2b19be6d6174724",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "6b86074a0cfa5b1a8077e88dbba7f323e04bde9b04b598bef4eca31fa29e4ba6",
+      "reviewed_sha256": "2f4a21308a4c4467f5eff3327ca8717d49f2ca92b320b18cdb1b6b2f83c4649c",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "46e781ff7627304bf302b5e7a3e146527a4dadad0243816fb7306cbcbf2cce64",
+      "reviewed_sha256": "cd8b7ed9dd5f1b11598c69109a0b781eaf604e94890443efef631922fdc82700",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "5a2297ec09a169d915c7d26d046a53dc131b97fce209a1e3b67be658ab0f99ed",
+      "reviewed_sha256": "c09bc266cf63864f336bd9470d5622d96016cf9444342efda9a4895bc423610c",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "7183ba3e4636dbb2dbf969400704155f78c77434616a6b30c03a8f8e11fb2d18",
+      "reviewed_sha256": "baefdb21681e205c1b1ad5c9fc16616422a18cccb29b8abe30a55d088c73015b",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "8214b2a25a71c4e1a429cc0dcdad9f400f7f26a6fabf2b9b1cc97a912615b27f",
+      "reviewed_sha256": "ddf4b62a15b64376d795b5df538c8a7345bba8fbc22a8ca7efed91a4839f7f90",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "fb7cc6d63ad7a1e33149f4930f0bb2f251e06beac8f1b7dc58ec79c53ca6cc3b",
+      "reviewed_sha256": "7fac5cedea8e512d381a83404f93920a2c0c03643c67eea0c453aca18f621f6b",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "3411a2dee27695dd49d6bdae48b2f4dee7c3ec2b5b48b9a07eb6e4d91d08fdf6",
+      "reviewed_sha256": "62fbf9ecde3dfa46d4c7497e24054716af2b584a8eff57aba1093f75f4925840",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "c07cd9bf55047ac4a93908988320c04e288ec7476004da5776a057f141c669d7",
+      "reviewed_sha256": "108cc50736d7bbc6f889b51363356f30ae787d7ff0205ad1c704da1791d39b64",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "0bfac782400682236379396bd7382bdb4cf769e6811138ebda86af966d3d13c7",
+      "reviewed_sha256": "c96375ec0592ff9d831dbd4fdcb3c5916dec4a3ed2c5338a3417857ec0e45750",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "91f4502baac8931a7474034a471e239d0df70b36a1e5237ccd2d194dd8f3234f",
+      "reviewed_sha256": "ded0166c1804d7a911a0eada3b4fab6793d28e058c6dac753584b53d3c18ea8e",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "37532377e21c5b40d4c81749b17391d52b28dca5f0593772195943a757228447",
+      "reviewed_sha256": "f952d6db7ff9134a0e7ef11d7beb790614f14cdd8c80b31f6f10f41119ae5850",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "8f1d57316c6a5184956b85314efbf775b4faab936a85ad0b1fea13acdf16dde7",
+      "reviewed_sha256": "6212c0b2b386366f7c241bb971e83cd136860067416c37e3fa21e57ace781ab5",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "aeae2865af55c6aa2533605662fa27f02965d06cf0990f4b038a8ea548d0b7d5",
+      "reviewed_sha256": "acd27ec0eb1712bd90d540718f636ff2260d9af6761c655c07f6673d3e373eac",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "e7147369a191c755170068547ec9b72143128fdf031b673cb44994162fe6e6a2",
+      "reviewed_sha256": "4f732375ead5623a9881460c5bb0fb085f6f4fd268215564fa69537812d2b46a",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "d3fcc196a36a6f19dcac5c5f2584be679bfbdab01ac32cc8a389fd58004c6a4b",
+      "reviewed_sha256": "4df3191f3fd47df47149f554e7107633c9b419139b17d9f3b8b987deb8b349e0",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "fa674b9760d4b153ea62b98c27f4b6310620610b887ee2d0f5406925f8ffb901",
+      "reviewed_sha256": "ef1b55a71057b0f4acc94564636ec8eb19fb797da105f4a889e6cb64bbd31aec",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "3e01195ce9cb3d8c9e7bac97001856aa0f1969b6932b55c08a8c1166341416f0",
+      "reviewed_sha256": "1bfc965a8cbaeb104c9f105dbc45de2c942bf58c391d96dcfcbf31eeb463cf57",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "45e967ab1bfde9c760dc231161aaac9250287f0162afb3803417ac8b04fa3224",
+      "reviewed_sha256": "75ce145979d2aaacf75d276701f9ecf512d201dcc74fb065c40d797abdc493b7",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "b0a1b2393289d8db55a210f08677ac5d1be28034349f0bd73de60356e376a61e",
+      "reviewed_sha256": "e6f9c311f09585cdf0f4d8848326eacb767ff00fd6515688e3fec1c2e339db1a",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "3d919e8e2d0a86d2ff90a9bbe21eaebb372cfafdaec5690b42efb88695bfc478",
+      "reviewed_sha256": "4718b31fdf5a1869a5c0f0f6f295a17fa9ec3831d6ecfc4c54b1978636bb38bb",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "f9d031a20806586b1336617febd419103c95635190daa41531806bfa3accd24d",
+      "reviewed_sha256": "6af8d03682c9d043e491f2c12a1d49d25027ecd5b2b1358d8d58d044f3b9d49f",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "b1870a5abc21fea6b77daca1037f5f1c63ec120e2acd2066e6b15c2c19020e5d",
+      "reviewed_sha256": "a19f5443157526efda36b8e142cfdbaa13395c9bd383acf0cc51f08853ad19fc",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "2ca921a6e34a4202eb68254538b525f0e994e85fb9384666bcc0c66e96b282f7",
+      "reviewed_sha256": "2c32cea397de8dd8872e03f53276991563a8079595877b3163cac3514cca599a",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "d54fb66cd949bd6388a663d08251820033802054bb1caf576c7914a03c11cf61",
+      "reviewed_sha256": "922a7a61d1330cd10390cc8d6e68644e15b4601d67203a3dccd2bd4d35e92123",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "5a5b43225353f6954a980e613b18ecb6082470ca69a2be0b28adeb89c8dd1929",
+      "reviewed_sha256": "470fb9d2ba25c33b85fdc95b545b1521ff4d5937f3ed14be5ebdb20630848abb",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "1aa19cff9eec4783cf669c23fba29fadaeb768c61329bdb3ddf8a5edd79b9212",
+      "reviewed_sha256": "42966493a4aefc434baa465871c28629b05f8df46a7722b420f3117f31a6dec4",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "2b1ef78a6ccaaa5590ed648ea0ae5b37d92cab68f6b9621cf7ccdacd1279c7ff",
+      "reviewed_sha256": "688441c0107f9083f1b91091ec9e305dc22512afd69ffa76838bfc16c5fc4006",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "b72fe95f627cf06a34c35d9dfa84ffe58b6903a8b41573bf43063c183f2d0357",
+      "reviewed_sha256": "d81be6b85ba674e5776d19d88769558c44e4b62bf6106b01af625187ac78e204",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "7193d7a0c757114adb360f46baa54dd5f435485af4596db522334f0327f7a8ac",
+      "reviewed_sha256": "a5bb29ec59f9b4fafe9dcd75ab71504b37adc0938863d2bbf7e8d545e73bfbca",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "2122e78587d0ea651bcfc9f48ead6b81db3847b70f9330690f6b090401c5f8ec",
+      "reviewed_sha256": "beddf0aaad4bb36a97ffde5d92d1a7c55845995748eb6d9c1c4827dd17485c93",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "d09a8fdcd26998ef300be08fb11c494b4340fd525c15e27548c1cc707c039b2a",
+      "reviewed_sha256": "26b444419b7136aa62b88e82af254acaba9512470572affdb75b0fe0b6a9df9b",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "e37eaf76fcc3d3d26a49d0a35f5620c5741e24d0dbc1358c49a0358ed772d9d4",
+      "reviewed_sha256": "4234b6398e8f03fa292abfcf0cc60cac5d13dfca5e2b24eb52f950fe9548d854",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "9bd7b923507e4570f2d4f61b15f56885f5ce010fcd3d930973a07e7a5bcca0f5",
+      "reviewed_sha256": "36d90bc61e03d4a268493aa3e47c0545aae7bf05769945b60e61fa4035bec738",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "72c6d4382ee992bc362933e6217e7804cddba27d99b92433fdef4a323918236d",
+      "reviewed_sha256": "4a52c997d174a6c91bad37651616048c0e4bd92888cbd062f7f4f248a76e537c",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "026fe055046585d845ed04264847359611b98642bd2080383948bc44019441f8",
+      "reviewed_sha256": "55fd5d432672964b633b27758b014bb793d73792d081b618a46d69d7195f62c4",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "e8c51eecd0533626984bf856d6cff1c02c657625a5d246ca82208527c3591edd",
+      "reviewed_sha256": "db8d0cb66a39eb22d1ac6b2b3666c26983e318c0737f9365fb6dd262bd32e8b8",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "3b92476c86747a76840ee751cc0c34fe64bd556db9858ca862acdab74ec77f39",
+      "reviewed_sha256": "6dc64c78123eba7296e19f6177c92a55102e2afb0084bdabef25652a5020cbd9",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "d98636656688e7f18a1b22b8f37df44061afc22fcb5e589e0173bc1dd4b78c91",
+      "reviewed_sha256": "e4ccfcf3a7d13e8d41541f4805f8f1be503ffaaeccc8654b336ec71a93245497",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "c72d451e41685053ecab423f62a925929cef68bd22051f948acf801013355221",
+      "reviewed_sha256": "56338133b5bcfc9d1ad1096159ac76a7296514d0f9c81c437bc4a3ff1e33af07",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "7fca813a184b5e95127d6a6235f44c32e8fdf10ca2722f7fefe06a67013068b4",
+      "reviewed_sha256": "892b954b3b3e9d5fd18c659ad2085aa0aaa8ea04490ab70c760b56125b9767ba",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "1d14c3548a7614fc9dc36b519a14f66db187b6746dbbf61526921e1df114ae92",
+      "reviewed_sha256": "eae9d29a2f3065c8805982673a4c68c93420d3295298040bd671245175b0aef7",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "07d00f7696a211543156eff1523dd8f16513815ff6f4e2767a5ea8ac8f1c580c",
+      "reviewed_sha256": "325b0b3ca895342240b9fb649865cf0f1c32767cd046f39f9ca97fc556851f84",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "3b4362bd91426ed1a32207e64ec34145b18982275f57cd8769391f9416c3e03a",
+      "reviewed_sha256": "dadc9e382772efd6e76fb54880c26db6cb9edfc962fb78cf45847baad5c84dfa",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "6e3d496e1407c59a8600039bb94def8fb8ee7730e5f7f6986919fabc5c57797a",
+      "reviewed_sha256": "6fac2ba03d3cf93a0912b8f992577fcfd94556b994eb08010c0169dfe2d96a51",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "3dba7bd2adb5c725ba3619f5dd691b9614b03f73b44a9060ad332c67c551a7a9",
+      "reviewed_sha256": "fb133dab8e00e6ae5470f982d498690e5bbfc558871c43de1fbf5a6d099dfbe7",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/chapter-calculators.js": {
+      "previous_sha256": "5193bf35ef629d95ce1690c04278d8f717dd938063c1cce533f289c178b2e362",
+      "reviewed_sha256": "08b84a72d6d1804d6d61d56cba4640577d79052421de48ad5cc1ccdf12217357",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/chapter-packs/agent-security.js": {
+      "previous_sha256": "8a1a8f435c626c4f2a8baf415ad06175f424982275e720de7324d04f1af1b84e",
+      "reviewed_sha256": "535edfed9af9a103b8645185513c5fc2ab37818addb8a373da48e93c7c172cc2",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/chapter-packs/ai-data-curation-dedup.js": {
+      "previous_sha256": "8fdd19cec3d27508667508b4a269ab773c0f929570eb957abdd125433c27a930",
+      "reviewed_sha256": "5c4557454683911e9d8b640e596cc9c975c42da5c56a54805714c71816cecd30",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/chapter-packs/cache-consistency.js": {
+      "previous_sha256": "bac9f067af9049e644f51ac9c273df1649526834f0c67e2c6b758b4843310cf2",
+      "reviewed_sha256": "497100d77fb915b58851a4127ef70411b6826bd7667ab5d3ec0d51478f52d08b",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/chapter-packs/checkpoint-recovery.js": {
+      "previous_sha256": "d19d19ed5f8c6760546e261295bb542d5eeda0a30667fbe691f908ad747257cf",
+      "reviewed_sha256": "b875fd77a0f1ce620ee33ad3f5ccde60f8401fa278696d212b4b572b5f157e02",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/chapter-packs/cilium-ebpf-cell-architecture.js": {
+      "previous_sha256": "580a6a89361a9b5308a1aeaaa11d199aea6e2f395dea3d72bf66a6fccce80903",
+      "reviewed_sha256": "c8ed32b612211c9f95ece7a2b316e421c165df7aa3aca477dc50847bf844e232",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/chapter-packs/context-cache-compaction.js": {
+      "previous_sha256": "bff8691139ef411636c9189a42eb4d1e9067f985b56ae45275c178c65f1ec1aa",
+      "reviewed_sha256": "3afbe6fb0d6b0148abd878297c12f296ce59a95b5e226d7c909d51135f17db6a",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/chapter-packs/cpu-cache-numa-cxl.js": {
+      "previous_sha256": "c1a26298822a56504c8af492087bbc8f079cbb9a50e0218ada0d9191441d7b98",
+      "reviewed_sha256": "cbba5bf6afedb3eeb9928574714be331971508bcdf29c9b0c0977ac31b9df46e",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/chapter-packs/distributed-training.js": {
+      "previous_sha256": "a2b59d5d90da0c6d1d0cf256a037b994e158cbc140ed1a05da9872df939a03f9",
+      "reviewed_sha256": "2b1703ec0b965427c9b8d309a8eb7a1ece0b260fbd78b1bb44c466e504f80f1e",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/chapter-packs/gitops-reconciliation.js": {
+      "previous_sha256": "f8054bc837c453eea6f73c555b7bab42b5a1988c3f7a7ddc3b7ef93964d1a745",
+      "reviewed_sha256": "7ed657f0774e758b578cb2fb4b833fc08b3b8a850e5cbb25c76750fa83479dbf",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/chapter-packs/gpu-memory.js": {
+      "previous_sha256": "a3bc534c9e41c1e09a6a8587ca3d7184b67edfa16ecc8aaacd9e578b3e31bbc7",
+      "reviewed_sha256": "3139f32cd57701eb2e2601bf361719d52b821ec2b0e4ec689b0efac27e8812b7",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/chapter-packs/inference-performance.js": {
+      "previous_sha256": "a8d992f25a28ffbe121ba243d576c4cbfde940f5e2a7b754f6be5f0c92e75fa3",
+      "reviewed_sha256": "b8995423021bb406d52cb9d7caccb6c39376509e012ab0b574a6cf82c31f6501",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/chapter-packs/io-uring-ebpf.js": {
+      "previous_sha256": "c06f9431df8067280954f61e126b0535f2b7382cb14a6db6c3f10d869578b591",
+      "reviewed_sha256": "59dfec26a64f0792c52d45e1137f4f153c011007cad6397b4863f0c2f9a80e16",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/chapter-packs/k8s-autoscaling.js": {
+      "previous_sha256": "5179ca690aae0e950bafb9ad295aa08a1bc8a30402e1dc49059b0a6440a443bf",
+      "reviewed_sha256": "4da973ab6fabea13586a162347fec71fff1753335aa461562b778e4371ce85f9",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/chapter-packs/lsm-columnar-storage.js": {
+      "previous_sha256": "f8e07f2efc1a96cc2da56d5632ba64cccc599c4df1a47ab2becfda31584f0997",
+      "reviewed_sha256": "c09bf546c2a2b30373cd29b86de489d0137bd773165787c0349830769ea656a7",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/chapter-packs/mla-dualpipe-kv-pool.js": {
+      "previous_sha256": "be54b4325338fb25a044545d0f59e07a577d9dd198f520d8eaeb892744b47c4b",
+      "reviewed_sha256": "93fbbae4a6dddbb14236fa88dbd7e375e9e71e59c76ce6cf85d827ed6bc39a51",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/chapter-packs/multimodal-computer-use-cascades.js": {
+      "previous_sha256": "5fcf9e1c24943bd55b9e88039ad0de1242d3de822acb12b59d3ac5da611a190d",
+      "reviewed_sha256": "12d74071ce182fe3e3662ac4473b050d6c00b0d58238954e04c966ed386cccde",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/chapter-packs/mysql-recovery.js": {
+      "previous_sha256": "c368442750b9024dd24e6d54e5ae39b7b4758f04ffa82b8c9629de49c807469f",
+      "reviewed_sha256": "498115027bc234e6f6d67c28b99bd718623c8e662428236bea01d302a44d4194",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/chapter-packs/network-diagnosis.js": {
+      "previous_sha256": "e18b98818b9b849fa6d1f77c505efe5bb30f51b1a3fb262ca96251bb053f8a50",
+      "reviewed_sha256": "463b118a4a3f78772c8224b5cc0213cd2fd77232d96e65d7f6cff53c1421e820",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/chapter-packs/nvlink-rdma-fabric.js": {
+      "previous_sha256": "761e47fc4ab2279f1cf1937783ba8968d53aa8b4a99d2589b65175117d23a856",
+      "reviewed_sha256": "9f646b65d9aaddfaca1ec1759682511fcc0a5e952324f34b4e6b0b5de33488e2",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/chapter-packs/pcie-nvme-media.js": {
+      "previous_sha256": "119354d69d42dde37ec9d97e6e476c475a200ac50107e96acda81df24a938f34",
+      "reviewed_sha256": "dae4407134e58dabf8dc9f9df4b2fc40a06aee77645b3be97d0654d2fc6b9dea",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/chapter-packs/quantization-serving.js": {
+      "previous_sha256": "71cc787b4bb852c4153926b10afe864c2eead1580c5ae87f30066a5095700ce2",
+      "reviewed_sha256": "0fb0913493595a89c8cdf89534d150cf0c6f19c335f6d060e7f1c824f49701aa",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/chapter-packs/slo.js": {
+      "previous_sha256": "380f94feaae9b13981c55863703385859613e1c180f9730e29af09f11b7f9a21",
+      "reviewed_sha256": "2dc4e78e91ca6823459375f0eab33a91e29ed63c1781499895d0ac2c3d4064a0",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/chapter-packs/tcp-event-loop.js": {
+      "previous_sha256": "174813bbab752b18c13774ada5466966f19e665c6f1cc34dbc2c6dee550ca551",
+      "reviewed_sha256": "30060c0a986a5eb305cce12a2486091ac0549591d3b18504ece2786232325cac",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/chapter-packs/tpu-npu-accelerators.js": {
+      "previous_sha256": "1962b460c37fe2a247d97a5c9a6ef9a024558f8e45cb37f588b7d1b7989ca45e",
+      "reviewed_sha256": "4618a02316b982dd9856cec9d11f0a3e1cc10e45de2dfeecf2eca898f36ba059",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/chapter-packs/vpc-network.js": {
+      "previous_sha256": "63cfc0e55199121b4c4c7be31ea7a1b36192db309241808a1b4335d534df4318",
+      "reviewed_sha256": "4ad69c99eeef2d05c97a9b87950c82cc4948f00e250173fda7c99c8bf6b6b75b",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/collection-workbench.js": {
+      "previous_sha256": "3e355eb5e455e99a46b29ae7638ea143a812c9537f48cd378eeee482a0a932ce",
+      "reviewed_sha256": "c52a204d846ca956a132c4fcaa70c003882cf033cb51c9b1424e28fd1847e38e",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/courses/course-data.js": {
+      "previous_sha256": "e6edb5be9fc74697a7c168489d678fadc9895c9296aec270c6d45696469af6aa",
+      "reviewed_sha256": "a1cd161ae0b0aa21f81fddd1533b28608a00a4f87e2eec6b61896534943f5d6a",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/courses/player.js": {
+      "previous_sha256": "d28b522ea2cd99e88738d6b31c7330358629e714f4fc7223deac012b248a5e9c",
+      "reviewed_sha256": "1e63c3168e459ace7c4012ee7601affbbf5ada7e13a18739ccdfe18bf7813f3e",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/glossary-data.js": {
+      "previous_sha256": "2e00c3149de09635daafecbb2a9f8fac1333c2c734d77adb50853256bd2f0e4e",
+      "reviewed_sha256": "3030f0d1d2371bb5075ed288a6f7c6c87fe1f3d00604b079bfcc38e546275587",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/i18n-en-ui.js": {
+      "previous_sha256": "d1f47004db42750af589aca7484e83406b300eefde7097f44fa78264432c5ec7",
+      "reviewed_sha256": "e6b444f8fbf26132a5087b12e637bdf1d25f451aee609445c25a8d6a349a5179",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/index.html": {
+      "previous_sha256": "2c9086106e4a6c197a38749ffcb385158f21bb3923087be044623b861a8753b6",
+      "reviewed_sha256": "ff1729f22cd38b10baae5c898a27debb65fbb6dd394fdfce6fb396f4f35d9ed1",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/interview-bank-data.js": {
+      "previous_sha256": "6d16006b98440229eaa23dfe690866e7e405f66aeccd7aeda72a6bee983b6b9b",
+      "reviewed_sha256": "8773d2be6f61917296c38e7dddf8fbf77b6e40e6a8618585c21f73eda0942525",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "3ecf8a985d05a4c88ab84095f445d1acffc0a8a6e1f9e69f7b684c4368579534",
+      "reviewed_sha256": "cbcfd1dfe7b5dc0f19566369be1a6ca06e94ca75c8f8655a1f4140bc42ae848f",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "248650f8225a472fe4467f768278caa7c0ba3821f481ef904af76aef961d2116",
+      "reviewed_sha256": "e590e04104b8badfce1681f16ca2246b85e2073915932e0b023c987490437210",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "14c652442032e428bc27b8df5e0f3be9b0644a3c0e35e5a4537ddf1d5ad2d3d7",
+      "reviewed_sha256": "596e86e598414f295be794efe7ae2c65fa9279cc7eb68f1d483cc0e4d0be04cb",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "bc23a359685f75fd2ccd9c3a9e48eeca0696f44495e6f47bc70d72c2527866a5",
+      "reviewed_sha256": "f8cc743c8bb73190b989b4afa672d9c3b288a7d025a2ed2daa6cccf59c225140",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "4f069eb790c45a3c0de8bc295923df1fbf451d3739eace6889c9e21f55020e44",
+      "reviewed_sha256": "91017d251789a0c6218b32287da5cd8b72d5cacecd06f5eee0530eaad377c3f9",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "a90a9c16fba0c31a5c28a075aa8661b830d17dedc47562edfd776ad0b0d979d9",
+      "reviewed_sha256": "8a32477a3d9bde6f78fdcbfacf0bdb80c3c10e0cb5d19e220315738eee8d4c33",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "92f73796edb08fd1ca1651ae42dda9acf683ecbe84f7423961d43b1d4b450be7",
+      "reviewed_sha256": "11fe25b901bfa29e265292164cbfa1264aec05d08b31fcc34416886f57f32595",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "ffeb44bfb0bbc4f1a958249437ebdf5ee6367eb129c8ca992952e1a43e221628",
+      "reviewed_sha256": "9882544d849630031ac76fd9f4cff1a705c710245306d1f6c93c462a60558f43",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "bf8d2fd957be0c00d3852f3f9239034cdf1303fa5f2c656b1b216e33723218e8",
+      "reviewed_sha256": "c35a7b6c0310b0ed407bef16ea061a7ce011ad6d2d2a28fb2ce6306a97467302",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "678c195690e5bbc1ce656de9b3de4626deb985fe8a32dd2b8070cf661cd231b3",
+      "reviewed_sha256": "e175465afe6100e70ce69424b87d5c5b44e36d5ec4971f24cb102a7e537a35d9",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "333b4cd01bfe713c2267374b9f4bd4fd08439a2119d20e15df5ffffb5f1f8b90",
+      "reviewed_sha256": "382b4e799f3a43969327302b97f828dde8edb718cd0a32e6f8542ca17c174ddf",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "bcadabf1419852b576f0a59770527434ab96b070e5da521fd75b6005e5b779db",
+      "reviewed_sha256": "1c7fc77829df585dba777a82573daddfad1012aa4ab4c72581dc6114f5f5f4af",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "1f4c5ee74e7c1e8cb9d0430e1cb5666791f297daf1b35197b0d6d34e00538eb6",
+      "reviewed_sha256": "c29660136d93323cf5658c45fe22dfc95f724e36c2d98e8c5bbaf82aeef68a0e",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "08195518d30130185e70b8006e37de86de110f97396af4785ef1376dcb20118a",
+      "reviewed_sha256": "764a446ca77512b252e22808522e36f96f34ddfda75d1be20e70440d8a3c29f7",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "97d3c8b5d708919003d9313d7c88fa7d8b95388bcd69f6ff5c42f56b69679ce7",
+      "reviewed_sha256": "0c947e639f9b678c57ff741296294fd6949ef4bc58865df84cebcd66f1d42b2a",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "4338f2d376588708e6c58c41ed7e02c7bcca52a486357c60d9278edf1e42054e",
+      "reviewed_sha256": "a7232472e3d085d8171f0f13baf639b4ad69f44b09e38c1adc208cdc5da4e10a",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "cdd1a73447fa69d4cfa51e6e67bd6502d82b8f7ea14f34b073fb53f319e8249b",
+      "reviewed_sha256": "f3b1f6edf19846ecaf632a9df95e72e51685e2b99e1b29550295b25f0ad46a4d",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "d556e4dee5915d539602278119a1f4755a726f9784c45673d5f6b2d88d3ec9a0",
+      "reviewed_sha256": "a839519939410b5940096dd74824e142e167b362a460bbfa8fe8f765e96e1879",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "47f26b712719a44efba0e24a1d6b924e1e591e372f02d8914156d48d9b03558d",
+      "reviewed_sha256": "f6ee70a7ff1e494fe6780878901b81cafecab458fe72e7a4be58ae21a38c67fa",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "4257a1b921166a0dc23d007a56132d6dc29f9e583329e7292180e62c8a2ba315",
+      "reviewed_sha256": "973fddea07237d66cb9aaf70db9889c40e9f043277cefcf94992c5f7f73aa5cf",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "1fc3bf954f444769ae1ed8815ea7fe28dcb582c63a3430873e3838bf88e3a07b",
+      "reviewed_sha256": "76eb3897216e1534c6ff7130dff6be5f95d4b3c1b2360a7972713277b996b030",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "645fa036e71f47a8c907b5bbacef5bdc392873313be4dc1ef6cba1572a9f5c06",
+      "reviewed_sha256": "c9c3275de45700535bc519458e8f39c251c2303ecc936dbf29c0761ac6f028d5",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "53412be119490330aa57e6fb307faded1fe9f3eaa05ac5dfbb680e0cbd84ed79",
+      "reviewed_sha256": "2f3d32b4eee611858ec5b73556528e4de65c0a13efc460e586c075d8ead003b5",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "384e672d34ff8d4cc263d5cd4887f794bd9587e85a9a07ef49629b009401501b",
+      "reviewed_sha256": "10810ee363ac64f90fc60860c844c0dcb0da5b36cf3abb307d3fe4ede63921d8",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "2099dfbbc5e2f973782c92789ebd5a9d1fb18ed874481a170d322b71e7036921",
+      "reviewed_sha256": "e51e8355657de9b0662f95030e788b0d99519429f6b89676ed863c350808d7e7",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "0b5536829db535e1055a1e522d0b62ac3f7e41e4d9217d2ba2f916026880545d",
+      "reviewed_sha256": "dbf1c6d1469d9002f8560d80515f9cbf3e954272e44bcb96d6c48325175442d4",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "4cb4a474b72c1d1223a0278b922d3e12b4e2b5eb39092e1dfa34d7615920ccea",
+      "reviewed_sha256": "f3c436999d3dd638837472d19b925ac3e8aa72d175e9c807b66833508c0ca27d",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "059eaf3d1053a757b8b72176a15240b9c50c782dcf94db4f52a1cf6f5d081258",
+      "reviewed_sha256": "c4c92d12281e8c5f8bbb363ac7164978a6f3641c170a571949ecab33e956950a",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "4e535286ea839fb9f717cca895b5ee1fe7178ae2a09933c79737fd14f041701b",
+      "reviewed_sha256": "f5dbe649761847d4bd6c2aebaca0770b7a3171d40c87ebdb47405ad16ae0c2ca",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "d8d93e637ad8e106179ceac4bb7f4b20b39694b1dca22d8f89e7f5e2a7e75a5a",
+      "reviewed_sha256": "16333fa35e8c5cc9364db68f6c95d69ec7e4e196dbca56352c5d13cf8993f4d8",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "b6b41108f7dec3388ee4143f49b57744cbfa02bb652838e245fbd67350afbd9a",
+      "reviewed_sha256": "c83b65da608a8846cb908b257965f8ff84cc077ddc52eb37c701f4a29d1563b2",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "f37d3c0bb7179795e8467394d0c5c4460e0283690f9d2a7a63b406af164ac207",
+      "reviewed_sha256": "adc6f7aaa1c4c57afa96472b0d40f78481396efb349d01cec6a6eede01249fb2",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "7abc075ef0fa38585bf902810113d61c88b8d7ad43e58131a120cc062ae4ce75",
+      "reviewed_sha256": "dddc0428f326c464b901f8609f8d92aa5c6f79a2a363fd597e0686d3379b2e0e",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "af01b293fdf683ae640e1d2d7e23e483426c6754228296f22807d313d324f9df",
+      "reviewed_sha256": "4f2951bf3bc894d46789b347532e38f0e471db03a9021ef958800c0d9170499a",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "54984ed0e987f32691adf12f63dd0c45aea18191946923a64263c63920fd9cb4",
+      "reviewed_sha256": "a6bb245c086842397d807102b20f25f589be1acab747b333bb403c17293857d5",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "07f890e18fac0dbc11f14f5949379ca4c6c78829412bf1ed89dec4c4f7410d98",
+      "reviewed_sha256": "f3e873426502a7c495ba8287003cca5b3f1919e499f029f559664d33b763d739",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "e0bd6a08aa2ae2565cc82e1b9f80230aaf731931105f0a2f6e5a7d5e78bb933d",
+      "reviewed_sha256": "3e5ebc3750cedb17542c44e89c68f57c09fc91ea50b52ed49cc55972528f2487",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "4d74bda4d0f4a8fc38e88dabc7a05aaea2500f320d3f95431b920c728561b447",
+      "reviewed_sha256": "ab9b4c2aa5dc68ea618e617b0ea8a7f7a6daf930f9e835ea0c31cf32478b1db1",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "c9d8979bc46436ca82f3bb1b93725f96167e24527c55ceedc34d7f6820438157",
+      "reviewed_sha256": "d65b5fc35d4d364ef0a203499b554e8138763d4fc5ff212f400d48c367451717",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "d32f16a5692ceb3093c43598f81f351b8c24501ca4586226839d731b44f4240d",
+      "reviewed_sha256": "715f4849c269104106c86582d380522f5e77d47e39538ab6dd70e3fa2cc5b4c2",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "39f47ce964ed84887d083c41a05f5f7f8e8812e890614c6dc436adb7823e0b11",
+      "reviewed_sha256": "b2089dfe6a102996856cd4e5865121a12ce6885959688fbcd760ccb2730313e5",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "9f8b56aed3b1c8c87a2ab9e8de601ae8b832f7dbd2b03ff9f0b38198ed6b94a5",
+      "reviewed_sha256": "88c65d483585c9673d35cb64622258d2488b3ad059e80700577c6db6fc831d1c",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "f45062f842f76f13d84f6f7fe5ae8047e7d89e852378d5b3006911ccfc5be6d7",
+      "reviewed_sha256": "e116181324da2eff4d28ca271aca101665a7d1364941dd3a557e51998cf7ab03",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "7683c0ae58f502652511eee652580cfccad91d3222ce6cbf10620b7ef2b7aba2",
+      "reviewed_sha256": "90a4a136862e54dfe4fd7b8302a83acdbfb0123ffbc5c4cd9e247c501c05b032",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "scripts/check-chapter-packs-perf.cjs": {
+      "previous_sha256": "fc3299d45e8d408dddb43606796e48eb9fb52de7adc1f98d0811f87aaa36a0b2",
+      "reviewed_sha256": "d3f6023f790cb4a4e340e83d19233eae333d5128309744b83810b7c5b62f5deb",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "scripts/render-pages.cjs": {
+      "previous_sha256": "abde8cd66dd3ba48af993148c845c1b88457c41d29caf9d3dde6e6f3064c7ba8",
+      "reviewed_sha256": "3298250be1ba5a95c8c1a3f6edce60c04e32a3947f95697feef7a1063e3de696",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "src/chapter-companion-source.json": {
+      "previous_sha256": "2ff0db507a0ee41849da01c920c398c8a4d3963009c74388cb4217db4678b621",
+      "reviewed_sha256": "b164e6fe1663cf32fabf945bb7e8d2ffe56ceaff873fda7e6985932c89d989e1",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "src/course/course-data.js": {
+      "previous_sha256": "e6edb5be9fc74697a7c168489d678fadc9895c9296aec270c6d45696469af6aa",
+      "reviewed_sha256": "a1cd161ae0b0aa21f81fddd1533b28608a00a4f87e2eec6b61896534943f5d6a",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    },
+    "src/course/player.js": {
+      "previous_sha256": "d28b522ea2cd99e88738d6b31c7330358629e714f4fc7223deac012b248a5e9c",
+      "reviewed_sha256": "1e63c3168e459ace7c4012ee7601affbbf5ada7e13a18739ccdfe18bf7813f3e",
+      "scope": "Wave 93: Reach the Historic 300-Question Principal Interview Bank Milestone (288 sharded + 12 core = 300 Q&As; 105/105 chapters >=2 Q&As, 54/105 chapters >=3 Q&As), reach the 605-Term EN / 430-Term ZH Bilingual Glossary Milestone, and add the 6-Layer Architecture Pillar Filter Strip + Random Mock Q&A Shuffle (R shortcut) to the 300-Q Interview Hub"
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": [
+          [
+            "sched-ext-hugepages",
+            "当通用 CFS/EEVDF 配额调度在多 Chiplet 大内存机器上遭遇跨簇缓存失效时，进入 sched_ext BPF 专属队列与大页治理。"
+          ]
+        ]
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "sched-ext-hugepages",
+        "prereq": "先掌握 P0.1 Linux 进程与 CPU 配额、P0.2 虚拟内存与 OOM 账本，以及 P0.5 CPU 多级缓存与 NUMA 拓扑。",
+        "required": [
+          [
+            "cpu-cache-numa-cxl",
+            "理解多级缓存行与 NUMA 拓扑延迟后，深入四级页表 STLB 覆盖半径、2MiB/1GiB 预留大页与 Linux sched_ext 末级缓存亲和 BPF 调度。"
+          ],
+          [
+            "virtual-memory-oom",
+            "在标准 4KiB 按需缺页与 OOM 账本之上，治理透明大页（THP）同步内存规整引发的尾延迟尖峰。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cpo-ocs-liquid-power",
+        "prereq": "先掌握 C2.4 超节点互连与智算中心（NVLink 机柜背板、RoCE 胖树与液冷基础）。",
+        "required": [
+          [
+            "nvlink-rdma-fabric",
+            "掌握超节点铜缆背板、RoCEv2 胖树与基础液冷账本后，进一步拆解 1.6T CPO 硅光引擎、MEMS OCS 光电路交换与 120 kW 机柜同步功率脉冲治理。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": [
+          [
+            "serverless-wal-pageserver",
+            "对比共享无状态主从复制与新一代云原生“WAL 即数据库 + 多版本 Pageserver”存算分离架构及秒级克隆分支。"
+          ]
+        ]
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-wal-pageserver",
+        "prereq": "先掌握 C3.6 LSM-Tree 与列式存储引擎、C3.4 存储备份与时间点恢复（PITR），以及 C3.5 主从复制与故障切换。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解不可变分层归并存储结构后，拆解 Pageserver 基于 LSN 时间轴的 Image/Delta 多版本页物化引擎。"
+          ],
+          [
+            "storage-recovery",
+            "将传统全量备份加 WAL 时间点恢复演进为“日志即数据库”的无状态计算分离与 O(1) 秒级写时复制分支。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cilium-ebpf-cell-architecture",
+        "prereq": "先掌握 C4.5 Kubernetes 网络与 Service/CNI 机制，以及 C2.5 io_uring 与 eBPF 内核可编程数据面。",
+        "required": [
+          [
+            "k8s-networking",
+            "看清 Pod CNI 与 ClusterIP iptables 转发瓶颈后，升级至 Cilium eBPF connect() 原地翻译、Maglev 素数环与无 Sidecar 分层网格。"
+          ],
+          [
+            "io-uring-ebpf",
+            "将 eBPF 验证器、XDP 与套接字钩子原语落地到万级微服务负载均衡与 C(64,4) 混洗分片爆炸半径隔离。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": [
+          [
+            "cilium-ebpf-cell-architecture",
+            "跨可用区架构仍可能因控制面毒丸全局覆灭，延伸学习单元化密封架构（Cells）与组合数学混洗分片（Shuffle Sharding）。"
+          ]
+        ]
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": [
+          [
+            "mla-dualpipe-kv-pool",
+            "在跨机专家并行 All-to-All 通信瓶颈之上，引入 DualPipe 双向对称微批重叠与 MLA 低秩潜注意力协同加速。"
+          ]
+        ]
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mla-dualpipe-kv-pool",
+        "prereq": "先掌握 A1.9 FlashAttention 与 IO 复杂度、A3.8 MoE 专家路由，以及 A3.18 多租户推理网关与前缀亲和路由。",
+        "required": [
+          [
+            "flash-attention-io",
+            "在分块在线 Softmax IO 优化之上，用 MLA 低秩潜投影、矩阵吸收与解耦 RoPE 将长上下文 KV 显存再压缩 56.89 倍。"
+          ],
+          [
+            "llm-gateway-routing",
+            "将网关层前缀亲和路由下沉至跨机 RDMA 全局 DRAM/NVMe KV 记忆池，并用 DualPipe 双向流水掩盖 MoE 跨机通信。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "multimodal-computer-use-cascades",
+        "prereq": "先掌握 G13 多智能体窄契约与浏览器沙箱，以及 G7 智能体任务评估与独立产物验收。",
+        "required": [
+          [
+            "subagent-browser-harness",
+            "在单向分仓浏览器沙箱与宿主事实核验底座之上，构建无障碍树 Set-of-Mark 视觉锚定与 180 ms 界面静默防竞态屏障。"
+          ],
+          [
+            "agent-evaluation",
+            "将离线确定性评分器前移至运行时在线门禁，驱动高性价比的大小模型级联路由（省 71% 成本）与时间旅行轨迹回放。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "sched-ext-hugepages",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "cpo-ocs-liquid-power",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search",
+            "serverless-wal-pageserver"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "cilium-ebpf-cell-architecture",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing",
+            "mla-dualpipe-kv-pool"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness",
+            "multimodal-computer-use-cascades"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 105,
+    "reader_mastery_claims_added": 0,
+    "body_baseline_commit": "e690d9cad76274d3496af1c6b711178f5af9fb63",
+    "changed_bodies": [],
+    "changed_titles": {},
+    "new_chapters": [
+      "sched-ext-hugepages",
+      "cpo-ocs-liquid-power",
+      "serverless-wal-pageserver",
+      "cilium-ebpf-cell-architecture",
+      "mla-dualpipe-kv-pool",
+      "multimodal-computer-use-cascades"
+    ],
+    "added_code_blocks": {},
+    "revised_code_blocks": {}
+  }
+}

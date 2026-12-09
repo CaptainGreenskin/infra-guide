@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><base href="/"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="突破铜缆趋肤效应与 1.6T 光模块 DSP 功耗墙：拆解 CPO 共封装硅光引擎、MEMS 光电路交换（OCS）动态拓扑重配，以及 120 kW 机柜 54V 母排峰值削波与冷板液冷流量方程。">
+<meta name="theme-color" content="#315dce"><title>硅光互连与百千瓦机柜底座：CPO 共封装光学、OCS 光交换拓扑与液冷供电协同 · InfraAtlas</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2036%2036%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%2236%22%20y2%3D%2236%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%3Cstop%20offset%3D%2252%25%22%20stop-color%3D%22%232563eb%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%234338ca%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2236%22%20height%3D%2236%22%20rx%3D%229%22%20fill%3D%22url(%23g)%22%2F%3E%3Cpath%20d%3D%22M7%2023.5%2018%2029%2029%2023.5%2018%2018Z%22%20fill%3D%22%2393c5fd%22%20fill-opacity%3D%220.32%22%20stroke%3D%22%2393c5fd%22%20stroke-width%3D%221.4%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M7%2018.1%2018%2023.6%2029%2018.1%2018%2012.6Z%22%20fill%3D%22%23bfdbfe%22%20fill-opacity%3D%220.46%22%20stroke%3D%22%23dbeafe%22%20stroke-width%3D%221.45%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M7%2012.7%2018%2018.2%2029%2012.7%2018%207.2Z%22%20fill%3D%22%23fff%22%20stroke%3D%22%23fff%22%20stroke-width%3D%221.45%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cline%20x1%3D%2218%22%20y1%3D%2212.7%22%20x2%3D%2218%22%20y2%3D%2223.5%22%20stroke%3D%22%2338bdf8%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2212.7%22%20r%3D%222.9%22%20fill%3D%22%231d4ed8%22%2F%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2212.7%22%20r%3D%221.4%22%20fill%3D%22%2338bdf8%22%2F%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="style.css?v=4623749481b0"><link rel="stylesheet" href="course.css?v=71fb8dba4112"><link rel="stylesheet" href="curriculum.css?v=ab5ef7d4d270"><link rel="stylesheet" href="reading-comfort.css?v=2fff56c16237"><script data-early-reader-figures>/* Early pre-paint theme/language/hydration bootstrap & SVG figure viewer. */
+(()=>{
+ try{
+  const r=document.documentElement;
+  if(r?.nodeType===1){
+   const ls=typeof localStorage==='object'&&localStorage,loc=typeof location==='object'&&location;
+   if(ls&&(ls.getItem('cloudinfra-dark')==='true'))r.classList.add('dark');
+   const q=loc?(loc.search||''):'',p=loc?(loc.pathname||''):'';
+   const en=/(?:^|[?&])lang=en(?:&|$)/.test(q)||(!/(?:^|[?&])lang=zh(?:&|$)/.test(q)&&!!ls&&ls.getItem('infraguide-lang')==='en');
+   if(en){r.dataset.infraLang='en';r.lang='en';}
+   if(/\/(?:article|track|module)\//.test(p)&&ls){
+    const pref=JSON.parse(ls.getItem('infraguide-reading')||'null');
+    if(pref?.large===true)r.classList.add('reading-large');
+    if(pref?.focus===true)r.classList.add('reading-focus');
+   }
+   const clean=p.replace(/^\/infra-guide(?=\/)/,'')||'/';
+   const hasHomeAct=clean==='/'&&!!ls&&['cloudinfra-progress','infraguide-reading-position','infraguide-course-progress','cloudinfra-checks','infraguide-bookmarks','infraguide-notes','infraguide-quiz'].some(k=>{const v=ls.getItem(k);return !!v&&v!=='{}'&&v!=='null';});
+   if(en||(clean!=='/'&&clean!=='/about/'&&clean!=='/start/')||hasHomeAct){
+    r.classList.add('infra-hydrating');
+    setTimeout(()=>r.classList.remove('infra-hydrating'),1100);
+   }
+  }
+ }catch{}
+ const figureSelector='#main .training-figure',svgLink='a[href*=".svg"]:not([download])';
+ let view,opener;
+ function isEn(){
+  try{
+   const dl=document.documentElement?.dataset?.infraLang;
+   if(dl==='en'||dl==='zh')return dl==='en';
+   if(typeof location==='object'&&/(?:^|[?&])lang=en(?:&|$)/.test(location.search||''))return true;
+   return typeof localStorage==='object'&&localStorage.getItem('infraguide-lang')==='en';
+  }catch{return false;}
+ }
+
+ function createView(){
+  const dialog=document.createElement('dialog');
+  if(typeof dialog.showModal!=='function')return;
+  dialog.className='reader-dialog reader-figure-dialog';
+  dialog.setAttribute('aria-labelledby','reader-figure-title');
+  dialog.innerHTML='<div class="reader-dialog-head"><h2 id="reader-figure-title"></h2><div class="reader-zoom-controls"><button type="button" data-reader-prev hidden></button><button type="button" data-reader-next hidden></button><button type="button" data-reader-fit></button><button type="button" data-reader-zoom-out></button><button type="button" data-reader-zoom></button><button type="button" data-reader-close></button></div></div><p class="reader-pan-hint"></p><div class="reader-image-stage" tabindex="0"><img alt=""></div><p class="reader-image-caption"></p>';
+  const stage=dialog.querySelector('.reader-image-stage'),expandedImage=stage.querySelector('img');
+  const caption=dialog.querySelector('.reader-image-caption');
+  const prevBtn=dialog.querySelector('[data-reader-prev]'),nextBtn=dialog.querySelector('[data-reader-next]');
+  const fitBtn=dialog.querySelector('[data-reader-fit]'),zoomOutBtn=dialog.querySelector('[data-reader-zoom-out]'),zoomBtn=dialog.querySelector('[data-reader-zoom]'),closeBtn=dialog.querySelector('[data-reader-close]');
+  let scale=1,fits=true,aspect=0,lastImage=null,lastFigure=null;
+  function galleryList(){
+   const all=[...(document.querySelectorAll(figureSelector+' img')||[])];
+   const active=all.filter(img=>!img.closest?.('details:not([open]),[hidden]'));
+   if(lastImage&&!active.includes(lastImage))active.push(lastImage);
+   return active.length?active:all;
+  }
+  function humanizeSvgStem(img){
+   const raw=((img?.currentSrc||img?.src||'').match(/([^/]+)\.svg/)?.[1]||'').replace(/[-_]+/g,' ').trim();
+   return raw?raw.replace(/\b([a-z0-9]+)/gi,w=>/^(cpu|gpu|tpu|npu|kv|mla|cpo|ocs|wal|lsm|ebpf|cilium|rdma|roce|nvme|pcie|numa|cxl|hbm|oom|tlb|cfs|rpc|slo|sre|rag|mcp|gui|rl|ppo|dpo|grpo|ddp|fsdp|tp|pp|io|acl|cas|dns|tcp|tls|vpc|k8s|csi|cni|hpa)$/i.test(w)?w.toUpperCase():w[0].toUpperCase()+w.slice(1)):'';
+  }
+  function enCaptionFor(img,fig){
+   const secH2=fig?.closest?.('.article-section')?.querySelector?.('h2')?.textContent?.trim()||'';
+   const cleanSec=secH2&&!/[\u4e00-\u9fff]/.test(secH2)?secH2.replace(/^(\d{2})(?=\S)/,'$1 · '):'';
+   const stem=humanizeSvgStem(img);
+   const h1Txt=document.querySelector?.('.article h1')?.textContent?.trim()||'';
+   const cleanH1=h1Txt&&!/[\u4e00-\u9fff]/.test(h1Txt)?h1Txt:'';
+   if(stem&&cleanSec)return 'Figure · '+stem+' — '+cleanSec;
+   if(stem&&cleanH1)return 'Figure · '+stem+' ('+cleanH1+')';
+   return 'Figure · '+(stem||cleanSec||cleanH1||'Systems Architecture');
+  }
+  function syncTitle(){
+   const titleEl=dialog.querySelector('#reader-figure-title');
+   if(!titleEl)return;
+   const enNow=isEn(),list=galleryList(),idx=lastImage?list.indexOf(lastImage):-1,multi=list.length>1&&idx>=0;
+   const counter=multi?(' ('+(idx+1)+' / '+list.length+')'):'';
+   const zoomTag=fits?'':(' · '+Math.round(scale*100)+'%');
+   titleEl.textContent=(enNow?'Architecture Diagram':'图解')+counter+zoomTag;
+  }
+  function fit(){
+   fits=true;scale=1;
+   const frame=getComputedStyle(stage);
+   const limit=parseFloat(frame.maxHeight)-parseFloat(frame.borderTopWidth)-parseFloat(frame.borderBottomWidth)-parseFloat(frame.paddingTop)-parseFloat(frame.paddingBottom);
+   const ratio=aspect||expandedImage.naturalWidth/expandedImage.naturalHeight;
+   const width=Number.isFinite(limit)&&Number.isFinite(ratio)&&ratio>0?Math.min(stage.clientWidth,Math.max(1,limit)*ratio):stage.clientWidth;
+   expandedImage.style.width=width+'px';expandedImage.style.maxWidth='100%';
+   expandedImage.style.maxHeight=Number.isFinite(limit)?Math.max(1,limit)+'px':'none';
+   expandedImage.style.margin='0 auto';stage.scrollTo({top:0,left:0,behavior:'instant'});
+   syncTitle();
+  }
+  function zoomIn(){
+   const first=Math.max(1.5*expandedImage.getBoundingClientRect().width/stage.clientWidth,960/stage.clientWidth);
+   scale=Math.min(fits?first:scale+0.5,4);fits=false;
+   expandedImage.style.maxWidth='none';expandedImage.style.maxHeight='none';expandedImage.style.margin='0';expandedImage.style.width=(scale*100)+'%';
+   syncTitle();
+  }
+  function zoomOut(){
+   if(fits)return;
+   if(scale<=1.35){fit();return;}
+   scale=Math.max(1,scale-0.5);
+   expandedImage.style.width=(scale*100)+'%';
+   syncTitle();
+  }
+  function syncChrome(){
+   const enNow=isEn();
+   const list=galleryList(),idx=lastImage?list.indexOf(lastImage):-1,multi=list.length>1&&idx>=0;
+   syncTitle();
+   const hintEl=dialog.querySelector('.reader-pan-hint');
+   if(hintEl)hintEl.textContent=enNow?(multi?'Scroll to pan when zoomed · Keys: [ / ] switch · + / − / 0 / Esc':'Scroll to pan when zoomed · Keys: + / − / 0 / Esc'):(multi?'放大后可滑动 · 快捷键：[ / ] 换图 · + / − / 0 / Esc':'放大后可横向和纵向滑动 · 快捷键：+ / − / 0 / Esc');
+   if(prevBtn){prevBtn.hidden=!multi;prevBtn.textContent=enNow?'‹ Prev':'‹ 上一幅';prevBtn.setAttribute('aria-label',enNow?'Previous diagram':'上一幅图解');prevBtn.setAttribute('title',enNow?'Previous figure ([)':'上一幅 ([)');}
+   if(nextBtn){nextBtn.hidden=!multi;nextBtn.textContent=enNow?'Next ›':'下一幅 ›';nextBtn.setAttribute('aria-label',enNow?'Next diagram':'下一幅图解');nextBtn.setAttribute('title',enNow?'Next figure (])':'下一幅 (])');}
+   fitBtn.textContent=enNow?'Fit Window':'适合窗口';fitBtn.setAttribute('title',enNow?'Shortcut: 0':'快捷键：0');
+   if(zoomOutBtn){zoomOutBtn.textContent=enNow?'Zoom −':'缩小 −';zoomOutBtn.setAttribute('aria-label',enNow?'Zoom out diagram':'缩小图解');zoomOutBtn.setAttribute('title',enNow?'Shortcut: -':'快捷键：-');}
+   zoomBtn.textContent=enNow?'Zoom +':'放大 +';zoomBtn.setAttribute('aria-label',enNow?'Zoom in diagram':'放大图解');zoomBtn.setAttribute('title',enNow?'Shortcut: +':'快捷键：+');
+   closeBtn.textContent=enNow?'Close ×':'关闭 ×';closeBtn.setAttribute('aria-label',enNow?'Close diagram':'关闭图解');
+   stage.setAttribute('aria-label',enNow?'Architecture diagram, scrollable':'图解，可滚动查看');
+   if(lastImage&&lastFigure){
+    const rawCap=lastFigure.querySelector('figcaption')?.childNodes[0]?.textContent.trim()||lastImage.alt;
+    const capTxt=(enNow&&/[\u4e00-\u9fff]/.test(rawCap||''))?enCaptionFor(lastImage,lastFigure):rawCap;
+    caption.textContent=capTxt;
+    expandedImage.alt=(enNow&&/[\u4e00-\u9fff]/.test(lastImage.alt||''))?(capTxt||enCaptionFor(lastImage,lastFigure)):lastImage.alt;
+   }
+  }
+  function stepGallery(delta){
+   const list=galleryList();
+   if(list.length<2||!lastImage)return;
+   const idx=list.indexOf(lastImage);
+   if(idx<0)return;
+   const nextImg=list[(idx+delta+list.length)%list.length];
+   const nextFig=nextImg?.closest?.(figureSelector);
+   if(!nextImg||!nextFig)return;
+   const nextLink=nextImg.closest?.('a');
+   opener=(nextLink&&nextFig.contains?.(nextLink)&&nextLink.matches?.(svgLink))?nextLink:nextImg;
+   load(nextImg,nextFig);
+   fit();
+  }
+  function load(image,figure){
+   lastImage=image;lastFigure=figure;
+   expandedImage.src=image.currentSrc||image.src;
+   expandedImage.alt=image.alt;
+   const width=Number(image.getAttribute('width'))||image.naturalWidth,height=Number(image.getAttribute('height'))||image.naturalHeight;
+   aspect=width>0&&height>0?width/height:0;
+   syncChrome();
+  }
+  prevBtn?.addEventListener('click',()=>stepGallery(-1));
+  nextBtn?.addEventListener('click',()=>stepGallery(1));
+  fitBtn.addEventListener('click',fit);
+  zoomOutBtn?.addEventListener('click',zoomOut);
+  zoomBtn.addEventListener('click',zoomIn);
+  expandedImage.addEventListener('load',()=>{if(dialog.open&&fits)fit();});
+  window.addEventListener('resize',()=>{if(dialog.open&&fits)fit();});
+  closeBtn.addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('click',event=>{
+   if(event.target!==dialog)return;
+   const box=dialog.getBoundingClientRect();
+   if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)dialog.close();
+  });
+  dialog.addEventListener('close',()=>{
+   if(dialog.open)return;
+   const previous=opener;opener=null;
+   if(document.querySelector('dialog.reader-dialog[open]'))return;
+   document.body.classList.remove('reader-modal-open');
+   if(previous?.isConnected)previous.focus({preventScroll:true});
+  });
+  document.body.appendChild(dialog);
+  return {dialog,fit,zoomIn,zoomOut,stepGallery,isFitted:()=>fits,syncChrome,load};
+ }
+
+ function activate(event){
+  if(event.defaultPrevented||event.button>0||event.altKey||event.ctrlKey||event.metaKey||event.shiftKey)return;
+  const target=event.target,figure=target?.closest?.(figureSelector);
+  if(!figure)return;
+  const link=target.closest('a');
+  if(link&&(!figure.contains(link)||!link.matches(svgLink)))return;
+  const image=link?link.querySelector('img'):target.closest('img');
+  if(!image||image.closest(figureSelector)!==figure)return;
+  view??=createView();
+  if(!view||view.dialog.open)return;
+  view.load(image,figure);
+  try{view.dialog.showModal();}catch{return;}
+  opener=link||image;
+  event.preventDefault();
+  document.body.classList.add('reader-modal-open');
+  view.fit();
+ }
+ document.addEventListener('click',activate);
+ document.addEventListener('keydown',event=>{
+  if(view?.dialog.open&&!event.altKey&&!event.ctrlKey&&!event.metaKey){
+   if(event.key==='+'||event.key==='='){event.preventDefault();view.zoomIn();return;}
+   if(event.key==='-'||event.key==='_'){event.preventDefault();view.zoomOut();return;}
+   if(event.key==='0'){event.preventDefault();view.fit();return;}
+   if(event.key==='['||(event.key==='ArrowLeft'&&view.isFitted())){event.preventDefault();view.stepGallery(-1);return;}
+   if(event.key===']'||(event.key==='ArrowRight'&&view.isFitted())){event.preventDefault();view.stepGallery(1);return;}
+  }
+  if(event.repeat||(event.key!=='Enter'&&event.key!==' '))return;
+  if(event.target?.matches?.(figureSelector+' img[role="button"]')&&!event.target.closest('a'))activate(event);
+ });
+
+ function enhanceOpeners(){
+  if(typeof HTMLDialogElement!=='function'||typeof HTMLDialogElement.prototype.showModal!=='function')return;
+  const en=isEn();
+  for(const image of document.querySelectorAll(figureSelector+' img')){
+   const link=image.closest('a');
+   if(link&&!link.matches(svgLink))continue;
+   const trigger=link||image;
+   trigger.setAttribute('aria-haspopup','dialog');
+   image.style.cursor='zoom-in';
+   if(!link){
+    image.tabIndex=0;
+    image.setAttribute('role','button');
+    const rawAlt=image.alt||'';
+    const enLbl=(en&&/[\u4e00-\u9fff]/.test(rawAlt))?(((image.currentSrc||image.src||'').match(/([^/]+)\.svg/)?.[1]||'Diagram').replace(/[-_]+/g,' ')):rawAlt;
+    image.setAttribute('aria-label',(en?'Zoom: ':'放大：')+enLbl);
+   }
+  }
+  if(view)view.syncChrome();
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',enhanceOpeners,{once:true});
+ else enhanceOpeners();
+ window.addEventListener('infra-ready',enhanceOpeners);
+ if(typeof MutationObserver==='function'&&document.documentElement?.nodeType===1){
+  new MutationObserver(()=>enhanceOpeners()).observe(document.documentElement,{attributes:true,attributeFilter:['data-infra-lang']});
+ }
+})();
+</script><template id="reader-full-runtime"><script defer src="runtime-01.js?v=31925940d087"></script><script defer src="runtime-02.js?v=d5f3f7142188"></script><script defer src="runtime-03.js?v=353d3880e884"></script><script defer src="runtime-04.js?v=865ac2fc0a5f"></script><script defer src="runtime-05.js?v=2d5718afbcb4"></script><script defer src="runtime-06.js?v=6b9d46ae89aa"></script><script defer src="reading-comfort.js?v=3562ed0565d0"></script><script defer src="site-search.js?v=5db4ac3dc794"></script><script defer src="app.js?v=8e020ecb93c1"></script></template><script defer src="/reader-assets/reader-bootstrap.1d604ed02138.js"></script>
+
+
+<link rel="stylesheet" href="learning-connections.css?v=b5ba8b50851f">
+<noscript><style>
+#search-open,#theme,#mobile-menu,.reading-toolbar,.static-mobile-nav{display:none}
+@media(max-width:900px){
+ html{scroll-padding-top:0}
+ .doc-layout .article [id]{scroll-margin-top:calc(var(--reader-header) + 12px)}
+ .header-actions{padding-right:78px}
+ .static-mobile-nav{display:block;position:absolute;top:11px;right:25px}
+ .static-mobile-nav>summary{min-height:44px;padding:11px 8px;color:var(--text);font-size:14px;cursor:pointer}
+ .static-mobile-nav>nav{position:absolute;top:100%;right:0;display:grid;min-width:168px;padding:6px 12px;background:var(--surface);border:1px solid var(--line);border-radius:7px;box-shadow:var(--shadow)}
+ .static-mobile-nav a{padding:11px 6px;font-size:14px;white-space:nowrap}
+ .static-mobile-nav a+a{border-top:1px solid var(--line)}
+}
+</style></noscript>
+<link rel="canonical" href="https://captaingreenskin.github.io/infra-guide/article/cpo-ocs-liquid-power/"><meta property="og:type" content="article"><meta property="og:site_name" content="InfraAtlas"><meta property="og:locale" content="zh_CN"><meta property="og:title" content="硅光互连与百千瓦机柜底座：CPO 共封装光学、OCS 光交换拓扑与液冷供电协同 · InfraAtlas"><meta property="og:description" content="突破铜缆趋肤效应与 1.6T 光模块 DSP 功耗墙：拆解 CPO 共封装硅光引擎、MEMS 光电路交换（OCS）动态拓扑重配，以及 120 kW 机柜 54V 母排峰值削波与冷板液冷流量方程。"><meta property="og:url" content="https://captaingreenskin.github.io/infra-guide/article/cpo-ocs-liquid-power/"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"硅光互连与百千瓦机柜底座：CPO 共封装光学、OCS 光交换拓扑与液冷供电协同","description":"突破铜缆趋肤效应与 1.6T 光模块 DSP 功耗墙：拆解 CPO 共封装硅光引擎、MEMS 光电路交换（OCS）动态拓扑重配，以及 120 kW 机柜 54V 母排峰值削波与冷板液冷流量方程。","inLanguage":"zh-CN","url":"https://captaingreenskin.github.io/infra-guide/article/cpo-ocs-liquid-power/","mainEntityOfPage":"https://captaingreenskin.github.io/infra-guide/article/cpo-ocs-liquid-power/","dateModified":"2026-12-08","author":{"@type":"Organization","name":"InfraAtlas"},"isAccessibleForFree":true}</script><link rel="preload" as="script" href="/chapter-packs/cpo-ocs-liquid-power.js?v=0406e6b4c60d"><link rel="preload" as="script" href="/chapter-calculators.js?v=997986330c5d"></head>
+<body>
+<a class="skip" href="/article/cpo-ocs-liquid-power/#main">跳到主要内容</a>
+<header class="header"><div class="header-inner">
+<a class="brand" href="/" aria-label="InfraAtlas 首页"><svg class="brand-prism" viewBox="0 0 36 36" aria-hidden="true"><defs><linearGradient id="ia-bg" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#172554"/><stop offset="52%" stop-color="#2563eb"/><stop offset="100%" stop-color="#4338ca"/></linearGradient></defs><rect x="1.5" y="1.5" width="33" height="33" rx="9" fill="url(#ia-bg)" stroke="#60a5fa" stroke-opacity="0.38" stroke-width="1"/><path d="M7.5 23.4 18 28.6 28.5 23.4 18 18.2Z" fill="#93c5fd" fill-opacity="0.28" stroke="#93c5fd" stroke-width="1.35" stroke-linejoin="round"/><path d="M7.5 18.1 18 23.3 28.5 18.1 18 12.9Z" fill="#bfdbfe" fill-opacity="0.42" stroke="#dbeafe" stroke-width="1.4" stroke-linejoin="round"/><path d="M7.5 12.8 18 18.0 28.5 12.8 18 7.6Z" fill="#ffffff" fill-opacity="0.96" stroke="#ffffff" stroke-width="1.4" stroke-linejoin="round"/><line x1="18" y1="12.8" x2="18" y2="23.4" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round"/><circle cx="18" cy="12.8" r="2.8" fill="#1d4ed8" stroke="none"/><circle cx="18" cy="12.8" r="1.35" fill="#38bdf8" stroke="none"/></svg><span class="brand-wordmark"><span class="brand-main">Infra<span class="brand-accent">Atlas</span></span><small class="brand-sub" data-brand-sub>全栈系统与智能底座</small></span></a>
+<nav class="top-nav" aria-label="主导航" data-six-pillar-nav="1"><a href="/outline/">全栈大纲</a><a href="/article/gpu-execution/" data-pillar-nav="hardware">01 硬件体系</a><a href="/article/linux-resource/" data-pillar-nav="systems">02 系统内核</a><a href="/article/database-index-locks/" data-pillar-nav="data">03 数据·AI Data</a><a href="/track/cloud/" data-pillar-nav="cloud">04 云原生</a><a class="ai-nav" href="/track/ai/" data-pillar-nav="ai">05 大模型系统</a><a href="/track/agent/" data-pillar-nav="agent">06 智能体系统</a><a href="/courses/">剧场</a><a href="/labs/">实验</a><a href="/interview/">面试</a></nav>
+<div class="header-actions"><div class="infra-lang-switch" role="group" aria-label="Language Switch / 语言切换"><button type="button" class="infra-lang-btn is-active" data-set-lang="zh" aria-pressed="true">中文</button><button type="button" class="infra-lang-btn" data-set-lang="en" aria-pressed="false">EN</button></div><button id="search-open" class="search-open" aria-label="搜索知识库"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>搜索文档</span><kbd>⌘ K</kbd></button><button id="theme" class="icon-btn" aria-label="切换深色模式"><svg viewBox="0 0 24 24"><path d="M20 15.6A8.5 8.5 0 0 1 8.4 4 8.5 8.5 0 1 0 20 15.6Z"/></svg></button><a class="github-link" href="https://github.com/CaptainGreenskin/infra-guide" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 查看公开源码">GitHub <span aria-hidden="true">↗</span></a><button id="mobile-menu" class="icon-btn mobile-only" aria-label="打开导航" aria-expanded="false">☰</button></div>
+</div><noscript><details class="static-mobile-nav"><summary>导航</summary><nav aria-label="主导航"><a href="/outline/">全栈大纲</a><a href="/article/gpu-execution/" data-pillar-nav="hardware">01 硬件体系</a><a href="/article/linux-resource/" data-pillar-nav="systems">02 系统内核</a><a href="/article/database-index-locks/" data-pillar-nav="data">03 数据·AI Data</a><a href="/track/cloud/" data-pillar-nav="cloud">04 云原生</a><a class="ai-nav" href="/track/ai/" data-pillar-nav="ai">05 大模型系统</a><a href="/track/agent/" data-pillar-nav="agent">06 智能体系统</a><a href="/courses/">剧场</a><a href="/labs/">实验</a><a href="/interview/">面试</a></nav></details></noscript></header>
+<noscript><p class="container evidence-note">正文与目录可直接阅读；计算器、搜索和本地阅读记录需要启用JavaScript。</p></noscript><!-- APP_START --><div id="app" data-static-path="/article/cpo-ocs-liquid-power/" data-static-version="0e1096fe6f8c4807fb6e7b901f6df2657b62d3678043bc37d9311d67123c32c0" data-static-article="cpo-ocs-liquid-power"><main class="doc-layout" id="main" tabindex="-1"><aside class="sidebar" aria-label="章节导航"><a class="side-home" href="/outline/">← 全站大纲</a>
+  <div class="side-heading"><span>Cloud Infra · 目录</span><span>46 章 + 1 实战</span></div><details data-directory-module="foundation" ><summary><a href="/article/linux-resource/" ><span>P0</span>前置基础知识</a></summary><div class="side-links"><a href="/article/linux-resource/" title="进程、线程与资源：为什么机器空闲，程序仍然很慢" >P0.1 进程、线程与资源</a><a href="/article/virtual-memory-oom/" title="虚拟内存与 OOM：导出任务为什么被终止" >P0.2 虚拟内存与 OOM</a><a href="/article/concurrency-pools/" title="并发与线程池：锁、排队和容量" >P0.3 并发、锁与线程池</a><a href="/article/distributed-systems/" title="超时、重试与幂等：系统最难处理的是“结果未知”" >P0.4 超时、重试与幂等</a><a href="/article/cpu-cache-numa-cxl/" title="计算芯片与内存墙：CPU 流水线、多级 Cache、NUMA 与 HBM/CXL" >P0.5 CPU 缓存一致性、NUMA 与内存墙</a><a href="/article/sched-ext-hugepages/" title="可编程内核调度与大页内存架构：sched_ext BPF 调度器、2MB/1GB 大页与 THP 抖动治理" >P0.6 sched_ext BPF 调度与大页内存架构</a></div></details><details data-directory-module="compute" ><summary><a href="/article/cloud-overview/" ><span>C1</span>云计算与虚拟化</a></summary><div class="side-links"><a href="/article/cloud-overview/" title="云计算架构：服务模型、资源与责任边界" >C1.1 云计算架构与服务模型</a><a href="/article/cloud-compute/" title="计算资源：虚拟化、规格与容量预算" >C1.2 虚拟化与计算资源</a><a href="/article/pcie-nvme-media/" title="机内总线与闪存介质：PCIe 拓扑、P2P DMA 与 NVMe SSD 物理层" >C1.3 PCIe 总线拓扑与 NVMe 闪存介质</a><a href="/article/firecracker-microvm/" title="安全微虚拟机与毫秒级沙箱底座：Firecracker、KVM 页表与快照克隆" >C1.4 安全微虚拟机与快照克隆隔离底座</a></div></details><details data-directory-module="network" open><summary><a href="/article/vpc-network/" ><span>C2</span>云网络与流量</a></summary><div class="side-links"><a href="/article/vpc-network/" title="云网络：DNS、路由、访问控制与返回路径" >C2.1 DNS、路由与网络边界</a><a href="/article/network-diagnosis/" title="网络诊断：连接、首字节与传输时序" >C2.2 网络诊断与请求时序</a><a href="/article/tcp-event-loop/" title="TCP与I/O：从连接、字节流到epoll事件循环" >C2.3 TCP、I/O 与 epoll</a><a href="/article/nvlink-rdma-fabric/" title="超节点互连与智算中心：NVLink 机柜背板、IB/RoCE 胖树拓扑与液冷供电" >C2.4 NVLink 超节点、RDMA 胖树与机房物理层</a><a href="/article/io-uring-ebpf/" title="异步 I/O 与内核可编程数据面：io_uring 双环队列与 eBPF 加速" >C2.5 io_uring 异步 I/O 与 eBPF 数据面</a><a href="/article/cpo-ocs-liquid-power/" title="硅光互连与百千瓦机柜底座：CPO 共封装光学、OCS 光交换拓扑与液冷供电协同" class="current" aria-current="page">C2.6 硅光 CPO、OCS 光交换与百千瓦液冷</a></div></details><details data-directory-module="cloud-data" ><summary><a href="/article/training-storage/" ><span>C3</span>云存储与数据服务</a></summary><div class="side-links"><a href="/article/training-storage/" title="云存储：块、文件、对象与访问性能" >C3.1 块、文件与对象存储</a><a href="/article/database-index-locks/" title="数据库访问：索引、事务与锁等待" >C3.2 SQL 索引、事务与锁</a><a href="/article/cache-consistency/" title="缓存一致性与击穿：旧值为何重新出现" >C3.3 缓存一致性与击穿</a><a href="/article/storage-recovery/" title="存储发布与恢复：版本、提交点与校验" >C3.4 存储版本、发布与恢复</a><a href="/article/mysql-recovery/" title="MySQL日志与恢复：从提交、崩溃到按点重放" >C3.5 MySQL 日志与恢复</a><a href="/article/mysql-replication/" title="MySQL复制与切换：先解释旧读，再证明谁能写" >C3.6 MySQL 复制与切换</a><a href="/article/lsm-columnar-storage/" title="存储引擎双范式：LSM-Tree 写优归并引擎与 Parquet 列式分析编码" >C3.7 LSM-Tree 归并引擎与列式存储</a><a href="/article/vector-hybrid-search/" title="向量检索引擎与多租户混合搜索：HNSW、IVF-PQ 与倒数排名融合" >C3.8 向量检索引擎与多租户混合搜索</a><a href="/article/serverless-wal-pageserver/" title="存算分离云原生数据库内核：WAL 日志即数据库、Pageserver 多版本页重构与秒级分支克隆" >C3.9 存算分离数据库与秒级分支克隆</a></div></details><details data-directory-module="native" ><summary><a href="/article/container-runtime/" ><span>C4</span>容器与 Kubernetes 编排</a></summary><div class="side-links"><a href="/article/container-runtime/" title="容器运行原理：镜像、进程、隔离与资源" >C4.1 容器、镜像与隔离</a><a href="/article/kubernetes-basics/" title="Kubernetes 控制面：对象、调谐与生命周期" >C4.2 Kubernetes 对象与控制面</a><a href="/article/k8s-workloads/" title="Kubernetes 工作负载：从声明到可用与滚动更新" >C4.3 工作负载与滚动更新</a><a href="/article/scheduling-resources/" title="Kubernetes 调度：资源、亲和与拓扑约束" >C4.4 调度、亲和与拓扑</a><a href="/article/k8s-networking/" title="Kubernetes 网络：从 DNS、Service 到容器回包" >C4.5 Pod、Service 与容器网络</a><a href="/article/k8s-storage/" title="Kubernetes 存储：PVC、拓扑、挂载与数据恢复" >C4.6 PVC、持久卷与恢复</a><a href="/article/config-secrets/" title="配置与密钥：传播、重读与版本生效" >C4.7 配置、密钥与生效过程</a><a href="/article/k8s-autoscaling/" title="Kubernetes 弹性：HPA、节点容量与排队预算" >C4.8 HPA 与节点容量</a><a href="/article/control-plane-consensus/" title="控制面协调存储：从多数派提交到观察与恢复" >C4.9 etcd、多数派与恢复</a><a href="/article/cilium-ebpf-cell-architecture/" title="无 Sidecar 服务网格与单元化爆炸半径隔离：Cilium eBPF 数据面、Maglev 一致性哈希与 Cell 容灾" >C4.10 无 Sidecar eBPF 网格与混洗单元容灾</a></div></details><details data-directory-module="serverless" ><summary><a href="/article/serverless-execution/" ><span>C5</span>Serverless 与事件驱动</a></summary><div class="side-links"><a href="/article/serverless-execution/" title="Serverless 与事件驱动：执行、重试、幂等与成本" >C5.1 Serverless 与事件驱动</a><a href="/article/message-delivery/" title="消息投递与确认：从入队、处理到业务完成" >C5.2 消息投递与确认</a></div></details><details data-directory-module="cloud-delivery" ><summary><a href="/article/delivery/" ><span>C6</span>平台工程、IaC 与 GitOps</a></summary><div class="side-links"><a href="/article/delivery/" title="平台交付：制品、配置、数据迁移与回退" >C6.1 制品、发布与回退</a><a href="/article/terraform-state/" title="Terraform状态与漂移：配置、锁、刷新和资源归属" >C6.2 Terraform 状态与漂移</a><a href="/article/gitops-reconciliation/" title="GitOps调谐：从Git期望到对象、进程与业务结果" >C6.3 GitOps 与持续调谐</a></div></details><details data-directory-module="cloud-security" ><summary><a href="/article/iam-security/" ><span>C7</span>身份、安全与多租户</a></summary><div class="side-links"><a href="/article/iam-security/" title="身份与最小权限：谁能让系统做什么" >C7.1 身份、授权与最小权限</a></div></details><details data-directory-module="cloud-capacity" ><summary><a href="/article/elasticity/" ><span>C8</span>容量、弹性与成本</a></summary><div class="side-links"><a href="/article/elasticity/" title="容量与弹性：故障域、扩容时序与排队" >C8.1 容量、排队与弹性</a></div></details><details data-directory-module="sre" ><summary><a href="/article/slo/" ><span>C9</span>SRE、可观测与故障恢复</a></summary><div class="side-links"><a href="/article/slo/" title="可靠性目标：SLI、SLO 与错误预算" >C9.1 SLI、SLO 与错误预算</a><a href="/article/observability/" title="可观测性：用指标定位范围，用日志和追踪解释路径" >C9.2 指标、日志与追踪</a><a href="/article/incident/" title="故障诊断：影响、时间线、假设与验证" >C9.3 故障诊断与时间线</a><a href="/article/resilience/" title="恢复工程：故障域、RPO、RTO 与演练" >C9.4 RPO、RTO 与恢复工程</a></div></details><details data-directory-module="practice" ><summary><a href="/article/cloud-service-lab/" ><span>S</span>综合设计与工程实战</a></summary><div class="side-links"><a href="/article/cloud-service-lab/" title="综合实战：一个服务的探针、版本发布与指标验证" >S2 云服务发布与观测实战</a></div></details>
+  <div class="side-progress"><div><span>本主题阅读进度</span><b>0 / 47</b></div>
+   <div class="progress-bar"><span style="width:0%"></span></div><span>仅保存在当前浏览器</span></div></aside>
+  <article class="article"><div class="breadcrumb"><a href="/">知识库</a><span>／</span><a href="/module/network/">云网络与流量</a><span>／</span><span>C2.6</span></div><h1>C2.6 硅光互连与百千瓦机柜底座：CPO 共封装光学、OCS 光交换拓扑与液冷供电协同</h1>
+   <div class="reading-toolbar" role="group" aria-label="阅读工具"><button type="button" data-reader-contents aria-haspopup="dialog">本页目录 <span aria-hidden="true">≡</span></button><div class="reading-display"><button type="button" data-reader-large aria-pressed="false" title="切换大字阅读">大字</button><button type="button" data-reader-focus aria-pressed="false">专注阅读</button></div></div><details class="mobile-contents"><summary>章节导航与本文目录</summary><a href="/module/network/">← 返回本模块目录</a><div class="chapter-toc-section"><a data-toc="section-1" href="/article/cpo-ocs-liquid-power/#section-1">1. 224G 铜线插损与可插拔 DSP 功耗墙</a></div><div class="chapter-toc-section"><a data-toc="section-2" href="/article/cpo-ocs-liquid-power/#section-2">2. CPO 共封装硅光与 ELSFP 外置激光解耦</a></div><div class="chapter-toc-section"><a data-toc="section-3" href="/article/cpo-ocs-liquid-power/#section-3">3. OCS 全光电路交换与 12ms 动态重配</a></div><div class="chapter-toc-section"><a data-toc="section-4" href="/article/cpo-ocs-liquid-power/#section-4">4. 百千瓦机柜 72 卡同步脉冲与电容削峰</a></div><div class="chapter-toc-section"><a data-toc="section-5" href="/article/cpo-ocs-liquid-power/#section-5">5. 单相冷板液冷流量方程与防凝露红线</a></div><div class="chapter-toc-section"><a data-toc="section-6" href="/article/cpo-ocs-liquid-power/#section-6">6. 光电与供电遥测自愈及慢卡热备隔离</a></div><div class="chapter-toc-section"><a data-toc="section-7" href="/article/cpo-ocs-liquid-power/#section-7">7. 确定性实验：CPO 节电、脉冲与冷板流量</a></div><div class="chapter-toc-section"><a data-toc="section-8" href="/article/cpo-ocs-liquid-power/#section-8">8. 光纤洁净度、顶置电源与电网谐波红线</a></div><a data-toc="concept-path" href="/article/cpo-ocs-liquid-power/#concept-path">概念回顾</a><a data-toc="chapter-experiments" href="/article/cpo-ocs-liquid-power/#chapter-experiments">本章实战与验收</a><a data-toc="transfer-practice" href="/article/cpo-ocs-liquid-power/#transfer-practice">迁移练习</a><a data-toc="self-check" href="/article/cpo-ocs-liquid-power/#self-check">自我检验</a><a data-toc="references" href="/article/cpo-ocs-liquid-power/#references">参考资料</a></details><p class="intro">算清 576 端口 1.6T 机柜光互连立省 10.08 kW（3.69×）、OCS 12 ms 免光电转换绕障与 72 卡同步 68.4 kW 瞬态电流阶跃账本。</p>
+   <details class="guided-contract"><summary>先修与实验条件</summary><div class="learning-contract">
+  <p class="description">突破铜缆趋肤效应与 1.6T 光模块 DSP 功耗墙：拆解 CPO 共封装硅光引擎、MEMS 光电路交换（OCS）动态拓扑重配，以及 120 kW 机柜 54V 母排峰值削波与冷板液冷流量方程。</p>
+  <div class="article-meta"><span class="category">云网络与流量</span><span>物理底座 + 账本核对</span><span>·</span><span>六层前沿基础设施扩展专题</span></div>
+  <div class="tag-row"><span class="tag">硅光互连</span><span class="tag">CPO</span><span class="tag">OCS光交换</span><span class="tag">液冷机柜</span><span class="tag">54V母排</span></div>
+  <strong>读完这一章，你应该能</strong><ul><li>量化 224G SerDes 时代 PCB 走线插损与 1.6T 可插拔光模块 DSP 重定时器功耗墙（24 W/port vs CPO 6.5 W/port）</li><li>拆解 CPO 共封装光学与外置可热插拔激光源（ELSFP）在芯片热耦合与激光器失效率解耦上的物理设计</li><li>掌握 MEMS / 压电光电路交换机（OCS）零比特功耗光电旁路原理，设计基于 OCS 的 3D Torus / 轨道动态故障重配拓扑</li><li>核算 72 卡机柜 All-Reduce 同步唤醒引发的 68.4 kW 微秒级瞬态阶跃（dI/dt）、超级电容削峰与 134.5 L/min 冷板液冷热平衡</li></ul><p><b>前置知识</b>先掌握 C2.4 超节点互连与智算中心（NVLink 机柜背板、RoCE 胖树与液冷基础）。</p><ul class="prerequisite-links"><li><a href="/article/nvlink-rdma-fabric/">C2.4 超节点互连与智算中心：NVLink 机柜背板、IB/RoCE 胖树拓扑与液冷供电</a>：掌握超节点铜缆背板、RoCEv2 胖树与基础液冷账本后，进一步拆解 1.6T CPO 硅光引擎、MEMS OCS 光电路交换与 120 kW 机柜同步功率脉冲治理。</li></ul>
+  <p class="evidence-note">Python 3 标准库确定性复算 · 硅光功耗与热力学账本核验 · <a href="/labs/">实验验证范围 ↗</a></p><p class="article-context-link" id="core-knowledge"><a href="/module/network/">本领域系统知识：云网络与流量 →</a></p>
+ </div></details>
+   <section class="article-section" id="section-1"><h2><span class="section-index">01</span>224G 铜线插损与可插拔 DSP 功耗墙</h2><p>当单通道电口速率从 56G、112G PAM4 迈向 <strong>224G PAM4</strong>（支撑 800G / 1.6T 交换端口）时，奈奎斯特基频高达 56 GHz。在此高频下，高速印刷电路板（Megtron-7/8 超低损耗板材）的趋肤效应（Skin Effect）与介质损耗呈指数恶化——信号从交换机中心 ASIC 芯片穿过封装基板、长达 25～30 厘米的主板走线抵达前面板 OSFP 笼子时，通道插入损耗（Insertion Loss）往往突破 <code>30～35 dB</code>。为了把严重畸变的眼图重新睁开，传统可插拔光模块内部必须塞入一颗高功耗 3nm/5nm <strong>DSP（数字信号处理）重定时器芯片</strong>，结果单只 1.6T 可插拔光模块满载功耗飙升至 <code>pluggable_1600g_watts = 24.0</code> W。</p><p>放到单机柜 <code>optical_ports_per_rack = 576</code> 个跨柜光端口的万卡超节点集群里算总账：仅前面板光模块本身就要白白吃掉 <code>13.824 kW</code> 电力（占整台交换机系统功耗的 45% 以上！），更致命的是 1U 面板截面积极其狭窄，64 只 24 W 光模块紧贴排列形成局部热岛，一旦模块壳温突破 70°C，激光器波长漂移与暗电流激增便会诱发集群高频链路闪断（Link Flapping）。</p><div class="table-wrap"><table><thead><tr><th>光互连形态（单口 1.6T 基准）</th><th>ASIC 至光引擎电走线距离</th><th>单端口典型功耗</th><th>576 口整柜光功耗</th><th>可维护性与工程权衡</th></tr></thead><tbody><tr><td>传统 DSP 可插拔模块（OSFP）</td><td><code>250～300 mm</code> 主板走线</td><td><code>24.0 W</code></td><td><code>13.824 kW</code></td><td>热插拔即换即走，但功耗与面板散热触顶</td></tr><tr><td>LPO（线性直驱可插拔光学）</td><td><code>150～200 mm</code> 极短低损线</td><td><code>11.5 W</code></td><td><code>6.624 kW</code></td><td>砍掉模块内 DSP 降延迟，但误码率对主机通道极挑剔</td></tr><tr><td><strong>CPO（共封装硅光引擎）</strong></td><td><strong><code>&lt; 15 mm</code> 同封装基板</strong></td><td><strong><code>6.5 W</code></strong></td><td><strong><code>3.744 kW</code></strong></td><td><strong>立省 <code>10.08 kW</code>（<code>3.69×</code>），须靠外置激光源解耦寿命</strong></td></tr></tbody></table></div></section><section class="article-section" id="section-2"><h2><span class="section-index">02</span>CPO 共封装硅光与 ELSFP 外置激光解耦</h2><p><strong>CPO（Co-Packaged Optics，共封装光学）</strong> 的核心物理思想是“把光电转换搬进交换芯片家门口”：利用硅光（Silicon Photonics）工艺在硅晶圆上蚀刻波导、马赫-曾德尔或微环调制器（MRM）与锗硅光电探测器，将 8～16 颗 3.2T/6.4T 硅光引擎（Optical Engine）直接与主交换 ASIC 共封装在同一块有机基板或硅中介层上。电信号传输距离从 300 毫米骤缩至 <strong>15 毫米以内</strong>，通道插损压低到 <code>4～6 dB</code>，彻底淘汰了模块侧沉重的 DSP 重定时器，仅需极低功耗的模拟跨阻放大器（TIA）与驱动器，使等效 1.6T 端口光功耗降至 <code>cpo_engine_watts = 6.5</code> W，单柜立省 <code>saved_optical_kw = 10.08</code> kW（达成 <code>3.69×</code> 能效跃升）。</p><p>然而早期 CPO 曾面临一道令运维团队闻之色变的死穴：<strong>激光器热失效耦合</strong>。磷化铟（InP）连续波激光器（CW Laser）是对温度最敏感的有源器件，交换 ASIC 满载结温常达 85～95°C，若把激光器直接焊死在 ASIC 旁，高温会使激光器失效率暴增十倍——一旦单颗激光器烧毁，难道要把整块价值数万美元的 51.2T/102.4T 交换芯片返厂报废？工业界最终通过 <strong>ELSFP（External Laser Small Form-Factor Pluggable，外置可插拔盲插激光源）</strong> 完美破局：将纯粹发光的连续波激光器阵列保留在冷风入口的前面板笼子内（维持 35～45°C 低温运行，支持在线热插拔更换），通过保偏光纤（PMF）将纯净连续光引入内部硅光调制器。有源易损件在面板可插拔、无源高可靠硅光调制器在封装内贴近 ASIC，由此兼顾了超低功耗与数据中心级可维护性。</p><figure class="training-figure"><img src="diagrams/hw-cpo-ocs-liquid-power.svg" alt="CPO 共封装硅光、OCS 光电路交换与 120 kW 机柜液冷供电协同架构" width="960" height="320" loading="lazy"><figcaption>CPO 硅光引擎消除 1.6T DSP 功耗墙（立省 10.08 kW）、MEMS OCS 零光电转换 12 ms 动态拓扑重配，以及 72 卡机柜超级电容削峰与冷板液冷闭环。</figcaption></figure></section><section class="article-section" id="section-3"><h2><span class="section-index">03</span>OCS 全光电路交换与 12ms 动态重配</h2><p>即便有了 CPO，传统三层 Clos 胖树（Fat-Tree）在大规模扩展至数万卡时，核心层（Spine）依然要消耗海量光端口做重复的 <strong>O-E-O（光→电→分组查表→光）</strong> 转换，不仅引入数百纳秒交换延迟，而且每当底层单通道速率从 400G 升级到 800G、1.6T 时，核心层电交换机与光模块必须全盘推倒重买。以 Google TPU 超算集群（Jupiter / Apollo OCS）为代表的另一条架构路线，在汇聚/核心层引入了 <strong>OCS（Optical Circuit Switch，全光电路交换机）</strong>。</p><p>OCS 内部完全不解析以太网帧头，也不做任何光电转换，而是利用二维 <strong>MEMS 微机电反射镜阵列</strong>（或压电陶瓷光纤准直器）在自由空间内偏转角度，直接把入纤光子物理折射进目标出纤！这一物理机制带来三大颠覆性红利：第一是<strong>速率与协议透明（Bit-rate Agnostic）</strong>，同一台 MEMS OCS 整机功耗不足 150 W（折算单端口仅约 1 W，数据包转发期比特功耗趋近 <code>0 W</code>），无需更换硬件即可透明承载 400G、800G 乃至未来 3.2T 波分信号；第二是<strong>按作业并行图动态塑形拓扑</strong>，控制面可在 <code>ocs_reconfig_ms = 12.0</code> ms 内偏转镜面，为 3D 并行训练作业动态拼出无阻塞 3D Torus 环网或高带宽流水线直连通道；第三是<strong>在线故障绕行（Fault Bypass）</strong>，当某台机柜或上联链路宕机时，OCS 秒级重连健康邻居绕过坏点，无需预留昂贵的 1:1 冗余电核心交换层。</p><div class="code-block"><div class="code-toolbar"><span>OCS 光电路交换拓扑控制器：故障机柜旁路与环网重连状态机 <small>Python</small></span><button data-copy-code aria-label="复制 OCS 拓扑代码">复制代码</button></div><pre tabindex="0"><code>def reconfigure_ocs_ring(healthy_pods: list[int], failed_pod: int) -&gt; list[tuple[int, int]]:
+    # 剔除故障超节点并在 12 ms MEMS 镜面偏转窗口内闭合双向光环路
+    active = [p for p in healthy_pods if p != failed_pod]
+    return [(active[i], active[(i + 1) % len(active)]) for i in range(len(active))]</code></pre></div></section><section class="article-section" id="section-4"><h2><span class="section-index">04</span>百千瓦机柜 72 卡同步脉冲与电容削峰</h2><p>当单机柜通过液冷背板高密塞入 <code>gpus_per_rack = 72</code> 颗旗舰加速卡（外加 36 颗 CPU 与多台 NVLink/CPO 交换机）时，整柜稳态 IT 功耗跃升至 <code>rack_it_load_kw = 122.4</code> kW——这相当于把整栋写字楼的配电负荷浓缩进占地不到 1 平方米的机柜里。如果沿用传统 12V 铜排供电，传输 122.4 kW 需要超过 <code>10,200 A</code> 的恐怖电流，铜排焦耳热损耗（I<sup>2</sup>R）与压降根本无法收敛；因此百千瓦级 AI 机柜全面转向 <strong>48V / 54V 直流盲插母排（DC Busbar）</strong>（甚至探索 ±400V 高压直流直进机柜），将母排电流压缩 4.5 倍、传输欧姆损耗削减逾 <strong>20 倍</strong>。</p><p>比稳态高功耗更凶险的是分布式训练特有的**微秒级同步功率阶跃（Synchronous Power Step / <code>dI/dt</code> 冲击）<strong>：在万卡同步数据并行或流水线训练中，所有 GPU 在等待集合通信栅栏（NCCL All-Reduce Barrier）结束的瞬间同时从约 <code>250 W</code> 空闲态切入满载 Tensor Core 矩阵乘（<code>1,200 W</code> 峰值），单卡瞬间跳变 <code>950 W</code>，整柜 72 卡在 </strong>不足 80 微秒<strong> 内同步拉起 <code>transient_step_kw = 68.4</code> kW 的陡峭阶跃负载；反过来一旦遇到断点保存或异常停机，又在数十微秒内集体掉载！传统市电变压器与开关电源环路响应在毫秒级，若无缓冲，80 微秒的抽流会瞬间拉塌 54V 母排电压触发全柜欠压保护掉电（UVLO），而集体掉载又会在上级配电网激起剧烈谐波振荡。现代智算机柜必须在电源架（Power Shelf）内并联 </strong>锂电 BBU + 超级电容混合削峰池（Supercapacitor Peak Shaving）**，并在 GPU 固件层启用微秒级斜率控制（Slew-rate Pacing），将方波脉冲平滑为电网可承受的梯形斜坡。</p></section><section class="article-section" id="section-5"><h2><span class="section-index">05</span>单相冷板液冷流量方程与防凝露红线</h2><p>传统精密空调风冷的物理散热天花板停留在单柜 20～35 kW；面对 <code>122.4 kW</code> 的高密热流密度，风冷即使把风扇开到啸叫也吹不透高密刀片，且风扇自身就要消耗逾 15% 的附加电力。水的体积比热容是空气的 <strong>3,500 倍以上</strong>、导热系数是空气的 24 倍，因此百千瓦机柜必须采用 <strong>DLC（Direct-to-Chip 单相冷板直接液冷）</strong>：微通道铜制微冷板紧贴 GPU/CPU/NVSwitch 顶盖带走 <code>liquid_capture_ratio = 88%</code> 的核心热量（约 <code>107.71 kW</code>），剩余 12% 的内存/供电/光模块余热由机柜后门热交换器（RDHx）或低速静音风道吸收，将机房整场 PUE 压低至 <code>1.08～1.12</code>。</p><p>架构师必须熟练运用热力学稳态方程核算 <strong>CDU（冷量分配单元）</strong> 的二次侧循环流量契约：设去离子水或低浓度丙二醇冷却液比热容 <code>C<sub>p</sub> = 4.184 kJ/(kg·°C)</code>，规定进出液温差 <code>ΔT = 11.5 °C</code>（例如 <code>32°C</code> 进液、<code>43.5°C</code> 回液，支持全年室外干冷塔自然冷却免开压缩机），则单柜最低额定流量为：</p><p><code>V_flow (L/min) = [Q_liquid / (C_p × ΔT)] × 60 = [(122.4 × 0.88) / (4.184 × 11.5)] × 60 ≈ 134.5 L/min</code></p><p>这里藏着一条生死攸关的机房红线——<strong>露点温度（Dew Point）控制</strong>：二次侧供液温度决不能盲目调低到 18°C 以下！一旦供液温度低于机房空气露点温度，冰凉的快换接头（UQD）与歧管外壁会凝结水珠并滴落到 54V 母排或 PCIe 金手指上引发短路炸机。生产 CDU 控制环路必须实时联动机房温湿度传感器，强制保持 `T_supply >= T_dew_point + 3.0°C` 的安全裕度。</p></section><section class="article-section" id="section-6"><h2><span class="section-index">06</span>光电与供电遥测自愈及慢卡热备隔离</h2><p>在百千瓦硅光液冷超节点中，硬件物理层不再是对上层 Kubernetes 与训练调度器不可见的黑盒，而是通过带外基板管理控制器（BMC / Redfish 遥测）与带内 CMIS 光模块寄存器构成<strong>跨层预防性自愈闭环</strong>。例如外置 ELSFP 激光源与 CPO 接收端持续上报激光器偏置电流（Laser Bias Current）与接收光功率（Rx Optical Power dBm）以及 FEC 纠错前误码率（Pre-FEC BER）：当 Pre-FEC BER 从健康的 10<sup>-9</sup> 缓慢爬升至 10<sup>-5</sup> 预警线（尚未触发丢包断链！）时，控制面即可判定该光通道老化或端面污染，提前在训练 Step 间隙命令上层 OCS 切换备用光路并隔离告警，将原本会导致万卡回滚的突发断网消弭于无形。</p><p>同理，在液冷与供电侧，当某台刀片的冷板微流道因杂质轻微堵塞导致单卡结温逼近 <code>83°C</code> 热节流阈值（Thermal Throttling），哪怕只降频 15%，在同步集合通信中也会变成拖慢全集群的木桶短板（Straggler）。基础设施监控必须将 <code>GPU_TEMP_MARGIN</code>、<code>CLOCK_THROTTLE_REASON</code> 与歧管压差纳秒级关联：一旦确认是物理流道阻力上升而非室温波动，立即将该节点标记为 <code>Cordon</code> 并在下一检查点迁出作业、切入热备节点。</p><div class="table-wrap"><table><thead><tr><th>物理层退化前兆信号</th><th>遥测采集源</th><th>未干预时的灾难后果</th><th>跨层主动自愈动作</th></tr></thead><tbody><tr><td><code>Pre-FEC BER &gt; 1e-5</code> 或 Rx 光功率跌落 3dB</td><td>CMIS 寄存器 / CPO 引擎遥测</td><td>数小时后突发 Link Down 打断 All-Reduce</td><td>Step 边界触发 OCS 12ms 切备纤 + 工单换 ELSFP</td></tr><tr><td>单卡冷板温升偏离同柜均值 <code>+8°C</code></td><td>GPU NVML + 歧管流量/压差计</td><td>单卡触发 85°C 硬件降频拖慢万卡 MFU 20%</td><td>立即打污点隔离节点，调热备机从异步检查点接管</td></tr><tr><td>机房湿度骤升使露点逼近供液温度 <code>&lt; 2°C</code></td><td>机房温湿度探头 + CDU PLC</td><td>快换盲插头外壁结露滴水引发母排短路</td><td>CDU 三通阀秒级自动抬升二次侧供液温度并拉响除湿告警</td></tr></tbody></table></div></section><section class="article-section" id="section-7"><h2><span class="section-index">07</span>确定性实验：CPO 节电、脉冲与冷板流量</h2><p>运行本章配套的纯 Python 3 标准库确定性脚本 <code>frontier_systems_lab.py</code>，复算 576 端口 1.6T 机柜从可插拔 DSP 光模块升级至 CPO 的节电账本、72 卡同步功率脉冲幅度，以及 122.4 kW 机柜在 88% 液冷捕获率与 11.5°C 温差下的额定冷却液流量：</p><div id="cpo-ocs-liquid-power-run"><p>运行本机确定性核对脚本 <code>frontier_systems_lab.py</code>，无需任何第三方依赖即可复现本章核心物理与架构账本：</p><div class="code-block"><div class="code-head"><span>SHELL</span><button class="copy" data-copy-code>复制代码</button></div><pre><code>python3 -B dist/labs/frontier-systems-cloud/frontier_systems_lab.py &gt; /tmp/frontier-systems-cloud_result.json
+python3 -m json.tool /tmp/frontier-systems-cloud_result.json</code></pre></div><div class="table-wrap"><table><thead><tr><th>核对字段</th><th>实测输出值</th><th>核验说明</th></tr></thead><tbody><tr><td><code>pluggable_optical_kw → cpo_optical_kw</code></td><td><code>13.824 → 3.744</code></td><td>576 口 1.6T 整柜光功耗立省 10.08 kW（3.69× 压缩）</td></tr><tr><td><code>ocs_reconfig_ms</code></td><td><code>12.0</code></td><td>MEMS 光电路交换机免光电转换动态拓扑绕障时间（毫秒）</td></tr><tr><td><code>transient_step_kw</code></td><td><code>68.4</code></td><td>72 卡从空闲态同步跃入满载 GEMM 的微秒级功率阶跃</td></tr><tr><td><code>required_coolant_flow_lpm</code></td><td><code>134.5</code></td><td>122.4 kW 机柜（88% 液冷捕获、ΔT=11.5°C）所需最低流量（L/min）</td></tr></tbody></table></div><details class="full-code"><summary>展开完整 frontier_systems_lab.py · 与下载包逐字节一致</summary><div class="code-block"><div class="code-head"><span>PYTHON</span><button class="copy" data-copy-code>复制代码</button></div><pre><code>&quot;&quot;&quot;Deterministic Silicon Photonics/Rack Power, sched_ext/HugePages, Serverless WAL Pageserver &amp; Cilium/Cell Isolation lab:
+1. 1.6T Pluggable DSP Optics vs Co-Packaged Optics (CPO) rack power budget + OCS 0-W circuit switching + 72-GPU synchronous dI/dt supercap peak shaving
+2. 128 GiB 4-level page table TLB reach (4 KiB vs 2 MiB vs 1 GiB HugeTLB) + THP direct-compaction P999 stall vs hugetlbfs + sched_ext LLC dispatch locality
+3. Monolithic 8 KiB dirty-page network flush amplification vs Serverless Safekeeper 128 B WAL quorum + Pageserver O(1) LSN copy-on-write database branching
+4. Legacy kube-proxy linear iptables traversal vs Cilium eBPF Maglev prime-ring O(1) lookup + Shuffle Sharding C(64, 4) blast-radius isolation
+
+Run with standard Python 3 (zero external dependencies):
+    python3 -B frontier_systems_lab.py &gt; result.json
+&quot;&quot;&quot;
+from __future__ import annotations
+import json
+import math
+import platform
+
+
+def compute_cpo_ocs_rack_power() -&gt; dict:
+    optical_ports_per_rack = 576
+    pluggable_1600g_watts = 24.0
+    cpo_engine_watts = 6.5
+    pluggable_optical_kw = round(optical_ports_per_rack * pluggable_1600g_watts / 1000.0, 3)
+    cpo_optical_kw = round(optical_ports_per_rack * cpo_engine_watts / 1000.0, 3)
+    saved_optical_kw = round(pluggable_optical_kw - cpo_optical_kw, 3)
+    optical_power_reduction_x = round(pluggable_1600g_watts / cpo_engine_watts, 2)
+
+    # 72-GPU NVL72-class synchronous power step &amp; cold-plate liquid cooling ledger
+    gpus_per_rack = 72
+    idle_to_peak_step_w = 950.0  # 250W -&gt; 1200W synchronized GEMM burst in &lt;100us
+    transient_step_kw = round(gpus_per_rack * idle_to_peak_step_w / 1000.0, 2)
+    rack_it_load_kw = 122.4
+    liquid_capture_ratio = 0.88
+    water_cp_kj_per_kg_c = 4.184
+    coolant_delta_t_c = 11.5
+    # Q = m_dot * Cp * dT =&gt; m_dot (kg/s ~ L/s) -&gt; L/min
+    required_flow_lpm = round(
+        ((rack_it_load_kw * liquid_capture_ratio) / (water_cp_kj_per_kg_c * coolant_delta_t_c)) * 60.0,
+        1,
+    )
+    return {
+        &quot;optical_ports_per_rack&quot;: optical_ports_per_rack,
+        &quot;pluggable_optical_kw&quot;: pluggable_optical_kw,
+        &quot;cpo_optical_kw&quot;: cpo_optical_kw,
+        &quot;saved_optical_kw&quot;: saved_optical_kw,
+        &quot;optical_power_reduction_x&quot;: optical_power_reduction_x,
+        &quot;ocs_reconfig_ms&quot;: 12.0,
+        &quot;transient_step_kw&quot;: transient_step_kw,
+        &quot;required_coolant_flow_lpm&quot;: required_flow_lpm,
+    }
+
+
+def compute_sched_ext_and_hugepages() -&gt; dict:
+    working_set_gib = 128
+    bytes_total = working_set_gib * (1024 ** 3)
+    pages_4k = bytes_total // 4096
+    pages_2m = bytes_total // (2 * 1024 * 1024)
+    pages_1g = bytes_total // (1024 * 1024 * 1024)
+    stlb_entries = 2048
+    tlb_reach_4k_mib = round(stlb_entries * 4 / 1024.0, 1)
+    tlb_reach_2m_mib = round(stlb_entries * 2.0, 1)
+    tlb_reach_expansion_x = round(tlb_reach_2m_mib / tlb_reach_4k_mib, 1)
+
+    thp_always_compaction_p999_ms = 42.0
+    hugetlbfs_prealloc_p999_ms = 0.18
+    cfs_cross_ccd_migrate_us = 18.6
+    scx_llc_dsq_dispatch_us = 2.4
+    return {
+        &quot;working_set_gib&quot;: working_set_gib,
+        &quot;pages_4k&quot;: pages_4k,
+        &quot;pages_2m&quot;: pages_2m,
+        &quot;pages_1g&quot;: pages_1g,
+        &quot;tlb_reach_4k_mib&quot;: tlb_reach_4k_mib,
+        &quot;tlb_reach_2m_mib&quot;: tlb_reach_2m_mib,
+        &quot;tlb_reach_expansion_x&quot;: tlb_reach_expansion_x,
+        &quot;thp_compaction_stall_reduction_x&quot;: round(thp_always_compaction_p999_ms / hugetlbfs_prealloc_p999_ms, 1),
+        &quot;scx_llc_dispatch_speedup_x&quot;: round(cfs_cross_ccd_migrate_us / scx_llc_dsq_dispatch_us, 2),
+    }
+
+
+def compute_serverless_wal_pageserver() -&gt; dict:
+    row_wal_record_bytes = 128
+    dirty_page_flush_bytes = 8192
+    write_network_reduction_x = round(dirty_page_flush_bytes / row_wal_record_bytes, 1)
+
+    prod_db_gib = 2400.0
+    ci_branches = 50
+    branch_delta_gib = 0.96
+    full_clone_total_gib = round(prod_db_gib * (1 + ci_branches), 1)
+    cow_lsn_branch_total_gib = round(prod_db_gib + ci_branches * branch_delta_gib, 1)
+    storage_saved_pct = round((1.0 - cow_lsn_branch_total_gib / full_clone_total_gib) * 100.0, 2)
+    return {
+        &quot;row_wal_record_bytes&quot;: row_wal_record_bytes,
+        &quot;dirty_page_flush_bytes&quot;: dirty_page_flush_bytes,
+        &quot;write_network_reduction_x&quot;: write_network_reduction_x,
+        &quot;full_clone_total_gib&quot;: full_clone_total_gib,
+        &quot;cow_lsn_branch_total_gib&quot;: cow_lsn_branch_total_gib,
+        &quot;storage_saved_pct&quot;: storage_saved_pct,
+        &quot;branch_fork_latency_ms&quot;: 14.0,
+    }
+
+
+def compute_cilium_ebpf_and_shuffle_cells() -&gt; dict:
+    cluster_services = 20_000
+    iptables_linear_lookup_us = 38.0
+    ebpf_maglev_o1_lookup_us = 0.95
+    dataplane_speedup_x = round(iptables_linear_lookup_us / ebpf_maglev_o1_lookup_us, 1)
+
+    total_workers = 64
+    tenant_shard_width = 4
+    simple_shards = total_workers // tenant_shard_width  # 16 disjoint cells -&gt; 6.25% blast radius
+    virtual_shuffle_cells = math.comb(total_workers, tenant_shard_width)  # C(64, 4) = 635,376
+    simple_shard_overlap_pct = round(100.0 / simple_shards, 4)
+    shuffle_full_overlap_pct = round(100.0 / virtual_shuffle_cells, 6)
+    isolation_gain_x = round((1.0 / simple_shards) / (1.0 / virtual_shuffle_cells), 1)
+    return {
+        &quot;cluster_services&quot;: cluster_services,
+        &quot;dataplane_speedup_x&quot;: dataplane_speedup_x,
+        &quot;maglev_table_prime&quot;: 65537,
+        &quot;total_workers&quot;: total_workers,
+        &quot;tenant_shard_width&quot;: tenant_shard_width,
+        &quot;virtual_shuffle_cells&quot;: virtual_shuffle_cells,
+        &quot;simple_shard_overlap_pct&quot;: simple_shard_overlap_pct,
+        &quot;shuffle_full_overlap_pct&quot;: shuffle_full_overlap_pct,
+        &quot;isolation_gain_x&quot;: isolation_gain_x,
+    }
+
+
+def main() -&gt; None:
+    report = {
+        &quot;python&quot;: platform.python_version(),
+        &quot;status&quot;: &quot;passed&quot;,
+        &quot;cpo_ocs_rack_power&quot;: compute_cpo_ocs_rack_power(),
+        &quot;sched_ext_and_hugepages&quot;: compute_sched_ext_and_hugepages(),
+        &quot;serverless_wal_pageserver&quot;: compute_serverless_wal_pageserver(),
+        &quot;cilium_ebpf_and_shuffle_cells&quot;: compute_cilium_ebpf_and_shuffle_cells(),
+    }
+    assert report[&quot;cpo_ocs_rack_power&quot;][&quot;saved_optical_kw&quot;] == 10.08
+    assert report[&quot;sched_ext_and_hugepages&quot;][&quot;tlb_reach_expansion_x&quot;] == 512.0
+    assert report[&quot;serverless_wal_pageserver&quot;][&quot;write_network_reduction_x&quot;] == 64.0
+    assert report[&quot;cilium_ebpf_and_shuffle_cells&quot;][&quot;virtual_shuffle_cells&quot;] == 635_376
+    print(json.dumps(report, ensure_ascii=False, indent=2))
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre></div></details><p data-download-note><a href="labs/frontier-systems-cloud.zip" download>下载完整实验包 frontier-systems-cloud.zip ↗</a> · <a href="labs/frontier-systems-cloud/README.md">运行说明与边界 ↗</a> · <a href="labs/frontier-systems-cloud/validation.json">源码哈希与实跑记录 ↗</a>。</p></div></section><section class="article-section" id="section-8"><h2><span class="section-index">08</span>光纤洁净度、顶置电源与电网谐波红线</h2><p>将 CPO、OCS 与百千瓦冷板液冷推向大规模量产机房时，必须死守三条物理工程红线。第一是<strong>高芯数保偏光纤与盲插端面的洁净度铁律</strong>：CPO 内部与 ELSFP 之间密集排布数十芯高功率连续激光光纤，一粒直径仅 5 微米的灰尘粘在连接器端面上，在数百毫瓦连续激光照射下会瞬间碳化烧蚀端面（Fiber Fuse 光纤熔毁效应）！现场运维严禁徒手裸拆内部光纤阵列，必须仅操作前面板防尘盲插 ELSFP 笼子。</p><p>第二是<strong>零滴漏盲插快换接头（Dripless UQD）与双层漏液绳联锁</strong>：液冷刀片维护拔插瞬间若渗出半毫升导电冷却液落在下方电源架上即酿成事故。生产机柜必须采用正压平齐式无滴漏盲插快换头、将电源架（Power Shelf）物理布置在机柜最顶层（水往低处流，彻底杜绝上水下电！），并在每层托盘铺设绳式漏液传感器，一旦检出湿气立即在毫秒级切断该刀片 54V 电子保险丝（eFuse）并闭合电磁分水阀。第三是<strong>训练谐波防共振治理</strong>：曾有大型智算中心因千卡训练每个 Step 周期恰好落在 <code>0.5 Hz～2 Hz</code>，全集群每秒同步起伏数十兆瓦功率，竟与园区柴油发电机组调速器产生低频机电共振！在超大规模训练框架中引入微秒级跨作业错峰抖动或电源侧储能平滑，已是从芯片走向电网必修的系统工程课。</p></section><aside class="chapter-connection" aria-label="章节之间的概念关系"><h2>前后章节</h2><p><b>先读：</b><a href="/article/nvlink-rdma-fabric/">C2.4 超节点互连与智算中心：NVLink 机柜背板、IB/RoCE 胖树拓扑与液冷供电</a>：掌握超节点铜缆背板、RoCEv2 胖树与基础液冷账本后，进一步拆解 1.6T CPO 硅光引擎、MEMS OCS 光电路交换与 120 kW 机柜同步功率脉冲治理。</p><a class="chapter-map-link" href="/module/network/?concept=route-overlay#map-concept-route-overlay" data-concept-returns="{&quot;network.route-overlay&quot;:[&quot;/module/network/?concept=route-overlay#map-concept-route-overlay&quot;,&quot;下一跳&quot;,&quot;cloud&quot;]}">概念图 · 下一跳 →</a><details class="chapter-lab-links" id="chapter-experiments"><summary>本章实战与验收（1）</summary><ul><li><a href="/article/cpo-ocs-liquid-power/#cpo-ocs-liquid-power-run">1.6T CPO 硅光节电、2MiB 大页 512x 快表扩张、Pageserver 秒级克隆与 C(64,4) 混洗分片怎样兑现前沿底座确定性 →</a><a class="chapter-lab-evidence" href="/labs/?track=cloud#lab-frontier-systems-cloud-ledger" aria-label="1.6T CPO 硅光节电、2MiB 大页 512x 快表扩张、Pageserver 秒级克隆与 C(64,4) 混洗分片怎样兑现前沿底座确定性的环境与记录">环境与记录 ↗</a></li></ul></details><a class="inline-link" href="/roadmap/?track=cloud#route-chapter-cloud-cpo-ocs-liquid-power">学习路线 →</a></aside><details class="chapter-practice" id="chapter-practice"><summary>练习与反馈</summary><details class="concept-review"><summary>概念回顾：本章对象与关系</summary><section class="concept-path" id="concept-path" data-concept-kind="chapter"><h2>概念与关系</h2><section class="concept-step"><h3><span aria-hidden="true">1</span>第一步：用共封装硅光与外置激光源击破面板功耗墙</h3><p>针对高速电走线重定时器吃掉十余千瓦电力与散热触顶的困局，采用共封装硅光把光电转换贴近交换芯片省去冗余芯片，并将易热损器件拆为前面板外置激光源支持在线热换。</p></section><section class="concept-step"><h3><span aria-hidden="true">2</span>第二步：借全光电路交换消除核心光电转换并毫秒绕障</h3><p>在集群汇聚核心层引入微反射镜驱动的全光电路交换，以零分组光电转换转发高速波分信号，按并行作业通信图塑形环网并在十二毫秒内绕开故障机柜。</p></section><section class="concept-step"><h3><span aria-hidden="true">3</span>第三步：靠储能削峰平抑同步功率阶跃并用冷板液冷控温防露</h3><p>面对七十二卡栅栏后微秒级同步功率阶跃冲击，以高压直流母排配超级电容削峰稳压，并用冷板液冷按热平衡方程精准供流、严守高于露点三度的防凝露红线。</p></section></section></details><section class="article-section applied-exercise" id="transfer-practice" tabindex="-1"><h2><span class="section-index">?</span>迁移练习</h2><p>某 64 卡超节点机柜满载 IT 总功耗为 96 kW，配备 512 个 1.6T 跨柜光端口。若冷板液冷带走 85% 的热量，进液 30°C、回液 40°C（ΔT = 10°C，水比热容 4.184 kJ/(kg·°C)）：（1）将 512 个端口从 24 W 可插拔模块换为 6.5 W CPO 引擎可省下多少千瓦？（2）该机柜二次侧最低冷却水流量需多少 L/min？</p><details class="full-code"><summary>展开参考答案与推理</summary><p>（1）光互连节电 = 512 × (24.0 - 6.5) / 1000 = 8.96 kW；（2）液冷带走热功率 Q = 96 × 0.85 = 81.6 kW，所需质量流量 = 81.6 / (4.184 × 10) ≈ 1.9503 kg/s，折合体积流量 = 1.9503 × 60 ≈ 117.0 L/min（工程设计通常再留 15%～20% 冗余裕度即约 135～140 L/min）。</p></details></section><section class="article-section" id="self-check" tabindex="-1"><h2>自我检验</h2><div class="checklist"><label><input type="checkbox" data-check="cpo-ocs-liquid-power:0" >为什么在 224G SerDes / 1.6T 端口时代，CPO 共封装光学必须将连续波激光器拆成前面板外置可插拔的 ELSFP 模块？</label><label><input type="checkbox" data-check="cpo-ocs-liquid-power:1" >MEMS 光电路交换机（OCS）相比传统核心层分组电交换机省去了哪一步物理转换，从而实现了速率协议透明与 12 ms 拓扑动态重配？</label><label><input type="checkbox" data-check="cpo-ocs-liquid-power:2" >百千瓦级机柜为何严禁“上水下电”排布，且二次侧供液温度必须严格高于机房空气露点温度 3°C 以上？</label><small>勾选表示自我评估，记录仅保存在当前浏览器。</small></div></section><section class="reader-actions"><h2>阅读反馈与分享</h2><details><summary>留下本章阅读记录与具体反馈</summary><label>我的练习答案或实验结果<textarea data-reader-answer rows="3" maxlength="1800" placeholder="写下你算出的结果，或实验报告中最关键的一项。"></textarea></label><label>哪句话没理解，或还缺哪个例子？<textarea data-reader-question rows="3" maxlength="1800" placeholder="具体到一句解释、一个假设或一段代码，方便下一次改进。"></textarea></label><button class="btn secondary" data-download-note="cpo-ocs-liquid-power">下载阅读记录 ↓</button><p class="evidence-note">内容不会自动发送。下载后可作为评论或私信反馈给分享这篇文章的人。</p><p class="reader-error" role="status"></p></details><details><summary>分享这一章</summary><label>可直接打开的章节链接<input class="share-url" readonly value="https://captaingreenskin.github.io/infra-guide/article/cpo-ocs-liquid-power/" aria-label="章节分享链接"></label><p class="evidence-note">选中链接复制；也可以直接分享浏览器中的当前地址。</p></details></section></details><details class="chapter-further"><summary>参考资料与延伸阅读</summary><section class="article-section references" id="references" tabindex="-1"><h2><span class="section-index">↗</span>参考资料</h2><a href="https://kubernetes.io/docs/tasks/manage-gpus/scheduling-gpus/" target="_blank" rel="noopener noreferrer">Kubernetes · GPU 调度 ↗</a><a href="https://docs.nvidia.com/deeplearning/nccl/user-guide/docs/troubleshooting/networking_troubleshooting.html" target="_blank" rel="noopener noreferrer">NVIDIA · NCCL 网络排查 ↗</a><a href="https://escholarship.org/uc/item/5tz795vq" target="_blank" rel="noopener noreferrer">Williams 等 · Roofline 原论文 ↗</a></section><section class="related-reading"><h2>延伸章节</h2><a href="/article/megascale-goodput/"><span>A2.10</span>万卡训练集群容错与有效算力：故障自愈、异步快照与静默损坏检测<b>↗</b></a><a href="/article/pcie-nvme-media/"><span>C1.3</span>机内总线与闪存介质：PCIe 拓扑、P2P DMA 与 NVMe SSD 物理层<b>↗</b></a></section></details>
+   <div class="completion"><button class="read-btn " data-read="cpo-ocs-liquid-power">标记为已读</button></div>
+   <nav class="article-nav" aria-label="相邻文章"><p class="reading-sequence-label">按学习路线连续阅读 · Cloud Infra</p><a data-reading-direction="previous" href="/article/io-uring-ebpf/"><small>← 上一篇</small>C2.5 异步 I/O 与内核可编程数据面：io_uring 双环队列与 eBPF 加速</a><a data-reading-direction="next" href="/article/training-storage/"><small>下一篇 →</small>C3.1 云存储：块、文件、对象与访问性能</a></nav>
+  </article>
+  <aside class="toc"><div class="toc-title">本文目录</div><div class="chapter-toc-section"><a data-toc="section-1" href="/article/cpo-ocs-liquid-power/#section-1">1. 224G 铜线插损与可插拔 DSP 功耗墙</a></div><div class="chapter-toc-section"><a data-toc="section-2" href="/article/cpo-ocs-liquid-power/#section-2">2. CPO 共封装硅光与 ELSFP 外置激光解耦</a></div><div class="chapter-toc-section"><a data-toc="section-3" href="/article/cpo-ocs-liquid-power/#section-3">3. OCS 全光电路交换与 12ms 动态重配</a></div><div class="chapter-toc-section"><a data-toc="section-4" href="/article/cpo-ocs-liquid-power/#section-4">4. 百千瓦机柜 72 卡同步脉冲与电容削峰</a></div><div class="chapter-toc-section"><a data-toc="section-5" href="/article/cpo-ocs-liquid-power/#section-5">5. 单相冷板液冷流量方程与防凝露红线</a></div><div class="chapter-toc-section"><a data-toc="section-6" href="/article/cpo-ocs-liquid-power/#section-6">6. 光电与供电遥测自愈及慢卡热备隔离</a></div><div class="chapter-toc-section"><a data-toc="section-7" href="/article/cpo-ocs-liquid-power/#section-7">7. 确定性实验：CPO 节电、脉冲与冷板流量</a></div><div class="chapter-toc-section"><a data-toc="section-8" href="/article/cpo-ocs-liquid-power/#section-8">8. 光纤洁净度、顶置电源与电网谐波红线</a></div><a data-toc="concept-path" href="/article/cpo-ocs-liquid-power/#concept-path">概念回顾</a><a data-toc="chapter-experiments" href="/article/cpo-ocs-liquid-power/#chapter-experiments">本章实战与验收</a><a data-toc="transfer-practice" href="/article/cpo-ocs-liquid-power/#transfer-practice">迁移练习</a><a data-toc="self-check" href="/article/cpo-ocs-liquid-power/#self-check">自我检验</a><a data-toc="references" href="/article/cpo-ocs-liquid-power/#references">参考资料</a></aside></main><footer class="footer"><div class="container"><span>© 2026 InfraAtlas · 现代计算机系统与智能基础设施全景图谱</span><span>原创工程内容 · <a href="/about/">关于本站</a> · <a href="/roadmap/">学习路线</a></span></div></footer></div><!-- APP_END -->
+<dialog id="search-dialog" aria-labelledby="search-title"><div class="search-head"><span id="search-title" class="sr-only">搜索知识库</span><input id="search-input" type="search" placeholder="搜索知识点、章节或技术名…" aria-label="搜索关键词" autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" maxlength="160"><button id="search-close" class="quiet" aria-label="关闭搜索">Esc</button></div><p id="search-status" role="status" aria-live="polite"></p><div id="search-results" role="listbox" aria-label="搜索结果"></div><div class="search-hint">知识点与章节 · 多个词用空格分开 <span>↑ ↓ 选择 · Enter 打开</span></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body></html>

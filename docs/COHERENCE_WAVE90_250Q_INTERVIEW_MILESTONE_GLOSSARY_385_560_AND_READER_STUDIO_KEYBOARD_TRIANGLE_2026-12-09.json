@@ -1,0 +1,3386 @@
+{
+  "reviewed_on": "2026-12-09",
+  "base_source_commit": "e690d9cad76274d3496af1c6b711178f5af9fb63",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE89_INTERVIEW_232_GLOSSARY_370_545_MASTERY_FLASHCARD_QUIZ_KBD_AND_COPY_REVERSIBILITY_2026-12-09.json": "7f10a5a32715b713a09d43a643806af0e0ae21d531f5c3335c45374fc8ca3ba0"
+  },
+  "source_revisions": {
+    "dist/404.html": {
+      "previous_sha256": "a664b33afc50e319eed1db730ba6748a7705cbbe29ff412866b61cceb33a851c",
+      "reviewed_sha256": "46d5770afd3d0b61c8178e198e62eaa266071de9e1e5cf5e2f8b68cf6c9115b4",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/about/index.html": {
+      "previous_sha256": "837a28de7872726e82d78329b559c5fa3eccacf3329e7e9d10a3dade4558e312",
+      "reviewed_sha256": "2744fa0c733ce3f665c2e568d1ffc616979d9b30352ad9f31a65dc27fb453e0b",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "aa14bc5527b3b6631ca40ceaae85fee623f3752d3db4096096ee4413e74cafa8",
+      "reviewed_sha256": "daa41eb71da6c2809508a84ef90511ebdc985588995e0cd0a745ffb1f19bed82",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "bec4d270f1c2c21658228dc1b88940741402261870823e7580eb79aedf7bac29",
+      "reviewed_sha256": "6123eb2951b50680044b983b6edc5534b65afacec233d38491620e670634943f",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "1fcf84088b5048d1f085a5b311ba1e2092f31b69133c19cb46e76e1fc35fa056",
+      "reviewed_sha256": "b3fbd1b985eda9275fc400c4aa863ee3b68ddddd363bb6f5ef4939acce835c03",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "5ff0036049d8ba55745e1ed342155fc3bf0bd3fe7eb20f8bd4fae2aa2f77756c",
+      "reviewed_sha256": "a6d7ff130c01011f9cbf4c39c5a47e43812489f53ea11eb53a6ee8093f52de60",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "f39e7e9d21d1ce6bcd77764be28d851e6ac298e29ff431304c2eaab298342efd",
+      "reviewed_sha256": "f8698a4fbfacde19c94fd1eefeb74cd8965ed4aa56d061e39c6bbe569e05884b",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "43be0569bb40a1cdc2be6826d7748a3c99f12b2668fac3d4e88939c78734927e",
+      "reviewed_sha256": "9c318214e6bd9c537505d5e79a684d420b20a9d145b67c58805028f163de84d2",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "4aa2d23386ff5426e535d094b37ee1a4e48fff13899701cc25c8e711e7fe7db5",
+      "reviewed_sha256": "9412ea19cacc0d7a0083c9771ab602377ee19758dd3efd6311adecd006bfb4d7",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "b5c0a2df88b315e1343db3959e7997d60d09dd1a4ad045f7db00151f48e59ea4",
+      "reviewed_sha256": "66b8628a2b2eec436477af5515fbdaa7c32f95ca738cfa48c66d8ddd7e4cdcec",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "804c0a1e1f96fd96c3142b0b4a4e5f968002f564fc3df841aa0d96ee971815f5",
+      "reviewed_sha256": "b9fd2865abaa839ca8620bbfaefb1cc45d19b4b633e356787ed47a8a12310da5",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "451afdb4222bf2d5e571733110b9a37b1996ceaecf6eec823bd17a31aef1d6c8",
+      "reviewed_sha256": "464620721018b80f7a0fa8d2fb3851c775e6fbdd1d47fbd89f72e47436279912",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "1803064c5b68cde83290eec594183d32ff18c7f5eadf6978b0e0d391a74a9a43",
+      "reviewed_sha256": "bf7f42459018279c83216781c368744c5f83f172f46b9cbcf706e0deafa04a94",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "941cafdbe7e2ebbe528bc17a6c1ce5ada551a082450c658567bcd421d0ee7c21",
+      "reviewed_sha256": "f31f0676afea3cce6b1ec14997de6c1a2ac1725fe3658ab4e5d9a0cad1d40405",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "6a3b328a397e4dcc0653c8b992348c39968ea81b5ae3e3a957818ceb453b772f",
+      "reviewed_sha256": "9bd7199c2876fba91afd73263c566736cdea1d3ad44d84b081119abd2f3a8d58",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "c41b6abfbd63b5cb3848a909a4652e6ac8bf1204a2016f07e7018c783c3e3f45",
+      "reviewed_sha256": "4f5c556d39992e99140fc316b07bc99aa80179f89097d280beafd57cb8db17b4",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "e9546aa63789a52b1095047e2bfa3752e47a601ebc651f44ab8a3416b95fbf7a",
+      "reviewed_sha256": "a7ff87e5270b52e2ccd981315a525b50fd9100eb2d00f31f0544ae387b70215c",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "262fb983e7f7a01103c5a96b78026346dbb03b38ee167ee06f929a313a6816ed",
+      "reviewed_sha256": "c35027baf8926f2e1adc9a80fa48f625b332c47267c05cf8d874c909e54abd4e",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "e19aa220fdb64ae92dfd22c922bc660e0efb2dc1472181c002a07b9c14ad2ff4",
+      "reviewed_sha256": "e4e1b6c3b4391e1546a5cbe0b06f435e3c1609308cfc54134519935c7b5a2356",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "9808e8c6e8974a2387061bced696df343c881590b75f5c222a0fc55a96298a84",
+      "reviewed_sha256": "5f3110dcc423f46926fd6d47695b1d9c4c6b1f9a644ea87750728aec57460371",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "4dbe02a668ab377664fd28a42313efb1134b4845443cff88fdc53d4aab17fb1d",
+      "reviewed_sha256": "ef9362aa401c2af87f932af79161e9242324507d5934a4c6e09a0db199b7bbf6",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "e62f10ced7cb14f3d351fd2efefc576a698e6b38d8d261704320f99528babde5",
+      "reviewed_sha256": "2870cf5406c9381bccd6f59e95b3a13e805f4db976de13eb89a23ae5aa69b5f9",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "c02f3cdd889e9d4ee1d896a0ac402f47b29f35139c7a9c9935af9883d6e4c482",
+      "reviewed_sha256": "9cc7ef3347caf1f6a5948480dcb597eb36692763589242595a703c2d8d7b1683",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "730974bd5f492ffdb8d1d3496ea79bc97c01605da4d2ae0bef77bd1498594acf",
+      "reviewed_sha256": "a990c07f55ac7d6ec1343ba311e62a651e760053554c3a61b97ec21991170f46",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "db274b3fff539f5ed117566a08951f06c2f5ce5e94413a9ef09e7a7e5eaad344",
+      "reviewed_sha256": "f3a19e6c2fc63b68f3acb96a08c17f5ab96c981782792b691f3fab65996d4baf",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "fc14229225963265ed0603097ea747dbd3316ec3252f5cc8bce99b8fce1e7533",
+      "reviewed_sha256": "56b096518713f4a40164ea7a8016e3a38b70cc03e7b13436e4452dbc5b36ea01",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "cfabdca5c96e8b71a5ba7185f3a144ad2f0166727715858f53d354f12b772708",
+      "reviewed_sha256": "a351610afefc464a75eb0b93bb736b4445371c2300e0c2d9ea90854fb6206b08",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "474a3cc257d9f7f7d1c4eb3fdb3250e8061d183eab625f06f9732bea70d670e5",
+      "reviewed_sha256": "58331f1aadf5f4e4a71002fb527447526457d0fa5789056b1b8aa9623791f022",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "6620674f0f03bb235fd35f6cd924f80f864a568b5859fb7665274c09256aa999",
+      "reviewed_sha256": "781a842bb36332c286a62c60acf886d4f718174fc6ccf923289bb8bfd4afb9a6",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "c45ee980d6a1e090ad95838a2b1150b8f67b202f0a07d9aa549fa7f80d87ea21",
+      "reviewed_sha256": "ec31d33ea3b5b6f75338296af7877f35d926bc04b3c71e808cb3fed17f038877",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "419b218321f742d37628713964a0de266aaf63f8e3ddce9eeb9cdfe91010cc02",
+      "reviewed_sha256": "9d7fabfe7945191275a0b7d28c6df797eb091ca843060de065f93c2f3ff06964",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "56ae5dafb96d20e895740394e9910152d3d5d970704804cbfdc84ca85ab266ae",
+      "reviewed_sha256": "063592042c1bdabcc0d0c19b428811abdba41b8de33b039a21f6a2bc38de6b43",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "1b3e92d2e6fd86c274830e614bc5dd9e7008b9234ae88ba0115ac0cf0f390948",
+      "reviewed_sha256": "69b1a1a49eb79a40b67d706960cdf3b00e03d40fac91848d485d0eb63ac88768",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "3ed7fc113c017d412c2211723f435c84286a5f5b48b245769a4a0698a7d3093c",
+      "reviewed_sha256": "020373061cc2392627ad8bd1fe6d37ab25514d0e257e75cd8572d6a17d35b726",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "ca4d446a12bb3204f9fee5baed6f6c9d9e9c0eb362dc5bc0b106e5f01e642ee5",
+      "reviewed_sha256": "efacc75cd227cd79f0788c8099dc98227595b3fcb55418003fda429fcde61de0",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "d46c7edc8e7e66caf3a203e4bf2325d1481ee575cc825d037fd11c4bf16b5ffe",
+      "reviewed_sha256": "604063738ed63b697e409271b94655da763e1b39922d7ce59ba7faf76065f8ba",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "fa4eb4ac6fd974969fd851aa0413daf8a1498dceb6b7a5909ffb56a73f03ad3f",
+      "reviewed_sha256": "331120e82e1e822ce7527e138ff98f65f2e0783af07b67a5ca3bed1bd7ea6be6",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "f63e8d28173480a230b9d80f281590179f2026f7cfb67ea15dcda5cf482d3d69",
+      "reviewed_sha256": "a8c82003cc37608a2dbeef5a60dce8174244b8a8a0e458775dee666a672b3d29",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "308bbfe9bd8485237ee45130dfdf87275a4e1221e31d83e1d2a3552b1f77dd02",
+      "reviewed_sha256": "40dbea5fbc468424948b3d82a6d6f2457d230f483f160af96c852e9b620c03d2",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "4ea963a0136c46985d82115d0742060a9baa02d10f06b8ba17904f6c8431be7a",
+      "reviewed_sha256": "37464cfcb7b673551506b559e7547b36c3d1e90217dbfe3bac15e19c58f3a0cb",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "b465d8f4dc06838abc6f92050e005d8f64e776cf9c3b3fcb7aa92a2a6ccadf4a",
+      "reviewed_sha256": "2cfcc3dab5e6073e79c391562e5dcb3517c7f4135fa1fd1c57dd4beb1acb1ce7",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "e373cac382e7887136abc63a5cb9b03b93b3c7d3dd1fabe6a84d2bf9f0ad0760",
+      "reviewed_sha256": "3edaa3dd0cbaf95986ed6d9f84a66e346709f66a08e6e7187d60dacac424e940",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "8533c53815674031b73270cae7552e1dd290e7041c4f4e431b505398ced70156",
+      "reviewed_sha256": "53384601b358a0b70276f1ee9601806721be56949f1e5571357a9a61c78803d6",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "53efb6103527928d99ba2a9ebc39623066f6f01b388b166296a5ef7230395f55",
+      "reviewed_sha256": "5fc3e122bc2255979dbead7bd1a146bfb05d7b6c7e4f9cb5092894dbdbfe7fc0",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "5a6c5fff13e2bd30687c430d161711b79fcb7b099a56278dc4a29545556850a2",
+      "reviewed_sha256": "4d393517a41f65d01cd734ca772a1673f8fe411bc8b1a8c0f843cf55e9bcbe2a",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "016756ac4a27c324be9c4f0082deadc61a6f78f8d32a0508c2a8ffd10db783be",
+      "reviewed_sha256": "beda7f99cc96b36352c17680e83fc32371eaf896f1b611c9bfa6e1887db98ace",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "3e0c5e578a63d345bdf87e4c88edd233a6b727279583667d69709dc1a455f68c",
+      "reviewed_sha256": "b07c2b09df05abec85d5ab92cb082eb9c7a7641e54748b613bddd643564d12e3",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "17aae89582418d80b7085cb459645edffa78ab881edf717d67a038008e140a41",
+      "reviewed_sha256": "0622374470b37d4649073efde064b674c5f11844eb48a2a8bbc021693c487815",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "12c740161629cc31218d38cdd6870a0300102047024106371a4980f46a22bf3f",
+      "reviewed_sha256": "475f2d251ae19f520a16437535ad612a0aa893c26dc44f0962de8fdb3755facc",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "8c522d1c92d24ea4f04ec3595f6880cd1a3e7524bd5bd3443729fae7d884fa1c",
+      "reviewed_sha256": "8db75516e9987637bbf6f03abcf39b68c63bfd4ac9cd1bd4b135c8b9b47b0442",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "abaf96a1b8f9fc659633878df8dac0311486cb1111eaffd316d3f8e653833fec",
+      "reviewed_sha256": "c2e950c3c476e391b663e419fbd46222606dd4dcfcf77452f9c9a6ab1da44df1",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "46f4ef14db65615de6e78861b59519e86ae4b199214c38b4b04726e110e65c47",
+      "reviewed_sha256": "88b85412c9e0bb0d0cbd4ab7dc6d8558cac7eaa3cf65890e440058db51894b05",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "287997f00198cb6f0a53cdc26fd97e2d497f612c922f1efcdf00f771e9953060",
+      "reviewed_sha256": "428c29841a6994683f7a163bdd33904acdcddc73812a7048a2e30e355d48d1bf",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "237f580c556637a3b709fb377b639f8d52baa07cef5822ba6d25bd323c29eee3",
+      "reviewed_sha256": "743c93f252591ee77785b8b8c36a24dca26c0811b208a2ce2feef3cd720ce57a",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "67aeb8f2f9ebda4988a9a8d5ddb52d1c233cbf3f311aff2737736c95b807d140",
+      "reviewed_sha256": "e85945569bbff4bf8a040e5be979c66a08f1682849ec8b11da5d8bdee54b1cf9",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "8319f9d629df4ab8692649931d1b2261e1cef0bc7b9e80ddc514f1b5fc044a98",
+      "reviewed_sha256": "55f9238b5831cb51b31e83535696343a7a67c2e640da977d0ed21267ee262c86",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "6b8a6b74a4e868f15a1caf860ce3e0868e6fd87296960127b3463c617ebb9328",
+      "reviewed_sha256": "7f629d936a39020fae1ea8e61150467e1cc7009fb23cf951550dae7a662a883d",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "2a0c4803509e7269b4001142b2cb7f0764f93ee004fd1eb13665cd9cdd12ea2a",
+      "reviewed_sha256": "4b5e9d597308e3f2ffa8d891e3be7d2c2be9cadcd9b9c05c2bd9734be0700de6",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "d8a2bc0f6f0c1455d218dc0c437b9cb783ecee4dfa624a9ddcf166d563c7312f",
+      "reviewed_sha256": "f577642d83fc6107a9b2252feadc13506a0402142434472710f6f98e3893ac97",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "72550aaab4d74e90b0e8c0addbf0e306821d96fb1488c31bbe3895550f8c1911",
+      "reviewed_sha256": "ac266423decc71b99e315c4e83ed9f792df64f62ec92c9052f131b209d94d501",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "07a76126511128c65b1222a1309af035c0c1ab1a48e8c970445c6252890693a7",
+      "reviewed_sha256": "a3b7d5f68f13057e3fbaf0e5a8cfae9c2c362e49fc95c6f36061dbba45789c64",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "116acfb853c4146a956d564c5961b64068f04e047ae320ea51d871c30f24b774",
+      "reviewed_sha256": "b85784b2e4df6206733d4af56abd7ea2d407c285e6d1253d81553833715e2260",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "845945262a159dafea0191e9a0e3b198cc3e36762c0f2980b7aaf75e5bf79d37",
+      "reviewed_sha256": "e071e86dbaefe6cc9df78cbb8892455ea60bb6e0dc44c1577798daee493a10e0",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "c94bbddabae704fe1f098bc5f1d0368d7994ff3878926d339910b0be70c94296",
+      "reviewed_sha256": "c5f99cddae8dad1b5fd79968ed732885f2322f485d76d9d00f2365f6d33267ad",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "7057769f0e393518573bd90999380265b5b944684e90b7dda343d330fcb5525b",
+      "reviewed_sha256": "ab1eef0494028f6997f411adc6c8f4762677a28bc26da83412bbf19cfa50108d",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "0b4c94c068a251c03c984eddfcb5fc10fe05a7c7fddb49032e3f4e75da7d318d",
+      "reviewed_sha256": "a4b88c3dcbc972bc8e472a7bbd42d3b01752d27d0c0da6dbb5b5b8ddaaee55cf",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "57281b37d2303fe144ce30fe6479bd0f01798176253a50adc92e933d270556ae",
+      "reviewed_sha256": "81599dfcc6659945b5953e8f5791b44f765dfcf7af45948a6c32fb12683c89b6",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "68bce50a81f7df0679fd959420e1577d2d3f31ed427fc12bc5abea13e347ae0c",
+      "reviewed_sha256": "993e9ca7359168bdbd02923b2e4d82329525e7a7df776fa33c57cec256af3a7f",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "808f8239f31f3ea1b6bb19f06e4b3f150ba914334f65a3adc80b0584aac75801",
+      "reviewed_sha256": "6575286aa5244ff00ca070c93398b82ffff85cbdf2a453c0ec671365ed677a6a",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "9d9fc1ed055017024b116a596ff168b89e1c5cdeaed1309bbe05eb9c592051bd",
+      "reviewed_sha256": "8cb39dfc15e0e2071b8649265fd31d02eefead7e2c594f6dce3c8fae352e45b0",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "726553725bd522682b6f00157dbc765e736147bf3ec0e541a1550a329ffe30e3",
+      "reviewed_sha256": "7bbef228a907439174b232eacb77bd06ae3edbbb2bddd64bbf4a31d14b0b3785",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "5ed0219b4055bad9e69aadbfa8de3d36ca7e14c04a164987fd6127092c893827",
+      "reviewed_sha256": "a2d12fab1e43139fd6418e0643d5a448ddbe32e834057e58ecaa7d958eac5fe5",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "020ed99e69ddb05c37a937cafbe93b282c793fc936fcb060ac706e0bf1d1c7dd",
+      "reviewed_sha256": "cd4cbdf83c0854d53e7861b2bfe941cc11fcd2f26d12f729e02f43d1a12d4412",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "8d7f79f740eb01acc6ab97dc661309c523a5972406a74b2294088be342865c4d",
+      "reviewed_sha256": "67b3274a96953d4702c371876eb727d7e141dbbcd6f2a9236b4bfdaf601d19a6",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "5837e834fc66d48d26f7c89a5c6d821b0d6bb25ff4133bc25c12cde8d7c62c55",
+      "reviewed_sha256": "84342a30824962d7732d9bf3f7c43308418b39d56805a3c0ce90fef199e92248",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "b19d49f116e989b54e71306f325bcd072ebc02a3a60d5e9e8993fe5ddd3fd971",
+      "reviewed_sha256": "60ee6b0c36fc9b6ae746f9d2ba2dfc56a0bdbf68e7dd91a5599d46d3bb15db7e",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "9643b0be33d90b792725d67cab2222831c72c27dca5aa25d904bcbe35aac10ad",
+      "reviewed_sha256": "d4dffe6020e6c04cdcdacf66eabda879a3e7604f8da3477ada2d722743e6868f",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "9c38550193dd2787047756095dde7e0a7d2865150d037be483ff329ab3283090",
+      "reviewed_sha256": "dec2d71f1b0ecc8f038c6ac7a5343486f66557c2712eef6a33226521775db00e",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "4bf0804103578d48a9f067a14f41dec4b59fcf4bfe6fac8f1754d7c1b492e367",
+      "reviewed_sha256": "ede0f21b35fe2929a2974bdf7ce79e66bd5566d440ce7bd2a76403afa1186fff",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "b3bfefb22f8ada061259676ea1d651729341ef10e94265c9357d9c804866d2b7",
+      "reviewed_sha256": "b721403adc9e4a063ddc44d403a234f7423b91f7a7d4b1b4e09b120bc4c6c3c1",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "871d39b1a57990a6f8d8bd99a3e5c8951b653ea31311ee59ff980e8069a445a1",
+      "reviewed_sha256": "fa14dac1ea628bb9e13f5fdf1b90e8713420e5c567fcf562440e1e20d48bbe43",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "64ac4016f4eaf3f4dd96f737ccd0d9e16aadbb4dcdfa49fdcb8238453bc5b7cd",
+      "reviewed_sha256": "47281c5d6233340cac5677a3f64d1883ffe455321f159f02bcfcc8d927025944",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "e9292038ce81771f9d23a7a3db2a93d13ecea623041e7e6133054acb32106a4f",
+      "reviewed_sha256": "ef827cd38fabb17f6d602da5b6c2abf2e312341b066be08abca6eb405fb25878",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "c3fb95753816dd020c456cea1de304128a44b640dc32f034c657f7ed09eb7327",
+      "reviewed_sha256": "9d3c1022bec0a0794c3f905c556350b00cae7aee7294af87b03a471945b51966",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "c14f42974bff82586fe8cdef7dcba31a0b86aeca53393cfab4ca9b92d90ff43a",
+      "reviewed_sha256": "5d97e77b56c167bc66c890394aae3eccef7af00f9986385615593a815eb89fc7",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "4943534d575f4acf7ca5691e8711c9e3a0111142909f8100b8170f190a12ed10",
+      "reviewed_sha256": "3b804b629449cb2fd04f4a9da9e24c29374fdc96066c82da3b5e9761e07ce447",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "a5d07973bc7648cc96e67f9a91c7adb3bc27eaba3f1f4e2bb9dd14376eb60071",
+      "reviewed_sha256": "171392ade30ca78d3c70d587c35fe49dd560ab7d31f4d936290abb911bc68527",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "59ffa4976b9687fa9d7fb8a5f6630c1a7a9c8615b8b9b638cba560fe5e539784",
+      "reviewed_sha256": "fd17e841058cc00e0e0e529816be0f27ef92ebf9f8ab792fe7b65d05095e42ee",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "519c8e81ff367a2d7b84784da833f47afa2df6e5340ccf17d28dd83665d5e99b",
+      "reviewed_sha256": "806577fc630ab824ec287a3b66602892d22e984cf81a0b0a3d75032f6057fed4",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "69df0bcc6de1c854aa02eafda4b9ac94e8aec302aa87dad97a44a4218313c1d8",
+      "reviewed_sha256": "bb638acb471eab9b169a30151e359ab06f03420a95d4c2b2f1649651d3a49f7e",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "4158b1e777b36f58267aa536617f42a05303e2fd5d104d697f042b00f51e2e9e",
+      "reviewed_sha256": "d4b58924d9b7fd3a9bca407e3519febedb7e68c6f7a9f3b2fc34906b2c02b7b5",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "1f49de0cdb8798b7548bbec655bea57557388af4b10e68e17c670f8466f53b0a",
+      "reviewed_sha256": "5389ca97cf2a228368d10fac737443c9b49b404d1d0a0a7d2f5643b34eaed4f3",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "cc912934b146968f8e3783ca3e1ba20007250845eb2eee3f7dccd37abcba5931",
+      "reviewed_sha256": "54c9ec98d468c44831f1267f097df574d3d7bd7b45e2d95ffa7d3c41bce3937d",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "ce259c7f9fda8fac884c2fceb8145dc24eadf867cdfbaaac2e022f06e5bec1f8",
+      "reviewed_sha256": "985220d4a5fc7e310c9ce4de3508abadf613529e8783232d89eeaa946095272a",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "54d8b23ae801c0590a9c9a08dc82b96cc16bf3755702821bb3e41f5d305fb027",
+      "reviewed_sha256": "2a7ec46f015940cbbd6cf0e7268e9944ae8d824ba088f3cdc85e11cecee6c2ba",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "f7e082b9fcfb0535738d4c02e834bbb92206b32b2676a17d49f9240a0effb2c7",
+      "reviewed_sha256": "f3c146d53b78170837b021c6409bee35dbe31c10dd1fcf0c5aa413d0e5bdbc52",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "09083991f8664064f48bf779e50a890d79a5cb8459aafe06bbaac63f85dbabd8",
+      "reviewed_sha256": "031c24617905d32d7e19140de0cf08ee7f37237bc48446cf867360090ac6722f",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "b3e6c58907a6b922fee40c6437b19a5cd35f0917f7f80586744f6860687cc25b",
+      "reviewed_sha256": "e73e1c73c9126eae4a660e69edf7b601f49ccf9b9f6f44e311575991523aa27f",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "cddd2640d3abcc1ad357311a41fd039f07a8a14560e962fac7c827ca086343da",
+      "reviewed_sha256": "9221674e551ce242d5ccebdc43236ec3f26b7e084a1ed49d8d10dc09539950a8",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "0394a26060078c02b2138d4db94349dbfc345828428da72eb47b45610a487e9d",
+      "reviewed_sha256": "62615be4ac0b2aff629f364dab675025b8fd5be12bd29f798d898a3cbdbb71c8",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "2506a67f20e141126dc447ea4ac6100654f9413c8008d34ddbb4bebfa6ff9ef5",
+      "reviewed_sha256": "dfdecc6663b699e45733e32b2b10cf4a69aa7c1f15bebb73304bf01712dc3b06",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/chapter-calculators.js": {
+      "previous_sha256": "c28b288a04c1387ff9a259ce22093a36794d4ea7a2c7cd1d77d0a86501a8fe04",
+      "reviewed_sha256": "e475278a7bafa6fcee97de840e3271849973a6f16f2c0a2fc09e0de5de496585",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/collection-workbench.js": {
+      "previous_sha256": "19be4cfdf065d8b83cb548465d46fdcf65b634a96c52def8ed42350078318dc7",
+      "reviewed_sha256": "af3917bd0a68701199741ca9c139ef7c1ec40ac9c3b4b1d87f520236f81e1866",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/courses/player.js": {
+      "previous_sha256": "5556d583f1a43280ddf1a0e2643e9cbd19ef96248b178654a8ca742621853147",
+      "reviewed_sha256": "78482e881ed7dda7dc7cf16a7766281192d6fd7fe1235dc2362edce051b3cc73",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/glossary-data.js": {
+      "previous_sha256": "ddb367d4088d7a85c8e3187a9e34c2457b64258053ab27bc5f7f0fcdb6f3c935",
+      "reviewed_sha256": "4f738aaab90c079d66d5fa35e8eead1529d439b99748cdc6b01054b250e5e7ca",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/i18n-en-ui.js": {
+      "previous_sha256": "519c6527c7b940eb6ac4b6641cc767710727ba8dded358377804004eeeebf1d1",
+      "reviewed_sha256": "06dd5bee8c15b305528c4a8f171fbd8ccc59ac09b729a4dfd04c83d4fb7087bc",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/index.html": {
+      "previous_sha256": "cf292eaf5abce52aa2e7c2270cc982d8d66b96860c4464e578e7fb67239ceac9",
+      "reviewed_sha256": "b718e2eb673d76dd156606e9e0147ee4d152cd1f3b91bbe7510b10beb39bd253",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/interview-bank-data.js": {
+      "previous_sha256": "ccb7b3335d0f03787fcb48c41e776e794aad30c98cf70e17fb0669a6ff2dddcc",
+      "reviewed_sha256": "cecfb0526a3d5c630d474a8283a5fbf52a90f0ff35e5e5aa93d562da2254e5ce",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "c4692fea1459dd9d05191d43907a66f36935f5be0b68cf1a76f9d8bbec2b5bf4",
+      "reviewed_sha256": "ef0b7b6eb96655882679e4cf25eebe5a2758ada2dc9c3e212b13c3cb22c47ade",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "92b6df62317f0fbde503c65a809132127762337473766ff5f69ecac2572de88e",
+      "reviewed_sha256": "05b42166ecc72db432c5d0b5151ddb43c2038e679dd032161a3dad02829748b3",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "3aa7a65e0ca00acd9777ce97cc3393bdb759c8c54d47b7b63cc5e51672cf8a7f",
+      "reviewed_sha256": "32f547fd59787a03f3c775f6a00f4380ec1e830a6e2e4ac9536387e200a5cd56",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "fc84c5c11ce8d6412818927654743ab617faf6c383fe33fbbf10ff24fc2b72fa",
+      "reviewed_sha256": "cb144acf7df6e0b61087c200337b1c1bbae046b6583413963033b4ae7526f076",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "ffcff8149d049458e28c78e10e898b80dd889ae11b702c517f59729ed4288552",
+      "reviewed_sha256": "171c68d97f5787fe2baa4370c670291ae01a60cd1007c8763d1b47864ecbabe6",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "f2e6020258af6a68dae80ef6c6003d758dfe87ed8fa6e0a288e01648ea1168a7",
+      "reviewed_sha256": "444684ee52adcf74081623b83628b101900dc5fd8c3e1bc67de8b3d65cc6c9eb",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "b41c45c0914ac1ba97039d41a58b6aa9e9ec2a5e324c863df453b1bff958ef07",
+      "reviewed_sha256": "63a830e8853d882aece6105bc1cf396b0c9332af5cb1d49daecb905582469738",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "92afcb6a3b8a0a63441bd37a767149195e7581999e52ecc2367ecd58be94c726",
+      "reviewed_sha256": "1d56fb15747ca5ef3f45a6f3a6cf19fe60c52db60ea298174e5339b7e85d36b8",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "b953657c402cbcdcd16a8bd6a1c736eeea11740568cbaeed59c327eb8a7ab620",
+      "reviewed_sha256": "60db5d4427fc55bc74a4b863089720f9b7437d5d14af5a87d07e7a01e7ba0b8c",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "ba402e0aac35361b69582d22b0546e791e1144fd834743701afe0901d4ccf470",
+      "reviewed_sha256": "4797bc9a6cb50b8668293e67742c907965d97fce0447c95edfb69fc777dc6fb5",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "ddf07221d3bf4504bd944787601d6ddbd3fa5dfbf5b2cf1c8a291e359dffbe19",
+      "reviewed_sha256": "e335f30e554fb944831a35fd0a3263eb59c5d6fde1947a559ba3c66b1fdf510c",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "5388b25135059dbc185539d157418ad6c8f50a71235efc7af4a14bc482608b47",
+      "reviewed_sha256": "32ccc0227cf3f9baf54527ae950cd7d80d8ba4f8b083cc0305156ddbb6fb84e8",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "94d9bc3f7cfc6b4c9aaacf2636a706e6d420909949a2b09f6694a8d176d22b1b",
+      "reviewed_sha256": "096134895239d2123ab899ae102de3085fc038e028cee09be59c84d6f95aa621",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "f058639cb642dc6d4acd77dd2500669691e722e47248f81075a5b6953af3f08a",
+      "reviewed_sha256": "7a196b6d710fe888e9ea066292c3b3741f0ef48bbeb60c6db6e463e345def425",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "252db3607f2b2b24a296ec1d817aefa0792f3078192e75ab6e993d508755b1aa",
+      "reviewed_sha256": "7bebeb5a416a02906e18deea1460a3162a02db17a67f5b461ab64125c9d539b8",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "c320b8b0e17c8e102acbc3b39dcba01f5e950ab781d1478be967c7b2fc328b97",
+      "reviewed_sha256": "f339175a4b5082b0d3e6890eadfb97191081841b638b56fc7227c60c71191aeb",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "bddc6162bfc6a8ac7eb1d367e208492ddb0cb02471bcd92822466b81358b4f99",
+      "reviewed_sha256": "3936b476f23813223d59d85358245f0ccb9a1d4c214d6888dc4205de0a86cbc0",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "a83fea41374a846955caf4f52a07ed4a4d81637a6d5f93d5efc4b56edec3240a",
+      "reviewed_sha256": "c1c9cdaf77a4e686804d6e31877173d0737e67055e8ab351d8d065604ab64b02",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "9e180c67b41127c2175da69126a66a98e8c2a383af49231cc5e134d402d7e80e",
+      "reviewed_sha256": "3c420a99f5793db168f0e58221b381335f9f57163ddd1fd940bc10e4700ebdc5",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "83724f4a3fb7d1daa34ed678e3806b52b44344b05c9ff2a051a86a0ed6798175",
+      "reviewed_sha256": "0f5566b8d9b75d3baf943fc90325ea7e27afc4b12f8f58536f8e2ddd230011c9",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "9b3c61600477e56fdeea7bc61be0de5b5c397f722e5af78c7a08ab44a22396b4",
+      "reviewed_sha256": "25aca7f5c5b0644701393480264cfbc83e6a5153d47899926954e8b121c152a1",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "29a7c6792dd458e4f6834d7ae3ca035de562020378cff987921fc9c3a36837c3",
+      "reviewed_sha256": "f0d8649b328a7e6b57c9bb089089b5efb629d55b79e02f100d3f1ec44c5e5819",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "3f2b66ade50be190ec6c530e6bcb17d8f14acafdc7fff0e39c9cec59a8e84c88",
+      "reviewed_sha256": "516b3f9f09ca7596c88ef37da4770f8458dc8852eff4d75845ed1e382ad328e4",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "de2ec131d667ab4d21cc230435b5f8c8edf75c7f52293fa5dbd775916b01a0d2",
+      "reviewed_sha256": "1e4eda416f3023173c11c95cd0500e0c76e799c18e04970d1b6ba23e00863fd3",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "58d6c1c5e7e5a8450b96de8cb99fa6f4878e935a0ae8f579bc93ee4dabf32a16",
+      "reviewed_sha256": "8c54370b6c6ee56616e329d6b260cf51b33f14b1b5d1c59beecee1add095803a",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "d1dc67665717e8a8a90fe87e4e863ed3da02cd7bae907113e599f89d77f718cc",
+      "reviewed_sha256": "2a818007735a8a51781e73361f70e93a9048f17a97058a8c0fa2a5bfd9f04812",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "04b5a13291be0f7a0f1a1ad308415c399bcddc3001f0bdd780f93722fffcb906",
+      "reviewed_sha256": "fc71253c200cc2d17fd2e31384af3943dd6dac0c5d990a796246a5ecf0e7aeae",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "88a7155a7b80b048455b8c4b6664f18b31c350f60f08be67013b5740f2f0e27e",
+      "reviewed_sha256": "37817d1867e148b87703d4a7c79d740bce8cdf49129ce82abe5ffb89fade4b4e",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "d7be5ff21fb76a4079a13e092de8a67d82f1b730d7e9fac52179215509c5b352",
+      "reviewed_sha256": "1a76e7ca6dd82e47c89a487b95dd11bfcf98c6be3a976a7b7a1536074969c424",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "924b00d02e8d7c8d7761e4e26dc93b5238868a502db13d02a21529811304ce38",
+      "reviewed_sha256": "491b36e6fdbed2d5c0831ed774708aeeddb085e557d1e8e725e03d28459e793f",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "a0f0b758cfc6dd8f3650b2929bb53d2d43f76d699e0ab78066bd6d9a015bbdc5",
+      "reviewed_sha256": "3ec903ef5884f3c24af05f1e873279f95ef9878da048a12b46c9dfe0daf05d23",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "f1ccefa053d5140848de853a85a60549f2ead5a3c8af1a05674693222a04c605",
+      "reviewed_sha256": "e3f4e6ea85354918550701450e8e7b6767a7207133a099828a3574deac723a1b",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "6c98f363f38e0cb1271e11ab25c43a3337e7a3c84f4ceb79871b4119b73d9eb6",
+      "reviewed_sha256": "61a9e44721a9fad8af090e0654a55de5bca4d79e1148eb6956bb43b2c7d0b121",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "f5ef061f5eba8dc488a8be4b37053ac458939a6a1415fa6c96698f4d03d5bf2c",
+      "reviewed_sha256": "adc1a581672558dcdadaa0cb5594abb65cf819a5a27bc9e8806547c150ef2612",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "840ec0cb45531e013fd67347b4b04fb922b3d8623f8030d56b5bce16bb4e8632",
+      "reviewed_sha256": "6c9a4a1fd7a9e8714780c68b2dab7ac7ef5b6024007067fab5cab3e113540c52",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "0cec45043f3db526b579c064f1f6ce8318e4bca8d8388786c88d58348ba9244e",
+      "reviewed_sha256": "3ca0bcf3563a2ecd218206ddaa8ff39ff2837998668f03c90fd1fd08ae8863b1",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "d707b564659b9c4ba11b0491dcc5f5dc2cee2ada05579b85b6260f6dc9c48793",
+      "reviewed_sha256": "0b179dc192cdc414fdef7bef4658d5eb47b9e99f67f02cee6428e5cdf5a4997f",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "b6fce60ce30bda659939a5e76ecc78e362e391d3b4e823dce228417e7e6a6ae3",
+      "reviewed_sha256": "b9c1f8cdb43ad680e1f04bfd7c5313e156a8de893c85cffb47c349d2f7b0b07b",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "4a7a085f295f1e6666b8b7107890a03ec9a6fcfad4f067c4de94de378273e28a",
+      "reviewed_sha256": "5921b172d6dd4223f9f1c032cab9d88311640094112b19967681826850a8afc4",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "5e51411ed6bfd501372634f3c6183c360b065e03807f053bd0a3de6666e5cbc1",
+      "reviewed_sha256": "3f6d8a456acd64defbc9e868e781adfcab6614a6d9bca5efb77ea0e6752574e1",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "7b7151013d708d8b171606d9a10b2f421fb7d3f44f99b4a7c77195b06106016b",
+      "reviewed_sha256": "8c2c8ec8529401d41f784b24d5fadf934526e59c864762a0e3534afb621aaec6",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "40de040d0d6771cb3c382f57aef847b0fa949eec12b530d1420a5f252cb3b4a5",
+      "reviewed_sha256": "29a5dfce46d9d841dc8b94c3511dd5c01982b06daf532bac8171a031bcc4f5f3",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "954a25c06d78d48a69abe022e2dfd9f7c8fee5625e536d35f5560402310055e3",
+      "reviewed_sha256": "77acfe7f6fdcab544f465e291678ec600cdda80c684906204a1da8a178ccdd1e",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "548d22c195caf484f4a18a15dfe5a546c25bcfe332a3ff16a89a537889558ae7",
+      "reviewed_sha256": "80201f6963a210e56da7700a0ef4ed1aefc36e3d5fd9c7ff72e16fb2846d3c38",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "scripts/check-chapter-packs-perf.cjs": {
+      "previous_sha256": "d4a5ec87b2ba11277687499b7df5f96a918be2857d8616f4c3300712dcb88e46",
+      "reviewed_sha256": "52e184e4930494e720aa89c6364d82223d7021a6d71c4e6bb637b296935e1a3f",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "scripts/render-pages.cjs": {
+      "previous_sha256": "de3c7264121863e17edac6935261acba56709e9fe5e45c18cdd97dad461b03e2",
+      "reviewed_sha256": "859f2f082f8b2a5673411bc3a6c4a5fdc433d6c82c3d33c602ea6b948c54ce5e",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "src/chapter-companion-source.json": {
+      "previous_sha256": "49cc5e5ca4acdc59b024825d5818c5c68bc378f2ecab5a2e575214eef0e98877",
+      "reviewed_sha256": "4b2c12eed722999f5ada4fe8b6ff6fa522343b10de1d759761a843c4b9cd759b",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "src/course/player.js": {
+      "previous_sha256": "5556d583f1a43280ddf1a0e2643e9cbd19ef96248b178654a8ca742621853147",
+      "reviewed_sha256": "78482e881ed7dda7dc7cf16a7766281192d6fd7fe1235dc2362edce051b3cc73",
+      "scope": "Wave 90 Milestone: Historic 250-Question Bilingual Principal Interview Bank (238 sharded + 12 core across 105/105 chapters, 93/105 multi-Q depth), Bilingual Glossaries 385 ZH / 560 EN terms, and Textbook-Studio-Interview Keyboard Triangle (Reader S->Studio, Y->Copy Markdown Citation, I->Interview; Studio C->Chapter, I->Interview, Y->Copy) under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": [
+          [
+            "sched-ext-hugepages",
+            "当通用 CFS/EEVDF 配额调度在多 Chiplet 大内存机器上遭遇跨簇缓存失效时，进入 sched_ext BPF 专属队列与大页治理。"
+          ]
+        ]
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "sched-ext-hugepages",
+        "prereq": "先掌握 P0.1 Linux 进程与 CPU 配额、P0.2 虚拟内存与 OOM 账本，以及 P0.5 CPU 多级缓存与 NUMA 拓扑。",
+        "required": [
+          [
+            "cpu-cache-numa-cxl",
+            "理解多级缓存行与 NUMA 拓扑延迟后，深入四级页表 STLB 覆盖半径、2MiB/1GiB 预留大页与 Linux sched_ext 末级缓存亲和 BPF 调度。"
+          ],
+          [
+            "virtual-memory-oom",
+            "在标准 4KiB 按需缺页与 OOM 账本之上，治理透明大页（THP）同步内存规整引发的尾延迟尖峰。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cpo-ocs-liquid-power",
+        "prereq": "先掌握 C2.4 超节点互连与智算中心（NVLink 机柜背板、RoCE 胖树与液冷基础）。",
+        "required": [
+          [
+            "nvlink-rdma-fabric",
+            "掌握超节点铜缆背板、RoCEv2 胖树与基础液冷账本后，进一步拆解 1.6T CPO 硅光引擎、MEMS OCS 光电路交换与 120 kW 机柜同步功率脉冲治理。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": [
+          [
+            "serverless-wal-pageserver",
+            "对比共享无状态主从复制与新一代云原生“WAL 即数据库 + 多版本 Pageserver”存算分离架构及秒级克隆分支。"
+          ]
+        ]
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-wal-pageserver",
+        "prereq": "先掌握 C3.6 LSM-Tree 与列式存储引擎、C3.4 存储备份与时间点恢复（PITR），以及 C3.5 主从复制与故障切换。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解不可变分层归并存储结构后，拆解 Pageserver 基于 LSN 时间轴的 Image/Delta 多版本页物化引擎。"
+          ],
+          [
+            "storage-recovery",
+            "将传统全量备份加 WAL 时间点恢复演进为“日志即数据库”的无状态计算分离与 O(1) 秒级写时复制分支。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cilium-ebpf-cell-architecture",
+        "prereq": "先掌握 C4.5 Kubernetes 网络与 Service/CNI 机制，以及 C2.5 io_uring 与 eBPF 内核可编程数据面。",
+        "required": [
+          [
+            "k8s-networking",
+            "看清 Pod CNI 与 ClusterIP iptables 转发瓶颈后，升级至 Cilium eBPF connect() 原地翻译、Maglev 素数环与无 Sidecar 分层网格。"
+          ],
+          [
+            "io-uring-ebpf",
+            "将 eBPF 验证器、XDP 与套接字钩子原语落地到万级微服务负载均衡与 C(64,4) 混洗分片爆炸半径隔离。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": [
+          [
+            "cilium-ebpf-cell-architecture",
+            "跨可用区架构仍可能因控制面毒丸全局覆灭，延伸学习单元化密封架构（Cells）与组合数学混洗分片（Shuffle Sharding）。"
+          ]
+        ]
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": [
+          [
+            "mla-dualpipe-kv-pool",
+            "在跨机专家并行 All-to-All 通信瓶颈之上，引入 DualPipe 双向对称微批重叠与 MLA 低秩潜注意力协同加速。"
+          ]
+        ]
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mla-dualpipe-kv-pool",
+        "prereq": "先掌握 A1.9 FlashAttention 与 IO 复杂度、A3.8 MoE 专家路由，以及 A3.18 多租户推理网关与前缀亲和路由。",
+        "required": [
+          [
+            "flash-attention-io",
+            "在分块在线 Softmax IO 优化之上，用 MLA 低秩潜投影、矩阵吸收与解耦 RoPE 将长上下文 KV 显存再压缩 56.89 倍。"
+          ],
+          [
+            "llm-gateway-routing",
+            "将网关层前缀亲和路由下沉至跨机 RDMA 全局 DRAM/NVMe KV 记忆池，并用 DualPipe 双向流水掩盖 MoE 跨机通信。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "multimodal-computer-use-cascades",
+        "prereq": "先掌握 G13 多智能体窄契约与浏览器沙箱，以及 G7 智能体任务评估与独立产物验收。",
+        "required": [
+          [
+            "subagent-browser-harness",
+            "在单向分仓浏览器沙箱与宿主事实核验底座之上，构建无障碍树 Set-of-Mark 视觉锚定与 180 ms 界面静默防竞态屏障。"
+          ],
+          [
+            "agent-evaluation",
+            "将离线确定性评分器前移至运行时在线门禁，驱动高性价比的大小模型级联路由（省 71% 成本）与时间旅行轨迹回放。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "sched-ext-hugepages",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "cpo-ocs-liquid-power",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search",
+            "serverless-wal-pageserver"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "cilium-ebpf-cell-architecture",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing",
+            "mla-dualpipe-kv-pool"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness",
+            "multimodal-computer-use-cascades"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 105,
+    "reader_mastery_claims_added": 0,
+    "body_baseline_commit": "e690d9cad76274d3496af1c6b711178f5af9fb63",
+    "changed_bodies": [],
+    "changed_titles": {},
+    "new_chapters": [
+      "sched-ext-hugepages",
+      "cpo-ocs-liquid-power",
+      "serverless-wal-pageserver",
+      "cilium-ebpf-cell-architecture",
+      "mla-dualpipe-kv-pool",
+      "multimodal-computer-use-cascades"
+    ],
+    "added_code_blocks": {},
+    "revised_code_blocks": {}
+  }
+}

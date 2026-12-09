@@ -23,7 +23,8 @@ if (!c.infraEnglishEditions) {
 const articles = JSON.parse(JSON.stringify(vm.runInContext('articles', c)));
 const enMap = JSON.parse(JSON.stringify(vm.runInContext('typeof infraEnglishEditions !== "undefined" ? infraEnglishEditions : globalThis.infraEnglishEditions', c)));
 
-assert.equal(articles.length, 99, 'Expected 99 canonical chapters');
+const inventory = require('./content-inventory.cjs');
+assert.equal(articles.length, inventory.chapters, 'Expected canonical chapters matching content-inventory.cjs');
 assert(enMap && typeof enMap === 'object', 'infraEnglishEditions must be loaded');
 
 let totalSecs = 0;

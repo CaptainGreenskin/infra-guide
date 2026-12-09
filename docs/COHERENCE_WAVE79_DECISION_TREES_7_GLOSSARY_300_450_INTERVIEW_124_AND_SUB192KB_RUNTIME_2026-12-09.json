@@ -1,0 +1,3376 @@
+{
+  "reviewed_on": "2026-12-09",
+  "base_source_commit": "e690d9cad76274d3496af1c6b711178f5af9fb63",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE78_SUB200KB_RUNTIME_PARALLEL_HYDRATION_INTERVIEW_FILTER_AND_STUDIO_UX_2026-12-09.json": "7be9129b7dd72581390a587149f4ea3c6031b9f9adc3add9377a1cc94f2b244b"
+  },
+  "source_revisions": {
+    "dist/404.html": {
+      "previous_sha256": "a5626de3b0160539549a00aacd7d297ce6199cfa8d076568c0b28599c595f36c",
+      "reviewed_sha256": "14d6ff88ea73feb08444f50b394ca9c5d8903aa8069b922c1e7f3a47bfd1747c",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/about/index.html": {
+      "previous_sha256": "6354754b6a3ad93891c7397924e4a5d746297c4a9a12797133f485152219be99",
+      "reviewed_sha256": "deb9cc552b5cca71cac4b80dd59f0bfe90600f9a1fbb70e71360a1b218d3764e",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "00a667fc385933c02ab443d622976a6765ae65fa7da4f431d1e10d59cd2bc727",
+      "reviewed_sha256": "cf36c904d0362f55a7e1184f24e6e8501f03af822e776f4947df83261edadf3a",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "709ced87892886d5263a86520361c3dbbd48f42a79c6d38824f9320d7380c45b",
+      "reviewed_sha256": "89e5ff9e4c9363eb624b2824afad45c1a69278a2ee5a2e90286c45c7a23261d6",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "102a9e240d8f64d678874d84de7ababd444744b7f7160b71e808c345f74a0b3a",
+      "reviewed_sha256": "59a2bf62e4a92191d6bab3f8a93e64c347aed4f419041e99fa7de309e53293b7",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "cfc2b0fe3babac7a18a00ba595cc804f880391966fde98d273effd893f2aa03a",
+      "reviewed_sha256": "cb5a92c386360b765db3595fe4e39631fc245cbf61d469d9da635eebe90b9106",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "a6ecc5b8ab47ef10c9d32b67d60d17eece565602962b1a28decf8e8e2590a1b6",
+      "reviewed_sha256": "a0d22241cef7ea21bf8485e60c39d17e8a7c8f9cf1202ae859b278e50b6708b0",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "308369d8f5db7079501e5abed397b8ee33dc43747a5b0ad4616897df5a9e7ed9",
+      "reviewed_sha256": "3603f0ab6abd83170af26c70e3917dbd1a015eed0ca5e00b7dc7be051d911bf9",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "065ec4bf09943b272dd6930c732554d0c91963eab6aebb145feae7f82d5e2e70",
+      "reviewed_sha256": "c1df7ff83dbfb9ee22c9b5dde3a19f59a86e45804a02a4adfa8de8b3e581ee44",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "af1584c440cc91e49d6942bb4f9903a0face450b631d5a1307d1b2c6fc3a7772",
+      "reviewed_sha256": "a0f50ee5429a0c56e964fe13e5a54789ca924ea570e7a9a86a41b93e7d25c6d2",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "8abeca31abe9a488bb7f18ecc2c990802017d76bc05cdd6f66f29cb8ca58e108",
+      "reviewed_sha256": "72a15669fc513720e75a336f19c165cfcab4e546cbb0df230b69afdfd39014f1",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "fc60174bde03a2b82724cdd32b789df340a5d44e756469c61a0523ea2f88ea81",
+      "reviewed_sha256": "9a961c9ca31b3060684066e21adf14f9455b32cdce67df2b6a6460c3888569d8",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "fe0f5c1d66787d1647e86f9c7bd035c8d86ac40f55dec58c5c0b5ebc3b1def6e",
+      "reviewed_sha256": "028c60470677a93d3bc191a5753590711728b7b55899368c21e90dd7aaba456e",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "9a4ee95973bc91921f0aaf162f05956a4c832dc2b08617f3a0f81675fac1ea76",
+      "reviewed_sha256": "7b596e6ac19b27550b0872a0302b21fecf26194ec5fb7b84e9686c0e9638e093",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "8edeb529888a147aeaa0d0da59517e727d2e7bce99891cc451cd9c736c6d5b64",
+      "reviewed_sha256": "40e824d7c42322abae384649f89b0d2f92cddaa3d554aee02927400138b570cf",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "5e661ad776e1dc08a3fd3416481112c951197184d4d1fa8cbfbead27666f6f02",
+      "reviewed_sha256": "612ce43ebc722ecff6cdb0f3e959092cdca1b3ae35e9d19476dd90567c7b808e",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "def0f8fd67f0ea15131bed5ca094feefc76b1390c0b490e256dc1170eb94aa99",
+      "reviewed_sha256": "13c24a7046bbe1b39daf33cf8e017e6751749cc40b1283e8a3b6cca992385371",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "4eb6635221a86539621c9a13885003f7789bb2305ecb4915b273a28953752f71",
+      "reviewed_sha256": "e87b6bf09c533ef8b2be23e9ea9a3c50bf12caa735b59a794b9cd2fcaf350ad0",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "925c940f76b3fe86393fecee2d0508ddb0c9fed4e3d3289260e789368513d7dd",
+      "reviewed_sha256": "6285c1f4ef8293c0a46546565ae01f1f7d5e9bfe9b15105746496e9eaa58067f",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "9cd06aa355e4ebf1d00b267746c250b5cf2505503c38e6e154422634aeab4a05",
+      "reviewed_sha256": "8c5eecd5795d3defe88e4e5073068019777b4916d058a29b8145b130df0a6cea",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "da6417fd24057e38f2dda8ff869e4dab9aa07ab3f57f39bd391caa729fe1364b",
+      "reviewed_sha256": "0ee28d72ae5127ba1c73bd4b87ecad89ef7600859daf16f4e186cde48e1ffa8f",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "a685769e170e0fb2433452fd99c4ce2b1e438cc4bc51215f1c4ee7fd00ab92f8",
+      "reviewed_sha256": "edfc019d47565933f49b7478627b63ef3def577f1625fa7e26c02d58c1f9b5b9",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "d3efda903a589931e81d7d8b6aa9ab190fbfb3d3b83ae419d7af2134feb92b2c",
+      "reviewed_sha256": "8c63252887f54fb7b9507ab34ab6be128d3e32fb6f400f36c4b20442f58c0d6c",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "40f721bc66d7a95efec862d9153e6bbd1a600ca0ef8255be172039eff68f469c",
+      "reviewed_sha256": "a09cad4088c91595e1f84bd54a1a80c87328e7d0877517affc4c15c2e043aa86",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "e1ffc45180c7d8763b1433f96e987bd1348a0ee48d5a7e10bebc818847c8b683",
+      "reviewed_sha256": "28edad9abe3b9d6c0c8995c97ce4820c5bb0fc457bd2376fdffebec63a989e9c",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "1c77c647f26c5cfcb22a9e2af5e126ec206592bcb34a58bce5ee29033851913c",
+      "reviewed_sha256": "bf4e11cba8ecba5e0a3d1659dcbdf3e656a6f6b001009d45f25aaf85ae772a06",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "139a2f3d0230876efb260c09b6535cbe1cbaf0c0f9eabe21c48589c2ee5ae372",
+      "reviewed_sha256": "def8fbeeafc4897d6df30b271c02e127a8ea766e73a743a9873cfbcfa5d29e9c",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "961b0dc8adfe9ca394a8e6402522f175eea6a31ffbff04f23a750bb0ebcc67c6",
+      "reviewed_sha256": "240998a2fb2753c2b917aa5d42a58a65f4575fa0756c1e88b4a356b8714132a0",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "f0a316b0bed6e58096ecc81400ce94bfc8d875cdb32247bab2dabb5b6841c3c8",
+      "reviewed_sha256": "4a782304dbc90b9a5b0cf0deae18049702d82b6ab0ba065a0e4b37b7019d3cd4",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "e006b4b9b15ddfa8b084693fa67486efa24955b1ce272207b1ba2094e4081179",
+      "reviewed_sha256": "0998eb7d5d35e8566c0d342af3df50af6d8ead10a9b959f5ffac236834d8532f",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "90f01d399aa00907e2e983faee8138ca8c66dea17498500444b77507721d93e7",
+      "reviewed_sha256": "44b6bd82713e38a59b4b7142568adf0dbd1f888ce19dfdf64418b37ddbce4c6f",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "83b5be7801c078ca9477ffea85f2bb1fc985741a29b967582843f316765eb3ec",
+      "reviewed_sha256": "18e84b0f880c32bc38a65744c6e7f50673bc95a48ac4fc64a1bb5053fea0c86a",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "cb4b2ae337b17b5a2e9db451a07c64878b24091e553da5675ff3c76da3b18b23",
+      "reviewed_sha256": "d5c46a59b8498970aad0239a3edad773ae5acd4864b05fa9259d6383cf6e800a",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "18cbca9fef6db5ebf6ecc298f658992192583f46bbaea0929b197a9ce430cf53",
+      "reviewed_sha256": "b5112b8911b4b4dda15d367286a1a23abf21796d4d6801ea44ee176504658585",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "fbcf473cb35bd54a9e9ee341bba3357c887b55890ec00228ebb385264e42b777",
+      "reviewed_sha256": "593287b5aff99d4f0aba8b8b59958a79af9f64d1f553e5630d6cd93691410625",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "9389f1d6be7fde7dd34888221d26dc36cf18d2333c712c321fad23940dcadee8",
+      "reviewed_sha256": "66f2f86b3d60f2e11117f9bbc8346576ee18011d3104e51e30771f354de38389",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "801f83759d0a3497ec75b2505d6cb5232bc688687bee44542add2032a3f1c95f",
+      "reviewed_sha256": "79a7e10639f93f2f19ea4c178c064d68c62ed6c17f5fe779862221346ac2e154",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "df12bf923169d0c7fec5371ed185ef1f4e4b5a87f908aa997c61e2b810b080e2",
+      "reviewed_sha256": "3da1d7db7eeda84fd3d2640959a0d87aad1cfecf694d2f80d4f948eecd57e2b2",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "27f091da1830bd1a4ab0d6fc5f66f24be64062c925a5db287e163823400fb1b3",
+      "reviewed_sha256": "1ab9b9001fa3cb0b5de2a9f15c32fbf8da9b91e595578f326561be3d83c8fa02",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "e4c7b3be270cc3fd0e504587ad48d44d74622fe0832853aa673cecd08440a23f",
+      "reviewed_sha256": "f01cc48d8229345d628fd62c571783db207ee01c1b29a9f97c6f178062337ee5",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "1601bcaaec3b67d6dd3b05081a06b4d46bf08870bfad422e3911faa9f07eb43f",
+      "reviewed_sha256": "4adf7245eb17c8a154b1e7eac4c8d3646312113068e4403738675d6d11a00ce2",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "7b2d973532b4f21553df1bff74ae12af8c51517f42a7b5670b6d3fc32397b00c",
+      "reviewed_sha256": "daa738092f94cc162779cfd35cc6b3dd8123ef579727ef5c6b0abca77610eaed",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "ccc591bfb8a1a59695613dfb946c97b3c49d3a562c6bee60894ad7148fcd2e87",
+      "reviewed_sha256": "6671b8594ca73da6f783cc9fdbeda6c102248a0f883b41d9b6650dcf302ca191",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "f0cb5499642103fc521089fb1380abb46ba77702196adf61683a7f0b3427750c",
+      "reviewed_sha256": "987177d0a4f0ea16673ae4f7673af36ae54a62dbeed2ed6cb9e1df382d0f9690",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "8a68c6c34c8dc9462baf6e6c3bb6627b95dc7ff5a6c19b9745686ff5dbf66db9",
+      "reviewed_sha256": "cbb388d93492a07b2a4dc26fef2af4d1feda6078e97ec7fe5394ec118d795dc8",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "af0362afbf2f83aa945175cc3782d61c9056155c7581afb4359663c763ff1149",
+      "reviewed_sha256": "1a494b8347f8590e1e77335d5b637379f27d7a906c665e26e32ac8530a845f8c",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "f42a40465be977bb050ad1b9bb095f84f77a569a441b74c4150ccf6d2f1eb550",
+      "reviewed_sha256": "9aa99d5790480923d92446cc49f8e6c7eb29600694fe142245caab2b1abc7fb2",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "d19e03308296fc73a47ce2f89b08f260be7ca525cfd5f34ddca163313a28c881",
+      "reviewed_sha256": "a676fe143c3e8ec085fdfb3bc1bbc76300024742f1886a6a4a7345a11f2e32b2",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "7cb25c73266225dbbfd825845687de8da3d53e454861a90ea0a7a66eb6669404",
+      "reviewed_sha256": "3f959f7ddd47725a52fff339b4d1363e9ee750caf586997b73ea8e118672f7d0",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "4c9748b825f0e2f3da9e25390aa9f81a1010db4636a75942d751fdf0e7001fe4",
+      "reviewed_sha256": "c65081548bf6a19adc8022d7bdb2965d9dce8a5cee4802553161e61e720fe32c",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "2e1061586abf4ca65b1e0b40c78cee53c45e78d86006ed9c67acb25025fd319d",
+      "reviewed_sha256": "edc7f5f33ed8d3a7e34e5e5fad4c05cd03492d4ea502f2a0351430671f05a0fe",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "45e6b35fdb57df172203c23c2462b8969824c908bc7c14389819090f8f3deeaf",
+      "reviewed_sha256": "b66c5c3c5336ae17b1d11621a8a53e1bc24ea1358f65f1a57ef1a043088f7502",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "61ea2a44fb1f613e0c9ab8b9aecab16aae6719ac1aa78d53f81bf305a14947d0",
+      "reviewed_sha256": "4e4eab4dc2f2cca00d45fe4e20b2961f411adb5e1619f27d6d9553c106395b7e",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "448a2fd23fa97293b726dd2ae55927bfaf776f7986e7a80a5f567ecb48c6d058",
+      "reviewed_sha256": "2787fa29af5160b9e389330b4ecfc1ca301d3f4b2a0376b38e15d0ce0e4c014f",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "27e43f117cf61b7034323bc1e2a5a714820db2769e12036c8bc1081281798d9d",
+      "reviewed_sha256": "649d35322724c25bedd6ed2b8dfd8bb9e0c2d4e63b20d1ad21a281914c6f4ab3",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "aacb9005aa0932aee6369e21aa72f1f78041e3ee1af6c37ae0b01e18f4ab6367",
+      "reviewed_sha256": "0ade5ca04f4f711369d59a5fda6fd7541d2b32f4efee4486b355145d4829736c",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "6e3ef74a5b6da3c43a0f055e190b917ec8da66e3cdf39b957ce6350d7aa85230",
+      "reviewed_sha256": "50e3263d42351b589b42c26e538c733e347ea7a5e10c6d17ae1ce04640aa627a",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "da247cc31b7494f7be652b973e49bc78df38baf9ac4bd8da973399e49d8269df",
+      "reviewed_sha256": "bb86ca8dd053cf7b8f95ff2045f1c81656f84cbe5bd07fe366341cf00dab850d",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "038fa9c853ecdda6c697c5c4e705151fca2456ff76da413a7bf2a3c1dcab5fcf",
+      "reviewed_sha256": "4edb8c897ed450b1cf1b94e09d5bbac029c48a1ebbbbcc9984fe66907a606bb4",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "7cef0e526fd4803dc6cf23dec35ac5f40f36ef78dbb79d1f3de13d50f47781c7",
+      "reviewed_sha256": "1615263bdf68c8896053fa0db3bef9860825ec80eb48c3314be8bd0d0beab84d",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "8f2e1979733209f08af392b4a5b654e6657b03a2d6a5a4f5f743117ba989e67b",
+      "reviewed_sha256": "a61494ca1cad55f2e10e36a90430b529f2c8a169c2607c82c5077741614587eb",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "bad40b7993eac36a2f64dbaad6cf1cb178f323e5e048e0c8ffb2c964fa5f6739",
+      "reviewed_sha256": "8271332dfaea211732a5a4ef89a7dc904e01c9cceafb8641e9e888dbf35561f3",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "cd39c2bb17ba3651b4516fe00f13b1a201363d595abde84858a8ac75094f96a3",
+      "reviewed_sha256": "77098ec2b6dbda39296b4d48b0d10ac6e587868faad5759f0bc7d4f7c9972327",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "07a00d49477e4f32b6095d8e4d76cf4b600aea177349d2f216477dea5c65270b",
+      "reviewed_sha256": "55e62a9f41e9e0f25fe8538368e1d92d22e15cea969be11605348dae9ace7a5b",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "1d585e9765d4d73dc8bd0d9c4dd4feb8dc53b7ead201778eafabd877292e717a",
+      "reviewed_sha256": "f29ad58a3bd1aa01f6c584f3c1d21b512f02a4a1eb18bad20765066694ac52dd",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "85fa436e675a17a899d124a388024835f82ad5091ce2dadb438738c8369d0bf6",
+      "reviewed_sha256": "a8f210cd80b054768d773524b791fbaf5aeee507e72225337d29d428f635fe3c",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "05de84a04f405cf648f0c711cdd2bbb9c73313701687cfb737965a932c2892ed",
+      "reviewed_sha256": "aba49b4f70020e1f13b3e55c54440b6d1b43fa0930b13d89b6afb76e5bac0738",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "b1490a46ebdc4d195be9436909125ad41f6109d93c24d097840c82056d7c1d37",
+      "reviewed_sha256": "3bc0e0ee6c4381ff303ecb78dfd34b43e6e934f31f2bdfaf76da1b0a014a0ac3",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "60a5c969055a6f9ee3bc9c0f3a24fe929bff0941a97d064a7f70e75c6b2d444c",
+      "reviewed_sha256": "1eeb5776b03ed01ad322c41159e900b1b25fa58229444c586105faca79dc5e16",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "2e9368ca19b0f45a1578fd3296ad2ca778a6a2afca44a92cebb3294ffb3a570c",
+      "reviewed_sha256": "266402c11fc08e8eeec3c24248ecc534588c7cedd82904717e9299ddb21d279e",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "910b9973254264a0ff18a4db11c837dc7d44f56c8c72423afdda640663979e61",
+      "reviewed_sha256": "21e2451492edf297bd699c5a7c887d47a75078c2ac433d172644a4c9d11983de",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "b74c6bff222ad858b8382fca28fb52c98a575b041710ff5e983ced3163fe97dd",
+      "reviewed_sha256": "94b9249fdf0bce10870ff4975c9359f5cfa342c21ea1707eb02eeb13e34cdd17",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "581a1f085a0c750d0bc8b451df5cf054f33a0138a74db7e1cfea704d6c1459d0",
+      "reviewed_sha256": "57b7d6e9c8299b7f48cf63584f4f78b86d76a2ca228b8fbe46862009e80107cf",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "26bb50dc95db35c9672aabb1bf41772baafcefa56c0977362c6f9075720ead45",
+      "reviewed_sha256": "dea72e5cd0dc54450537bcae1642fbdd096c56090c0c453f8ddd90b0dad9d448",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "ec0a06733d194d3448b373d7f1faa26206adc0702f239a05969edb76db3f3c15",
+      "reviewed_sha256": "84551a7d833f81259e580ff5eaddf585a0b1775441c4b4df4a66cb185da50f1b",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "caf9db459ca9ec8c3e778b86f125ecb37603d8bd05b4176cc06e883b11522b2e",
+      "reviewed_sha256": "29efa67d7e354d53c5db56156fba33dd1e4766670e215e204d13fc4e889154fa",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "03a39a76c078ab845ff3c904e0e464cab348bfb2e064ae0641d598e36e361e9d",
+      "reviewed_sha256": "cc633733b814f60218cedf6cc3667876f2229a2e7c46eaefc936eabfd5ed0152",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "e60718d5f3d87ee18949cba1d6a10316fc58253c1b1645f5a13acb1bba48a9ad",
+      "reviewed_sha256": "12b26f716b0669f9e6b6d1039440a4b0aea74bb43f66c547c9bd821966af6a09",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "0959aa6d180763561393a33daa5f882f1722411209025bfcb33fc7babf18adce",
+      "reviewed_sha256": "9b49c2274d1facd1a5315e6ea00acb05d69a4bc83c4620bfe6ea5a456e8231bf",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "be9120f45418d70b3ef5fa93120101756ad8f4f32964e2548a26dee2f7e77eb1",
+      "reviewed_sha256": "b5c10d905da58772144a45480d01333c8daabbd3de06d16914fd1cfaae3827c4",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "643f77024a35288df7d1d57946ccc0acba469417da40e6c8fe6130a3512e693e",
+      "reviewed_sha256": "ce5661132cbf74e735ede06d2d7209e000446171126dba09b2d4f5eeb5566ee7",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "c5e2a1281e64af77ffb5f83e6cd4e20a288fc6dccc68b77283e3a37e6c7f5e0b",
+      "reviewed_sha256": "3d5cad527adc863168a0be6ce713f71f1cba05dce37671732ab1440a5a5cce81",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "cf04c8753af22f3210c0d3e99a1986b97f7d52501a9617e8fe80adb9c43d7bc0",
+      "reviewed_sha256": "325d8d38217c040371a24aa0adeaf50176f55d5e821b74c5d0faef20fd4e5a99",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "93f9f3fc69f3b16ad90c64cbab0d961af9218fa57b55660fca7f5d85e49ffe18",
+      "reviewed_sha256": "a5b18af161fb8efef611a0ac8016b65367b626086f2ac78c02b43355d7d1a310",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "639f364851ca523f08292be1c7e6dbe6acd869bbb23e3267af2ca97d2ee5b92d",
+      "reviewed_sha256": "819f802396a7ce8fb09d6a9cd195e9fd7f2ebf7ac350349cf1365116bc2af3f8",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "7f883578cb7e76ae5474263f3b01ab7781bf7af1a408fc8741d90d3929f66c57",
+      "reviewed_sha256": "048992e32dd777892c751c0735c12f542f640e47ce17b0c11f5c2004862c1cdc",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "d455d6e7d54996907fb698bf5bfa8de97b3ef1527184b005d3f51d6428cb1d9d",
+      "reviewed_sha256": "36b4992b54c228f88a4a2f3d76623bd7731733cb9b74ed63f994b201179ecf5d",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "3fd45720406098231906b2ebeef7338dd79ffd394401911137bd1dee8109f19b",
+      "reviewed_sha256": "4c3e4eff489d36654c5f54ce41733c6b99709dad7080e7b10aedcdfcc57741e5",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "0f53be8c5851a718ef59626bc1b26e070c276f25120c490b22a7a8a84312aead",
+      "reviewed_sha256": "233dcc634893d0935bf1b64cfdb92c77de517809b4e30aa183db677075b679ef",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "4546f476f9712e9e0c0ffa05ba7cca5f52c0dbe6b9ab6388e8660cf83a1dfe40",
+      "reviewed_sha256": "f8626d3789d79bf3194a7011bfa30625842ffbbeda237581b2433c29ad3c5e50",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "3c62405a08ed3eb4bc8964a608a8d036a6f6acc715ecb3af60502947653f807a",
+      "reviewed_sha256": "ab0532eabe08c762f9c5ddc987c4cc9328444b54d11289b9e2774f0ec9240992",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "629fc4e0fd78c4dc705bccfbeb9cfc390e831de622c48aa183d947ba197cb65d",
+      "reviewed_sha256": "c5829b1ad6675a03f9a3f0cd106cf01f9e4155e5fcf56acd522e0930d11d2087",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "daa4360943e3aa89e2094d52bd41b3d04fec2d3cebc3c25e1955079d07c60302",
+      "reviewed_sha256": "2d27831642530fee74bf616076e4b91632d18d0175e0eb37ef0a27b285651ed5",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "ddee6822d5c9a802d4da2a568067dabfaa1622aa7ae82a4e79c112a68090dd8d",
+      "reviewed_sha256": "fd1cc0232b4c7026e1cce6a83da59cf132e2c3012cfbe66176b42fb9a45193c7",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "024db3e30b9b8e90dfa188c78e1b6a42854daf0f0e51a120a718edf678de9dd9",
+      "reviewed_sha256": "8982892e15eddf25ecefe2547fed1297fec3fccf28984f8ed5d1c7a50bb030cb",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "e64bbad6be21e52bb76d9afa1970c03863e25d5b4fc317eac1b916c2d44e471b",
+      "reviewed_sha256": "4550a40227952ae3b020e5a918ccf37cc1354d2038cd1c0c855cee727bbcd856",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "a8a88e9a1027e1030f67acece65346e59ec3d7068a066ebe01663aedf970416f",
+      "reviewed_sha256": "8c63557a8099bae77cc04839599b88242b520393ccb6472be31d3a60cbcc7ddf",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "514c25e7f7873bd541bc881201056adf90922cc4688bb5c34d0509a849b20d44",
+      "reviewed_sha256": "72755348128727d5d086ffc27ebfd6a89047d3a0f52e2d149a132a34b59829dd",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "fdcf3ca84cdccc5fc0950373a4473bb44f23da5ab2b4e8ad8b6a7c367590b1a7",
+      "reviewed_sha256": "0bb8c94e434981f44e98a484fe910527e9297363999c32467cef65d21fed8d8e",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "58ab05e15593df46b71f856f107c34ddc78f733e62ef5372172a6e5f7d2a1196",
+      "reviewed_sha256": "6b0cb7c083cf797c2defc05e8fd1aaff0b5467b18f169c0f8d813c791d0edade",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "a5b493679dbb048b2c013caf2be946a3853170e43c3df657648801604fff9be1",
+      "reviewed_sha256": "b321e08dabf4df357a8c9b8b9afb98fc6523f574c176bb6258f3ca6b960d9b2b",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/chapter-calculators.js": {
+      "previous_sha256": "e887ccc8df4c4a10b310a9114fccb7760196f24de6738b31972d5431eb7decb8",
+      "reviewed_sha256": "066bd042fc631cb7fca49fea7e28d99811d9d94d2412abc48d6b9eb46a2e197d",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/collection-workbench.js": {
+      "previous_sha256": "78a4685909a1575678ba208531084454b779e6affc68198be13cbc6aa1671d32",
+      "reviewed_sha256": "44056c5b645e07ee3cceb2e350b47441d45c26b2135ee6d5075653e05ca4a70f",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/glossary-data.js": {
+      "previous_sha256": "c9011ffe24054d9285500f8d9f844d93687d41d94052eaf5926afa7b508982b9",
+      "reviewed_sha256": "ca666285cf373940ec7c7861d727a8cd41d27fe2d5d89e8b76f1ae54a15fda3e",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/i18n-en-ui.js": {
+      "previous_sha256": "2e2c9612dc486723a70cc009d68eaa9acef954d09f6fd0f3e4b3d454dd415759",
+      "reviewed_sha256": "e208aea5374bd938e64d83a82c6b92e9521a7fcd14712d7ad26b5d689a58e314",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/index.html": {
+      "previous_sha256": "e4373048d18854a2234790ec9f264e985ca3f6725c4b9f87bd2c6eac1134784d",
+      "reviewed_sha256": "f5bc4cad3c4f31d32eb672c89b0bd0392d3c9dd460a8bf57bcf2ed88dde082fb",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/interview-bank-data.js": {
+      "previous_sha256": "1573c4d5f71c6c67dab6b01eb3dd387d81f919ea4a766471ba556a2365bd77f8",
+      "reviewed_sha256": "9959403f6ff6da5c33ec20fa774475a34faf81e102e4b875cd0bbd0443704569",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "fac782ab102d78a481f8230449fde5b1e97f92a8d77032eebb011dd0bbbdf8a8",
+      "reviewed_sha256": "2d2b72f6c7e5f1f3f5521d9df3ee15aeaeda7a92283e8f23de39cfd1488261cf",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "98e42286642c28f1d4833af97c25662d39e3cdfe31d164ec8d91d7b3538126b0",
+      "reviewed_sha256": "64dcf7b37bd71f88369760e40c10e4a794114f4c21ece135cb7865e2bda21a09",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "22d84e1625e3911af11d785760e68b9f2c5479ac360360b580d4ed92149787c3",
+      "reviewed_sha256": "2f0ed4d438cc4b3f87732de9f1429f86d6dc48f6697891cfbeb90ad331ebe6ab",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "97cf7b6e0acb6682086121b1bbfef0e747904ae9ed998f3e8ea87dc5b191d68b",
+      "reviewed_sha256": "83151cda98a09b574ef972de14fcb64af2146f2d34d4551abdc1e5e2098f570a",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "a192450865afe9649aa9e29f6119c0f112f686e1d297d60e91bab12c06e8be1c",
+      "reviewed_sha256": "0a6f52d646c95b3edcf12fb9b26999ac3405565336eebcc03a5c066cf679c0b8",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "33f31fbafb793ed8aaead2f1947c1bdd3b38914f254fbd7fa8846c257b1a8200",
+      "reviewed_sha256": "d6e638b5732226722cf7244ca49613f69651a94d25c0a0e856198c348fa439e7",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "d5621381f62b7d5319382c9ff6e1673c802d71585d5e5e49e4725d91b5f5c9d9",
+      "reviewed_sha256": "bb2a701384677f9ceafb4451b4638bed7c6474b6ad6a76cc21bf3e8cd2139cf3",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "49ea2d506e424764d7f00dbdb0a2a7a09f592d5a8d18c112aea5b9e2ae718e77",
+      "reviewed_sha256": "5503f8c0eb2ae6ec29463a1756a47ba60a91e9fbbf0a59e462e1c74e74e294ac",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "d4b57bee10599fef6dab388160188c733cb2b41feaad2f26cf1664f08dcc1ce0",
+      "reviewed_sha256": "b54d6b8853c4d93c8217b5036a62388ca4092da4eeb47a330f4c541a3da4b874",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "95df72bad9a0a9bd18231119f63f2a9649ac7fb9526c0c8c65757194513ae0da",
+      "reviewed_sha256": "591547912142e50ef5a40ac6a11acde2e2b2f4ce1fd1908e2baab62f55d1977c",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "1af8dc240402faa1de689e0cfed569803e07da056bb0d58aa7273a0d87351e43",
+      "reviewed_sha256": "db0749ac363c318777791a0d7da88f9d81035bcb47d98dec37eee46fd2ef4edb",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "d05ecff78e37ca89787a4cc0d8d123119c985683072b1143073c86ecb6196c6e",
+      "reviewed_sha256": "4f1ad22d0bc4874e6ca13e8372a0ad8c5f95beb26ae9c210ffe6cece068b760d",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "230784431fbc1cf2132ec41cd7a9ae1268e1ae5add0f4b0bc304d9d5be1cc06d",
+      "reviewed_sha256": "713ce574ff16db13761d36bf6b8a49a1414faeda66d342793c1efa03c7c0c88b",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "bd36fba7662796ccc70dcc4f0a78801c4a0d24eec970504715559292cabd289d",
+      "reviewed_sha256": "8f5887a8fe576284a705e421778c47de6a3328994ee75abf86115264c19afb69",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "4115323b9d776ec20abaf457fd232a95cc9d7116d6d73e739542a9f13d2437e5",
+      "reviewed_sha256": "4163d3fa896809b3b4738a5af410699fe1391dd98df2f44ff6957b1a71a865a3",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "af6107b56cb2c507ca7a9a0c6304ec46b80c1c39b8c682c6dd451d997fb8045f",
+      "reviewed_sha256": "48aaf8c995615a0782ee541a6ea52a6cd2e13ff2d3e18ccb1577bd144980f219",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "d3c695b88d14f1984e0d636f371b2cf879f89a80a52f2cdd4cfca466b07206e0",
+      "reviewed_sha256": "fc507d0218c582af13c8392282b731c02ff5f947aeaf2202b7459fdc0f5398ea",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "72c2cf27c541fc04479e25182959d691fe3bc09f9f25ce6f6b393aae317511c4",
+      "reviewed_sha256": "a5002b192835ea303d3c1c95da1561551b4406ee543c1bc3a10c7156ec8c4124",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "e2050169e5c641f1b9c6ec3ba28726499e237fdd73a361c17e840d0bda3596a3",
+      "reviewed_sha256": "713d3201971a20b17a92875315bae05b0a221e405fe45c26c7847898d76c9c0e",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "de2c3346dcf1e60408f1da1d953dc20bd1d70f3918c2cb77ee6497782b46d8f2",
+      "reviewed_sha256": "d4e5695d024007b024ebbe61a49b1188323d40082292255bbc705e84d0e48c42",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "2781ac09f5a179bad6db4948051b4279323da8e05c28287f77d8dc6dabb038ae",
+      "reviewed_sha256": "6fa2fd28b67962f2069746f1c80c2d8eaa33e0c461761d7275474300c90c85e7",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "3db54982eb9d303d790914b43db9a63931018c071dbc22955c531b8542c99eef",
+      "reviewed_sha256": "318911a9c9471c5873d33297bafe9fb853123b6c7921313477e861d3937d9b1d",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "39a9bb65d7a1cdb949027371a7850245b58d8c731af60056e0777a2d422f63bd",
+      "reviewed_sha256": "9e65236a9eb49bdd0b24bd5d9641a5db7a33ad051d3b004e9f89c0af6d725af4",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "61ea1872e635999ff3b9eb063a20649fc1be1aae0f9150cf7315faf48e19e78b",
+      "reviewed_sha256": "5ed5ee98acae215fd202ac1e607510ec121a12ced2f3737b99a784c2db673382",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "5b263d0fa13b7094e50b3b866dcd252af0b8e37140d085107c6f37ded67d2069",
+      "reviewed_sha256": "7efe5049b9018f8549c52910d9bd4ee7eaef5e40bb9af423ee0ec1bb26d9fbbc",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "47ccaf8ba2de0d4b51b8be5e75b84a46eebfc08d741d1ca9fb000dfea705b8bd",
+      "reviewed_sha256": "d4376c53f37bc93b7acdef30863fda7e8a36968cba4b496af0a4a1ceb68f8363",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "c9a926b4912e681e77f97a3f1b375d82c140198a2296402d892f0fa1aa325e73",
+      "reviewed_sha256": "ad1cfa01bf68f5ef4e78370b2dca4e700be9399c4b1249866fd8681ad4cf237a",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "662fcbf9694f4f1e724ed9353715f49c97ca2772b9158295c3ca359dac899dc3",
+      "reviewed_sha256": "a882212810fed80330411c72f2e772864dba14b5aaeada1e0b60a17090fd9696",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "85fbe26398ff198e4d5d84f3fa02fb99e98576d442d30a4c6699feb2a34ca8c1",
+      "reviewed_sha256": "97774efb859904c643741698d10732eac9b3f1dc77a7188097c9bfb109306588",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "1cacd8a13cee6acf576f02277b83c89392e0d83436419d453806f42bea0ece66",
+      "reviewed_sha256": "1b31c7636a28444c76c822bd3058ca19f980a1665b9edc6bf85fbba49a665ead",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "4570e0e7d65b07c1ca76b4c2f2f35425d8415db2acb0b1b0830cab5948ee94dd",
+      "reviewed_sha256": "72207f89697059415acc85334cba07066bf2778c681fe5074013bd965afbd33d",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "da81bf7aef0fa521128840455acc9a05aa02f149bb4ed043932d817601b4d377",
+      "reviewed_sha256": "8191575def625036bb57b955a78d785623569df19787d88e51bb17309aa08d78",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "a05cca602856609662ba6196ab5535efda6c171b0c69b5421343b971fa4a469f",
+      "reviewed_sha256": "1834470737755ec036a7c27f0683716e938b23d42ba02545b9c32e7b59b05862",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "d97cfd85b925b1e50803518c7592f8d313531d4f8fdff67ea23ebdafc509c9ca",
+      "reviewed_sha256": "19b9f5a91ae969e1fc7f908b25056fda9d4d417357f5edc3883f2af441c35442",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "42c71ba81054a13beb686faabee9c950ebb266aef459b4951f73d64cc9d35b9f",
+      "reviewed_sha256": "7f706365d07859b4d6921622fa91d0f6ae622a28c633db590cc4bec015cf549e",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "a05e32f959b07cd3874d9a486c0167ea4a5185ddb5f055de6e3458a0f0efbf4f",
+      "reviewed_sha256": "49ddfabd5734949cbbc6853907cac95210e49bd4a4df1f1659b8421505674b0c",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "71b855c48c3a72a8dcdea8a2678ab77b28f1af82c0a8c4215f72c18fac7211db",
+      "reviewed_sha256": "6d1be46fbf820419c7855d397be602942dd244e43c116b6bc36d3ae0dc3ac78e",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "002aa1db4ec3479a40b67d1fb69fefb37ba5fa0614e8ffa8442ccf8832634b93",
+      "reviewed_sha256": "a94ae54413faef77a53290efb15e655facf7c79c624276b268f568808f3b5fc8",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "178e0bce63b1df824c8f4add3f314c85a46a51f90da939ce0836475c088b9e8b",
+      "reviewed_sha256": "2797222a53f286f8f72603bea5359a8d23fa4bfbcef288e9f5d1ebe08388d76d",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "110a127e674bdc1e2089f55485d0fed7e6478b79655c7cc9619ff0ab0ac9659b",
+      "reviewed_sha256": "d38e25ed56ed3efa2b4dd583b88c14fb1a23e2da2630b402bd0b654b333c365b",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "e9849cde3b764441bc07e6f8300e419daae012289bd6b47a56af6a93e552b135",
+      "reviewed_sha256": "52a9df6c640cceadc5ddbc0263f2d3936cc7ff90d3d61a8fabc0d242c661be24",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "5a7a166f89e879de3b95ece7b248cba5892905e0dc42dc0f2fe0a74cc4d86d80",
+      "reviewed_sha256": "da9c465b5f05a700d492e9c2daf533fe193d2839a885f6ac63faf980fba07308",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "fc5a5fd142ef9662f589f5def931984392eea300d2e5874749ac04295f7b83c8",
+      "reviewed_sha256": "c050d919ff31eda8e0aaa8e050f7661a53f109b3a13d9b65acd07516f965995c",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "f0fd4c97e90b38b974ad7aadd92614c6063b2669376543b65038c9c84130d32b",
+      "reviewed_sha256": "359a18f8c39e6201ac034c05718b94dacc082b806622e52749e6176bd4a5996b",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "scripts/check-chapter-packs-perf.cjs": {
+      "previous_sha256": "451d9595c42fbfa2c2056e7bb067909cbfa53f3d795b447b3aeb5635a1d92f48",
+      "reviewed_sha256": "1a31fa6fd576b894bf956f3ae3dba748d0dac15e90b734aa7a0b93a0d4d94fdf",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "scripts/render-pages.cjs": {
+      "previous_sha256": "b83e7d5a56db118628374efe73f4db254f1aa174d3e85d078f4a94893b22376b",
+      "reviewed_sha256": "4c95eb7242ddda37d41e61536faf499f5cbd790d4b878ac26bf84214fc519088",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    },
+    "src/chapter-companion-source.json": {
+      "previous_sha256": "45f058551797670de18b8eeb20d0dae8c0a9fdbb3614aa8329cec27b1021dda9",
+      "reviewed_sha256": "7ce75f51f6159facae8bfe47b7251217254411db203f345ce81c31c95422ea6e",
+      "scope": "Wave 79: Expand Troubleshooting Decision Trees (5 -> 7 bilingual full-stack trees), expand Bilingual Glossary (263 -> 300 ZH / 451 -> 478 EN frontier terms), expand Principal Interview Bank (116 -> 124 bilingual Q&As), and slim infraSixPillars prose from reading-comfort.js (75.9 -> 71.8 KB, reader-runtime.js 196.1 -> 191.97 KB <= 192 KB)."
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": [
+          [
+            "sched-ext-hugepages",
+            "当通用 CFS/EEVDF 配额调度在多 Chiplet 大内存机器上遭遇跨簇缓存失效时，进入 sched_ext BPF 专属队列与大页治理。"
+          ]
+        ]
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "sched-ext-hugepages",
+        "prereq": "先掌握 P0.1 Linux 进程与 CPU 配额、P0.2 虚拟内存与 OOM 账本，以及 P0.5 CPU 多级缓存与 NUMA 拓扑。",
+        "required": [
+          [
+            "cpu-cache-numa-cxl",
+            "理解多级缓存行与 NUMA 拓扑延迟后，深入四级页表 STLB 覆盖半径、2MiB/1GiB 预留大页与 Linux sched_ext 末级缓存亲和 BPF 调度。"
+          ],
+          [
+            "virtual-memory-oom",
+            "在标准 4KiB 按需缺页与 OOM 账本之上，治理透明大页（THP）同步内存规整引发的尾延迟尖峰。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cpo-ocs-liquid-power",
+        "prereq": "先掌握 C2.4 超节点互连与智算中心（NVLink 机柜背板、RoCE 胖树与液冷基础）。",
+        "required": [
+          [
+            "nvlink-rdma-fabric",
+            "掌握超节点铜缆背板、RoCEv2 胖树与基础液冷账本后，进一步拆解 1.6T CPO 硅光引擎、MEMS OCS 光电路交换与 120 kW 机柜同步功率脉冲治理。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": [
+          [
+            "serverless-wal-pageserver",
+            "对比共享无状态主从复制与新一代云原生“WAL 即数据库 + 多版本 Pageserver”存算分离架构及秒级克隆分支。"
+          ]
+        ]
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-wal-pageserver",
+        "prereq": "先掌握 C3.6 LSM-Tree 与列式存储引擎、C3.4 存储备份与时间点恢复（PITR），以及 C3.5 主从复制与故障切换。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解不可变分层归并存储结构后，拆解 Pageserver 基于 LSN 时间轴的 Image/Delta 多版本页物化引擎。"
+          ],
+          [
+            "storage-recovery",
+            "将传统全量备份加 WAL 时间点恢复演进为“日志即数据库”的无状态计算分离与 O(1) 秒级写时复制分支。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cilium-ebpf-cell-architecture",
+        "prereq": "先掌握 C4.5 Kubernetes 网络与 Service/CNI 机制，以及 C2.5 io_uring 与 eBPF 内核可编程数据面。",
+        "required": [
+          [
+            "k8s-networking",
+            "看清 Pod CNI 与 ClusterIP iptables 转发瓶颈后，升级至 Cilium eBPF connect() 原地翻译、Maglev 素数环与无 Sidecar 分层网格。"
+          ],
+          [
+            "io-uring-ebpf",
+            "将 eBPF 验证器、XDP 与套接字钩子原语落地到万级微服务负载均衡与 C(64,4) 混洗分片爆炸半径隔离。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": [
+          [
+            "cilium-ebpf-cell-architecture",
+            "跨可用区架构仍可能因控制面毒丸全局覆灭，延伸学习单元化密封架构（Cells）与组合数学混洗分片（Shuffle Sharding）。"
+          ]
+        ]
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": [
+          [
+            "mla-dualpipe-kv-pool",
+            "在跨机专家并行 All-to-All 通信瓶颈之上，引入 DualPipe 双向对称微批重叠与 MLA 低秩潜注意力协同加速。"
+          ]
+        ]
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mla-dualpipe-kv-pool",
+        "prereq": "先掌握 A1.9 FlashAttention 与 IO 复杂度、A3.8 MoE 专家路由，以及 A3.18 多租户推理网关与前缀亲和路由。",
+        "required": [
+          [
+            "flash-attention-io",
+            "在分块在线 Softmax IO 优化之上，用 MLA 低秩潜投影、矩阵吸收与解耦 RoPE 将长上下文 KV 显存再压缩 56.89 倍。"
+          ],
+          [
+            "llm-gateway-routing",
+            "将网关层前缀亲和路由下沉至跨机 RDMA 全局 DRAM/NVMe KV 记忆池，并用 DualPipe 双向流水掩盖 MoE 跨机通信。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "multimodal-computer-use-cascades",
+        "prereq": "先掌握 G13 多智能体窄契约与浏览器沙箱，以及 G7 智能体任务评估与独立产物验收。",
+        "required": [
+          [
+            "subagent-browser-harness",
+            "在单向分仓浏览器沙箱与宿主事实核验底座之上，构建无障碍树 Set-of-Mark 视觉锚定与 180 ms 界面静默防竞态屏障。"
+          ],
+          [
+            "agent-evaluation",
+            "将离线确定性评分器前移至运行时在线门禁，驱动高性价比的大小模型级联路由（省 71% 成本）与时间旅行轨迹回放。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "sched-ext-hugepages",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "cpo-ocs-liquid-power",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search",
+            "serverless-wal-pageserver"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "cilium-ebpf-cell-architecture",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing",
+            "mla-dualpipe-kv-pool"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness",
+            "multimodal-computer-use-cascades"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 105,
+    "reader_mastery_claims_added": 0,
+    "body_baseline_commit": "e690d9cad76274d3496af1c6b711178f5af9fb63",
+    "changed_bodies": [],
+    "changed_titles": {},
+    "new_chapters": [
+      "sched-ext-hugepages",
+      "cpo-ocs-liquid-power",
+      "serverless-wal-pageserver",
+      "cilium-ebpf-cell-architecture",
+      "mla-dualpipe-kv-pool",
+      "multimodal-computer-use-cascades"
+    ],
+    "added_code_blocks": {},
+    "revised_code_blocks": {}
+  }
+}

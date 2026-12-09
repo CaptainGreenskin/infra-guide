@@ -1,0 +1,3386 @@
+{
+  "reviewed_on": "2026-12-09",
+  "base_source_commit": "e690d9cad76274d3496af1c6b711178f5af9fb63",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE87_SUB150KB_RUNTIME_SUB30KB_COMFORT_GLOSSARY_340_515_INTERVIEW_208_AND_POPOVER_DRILL_2026-12-09.json": "53cf91528edbcecb642d199f51cd9d6e1af31bddcee6428b69c43b7f5b798528"
+  },
+  "source_revisions": {
+    "dist/404.html": {
+      "previous_sha256": "911e0ce015d7738df34d0298ad4ec0c41aa45d7bfe23878bd24174b73cdfc1a6",
+      "reviewed_sha256": "6c6cc80e81165117b495b720bd081c7fd5fa6387845bee73f6c418c8c378deca",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/about/index.html": {
+      "previous_sha256": "0eb076edfb4b1238e34c28de1c176a886aee0410fe9d0a72dd1391023e7bb1b5",
+      "reviewed_sha256": "cd6d881344ce584150c4efcfaf05892435d26fea4d0de10ad87af449b54fafcf",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "5a98702569f074e07b3c0b71ee06d52f0b80d17ba0204f9ff4b4fbab211d33d0",
+      "reviewed_sha256": "a61dc6b63581ddafaa835d0963be03073c8dfaa8ad1d3cd2559a3bad160d28bd",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "2c9810bbdd834eecbba6b713cb52d79bffc28d65a56fcd890e1633263a88fb81",
+      "reviewed_sha256": "848e9ef466679475a85aa8d806049bd407e4002d47dbcfcd4cb5658ced7ab375",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "1676c87371f553838a7a675809b261b2542caa9c3b16e83dd89141dd314b39ab",
+      "reviewed_sha256": "102290a8373f52d0b2e3e9dc09e39e5d9169ec8f615696d3a07e867066ffe400",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "66c0f54de94a089d46d5f1c5b3e389eb218fe354f4f021c857947c092fd3922d",
+      "reviewed_sha256": "093e3012d13c4dc620336b0ff95ff4f6bb2219bf3efae61dfe6113a0a05d4bfc",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "cdd11a3316f08e0f0c4786438c249e242ae5d8e9aa62f1acd2b4adba0b61a12a",
+      "reviewed_sha256": "ccd44d280cd8ba100fd09c5b176ab7f5deb02aa5062e8bdae005fabb081f6999",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "ccfcc25109c479662b30bfcb0d5c7cb56b1eeb49aafb50c96fcc430e0fa10d96",
+      "reviewed_sha256": "58de3141d1c248b7619baed5d0201de167274b0a9686957242ff85a58bc0b17b",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "354d1da77428a3e2fa6a1d97aade7a13ff3824c5465a6cc76d988f73539109f8",
+      "reviewed_sha256": "7fb4384e60134020b4bccb69f92716640f718982dd4b19e7a082dd9155069717",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "40255953af19739c911cb7a0b16ceae83e67918c4eae565e7cb049e777590e87",
+      "reviewed_sha256": "6cc211854e42e28516c78b3540933eb1de83141ab8cf409d072ed1094835a4d1",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "500738edd6e51dc427f71e8a540140753a097ef99582c4141ca51a8991a76efd",
+      "reviewed_sha256": "ea560c85c861986f463b2833bfd9617a7d4f956e80b732a2a4a0591fc4c18a34",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "59bb22b5cff20052d4c9ef6b07ba98cb9278c003ccd6eb8cdec6b42bd83cd643",
+      "reviewed_sha256": "ff666084083d58e63b41542cfc9b6c3ed24020665bdd5398eeb73de386db7c94",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "87c4fef8dc916327024a2d14d969b8067b3ce96b97f9548471ad7d2016fbf3f8",
+      "reviewed_sha256": "a8126baac6899d92759ddd825d2c20e1cbe27057014d5b05300a60c9c861be21",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "a66f05b088cd5342d0b3146a09e1dc7805233417e46035d35272c0db65592315",
+      "reviewed_sha256": "da0d4c109a69d0da6641b26371c6efbacff8623943a4866737c35dd96479d61e",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "1e1a5e7d4d552f530f24e7a5dc193e48a6108be939afbce79bcf7c3fdd954960",
+      "reviewed_sha256": "368c9838defe363f36775cdbc0d7c1d66855952e6aac478747bb7e4c4f3b7d31",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "2ccd5370f572df212ec433c53b20b0c8f3caf127e28c24ba3fd447c814e1af17",
+      "reviewed_sha256": "017599465a5ea3cd735fc7bf67644f19dc5761566e1a5e6d41434f14ceddb0af",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "78d98921c712dc65ea0e62d00edfc6e3b490634326a6aba8a531324abbd97be8",
+      "reviewed_sha256": "18b0046517be73d7ac83d3146be5da38cb441a57dac56a1e9f6b997d8c47ee14",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "12c6ad8a1285cabf35d21590f71b6046060e2ae8543e28014140cf6a1b536581",
+      "reviewed_sha256": "fd3b939651d235051d16785a7b7d3283b61a68804d02f7352fa0caf4f2a66f6b",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "1bd1d3d417194a39c4e9a244a77fa35a4fd01cb9085775bacb6e923d020492e0",
+      "reviewed_sha256": "387ebe0ae69da1dbd0f57c1a14224968563503727d48dc96621ffa70134105b7",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "8ee47651aa518420a6777604988bd72e8505cb31af39993311e7c4a585cce5fb",
+      "reviewed_sha256": "5ffd328cb20c1b317e066a2d29ae885bbcabc99fd74afb638bb1ec440d6f48b8",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "9b8e9c51db21de859601942a3b2c9fa2a7b6b8a38fd4641bbf6cc82966d280f8",
+      "reviewed_sha256": "7a41e3c819064f8b3a521515149a05e12ddf1d95392744ac90e4cb1293850891",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "6afb366cf4c58e814ce185c0cf2e752c321fcfdd36f83db987750bfacbefd731",
+      "reviewed_sha256": "b67bd0082d0ea9b6096c9c817f5016feddc00fedceb0366d37f21a5d3bcf8392",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "aaa548ab7676cff134295ea278f11769ec7016a26aceab2dbe5ecfdc2bffaebf",
+      "reviewed_sha256": "1162891716c1bb19f940ffb554ec00826d3c26455536461f00053a5fb05aa610",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "a4e2af6967d2ec8f78cfde4708204bd93a5915e72fc04139a21118e4bda85cbc",
+      "reviewed_sha256": "90fce3081dd7c894007dcbf4e475bfa03f7cf009eb3d42bf82c28c9bdecf7247",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "1f7ad4d4652e8d93b6848435e3e4cd1dd442767ce7a1f22cb4d5ca3cc877f9f9",
+      "reviewed_sha256": "80c88b92ed59ecb597e6feeb4f770c7f37a184a38f6ff754fad6b7344b099547",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "85ae70e0b56c7c2e872c4a4b4014c3805e295a6baedc9a75575215465edc9efa",
+      "reviewed_sha256": "61e11b89fce9c5b4bee3d8ae990d4081e2b4c0ac7da1421d7773acf5e88f00a6",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "2bdcd00b1eb2a6ff99bf54fa946791baeed405eca778a991673cbcd53d21e816",
+      "reviewed_sha256": "8e31ecad7002336e40c14ab483fcbf773cf37fd407a4fb9439ab1cc6914062b5",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "410499f4f22bb415d3bd0758833cb7b3d1f99e63eb9c9b64d98622dbb743ca49",
+      "reviewed_sha256": "17873a1cb4cabf2fc20ab9c6bae0eb36c8ec72a9912798df26437f62510ab657",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "eb3db8e9b59409c8326bb08fc6a06fb20d527937e831c6c149ecef8c08c80671",
+      "reviewed_sha256": "81c0c407cd98251efa36054672ef7f57ad0265962a7d08a19eaa81dd60f15dd4",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "f8f7feac7c2be5b65606530f97b87c04b7af45be408e858f70278c80aed002c1",
+      "reviewed_sha256": "c1d75982507b9c103baaa05ecdd02c85e5651c3a4d5f9f646eeb56e3a6160182",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "52e0464ff82e0efb1e09ce21564047fee1fff35f55973f8e57c4ca9fdfe35ddf",
+      "reviewed_sha256": "7d8a95f3403a2b8522975f2c4f970f47f6ec574c1cfa692b96ec9efec45d23e7",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "3a24f2d4658b34790fc2561beb405f15e00c64b463fdfc1db2373db13b6771e8",
+      "reviewed_sha256": "a0224e018284677fd3ce91484a157f734f4318d50c55e8294a611afbe7767160",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "21f4dee298bf71cb085cc1a7ea5701d7dcfaf946eb5349ed165a2574dca9751f",
+      "reviewed_sha256": "ae7d3f1b306143471ca4fe2d73b03fb0736a9626c9a223325509de5635e61e15",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "beca6fdc987c77b76f3e85917d705b97539f02120ace059e8c9258dca890b838",
+      "reviewed_sha256": "975cdc7c239eba394050648acacf4b24ca493c3d4f6706e84454bc74cf44df3f",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "03a4c7d1440e05f55a3acc2be79bbbffb2b72413b14e9bd2ffdd84e4e28aef88",
+      "reviewed_sha256": "5b4c7816bac7a286145715a005006c575b2994fd746f0c2b7df0367ec96fc7ce",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "adedc57facd1e5ebdfd66710cb0c4e3a0a3fda06e0cdcec651b4371bee4a3f59",
+      "reviewed_sha256": "89fdb10fab9b8de9658c0038899ee5cce0bf5fc14d189b9219aefb1e9181e147",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "bfa14c233052edbb7ab145f0efb0077e77bddf652e710f35c748479d23bef42c",
+      "reviewed_sha256": "d01d1e57c115e6e6039da0f64a913be2f57d59e0f642f5724fe6f32bd1c375f6",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "9239a5a19289f7323a0a5c1f149eee000d83c27ce11e032931632a64156d959f",
+      "reviewed_sha256": "c3581f482641e5147c48011911ac2ca70888181eac7835779138697c2b83b448",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "2eefedd03752a4b990f892adc6c33f37104b1723be4699099eb0efdd0f168df9",
+      "reviewed_sha256": "969c685bb47933bcabdd6a2368a54fb54f1913b38c00f1713d3fcc6e57714707",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "dbfb45ab542f178733b2ee9e9f9c2b4ab311b6e5770988fc4fc67dc7a1477a9b",
+      "reviewed_sha256": "996473264a64e5cc711b562924acd67556a3b3483fdc9f48fefcd29a791bad1c",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "22fca1e646876e7256add6eeb3ab9a613557a2afa81a1560c46d50f38ae93071",
+      "reviewed_sha256": "fd064bc8b28ca863034a48a6d9540b06ddc8acd4b60e8ada4b40a5fda8c9e45e",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "6d72d5add28e7ffce8e6ecb6b2877842c01870ff82f73f8e4ebcc5fb1c5c36d7",
+      "reviewed_sha256": "f88823890953ec6f734098125a26694f9f516143b0c78790d86dc958acb3860f",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "583a93016ca78e6009d13e1b076a602dd999bb8d9a8eb81086fc15a0087fd9c5",
+      "reviewed_sha256": "4e22905c55066fd1f46f5342e2ef0b8c17825dcf53f0a32164a562e765b1e146",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "c3ada1a9d8cf56232f2cd4b59878ef5efe805b1cdb016cd9bf1ab4117ee65693",
+      "reviewed_sha256": "9b5b457bce878e3b9b0d79d73848f1ee8d61983648131ce169d1e84abd1b9a3f",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "11510113c3866aad446d8aa088497d4d88f19e88e5916b8ffc05be0bb43ac873",
+      "reviewed_sha256": "e6ac5e1cdb4e19acd91d7301f7a48c45841fa18a9efe882170f61a6edb59c214",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "c0867b2cebbd607d820b3ba53acbeabe086e17ebff547979fa01bf29c8337b78",
+      "reviewed_sha256": "931110bffe570825b02c60cceb8450ea513d0d9ead095e89a4f47cec6a17f7a4",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "329147ee47bb81209404b649caa7ead70025fe47ba11a3ba71a6e2cca1b1f597",
+      "reviewed_sha256": "72f4d28dbfda7fce5f3fbad0b6a51ccd9392429e9bff60667dfd86eebce5212d",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "6df09ccd7bd4a108bbbef1c6295794da94f27848ecb9413be94f88210479155e",
+      "reviewed_sha256": "0e9c88f97543988211a098e29630630c33270bcecf91f0d6b02ec1609bf1a2c8",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "e3129870721d758c0b12cad1e16eee0408bd004523324438dfb272db1ba048ef",
+      "reviewed_sha256": "69ccf1d73f568324f17e4a6e0953e5230f9142a5d660568f5fcab0e4c5b61238",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "484a4bf2dd60edf0cc7b9ba2253b770f26d1306218fdb7a774d69d1b4f43f89b",
+      "reviewed_sha256": "7ae4e320ba8cf6ddafd4eb20b622294224c3f00725537455e6df1dd6a7583038",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "1a3a02d3d05d55bc037d3b5edb8734245312b9cdbd6f33fc4c802d88d0d3b126",
+      "reviewed_sha256": "d822d0bf32a0b6c791886e06ee194dbd3c2a3911889cd252ccd86f84525e22af",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "7f3fcb354d69b5f02a6d5a12e197698d2acd3b40c420d5004c52fd318948b7e5",
+      "reviewed_sha256": "439de7cde9702660e4c6355b87cf5fc44f0b65a71a85e8f0bf0bf38fe364268e",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "b823190c0b84a000584733dc9429821a1b4d7b83685b731fdff7c997e7c7ab38",
+      "reviewed_sha256": "9b8a613a9b521685ec6e5a84f2c7b4ba5c06bb787d5c83660b73519c802946f9",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "a626895737147f6ea19d118b7fb7bb9198ef9939b4e3ce13044f7828b1a47ea5",
+      "reviewed_sha256": "e113cef0621e05697b1d084a109ad13a0f93d40c8eda99b10abe16b2fdd031ba",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "ce3d247d8b4afff73cbe1c8320d1681685b2515faf4b5796f8e766d7d50ed278",
+      "reviewed_sha256": "c802777b551676da2e055d2b207844801198500aa9f0436bb397f4215f135744",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "8d6a0385d857a0bf39d445a893d1a03c7c2df376753c5d277a7316b1e954f52a",
+      "reviewed_sha256": "365c667a7a7ee712ea4bb8719a87c7098ccf3fe8536b217da776be13af679ec8",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "bcfcd557bc4308e37d86c783997206d18ed664bd04af0162fca5b95f673bd3c9",
+      "reviewed_sha256": "6f636dd42b3e3eef37e478af5654994adb23aca396b0164f7038793b57f59f67",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "a6652e3c4d57eafe0bbd50d1c8c7e3873ab79f3bda5d9ef730a9ebfc3bef1c3d",
+      "reviewed_sha256": "efc0b71f5b6a63a562634d277221a85e3853ec33c035c2172b2b9a3c48e2d0a7",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "d7780ea41d071b8caeaf4379642230098105a7189e59bef82eb384f84bb92968",
+      "reviewed_sha256": "64b7c97f827af0d0bd1db57548857bb7be90ff6b9c50a31bddc9466b54c745c0",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "28cf73c6fabced01fccb24ea320d73589a48c7d939dd244f9e48e94a04fcf9b7",
+      "reviewed_sha256": "f7b5bb85099cf9813a4e28d4ffb5913e5a20f733943e2606ebed7573afb6fbcf",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "0468d9bfdffe3ebc9bb34d4484b4939947a52a01447f1d51dadaff6bb111a754",
+      "reviewed_sha256": "9affbffdbc889609894f4f7a98a8d13e9974937f563d4b329cd2f77ec916939a",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "3dcde57f5c294b6d7d5e8b1eb008d6f7e5b251f8e7f37007d54dd26cab96f0de",
+      "reviewed_sha256": "74907ff26dbf2cddb0cd673583051d1fe2d9404f3f7a60ddae2950407d20abad",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "f505914f1da7daac9e6d50d1e1634b70a50cb3a0eb8ebc525ae2cd3bc5e7b56d",
+      "reviewed_sha256": "ce8e0e871eb0ba76e51497438390f0837330271a95347220c8a9c65b5bd28ce1",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "d647e4bd79658987b96f622d5559b097e27b59aee3a17a8965a50803cb20cc7d",
+      "reviewed_sha256": "162940bddd87cde9a49f37e0be8b2439fdf6395809a370035ceee3eda339a190",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "d0d3a2a1c8838d00d57737105d8c9d68b9f10b208ac79ddc07680f7a8827c045",
+      "reviewed_sha256": "a4d28f468949ccaa329c05783c32e1ce2f406b53d005dcabe4857a0db5d9f006",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "0e49671e4186cc77fa61a001bf89b65e2cf23bc99dc22e04815febf75525bdac",
+      "reviewed_sha256": "fd1fa549d742ef5f6e385b7c0264e57f3dcbbd9abe175e34bb556eeb1ade63a8",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "311f4a8cd31ea29b46870ddb907c58dedaedfe833b6eae195a9f5960d48e833e",
+      "reviewed_sha256": "0fa054e51c41b173db782b49f569ca493bdba409506847779f27359f3529482b",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "06acae82f77dc705aab45adc492e2733e5a76327d8c3535406c99673cdc69432",
+      "reviewed_sha256": "8dbdb5e236d370d36f176d09e6f801572b38029af45e08634d9acf77493a6cb2",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "fea7574226f4ddaaa31d6f368cb07028be5213e894a8a8e68037ed790c2b21ee",
+      "reviewed_sha256": "8811db5c7f9bff61949c166dbc817b73a225a71012b64c70e1bd051057acd3e9",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "151a6a02dd002b315fa686a560b2ada48ab088d0e6251d92727a064bd2f79351",
+      "reviewed_sha256": "b425a2f6cff04f77e08d6450dbb69e7e8276d2bf900927b6a7fdf9a47a2db8bd",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "0363c871131752b3ffb1de937399455654dc836505790f095b00e457dac64ee6",
+      "reviewed_sha256": "b9f6cb3443c5885da95759c65d3b25c14b2e397bdc27d067f5ecd0724e56582b",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "baf124a6cf99c9c569a2dede33156f693c9dacf2bf647c32e4f73fcb85fa0fd8",
+      "reviewed_sha256": "0cd5700efb6d810dbfc5d5f8a7a550a2228150602013cc275c240297625fcb77",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "66ba26d9a1cfd2bf6d3226ea9077357a221e2be5e7a621f36eb9ec46e6ed5876",
+      "reviewed_sha256": "ff3badd87368a3c2aa5ea4d44e01f2a8e647af6f850c345f1d3730bc6abf5e00",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "06ca149570c5c5337c1ba7239f2766858e3f8257f78bf0f7223286f1aa19fa9b",
+      "reviewed_sha256": "d665957c8e7bffa3e2019098b88c05a9307243a1a41974c5ae9294fc6e6f0d90",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "be3eb456b4ccc989006230c5680ff76b137e4170e9fe00edaf8d819efc22b950",
+      "reviewed_sha256": "5001c2e91eb91de2f26e2573c9acd889271534cc01cf1a265cccfdd95dea52cc",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "00b33dc84f26178db3626dbc0a2f152de7bc0a0b1e2e63f933f8c38aa32b5f99",
+      "reviewed_sha256": "604126ab9ab23e761090b76ac759650c35dc2bd8794c81b75dc6be2ecb3672e2",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "d3a62173570835fb40829559aae0055b7a95fa4b8bc10526ad9de6588e02bad7",
+      "reviewed_sha256": "1617009d306da6226707477d3caa55cd97ac403ed6880de961c2d369008e2f8a",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "519b298aa6674b3ba7a8a6dbb0439a508028d89b724c3bd81738c7009df621c0",
+      "reviewed_sha256": "bc62499764026aa4a8858f93ff5e8423f47a600bbd2d28c24126193dea3a10a5",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "3bdb7f127d1d87620fe4d54fecb8f2c2cd31ae718f7907b256963285b7c92e79",
+      "reviewed_sha256": "a39cb68053a6ab0ce00ed9a9a3beec07f701630ac18bb3abd07c676b09598b7a",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "3bee536606755d9490bcbe344bf15d55e38e99a33dbc4613768e349f94e48c3a",
+      "reviewed_sha256": "99b8df7f5024a1e283944bc170ca098dc6632433f5122d2e2242a7cbe62a7af6",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "59d8eadbc32a0ae4dbb4cbb218ad1789f7734bb404d1e1c63b74353f072ef514",
+      "reviewed_sha256": "0a5fa8d7a25f610eb4308da0eeab50600b0cfad0ea1ec7d070fec2ca3091b61e",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "f3943a0e808ddc62f34f49a3ce64728dde7cb6dd8586ee2564fec5a2aa631367",
+      "reviewed_sha256": "99e0c07073818e2906e276d8aed975999c291d6bb24c27f23aa9b460f5cb2f93",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "ff5fe7d8feeb3371a618bbe9ef9fed2a77d493aa0bb230ad9761aa796c7e009d",
+      "reviewed_sha256": "1d0022fb7922a59ea80a88b7d271a4be71a41dc08b60bd2d56f73efd56549a05",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "6f44ce577d90ca77216160282a8f1f3c62376e71d0b9bd8c385b71c631271c57",
+      "reviewed_sha256": "6cbe29ffe2eeb761d8aa80effaeea29e4cc92737a516e2df464c40312612c580",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "de056b6c99c44a22a2f2d6e0f035ac551e5414b46e1c0cc2a44cb6ca30ce1431",
+      "reviewed_sha256": "cce2767ba5292718fbce3f621ccbfbb877896ebafe84bc624aedce994c7cc5e0",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "a1c4756987e7e2476477ba929990956b921bab21a7c395bb64577da5613fd6cd",
+      "reviewed_sha256": "66f677d43e79604740d637208bde30f7690e2b0f5f6785b0cae70ab7d1792bc7",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "e986757fbbb2c185b3b1ff18f31550e161e9e6489799e6b1b91e71347a1179d8",
+      "reviewed_sha256": "344c34f58c3b004cf36f0614fecd1917afdecaa3c207c714b75135fb77acca28",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "ef9d8eafaaf9d45490a1e67f37be6aaf9ce1e5aafac978392ddc50f59da6978c",
+      "reviewed_sha256": "d648d7451d574d22efd5aa8d5ad7d84586d10225dba7a6e532242578c1d8f007",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "6ee8dad6575596ef256e455dbde93ea8e044177d23cb49fc7ff3ca648153d7e9",
+      "reviewed_sha256": "5863c50f000cdb57088834976b03792cd30f0b871c539e1d807e7658340e5d89",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "e4b5185d5d816209522d39fca03f71fe7e8d0f0875a2056b1d618bcf86d1b644",
+      "reviewed_sha256": "6f6ed8222578849991668390b37299b08d18bda6e34e8a7e2e6c1e4fcf4c605e",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "ea01fc371d62cbe7ec042c15db0cb8d8434ac79730d7ced85290c9592a54c026",
+      "reviewed_sha256": "9912144186a205453ef4adfe9359dce39137f6cad63dd3909392341c06ac0b38",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "507ef7cc5ba060717373c32025b208a03352665ce6285278bfecf875ef2c3a23",
+      "reviewed_sha256": "393a3e68a9ad7bbd578ac0b8588911a4a7f1aab3340b357544b8d03fe3c4b44e",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "65c1a79740bc794bcf4bc1921fe8d5d93aaddb9bf131fa534bddbde7ff964c36",
+      "reviewed_sha256": "a6e223f7de295d92224deea8e2d0bb21063d2f0a6748e769aa576208fb45ad23",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "2f6842fde2685e3c09af72a212971c3b955276b986f6a905548b6eca462a0009",
+      "reviewed_sha256": "3388c080deeef5634e7cd5a8d616696f852d85d7292b3c0095ece14350aea215",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "77628c249b370b60ea4c8d79598ef35bae3fd6db06fe9673d1ceaf04de7e0181",
+      "reviewed_sha256": "2b5ae8ba368540f6b6f9faa8cdcb5171b8a8b43e6955da87194185d740c57a4c",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "1e65587f397ff8be51effe1ff37c7127ba5069bccd3bd1c28ae2904b537fa109",
+      "reviewed_sha256": "f3e29627443ece10728d8766465d2f467b00e8f838601dc67c5650241bf9dade",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "13d1fbfd951f456b8667a2c2aa6bd8ca1a059883a4a3618c1838098d941498a6",
+      "reviewed_sha256": "d801571f4235679c88bea227b3a4a6329e89b092bff88a8d9d3a183412ae081a",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "9a77e065d2c66dcdbb439780884fbf28feab0c655a6086de7d224d2ac0941e2d",
+      "reviewed_sha256": "aaef09141e817975132756f291da94d1583a5f25fe5e3db621347a8b2e6dd85a",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "0e9fdeb187250637842545595d1b0d3a87e2fe2478ba0a36e106e75b9bba1318",
+      "reviewed_sha256": "9914c60bf79fb7376b9a2d9555b61a6deac12e16e1c9a5e2837745b1dd812d81",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "35527bbdf20cb9aae205af5b94bb90e940be713f77cceaafee931dbe60c7a936",
+      "reviewed_sha256": "7d6102dddff3397b7208fea7af9ad3c907af4927922a170ef62f3a22fa6d4383",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "a50b2b8e263aa13f63a9ee24952f18ce345cd02c579c510cb40ed2632243e817",
+      "reviewed_sha256": "e13c52f375bff8f1d6671c699daafd392b2ff7d53404a02fb59688c2b4e77cb7",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/chapter-calculators.js": {
+      "previous_sha256": "74fb5207127e15da9c6277839af80dfceccc6874d9c01f21c5132410be6e323f",
+      "reviewed_sha256": "e31ed32807a4e32f4887a0f1443b46a6cf16b0b61527016fba4a4c0ee69dd95b",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/collection-workbench.js": {
+      "previous_sha256": "bd8b3459518c4505bbf0dd2a002009301b29b0640b65cb6894fda995352c5b6d",
+      "reviewed_sha256": "7cbe686c63271ab6ea3f59aa2b67c6e41960938f04a7b73d5ceba646d25337c0",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/courses/player.js": {
+      "previous_sha256": "37ea5acd1ae461b1ed4b931ffb004b45547ed8e4e6c0bd55bf38fa82f746be57",
+      "reviewed_sha256": "96a1b82f5f597eae798943d9fe0308017b282b9a55dfa5f01c5314922c501901",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/glossary-data.js": {
+      "previous_sha256": "9cca0463f81b5febf8fb22e9637b23ed3776b1c684aeaea1a9209511a8954d77",
+      "reviewed_sha256": "2c63c4dc76e63849e7bc726f5db2b617e528fe134dc39706d8738e49dd7beba3",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/i18n-en-ui.js": {
+      "previous_sha256": "1e92e02b5e8423eb2ea2c2d83d1b8fc79ae46bfa80cd8ef86a5e66396685a791",
+      "reviewed_sha256": "b07b8746225eb17ed58c0f235666d07528935a365894064c8fcedb3d006db4a2",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/index.html": {
+      "previous_sha256": "243761ed657e031345223fd4a3e621cc7eb4e1b09d157b03b7b987669671e406",
+      "reviewed_sha256": "d37313570f6d947fc78aeb0cf5847f7ef48f099225a2db32daa2a495bc6e739e",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/interview-bank-data.js": {
+      "previous_sha256": "4bcfff971fee5a03c4a4981db52f5e4a5fbe00cdb9660e4ffd05ac970667902d",
+      "reviewed_sha256": "0f2a032ef77cbb48d2d1cc5e7a8f824a2c4d0305eede37b96ad7aed44393f59b",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "69fc6f4975cc32609666b8fd90a102b801266ec5f24da389e44dc034f304209d",
+      "reviewed_sha256": "c3d8a59105531568e4ffa6b5798ba824bc5ee096848e963324cb89869bc39f22",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "2bd681fb88b6b2f148d49e0b6ea882d18197c30c400e4d6a2b9e2ef920935f78",
+      "reviewed_sha256": "2066aa5e5e31f1c46bd51a8b4844d7517905a77e567f817e0f1c5e1a010cd8e6",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "289f8fedd64cc78695195d0838d4846a2530af6d16986f20571ef55d8870606e",
+      "reviewed_sha256": "8d0e09621cfe3975c4294fabfd5871c150dc3763a63cea6c4f6876e31654ba61",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "190e5fb0cff1128ac8de1d87b3f93b8a83aeda5045625b6b147a3ce143c4ffbb",
+      "reviewed_sha256": "da1919eeeb085d82d95ca3d2357eaf655b1012c3ea4f37b2acd291e2572e1d5b",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "e86be017845be6cf04ae9f9814acdf053a05e126101a0afa782e700582f0e03e",
+      "reviewed_sha256": "ebdb30a9031e6ed04e32a5374d020a53e71ff0ed46f4d7498fabd833505e0e33",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "3770ff72301d892c9488c80527df826ff6f468f8963a01474bdca2df13eca61d",
+      "reviewed_sha256": "990211a132b4bf7f316219761a16c67bed2a66f525051d50009ee9e1a2f9c285",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "9bf72c09bf95beae488dff445761a7adf244de92ce0bd7f988db3ed147de3175",
+      "reviewed_sha256": "655a53b6c8c231bd1fb2527b2e880e72527d07f1a1c6b2d6d5832a82a32bd50e",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "3909a57e122033789d97528ac204b099345d6ac50921b7feb51b0dad90e8569e",
+      "reviewed_sha256": "bc64a01b1c4d68c2b5ba6dd69e981c9876110b77a89c39ba1a4582ed4bebfacf",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "168e7a39b4de8bf76487130e361b90c543113ff7fd82b5456ca67d0fc5786573",
+      "reviewed_sha256": "16bf197b9d10e79d508d6bad3bc72d0e5623cc8d057cf246105d429c2535c84f",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "d50d2398b562d35e5dfcd2b7730dc598ce3e08f97cadb06fd518861e6715e6cf",
+      "reviewed_sha256": "a86187c708101b9d8e7fd4e419a7358bf06d7dc7485f92a046ff12fa0af9e8a6",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "f7168e2b86af5f665810f59a8fa685d178a47403524d1b0532cce75d5db845cb",
+      "reviewed_sha256": "27eb0b96de28ec1df28f91e17e572630efc1607439f239f86990bec55b403d18",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "f40920686096e8c6f9b291c537279be85611df1e24daabe2a6e877135e28f2f3",
+      "reviewed_sha256": "a77ff6c59664f565c1c5d3b0083c7b467ce04be30c1399fa9b92ded30c86e9ce",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "9e3d8ea883058a6e5263441f85c2cfb7bc2a376e6b02d674579681737da84e69",
+      "reviewed_sha256": "1cb092d21256a8027150995851c737baa8afc7ccc16e0bde1d41ddc43c1a239b",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "41cc1e50b66cf48c4a5ad0527db35d790d6401fd45980651f3f2d875f94b02b0",
+      "reviewed_sha256": "1c0c918148e53aa8bfde389641515ec5780d17f86f30d9a182d8fc200097f4f4",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "c4d4318957a9a73f05da342e16556a698a552c189a7bbc8b138ebe43970cda9a",
+      "reviewed_sha256": "c43f9af941c02a90b3ce72711a7b58a23e2d0ed936375d5c258d5d83f5bd3bda",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "a441f7fbfbd94cb30c53328cbd51739a45c9c63a98b8391f96716577eb50a8fd",
+      "reviewed_sha256": "226585b7b586d8ed3ecded2fea0646ae9c6b2c8874c84c5c61292c075dcb3594",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "b34ad778a7c4cadfee3eb192661791b925c45792c0e67d733e0dbebf21b380eb",
+      "reviewed_sha256": "26a84c122a10df1a686833b53194dd95f2233fb898c7fa95c29f81cd8b179dff",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "8027f880a483b4c5185dff13f05f0e6b6ef08a0b40195db884a44df9620233d1",
+      "reviewed_sha256": "14a03f325010299ec8fbc27ac8bf1995f2e696e21aa6707635db1db5fb8f3b62",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "a7ce2e7cc9b309e508fe43a65beb7260279a2850bc6df391993a8999383831cf",
+      "reviewed_sha256": "4f9c6911405bda223f13c785c6b1d1bc79767571989dd6eaae24907832af1c33",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "1d475cb0760de33d292f0907486f97b252bb9fe372f78924f6e770f68cd37713",
+      "reviewed_sha256": "3f19973ba2dedc48d59851f2b85d67d5691e0754e9604b310baff06e19dcf5ab",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "d6a9d0f6181f6ee95a623b0f2476558f3eca6c8bfaa5ee4daa2f93e98b2404de",
+      "reviewed_sha256": "c3d7b53fa883451863eab89dd9abb1c831ab49f0102ded8d4b0f29c2e9024575",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "0fc315d755e3a3587dfbeb8709129ded8fecd38fbfb1b7ba9b7b4cd7c0c96a12",
+      "reviewed_sha256": "1b4daabca34704bcf58760a367be196cafc52471afcb418c1348de29ca8cbffa",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "7df78a12f51964b4ae619cf1d6279f1b7dd3f7eb33f99850a57624e1e3ffc5dd",
+      "reviewed_sha256": "149b5061b74a701e5496e8a199ae40a8f242c02a5cea2095d62ebdd8821e4321",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "fc80f5e195e9de6da0a6b8997678ed8f62b4d07d9ec3bada18a433b42ca7ea51",
+      "reviewed_sha256": "a4f23dd136105eccc2af35ce1a96dcaf8a92c483487e9cf75cccaaa50810f1f4",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "f977d93f39b5299694877c0ceef0078ea0d3e7df082a97474b6964ac4f59ea3a",
+      "reviewed_sha256": "72dac625b0100ebd9a182a4bb4045a5ba37a75d8d94a840f2610da3a1c726b59",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "caa7e3d6c3651c3912ec17d730918217b26be522e1e818407f8d9bc71a579ff5",
+      "reviewed_sha256": "bce55e083866ee88c8d9d5a1a67699ba239ea84a974f62470f30dc6b9fc88ef8",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "94e7f5b1a5fd9be5da479509d489f441e87ddc837a4de1eecbb8c5e9dfc83eec",
+      "reviewed_sha256": "3e551cd95b0a72bbfe6a2db2e97878bd43289edb412f247c427c25ae001832dc",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "0bf47bd572307ebf8debdff571d855c5fdd30a4916e70d2b926073100ff2ae61",
+      "reviewed_sha256": "455d99166b346062ed16529e5d976aff9d021d74ebf4db23a7478ea3547870a9",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "14a68fcf20bccc09a3e1ace55d1b1674e07995876336bf978aa205a3c0047ae9",
+      "reviewed_sha256": "b015c7b0a920a05687460d8412b6dfeacda7fb5360ff20f222cd1e3f2e6bcdc7",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "f3d2aa446ca790d707ad059abd8196a7b63dcdc5231c6d04ce564c0d6e52d960",
+      "reviewed_sha256": "fb340c6bd08519515fa28db501ca135da354c5bbf96bb786108dbb36b5eb07eb",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "1a5b787e7d403dfe8a7ad10f8505643c1d5829615cfd89a4aadfcf346ad4c8cd",
+      "reviewed_sha256": "885607e154334b4e5a2700ef3183478b9a5be1da2738b40a14602302531fd56d",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "96027275a167b6375116d522dc2b5d18c3a8cfc20c2bca197c595cd952fa6193",
+      "reviewed_sha256": "8efe42e8eabbc356a1086ff14248e1d8359db2a25381efe6ff932bb3e213dd13",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "3c842d2dc3c6197c86315046090af007af08e1a740f523052bf052b5f01419bd",
+      "reviewed_sha256": "1a0dd0f98b345b9332e8829ae34d2eb13d019c2d1f79029446e65e24635e929d",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "815da024b1deb6f70ed30d48d30844c8a347e4c7c259534342f80b60c76fedfe",
+      "reviewed_sha256": "a7340e7316ed49feb4af73f3a6a3c7b495b630c3848a8d231cb200c86f1073b5",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "cf49a13c7817ace9ff6a4d1d228a983a191969085c8a8e10c84d24b20eaff904",
+      "reviewed_sha256": "b3a3b5d24052b1dbc21124107f042c0d3b61910758818640e34e444289b6c85e",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "f8cc952b61a7965bc2886027650204d619081f580004080f4b43d3867d9bddbb",
+      "reviewed_sha256": "c64b00584200c18c0eb7d5ead3a3d1b12bc0ab659ba0f317c3069770de98384b",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "b0aa3c81406b05444566b79667e052371340fbff62f8abeb70dd5321c7209d5c",
+      "reviewed_sha256": "7e0ab761bd19bc04b2f62a8972d77cf5fdf6fb4ac1526ee28be510f9c93ed0a3",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "f2770b4ddf1993be10961977d29ceb3d9fb27e1bba9877f2b896fb4041e20d64",
+      "reviewed_sha256": "5ea41c8a8cae5071d9ad8cf7881295cc5c966728a7dae6406e33a20199ae2dcf",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "fe89b3cfa2be60e015ef2ed2c02eb9a64b090e2fb42423e3225e7c17a248e613",
+      "reviewed_sha256": "dd59994f07a268c3ac447df00770002c41f1317b4505fe09ff48ed573ee42243",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "222cd2c965943c38ea1e36a0f8520d4bb2d815d81f6539c54166d2607ddcdf0b",
+      "reviewed_sha256": "61d074c1558652a866b04a44ee5691bc30b2122b288bbc25247b7048e1e33d98",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "e9b74b32ef2fd4c3f32752daa5d76ceeee1ecc5699ff640e529cd9e06068e5e7",
+      "reviewed_sha256": "c6d4527c234bd7e7d8b2a01cee26da0f089eab9fa5a37cf6d0b0abd69e483acc",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "325659f7aaffaf5970fee01f4e6e4f00157cd4dc659ac974a9ff5e114993c2bd",
+      "reviewed_sha256": "5309d38ff21d12e45c04c88885938b5590b295bf9feea9b5119b357566fc2ffb",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "837d8ed3725a7db066915a78cc638262baec2c91c95e78aac5cae83b0291b7fe",
+      "reviewed_sha256": "46333b33131b12303e89d4def545295c5f5ca17727b369922f23b8b7c358e28f",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "fa8f4fc2fec07315e28ed4a631d309306ec1a6143eab16f8f5c7de635a174a2a",
+      "reviewed_sha256": "b349b11f3e1c47aca3b089cf5904b268fccac3effbf9e85e88030edb6e28b631",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "scripts/check-chapter-packs-perf.cjs": {
+      "previous_sha256": "c980eb1855e43d020d52a5b662cc852c2416084b991c395b0f06e221da4fe926",
+      "reviewed_sha256": "22bd6e7e6930e983e31e37fdb44a79aba97710b71f6ff54380d5494b0b23cab0",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "scripts/render-pages.cjs": {
+      "previous_sha256": "a2c34284f8d824fead7c27db4a92c7ff4a084df9a65979004b06c2a42ea766b2",
+      "reviewed_sha256": "a126dfe961589571186c5ccf9b9c227cf5dcbdf1788a40de036a3c1372fdafed",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "src/chapter-companion-source.json": {
+      "previous_sha256": "b5afa63a0e32f37c71a1a7372a26d525a403a9e9fc69ada7bb6f1e841bd4d88a",
+      "reviewed_sha256": "c5a167ed57082fec4169e5b8bc0730a490e57a5eb0f728e5ba40dbd71f1f5128",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    },
+    "src/course/player.js": {
+      "previous_sha256": "37ea5acd1ae461b1ed4b931ffb004b45547ed8e4e6c0bd55bf38fa82f746be57",
+      "reviewed_sha256": "96a1b82f5f597eae798943d9fe0308017b282b9a55dfa5f01c5314922c501901",
+      "scope": "Wave 88: 220-Question Bilingual Principal Interview Bank (208 sharded + 12 core across 105/105 chapters), 12 Interactive Bilingual Troubleshooting Decision Trees (adding RL Post-Training & Vector/AI-Data Triage), Bilingual Glossaries 355 ZH / 530 EN terms, Chapter-Top Drill Q&As action pill across all 105 chapters, and live ZH<->EN toggle parity for #scaling-demo & WCAG tooltips under Sub-150KB reader-runtime.js / Sub-30KB reading-comfort.js"
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": [
+          [
+            "sched-ext-hugepages",
+            "当通用 CFS/EEVDF 配额调度在多 Chiplet 大内存机器上遭遇跨簇缓存失效时，进入 sched_ext BPF 专属队列与大页治理。"
+          ]
+        ]
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "sched-ext-hugepages",
+        "prereq": "先掌握 P0.1 Linux 进程与 CPU 配额、P0.2 虚拟内存与 OOM 账本，以及 P0.5 CPU 多级缓存与 NUMA 拓扑。",
+        "required": [
+          [
+            "cpu-cache-numa-cxl",
+            "理解多级缓存行与 NUMA 拓扑延迟后，深入四级页表 STLB 覆盖半径、2MiB/1GiB 预留大页与 Linux sched_ext 末级缓存亲和 BPF 调度。"
+          ],
+          [
+            "virtual-memory-oom",
+            "在标准 4KiB 按需缺页与 OOM 账本之上，治理透明大页（THP）同步内存规整引发的尾延迟尖峰。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cpo-ocs-liquid-power",
+        "prereq": "先掌握 C2.4 超节点互连与智算中心（NVLink 机柜背板、RoCE 胖树与液冷基础）。",
+        "required": [
+          [
+            "nvlink-rdma-fabric",
+            "掌握超节点铜缆背板、RoCEv2 胖树与基础液冷账本后，进一步拆解 1.6T CPO 硅光引擎、MEMS OCS 光电路交换与 120 kW 机柜同步功率脉冲治理。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": [
+          [
+            "serverless-wal-pageserver",
+            "对比共享无状态主从复制与新一代云原生“WAL 即数据库 + 多版本 Pageserver”存算分离架构及秒级克隆分支。"
+          ]
+        ]
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-wal-pageserver",
+        "prereq": "先掌握 C3.6 LSM-Tree 与列式存储引擎、C3.4 存储备份与时间点恢复（PITR），以及 C3.5 主从复制与故障切换。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解不可变分层归并存储结构后，拆解 Pageserver 基于 LSN 时间轴的 Image/Delta 多版本页物化引擎。"
+          ],
+          [
+            "storage-recovery",
+            "将传统全量备份加 WAL 时间点恢复演进为“日志即数据库”的无状态计算分离与 O(1) 秒级写时复制分支。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cilium-ebpf-cell-architecture",
+        "prereq": "先掌握 C4.5 Kubernetes 网络与 Service/CNI 机制，以及 C2.5 io_uring 与 eBPF 内核可编程数据面。",
+        "required": [
+          [
+            "k8s-networking",
+            "看清 Pod CNI 与 ClusterIP iptables 转发瓶颈后，升级至 Cilium eBPF connect() 原地翻译、Maglev 素数环与无 Sidecar 分层网格。"
+          ],
+          [
+            "io-uring-ebpf",
+            "将 eBPF 验证器、XDP 与套接字钩子原语落地到万级微服务负载均衡与 C(64,4) 混洗分片爆炸半径隔离。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": [
+          [
+            "cilium-ebpf-cell-architecture",
+            "跨可用区架构仍可能因控制面毒丸全局覆灭，延伸学习单元化密封架构（Cells）与组合数学混洗分片（Shuffle Sharding）。"
+          ]
+        ]
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": [
+          [
+            "mla-dualpipe-kv-pool",
+            "在跨机专家并行 All-to-All 通信瓶颈之上，引入 DualPipe 双向对称微批重叠与 MLA 低秩潜注意力协同加速。"
+          ]
+        ]
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mla-dualpipe-kv-pool",
+        "prereq": "先掌握 A1.9 FlashAttention 与 IO 复杂度、A3.8 MoE 专家路由，以及 A3.18 多租户推理网关与前缀亲和路由。",
+        "required": [
+          [
+            "flash-attention-io",
+            "在分块在线 Softmax IO 优化之上，用 MLA 低秩潜投影、矩阵吸收与解耦 RoPE 将长上下文 KV 显存再压缩 56.89 倍。"
+          ],
+          [
+            "llm-gateway-routing",
+            "将网关层前缀亲和路由下沉至跨机 RDMA 全局 DRAM/NVMe KV 记忆池，并用 DualPipe 双向流水掩盖 MoE 跨机通信。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "multimodal-computer-use-cascades",
+        "prereq": "先掌握 G13 多智能体窄契约与浏览器沙箱，以及 G7 智能体任务评估与独立产物验收。",
+        "required": [
+          [
+            "subagent-browser-harness",
+            "在单向分仓浏览器沙箱与宿主事实核验底座之上，构建无障碍树 Set-of-Mark 视觉锚定与 180 ms 界面静默防竞态屏障。"
+          ],
+          [
+            "agent-evaluation",
+            "将离线确定性评分器前移至运行时在线门禁，驱动高性价比的大小模型级联路由（省 71% 成本）与时间旅行轨迹回放。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "sched-ext-hugepages",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "cpo-ocs-liquid-power",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search",
+            "serverless-wal-pageserver"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "cilium-ebpf-cell-architecture",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing",
+            "mla-dualpipe-kv-pool"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness",
+            "multimodal-computer-use-cascades"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 105,
+    "reader_mastery_claims_added": 0,
+    "body_baseline_commit": "e690d9cad76274d3496af1c6b711178f5af9fb63",
+    "changed_bodies": [],
+    "changed_titles": {},
+    "new_chapters": [
+      "sched-ext-hugepages",
+      "cpo-ocs-liquid-power",
+      "serverless-wal-pageserver",
+      "cilium-ebpf-cell-architecture",
+      "mla-dualpipe-kv-pool",
+      "multimodal-computer-use-cascades"
+    ],
+    "added_code_blocks": {},
+    "revised_code_blocks": {}
+  }
+}

@@ -82,8 +82,9 @@ async function search(query=''){
   return;
  }
  clearSearchSelection();
- $('#search-status').textContent='正在搜索相关内容…';
- $('#search-results').innerHTML='<p class="search-empty">正在查找匹配的章节、知识点和代码。</p>';
+ const _enSr=typeof getInfraLang==='function'&&getInfraLang()==='en';
+ $('#search-status').textContent=_enSr?'Searching chapters, concepts & code…':'正在搜索相关内容…';
+ $('#search-results').innerHTML=_enSr?'<p class="search-empty">Matching canonical chapters, concepts, and deterministic labs…</p>':'<p class="search-empty">正在查找匹配的章节、知识点和代码。</p>';
  try{
   await new Promise(resolve=>setTimeout(resolve,100));
   if(!current())return;
@@ -91,8 +92,8 @@ async function search(query=''){
   if(current())renderSearch(latestSearchQuery,rankSiteSearch(latestSearchQuery,candidates),searchKnowledgeCount);
  }catch(error){
   if(!current())return;
-  $('#search-status').textContent='搜索数据加载失败，可重试。';
-  $('#search-results').innerHTML='<button type="button" class="btn secondary" data-search-retry>重试搜索</button>';
+  $('#search-status').textContent=_enSr?'Search shard failed to load — please retry.':'搜索数据加载失败，可重试。';
+  $('#search-results').innerHTML=_enSr?'<button type="button" class="btn secondary" data-search-retry>Retry Search</button>':'<button type="button" class="btn secondary" data-search-retry>重试搜索</button>';
   listen($('#search-results').querySelector('[data-search-retry]'),'click',()=>{if(current())search($('#search-input').value);},{once:true});
  }
 }

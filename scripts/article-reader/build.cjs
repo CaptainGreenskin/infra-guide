@@ -26,7 +26,7 @@ function buildReader({context,staticReadingVersion,root,readSource,assetDirector
   if(!fs.existsSync(target))fs.writeFileSync(target,body);else if(hash(fs.readFileSync(target))!==sha256)throw Error('Content hash collision: '+name);
   return {file,url,bytes:Buffer.byteLength(body),sha256};
  }
- const names=['hostedPath','documentPathname','publicRoute','readerInternalHref','cleanInternalHTML','normalizeInternalLinks','initReaderActions','chapterDirectoryTitle','courseDirectoryEntries','chapterReadingContext','chapterReadingNav','selectedLearningProfile','trackRoadmapLink','learningProfilePriority','learningProfileGateChapters','readingArticleURL','learningGoalEvidenceID','learningGoalEvidenceKeys','learningGoalEvidenceReturn','learningGoalChapterNav','learningConceptChapters','learningContextHref','practiceArticleForContext','sidebarView','courseRedirectFor','legacySectionTarget','restoreDocumentFragment','hydrateStaticArticle','initInteractive','attentionExample','initAttentionDemo','sloCalculation','kvCalculation','sinusoidalPositionPair','sinusoidalPositionGraphic','sinusoidalPositionReading','sinusoidalPositionOptions','initSinusoidalPositionDemo','initSystemInteractive','readStore','writeStore','toast'];
+ const names=['hostedPath','documentPathname','publicRoute','readerInternalHref','cleanInternalHTML','normalizeInternalLinks','initReaderActions','chapterDirectoryTitle','courseDirectoryEntries','chapterReadingContext','chapterReadingNav','selectedLearningProfile','trackRoadmapLink','learningProfilePriority','learningProfileGateChapters','readingArticleURL','learningGoalEvidenceID','learningGoalEvidenceKeys','learningGoalEvidenceReturn','learningGoalChapterNav','learningConceptChapters','learningContextHref','practiceArticleForContext','sidebarView','courseRedirectFor','legacySectionTarget','restoreDocumentFragment','hydrateStaticArticle','initScalingDemo','initInteractive','attentionExample','initAttentionDemo','sloCalculation','kvCalculation','sinusoidalPositionPair','sinusoidalPositionGraphic','sinusoidalPositionReading','sinusoidalPositionOptions','initSinusoidalPositionDemo','initSystemInteractive','readStore','writeStore','toast'];
  const searchFunctions=['searchPlainText','normalizeSearchText','searchFind','searchContains','siteSearchExcerpt','rankSiteSearch','siteSearchHighlight'];
  const suggestions=json("rankSiteSearch('').map(({id,type,titleText,desc,module,number,path,anchor})=>({id,type,titleText,desc,module,number,path,anchor}))");
  const {catalogAsset:searchCatalogAsset,routeAssets:searchRouteAssets,shardAssets:searchShardAssets,suggestions:searchSuggestions,knowledgeCount:searchKnowledgeCount}=
@@ -40,6 +40,9 @@ function buildReader({context,staticReadingVersion,root,readSource,assetDirector
  const searchAcquisition='(siteSearchCache||(siteSearchCache=buildSiteSearchIndex()))';
  const rankOriginal=fn('rankSiteSearch');
  if(!rankOriginal.includes(searchAcquisition))throw Error('Ranking acquisition boundary changed');
+ function articleOnlyComfort(comfortSrc){
+  return comfortSrc;
+ }
  const runtime=[
   '(function(){\n\'use strict\';\n','const staticReadingVersion='+JSON.stringify(version)+';\n',
   Object.entries(metadata).map(([name,value])=>'const '+name+'='+JSON.stringify(value)+';\n').join(''),
@@ -51,7 +54,7 @@ function buildReader({context,staticReadingVersion,root,readSource,assetDirector
   "let progress=readStore('cloudinfra-progress',{});if(!progress||typeof progress!=='object'||Array.isArray(progress))progress={};\nlet checks=readStore('cloudinfra-checks',{});if(!checks||typeof checks!=='object'||Array.isArray(checks))checks={};\nlet searchIndex=-1,searchItems=[],toastTimer,currentPath='';\nconst ordered=modules.flatMap(m=>articles.filter(a=>a.module===m.id));\n",
   readSource('dist/plain-human-guides.js').replace(/^const interviewBankData\s*=(?:\{[\s\S]*?\n\};|[^\n]+;)/m, 'const interviewBankData={questions:[],workshopGuides:{}};'),
   "var infraEnglishEditions = globalThis.infraEnglishEditions || undefined;",
-  readSource('dist/reading-comfort.js'),
+  articleOnlyComfort(readSource('dist/reading-comfort.js')),
   "// Module field-map widgets are explicitly unsupported on the article path.\nfunction initFieldConceptMaps(){if(document.querySelector('[data-field-map]'))throw Error('unsupported article field map');}\n",
   searchFunctions.map(name=>name==='rankSiteSearch'?rankOriginal.replace(searchAcquisition,"(()=>{throw Error('pass search candidates explicitly')})()"):fn(name)).join(''),
   [routingGrams,routingBucket,restoreSearchEntry].map(f=>f.toString()).join('\n'),

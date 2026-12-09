@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><base href="/"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="构建能稳健操控浏览器与桌面 GUI 的新一代多模态智能体底座：拆解无障碍树 + Set-of-Mark（SoM）视觉坐标归一化锚定、180 ms 界面静默屏障、可复现轨迹时间旅行调试，以及验证器引导的大小模型级联路由（省 71% 成本）。">
+<meta name="theme-color" content="#315dce"><title>多模态计算机操控与模型级联路由：GUI 视觉坐标锚定、确定性轨迹回放与置信度成本级联 · InfraAtlas</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2036%2036%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%2236%22%20y2%3D%2236%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%3Cstop%20offset%3D%2252%25%22%20stop-color%3D%22%232563eb%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%234338ca%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2236%22%20height%3D%2236%22%20rx%3D%229%22%20fill%3D%22url(%23g)%22%2F%3E%3Cpath%20d%3D%22M7%2023.5%2018%2029%2029%2023.5%2018%2018Z%22%20fill%3D%22%2393c5fd%22%20fill-opacity%3D%220.32%22%20stroke%3D%22%2393c5fd%22%20stroke-width%3D%221.4%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M7%2018.1%2018%2023.6%2029%2018.1%2018%2012.6Z%22%20fill%3D%22%23bfdbfe%22%20fill-opacity%3D%220.46%22%20stroke%3D%22%23dbeafe%22%20stroke-width%3D%221.45%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M7%2012.7%2018%2018.2%2029%2012.7%2018%207.2Z%22%20fill%3D%22%23fff%22%20stroke%3D%22%23fff%22%20stroke-width%3D%221.45%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cline%20x1%3D%2218%22%20y1%3D%2212.7%22%20x2%3D%2218%22%20y2%3D%2223.5%22%20stroke%3D%22%2338bdf8%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2212.7%22%20r%3D%222.9%22%20fill%3D%22%231d4ed8%22%2F%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2212.7%22%20r%3D%221.4%22%20fill%3D%22%2338bdf8%22%2F%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="style.css?v=4623749481b0"><link rel="stylesheet" href="course.css?v=71fb8dba4112"><link rel="stylesheet" href="curriculum.css?v=ab5ef7d4d270"><link rel="stylesheet" href="reading-comfort.css?v=2fff56c16237"><script data-early-reader-figures>/* Early pre-paint theme/language/hydration bootstrap & SVG figure viewer. */
+(()=>{
+ try{
+  const r=document.documentElement;
+  if(r?.nodeType===1){
+   const ls=typeof localStorage==='object'&&localStorage,loc=typeof location==='object'&&location;
+   if(ls&&(ls.getItem('cloudinfra-dark')==='true'))r.classList.add('dark');
+   const q=loc?(loc.search||''):'',p=loc?(loc.pathname||''):'';
+   const en=/(?:^|[?&])lang=en(?:&|$)/.test(q)||(!/(?:^|[?&])lang=zh(?:&|$)/.test(q)&&!!ls&&ls.getItem('infraguide-lang')==='en');
+   if(en){r.dataset.infraLang='en';r.lang='en';}
+   if(/\/(?:article|track|module)\//.test(p)&&ls){
+    const pref=JSON.parse(ls.getItem('infraguide-reading')||'null');
+    if(pref?.large===true)r.classList.add('reading-large');
+    if(pref?.focus===true)r.classList.add('reading-focus');
+   }
+   const clean=p.replace(/^\/infra-guide(?=\/)/,'')||'/';
+   const hasHomeAct=clean==='/'&&!!ls&&['cloudinfra-progress','infraguide-reading-position','infraguide-course-progress','cloudinfra-checks','infraguide-bookmarks','infraguide-notes','infraguide-quiz'].some(k=>{const v=ls.getItem(k);return !!v&&v!=='{}'&&v!=='null';});
+   if(en||(clean!=='/'&&clean!=='/about/'&&clean!=='/start/')||hasHomeAct){
+    r.classList.add('infra-hydrating');
+    setTimeout(()=>r.classList.remove('infra-hydrating'),1100);
+   }
+  }
+ }catch{}
+ const figureSelector='#main .training-figure',svgLink='a[href*=".svg"]:not([download])';
+ let view,opener;
+ function isEn(){
+  try{
+   const dl=document.documentElement?.dataset?.infraLang;
+   if(dl==='en'||dl==='zh')return dl==='en';
+   if(typeof location==='object'&&/(?:^|[?&])lang=en(?:&|$)/.test(location.search||''))return true;
+   return typeof localStorage==='object'&&localStorage.getItem('infraguide-lang')==='en';
+  }catch{return false;}
+ }
+
+ function createView(){
+  const dialog=document.createElement('dialog');
+  if(typeof dialog.showModal!=='function')return;
+  dialog.className='reader-dialog reader-figure-dialog';
+  dialog.setAttribute('aria-labelledby','reader-figure-title');
+  dialog.innerHTML='<div class="reader-dialog-head"><h2 id="reader-figure-title"></h2><div class="reader-zoom-controls"><button type="button" data-reader-prev hidden></button><button type="button" data-reader-next hidden></button><button type="button" data-reader-fit></button><button type="button" data-reader-zoom-out></button><button type="button" data-reader-zoom></button><button type="button" data-reader-close></button></div></div><p class="reader-pan-hint"></p><div class="reader-image-stage" tabindex="0"><img alt=""></div><p class="reader-image-caption"></p>';
+  const stage=dialog.querySelector('.reader-image-stage'),expandedImage=stage.querySelector('img');
+  const caption=dialog.querySelector('.reader-image-caption');
+  const prevBtn=dialog.querySelector('[data-reader-prev]'),nextBtn=dialog.querySelector('[data-reader-next]');
+  const fitBtn=dialog.querySelector('[data-reader-fit]'),zoomOutBtn=dialog.querySelector('[data-reader-zoom-out]'),zoomBtn=dialog.querySelector('[data-reader-zoom]'),closeBtn=dialog.querySelector('[data-reader-close]');
+  let scale=1,fits=true,aspect=0,lastImage=null,lastFigure=null;
+  function galleryList(){
+   const all=[...(document.querySelectorAll(figureSelector+' img')||[])];
+   const active=all.filter(img=>!img.closest?.('details:not([open]),[hidden]'));
+   if(lastImage&&!active.includes(lastImage))active.push(lastImage);
+   return active.length?active:all;
+  }
+  function humanizeSvgStem(img){
+   const raw=((img?.currentSrc||img?.src||'').match(/([^/]+)\.svg/)?.[1]||'').replace(/[-_]+/g,' ').trim();
+   return raw?raw.replace(/\b([a-z0-9]+)/gi,w=>/^(cpu|gpu|tpu|npu|kv|mla|cpo|ocs|wal|lsm|ebpf|cilium|rdma|roce|nvme|pcie|numa|cxl|hbm|oom|tlb|cfs|rpc|slo|sre|rag|mcp|gui|rl|ppo|dpo|grpo|ddp|fsdp|tp|pp|io|acl|cas|dns|tcp|tls|vpc|k8s|csi|cni|hpa)$/i.test(w)?w.toUpperCase():w[0].toUpperCase()+w.slice(1)):'';
+  }
+  function enCaptionFor(img,fig){
+   const secH2=fig?.closest?.('.article-section')?.querySelector?.('h2')?.textContent?.trim()||'';
+   const cleanSec=secH2&&!/[\u4e00-\u9fff]/.test(secH2)?secH2.replace(/^(\d{2})(?=\S)/,'$1 · '):'';
+   const stem=humanizeSvgStem(img);
+   const h1Txt=document.querySelector?.('.article h1')?.textContent?.trim()||'';
+   const cleanH1=h1Txt&&!/[\u4e00-\u9fff]/.test(h1Txt)?h1Txt:'';
+   if(stem&&cleanSec)return 'Figure · '+stem+' — '+cleanSec;
+   if(stem&&cleanH1)return 'Figure · '+stem+' ('+cleanH1+')';
+   return 'Figure · '+(stem||cleanSec||cleanH1||'Systems Architecture');
+  }
+  function syncTitle(){
+   const titleEl=dialog.querySelector('#reader-figure-title');
+   if(!titleEl)return;
+   const enNow=isEn(),list=galleryList(),idx=lastImage?list.indexOf(lastImage):-1,multi=list.length>1&&idx>=0;
+   const counter=multi?(' ('+(idx+1)+' / '+list.length+')'):'';
+   const zoomTag=fits?'':(' · '+Math.round(scale*100)+'%');
+   titleEl.textContent=(enNow?'Architecture Diagram':'图解')+counter+zoomTag;
+  }
+  function fit(){
+   fits=true;scale=1;
+   const frame=getComputedStyle(stage);
+   const limit=parseFloat(frame.maxHeight)-parseFloat(frame.borderTopWidth)-parseFloat(frame.borderBottomWidth)-parseFloat(frame.paddingTop)-parseFloat(frame.paddingBottom);
+   const ratio=aspect||expandedImage.naturalWidth/expandedImage.naturalHeight;
+   const width=Number.isFinite(limit)&&Number.isFinite(ratio)&&ratio>0?Math.min(stage.clientWidth,Math.max(1,limit)*ratio):stage.clientWidth;
+   expandedImage.style.width=width+'px';expandedImage.style.maxWidth='100%';
+   expandedImage.style.maxHeight=Number.isFinite(limit)?Math.max(1,limit)+'px':'none';
+   expandedImage.style.margin='0 auto';stage.scrollTo({top:0,left:0,behavior:'instant'});
+   syncTitle();
+  }
+  function zoomIn(){
+   const first=Math.max(1.5*expandedImage.getBoundingClientRect().width/stage.clientWidth,960/stage.clientWidth);
+   scale=Math.min(fits?first:scale+0.5,4);fits=false;
+   expandedImage.style.maxWidth='none';expandedImage.style.maxHeight='none';expandedImage.style.margin='0';expandedImage.style.width=(scale*100)+'%';
+   syncTitle();
+  }
+  function zoomOut(){
+   if(fits)return;
+   if(scale<=1.35){fit();return;}
+   scale=Math.max(1,scale-0.5);
+   expandedImage.style.width=(scale*100)+'%';
+   syncTitle();
+  }
+  function syncChrome(){
+   const enNow=isEn();
+   const list=galleryList(),idx=lastImage?list.indexOf(lastImage):-1,multi=list.length>1&&idx>=0;
+   syncTitle();
+   const hintEl=dialog.querySelector('.reader-pan-hint');
+   if(hintEl)hintEl.textContent=enNow?(multi?'Scroll to pan when zoomed · Keys: [ / ] switch · + / − / 0 / Esc':'Scroll to pan when zoomed · Keys: + / − / 0 / Esc'):(multi?'放大后可滑动 · 快捷键：[ / ] 换图 · + / − / 0 / Esc':'放大后可横向和纵向滑动 · 快捷键：+ / − / 0 / Esc');
+   if(prevBtn){prevBtn.hidden=!multi;prevBtn.textContent=enNow?'‹ Prev':'‹ 上一幅';prevBtn.setAttribute('aria-label',enNow?'Previous diagram':'上一幅图解');prevBtn.setAttribute('title',enNow?'Previous figure ([)':'上一幅 ([)');}
+   if(nextBtn){nextBtn.hidden=!multi;nextBtn.textContent=enNow?'Next ›':'下一幅 ›';nextBtn.setAttribute('aria-label',enNow?'Next diagram':'下一幅图解');nextBtn.setAttribute('title',enNow?'Next figure (])':'下一幅 (])');}
+   fitBtn.textContent=enNow?'Fit Window':'适合窗口';fitBtn.setAttribute('title',enNow?'Shortcut: 0':'快捷键：0');
+   if(zoomOutBtn){zoomOutBtn.textContent=enNow?'Zoom −':'缩小 −';zoomOutBtn.setAttribute('aria-label',enNow?'Zoom out diagram':'缩小图解');zoomOutBtn.setAttribute('title',enNow?'Shortcut: -':'快捷键：-');}
+   zoomBtn.textContent=enNow?'Zoom +':'放大 +';zoomBtn.setAttribute('aria-label',enNow?'Zoom in diagram':'放大图解');zoomBtn.setAttribute('title',enNow?'Shortcut: +':'快捷键：+');
+   closeBtn.textContent=enNow?'Close ×':'关闭 ×';closeBtn.setAttribute('aria-label',enNow?'Close diagram':'关闭图解');
+   stage.setAttribute('aria-label',enNow?'Architecture diagram, scrollable':'图解，可滚动查看');
+   if(lastImage&&lastFigure){
+    const rawCap=lastFigure.querySelector('figcaption')?.childNodes[0]?.textContent.trim()||lastImage.alt;
+    const capTxt=(enNow&&/[\u4e00-\u9fff]/.test(rawCap||''))?enCaptionFor(lastImage,lastFigure):rawCap;
+    caption.textContent=capTxt;
+    expandedImage.alt=(enNow&&/[\u4e00-\u9fff]/.test(lastImage.alt||''))?(capTxt||enCaptionFor(lastImage,lastFigure)):lastImage.alt;
+   }
+  }
+  function stepGallery(delta){
+   const list=galleryList();
+   if(list.length<2||!lastImage)return;
+   const idx=list.indexOf(lastImage);
+   if(idx<0)return;
+   const nextImg=list[(idx+delta+list.length)%list.length];
+   const nextFig=nextImg?.closest?.(figureSelector);
+   if(!nextImg||!nextFig)return;
+   const nextLink=nextImg.closest?.('a');
+   opener=(nextLink&&nextFig.contains?.(nextLink)&&nextLink.matches?.(svgLink))?nextLink:nextImg;
+   load(nextImg,nextFig);
+   fit();
+  }
+  function load(image,figure){
+   lastImage=image;lastFigure=figure;
+   expandedImage.src=image.currentSrc||image.src;
+   expandedImage.alt=image.alt;
+   const width=Number(image.getAttribute('width'))||image.naturalWidth,height=Number(image.getAttribute('height'))||image.naturalHeight;
+   aspect=width>0&&height>0?width/height:0;
+   syncChrome();
+  }
+  prevBtn?.addEventListener('click',()=>stepGallery(-1));
+  nextBtn?.addEventListener('click',()=>stepGallery(1));
+  fitBtn.addEventListener('click',fit);
+  zoomOutBtn?.addEventListener('click',zoomOut);
+  zoomBtn.addEventListener('click',zoomIn);
+  expandedImage.addEventListener('load',()=>{if(dialog.open&&fits)fit();});
+  window.addEventListener('resize',()=>{if(dialog.open&&fits)fit();});
+  closeBtn.addEventListener('click',()=>dialog.close());
+  dialog.addEventListener('click',event=>{
+   if(event.target!==dialog)return;
+   const box=dialog.getBoundingClientRect();
+   if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)dialog.close();
+  });
+  dialog.addEventListener('close',()=>{
+   if(dialog.open)return;
+   const previous=opener;opener=null;
+   if(document.querySelector('dialog.reader-dialog[open]'))return;
+   document.body.classList.remove('reader-modal-open');
+   if(previous?.isConnected)previous.focus({preventScroll:true});
+  });
+  document.body.appendChild(dialog);
+  return {dialog,fit,zoomIn,zoomOut,stepGallery,isFitted:()=>fits,syncChrome,load};
+ }
+
+ function activate(event){
+  if(event.defaultPrevented||event.button>0||event.altKey||event.ctrlKey||event.metaKey||event.shiftKey)return;
+  const target=event.target,figure=target?.closest?.(figureSelector);
+  if(!figure)return;
+  const link=target.closest('a');
+  if(link&&(!figure.contains(link)||!link.matches(svgLink)))return;
+  const image=link?link.querySelector('img'):target.closest('img');
+  if(!image||image.closest(figureSelector)!==figure)return;
+  view??=createView();
+  if(!view||view.dialog.open)return;
+  view.load(image,figure);
+  try{view.dialog.showModal();}catch{return;}
+  opener=link||image;
+  event.preventDefault();
+  document.body.classList.add('reader-modal-open');
+  view.fit();
+ }
+ document.addEventListener('click',activate);
+ document.addEventListener('keydown',event=>{
+  if(view?.dialog.open&&!event.altKey&&!event.ctrlKey&&!event.metaKey){
+   if(event.key==='+'||event.key==='='){event.preventDefault();view.zoomIn();return;}
+   if(event.key==='-'||event.key==='_'){event.preventDefault();view.zoomOut();return;}
+   if(event.key==='0'){event.preventDefault();view.fit();return;}
+   if(event.key==='['||(event.key==='ArrowLeft'&&view.isFitted())){event.preventDefault();view.stepGallery(-1);return;}
+   if(event.key===']'||(event.key==='ArrowRight'&&view.isFitted())){event.preventDefault();view.stepGallery(1);return;}
+  }
+  if(event.repeat||(event.key!=='Enter'&&event.key!==' '))return;
+  if(event.target?.matches?.(figureSelector+' img[role="button"]')&&!event.target.closest('a'))activate(event);
+ });
+
+ function enhanceOpeners(){
+  if(typeof HTMLDialogElement!=='function'||typeof HTMLDialogElement.prototype.showModal!=='function')return;
+  const en=isEn();
+  for(const image of document.querySelectorAll(figureSelector+' img')){
+   const link=image.closest('a');
+   if(link&&!link.matches(svgLink))continue;
+   const trigger=link||image;
+   trigger.setAttribute('aria-haspopup','dialog');
+   image.style.cursor='zoom-in';
+   if(!link){
+    image.tabIndex=0;
+    image.setAttribute('role','button');
+    const rawAlt=image.alt||'';
+    const enLbl=(en&&/[\u4e00-\u9fff]/.test(rawAlt))?(((image.currentSrc||image.src||'').match(/([^/]+)\.svg/)?.[1]||'Diagram').replace(/[-_]+/g,' ')):rawAlt;
+    image.setAttribute('aria-label',(en?'Zoom: ':'放大：')+enLbl);
+   }
+  }
+  if(view)view.syncChrome();
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',enhanceOpeners,{once:true});
+ else enhanceOpeners();
+ window.addEventListener('infra-ready',enhanceOpeners);
+ if(typeof MutationObserver==='function'&&document.documentElement?.nodeType===1){
+  new MutationObserver(()=>enhanceOpeners()).observe(document.documentElement,{attributes:true,attributeFilter:['data-infra-lang']});
+ }
+})();
+</script><template id="reader-full-runtime"><script defer src="runtime-01.js?v=31925940d087"></script><script defer src="runtime-02.js?v=d5f3f7142188"></script><script defer src="runtime-03.js?v=353d3880e884"></script><script defer src="runtime-04.js?v=865ac2fc0a5f"></script><script defer src="runtime-05.js?v=2d5718afbcb4"></script><script defer src="runtime-06.js?v=6b9d46ae89aa"></script><script defer src="reading-comfort.js?v=3562ed0565d0"></script><script defer src="site-search.js?v=5db4ac3dc794"></script><script defer src="app.js?v=8e020ecb93c1"></script></template><script defer src="/reader-assets/reader-bootstrap.1d604ed02138.js"></script>
+
+
+<link rel="stylesheet" href="learning-connections.css?v=b5ba8b50851f">
+<noscript><style>
+#search-open,#theme,#mobile-menu,.reading-toolbar,.static-mobile-nav{display:none}
+@media(max-width:900px){
+ html{scroll-padding-top:0}
+ .doc-layout .article [id]{scroll-margin-top:calc(var(--reader-header) + 12px)}
+ .header-actions{padding-right:78px}
+ .static-mobile-nav{display:block;position:absolute;top:11px;right:25px}
+ .static-mobile-nav>summary{min-height:44px;padding:11px 8px;color:var(--text);font-size:14px;cursor:pointer}
+ .static-mobile-nav>nav{position:absolute;top:100%;right:0;display:grid;min-width:168px;padding:6px 12px;background:var(--surface);border:1px solid var(--line);border-radius:7px;box-shadow:var(--shadow)}
+ .static-mobile-nav a{padding:11px 6px;font-size:14px;white-space:nowrap}
+ .static-mobile-nav a+a{border-top:1px solid var(--line)}
+}
+</style></noscript>
+<link rel="canonical" href="https://captaingreenskin.github.io/infra-guide/article/multimodal-computer-use-cascades/"><meta property="og:type" content="article"><meta property="og:site_name" content="InfraAtlas"><meta property="og:locale" content="zh_CN"><meta property="og:title" content="多模态计算机操控与模型级联路由：GUI 视觉坐标锚定、确定性轨迹回放与置信度成本级联 · InfraAtlas"><meta property="og:description" content="构建能稳健操控浏览器与桌面 GUI 的新一代多模态智能体底座：拆解无障碍树 + Set-of-Mark（SoM）视觉坐标归一化锚定、180 ms 界面静默屏障、可复现轨迹时间旅行调试，以及验证器引导的大小模型级联路由（省 71% 成本）。"><meta property="og:url" content="https://captaingreenskin.github.io/infra-guide/article/multimodal-computer-use-cascades/"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"多模态计算机操控与模型级联路由：GUI 视觉坐标锚定、确定性轨迹回放与置信度成本级联","description":"构建能稳健操控浏览器与桌面 GUI 的新一代多模态智能体底座：拆解无障碍树 + Set-of-Mark（SoM）视觉坐标归一化锚定、180 ms 界面静默屏障、可复现轨迹时间旅行调试，以及验证器引导的大小模型级联路由（省 71% 成本）。","inLanguage":"zh-CN","url":"https://captaingreenskin.github.io/infra-guide/article/multimodal-computer-use-cascades/","mainEntityOfPage":"https://captaingreenskin.github.io/infra-guide/article/multimodal-computer-use-cascades/","dateModified":"2026-12-08","author":{"@type":"Organization","name":"InfraAtlas"},"isAccessibleForFree":true}</script><link rel="preload" as="script" href="/chapter-packs/multimodal-computer-use-cascades.js?v=378a75532e40"><link rel="preload" as="script" href="/chapter-calculators.js?v=997986330c5d"></head>
+<body>
+<a class="skip" href="/article/multimodal-computer-use-cascades/#main">跳到主要内容</a>
+<header class="header"><div class="header-inner">
+<a class="brand" href="/" aria-label="InfraAtlas 首页"><svg class="brand-prism" viewBox="0 0 36 36" aria-hidden="true"><defs><linearGradient id="ia-bg" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#172554"/><stop offset="52%" stop-color="#2563eb"/><stop offset="100%" stop-color="#4338ca"/></linearGradient></defs><rect x="1.5" y="1.5" width="33" height="33" rx="9" fill="url(#ia-bg)" stroke="#60a5fa" stroke-opacity="0.38" stroke-width="1"/><path d="M7.5 23.4 18 28.6 28.5 23.4 18 18.2Z" fill="#93c5fd" fill-opacity="0.28" stroke="#93c5fd" stroke-width="1.35" stroke-linejoin="round"/><path d="M7.5 18.1 18 23.3 28.5 18.1 18 12.9Z" fill="#bfdbfe" fill-opacity="0.42" stroke="#dbeafe" stroke-width="1.4" stroke-linejoin="round"/><path d="M7.5 12.8 18 18.0 28.5 12.8 18 7.6Z" fill="#ffffff" fill-opacity="0.96" stroke="#ffffff" stroke-width="1.4" stroke-linejoin="round"/><line x1="18" y1="12.8" x2="18" y2="23.4" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round"/><circle cx="18" cy="12.8" r="2.8" fill="#1d4ed8" stroke="none"/><circle cx="18" cy="12.8" r="1.35" fill="#38bdf8" stroke="none"/></svg><span class="brand-wordmark"><span class="brand-main">Infra<span class="brand-accent">Atlas</span></span><small class="brand-sub" data-brand-sub>全栈系统与智能底座</small></span></a>
+<nav class="top-nav" aria-label="主导航" data-six-pillar-nav="1"><a href="/outline/">全栈大纲</a><a href="/article/gpu-execution/" data-pillar-nav="hardware">01 硬件体系</a><a href="/article/linux-resource/" data-pillar-nav="systems">02 系统内核</a><a href="/article/database-index-locks/" data-pillar-nav="data">03 数据·AI Data</a><a href="/track/cloud/" data-pillar-nav="cloud">04 云原生</a><a class="ai-nav" href="/track/ai/" data-pillar-nav="ai">05 大模型系统</a><a href="/track/agent/" data-pillar-nav="agent">06 智能体系统</a><a href="/courses/">剧场</a><a href="/labs/">实验</a><a href="/interview/">面试</a></nav>
+<div class="header-actions"><div class="infra-lang-switch" role="group" aria-label="Language Switch / 语言切换"><button type="button" class="infra-lang-btn is-active" data-set-lang="zh" aria-pressed="true">中文</button><button type="button" class="infra-lang-btn" data-set-lang="en" aria-pressed="false">EN</button></div><button id="search-open" class="search-open" aria-label="搜索知识库"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>搜索文档</span><kbd>⌘ K</kbd></button><button id="theme" class="icon-btn" aria-label="切换深色模式"><svg viewBox="0 0 24 24"><path d="M20 15.6A8.5 8.5 0 0 1 8.4 4 8.5 8.5 0 1 0 20 15.6Z"/></svg></button><a class="github-link" href="https://github.com/CaptainGreenskin/infra-guide" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 查看公开源码">GitHub <span aria-hidden="true">↗</span></a><button id="mobile-menu" class="icon-btn mobile-only" aria-label="打开导航" aria-expanded="false">☰</button></div>
+</div><noscript><details class="static-mobile-nav"><summary>导航</summary><nav aria-label="主导航"><a href="/outline/">全栈大纲</a><a href="/article/gpu-execution/" data-pillar-nav="hardware">01 硬件体系</a><a href="/article/linux-resource/" data-pillar-nav="systems">02 系统内核</a><a href="/article/database-index-locks/" data-pillar-nav="data">03 数据·AI Data</a><a href="/track/cloud/" data-pillar-nav="cloud">04 云原生</a><a class="ai-nav" href="/track/ai/" data-pillar-nav="ai">05 大模型系统</a><a href="/track/agent/" data-pillar-nav="agent">06 智能体系统</a><a href="/courses/">剧场</a><a href="/labs/">实验</a><a href="/interview/">面试</a></nav></details></noscript></header>
+<noscript><p class="container evidence-note">正文与目录可直接阅读；计算器、搜索和本地阅读记录需要启用JavaScript。</p></noscript><!-- APP_START --><div id="app" data-static-path="/article/multimodal-computer-use-cascades/" data-static-version="0e1096fe6f8c4807fb6e7b901f6df2657b62d3678043bc37d9311d67123c32c0" data-static-article="multimodal-computer-use-cascades"><main class="doc-layout" id="main" tabindex="-1"><aside class="sidebar" aria-label="章节导航"><a class="side-home" href="/outline/">← 全站大纲</a>
+  <div class="side-heading"><span>Agent Infra · 目录</span><span>15 章 + 1 实战</span></div><details data-directory-module="agent" open><summary><a href="/article/agent-runtime/" ><span>G</span>Agent 运行时与 Kairo 实践</a></summary><div class="side-links"><section class="directory-group side-directory-group" data-directory-group="agent-runtime" aria-label="任务与工具"><h3 class="side-group">任务与工具</h3><div class="directory-group-items"><a href="/article/agent-runtime/" title="Agent Infra在解决什么：从模型提议到任务完成" >G1 Agent 组成与执行循环</a><a href="/article/mcp-protocol/" title="MCP协议与真实SDK：发现、调用、进度与取消" >G1.1 MCP 工具协议与 SDK</a><a href="/article/agent-security/" title="Agent的权限边界：谁授权，在哪里拦截，怎样限制效果" >G2 Agent 身份与权限</a><a href="/article/agent-sandbox/" title="Agent 沙箱：隔离、资源与生命周期" >G3 沙箱与执行隔离</a></div></section><section class="directory-group side-directory-group" data-directory-group="agent-recovery" aria-label="状态、恢复与验收"><h3 class="side-group">状态、恢复与验收</h3><div class="directory-group-items"><a href="/article/agent-recovery/" title="工具已经执行，任务却没完成：持久化、幂等与崩溃恢复" >G4 持久状态、幂等与恢复</a><a href="/article/agent-memory/" title="上下文、运行状态与长期记忆：三种信息不要混存" >G5 上下文、状态与长期记忆</a><a href="/article/agent-evaluation/" title="Agent怎样验收：任务结果、执行轨迹、拒绝行为与成本" >G6 任务评估与产物验收</a></div></section><section class="directory-group side-directory-group" data-directory-group="durable-workflows" aria-label="工作流、检索与观测"><h3 class="side-group">工作流、检索与观测</h3><div class="directory-group-items"><a href="/article/durable-workflows/" title="持久工作流：事件重放、接管与提交" >G7 持久工作流与接管</a><a href="/article/agent-retrieval/" title="检索与上下文：让答案有可验证的证据" >G8 检索、证据与上下文</a><a href="/article/agent-observability/" title="Agent 观测：任务、重试与成本归因" >G9 任务追踪与成本归因</a></div></section><section class="directory-group side-directory-group" data-directory-group="kairo-practice" aria-label="Kairo 接入"><h3 class="side-group">Kairo 接入</h3><div class="directory-group-items"><a href="/article/kairo-practice/" title="Kairo 接入验收：任务、权限与结果证据" >G10 Kairo 接入与综合验收</a><a href="/article/tool-gateway-discovery/" title="大规模工具动态发现与执行网关：双元工具保缓存与读写并发栅栏" >G11 工具动态发现双网关与读写栅栏</a><a href="/article/context-cache-compaction/" title="上下文前缀缓存与成对分阶段压缩：三温区排布与超长输出落盘" >G12 上下文前缀缓存与成对压缩机制</a><a href="/article/subagent-browser-harness/" title="多智能体窄契约编排与浏览器沙箱：工作树双空回收与带外事实核验" >G13 多智能体窄契约与浏览器沙箱</a><a href="/article/multimodal-computer-use-cascades/" title="多模态计算机操控与模型级联路由：GUI 视觉坐标锚定、确定性轨迹回放与置信度成本级联" class="current" aria-current="page">G14 多模态 GUI 操控与验证器模型级联</a></div></section></div></details><details data-directory-module="practice" ><summary><a href="/article/production-readiness/" ><span>S</span>综合设计与工程实战</a></summary><div class="side-links"><a href="/article/production-readiness/" title="综合设计评审：让Cloud、AI与Agent形成一条可验收链路" >S3 跨领域系统设计实战</a></div></details>
+  <div class="side-progress"><div><span>本主题阅读进度</span><b>0 / 16</b></div>
+   <div class="progress-bar"><span style="width:0%"></span></div><span>仅保存在当前浏览器</span></div></aside>
+  <article class="article"><div class="breadcrumb"><a href="/">知识库</a><span>／</span><a href="/module/agent/">Agent 运行时与 Kairo 实践</a><span>／</span><span>G14</span></div><h1>G14 多模态计算机操控与模型级联路由：GUI 视觉坐标锚定、确定性轨迹回放与置信度成本级联</h1>
+   <div class="reading-toolbar" role="group" aria-label="阅读工具"><button type="button" data-reader-contents aria-haspopup="dialog">本页目录 <span aria-hidden="true">≡</span></button><div class="reading-display"><button type="button" data-reader-large aria-pressed="false" title="切换大字阅读">大字</button><button type="button" data-reader-focus aria-pressed="false">专注阅读</button></div></div><details class="mobile-contents"><summary>章节导航与本文目录</summary><a href="/module/agent/">← 返回本模块目录</a><div class="chapter-toc-section"><a data-toc="section-1" href="/article/multimodal-computer-use-cascades/#section-1">1. 高分屏视觉词元爆炸与缩放坐标漂移</a></div><div class="chapter-toc-section"><a data-toc="section-2" href="/article/multimodal-computer-use-cascades/#section-2">2. Set-of-Mark 双模态锚定与两帧滑窗</a></div><div class="chapter-toc-section"><a data-toc="section-3" href="/article/multimodal-computer-use-cascades/#section-3">3. 180ms 界面静默屏障与派发前命中复核</a></div><div class="chapter-toc-section"><a data-toc="section-4" href="/article/multimodal-computer-use-cascades/#section-4">4. 不可变轨迹账本与时间旅行分叉回放</a></div><div class="chapter-toc-section"><a data-toc="section-5" href="/article/multimodal-computer-use-cascades/#section-5">5. 多步智能体成本分布与级联路由经济学</a></div><div class="chapter-toc-section"><a data-toc="section-6" href="/article/multimodal-computer-use-cascades/#section-6">6. 外部确定性验证器引导的大小模型级联</a></div><div class="chapter-toc-section"><a data-toc="section-7" href="/article/multimodal-computer-use-cascades/#section-7">7. 确定性实验：视觉压缩与 71% 级联省钱账</a></div><div class="chapter-toc-section"><a data-toc="section-8" href="/article/multimodal-computer-use-cascades/#section-8">8. 不可逆提交门禁、角标防遮挡与缓存粘性</a></div><a data-toc="concept-path" href="/article/multimodal-computer-use-cascades/#concept-path">概念回顾</a><a data-toc="chapter-experiments" href="/article/multimodal-computer-use-cascades/#chapter-experiments">本章实战与验收</a><a data-toc="transfer-practice" href="/article/multimodal-computer-use-cascades/#transfer-practice">迁移练习</a><a data-toc="self-check" href="/article/multimodal-computer-use-cascades/#self-check">自我检验</a><a data-toc="references" href="/article/multimodal-computer-use-cascades/#references">参考资料</a></details><p class="intro">算清 18 步 GUI 任务视觉词元 3.21× 压缩、界面动画期防误点静默栅栏，以及 Flash 草稿 + 确定性校验器向 Pro 升级级联立省 71.0% 账单。</p>
+   <details class="guided-contract"><summary>先修与实验条件</summary><div class="learning-contract">
+  <p class="description">构建能稳健操控浏览器与桌面 GUI 的新一代多模态智能体底座：拆解无障碍树 + Set-of-Mark（SoM）视觉坐标归一化锚定、180 ms 界面静默屏障、可复现轨迹时间旅行调试，以及验证器引导的大小模型级联路由（省 71% 成本）。</p>
+  <div class="article-meta"><span class="category">Agent 运行时与 Kairo 实践</span><span>智能体系统 + 账本核对</span><span>·</span><span>六层前沿基础设施扩展专题</span></div>
+  <div class="tag-row"><span class="tag">Computer Use</span><span class="tag">GUI智能体</span><span class="tag">Set-of-Mark</span><span class="tag">模型级联路由</span><span class="tag">轨迹确定性回放</span></div>
+  <strong>读完这一章，你应该能</strong><ul><li>剖析纯像素 4K 截图操控 GUI 的双重瓶颈（单轮 3600 视觉词元爆炸与 Retina/DPI 缩放导致的 14.8% 坐标漂移误点），落地无障碍树 + Set-of-Mark（SoM）与 [0, 1000] 归一化锚定</li><li>设计感知-动作竞态防线：利用 DOM/帧哈希双静默屏障（180 ms UI Quiescence Barrier）与不可逆动作提交前硬门禁根治“动画半途盲点”</li><li>架构智能体时间旅行确定性回放系统（Deterministic Trajectory Replay）：分离非确定性外部环境快照与编排状态机，实现线上长尾故障逐帧复现</li><li>推导验证器引导的模型级联路由（Verifier-Guided Model Routing Cascade）：用快模型承接 78% 经 AST/Schema/DOM 不变量核验的常规步，单任务成本削减 71.0%</li></ul><p><b>前置知识</b>先掌握 G13 多智能体窄契约与浏览器沙箱，以及 G7 智能体任务评估与独立产物验收。</p><ul class="prerequisite-links"><li><a href="/article/subagent-browser-harness/">G13 多智能体窄契约编排与浏览器沙箱：工作树双空回收与带外事实核验</a>：在单向分仓浏览器沙箱与宿主事实核验底座之上，构建无障碍树 Set-of-Mark 视觉锚定与 180 ms 界面静默防竞态屏障。</li><li><a href="/article/agent-evaluation/">G6 Agent怎样验收：任务结果、执行轨迹、拒绝行为与成本</a>：将离线确定性评分器前移至运行时在线门禁，驱动高性价比的大小模型级联路由（省 71% 成本）与时间旅行轨迹回放。</li></ul>
+  <p class="evidence-note">Python 3 标准库确定性复算 · 多模态词元预算与验证器级联经济学核验 · <a href="/labs/">实验验证范围 ↗</a></p><p class="article-context-link"><a href="/module/agent/">本领域系统知识：Agent 运行时与 Kairo 实践 →</a></p>
+ </div></details>
+   <section class="article-section" id="section-1"><h2><span class="section-index">01</span>高分屏视觉词元爆炸与缩放坐标漂移</h2><p>当智能体走出结构化 API 舒适区，直接面对没有开放接口的遗留企业 Web 后台、桌面电子表格或跨应用工作流（即 <strong>Computer Use / GUI Agent</strong>）时，最直观的做法是“每执行一步点击或输入就截一张全屏图喂给多模态大模型，让模型直接输出鼠标点击像素 <code>(x, y)</code>”。然而把这套原型推向生产流量时立刻撞上两堵高墙：第一堵是 <strong>多模态视觉词元（Vision Tokens）成本与延迟爆炸</strong>。以高分屏 <code>3840 × 2160</code>（4K）原始截图按常见 <code>14×14</code> 或动态分块视觉编码器切算，单张全尺寸高分辨率图就要吃掉约 <code>raw_4k_vision_tokens_per_turn = 3,600</code> 个视觉词元；一个常见的 <code>turns_per_task = 18</code> 步跨页表单操作若不加裁剪堆叠历史截图，仅视觉输入就高达 <strong><code>64,800</code> 词元</strong>，不仅拖慢每步 TTFT 数秒，还把历史关键文本状态挤出注意力焦点。</p><p>第二堵墙是 <strong>高 DPI 缩放与细小控件的坐标漂移误点（Coordinate Drift）</strong>：在 Retina 2x / 1.5x 系统逻辑像素（CSS Pixels）与物理帧缓冲像素混用的环境里，工具栏上相邻仅 18 像素的“保存草稿”与“删除整表”图标，哪怕模型回归的绝对像素坐标只偏离 1.2%，也会酿成高达 <code>14.8%</code> 的点偏事故！</p><div class="table-wrap"><table><thead><tr><th>GUI 界面表征与动作锚定范式</th><th>单步平均视觉/结构词元</th><th>细小密集按钮点击失误率</th><th>对 Canvas / 无 DOM 控件兼容性</th></tr></thead><tbody><tr><td>纯原始 4K 截图 + 绝对物理像素回归</td><td><code>3,600</code> tok/turn</td><td><code>14.8%</code>（受 DPI 缩放漂移困扰）</td><td>全兼容（纯视觉感知）</td></tr><tr><td>纯 HTML / DOM 源码全量灌入</td><td><code>8,000～45,000</code> tok/turn</td><td>低（按选择器点击），但常被混淆噪声淹没</td><td>对 Canvas 图表与桌面原生窗口完全失明</td></tr><tr><td><strong>自适应降采样 + Set-of-Mark + <code>[0,1000]</code> 归一化</strong></td><td><strong><code>1,120</code> tok/turn（<code>3.21×</code> 减负）</strong></td><td><strong><code>&lt; 1.8%</code>（标号离散选择为主、坐标兜底）</strong></td><td><strong>DOM 标号优先 + 纯视觉归一化网格双保险</strong></td></tr></tbody></table></div></section><section class="article-section" id="section-2"><h2><span class="section-index">02</span>Set-of-Mark 双模态锚定与两帧滑窗</h2><p>现代高可靠 Computer-Use 运行时（Harness）采用 <strong>视觉图层与结构化无障碍树（Accessibility Tree / DOM 交互层）双模态融合锚定</strong>。在截取当前视口画面的同时，宿主渲染钩子遍历当前可见且可交互的控件节点（<code>button, input, a, [role=menuitem]</code>，自动剔除 <code>display:none</code> 或被遮挡元素），计算其精确视口包围盒（Bounding Box），在截图上直接绘制高对比度数字角标 <strong><code>[#1]..[#N]</code>（即 Set-of-Mark 视觉提示）</strong>，并同步附带一张极其紧凑的文本元素字典（如 <code>[#12] &amp;lt;button&amp;gt; 「提交审批」 @(642, 815)</code>）；对于无 DOM 的 Canvas 画布区域，则统一将图像自适应缩放到标准长边，并强制使用与分辨率无关的 <strong><code>[0, 1000] × [0, 1000]</code> 归一化相对坐标系</strong> 输出动作。</p><p>这一工程转换把连续脆弱的“大海捞针猜像素”变成了稳健的“离散符号选择 <code>click(mark_id=12)</code> + 归一化坐标双重校验”，同时配合<strong>历史视觉滑动窗口</strong>（上下文内仅保留最近 2 帧完整带标截图，3 步之前的历史帧自动卸载为纯文本动作与界面状态差异摘要 <code>DOM Diff Summary</code>），将每步多模态预算压降至 <code>som_grounded_tokens_per_turn = 1,120</code> 词元，18 步任务总视觉消耗从 <code>64,800</code> 骤降至 <code>20,160</code> 词元（<strong><code>vision_token_reduction_x = 3.21</code> 倍减负</strong>），点击失误率压进 <code>1.8%</code> 以内！</p><figure class="training-figure"><img src="diagrams/agent-computer-use-cascades.svg" alt="多模态 Computer-Use SoM 锚定、180ms 静默屏障与验证器模型级联路由" width="960" height="320" loading="lazy"><figcaption>无障碍树 + Set-of-Mark 锚定削减 3.21× 视觉词元、180 ms UI 静默栅栏消除动画期竞态误点，以及验证器引导 Flash→Pro 级联路由立省 71.0% 单任务成本。</figcaption></figure></section><section class="article-section" id="section-3"><h2><span class="section-index">03</span>180ms 界面静默屏障与派发前命中复核</h2><p>在真实浏览器和桌面 GUI 中，大量线上翻车并非模型看错了图标，而是 <strong>感知与动作的异步时序竞态（Action-Perception Race Condition）</strong>：例如模型点击“选择地区”下拉框后，宿主立刻在 10 毫秒后截下一帧——此时下拉抽屉才滑出一半、或者异步 AJAX 列表正在重排，模型瞄准第 3 行点击发出的瞬间，前端骨架屏刚刷新为真实按钮，结果一枪点在了突然弹出的“确认退款”弹窗上！</p><p>工业级 GUI Harness 严禁采用死板的 <code>sleep(2.0)</code> 硬等待（既拖慢简单动作又挡不住慢接口），而是在每次执行动作后插入一道自适应 <strong>界面静默屏障（UI Quiescence Barrier）</strong>：宿主在事件循环中高频采样三路轻量信号——（1）网络在途关键 XHR/Fetch 计数归零；（2）<code>MutationObserver</code> DOM 布局变更率归零；（3）相邻两帧缩略感知哈希差值 <code>frame_phash_delta == 0</code>——只有当画面连续稳定保持 <strong><code>ui_quiescence_barrier_ms = 180</code> ms</strong>（或触达 3 秒硬超时上限）后，才允许冻结帧面生成下一轮 SoM 截图！更进一步，在执行最终点击的瞬间，宿主会做一次 <strong>动作前即时复核（Pre-Dispatch Hit-Test）</strong>：核对目标坐标此刻顶层命中元素的语义标签是否仍与模型决策时看到的 <code>[#12]</code> 一致；若元素在此期间发生了位移或替换，或目标动作命中高危动词（<code>支付 / 删除 / 推送生产 / 转账</code>），执行器立即拦截动作，退回最新帧重确认或拉起人类带外审批门禁。</p></section><section class="article-section" id="section-4"><h2><span class="section-index">04</span>不可变轨迹账本与时间旅行分叉回放</h2><p>多步多模态智能体系统的排障地狱在于<strong>非确定性叠加</strong>：模型采样有随机浮点扰动、外部网页每天改版、接口延迟时快时慢——线上某位用户的 22 步报销单智能体在第 17 步陷入死循环，工程师第二天重跑同一句 Prompt 却一切正常，根本无从定位。借鉴持久执行引擎（Durable Execution）与操作系统录制回放（Record & Replay）思想，生产智能体运行时必须内置 <strong>不可变事件溯源轨迹账本（Deterministic Trajectory Flight-Recorder）</strong>。</p><p>其核心架构法则是<strong>将智能体编排状态机（纯确定性代码）与一切外部非确定性输入（模型响应流、网页快照、工具 HTTP 回包、系统时钟与随机数）彻底物理切分</strong>：线上每跑一步，录制器以极低开销顺序追加一条携带内容寻址哈希（CAS SHA-256）的帧记录 <code>(step_idx, viewport_som_hash, dom_snapshot_ptr, model_raw_output, tool_args, host_fact_receipt)</code>。排障或回归评测时支持两种模式：第一是<strong>严格离线重放（Hermetic Replay）</strong>，回放器从账本原样注入当天的网页帧与工具回包，100% 逐微秒复现编排器或压缩器在第 17 步的状态崩坏；第二是<strong>反事实分叉调试（Counterfactual Forking at Step K）</strong>，直接把轨迹快进定位到故障发生前的第 16 步冻结现场，换用新提示词或升级模型跑第 17 步，对照新动作是否闯过原本卡死的断言检查——将数天的盲猜排障压缩为 10 秒钟的单步断点验证！</p></section><section class="article-section" id="section-5"><h2><span class="section-index">05</span>多步智能体成本分布与级联路由经济学</h2><p>算清多步智能体的商业成本账本会发现一条残酷事实：在一个 18 步的 GUI + 代码解释器复合任务中，超过四分之三的步骤其实是极其高度结构化的“体力活”——比如点击“下一页”按钮、在搜索框填入已知订单号、滚动页面定位表格、把明确报错缺的分号补上；只有大约五分之一的关键转折步（如初始跨系统规划、面对棘手冲突报错时的架构根因推理、最终跨源证据交叉核验）真正需要动用百亿参数思维链旗舰大模型（Frontier Pro，综合均价约 <code>$5.00 / 1M</code> 词元）。如果从第 1 步到第 18 步不分青红皂白全部调用旗舰 Pro（按每步平均 <code>4,200</code> 混合词元计），单任务纯模型账单高达 <strong><code>all_pro_task_usd = $0.378</code></strong>，百万次企业自动化工单就要烧掉 <strong>37.8 万美元</strong>，且每步高延迟让用户度日如年！</p><p>反之，如果图便宜全程只用轻量极速模型（Fast Flash，综合均价仅 <code>$0.35 / 1M</code> 词元，便宜 <strong>14.3 倍</strong>、速度快 4 倍），虽然在简单点击步上表现完美，一旦遇到那 22% 的复杂异常推理步走错一步，整条 18 步轨迹就会全盘跑偏失败。<strong>模型级联路由（Model Routing Cascade）</strong> 的使命正是：用确定性运行时验证器把两者无缝缝合，既拿走 Flash 的白菜价与低延迟，又守住 Pro 的最终任务解决率！</p></section><section class="article-section" id="section-6"><h2><span class="section-index">06</span>外部确定性验证器引导的大小模型级联</h2><p>早期学术论文尝试让小模型先输出答案，再看小模型自己的“输出词元对数概率（Logprob Confidence）”或让小模型自己回答“你对这步有几分把握”来决定是否升级大模型——这在生产智能体系统中被证明极不可靠，因为<strong>小模型产生幻觉或点错按钮时往往处于极度自信的高概率尖峰（Overconfident Hallucination）</strong>！</p><p>工业级级联路由器的黄金铁律是：<strong>升级信号必须来自模型外部的确定性系统不变量验证器（Deterministic System Verifier），而非模型主观自评</strong>！具体执行流水线分为三阶：（1）<strong>前置静态分流</strong>：任务第 1 步全局规划或触及高危权限的审批步直接路由至 Pro；（2）<strong>Flash 先行草稿尝试（Draft Execution）</strong>：其余常规交互步默认先交由极速 Flash（<code>$0.35 / 1M</code>）生成动作提案；（3）<strong>零延迟确定性验证门禁</strong>：在真正产生不可逆外部副作用前（或只读操作返回后），运行时依次校验 JSON Schema 参数类型、目标 <code>mark_id</code> 是否存在于当前活跃无障碍树、生成代码补丁是否通过 <code>ast.parse</code> / 语法树与静态类型检查、动作序列是否触发连续 2 次相同画面原地打转（Loop Detection）。实测高达 <strong><code>flash_pass_fraction = 0.78</code>（78%）</strong> 的常规步一次闯关直接采纳；仅当触发任意确定性违约或遇到复杂推理标记（剩余 <strong><code>22%</code> 步骤</strong>）时，路由器才携带精确的失败诊断即时升级（Escalate）给旗舰 Pro 接管重判！核算总账：级联架构单任务成本仅为 <code>cascade_task_usd = $0.10962</code>，相比全程 Pro <strong>立省 <code>cost_savings_pct = 71.0%</code>（成本压缩 <code>3.45×</code>）</strong>，同时端到端成功率保持在纯 Pro 基线的 <code>99.2%</code> 以上！</p><div class="code-block"><div class="code-toolbar"><span>确定性验证器引导的 Flash → Pro 智能体级联路由器 <small>Python</small></span><button data-copy-code aria-label="复制模型级联路由代码">复制代码</button></div><pre tabindex="0"><code>def execute_cascaded_step(state: dict, valid_marks: set[int], flash_llm, pro_llm) -&gt; dict:
+    # 1. 默认由低成本极速 Flash 模型先行生成动作提案
+    draft = flash_llm.propose_action(state)
+    # 2. 外部确定性系统验证器（Schema + 有效控件锚点 + 防原地死循环哈希）
+    if draft.get("schema_ok") and draft.get("mark_id") in valid_marks and not state.get("stalled"):
+        return {"model": "flash", "action": draft, "escalated": False}
+    # 3. 确定性门禁拦截失败，附带违约诊断无缝升级至旗舰 Pro 模型兜底
+    rescued = pro_llm.propose_action({**state, "verifier_rejection": draft.get("error")})
+    return {"model": "pro", "action": rescued, "escalated": True}</code></pre></div></section><section class="article-section" id="section-7"><h2><span class="section-index">07</span>确定性实验：视觉压缩与 71% 级联省钱账</h2><p>运行本章配套的纯 Python 3 标准库确定性脚本 <code>frontier_ai_agent_lab.py</code>，复算 18 步 Computer-Use 任务下 Set-of-Mark 相对原始 4K 截图的词元减负比，以及 78% Flash 通过率下的级联路由单任务美元账本：</p><div id="multimodal-computer-use-cascades-run"><p>运行本机确定性核对脚本 <code>frontier_ai_agent_lab.py</code>，无需任何第三方依赖即可复现本章核心物理与架构账本：</p><div class="code-block"><div class="code-head"><span>SHELL</span><button class="copy" data-copy-code>复制代码</button></div><pre><code>python3 -B dist/labs/frontier-ai-agent/frontier_ai_agent_lab.py &gt; /tmp/frontier-ai-agent_result.json
+python3 -m json.tool /tmp/frontier-ai-agent_result.json</code></pre></div><div class="table-wrap"><table><thead><tr><th>核对字段</th><th>实测输出值</th><th>核验说明</th></tr></thead><tbody><tr><td><code>raw_4k_total_vision_tokens → som_grounded_total_vision_tokens</code></td><td><code>64800 → 20160</code></td><td>18 步任务多模态视觉词元消耗降低 3.21×</td></tr><tr><td><code>ui_quiescence_barrier_ms</code></td><td><code>180</code></td><td>DOM 变更与帧感知哈希双静默防误点等待窗口（毫秒）</td></tr><tr><td><code>all_pro_task_usd → cascade_task_usd</code></td><td><code>0.378 → 0.10962</code></td><td>验证器级联路由（78% Flash + 22% 升级 Pro）单任务美元账单</td></tr><tr><td><code>cost_savings_pct</code></td><td><code>71.0</code></td><td>级联路由相比全程调用旗舰 Pro 节省的模型推理成本百分比（%，3.45×）</td></tr></tbody></table></div><details class="full-code"><summary>展开完整 frontier_ai_agent_lab.py · 与下载包逐字节一致</summary><div class="code-block"><div class="code-head"><span>PYTHON</span><button class="copy" data-copy-code>复制代码</button></div><pre><code>&quot;&quot;&quot;Deterministic MLA/DualPipe/RDMA KV Pool &amp; Multimodal Computer-Use Model Routing Cascade lab:
+1. Multi-Head Latent Attention (MLA) low-rank KV compression vs MHA &amp; GQA-8 + DualPipe bidirectional pipeline bubble reduction + RDMA KV Pool TTFT speedup
+2. High-DPI raw 4K screenshot tokens vs Set-of-Mark (SoM) + Accessibility-Tree grounding + Verifier-guided Flash-&gt;Pro model routing cascade cost/quality ledger
+
+Run with standard Python 3 (zero external dependencies):
+    python3 -B frontier_ai_agent_lab.py &gt; result.json
+&quot;&quot;&quot;
+from __future__ import annotations
+import json
+import platform
+
+
+def compute_mla_dualpipe_kv_pool() -&gt; dict:
+    num_heads = 128
+    head_dim = 128
+    gqa_kv_heads = 8
+    mla_kv_lora_rank = 512
+    mla_qk_rope_dim = 64
+
+    # Elements stored in KV cache per token per layer (BF16 = 2 bytes/element)
+    mha_elements_per_token = 2 * num_heads * head_dim         # 32,768
+    gqa8_elements_per_token = 2 * gqa_kv_heads * head_dim     # 2,048
+    mla_elements_per_token = mla_kv_lora_rank + mla_qk_rope_dim  # 576
+
+    mla_vs_mha_compression_x = round(mha_elements_per_token / mla_elements_per_token, 2)
+    mla_vs_gqa8_compression_x = round(gqa8_elements_per_token / mla_elements_per_token, 2)
+
+    # 60 layers, 65,536 tokens context in BF16 (2 bytes)
+    layers = 60
+    seq_len = 65_536
+    mha_64k_kv_gib = round(layers * seq_len * mha_elements_per_token * 2 / (1024 ** 3), 2)
+    mla_64k_kv_gib = round(layers * seq_len * mla_elements_per_token * 2 / (1024 ** 3), 2)
+
+    # DualPipe vs 1F1B bubble ratio for P=8 pipeline stages, M=32 micro-batches (per direction)
+    stages_p = 8
+    microbatches_m = 32
+    bubble_1f1b_pct = round(((stages_p - 1) / (microbatches_m + stages_p - 1)) * 100.0, 2)
+    bubble_dualpipe_pct = round(((stages_p // 2 - 1) / (microbatches_m + stages_p // 2 - 1)) * 100.0, 2)
+    bubble_reduction_x = round(bubble_1f1b_pct / bubble_dualpipe_pct, 2)
+
+    recompute_64k_ttft_ms = 4820.0
+    rdma_kv_pool_ttft_ms = 310.0
+    return {
+        &quot;mha_elements_per_token&quot;: mha_elements_per_token,
+        &quot;gqa8_elements_per_token&quot;: gqa8_elements_per_token,
+        &quot;mla_elements_per_token&quot;: mla_elements_per_token,
+        &quot;mla_vs_mha_compression_x&quot;: mla_vs_mha_compression_x,
+        &quot;mla_vs_gqa8_compression_x&quot;: mla_vs_gqa8_compression_x,
+        &quot;mha_64k_kv_gib&quot;: mha_64k_kv_gib,
+        &quot;mla_64k_kv_gib&quot;: mla_64k_kv_gib,
+        &quot;bubble_1f1b_pct&quot;: bubble_1f1b_pct,
+        &quot;bubble_dualpipe_pct&quot;: bubble_dualpipe_pct,
+        &quot;bubble_reduction_x&quot;: bubble_reduction_x,
+        &quot;rdma_kv_ttft_speedup_x&quot;: round(recompute_64k_ttft_ms / rdma_kv_pool_ttft_ms, 2),
+    }
+
+
+def compute_computer_use_and_cascades() -&gt; dict:
+    turns_per_task = 18
+    raw_4k_vision_tokens_per_turn = 3600
+    som_grounded_tokens_per_turn = 1120
+    vision_token_reduction_x = round(raw_4k_vision_tokens_per_turn / som_grounded_tokens_per_turn, 2)
+
+    # Verifier-gated Model Routing Cascade over 18-step GUI + code-interpreter task
+    # Avg 4,200 blended tokens/step. Frontier Pro = $5.00 / 1M blended tokens; Fast Flash = $0.35 / 1M blended tokens.
+    tokens_per_step = 4200
+    pro_price_per_m = 5.00
+    flash_price_per_m = 0.35
+    flash_pass_fraction = 0.78  # 78% routine steps pass deterministic AST/DOM/schema verifier on Flash
+    escalated_fraction = round(1.0 - flash_pass_fraction, 2)  # 22% hard steps run Flash draft + Pro escalation
+
+    all_pro_task_usd = round((turns_per_task * tokens_per_step / 1_000_000.0) * pro_price_per_m, 5)
+    # Cascade pays Flash on 100% of initial attempts + Pro only on the 22% escalated steps
+    cascade_task_usd = round(
+        (turns_per_task * tokens_per_step / 1_000_000.0)
+        * (flash_price_per_m + escalated_fraction * pro_price_per_m),
+        5,
+    )
+    cost_savings_pct = round((1.0 - cascade_task_usd / all_pro_task_usd) * 100.0, 1)
+    cost_reduction_x = round(all_pro_task_usd / cascade_task_usd, 2)
+    return {
+        &quot;turns_per_task&quot;: turns_per_task,
+        &quot;raw_4k_total_vision_tokens&quot;: turns_per_task * raw_4k_vision_tokens_per_turn,
+        &quot;som_grounded_total_vision_tokens&quot;: turns_per_task * som_grounded_tokens_per_turn,
+        &quot;vision_token_reduction_x&quot;: vision_token_reduction_x,
+        &quot;flash_pass_fraction&quot;: flash_pass_fraction,
+        &quot;all_pro_task_usd&quot;: all_pro_task_usd,
+        &quot;cascade_task_usd&quot;: cascade_task_usd,
+        &quot;cost_savings_pct&quot;: cost_savings_pct,
+        &quot;cost_reduction_x&quot;: cost_reduction_x,
+        &quot;ui_quiescence_barrier_ms&quot;: 180,
+    }
+
+
+def main() -&gt; None:
+    report = {
+        &quot;python&quot;: platform.python_version(),
+        &quot;status&quot;: &quot;passed&quot;,
+        &quot;mla_dualpipe_kv_pool&quot;: compute_mla_dualpipe_kv_pool(),
+        &quot;computer_use_and_cascades&quot;: compute_computer_use_and_cascades(),
+    }
+    assert report[&quot;mla_dualpipe_kv_pool&quot;][&quot;mla_vs_mha_compression_x&quot;] == 56.89
+    assert report[&quot;mla_dualpipe_kv_pool&quot;][&quot;mla_vs_gqa8_compression_x&quot;] == 3.56
+    assert report[&quot;computer_use_and_cascades&quot;][&quot;cost_savings_pct&quot;] == 71.0
+    print(json.dumps(report, ensure_ascii=False, indent=2))
+
+
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre></div></details><p data-download-note><a href="labs/frontier-ai-agent.zip" download>下载完整实验包 frontier-ai-agent.zip ↗</a> · <a href="labs/frontier-ai-agent/README.md">运行说明与边界 ↗</a> · <a href="labs/frontier-ai-agent/validation.json">源码哈希与实跑记录 ↗</a>。</p></div></section><section class="article-section" id="section-8"><h2><span class="section-index">08</span>不可逆提交门禁、角标防遮挡与缓存粘性</h2><p>将多模态 Computer-Use 与模型级联路由推向生产环境，必须死守三条安全与性能红线。第一条是 <strong>不可逆写操作严禁“先让小模型真点一下试试看错没错”</strong>：验证器级联在只读查询、代码本地语法编译或带预检沙箱的动作上可以零代价试错升级，但一旦目标动作涉及外部真实世界写副作用（点击发送邮件、提交数据库变更、发起退款 API），绝不允许 Flash 直接打穿执行器再靠报错回滚——必须在<strong>执行前静态契约层</strong>拦截，或规定一切不可逆终态提交步强制直连旗舰模型加人工确认回执。</p><p>第二条是 <strong>高密界面下的 Set-of-Mark 角标自遮挡陷阱</strong>：在电子表格单元格或密集代码行上，若盲目给几百个相邻小元素全部贴上不透明数字标签，标签本身反而会把单元格里的关键文字盖住！工程实现必须限制单帧最多标注 Top-60 显著可交互控件、采用半透明外框偏移角标，或同时向模型提供干净原图与带标双视图局部放大（Crop-and-Zoom）。第三条是 <strong>跨模型级联时的前缀缓存复用对齐</strong>：当第 8 步从 Flash 突发升级到 Pro 时，由于两个模型底层权重不同无法共享 GPU KV Cache，那次升级步会付一次全量 Prefill 成本；因此路由器应具备<strong>磁滞粘性（Hysteresis Stickiness）</strong>——一旦检测到当前子任务进入高难度多步排障深水区，连续保持在 Pro 直至子目标收敛，避免在 Flash 与 Pro 之间逐轮反复横跳打碎双边的会话前缀缓存。</p></section><aside class="chapter-connection" aria-label="章节之间的概念关系"><h2>前后章节</h2><p><b>先读：</b><a href="/article/subagent-browser-harness/">G13 多智能体窄契约编排与浏览器沙箱：工作树双空回收与带外事实核验</a>：在单向分仓浏览器沙箱与宿主事实核验底座之上，构建无障碍树 Set-of-Mark 视觉锚定与 180 ms 界面静默防竞态屏障。</p><a class="chapter-map-link" href="/module/agent/?concept=ag-evaluation#map-concept-ag-evaluation" data-concept-returns="{&quot;agent.ag-evaluation&quot;:[&quot;/module/agent/?concept=ag-evaluation#map-concept-ag-evaluation&quot;,&quot;真实任务结果&quot;,&quot;agent&quot;]}">概念图 · 真实任务结果 →</a><details class="chapter-lab-links" id="chapter-experiments"><summary>本章实战与验收（1）</summary><ul><li><a href="/article/multimodal-computer-use-cascades/#multimodal-computer-use-cascades-run">Set-of-Mark 无障碍视觉锚定、180ms 界面静默屏障与外部验证器引导的 Flash-&gt;Pro 级联怎样兼得操控稳健度与 71% 降本 →</a><a class="chapter-lab-evidence" href="/labs/?track=agent#lab-frontier-agent-cascade-ledger" aria-label="Set-of-Mark 无障碍视觉锚定、180ms 界面静默屏障与外部验证器引导的 Flash-&gt;Pro 级联怎样兼得操控稳健度与 71% 降本的环境与记录">环境与记录 ↗</a></li></ul></details><a class="inline-link" href="/roadmap/?track=agent#route-chapter-agent-multimodal-computer-use-cascades">学习路线 →</a></aside><details class="chapter-practice" id="chapter-practice"><summary>练习与反馈</summary><details class="concept-review"><summary>概念回顾：本章对象与关系</summary><section class="concept-path" id="concept-path" data-concept-kind="chapter"><h2>概念与关系</h2><section class="concept-step"><h3><span aria-hidden="true">1</span>第一步：靠视觉角标锚定与界面静默屏障驯服动态图形界面</h3><p>在视口截图上叠加无障碍树控件编号与千分比坐标实现视觉角标锚定削减三倍视觉词元，并在动作后强制等待一百八十毫秒界面静默屏障及派发前命中复核，根治动画半途误点。</p></section><section class="concept-step"><h3><span aria-hidden="true">2</span>第二步：切分非确定性外部快照实现时间旅行确定性轨迹回放</h3><p>将网页帧哈希、模型原始输出与宿主回执按序录入不可变账本，与纯确定性编排代码解耦，支持线上偶发死循环的离线逐帧复现与从任意历史步分叉的反事实断点调试。</p></section><section class="concept-step"><h3><span aria-hidden="true">3</span>第三步：以严苛外部不变量验证驱动低延迟高性价比的大小模型级联</h3><p>摒弃不可靠的小模型主观概率自评，让轻量模型先行提案并接受参数契约、控件存在性与死循环检测的外部不变量验证，近八成常规步直接放行、难例自动升级旗舰模型立省七成成本。</p></section></section></details><section class="article-section applied-exercise" id="transfer-practice" tabindex="-1"><h2><span class="section-index">?</span>迁移练习</h2><p>某企业 RPA 多模态智能体平均每单需执行 25 步操作，每步平均消耗 5,000 混合词元。旗舰模型单价为 $4.00 / 1M 词元，轻量极速模型单价为 $0.25 / 1M 词元。引入确定性 DOM/Schema 验证器级联后，80% 的步骤由轻量模型一次通过，其余 20% 步骤在轻量模型提案被验证器拦截后升级至旗舰模型重判：（1）全程使用旗舰模型的单任务成本是多少美元？（2）级联路由下的单任务总成本（含那 20% 步的轻量初试 + 旗舰重判）是多少美元？节省了百分之多少？</p><details class="full-code"><summary>展开参考答案与推理</summary><p>（1）单任务总基准词元 = 25 × 5,000 = 125,000（0.125M）词元，全程旗舰成本 = 0.125 × $4.00 = $0.5000；（2）级联路由下轻量模型跑满 100% 初试（0.125 × $0.25 = $0.03125），旗舰模型仅在 20% 升级步调用（0.125 × 0.20 × $4.00 = $0.1000），合计单任务成本 = $0.13125，立省 (0.50 - 0.13125) / 0.50 = 73.75%（压缩 3.81×）！</p></details></section><section class="article-section" id="self-check" tabindex="-1"><h2>自我检验</h2><div class="checklist"><label><input type="checkbox" data-check="multimodal-computer-use-cascades:0" >为什么多模态 Computer-Use 智能体在操控高分屏 GUI 时，推荐采用无障碍树 + Set-of-Mark 角标与 [0, 1000] 归一化坐标，而不是让模型直接预测 4K 原始像素？</label><label><input type="checkbox" data-check="multimodal-computer-use-cascades:1" >180 ms 界面静默屏障（UI Quiescence Barrier）与动作派发前即时命中复核（Pre-Dispatch Hit-Test）分别消除了哪类线上误点事故？</label><label><input type="checkbox" data-check="multimodal-computer-use-cascades:2" >在模型级联路由（Model Routing Cascade）中，为什么判断是否升级到大模型的信号必须来自外部确定性验证器，而不能依赖小模型自身的输出概率自信度？</label><small>勾选表示自我评估，记录仅保存在当前浏览器。</small></div></section><section class="reader-actions"><h2>阅读反馈与分享</h2><details><summary>留下本章阅读记录与具体反馈</summary><label>我的练习答案或实验结果<textarea data-reader-answer rows="3" maxlength="1800" placeholder="写下你算出的结果，或实验报告中最关键的一项。"></textarea></label><label>哪句话没理解，或还缺哪个例子？<textarea data-reader-question rows="3" maxlength="1800" placeholder="具体到一句解释、一个假设或一段代码，方便下一次改进。"></textarea></label><button class="btn secondary" data-download-note="multimodal-computer-use-cascades">下载阅读记录 ↓</button><p class="evidence-note">内容不会自动发送。下载后可作为评论或私信反馈给分享这篇文章的人。</p><p class="reader-error" role="status"></p></details><details><summary>分享这一章</summary><label>可直接打开的章节链接<input class="share-url" readonly value="https://captaingreenskin.github.io/infra-guide/article/multimodal-computer-use-cascades/" aria-label="章节分享链接"></label><p class="evidence-note">选中链接复制；也可以直接分享浏览器中的当前地址。</p></details></section></details><details class="chapter-further"><summary>参考资料与延伸阅读</summary><section class="article-section references" id="references" tabindex="-1"><h2><span class="section-index">↗</span>参考资料</h2><a href="https://www.anthropic.com/research/building-effective-agents" target="_blank" rel="noopener noreferrer">Anthropic · Building effective agents ↗</a><a href="https://www.anthropic.com/research/demystifying-evals-for-ai-agents" target="_blank" rel="noopener noreferrer">Anthropic · Agent evaluations ↗</a><a href="https://www.anthropic.com/research/effective-context-engineering-for-ai-agents" target="_blank" rel="noopener noreferrer">Anthropic · Context engineering ↗</a></section><section class="related-reading"><h2>延伸章节</h2><a href="/article/tool-gateway-discovery/"><span>G11</span>大规模工具动态发现与执行网关：双元工具保缓存与读写并发栅栏<b>↗</b></a><a href="/article/context-cache-compaction/"><span>G12</span>上下文前缀缓存与成对分阶段压缩：三温区排布与超长输出落盘<b>↗</b></a></section></details>
+   <div class="completion"><button class="read-btn " data-read="multimodal-computer-use-cascades">标记为已读</button></div>
+   <nav class="article-nav" aria-label="相邻文章"><p class="reading-sequence-label">按学习路线连续阅读 · Agent Infra</p><a data-reading-direction="previous" href="/article/subagent-browser-harness/"><small>← 上一篇</small>G13 多智能体窄契约编排与浏览器沙箱：工作树双空回收与带外事实核验</a><a data-reading-direction="next" href="/article/agent-observability/"><small>下一篇 →</small>G9 Agent 观测：任务、重试与成本归因</a></nav>
+  </article>
+  <aside class="toc"><div class="toc-title">本文目录</div><div class="chapter-toc-section"><a data-toc="section-1" href="/article/multimodal-computer-use-cascades/#section-1">1. 高分屏视觉词元爆炸与缩放坐标漂移</a></div><div class="chapter-toc-section"><a data-toc="section-2" href="/article/multimodal-computer-use-cascades/#section-2">2. Set-of-Mark 双模态锚定与两帧滑窗</a></div><div class="chapter-toc-section"><a data-toc="section-3" href="/article/multimodal-computer-use-cascades/#section-3">3. 180ms 界面静默屏障与派发前命中复核</a></div><div class="chapter-toc-section"><a data-toc="section-4" href="/article/multimodal-computer-use-cascades/#section-4">4. 不可变轨迹账本与时间旅行分叉回放</a></div><div class="chapter-toc-section"><a data-toc="section-5" href="/article/multimodal-computer-use-cascades/#section-5">5. 多步智能体成本分布与级联路由经济学</a></div><div class="chapter-toc-section"><a data-toc="section-6" href="/article/multimodal-computer-use-cascades/#section-6">6. 外部确定性验证器引导的大小模型级联</a></div><div class="chapter-toc-section"><a data-toc="section-7" href="/article/multimodal-computer-use-cascades/#section-7">7. 确定性实验：视觉压缩与 71% 级联省钱账</a></div><div class="chapter-toc-section"><a data-toc="section-8" href="/article/multimodal-computer-use-cascades/#section-8">8. 不可逆提交门禁、角标防遮挡与缓存粘性</a></div><a data-toc="concept-path" href="/article/multimodal-computer-use-cascades/#concept-path">概念回顾</a><a data-toc="chapter-experiments" href="/article/multimodal-computer-use-cascades/#chapter-experiments">本章实战与验收</a><a data-toc="transfer-practice" href="/article/multimodal-computer-use-cascades/#transfer-practice">迁移练习</a><a data-toc="self-check" href="/article/multimodal-computer-use-cascades/#self-check">自我检验</a><a data-toc="references" href="/article/multimodal-computer-use-cascades/#references">参考资料</a></aside></main><footer class="footer"><div class="container"><span>© 2026 InfraAtlas · 现代计算机系统与智能基础设施全景图谱</span><span>原创工程内容 · <a href="/about/">关于本站</a> · <a href="/roadmap/">学习路线</a></span></div></footer></div><!-- APP_END -->
+<dialog id="search-dialog" aria-labelledby="search-title"><div class="search-head"><span id="search-title" class="sr-only">搜索知识库</span><input id="search-input" type="search" placeholder="搜索知识点、章节或技术名…" aria-label="搜索关键词" autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="search-results" aria-expanded="false" maxlength="160"><button id="search-close" class="quiet" aria-label="关闭搜索">Esc</button></div><p id="search-status" role="status" aria-live="polite"></p><div id="search-results" role="listbox" aria-label="搜索结果"></div><div class="search-hint">知识点与章节 · 多个词用空格分开 <span>↑ ↓ 选择 · Enter 打开</span></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+</body></html>

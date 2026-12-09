@@ -1,0 +1,40 @@
+{
+  "lab": "frontier-ai-agent",
+  "status": "passed",
+  "scope": "Deterministic local verification for frontier-ai-agent (frontier_ai_agent_lab.py)",
+  "command": "python3 -B frontier_ai_agent_lab.py",
+  "exit_code": 0,
+  "source_sha256": {
+    "frontier_ai_agent_lab.py": "7e21ee6ee3b32a97a177998ff4470b0c4d872d40ac9b60422d53325c597bd104",
+    "README.md": "ab7cf4c8476f8f910530d6c6e5f628f0327eb4b85750504a0cf76682784dbb50"
+  },
+  "result": {
+    "python": "3.9.6",
+    "status": "passed",
+    "mla_dualpipe_kv_pool": {
+      "mha_elements_per_token": 32768,
+      "gqa8_elements_per_token": 2048,
+      "mla_elements_per_token": 576,
+      "mla_vs_mha_compression_x": 56.89,
+      "mla_vs_gqa8_compression_x": 3.56,
+      "mha_64k_kv_gib": 240.0,
+      "mla_64k_kv_gib": 4.22,
+      "bubble_1f1b_pct": 17.95,
+      "bubble_dualpipe_pct": 8.57,
+      "bubble_reduction_x": 2.09,
+      "rdma_kv_ttft_speedup_x": 15.55
+    },
+    "computer_use_and_cascades": {
+      "turns_per_task": 18,
+      "raw_4k_total_vision_tokens": 64800,
+      "som_grounded_total_vision_tokens": 20160,
+      "vision_token_reduction_x": 3.21,
+      "flash_pass_fraction": 0.78,
+      "all_pro_task_usd": 0.378,
+      "cascade_task_usd": 0.10962,
+      "cost_savings_pct": 71.0,
+      "cost_reduction_x": 3.45,
+      "ui_quiescence_barrier_ms": 180
+    }
+  }
+}

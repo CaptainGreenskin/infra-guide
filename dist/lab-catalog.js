@@ -153,7 +153,9 @@ const labArchiveCatalog={
  'storage-parallel-acceptance':{folder:'storage-parallel-acceptance',title:'范围读取、两进程 TP 与记录验收'},
  'supervision-gradients':{folder:'supervision-gradients',title:'标签、共享词表与目标权重'},
  'sql-paths-snapshots':{folder:'sql-paths-snapshots',title:'索引路径与快照重试'},
- 'streamed-tool-calls':{folder:'streamed-tool-calls',title:'流式参数、事件边界与工具准入'}
+ 'streamed-tool-calls':{folder:'streamed-tool-calls',title:'流式参数、事件边界与工具准入'},
+ 'frontier-systems-cloud':{folder:'frontier-systems-cloud',title:'硅光 CPO/OCS、sched_ext 大页、存算分离 Pageserver 与混洗单元'},
+ 'frontier-ai-agent':{folder:'frontier-ai-agent',title:'MLA 潜注意力、DualPipe、RDMA KV 池与多模态验证器级联'}
 };
 const labTrackCatalog={
  cloud:{name:'Cloud Infra',lead:'先分清资源与请求，再验证数据、事件、交付和恢复。先修实验按需补；正文中的系统知识点在案例之前。'},
@@ -560,6 +562,11 @@ labLearningCatalog.push(
   {id:'sys-storage-kernel-ledger',track:'cloud',stage:2,title:'io_uring 批提交、LSM 布隆剪枝、HNSW 租户前置过滤与微虚机快照怎样协同兑现系统确定性',chapter:'io-uring-ebpf',anchor:'io-uring-ebpf-run',pack:'systems-storage-kernel',files:['systems_storage_lab.py','README.md'],env:'Python 3 标准库 · 零外部依赖',kind:'确定性系统内核、存储与微虚机账本核对',observe:'复算 64-SQE 减少 64x 切换、10-bit 布隆把点查压至 1.0246 次读、IVF-PQ 30.32x 显存压缩与 UFFD 快照 9.5ms 极速恢复。',scope:'本机标准库确定性核对；内核态 ring/KVM 真实微秒延迟需 Linux 6.x 宿主机实测。'},
   {id:'ai-cluster-gateway-ledger',track:'ai',stage:3,title:'万卡 2.88h 高频故障下的异步快照 Goodput 与 16 副本前缀亲和网关怎样挽回算力损耗',chapter:'megascale-goodput',anchor:'megascale-goodput-run',pack:'ai-cluster-gateway',files:['ai_cluster_gateway_lab.py','README.md'],env:'Python 3 标准库 · 零外部依赖',kind:'确定性万卡容错与推理网关账本核对',observe:'复算异步快照把 Goodput 从 37.85% 抬升至 52.43%（日省 6.48 万卡时），负载有界前缀哈希将命中率从 20% 拉至 95%（TTFT 提速 6.83x）。',scope:'本机标准库确定性模型与路由复算；多机 RDMA 带宽与尾延迟需集群压测验收。'},
   {id:'agent-harness-runtime-ledger',track:'agent',stage:2,title:'双元工具网关、三温区成对原子压缩与子智能体窄契约怎样根治生产运行时的缓存击穿与协议崩溃',chapter:'tool-gateway-discovery',anchor:'tool-gateway-discovery-run',pack:'agent-harness-runtime',files:['agent_harness_runtime_lab.py','README.md'],env:'Python 3 标准库 · 零外部依赖',kind:'确定性智能体运行时账本核对',observe:'复算双元网关省去 99.41% 工具定义词元、成对切分实现 0 孤儿工具块报错、184KB 输出 90x 落盘压缩与 6 子智能体 47.22x 词元减负。',scope:'本机标准库确定性状态机核验；真实多模态浏览器隔离需带外宿主通道配合。'}
+);
+labLearningCatalog.push(
+  {id:'frontier-systems-cloud-ledger',track:'cloud',stage:2,title:'1.6T CPO 硅光节电、2MiB 大页 512x 快表扩张、Pageserver 秒级克隆与 C(64,4) 混洗分片怎样兑现前沿底座确定性',chapter:'cpo-ocs-liquid-power',anchor:'cpo-ocs-liquid-power-run',pack:'frontier-systems-cloud',files:['frontier_systems_lab.py','README.md'],env:'Python 3 标准库 · 零外部依赖',kind:'确定性硅光机柜、内核大页、存算分离与混洗单元核对',observe:'逐项复算 576 口 CPO 立省 10.08 kW、122.4 kW 液冷 134.5 L/min 流量、预留大页 233.3x 消峰、WAL 64x 写减负与 635,376 虚拟混洗单元 39,711x 隔离增益。',scope:'本机标准库确定性物理与组合概率核验；裸金属 sched_ext 与 eBPF XDP 微秒耗时需 Linux 6.12+ 宿主机实测。'},
+  {id:'frontier-ai-mla-kv-ledger',track:'ai',stage:3,title:'MLA 低秩潜向量矩阵吸收、DualPipe 双向重叠与跨机 RDMA KV 记忆池怎样击穿长上下文显存与首字墙',chapter:'mla-dualpipe-kv-pool',anchor:'mla-dualpipe-kv-pool-run',pack:'frontier-ai-agent',files:['frontier_ai_agent_lab.py','README.md'],env:'Python 3 标准库 · 零外部依赖',kind:'确定性 MLA 潜注意力、DualPipe 与跨机 KV 账本核对',observe:'逐元素复算 60 层 64K 会话 KV 从 240.0 GiB 坍缩至 4.22 GiB（压缩 56.89x）、DualPipe 气泡腰斩至 8.57% 与 RDMA 记忆池 15.55x 首字提速。',scope:'本机标准库确定性张量与排程账本核验；多节点 GPUDirect RDMA 吞吐需 400G RoCE/IB 集群压测。'},
+  {id:'frontier-agent-cascade-ledger',track:'agent',stage:3,title:'Set-of-Mark 无障碍视觉锚定、180ms 界面静默屏障与外部验证器引导的 Flash->Pro 级联怎样兼得操控稳健度与 71% 降本',chapter:'multimodal-computer-use-cascades',anchor:'multimodal-computer-use-cascades-run',pack:'frontier-ai-agent',files:['frontier_ai_agent_lab.py','README.md'],env:'Python 3 标准库 · 零外部依赖',kind:'确定性多模态 GUI 词元与验证器级联经济学核对',observe:'复算 18 步任务视觉词元从 64,800 压至 20,160（3.21x）以及 78% Flash 确定性闯关将单任务账单从 $0.378 压至 $0.10962（立省 71.0%）。',scope:'本机标准库确定性词元与成本模型复算；真实高分屏 DOM 碰撞检测需浏览器宿主沙箱配合验收。'}
 );
 labLearningCatalog.sort((a,b)=>['cloud','ai','agent'].indexOf(a.track)-['cloud','ai','agent'].indexOf(b.track)||a.stage-b.stage);
 function labCatalogRecordPath(unit){const pack=labArchiveCatalog[unit.pack];return 'labs/'+(pack?.folder||unit.folder)+'/'+(pack?.record||'validation.json');}

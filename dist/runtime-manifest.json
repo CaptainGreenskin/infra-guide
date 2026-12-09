@@ -1,12 +1,12 @@
 {
   "format": 1,
-  "canonical_script_count": 237,
+  "canonical_script_count": 240,
   "public_script_count": 9,
   "bundles": [
     {
       "file": "runtime-01.js",
-      "sha256": "1b931ad7fe45b71859018bc9969f6929525506c166a3067131127eeb6edf2dd1",
-      "bytes": 393781,
+      "sha256": "31925940d0871aa28f5ae154c47fab613373864b895ca8bb9ca1c7edf7172e1b",
+      "bytes": 394163,
       "sources": [
         {
           "file": "site-recovery.js",
@@ -30,8 +30,8 @@
         },
         {
           "file": "diagram-sizes.js",
-          "sha256": "caf0ee7b4cacea1b457ce8b003a053f1ca68d9ae92a615b80ff8427f62596eb6",
-          "bytes": 21109
+          "sha256": "8bfb8fa180b819ff6a504d39b7eefaeb050765618563890014a8fd4bf923d07b",
+          "bytes": 21491
         },
         {
           "file": "manual-sharding-data.js",
@@ -229,8 +229,8 @@
     },
     {
       "file": "runtime-03.js",
-      "sha256": "00944354df11bd423dfe85c9c5fc5ed1edfc3a01448776c6d67b7b03c0c0234e",
-      "bytes": 278991,
+      "sha256": "353d3880e8846af03af871b35238a29399bd2922f94f1230f29e71ed557d64fd",
+      "bytes": 285973,
       "sources": [
         {
           "file": "cloud-knowledge.js",
@@ -239,8 +239,8 @@
         },
         {
           "file": "cloud-mechanics-interactive.js",
-          "sha256": "32e420226312b561b84e51de1d850f8f0ed2617205e4b311975bb6191495bae3",
-          "bytes": 6029
+          "sha256": "28bae15d1818ab85a0bee39e3b2e59062f0ad5703c49a9c78f53227a0f142f8b",
+          "bytes": 10981
         },
         {
           "file": "cloud-mechanics.js",
@@ -314,18 +314,18 @@
         },
         {
           "file": "attention-interactive.js",
-          "sha256": "2d932d964148d1ef92d5774f020ff37dfd78fedbfe8cea2f7e211b2bad2bcf1d",
-          "bytes": 3965
+          "sha256": "686fa7509dfba748cdc22ee338da5f0eaba360309b0c7af1f615e789ff62a274",
+          "bytes": 4754
         },
         {
           "file": "reader-experience.js",
-          "sha256": "110c8b2cdb54363835344c47a10d8c001241dbb2653046b3a021898a6e667c8a",
-          "bytes": 3888
+          "sha256": "fcbb488b3256669286e5108b04fa89fc46145f1ee8c4248be604c8cc002bcc71",
+          "bytes": 4689
         },
         {
           "file": "system-interactive.js",
-          "sha256": "9f0a7d6faa4e88a57d680aad916eb31eb766cc33b8b361a9c575cc118c4a67dd",
-          "bytes": 13547
+          "sha256": "49dad24f8da4330aecce978810529082a26b46c53ff674f9ce8a0a1936ae1b5d",
+          "bytes": 13987
         },
         {
           "file": "infra-knowledge.js",
@@ -336,8 +336,8 @@
     },
     {
       "file": "runtime-04.js",
-      "sha256": "02ca7054598ef110b26650fd6c1d4076137dcdbf7102b72c6759b2c3659b16bb",
-      "bytes": 380416,
+      "sha256": "865ac2fc0a5f80780fdbae7fe711b53a1393af017cd75b63469a2542fad2a71c",
+      "bytes": 385739,
       "sources": [
         {
           "file": "ai-system-knowledge.js",
@@ -366,8 +366,8 @@
         },
         {
           "file": "site-pages.js",
-          "sha256": "4f38cb438db2dfb41f958f31bad74736232509fef58650660b68a2d9dc404654",
-          "bytes": 45879
+          "sha256": "d03512a1dd8968f5ad4504b943fe4a8bbdf003518c2acd376e1a548eff9440c8",
+          "bytes": 50513
         },
         {
           "file": "interview-practice.js",
@@ -401,8 +401,8 @@
         },
         {
           "file": "study-guides.js",
-          "sha256": "0283e519747343761cbe774c75ba1541ee4437d31db7462f19767b6d19e576bd",
-          "bytes": 20158
+          "sha256": "d44fa116d796a662d45880d39348bd0577d6b15243e5a3e9f160e118c9e916cc",
+          "bytes": 20847
         },
         {
           "file": "interview-experiences.js",
@@ -550,8 +550,8 @@
     },
     {
       "file": "runtime-06.js",
-      "sha256": "2fae1d8255e2decf06a2cf72c6cbc45911d97163455740bf43ed6b0c38d8037a",
-      "bytes": 4921868,
+      "sha256": "6b9d46ae89aab5fac10f579bb007dd826b6f5e07c48a2330fa590952019e8888",
+      "bytes": 5038813,
       "sources": [
         {
           "file": "agent-observation-lessons.js",
@@ -849,6 +849,11 @@
           "bytes": 276538
         },
         {
+          "file": "wave64-frontier-chapters.js",
+          "sha256": "e9f3a90563d5b752ba11a6659fcbc15133fdcd4d7dde376f65d1219517ca1847",
+          "bytes": 166884
+        },
+        {
           "file": "cloud-proxy-bridge.js",
           "sha256": "40fd37b412dc799a205b16adc440aa4bae5186e01978ffc26ac0787600344099",
           "bytes": 39509
@@ -1139,14 +1144,19 @@
           "bytes": 13901
         },
         {
+          "file": "wave64-frontier-links.js",
+          "sha256": "1da927458324d886999a2d3e67089383bfa9291ee7387703c07ac9cbc52b456d",
+          "bytes": 10228
+        },
+        {
           "file": "concept-paths.js",
           "sha256": "3aa5550b04d250b92f7786e1c9062eb1dc292d5bfb3ce7ef3a3d44bd22d2cbd0",
           "bytes": 17358
         },
         {
           "file": "course-map.js",
-          "sha256": "0ea8dc9b19ffcc6b4cc1c5bfa6c9b80ae47a57ec7eb21a08509d2d618e6cd1d7",
-          "bytes": 11670
+          "sha256": "df3dcd904cd2c6909b2c04f6213630e20aa1c2d0d95e87b20ffbb342c5a0b13d",
+          "bytes": 11786
         },
         {
           "file": "learning-connections.js",
@@ -1179,9 +1189,14 @@
           "bytes": 4175
         },
         {
+          "file": "wave64-frontier-connections.js",
+          "sha256": "1da7daee6862774f4511a445e0790a36333bbc107ca22c7d84518769c9e47bc0",
+          "bytes": 4300
+        },
+        {
           "file": "field-concept-maps.js",
-          "sha256": "12015f20915f30660c209c18a03a6cc4e7af4fc1bedfd9b9f3e4b109b64a3160",
-          "bytes": 81335
+          "sha256": "caaf2b14559514456e9fa1f205ca54eea3ac1868a5d7bcc884f50be922aa8a32",
+          "bytes": 81666
         },
         {
           "file": "reading-flow.js",
@@ -1190,13 +1205,13 @@
         },
         {
           "file": "lab-catalog.js",
-          "sha256": "b7bf2bede6385ef8101fed13fb454276cc5a56b72787c9a9fbfbd1aa7f682ab0",
-          "bytes": 138626
+          "sha256": "a815376d82a8f9a0065c5aa6f6899b6d6076d5b9ced654d53049c539ab6f3295",
+          "bytes": 141271
         },
         {
           "file": "concept-navigation.js",
-          "sha256": "e15b2a017a91bd4793fb9d948ba4fb1b7bcb31ec4203f6655e3fd390b17e8de7",
-          "bytes": 22408
+          "sha256": "c3f57858f2a9955b2b3d1ce7f44252fc6ffb51dcb968f65897fe148a53c87801",
+          "bytes": 25626
         },
         {
           "file": "chapter-navigation.js",
@@ -1205,13 +1220,13 @@
         },
         {
           "file": "static-reading-version.js",
-          "sha256": "994805c06a7cce39f95c1bb39264e28ddc30f97537709ad8ab330f5e4b99261b",
+          "sha256": "239375da7af91e6c717632a9fcc1287b4faab23c5f76696bc788f3dcd8bf8303",
           "bytes": 145
         },
         {
           "file": "plain-human-guides.js",
-          "sha256": "88a36f835f4b3ffcb2fce0f775b3cd2cd5b4e3b09d9d182b63b1a511f4aa758b",
-          "bytes": 75124
+          "sha256": "20414ecbef6665a2abf83a788c903c2cb3557e6f8bbfc51e062ec5e219500aca",
+          "bytes": 4242
         }
       ]
     }
@@ -1219,8 +1234,8 @@
   "standalone": [
     {
       "file": "reading-comfort.js",
-      "sha256": "ddadb4da736c80de31dcc582e727debde7083f20acc523fe2ebd278c4a651ff6",
-      "bytes": 399778
+      "sha256": "3562ed0565d007eeb583008b166d691a013d2c63c3e5e37cd53b7252e778546d",
+      "bytes": 29528
     },
     {
       "file": "site-search.js",
@@ -1229,8 +1244,8 @@
     },
     {
       "file": "app.js",
-      "sha256": "b67fead1409ecba14b793ed2e5a960e7b85e40f8cac638d15a411a2abbb58b96",
-      "bytes": 23195
+      "sha256": "8e020ecb93c19f3350055400ecb2940834b4945b4fc9596344f573030522fb33",
+      "bytes": 27830
     }
   ]
 }

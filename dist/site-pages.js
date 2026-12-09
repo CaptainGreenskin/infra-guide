@@ -75,20 +75,29 @@ function homePersonaFinderHTML(){
  </section>`;
 }
 function homePage(){
+ const sixPillars=[
+  ['hardware','01','硬件体系与智算互连','ARCHITECTURE & FABRIC','/article/gpu-execution/',7,'CPU/Cache/NUMA · HBM/CXL · GPU/TPU/NPU · PCIe/NVMe · NVLink/RDMA 机房','整座计算机大厦的硅片、存储介质与光互连物理地基：打通计算芯片微架构、内存带宽墙、异构加速器、SSD 物理层与超节点智算网络。',['H1 计算芯片、多级缓存与 HBM/CXL 内存墙','H2 GPU/TPU/NPU 微架构与 Roofline 屋顶定律','H3 PCIe 机内总线拓扑与 NVMe 闪存介质','H4 NVLink 超节点、CPO/OCS 硅光网与液冷机房']],
+  ['systems','02','操作系统与网络内核','OS KERNEL & NETWORKING','/article/linux-resource/',9,'进程调度 · 虚拟内存与 OOM · 并发锁 · TCP/epoll/io_uring · eBPF','把裸金属硬件抽象为受控计算资源的操作系统内核与网络栈：覆盖 CFS 节流、Cgroup 账本、线程池背压、异步 I/O、eBPF 与分布式失败原语。',['S1 进程调度、sched_ext、Cgroup 与大页内存 OOM','S2 并发原语、锁竞争与线程池容量背压','S3 网络边界、TCP/epoll、io_uring 与 eBPF','S4 分布式超时未知态、重试风暴与幂等原语']],
+  ['data','03','数据系统与 AI Data','STORAGE, DB & AI DATA','/article/database-index-locks/',17,'存储/事务/共识检索 + PB 级语料去重 · 配比装箱 · 合成轨迹与数据飞轮','上半场打通存储介质、B+Tree/LSM 事务库、Raft 共识与缓存检索；下半场贯通大厂 AI Data 语料清洗去重、Lance/Parquet 装箱配比、合成拒绝采样与异构数据飞轮。',['D1 块、文件、对象存储与持久卷恢复','D2 事务数据库、B+Tree/LSM 与存算分离内核','D3 分布式共识、缓存一致性、MQ 与向量检索','D4 AI Data：PB 级语料清洗、去重与防污染','D5 AI Data：数据湖格式、配比退火与装箱喂数','D6 AI Data：合成轨迹、多模态管线与数据飞轮']],
+  ['cloud','04','云原生与可靠性工程','CLOUD-NATIVE & SRE','/track/cloud/',22,'虚拟化与微虚机 · Kubernetes 编排 · GitOps 交付 · SLO 与多活容灾','让大规模分布式服务弹性、零信任且不停机演进：打通微虚拟机隔离、Kubernetes 控制面与网络调度、声明式持续调谐以及全链路 SRE 容灾工程。',['N1 云计算架构、微虚拟机与容器运行时隔离','N2 Kubernetes 控制面、Cilium eBPF 网格与混洗单元','N3 平台工程：Serverless、IaC、安全与容量','N4 SRE 可观测性、故障时间线与容灾实战']],
+  ['ai','05','大模型系统与训推强化','AI & RL SYSTEMS','/track/ai/',34,'Transformer/MLA · FlashAttention 算子 · 万卡 3D 并行 · PD 推理与 GRPO','统合模型数学架构与万卡算力系统工程：覆盖注意力演进、CUDA/Triton 算子、FSDP/3D 并行与掉卡自愈、高吞吐推理网关及强化学习后训练系统。',['M1 模型架构、注意力演进与自动微分账本','M2 IO 感知注意力（FlashAttention）与算子剖析','M3 万卡分布式预训练、3D 并行与容错自愈','M4 AI 调度平台、MLA/跨机 KV 池与大模型推理网关','M5 强化学习与推理后训练系统（RL Systems）']],
+  ['agent','06','智能体系统与运行时','AGENT SYSTEMS & HARNESS','/track/agent/',16,'无头主循环与门禁 · 双网关与沙箱 · 上下文压缩检索 · 工作流评测','把大模型锻造成可恢复、零越权、真验收的生产自治系统：覆盖执行状态机、双网关保缓存工具协议、多模态隔离沙箱、上下文工程与稳健度门禁。',['G1 运行时主循环、流式状态机与完工门禁','G2 工具协议、双网关路由、零信任权限与沙箱','G3 上下文前缀缓存、成对压缩与混合检索','G4 持久状态、多智能体工作流与多模态 GUI 级联','G5 全链路追踪、四元组评测与生产系统验收']]
+ ];
+ const sixPillarCards=sixPillars.map(([id,code,label,en,entry,cnt,tagline,desc,groups])=>`<a class="track-card fp-home-card pillar-${id}" href="${entry}"><span class="track-index">LAYER ${code} · ${escapeHTML(en)} · ${cnt} 章</span><h2>${escapeHTML(label)}<span>↗</span></h2><h3>${escapeHTML(tagline)}</h3><p>${escapeHTML(desc)}</p><div class="fp-card-groups">${groups.map(g=>`<span>${escapeHTML(g)}</span>`).join('')}</div></a>`).join('');
  document.title='InfraAtlas · 现代计算机系统、AI Infra 与 Agent Infra 中文学习指南';
  $('#app').innerHTML=`<main id="main" class="container home-reading" tabindex="-1">
- <section class="infra-hero"><div class="eyebrow"><span class="dot"></span> 说人话、零黑话 · 人人都能看懂的底层系统教程</div>
- <div class="hero-grid"><div class="hero-lead"><h1>基础设施学习指南</h1><p>拒绝一上来就甩满屏英文缩写和天书公式！全站 ${articles.length} 章共 838 个小节支持<strong>「📖 中英双语精讲图书正文」</strong>：用第一性原理与生活比喻串起 315 幅原生矢量架构图，每章配齐 16:9 配音动画课、双层交互沙盘与实时算账器。</p>
+ <section class="infra-hero"><div class="eyebrow"><span class="dot"></span> MODERN COMPUTER SYSTEMS &amp; AI INFRASTRUCTURE · 从硅片、内核、AI Data 到万卡训推与智能体系统</div>
+ <div class="hero-grid"><div class="hero-lead"><h1>现代计算机系统与智能基础设施指南</h1><p>拒绝一上来就甩满屏英文缩写和天书公式！全站 ${articles.length} 章共 ${articles.reduce((n,a)=>n+a.sections.length,0)} 个小节支持<strong>「📖 中英双语精讲图书正文」</strong>：用第一性原理与生活比喻串起 315 幅原生矢量架构图，每章配齐 16:9 配音动画课、双层交互沙盘与实时算账器。</p>
  <div class="buttons"><a class="btn" href="/outline/">浏览全站白话目录（${articles.length} 章） →</a><a class="btn secondary" href="/courses/?deck=overview">看 16:9 配音动画剧场 ↗</a><a class="btn secondary" href="/interview/">面试题库与抽卡 →</a></div>
  <p class="home-route-link"><a href="#system-panorama">1 分钟看懂 Cloud / AI / Agent 各自管什么 ↓</a> · <a href="/roadmap/">7 条岗位学习路线 →</a> · <a href="/labs/">动手小实验 →</a></p></div>
  <aside class="hero-blueprint" aria-label="四维学习闭环"><div class="blueprint-head"><span>HOW TO READ</span><span>从零基础到真懂 · 四步阶梯</span></div>
- <a class="blueprint-step" href="/outline/"><strong>01 · 全章白话精讲</strong><span>${articles.length} 章 838 节中英双语精讲，矢量图穿插与语音听书</span><em>${articles.length} 章 →</em></a>
- <a class="blueprint-step" href="/courses/?deck=overview"><strong>02 · 配音动画剧场</strong><span>每章专属 16:9 动态图解 + 真人感中文语音字幕</span><em>126 幕 ↗</em></a>
+ <a class="blueprint-step" href="/outline/"><strong>01 · 全章白话精讲</strong><span>${articles.length} 章 ${articles.reduce((n,a)=>n+a.sections.length,0)} 节中英双语精讲，矢量图穿插与语音听书</span><em>${articles.length} 章 →</em></a>
+ <a class="blueprint-step" href="/courses/?deck=overview"><strong>02 · 配音动画剧场</strong><span>每章专属 16:9 动态图解 + 真人感中文语音字幕</span><em>132 幕 ↗</em></a>
  <a class="blueprint-step" href="/labs/"><strong>03 · 沙盘与可跑源码</strong><span>${articles.length} 台双层交互沙盘 + 实时算账器与可复跑实验</span><em>可下载 →</em></a>
  <a class="blueprint-step" href="/roadmap/"><strong>04 · 岗位路线与面试</strong><span>按云平台、SRE、AI 训推、强化学习与 Agent 串成体系</span><em>7 路线 →</em></a></aside></div></section>
  ${homeRequestPanoramaHTML()}
- <section class="track-grid" id="module-grid" aria-label="三条学习路线">${Object.keys(trackDefinitions).map(trackCard).join('')}</section>
  ${homePersonaFinderHTML()}
+ <section class="track-grid six-pillar-home-grid" id="module-grid" aria-label="六层现代计算机系统与智能基础设施架构">${sixPillarCards}</section>
  <section class="section" id="sample-readings"><div class="section-heading"><div><h2>挑一篇试读 5 分钟，看看是不是真的好懂</h2><p>下面三篇分别是三条方向的代表章，点进去直接体验全章白话连贯精讲、语音听书与配音动画。 <a class="inline-link" href="/about/#reader-trial">参加 15 分钟试读 →</a></p></div></div>
  <div class="start-paths">${[
  ['Cloud Infra','约 5 分钟','服务“99.9% 可用”到底允许错几次？','slo','不用背任何统计概念，拿 1000 次真实点单算清楚什么叫成功率、什么叫故障容忍额度。','看完顺手算一算：1000 单里成功了 990 单，离 99% 的及格线还剩多少容错空间？','纯白话图文 · 零环境要求'],
@@ -172,9 +181,10 @@ function roadmapPage(){
  const stages=courseReadingStages,key=new URLSearchParams(location.search).get('track'),candidate=selectedLearningProfile(),selected=candidate?.track||(trackDefinitions[key]?key:'cloud');
  const enhanced=typeof document.createElement==='function',profile=candidate?.track===selected?candidate:null;
  const mythbuster=`<div class="roadmap-mythbuster" aria-label="跨方向先修说明"><div><strong>三条路线可独立切入</strong><span>不必从第 1 章按顺序啃完全站</span></div><ul><li><b>Cloud 路线</b>从零建立进程、网络、数据库、K8s 与容灾底座</li><li><b>AI 路线</b>无需先读完 Cloud，从词元与矩阵直接切入训练和推理</li><li><b>Agent 路线</b>无需先学 GPU 训练，直接围绕模型调用、权限与恢复展开</li></ul></div>`;
+ const orderedStages=profile?[...Object.entries(stages)].sort(([a],[b])=>(a===selected?-1:b===selected?1:0)):Object.entries(stages);
  simplePage(profile?profile.label+'学习路线':'选择你的学习路线','LEARN THE CONNECTIONS','Cloud提供计算、网络和存储，AI把模型计算组织成训练与推理服务，Agent调用模型服务和工具完成任务。Agent可以直接使用已有模型服务，无需先学GPU训练；权限、版本、观测和恢复贯穿三条主线。',
  mythbuster+`<nav class="route-selector" aria-label="学习方向">${Object.keys(trackDefinitions).map(k=>`<a href="/roadmap/?track=${k}#route-${k}" ${k===selected?'aria-current="page"':''}>${trackDefinitions[k].label} ↓</a>`).join('')}</nav>`+
- Object.entries(stages).map(([k,ss])=>`<section class="route-block" id="route-${k}" ${enhanced&&k!==selected?'hidden':''}><div class="route-title"><h2>${trackDefinitions[k].label}</h2></div>${profile?.track===k?learningGoalHTML(profile):learningGoalSelectorHTML(k)}<details class="complete-course" ${!profile||profile.track!==k?'open':''}><summary>完整课程、领域图谱与阶段任务</summary>${trackModelHTML(k)}${ss.map(([title,ids],i)=>`<div class="roadmap-step"><span class="step-num">0${i+1}</span><div><h3>${title}</h3>${stageConnectionHTML(k,i)}${k==='cloud'?cloudStageStudyHTML(i):infraStageStudyHTML(k,i)}${ids.map(id=>`<a id="route-chapter-${k}-${id}" href="${articleURL(id)}">${articleById(id).number} ${articleById(id).title}${progress[id]?' ✓':' ↗'}</a>`).join('')}</div></div>`).join('')}${trackSynthesisHTML(k)}<a class="inline-link" href="/track/${k}/">开始阅读第一章 →</a></details></section>`).join(''));
+ orderedStages.map(([k,ss])=>`<section class="route-block" id="route-${k}" ${enhanced&&k!==selected?'hidden':''}><div class="route-title"><h2>${trackDefinitions[k].label}</h2></div>${profile?.track===k?learningGoalHTML(profile):learningGoalSelectorHTML(k)}<details class="complete-course" ${!profile||profile.track!==k?'open':''}><summary>完整课程、领域图谱与阶段任务</summary>${trackModelHTML(k)}${ss.map(([title,ids],i)=>`<div class="roadmap-step"><span class="step-num">0${i+1}</span><div><h3>${title}</h3>${stageConnectionHTML(k,i)}${k==='cloud'?cloudStageStudyHTML(i):infraStageStudyHTML(k,i)}${ids.map(id=>`<a id="route-chapter-${k}-${id}" href="${articleURL(id)}">${articleById(id).number} ${articleById(id).title}${progress[id]?' ✓':' ↗'}</a>`).join('')}</div></div>`).join('')}${trackSynthesisHTML(k)}<a class="inline-link" href="/track/${k}/">开始阅读第一章 →</a></details></section>`).join(''));
  let anchor;
  try{anchor=decodeURIComponent(location.hash.slice(1));}catch{return;}
  if(profile&&anchor.startsWith('goal-evidence-')&&learningGoalEvidenceKeys(profile).includes(anchor)){

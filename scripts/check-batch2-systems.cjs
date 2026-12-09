@@ -50,8 +50,9 @@ vm.createContext(c);
 for (const [, f] of fs.readFileSync(path.join(root, 'src', 'page-shell.html'), 'utf8').matchAll(/<script defer src="([^"]+)"/g)) {
   if (f !== 'app.js') vm.runInContext(fs.readFileSync(path.join(root, 'dist', f), 'utf8'), c, { filename: f });
 }
+const inventory = require('./content-inventory.cjs');
 const articles = JSON.parse(JSON.stringify(vm.runInContext('articles', c)));
-assert.equal(articles.length, 99, 'Expected 99 canonical chapters across the Six-Pillar Computer Systems & AI Infrastructure curriculum');
+assert.equal(articles.length, inventory.chapters, 'Expected canonical chapters to match content-inventory.cjs');
 
 const newIds = [
   'io-uring-ebpf', 'lsm-columnar-storage', 'vector-hybrid-search', 'firecracker-microvm',

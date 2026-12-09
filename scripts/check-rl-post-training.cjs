@@ -68,11 +68,12 @@ for (const [idx, id] of rlIds.entries()) {
 }
 
 const comfortRaw = fs.readFileSync(path.join(root, 'dist', 'reading-comfort.js'), 'utf8');
+const workbenchRaw = fs.readFileSync(path.join(root, 'dist', 'collection-workbench.js'), 'utf8');
 for (const id of rlIds) {
   assert(comfortRaw.includes("'" + id + "'") || comfortRaw.includes('"' + id + '"') || new RegExp('\\b' + id.replace(/-/g, '\\-') + '\\b').test(comfortRaw), 'reading-comfort.js covers ' + id);
 }
 for (const simId of ['rl-memory-hybrid-sim', 'rl-grpo-clip-sim']) {
-  assert(comfortRaw.includes(simId), 'reading-comfort.js defines interactive RL simulator ' + simId);
+  assert(comfortRaw.includes(simId) || workbenchRaw.includes(simId), 'runtime/workbench indexes interactive RL simulator ' + simId);
 }
 
 console.log('PASS: RL post-training infrastructure verified (4 chapters A3.10-A3.13, 4 SVGs, deterministic lab + ZIP, 2 micro-sims, 4 deep walkthroughs).');

@@ -25,12 +25,16 @@ function attentionDemoHTML(){
 }
 function initAttentionDemo(){
  const root=document.querySelector('[data-attention-demo]'),panel=root?.querySelector('[data-attention-live]');
- if(!panel||panel.firstElementChild)return;
- let position=0;
+ if(!panel)return;
+ const en=typeof getInfraLang==='function'&&getInfraLang()==='en';
+ const prevActive=panel.querySelector('[data-position].active');
+ let position=prevActive?Number(prevActive.dataset.position)||0:0;
+ const prevCausal=panel.querySelector('[data-causal]'),prevFuture=panel.querySelector('[data-future]');
+ const initCausal=prevCausal?prevCausal.checked:true,initFuture=prevFuture?prevFuture.checked:false;
  const {queries}=attentionValidation.report.attention;
  panel.innerHTML=`<div class="interactive">
-  <div class="segmented" role="group" aria-label="选择查询位置">${queries.map((_,i)=>`<button type="button" data-position="${i}">位置 ${i}</button>`).join('')}</div>
-  <div class="attention-controls"><label><input type="checkbox" data-causal checked> 使用因果掩码</label><label><input type="checkbox" data-future> 把位置 3 的 V 改为 [999, −999]</label></div>
+  <div class="segmented" role="group" aria-label="${en?'Select query position':'选择查询位置'}">${queries.map((_,i)=>`<button type="button" data-position="${i}">${en?'Pos ':'位置 '}${i}</button>`).join('')}</div>
+  <div class="attention-controls"><label><input type="checkbox" data-causal${initCausal?' checked':''}> ${en?'Apply Causal Mask':'使用因果掩码'}</label><label><input type="checkbox" data-future${initFuture?' checked':''}> ${en?'Perturb Pos 3 Value V → [999, −999]':'把位置 3 的 V 改为 [999, −999]'}</label></div>
   <div class="attention-weights"></div>
   <p class="attention-output" aria-live="polite"></p>
  </div>`;
@@ -38,6 +42,7 @@ function initAttentionDemo(){
  const causal=panel.querySelector('[data-causal]'),future=panel.querySelector('[data-future]');
  const weights=panel.querySelector('.attention-weights'),output=panel.querySelector('.attention-output');
  function update(){
+  const enNow=typeof getInfraLang==='function'&&getInfraLang()==='en';
   const useMask=causal.checked;
   const result=attentionExample(position,useMask,future.checked);
   buttons.forEach((button,i)=>{
@@ -47,9 +52,11 @@ function initAttentionDemo(){
   });
   weights.innerHTML=result.weights.map((weight,i)=>{
    const masked=useMask&&i>position;
-   return `<div class="${masked?'masked':''}"><small>位置 ${i}</small><b>${(weight*100).toFixed(1)}%</b><span>${masked?'屏蔽':'参与加权'}</span></div>`;
+   return `<div class="${masked?'masked':''}"><small>${enNow?'Pos ':'位置 '}${i}</small><b>${(weight*100).toFixed(1)}%</b><span>${masked?(enNow?'Masked':'屏蔽'):(enNow?'Attended':'参与加权')}</span></div>`;
   }).join('');
-  output.textContent=`位置 ${position} 的输出向量 [${result.output.map(value=>value.toFixed(3)).join(', ').replaceAll('-','−')}]`;
+  output.textContent=enNow
+   ?`Output vector at Pos ${position}: [${result.output.map(value=>value.toFixed(3)).join(', ').replaceAll('-','−')}]`
+   :`位置 ${position} 的输出向量 [${result.output.map(value=>value.toFixed(3)).join(', ').replaceAll('-','−')}]`;
  }
  buttons.forEach((button,i)=>button.onclick=()=>{position=i;update();});
  causal.onchange=update;

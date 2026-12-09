@@ -1,0 +1,56 @@
+{
+  "lab": "frontier-systems-cloud",
+  "status": "passed",
+  "scope": "Deterministic local verification for frontier-systems-cloud (frontier_systems_lab.py)",
+  "command": "python3 -B frontier_systems_lab.py",
+  "exit_code": 0,
+  "source_sha256": {
+    "frontier_systems_lab.py": "4d2b07560fdbdce6f6cb2b4eab67a999fcc3c7712fd365256331f750f5f03257",
+    "README.md": "6bce37d4c72c1c7dc03a1557a78515b99406c4e4f2d30d2bc7e20e6605e7d50c"
+  },
+  "result": {
+    "python": "3.9.6",
+    "status": "passed",
+    "cpo_ocs_rack_power": {
+      "optical_ports_per_rack": 576,
+      "pluggable_optical_kw": 13.824,
+      "cpo_optical_kw": 3.744,
+      "saved_optical_kw": 10.08,
+      "optical_power_reduction_x": 3.69,
+      "ocs_reconfig_ms": 12.0,
+      "transient_step_kw": 68.4,
+      "required_coolant_flow_lpm": 134.3
+    },
+    "sched_ext_and_hugepages": {
+      "working_set_gib": 128,
+      "pages_4k": 33554432,
+      "pages_2m": 65536,
+      "pages_1g": 128,
+      "tlb_reach_4k_mib": 8.0,
+      "tlb_reach_2m_mib": 4096.0,
+      "tlb_reach_expansion_x": 512.0,
+      "thp_compaction_stall_reduction_x": 233.3,
+      "scx_llc_dispatch_speedup_x": 7.75
+    },
+    "serverless_wal_pageserver": {
+      "row_wal_record_bytes": 128,
+      "dirty_page_flush_bytes": 8192,
+      "write_network_reduction_x": 64.0,
+      "full_clone_total_gib": 122400.0,
+      "cow_lsn_branch_total_gib": 2448.0,
+      "storage_saved_pct": 98.0,
+      "branch_fork_latency_ms": 14.0
+    },
+    "cilium_ebpf_and_shuffle_cells": {
+      "cluster_services": 20000,
+      "dataplane_speedup_x": 40.0,
+      "maglev_table_prime": 65537,
+      "total_workers": 64,
+      "tenant_shard_width": 4,
+      "virtual_shuffle_cells": 635376,
+      "simple_shard_overlap_pct": 6.25,
+      "shuffle_full_overlap_pct": 0.000157,
+      "isolation_gain_x": 39711.0
+    }
+  }
+}
