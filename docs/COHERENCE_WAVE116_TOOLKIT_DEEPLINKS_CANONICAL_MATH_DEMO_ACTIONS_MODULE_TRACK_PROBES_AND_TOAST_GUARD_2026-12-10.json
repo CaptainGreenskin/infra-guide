@@ -1,0 +1,3373 @@
+{
+  "reviewed_on": "2026-12-09",
+  "base_source_commit": "5f41129b8cd7e4e707ea138381a808b7fd41143a",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE115_SEARCH_PROBE_NOTES_ROADMAP_CHECKLIST_WORKSHOP_REFLECTION_AND_EDITIONS_SLIM_2026-12-10.json": "0b79462de36fd96b3e5e8e2ab7f72dcad544675404bdffc54670b35c09dc0747"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "0d37c3a5697577514f9787276ebc7e13acb2e998605fcb692250b0ac730bf095",
+      "reviewed_sha256": "0d3b049c326f3f21d7419bb2dfb0b631e6adc2ce933d32c42ce0f082354f0aea",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "7b75e51d96300aaaf59d7aed7c561d65c583fe85b7805d77bfe35950acce6ca5",
+      "reviewed_sha256": "5cdd6064152e035deb471827ee7e34d957c17465f27ec25210b1d8f77a52e563",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "91631933efaadbaecece240ec65bef14263683b10c365a6ce8398048c31ed719",
+      "reviewed_sha256": "fdb797da1b654c162c8f1c17f0cd71afb6f8cb7ce6e635ad591ed3aaa0b2234b",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "e2e8804e97a509fd0697b263310ca3ac0877b38360ef2bc7fb6fa4c06f750c40",
+      "reviewed_sha256": "76acb7d2b2dc742c4dc120c9f8f07363c03b0eb8d8db4b5708f7b8ba405722f7",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "0a6d131d95992efd4d1bbf895415ed0b211d4c7dbce4fdf4c2f5fc841c77f678",
+      "reviewed_sha256": "c9fec02b542bb5f74a59919cd25f284e2c4da76b8dcbbf74a6980c202aa10b0d",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "8517e14d2f5127cee9a5be44cec5eabdcb435c4b851667a3173b0aa618cd353e",
+      "reviewed_sha256": "f530f0697713dca54969acb1fdd008fee51421181af1038f6e14653ecac6296f",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "a49a2433bb088e046acd22fec7a621150e432e7290b8893eed185d3d03783126",
+      "reviewed_sha256": "57061f5b2a3642fc494eb7d1e55e2fdf3337ac62e391ade0b8a5a687277c735f",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "7a2917de6659925463364433f283bd4954c49d08a25bb1998f7134c95d6f08e8",
+      "reviewed_sha256": "b26c8e23b6846abc04b2bd7051eeda912fe6c843505d48c77ec7ea0015da99dd",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "9161cf1cbd1b00a5656c5e787d341e189f7395f9ff822c17595a4e10a167710a",
+      "reviewed_sha256": "49bc91772d2ff4e20e54d4a3e7fec85551e2819e976b3e0e4aaed3ddd76cc2a5",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "8a12dfc3be47352bd1ecb8bf31d8422fcd647e38843e3e10677e97c404acb9ee",
+      "reviewed_sha256": "14ca4396e803693bc652541218ae058a9a713ddf9e0af4a72ed3fb7f1ade562a",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "dc1c99d522b634525093e17ebc443f94fa57bc30008f5a1e23342589fade751b",
+      "reviewed_sha256": "75229336e58690da775021ab698cc9b33d73d8f89781d77399369077c02529b1",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "b8c516e15cd46ed8440906909a5ff02d67c7a0b80831f303cc5ec180ca2ff2eb",
+      "reviewed_sha256": "9f3bb8f7c38f0c4043f59b3e9af71f526db00c8492a396bce1b72ecd73e52cc3",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "f70b76a86205d2c4ab7a9b076197e9927d98fa38c4e38fe62aee79907d1177ad",
+      "reviewed_sha256": "548578e37cdcbb15be96e60a3977d46c34cd88cdd783bc0dab36050af73ace4e",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "8b223d31af9e9f66fc933c59138207ac5ca2b63e07778d7d8eea4d6f033ecad9",
+      "reviewed_sha256": "bf597ff3edd5ba2093a87eb341a04a973902ad2dc578cec1f7d2bf23262cccd3",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "24bcd516a4800caa58278a56c0f067993edd2340446444f7590e69aa6885ef60",
+      "reviewed_sha256": "482549856c8eeb389d867c0a0e4babc07643bf658175e1c6acf55a6fe1fbbcf8",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "198bf3524161b6c85e97fda26a762311563cbd8836da950ee5f265e3bf3cef8e",
+      "reviewed_sha256": "6cd9d65671d200d5c065766c259d767f0bd034f4c7c21e2abce416b24112c3ec",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "075903f185d1b8b813494cf311ed3122cea5c889276c3c0a95d66c855e8e7bc0",
+      "reviewed_sha256": "9a3e1a23042d8737eee1c7a403cb055cacf456fc2aee06a1a0a4545401c3b2dc",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "762124d57b83092d040172f3e83df6dc49c9dc70a9c33296f63f280b6365ade7",
+      "reviewed_sha256": "0565cfa6a0f508d1d499e2d74c9fc69349d15afa504868f8be7003e420e112fd",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/cilium-ebpf-cell-architecture/index.html": {
+      "previous_sha256": "abca25c84a9b8b23086d39903bb4733b8472bfa68120864cbbd7405403dd960a",
+      "reviewed_sha256": "629154197806582cdeb339d72b3f1bda1c7beebd24128bf5e90b347783f66996",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "e317bfa17664d533cfba572cea5e415791f308999c175ae4dd28f2c6c75df9b7",
+      "reviewed_sha256": "88992e262041dbb5695732263dee308a2916f4c20fbaecfd29b242db2ea6dad5",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "7d24aca8c77bbcedf9e7ef5479230e1ad84407e23b7f42a79c665edd00fcab1f",
+      "reviewed_sha256": "481a35f2570e3f53f6a33abe356505119e528b74edc56d3df2b561b08d82bd00",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "b7c300a09e2f2e3b1b8a9a4208c78ec819efc28254f8c202e9ab21a5b184e8ca",
+      "reviewed_sha256": "736e7d3e15b39c58dec8c479b2353fc663cf889f3e0271f9490f485e586e7b15",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "ae5c0ccaa208428073205be6c3c0a7fbd3b8b10d5eaa362475d164fc60f98422",
+      "reviewed_sha256": "80023edbce1ac0b949a1c18c7b2f68c5efd1426e79858a52394f70d89a95107d",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "8598465cefae87670d51701b547f29e14ad2e2244e035341f097de79fd98adbc",
+      "reviewed_sha256": "1edd58b67dc506448f3480d7a5c3480d0d333e9a9d912ff257a10c49fd0c0c52",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "89234bc88f4acdad17852322ac69bdbbf80aa482af31320b2b1aef0821eb126b",
+      "reviewed_sha256": "9f75fe01ba5661973920d50e168f8d330b89afed72975bed43c99edf66479ade",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "143ff1162dad52394c23714e05528a3883fd5309ab7633a93ff9d7dbb555ede2",
+      "reviewed_sha256": "3ffd320a9e2e6bd0e306df928f3de0479ae8def0e66bb53342ea1cc86d8ba849",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "2e4843e30e2d71319e16955e38eeac78c44126ccc29e912be31a41c77e8696f6",
+      "reviewed_sha256": "9e1dc5d27dbdf85aec0b6e835dd71ed58cc077a9228dcf3bbb0f689490759127",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/cpo-ocs-liquid-power/index.html": {
+      "previous_sha256": "ed6f8be8775d68c1b1a42b59f918e83d97967d53306d6bd25285ac14a93d2082",
+      "reviewed_sha256": "eb59d077d2e5a35682398484c9eeacf4cf4d0268dba01149f7342129550ccf49",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "54e85cabbc98b59807a5507f9667086a2d5025efc2661eb4af6d4bda859a1c85",
+      "reviewed_sha256": "944cadf51d5e49c04d607cf6e083b177249a74c5477f4c6139f60db16bea9d8b",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "fc997147682228be6ca084cc35a2a29a7c375341d55abbe2c91fd8f21c5c28df",
+      "reviewed_sha256": "4fbc79cbe8d0f49cd93330efa2584f5ad7968bef28969de58195b8dbb66c1c14",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "5cbc0b713ddb2d9fd00b07bb7cc51a84741490fcd719f2cc1e2da191eb219f03",
+      "reviewed_sha256": "4d7e15f613dc5690bcd58700d2a08414daaab0f4c6fda17150c0ac0c08f714ac",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "fa150b79dacce3059710ad74aea566b13e0747fa5ecca5c0b5165ab642ff14f3",
+      "reviewed_sha256": "984e5f639db710f9af5c895c225e054b8385493c2ddf7ef57c3c1671487d6cd6",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "31f51a892613e8358e208ef096202b37fc1a2b24514f449c5306b09068005a73",
+      "reviewed_sha256": "cb9ecef6ad2eb8d106ddcb758828626eb9fc4f87e62bde71d1bc2ff0aa65f325",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "938380fb5b53c35dfa6db8ddd9c487d6954996081f5ef20366e44b9b98936aba",
+      "reviewed_sha256": "747d2167e305b0bff86f7d97eb0e65b35d737f341d5d3a891dd240e4721a4b28",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "0adc28ba45398e7e1c3049c2ef89d5b9059ccf6c7c97b307d8d19bd537f55093",
+      "reviewed_sha256": "b59ce592c927e54a0ff1d1882c6fe6f6787d4f8fc1747502e027fefefb7b2ed0",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "2d26aeda3e51d9340efd22e68f4461d44306f5a2fe84e8184951075af5c2066d",
+      "reviewed_sha256": "6ba3be5cd6ded1bfd60e86b02e4f7b12e9cf238c0bfd0843f4db9b0ad9cd8766",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "122e7797a4dd014924e68ec723a99e67cf07406034c676974634bd8b4bb02c99",
+      "reviewed_sha256": "645ae53bae9b78a501791f964df6c9243061f982519c266adeca6b11e0ecca5a",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "bd82166c832413642df394d2b61502706c9f524485968028a9ca97a163dad366",
+      "reviewed_sha256": "7a6168e8e9d5f4beccb376ca4171d39cbfd53dd79cb15fd39fae8e9f9799069f",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "b283a341a461bfbc6f24a56d7ca8cba2f850113c19df0890959355b80f086f62",
+      "reviewed_sha256": "c566afbdc8fc320a891aa903cbc717b3252dad0be1af625630a2db1e4c184a5b",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "b396869f961de6423d13334c57649ba0e94d9e5c7cff4be7c1b0b91a45d58cad",
+      "reviewed_sha256": "ca36ec5a7cb429ae86be5aa2057cdb9d4b7c165c961d440074f965124918ecbd",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "ffc414b17cfcb00f725b6c0ffb7890ae955e2605a02589eae1ce40495131b214",
+      "reviewed_sha256": "1ddd9380b4bb1c90ef702998d1d5e01a87b4b957a5584cdd8cab343698d9824e",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "1867ed826cfc5d67d3b294092a8d92f0693bacab1d9b98392a3a7269cf62e57e",
+      "reviewed_sha256": "b8cef93f5fb7a18f96f9f223b18b32c7fdc959358ecca9550d218c627e2f8c4d",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "d52b0229dcb093bc6bddc357900017182499f9b5d175f1e14ce4546fd07f6a15",
+      "reviewed_sha256": "eda499bf0b180e01a37d025890e42b4b29f79dd4193466db69b9f67aceea64a7",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "a716cf9b04d96710910a9830bd3acf767016615ac8a2aba7bea48c154754c786",
+      "reviewed_sha256": "55b09017f694bc2d2e3277d85e95cf9cd7136e086ee9908b5bb74452149bf7ea",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "4cd91f0976a0234affd325e21492683ed03225b6d3273fe532bbf7a8b4e27901",
+      "reviewed_sha256": "9669720e6c4d222fae76baea06baf932f8daf97571ea419c76343f45c043967a",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "1e6e022f9d3025a4e30ed245c52b509d844a93e9e743ea80183f34b520894355",
+      "reviewed_sha256": "ff81dd67b7e6ca453033ff89c3e8e0efff2c688edf9e7e94c11d65f9b30020e6",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "1b088c159eb27918665b7ae92ca0d41ea2f138e21259cc7b9a8919ea839f9afd",
+      "reviewed_sha256": "dc75ea3823e7b43fce9b3ba85e538494347851851ac81f1577e9483f3e10e01c",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "2d76f449fe0eac2036c2443a9383ee4529f56b1756bee4153f18b9abe7b34c0a",
+      "reviewed_sha256": "29ced6954abd6f65bda4e82b56fb83956d0ef6963ea273a4d57cc11194657fa0",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "5bbf9d410b58d3c862a931f467908c8952897d3595b49d7337adf5ca4fa56b51",
+      "reviewed_sha256": "e7321027dbd931d1a4f30e1bdcb61d860a50f54ddf404d031e72341481adc744",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "f98012e96ae54a45f8066a38f9defff1c2a4e5b198d6cadedbd9c2ec0bb24f9e",
+      "reviewed_sha256": "b5f8d4298211aa19424e2a8291b56ba6db1f13245136da41c3414e33a79585fe",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "7f36fc805b76f977f3c82dcfc627d1b568d54f84563f781399400c5c0a726001",
+      "reviewed_sha256": "3e71d7730fe19b44e3f8bca32ee34ba1b6b86dd79b2e8ad2bbca53a356ab868a",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "71a5e1b82dd537cf9e262d27721e189e062295bcc026638c5b5b3f72df03e109",
+      "reviewed_sha256": "2796e634d733cf9ba3941e5dc84f64db7e44fb5417e9e989eefda2c2ebc532f6",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "905c3c793bf466a91004beb78e6c87bfac1c9611dd7b8cca83653ecc3619eab9",
+      "reviewed_sha256": "92ea9051c5ae2c45cc25a04419735f8c78e53c640a4556b0a656c368b32ff6bf",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "7f4d5a36fdfb62f36b14e3a8601aad63cc9ddfa7d62356867b575641f6d3ebb0",
+      "reviewed_sha256": "2536fc5035383ad4293f9e3e5ee3f4e9678920edee921fa7398d1a97af36a662",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "39dae0ada76349d9a90b5162697dabda8b15ed46dfca70484a61007c20786713",
+      "reviewed_sha256": "746ad86709926350ca0576c9db95f1436a10df0640cbb0a958b92c0b933919cd",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "9f4f2991b9deab91462d568dad4d05e7270a4364fac0db138736b9b88b8ce9f5",
+      "reviewed_sha256": "4da99464f74dfd9165ee20bb5de57348e4a67f4f9c602ad48cd52ff5f3a1331e",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "15f63c35f5011689a4b1bf2a6a6fbef66c12c9b4d9c270a97dd4ef14d0316351",
+      "reviewed_sha256": "9986dfe02e24e8b21f699bfbb4b1e078b3236c9dd1e0c63dc9c393721437b5b0",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "f94e06947ea8b1a6d2f6948038d8e98dce32084d136851ef3e308c06beaa4dc9",
+      "reviewed_sha256": "f2b82d59ebab3a2f1a034c5394e41fc36bacdd068e523fe6c1c566a0853a0934",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "107af952e51940662fe67cabbefc79d74d9ee3f25309c13f129a92151cef8046",
+      "reviewed_sha256": "fac6762e046891cd5f30ca80734eb14737a1ec87532dc4601a18200e84a66331",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "db17f66139fa244b6a48fb3517d0d22ad856157b1bd15b09f1ba77feed2f59c0",
+      "reviewed_sha256": "767e0c1ede43bea7b45e95539f98565667702d197c9caffe968cfa2148eae873",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "f25694346f4bcf67a8fc4bb051b2535b68b5c022ea8bc9330a5dee7c7e67169e",
+      "reviewed_sha256": "bf66ee66039e0789ef32f4786ed7dc35fa234b684ecdac5bdf081d1c05f8678d",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/mla-dualpipe-kv-pool/index.html": {
+      "previous_sha256": "755bcf00552e4a21bc5142f1f2f7bde55ee925ce7c1ea03fa4543ee1857e620a",
+      "reviewed_sha256": "0a99585114746d59d3b424a4b890d774331083f7e078007289b3f59152bd5890",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "3c57f070c0b8d6347fb9f3f1d30498ad6e970f0bdb3ae928a640187dc38a5260",
+      "reviewed_sha256": "a785f7de0671c2dfcbeace5104da6dfef113ec987e0542da40386226d795df0a",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "38f15d70086d4750e18b1ba15d806c8bf645e9a77421a8b654a8dda2f81f3234",
+      "reviewed_sha256": "157ea8141f35b467e8f3c99aa01242b333ecaaabaac02ea677e4af958dafeb98",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/multimodal-computer-use-cascades/index.html": {
+      "previous_sha256": "6910c23bf6dcb2db8a2187eeec97cb4dffa627000f5ca19a7c89c65a4dca9103",
+      "reviewed_sha256": "72714b169680afb278c1ef15ac1e47204f8a81e84f0b36f64b52b80255005110",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "d484d6efbd88ae86a582d7da0cb01af81f45d06201d5d87a96c88057740d5c73",
+      "reviewed_sha256": "b7a7220dfd21fc3e3738bc0f0b6b04a567bfd99b325a12ab6bb2d189637e4b45",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "24ba9a9cf07a034e02b0ed06dd820990cb28b6691a8adc4b3ace1f710faf9161",
+      "reviewed_sha256": "4bf519294e48d56c8be2c7fd020272ee6774d7694e85eccef8f8128b3a933be9",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "81afc1e414e49a40a5a9bed33565ba65cad4b5b40bde119c25f5bd106c4d64e4",
+      "reviewed_sha256": "025341fbe2de9e9b70ce852c79f1d856dfdc2fdb4682be0a47a3cbbea1080828",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "a5d274fe3308a23cb981cba77f2b4a3998248ae7600e4c655d476562cde0646f",
+      "reviewed_sha256": "8fa6d675172624dca2a57cabf4833d8b1abe7911bc9930375517105917826208",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "73a9976f75952ba0b399ceb7e3d4d50e6b1bf7d35c60820596ef01031c5f64e0",
+      "reviewed_sha256": "56685d2db516a38a09ed774bbf4ae751468e84dae802189dca687132b84357e8",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "f8d08003879456f47b91d958473f11f3b2589e57919fc3e2883119084ced6c5a",
+      "reviewed_sha256": "d95b6ba333fde5c62db1afed6f8653e1919c92c10548eca5e7f4d77c15a498b2",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "94bef8302bdf8c036a0cf584c20451046794a060bec8246393bd78688690626e",
+      "reviewed_sha256": "9d5b7bab3df5b210022d8347e0d5a16f0fd4de22bea6fe2a341a0e9ce36af71c",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "672cf3fffa0d287994f219abcb9d9f18754964c9658bc06b5cc7774b3e8ac1ee",
+      "reviewed_sha256": "b93ef9a065434b52d1bbc7ed8cdf53d700a46c2de036d8d046f063f228c35293",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "ec0e593b92b631503f7947e904a5804ae8f2c83eab093512b0734c139dc183d5",
+      "reviewed_sha256": "94b4969bba5cfdea70e9e7446564fca5a47b4ea0f20435e9efc491988febc685",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "fd9cfcb0403f9a2984b46f87bcdf00bf7a52050fbdefcdfe6ca17ef8fd1bfa44",
+      "reviewed_sha256": "bf1ca02b58253999a6491eaa836ff3ae03e033c360d2be952f9ca35576b646ac",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "dbfb56269ac88fbcb3177476b2643d92335ddf230a143e5b061f85af455d4058",
+      "reviewed_sha256": "1085397cb51cc14500dca1a283094279092d19f2b8c0f8bce2984da2568f1d72",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "1912698657f8ece4ffb52ec0597077daca585c871f8fd8b2c26ecca83e57691a",
+      "reviewed_sha256": "e9c04b1d865c6bc57105dc6b88f9511f7a2cc446bd43aa84878f4a0571b7232f",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "ba783be906bc15f829ef4fa74cbd6a397487c22f94ffa21cef5c00ccd8d05720",
+      "reviewed_sha256": "beba6ed570165363d30e0e33eda8634c82aaea74bdb27fc7f249554e4d282b07",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "c403287a66fd8c546dde103280711dab475f8912f2ed79382005f61aacd1e43d",
+      "reviewed_sha256": "b9c7f3e3677d7b197b51d9a75a3f4df99ccaf7837c96161a8910f6fad971ce6b",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "23cfe0dfa36d47ed3164f84f33b539e288ffbaa597a9b4d50804a38ad26fd430",
+      "reviewed_sha256": "9be773ed39842e7318784e9d9e7c779b42ef094904c451c9cc29bdb3c39b9684",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "57152918d4d74edec16a901c81593bb45a77730778f0c1dac5bfc01417c571e7",
+      "reviewed_sha256": "9056c0aa81b41123d416e9fa6b226bab8842ae9ee9fb2b6db0f9cfe1a2795d55",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "9c3ffa32bf899d49998a849286a0924d9a9ef6ccaf9b6d4510d631a2f5c97f94",
+      "reviewed_sha256": "915e19ea1e4c3f8918bc6a65b8bd178fcd4e0fac0002ac9ea2ce1d695a4a1742",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/sched-ext-hugepages/index.html": {
+      "previous_sha256": "9a57a162abf3412688c013209831bf1b972b228f673783fe4613469bef13acd1",
+      "reviewed_sha256": "7cc5d86073fa5430e9d3aa93d9f607d459da3597791314191d05fbd058c14afc",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "347e67c42ac321c67412ff6617bf72828a9a766855e21ac53b5c2e41aeb75501",
+      "reviewed_sha256": "3038e8630f43e49fac1a04becd10e41c56f16b4e573bf98bec0575db01bb6e54",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "6016c16a655b768f55979a028514097821f1cbec5c697535016bc0894159a085",
+      "reviewed_sha256": "8468870b038a683a51ebd0b5e6e9c4914ca9f6968012b6b8cdac46e848359577",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/serverless-wal-pageserver/index.html": {
+      "previous_sha256": "475c836914856299bbee6bce7e0cb98b4b8da712f83021871d45734aaba55b4a",
+      "reviewed_sha256": "b3d52d73e0917dca2b01bf0abb554aa1c2e0fc975ddf29f7ee2698b8d4ba09a1",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "b2ff3e8222dce807d0ed71e0c0d1f3740c6de57c5562be648d1f39cab3cc2cf5",
+      "reviewed_sha256": "9f10c94f5334db5fe293e59e1e69c23904d5559527ee785f98bb79f673607a61",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "c6b8617d307da6439585986a5953a83c3ec29c7e8e6ecab8b78bd4d5f9cd40ed",
+      "reviewed_sha256": "e8eab97e06d774d50f8f6b072b4577eac45e938cda821f8ebb699521c56aca2e",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "e5404a984fc5abe73d266263902d19b845e34c4c5bc36336340c17683ebfad82",
+      "reviewed_sha256": "72ae2dba91bf6e3a6849f1e626f39da554b64aab3e24f4e08eba0c716b210b18",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "673325855908e585fa7b69161d5ba6c9fae50a0535eb3b95af55c04c5d344b62",
+      "reviewed_sha256": "2ef27fc644deb3b84544591917eb292c9350922078ed9bd6b172f1f26d5eb1a1",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "5f1f3c592e5dac1e294aa6af0c92328140595f8d6b7af5dd551093960e498a34",
+      "reviewed_sha256": "ef2d74a8bbe66d9c64563423a8eab3dd19fc6b1be9c1426145451e84bd542f45",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "b722d35a713371d0f662b0721d8973aa11df90f6fa110eb36622f1e74029781d",
+      "reviewed_sha256": "80f38c2777327446d5bed00b80fc5f0f6dfa370b336f0f4077fd2fe7c0f16b9d",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "8a455ebde9486bc4f7395ea9f893625db7e6fbbd522752a5792d0a674afef985",
+      "reviewed_sha256": "94e25cd5c73bb41c6baf9f2bdc313656de72b962cbffb1bcf3cbb538c930568c",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "e00a06f32f208ae2811c5f9279d38cce9a65da9aef0cb54aa2dc0c8fe8444be3",
+      "reviewed_sha256": "90f999347572cf13c8e45629f529687539851be278f6d99e53f270e1f328cedf",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "9978817b711944a71a3df1302ac72d1504027967c073389da05a9379a7a2f69a",
+      "reviewed_sha256": "e545a4be33bd4c32f072d2059db088df1e1eef8ea26c56471e0e5a70df12a269",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "bb0a35414fc3bd59cdfec95b12fcfeb516a2fcbde6a2bff019b1f33b65039e7a",
+      "reviewed_sha256": "a9d1081d5d88f1105a74a9e4ea3027fb14c760fbcdf142fec4203e8e129f27c0",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "3ad53fa9add2a273144cddeb7b297a58ee1d9dbef82ae2f542b9dcf4b5ed3d21",
+      "reviewed_sha256": "fb8ec176b4bc38b11e590bd34a87b53282c7772e4dd0a77467325c46ae695574",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "8398fa2ecb4e37392b8c3a41c71b63d2c071f763cf4e72dee4692e5b16f23e33",
+      "reviewed_sha256": "97894af9779f044686fad3ade15889bb54c2cc454b0d633e65a47d556ba9c4b2",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "f0504b46e9148340cd18fefcf8f4123443cd8657db7dfb4135c2ba01a4f66b26",
+      "reviewed_sha256": "89b02932057b86a1f6d56f413781ed24308d7b1d5ea4271b03cb9ba8218b0e1b",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "a721f774b61c69dd0df2d8a04e0b9af4c469b5bbcc030008a4423538e4bc2343",
+      "reviewed_sha256": "daab384da692c93cefc1d115ef3a39d983709c66badc6936b0628025566205c9",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "b08d3bf3ba8fb71c4c033a411521cf71e5190892212704afb245d2583bbd1096",
+      "reviewed_sha256": "9c7309eef8f0f6d3a668920a0cdc1c784d817108e8d95136fe46b1a040596967",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "7cdaad45a1244c9fc51411eced9a6f373f134d0f7885da0a4ed57fcd25a1b5c4",
+      "reviewed_sha256": "7bf8979a7a1b400930368328639305b61c9a07b1cefdf3557087d5b2c1fca304",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "b09d664f2458d4431af85c2d6a2a82683fb5842383af3038ed22cd1d51c57df7",
+      "reviewed_sha256": "3c196eaee9ae27bcfdef41146ed9b7cb23a18c1065d81ee1521357d80e8aab8f",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "6e9e22928c5bad61deb729720f8bbb07735d5e77676517db0d45c552ace309ec",
+      "reviewed_sha256": "a17f2207937ed1e08fb7223d1b4367e752bc141af069566e4b7138bc9e941e1d",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "4b6cf7b59c358afb077415fc9f81ddee11969096e2ca9d68d6da696351ca3ea2",
+      "reviewed_sha256": "8efc068bda5a8ddf421dbd5057ea8433ff9cd4dfe47ca6f53475790bb46bcef9",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "e912cd2c169dac7632c5d77560dbe934eb9da95cf72599fc64542cc19c3a39de",
+      "reviewed_sha256": "3e8ee06e4f9c6d3eda4b2540615dc1c95bc53bc0a6ae379032547508b54c8ed7",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/chapter-calculators.js": {
+      "previous_sha256": "1530898008f3a3685821f729817ffe9abf4374417d4b137c0fb2d7e69dd4d6c9",
+      "reviewed_sha256": "541a9b45e4a1a171cf8a0741b7ca75b356e1730ca960121baebd3bdf3cb54f0d",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/collection-workbench.js": {
+      "previous_sha256": "57d50e57e0f06b61bca216d4cf9e8debc113cf9bf5fc93d8766841bf965e20de",
+      "reviewed_sha256": "4ea5fecbace382d3a48518d971bdccee60457c747ca3166f81dbe7d6bf7893b1",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/glossary-data.js": {
+      "previous_sha256": "3a31dee18bd19c03a95685007632f9a9c0a44f5b860c7d1dad5a83d5b886c4a0",
+      "reviewed_sha256": "263adf695a2768864ee73a730cc89286a0a0b55ed8e45442bf26d5ac54f52ac7",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/i18n-en-ui.js": {
+      "previous_sha256": "d35cb2b82909a032551b4387d07fc11d7e94fb9466979da4a60910d1b60ba584",
+      "reviewed_sha256": "d7cc25aa7f09c324052f02e95e05e9bdeff9a19b195bda1cef26f9c3e22d6df4",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/index.html": {
+      "previous_sha256": "4b8eb0d721a5550e51bf78ee91b055c911cba0e4f3c207dbc461b3ac93117ad9",
+      "reviewed_sha256": "12503256c3c6acb5117110e308cd6268508af2b0aef7e7c20030c99a0686c08e",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "50062c30e93ac786841e4e5dfe35ecf2a55d7d5b31b9a64f9a0dcea99f2de23f",
+      "reviewed_sha256": "635d4eb67fb19dd2aa15e62bfcd08e10f32e43c035ae57e1bbe407884f74eab3",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "a52cb6f53214f5ee1a0b560e150dfd508ca9086af414713d413bffc7d61a65ac",
+      "reviewed_sha256": "25c7bc60c0e9bc6ec81e728d111c4b676311ed609f8a54085f98c27f2d886204",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "0a914076d45f4744eecbf18cea17db3f7ac4152e22a47f9d133c30a96cbf804e",
+      "reviewed_sha256": "624696055cf2dfd4aff7d91ac11c2d31a0a4b780ba3c45612fa58edf8a749eb1",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "cc18f900e8823e2fd83d620912c51ffe7a080b11b95f99a8dd58e88d118e5554",
+      "reviewed_sha256": "4da9aeaf0a212ab109f1415add5e9cb69664949914d2270b81711e2c35991901",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "80a3af68857051371f6ccbc60c73bb13b3f74bf3979587a27c444638c2e2a7c4",
+      "reviewed_sha256": "78910b2e632c5faa1d20a617c24707c2c4c3e7633e8157cf5b5d149a8d5d3d68",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "eb5fead487baead4fdc531399058b22fb45b5dc532b51ffa5e3f9e504b6dc408",
+      "reviewed_sha256": "d5cfbf2c627bb713a18637bf2094feb47d4aa4faa3cfcd832f9ff5344d217aa8",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "2cd3ded0775bf23d57a7ac8dbe4d8fc40f4fc61fd7f9141231004b5426fbaa42",
+      "reviewed_sha256": "e245a5b5d3fa9a71a96e9db1e12d57c3aa15e92aae7887654cb5206f01ecf910",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "b7b4ca6b91c69c17653d09e697f4d19fd3ea1824c5fa7b7b5a905b740bc9c031",
+      "reviewed_sha256": "ee2e48795503dc43e061e04312221025edfa8414a451b412c0dccc562cd2cf92",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "65737ea418eb836ec4f360a53c9f9c940dc7db6858a28fc07c5c395048380c08",
+      "reviewed_sha256": "5e617acdfb052bd6f102261243def5bf1bdceb634a7257e0d502300260dc8c53",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "899273363c3005fc9547cdc9cc30ecec8f9df133b8856678740eb653690b6cf7",
+      "reviewed_sha256": "4d62c629e3e44d988c052bf06697f3744375b8b5e18ee4e84341da707a072ed0",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "0e499cba43b17c9e95ae84e4bd3cd495c00e60b1c807e4ae8d1683374bee9746",
+      "reviewed_sha256": "1f12b89b6bdfaebee6c081615302a4f5a872dd5cb9c34140a7b602446c2e9931",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "b1de8bbfd9cb157d76341080fa0367cf48f433342fd7662b74fb9eb958d1b2c5",
+      "reviewed_sha256": "137ac6ad78e23665c61a0f7ae2093fed8cb053de5cef38f09cec762ebde0ce5a",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "f3686d1e34919696d5e4b950d8337d8fd68b5e40f5db694a8517819768a81fac",
+      "reviewed_sha256": "093cac6e6a5f93e35b3262ac642e4bc91a80e73d474fb388da9404d47cd9732e",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "4ced61fb5e7f9dd1f7d3081aa18682db5668c17c7fb0f8494fdd7fc090be1727",
+      "reviewed_sha256": "686a59e09fc11da092a39bae90b9a0da236946288ea0d4afef1f7d893fea1762",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "3265fb7a2175806ac8c88a04cd90bbd85942568dd7fd8f11927ed8666d090aa9",
+      "reviewed_sha256": "c3157818c214994bb94f79f6fe5a0fb3fe43c3fd9e85e3f906e835e3484bb3f4",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "48fbf6c82f62010fa110f55cdcc9aae549bfe5b6cf747bfcc953c61ba7ec4783",
+      "reviewed_sha256": "d346e2135f2178e2a627287a55c11979022f06ed15bef880fb507ecc2fd5145d",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "0ad496e7c5b248b7ed079575c95074eb84405df7134ddbe0d5552b7da1300810",
+      "reviewed_sha256": "960fac008d6fef42be2dba4a53a069c4a7b37d9470ff89c4589b1611c4808a17",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "5a2b7a372c96eb7b1d71acb7934e9759c1745758bf8150264af9d449946d6978",
+      "reviewed_sha256": "a1e0f7bc4aece88ebccfad431b4c92f4500e7c35629e8012e13d1d44941d8df8",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "ca5760a7c720b7b736a30bd54bcb3f43fd2a64f29dfba341a6194c132aa071bc",
+      "reviewed_sha256": "7214e5fcdadd1e66d7b752398fecc41928625ac93f7f145e6d978c5cc4f79f14",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "95b80918936972663296260019bd5681004657794ef8c435c23843acb40b9d6e",
+      "reviewed_sha256": "e5d7fb06cd8b160e47cfccfc5538d2f145fd463299a9650827a57d5045f66480",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "91b24492a72fd0322624e16bcf591e60eb28be2768db04fda1bf99f4b17e33c5",
+      "reviewed_sha256": "1b36e55320228a0d03719cfc6076c6270234e852241c23c53979458c45a13ac0",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "f942b26ce8883e9101372d63177e7d27789fbea95c29b9711f3dc73982685863",
+      "reviewed_sha256": "3578e2e8ecd585acebeb8bb23a56262f667fbde98ba91c11ab2b42dd721f4c2b",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "8f272f34743c88ee3517192bb5a6a4f86719ce3fbfc484a8cfc69ac94ff901d2",
+      "reviewed_sha256": "0caf4d403bba144fc4d77cc1f47b15f7727ac79f0aca21d7419321b9815dc781",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "fc52f2a2b65c3d4aa714970295012978341d85bf03b77cb081ab6eaef95bd5e7",
+      "reviewed_sha256": "2ad83c54515e56709327dc950e16824c894ee36b6b7a7358c1a85dc18faee9fc",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "41318634bbf49c86d83c3224d8232383d3ec60fb6bd3d438c2866fa191260354",
+      "reviewed_sha256": "086a6c36204b85d9b66c58fc931aebe5db0356341276b63f59c2d62e22f2d4fa",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "85875784124639f81656fb1d0eacfc3127febd111c24bdccce9cf53bc2741abe",
+      "reviewed_sha256": "cc8dc6a06a5df56c7f66ada0c77538d89e2558659d947f01cd14800b0cd9df2a",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "ff876da72ba951890580859755314f93ae3237ca78268423fc4a382dd6a0a10f",
+      "reviewed_sha256": "765287bae9eb9405536a6a128b92e8dd941b6d890955690bab13e33ecb67f551",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "42d384adb896c7c2c8c3ce04b625587f3813b4ba0e330f29130b8497c23ac61e",
+      "reviewed_sha256": "8c7f3d96da05022c7b00c092abf554ddf3190bab33ed4a54a08f7a466082bba7",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "0a1b799035fcba876cc8b8c13a3bf0bfb52f3d17b3c3659b24b9e64890c4c5bd",
+      "reviewed_sha256": "5f783bdec067c83c09f54a8dcec0dc6814ffb84573344d9152868530e982d2c0",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "e821c1be7cd32be79068d4c79f44c5ce378ad013a34c6b0e15088703096377b4",
+      "reviewed_sha256": "faf7cf7033922ae327957ad82dae63c1b40c0278223b3a4fe14c025dad20edaa",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "37b4f3645158d908cbd20cd1ec7ab6b7b1fb0a8b54ab5fe99a9502bae92b48fa",
+      "reviewed_sha256": "3f4f998d4e443a48fded6a52cc71d7a3d5e580c802ed49ded30fedc43700d47d",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "ca87eb90c74472cbc2bcf9427d51003aee703578c338461f9863f5a3dce5d6fa",
+      "reviewed_sha256": "e8e90d8f66faa6deeff3a3c9f7dc1933b2378f17ef92fece3092273d87875cfd",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "ff6eb3a9d0b774d2aeb04e88e66ccaf7db870d5d47071a35c7da4f22813a0b44",
+      "reviewed_sha256": "fcba419ebc830ad7f256e5c630003bff23f8faf85c8040fe59fa08e93ab21912",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "bad9ccd73ec9ef2537d82fc62e27180a6b588fe04f9a846ae178546eb6cabd8d",
+      "reviewed_sha256": "edc0ac0acc8131278b4d46a5c204008f502498a3949a1db30a619f9d661948ea",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "853707cf57bc7e67841b7b923b388a94eb5b010bbbf3bf16959571ddfc7435db",
+      "reviewed_sha256": "f616fff3e5668cd7cee2f57543e3a5e7a12b7a7098a56c7c97364708c1e67bdb",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "568922a872f498537c6c1b911e60cbff10b2c406d98ef23973267b3b473f95b4",
+      "reviewed_sha256": "5a8807229dbbff6a3539631370dcf8ed8bfad8b8d8ca3fff9bd800d1a6c0e199",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "494368212ec193acaec5283478dbf6fce75b1449dd9184a4f208780a3a2f66f7",
+      "reviewed_sha256": "0c31cd7206e82b9ef51ebd0b6dd6769914ee99cccf7911a7e03077c30b7ed715",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "d8bf32f4c14cddb44aa8e9119ce8bd08a1ccca2350c5c8237f0a98faa05ed084",
+      "reviewed_sha256": "b6ec52d6a597235a6096611e748297c1f8f53b9110d1ab772f9f1064d401c08b",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "02c8c5d5875c5627b7f02fcb09eac3f3cfc4adec0b5f00940876ac21cb13a16d",
+      "reviewed_sha256": "e6776de087ca04a4091de44786396b893f771aaf590815ec9463127b438848ed",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "1cb37725a392fc8d359511290b0a92e77623cee2aef26452dceb973f72ed15a8",
+      "reviewed_sha256": "628fd15cfc1e2f92f50f76f8583c2716d3e21caacfc6fb902e041a7284c63301",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "dcbf170d9e8f7459c1ec45203f251fe4cd9cbc0f08c11268ea7eb5b0b2baaf56",
+      "reviewed_sha256": "e5b41eb2ce8e2250aa186c2fa999b159a4e282f37755eaef9504c40dce5bf089",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "6d644a81cb951bb0d0d7cffab662bd50c1d59d644e77df88109c956e3d1f3369",
+      "reviewed_sha256": "f17daa2ae9704a7bb3a434b0606f61d8557552f1d8f038d16a98055a65ba86dd",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "b441031a38489d8d06b334ad14aad5f3ce17fb569237ec65b328d5a2b3604136",
+      "reviewed_sha256": "81ec72172bde92ba195a62c44706fbcbaafc47c733132510bf03bf591dcc9ad6",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "2e430f755217df93052ce9a2c58874331fcb4ed40218ba2003044a0c230e50fc",
+      "reviewed_sha256": "8f63a00c107152bfcb1d1ec0fa2dbcaf6eb97dc22b39be0dbc8d1fe2628b0020",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    },
+    "scripts/check-chapter-packs-perf.cjs": {
+      "previous_sha256": "103899a2c5b0e2b3285aeec73abccd59c419fa3b577987111b1da645ade4bbef",
+      "reviewed_sha256": "f8c1e4795e486b0aa3470c2f0d86da3dce35967a2332ba0f1d280eb7c2dc58c5",
+      "scope": "Wave 116: Upgrade 4-Tab Bilingual Toolkit with universal ?toolkit=ai|cloud|frontier|scale URL deep-links & Study-Note logging ([data-toolkit-note]); mount delegated Note/Copy/Reset action bars on all 5 canonical mathematical demos; add Tactile Probe & Study Notebook bridges across all 14 Module Hubs & 3 Track Cockpits; harden all 4 lazy shards against #toast DOM-clobbering."
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": [
+          [
+            "sched-ext-hugepages",
+            "当通用 CFS/EEVDF 配额调度在多 Chiplet 大内存机器上遭遇跨簇缓存失效时，进入 sched_ext BPF 专属队列与大页治理。"
+          ]
+        ]
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "sched-ext-hugepages",
+        "prereq": "先掌握 P0.1 Linux 进程与 CPU 配额、P0.2 虚拟内存与 OOM 账本，以及 P0.5 CPU 多级缓存与 NUMA 拓扑。",
+        "required": [
+          [
+            "cpu-cache-numa-cxl",
+            "理解多级缓存行与 NUMA 拓扑延迟后，深入四级页表 STLB 覆盖半径、2MiB/1GiB 预留大页与 Linux sched_ext 末级缓存亲和 BPF 调度。"
+          ],
+          [
+            "virtual-memory-oom",
+            "在标准 4KiB 按需缺页与 OOM 账本之上，治理透明大页（THP）同步内存规整引发的尾延迟尖峰。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cpo-ocs-liquid-power",
+        "prereq": "先掌握 C2.4 超节点互连与智算中心（NVLink 机柜背板、RoCE 胖树与液冷基础）。",
+        "required": [
+          [
+            "nvlink-rdma-fabric",
+            "掌握超节点铜缆背板、RoCEv2 胖树与基础液冷账本后，进一步拆解 1.6T CPO 硅光引擎、MEMS OCS 光电路交换与 120 kW 机柜同步功率脉冲治理。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": [
+          [
+            "serverless-wal-pageserver",
+            "对比共享无状态主从复制与新一代云原生“WAL 即数据库 + 多版本 Pageserver”存算分离架构及秒级克隆分支。"
+          ]
+        ]
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-wal-pageserver",
+        "prereq": "先掌握 C3.6 LSM-Tree 与列式存储引擎、C3.4 存储备份与时间点恢复（PITR），以及 C3.5 主从复制与故障切换。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解不可变分层归并存储结构后，拆解 Pageserver 基于 LSN 时间轴的 Image/Delta 多版本页物化引擎。"
+          ],
+          [
+            "storage-recovery",
+            "将传统全量备份加 WAL 时间点恢复演进为“日志即数据库”的无状态计算分离与 O(1) 秒级写时复制分支。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cilium-ebpf-cell-architecture",
+        "prereq": "先掌握 C4.5 Kubernetes 网络与 Service/CNI 机制，以及 C2.5 io_uring 与 eBPF 内核可编程数据面。",
+        "required": [
+          [
+            "k8s-networking",
+            "看清 Pod CNI 与 ClusterIP iptables 转发瓶颈后，升级至 Cilium eBPF connect() 原地翻译、Maglev 素数环与无 Sidecar 分层网格。"
+          ],
+          [
+            "io-uring-ebpf",
+            "将 eBPF 验证器、XDP 与套接字钩子原语落地到万级微服务负载均衡与 C(64,4) 混洗分片爆炸半径隔离。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": [
+          [
+            "cilium-ebpf-cell-architecture",
+            "跨可用区架构仍可能因控制面毒丸全局覆灭，延伸学习单元化密封架构（Cells）与组合数学混洗分片（Shuffle Sharding）。"
+          ]
+        ]
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": [
+          [
+            "mla-dualpipe-kv-pool",
+            "在跨机专家并行 All-to-All 通信瓶颈之上，引入 DualPipe 双向对称微批重叠与 MLA 低秩潜注意力协同加速。"
+          ]
+        ]
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mla-dualpipe-kv-pool",
+        "prereq": "先掌握 A1.9 FlashAttention 与 IO 复杂度、A3.8 MoE 专家路由，以及 A3.18 多租户推理网关与前缀亲和路由。",
+        "required": [
+          [
+            "flash-attention-io",
+            "在分块在线 Softmax IO 优化之上，用 MLA 低秩潜投影、矩阵吸收与解耦 RoPE 将长上下文 KV 显存再压缩 56.89 倍。"
+          ],
+          [
+            "llm-gateway-routing",
+            "将网关层前缀亲和路由下沉至跨机 RDMA 全局 DRAM/NVMe KV 记忆池，并用 DualPipe 双向流水掩盖 MoE 跨机通信。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "multimodal-computer-use-cascades",
+        "prereq": "先掌握 G13 多智能体窄契约与浏览器沙箱，以及 G7 智能体任务评估与独立产物验收。",
+        "required": [
+          [
+            "subagent-browser-harness",
+            "在单向分仓浏览器沙箱与宿主事实核验底座之上，构建无障碍树 Set-of-Mark 视觉锚定与 180 ms 界面静默防竞态屏障。"
+          ],
+          [
+            "agent-evaluation",
+            "将离线确定性评分器前移至运行时在线门禁，驱动高性价比的大小模型级联路由（省 71% 成本）与时间旅行轨迹回放。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "sched-ext-hugepages",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "cpo-ocs-liquid-power",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search",
+            "serverless-wal-pageserver"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "cilium-ebpf-cell-architecture",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing",
+            "mla-dualpipe-kv-pool"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness",
+            "multimodal-computer-use-cascades"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 105,
+    "reader_mastery_claims_added": 0
+  }
+}

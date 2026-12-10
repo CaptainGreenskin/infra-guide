@@ -3,6 +3,60 @@
 const fs=require('fs'),path=require('path'),vm=require('vm'),crypto=require('crypto');
 const {buildSearchData,routingGrams,routingBucket,restoreSearchEntry}=require('./search-data.cjs');
 const hash=value=>crypto.createHash('sha256').update(value).digest('hex');
+function compactRuntimePrefix(src){
+ let out='',i=0,n=src.length,prevTok='';
+ const isId=c=>/[A-Za-z0-9_$]/.test(c);
+ function canStartRegex(){
+  if(!prevTok||prevTok==='++'||prevTok==='--')return !prevTok;
+  if(/^([({\[,;:=?!&|+\-*~^%<>]|=>)$/.test(prevTok))return true;
+  return /^(return|throw|case|delete|void|typeof|yield|await|in|instanceof|of|else|do)$/.test(prevTok);
+ }
+ function scanTemplate(){
+  let buf='`';i++;
+  while(i<n){
+   const c=src[i];
+   if(c==='\\'){buf+=src.slice(i,i+2);i+=2;continue;}
+   if(c==='`'){buf+='`';i++;return buf;}
+   if(c==='$'&&src[i+1]==='{'){
+    buf+='${';i+=2;let depth=1,exprStart=i;
+    while(i<n&&depth>0){
+     const tc=src[i];
+     if(tc==='\\'){i+=2;continue;}
+     if(tc==="'"||tc==='"'){const q=tc;i++;while(i<n){if(src[i]==='\\')i+=2;else if(src[i]===q){i++;break;}else i++;}continue;}
+     if(tc==='`'){buf+=src.slice(exprStart,i);buf+=scanTemplate();exprStart=i;continue;}
+     if(tc==='/'&&src[i+1]==='/'){while(i<n&&src[i]!=='\n')i++;continue;}
+     if(tc==='/'&&src[i+1]==='*'){i+=2;while(i<n&&!(src[i]==='*'&&src[i+1]==='/'))i++;i+=2;continue;}
+     if(tc==='{')depth++;else if(tc==='}'){depth--;if(depth===0)break;}
+     i++;
+    }
+    buf+=src.slice(exprStart,i)+'}';i++;continue;
+   }
+   buf+=c;i++;
+  }
+  return buf;
+ }
+ while(i<n){
+  const c=src[i];
+  if(c==='/'&&src[i+1]==='/'){while(i<n&&src[i]!=='\n')i++;continue;}
+  if(c==='/'&&src[i+1]==='*'){i+=2;while(i<n&&!(src[i]==='*'&&src[i+1]==='/'))i++;i+=2;if(out&&isId(out[out.length-1])&&i<n&&isId(src[i]))out+=' ';continue;}
+  if(c==="'"||c==='"'){const q=c;let s=q;i++;while(i<n){if(src[i]==='\\'){s+=src.slice(i,i+2);i+=2;}else if(src[i]===q){s+=q;i++;break;}else s+=src[i++];}out+=s;prevTok='STR';continue;}
+  if(c==='`'){out+=scanTemplate();prevTok='TPL';continue;}
+  if(c==='/'&&src[i+1]!=='/'&&src[i+1]!=='*'&&canStartRegex()){let r='/';i++;let inClass=false;while(i<n){if(src[i]==='\\'){r+=src.slice(i,i+2);i+=2;}else if(src[i]==='['){inClass=true;r+='[';i++;}else if(src[i]===']'){inClass=false;r+=']';i++;}else if(src[i]==='/'&&!inClass){r+='/';i++;while(i<n&&/[a-z]/i.test(src[i]))r+=src[i++];break;}else if(src[i]==='\n')break;else r+=src[i++];}out+=r;prevTok='RGX';continue;}
+  if(c===' '||c==='\t'||c==='\r'||c==='\n'){
+   let hasNl=false;while(i<n&&(src[i]===' '||src[i]==='\t'||src[i]==='\r'||src[i]==='\n')){if(src[i]==='\n')hasNl=true;i++;}
+   const prev=out[out.length-1]||'',next=src[i]||'';
+   if(!prev||!next)continue;
+   if(hasNl){if(!/^[,;({\[?:]$/.test(prev)&&out[out.length-1]!=='\n')out+='\n';continue;}
+   if((isId(prev)&&isId(next))||(prev==='+'&&next==='+')||(prev==='-'&&next==='-')||(prev==='/'&&next==='/'))out+=' ';
+   continue;
+  }
+  if(isId(c)){let w='';while(i<n&&isId(src[i]))w+=src[i++];out+=w;prevTok=w;continue;}
+  if((c==='+'&&src[i+1]==='+')||(c==='-'&&src[i+1]==='-')){const op=c+c;out+=op;i+=2;prevTok=op;continue;}
+  if(c==='='&&src[i+1]==='>'){out+='=>';i+=2;prevTok='=>';continue;}
+  out+=c;prevTok=c;i++;
+ }
+ return out;
+}
 function buildReader({context,staticReadingVersion,root,readSource,assetDirectory,assetPublicPath='/reader-assets/'}){
  if(!context||!vm.isContext(context))throw Error('Pass the final render-pages VM context');
  if(!/^[a-f0-9]{64}$/.test(staticReadingVersion||''))throw Error('Pass the current staticReadingVersion');
@@ -43,7 +97,7 @@ function buildReader({context,staticReadingVersion,root,readSource,assetDirector
  function articleOnlyComfort(comfortSrc){
   return comfortSrc;
  }
- const runtime=[
+ const runtime=compactRuntimePrefix([
   '(function(){\n\'use strict\';\n','const staticReadingVersion='+JSON.stringify(version)+';\n',
   Object.entries(metadata).map(([name,value])=>'const '+name+'='+JSON.stringify(value)+';\n').join(''),
   "const infraBasePath=document.querySelector('base')?.getAttribute('href')||'/';\n",
@@ -61,10 +115,10 @@ function buildReader({context,staticReadingVersion,root,readSource,assetDirector
   fn('clearSearchSelection'),fn('renderSearch'),own('reader-glue.js')
    .replace('__SEARCH_CATALOG__',JSON.stringify({url:searchCatalogAsset.url,sha256:searchCatalogAsset.sha256}))
    .replace('__SEARCH_SUGGESTIONS__',JSON.stringify(searchSuggestions)).replace('__SEARCH_KNOWLEDGE_COUNT__',String(searchKnowledgeCount)),
-  vm.runInContext('openSearch.toString()',context)+'\n','function bindApplicationEvents(){\n'+glue+'\n}\n',fn('followCourseRedirect'),own('reader-startup.js'),'\n})();\n'
- ].join('\n');
+  vm.runInContext('openSearch.toString()',context)+'\n','function bindApplicationEvents(){\n'+glue+'\n}\n',fn('followCourseRedirect')
+ ].join('\n'))+'\n'+own('reader-startup.js')+'\n})();\n';
  new vm.Script(runtime,{filename:'reader-runtime.js'});const runtimeAsset=asset('reader-runtime','js',runtime);
- const bootstrap=own('reader-bootstrap.js').replace('__VERSION__',JSON.stringify(version)).replace('__RUNTIME_URL__',JSON.stringify(runtimeAsset.url)).replace('__ARTICLE_IDS__',JSON.stringify(metadata.articles.map(a=>a.id))).replace('__TRACK_ENTRIES__',JSON.stringify(trackEntries));
+ const bootstrap=compactRuntimePrefix(own('reader-bootstrap.js').replace('__VERSION__',JSON.stringify(version)).replace('__RUNTIME_URL__',JSON.stringify(runtimeAsset.url)).replace('__ARTICLE_IDS__',JSON.stringify(metadata.articles.map(a=>a.id).join(' '))).replace('__TRACK_ENTRIES__',JSON.stringify(trackEntries)));
  new vm.Script(bootstrap,{filename:'reader-bootstrap.js'});const bootstrapAsset=asset('reader-bootstrap','js',bootstrap);
  function patchArticleHTML(html,route,{runtimeTags}={}){
   const id=route.match(/^\/article\/([a-z0-9-]+)\/$/)?.[1]||trackEntries[route];

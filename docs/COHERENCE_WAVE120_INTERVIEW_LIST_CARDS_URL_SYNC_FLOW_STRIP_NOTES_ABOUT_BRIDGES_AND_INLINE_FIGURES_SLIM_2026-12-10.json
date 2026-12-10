@@ -1,0 +1,3368 @@
+{
+  "reviewed_on": "2026-12-10",
+  "base_source_commit": "5f41129b8cd7e4e707ea138381a808b7fd41143a",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE119_TOPOLOGY_DEMO_LABS_PROBLEMS_RESOURCES_NOTES_STUDIO_BRIDGES_AND_PLAYER_SLIM_2026-12-10.json": "4f31dd599adcb95d76263eb218b20f3c236acb97a5a502c499380068a1986127"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "96d25e5feb715cc6233cd98631bf87c0fe8c721cdea13439e0d45f6c1bfe6310",
+      "reviewed_sha256": "bf4fefb12e361b0d6235bfa8bf3d50c24227f88e58933758ba7d5e2d0a40645a",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "55ace3139dd9cf6d70c3d398528af3e4dca0de1ba23b0bb52017fcfad67ba17b",
+      "reviewed_sha256": "7e98a7278d6cd3e89ff20bd34961b8b97df8cc463e670f7fd598f09bf0de6887",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "2f76c9a42efdf359d6d2af1493b212de61c3647b155583f99346c353db2386f7",
+      "reviewed_sha256": "e884cbfc6142a033099a42e6e29aea05072d0869bce77579374058654d74e5c0",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "fa62bec6b35e149089b499234b4cbdf1f6cf40c196b0a7cb93039bef48f826af",
+      "reviewed_sha256": "8d8a0ffb98585fcd406a7938c1685fc4b21aa7bfa358c019a4b91d4c76e170e2",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "55c5d983cb2bc0ddb41fde825d7621a7cd115cc3c710a99238f18fdafea82c6d",
+      "reviewed_sha256": "017316870147cd4439565b4a1829c3c48ba288cab777a2ec260f9feba4cbd1c9",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "27cd772212f4023fc3ba116ac2fef6df1b614bd229274e98b43774f804c34ac6",
+      "reviewed_sha256": "674f7c548a0751c319e11059cadf809e26ff58c0685ebe51454fcf3d85b51fcd",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "946860def8c78d1345ff2c1c93f7cadbb50f2699f8dcb1fbb2cc3f059a8f37e1",
+      "reviewed_sha256": "718058ffffd56ce7f51543ef0849b1f8558aac98d77ff2c7f9027d6838862a90",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "5ce4535f2789903480391e538ad038a10403877fdb7932d31f65cc11a44f9d31",
+      "reviewed_sha256": "e557e9b61ac62d06fae926f0c094b2d1d4240db799d23233b8f8804a7c6b289d",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "4fd286249e4dd865759de5ae3aaa5efd62bece725c38a85539dd282ee4d54cf7",
+      "reviewed_sha256": "e10a37b64946bcefce0789f7bfbec26e12e009c85502ae861313683f6b0275eb",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "90d28d7648fa12c2c93c08ed152c715f5a9add0c62b73b1514970c1cf7a47458",
+      "reviewed_sha256": "954461c0bcf420f9451cf3927389ba7de58359ad17c99533eba4ebb49c7c05ec",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "0667c237e270d29ac78f6cab7d3ce048f1707b2bc19b891678a3c6c5a2b26b97",
+      "reviewed_sha256": "031e7247de783d560558b2fa4e50bd567afeb589b8dd656ef34946f3295e1533",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "64a2bfb0718fdd92e51c223a3b7991dee9492cc7bbd9f8d6af2d341595eba4bc",
+      "reviewed_sha256": "5fc9850c9bf2a7ff990cb95a67549fba0d3d8a9371b8cfa3a3c3ba09052e5164",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "fa9e6045c08a88144681fbd3d5a96081ef0583a907c1fee4979e12465226fc70",
+      "reviewed_sha256": "8db2a068b2953da011cee38596e03f3ff95b76bc3710edd65fcaef251ca98551",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "0bd558083ff94208882305f414003d55d6215df37bb9be66d08d2a5736035e9b",
+      "reviewed_sha256": "8313221a859e1a33b69c454fa3d2e84c7c656718297de5dc7e84a7431129578c",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "e99df4825a504181456ee4667388e7524278206f42e601d3f6f9c167e6f3be3a",
+      "reviewed_sha256": "81d3763dc58ac2ff3c9db6aa27fa79f1b7a94aa320595841cacba1f2ab9b748f",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "2013ed05d349238f51c14299c6591fd9bac2b5a2edee4584c8ab51b4120eb45b",
+      "reviewed_sha256": "1d49c71bef1f9cf40c22ae70804711f4ce1a0dfaa6cd06c1972d12d812dc75cf",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "2d4a4483a1777e62c267dd2f285e67f8c7485654725b068a328bbc34ef772100",
+      "reviewed_sha256": "304d54077f93ff4fbc3a3e140f97f1aa6d3b73f2819bfe7e19b6d9882fe806ec",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "1e6902a2fa1faf83a1ba89f00b85083d0b2bca91ddbb95a5489a999a42dbcd72",
+      "reviewed_sha256": "9702efa189c52110191c513ac7c729dd3793a0fe0825e4c58cf157172bccccd2",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/cilium-ebpf-cell-architecture/index.html": {
+      "previous_sha256": "894297da8b38c21976e163406e017386a9c43f312bdd9de00e18ed3ac0551dbd",
+      "reviewed_sha256": "b4d94e64fe1d3ad3c42a2a7ff5b815dedfbaeded4a96c53c588b29ec23a72a8d",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "747df8c6521ef44b62c4573ff13125e0b7ba1bae11b019afe340ad34697bbbae",
+      "reviewed_sha256": "e60f914f25050e1ea5840bf733c7abf1475e81199882c7a4ae554716460bc8e3",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "be1a294588495b5740537b4e9866a33313aaac917a28f686e051ce213c4c79c1",
+      "reviewed_sha256": "5212be52f68328f3543cf6c230b4e660178cc305372dc4122d1a2bf4b12b6a0b",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "58e5af6b789197719c1a57f8f43f8b8c298b6df9177572c5f87fcaddc526958c",
+      "reviewed_sha256": "93e355e0b5a1e1e60c0b88bdba037b9fcf2c6dd7455b926e2854a4b161a3f716",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "73c2dac55336c0bbd8ec48332a450e80a2f7f85396cf57180151a0c9ba514a17",
+      "reviewed_sha256": "be6b0f7491d38febacd68e9e0850511454ae32ffe059258614279528e94f0fb8",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "3cef644845cd8fa9c55fe6593f8e90f1896cafe1ae05a8f0b7f13e31732ab765",
+      "reviewed_sha256": "f980d4a1f51db52a17d874ecd7f89ed04ff49a9516613cab8c7b8c7ff2ecfef8",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "d47248b6caee13f37c33a0e5f58202f6243d5dddbef9d0c208f7783942029515",
+      "reviewed_sha256": "fae3751743ce403ac53c3954cc6a29dc34084ae8a1492179445ffb6815ff0714",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "61373a764ba97566152a5770ee45fd21319b15ce47998ffd6d49adad8ba75c39",
+      "reviewed_sha256": "5cb42c7290d70267e06c5a15e36a3ca38f6431ffd521f762e31d62654f86996f",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "039265be6a5ed7e9cbf9445f766ce4c170bcb3fd1164eb7bab3b3562a418220f",
+      "reviewed_sha256": "84016be0a79327727d1db5860dd58fbb27611a02c5c182dcd420bc9402bbbccd",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/cpo-ocs-liquid-power/index.html": {
+      "previous_sha256": "112f81ce671b9304b392f7f1f3ddc3a22df7acc12b805262ffc46652b91e2540",
+      "reviewed_sha256": "597a17a6127845f89c28be87a2a3ea4fdce3ce87768abd990a7c722f3973656a",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "e1b8b566fab0b658151c735d1ad998ed0ccfad8f1b846c9acb15b8ba9bab7089",
+      "reviewed_sha256": "92c98738c32c5b0eabe32f12ec916e53e75174fd31bc8f045a07b5916611b70b",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "e13cb8989dea16885375f6a0a8974356d6d97bfd6e2eaa6bd3650669fa98d342",
+      "reviewed_sha256": "a2584a7c1c56f3cf44e0f7b96134c565076275d1ef24c2e1dbedb14e9a8d8655",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "53e0e2c6adf8dc963d53c009347a20294af75014f9180462c8866d1df1716c96",
+      "reviewed_sha256": "408f228b2025068dcba6eda0078819de2c7013732af682f7f09fc575cb933ac4",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "5efeb085889741a5e6c33f57c3a56a123f7075b2e02a87bc00cd73c649935dbd",
+      "reviewed_sha256": "80d92da372366a8423d6f77f236ff9cbcfb0aa3df2cf38c088f0620cfc3ca94b",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "fdb819f92a44c7c81a81b8ba8ef7ee9e389b84c7674b883e5e69d8978ff3aef7",
+      "reviewed_sha256": "b56e1bc6910038d556c9a937cb3e26521878ed5b6b44f25920249e27bb641054",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "466cb0750cc6766597998e7cadb71d191056ee04317d8c75455c29af8918216d",
+      "reviewed_sha256": "a56c293f6eda21ed0371de16ddf8f5214a5c7e8909741dd4e175a2899e77501a",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "6825c583b7cf73e2fdad93d0d07b48cc6d1600d9441fcc99b9621ec2ba17b40b",
+      "reviewed_sha256": "a55c465d53854f87a036a82fbb3f7d1d336b90454cc4a42b750c54774cfbc148",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "254fbc881174b3bdda6c9d18e7870af628eb6d3c2cecf9b23508bde8f35a0b68",
+      "reviewed_sha256": "340a5e50330e1486559925d44404809ef69e884111552288cc2e67de92657bff",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "6d3043eea6368bc53bb85bab702eea41a3da6b343510e43a83fca8a0d61566cd",
+      "reviewed_sha256": "647a52fb37da14500a5b432f31f0acbc767599ec6381b3570294168fad2cf98f",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "5bc87d123cc8ed9084c2cdbadab857a42c77066cd221bbba2c879004cd73b404",
+      "reviewed_sha256": "2c613c426bac398b34e9307424355222b371d59548de97d15ab4bdec5dde564c",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "a2b4fb6848f254a38419df504b7c7e7d785f83d9221e96be31307e9ab41efe44",
+      "reviewed_sha256": "3d60194818519f4e8e131b0bbf60805e1aa7597916a4b2c38fc4074c48ac4378",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "5ffbd5c99b4a3b15ab3775eeb36a404941249c29fbb7857c84800925330602da",
+      "reviewed_sha256": "c86ed9ca7e6334fae9cbfb3cc1f1112947545887d86be0392add8cfbf2e3fa44",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "ad3d9581d41f117911af51251e9231130cd0b9a643e6c8e92988173ac43b66ad",
+      "reviewed_sha256": "f05526ef008bbdd27f5f333e6f6cd804bc02e9588f37f0b7682f06433dd14afe",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "5d99c499e9509df2ce92dff1364d9e71abcb97e101c963907ff3683326a2ea3b",
+      "reviewed_sha256": "103a1d8b8b82c4157f76be4de22d4fcb366f9592796c491967157b5e7d58e91a",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "3bed3812a8bc0b42f032830f40ffdb6f13da2442e1e887ad5e1dab3bb2cc1298",
+      "reviewed_sha256": "473fa0304d252a04e23ad9fdca67c82975cc739cc907206696fc07a9a6237021",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "aaeb02be6081c9d768556e13b4b13138c77421031f02fa8daa470d2fb7893359",
+      "reviewed_sha256": "b2c4b171443d5b5fa16ef9aa6f3e0eaded7e8c37ee386c9cdcc87d80cb04d762",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "e06949b7c2a075bbf0bb1d041d547806190d5ba6fb4aa9ce9d3dfe5df8bd0f73",
+      "reviewed_sha256": "a0101bbbd58e9877a7fcb3509f6954fbefa5efc4419a5c1cdaf3863fdbc472e3",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "34626409ed1f5be37786217c2d925f9c0916edfe5eff33b34055ad897e33784f",
+      "reviewed_sha256": "c4e223e31f45e5db3f9f93b5c4a638366664918bae534cb660ffeb50893f1a8d",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "c4596afdded4cac4032c45c0524f7a4929f944024d82f6e4abfbf12c3bddf664",
+      "reviewed_sha256": "61e9cc67b0a9305ccd6b7318a5bb6de2d9ac6bd11007b6205c3cb7d4be1340fa",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "4be838147f8e7343258add10353a3be6b0086cdfdf9b9241aebc95a0a007a25a",
+      "reviewed_sha256": "3b45e4ec546a1a263e1375b46964fdbb042faff0d5cec0602d425fc677ffbf17",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "1e948bbb2415b4652716a0d647b11fb1e3c62f64833e065770e7d3e3a507e02a",
+      "reviewed_sha256": "350116cfe4eacb521b1c8eafd08f41ab2eea094b5427a7a9c6db07b344e5e9ca",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "6026857a913222290356e6e6748bd28885d64f34fdbeb7ae1a9bdd158d6638fe",
+      "reviewed_sha256": "0314c07d6710e7794dace10f5ebd85ee438b79847073bc25234cfbe38c28e52a",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "4a777c313b3d4cd5287acf07e7a17da6fc23a5ee2c2e96732b130241f8347ede",
+      "reviewed_sha256": "efae2909b77348ef8cbf82c1a0c1ed8bbf4f90c0a4210e42dd6ff2801e37104e",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "bb65492d9571634bf39ca67ada8ed69ec5759ff8843c850ae96774f9b677acf7",
+      "reviewed_sha256": "63ad838b1dc8e80b160b3f7e5b992a6815bf3df1fd29820039f7554d7f1c57bd",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "e0b6579e3e296f6f4bfb8030579a2855c0cdf6575fd1cd3e1fc4796e0c6b55c8",
+      "reviewed_sha256": "392e79b66c24f1276d3ffe9e17f6521e941a1dc46d71384482be6f0f600053e3",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "b9193349795e04f383d95ba11279933750f94c0d4273d98145d0991f3b8d24e8",
+      "reviewed_sha256": "a77a45de2e5f2b5752e28d202037ddacf1daac79f7ce8fde8712c8e83f649d76",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "c0289e3dcbe75870a9ad304bd1376bf125d6db532173cf8b53f7672b419a1d0e",
+      "reviewed_sha256": "c8023215e8c9a238453da566ad43c2a989bb452c8bfd1456d9003a71b5af9c1d",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "2c868a5200ee5bd436e37cedb564a9787ebf234c30403656d6fce858b246ee32",
+      "reviewed_sha256": "fe7f217a08acd4c22abac633e75c39fe6b7c624bff3618510413fdd07c896fc7",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "a946473e410e7301aef8fa2781ffa99da01133d839bbc4c5d3d431c65d75a61e",
+      "reviewed_sha256": "0d175493ffdf3359006c935f8f752f2307dd3ca96da004a1889c9fefd2109b54",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "e3147f7a022f8e5532b1e98d1f932b6acb3a13fc175db0c94657a337457466bb",
+      "reviewed_sha256": "688a16447782e35214ca40aef95a5385ac28e72c1fba836750c70d540667c1de",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "2a31277efe2fef11c694e5153cfda0a8894a2f2b8a7541d0c04bf4cc3941cd8d",
+      "reviewed_sha256": "a34974a96a4fdce42309467a49fe9bdee355a2a2b2f50b11994ba2d668c75bad",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "e498aa39cbb6905136ee7a6a23e5a4312c8b352fec75e952b135984fe66da6f0",
+      "reviewed_sha256": "ea84ae2fc6d14c43df41100415ffe098e1ea46db2ccb98d3f8e05e8ccd0916b4",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "a646095728a897f3043119ce3d1de98d8aef8daba50e27560e12987f65c4af88",
+      "reviewed_sha256": "aead6c26ccd819f5aebb46c618c9fc508cf8a88f44f52b0bac1dc67011904cbb",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/mla-dualpipe-kv-pool/index.html": {
+      "previous_sha256": "1d07f55fc2100ad4f5fa01d4b3aa591a108a6a0366fc0ced0368ba1e50394c95",
+      "reviewed_sha256": "81afc466e68315a2310a084b818ff53003239e3c52eba942dd1ea6cf794e803c",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "5bc515257dd80b526941b97a2678902e3e9ee3f16e7de77366afec548e3165cf",
+      "reviewed_sha256": "1c26c0b419382270eeaa525806e0c4b9f3c43247c249e6c9a749403012fb266a",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "ae7be1a25f6aa79ac8e4cff5600a62f1ced778a9141988e46361086fad4e50ef",
+      "reviewed_sha256": "240fcecee49a4d9e7b626cfac986ed2d2f1c6fc1afa451e853ad4ebc47ee22af",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/multimodal-computer-use-cascades/index.html": {
+      "previous_sha256": "4160b6c98ce192a2449b0bdf3c0558d8994d80814bd010cb33d4daa7f55ebd2a",
+      "reviewed_sha256": "7a755f6fdd944cda60480a8fca7c9fd07b1a3d053dfe91997602711372525d7b",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "1ea5d6dc82d071b66186475b1764ec5bbafd325cff3fd4e29bb3bd42fd608508",
+      "reviewed_sha256": "bca7612fda7b4f8aa0903e4e5d3ca17b29a44f5068284d23d32b6323d3e82701",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "e4b12b8fa0a4127f488b767cc36aca0eab7e243be2d57b19a5f48bd9586fa9a1",
+      "reviewed_sha256": "ba777e8d770182f91a6ed5212104c9fcacb6a455eecd3267bef68c375a9215ff",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "fe6c32b4b48e71628f8b211639cefeb78adb9890b45899ec696841f0bf81c906",
+      "reviewed_sha256": "b06716c824f270a7f56b7da6ab951836a0e0d359ca7afe943ec64ea4a0b19d93",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "8853cc24a00ad7578d3a88a063ad8bde7f03bd8c73ceb2c5c1eea3aa8bba6c28",
+      "reviewed_sha256": "a66b73c34592f68e2ad2d960b7b1772572c84565f04c3c6e7073c861dff19130",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "b69da0c2ced6b39111a53e2c2db5550ed1f66af30546316a9aab95105d9e87bd",
+      "reviewed_sha256": "ffcf459da9786448a1e434a0c4a0f9a077769aada9c243aafdff39e2019d5c53",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "b319defeb2d5d45c07104904962c992cff2dbbdb468453ac250e249cb61df21d",
+      "reviewed_sha256": "2235ed356c3090103ef7521fa3b54da5ba2cfe4a6e7a56378588b7de26a8b24d",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "f95eced15f65d228eac02871fd7ec96353fda0ec74daf7c7796dc7559db4c483",
+      "reviewed_sha256": "753aeb3614dbabc1cab167cad136a298bd0969488b416a5b789fef6f9fe22645",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "88746d1b37eaca5868bbd2476101f02bea76fe6dc9be73188b0d3f20a7fe5c2a",
+      "reviewed_sha256": "387db6b7d2cabfebd39c48a52e8193866b5d7af045ceda1902929fe8e909c96a",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "e4beba0b86f1158cfecb351d08f81dbf72b4503c3aa25a0eb27ee2ecdb76f66c",
+      "reviewed_sha256": "496efdb4b82d071f6d7cf4b545130c00084b795b2a2f8586b80a2eaae8c238ff",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "ebf0b1586ffa68409532515852db347768597723379cafba1e70b83cd4527dfa",
+      "reviewed_sha256": "91d6b5a4e09dd655049a9a688618b88e2e0b118aaf62b96c8033b0a0369434fd",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "1cc135402fa210ec193f361829b3f28b788bec9a4ac522893c6bce4d63ccf03b",
+      "reviewed_sha256": "b2271f3ea396fc834a567d47f309a8fa48914f3819e7c7c2787e62cd71ac3e9c",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "ebf14c8e5cc451851b2145cfce045b746850b61088421a422bef71cfddea208e",
+      "reviewed_sha256": "be92b5cb2aa1ee366aea35410373a9f451d7b627e51633514cf9987348003662",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "fac9c4a1151a190b4a035825670783e91079539b81cdd8acab01834b3ccadafc",
+      "reviewed_sha256": "9097efebc85ade0cbe3e7af25585f46f2d671086173b223d1f8b692cab04f1f4",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "c2298f794beb7024ebd235ed512221a22b63f9f324404ff72de83ce7add1189e",
+      "reviewed_sha256": "fa5459639703cf632a20a5508524d873ddc563aa00ec711b50fce9efd99dcc00",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "afd83acd7173d1e8f4ff225bc068c15d0ce55442c48c6cfb7a8bb87250f5183a",
+      "reviewed_sha256": "71ceb66e33120759afe96746acf6cdb6ec6739a6e0f1c886c20f20833ae9749c",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "fe4a5c6494abd5782914dfdd0432d35d2432cb8d9717f9cf41c34fdb6d644f3b",
+      "reviewed_sha256": "f6b06c1d87cd8561d81be12f7afa7e8d52f1358a3a51f841d23cdd5330c5461b",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "e71e6f6974e61ee5f30e397a479963b28851f1753d6cdefc3b1e526a111767f6",
+      "reviewed_sha256": "82b69e0ff792ece6ebd68c6e0e0aa05edc913a2aec0c7a604dc2722a9f516ca1",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/sched-ext-hugepages/index.html": {
+      "previous_sha256": "a556e5d3a15f6acafa4ab473ea8bf9eb9e2ef194c54f40c8550b77a35e6e3652",
+      "reviewed_sha256": "077aac673caf2d713d7506cb345652b3eb951665b5115880fb7340c249276044",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "f401039cf74aaf4fc334d31d9670221a772a65a80d4c64ce5e36c84fad363d58",
+      "reviewed_sha256": "e01c9d939dc4fa68da34bb17fbb52ba78aaeb743c14b7d00d0ab2d06c9bfb055",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "e37a4984427569a9b6ad1d3320cc838ead76933029dd76380e4454439224af6f",
+      "reviewed_sha256": "d60a13125500fb774a09bdd497ea97d67a9182ce2c72a95f1454960fd840b5ce",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/serverless-wal-pageserver/index.html": {
+      "previous_sha256": "52cbec266474d80a5e57560ea85f828169bb118785e6b13cf4eae7cc904758e1",
+      "reviewed_sha256": "ed03649649856a0b885dd66d1041d5246b79338da59bcc89bcc740184d9cefba",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "a2c88850532ccd37e59debe7e88b8f95b59cf36aebb108001bd9d83321cee059",
+      "reviewed_sha256": "f8e0ff497292414f82808f8b4ebde3e60714c364a54ff9dcff490e721bcafc0d",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "e7b1559c501857aa0377ab453d0e6333eef46654bb72d81222d05a07495de9cd",
+      "reviewed_sha256": "ade1d573f126539f3e7714b4362dcaa50ecc5679e2fe4e611e6afeb9978b003d",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "e9cc324e5d4cacfc964026a490efadbb04ffd163ad9aaeaa9c263b90f016617b",
+      "reviewed_sha256": "97b0bc502f6cb5f6c5cd19cd67ce50e92e74a934973c1572a52bc245ffdf1da6",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "c41fbb37c54b3c8e461db1ba188641c467f74c48e0a7955b5f37021b57898c86",
+      "reviewed_sha256": "d5eb4d7d4999c07c46efdb16510d9ff3fc7e0d95a2d895bb87822c332fd8e963",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "e3051e3d1e8a2dc4ad51b8d7344e2c4324b3732803c404949c49935555ac8afd",
+      "reviewed_sha256": "6b7298ba8d6a8b74d8fa682c1cd307d3ec175e3cfb4b60e4dcaa1635007bac15",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "04c35952a6f31b9e3335fc66d2314737da69b0703cbd2b8f0528ac9a68492c3e",
+      "reviewed_sha256": "25e76d0103a249fd4457ed320ed6ac241a47d8173abafb2127abc6e102e3020d",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "110d2fd37170d92a179b15ff2b219a16ebd0f0ee55888a98a52fa80059a1ef76",
+      "reviewed_sha256": "0e745820ec1930a2196a48811e595c13ee531d07152f5611e9d9b0b59077b124",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "9dbce996476e3d1f263f05d674c3e88c05af4ca1d4ee1d5c52432692fdc38d01",
+      "reviewed_sha256": "99430b178539d585727838f496964c5d00cc37cb84145d9addda83a0d582cf9c",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "c66ea7dae37c3672713484676a268d939877d3a3f36e2cd993653e4bb31d740d",
+      "reviewed_sha256": "9b3736d67b2fe9e3b24a48d0d341a38a4d66afd4fc4ebef9253b2877014c60f5",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "372633c84520ca6e866e01dfffdaeafc53f9d349d814bfcbf08572db4dbd111b",
+      "reviewed_sha256": "a6be63aaff0ebc3b88fdb28aaf499347d838467007d776127ad56dc5a31ab0a4",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "f6cbd98aa531af94025715b347225a3cf3855c0ba4b88400ddd25651d44bf2b6",
+      "reviewed_sha256": "2aa9c3e94be3af09a2c42cda18b2625faa66e88f9898140f59e171f99efcfdc6",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "5abcbbfe7b4e7f4dbb962bef10bc99d67f249d1d7bc82db219202ca8b0edc14c",
+      "reviewed_sha256": "5d9b3dea650b18e64daf52ca881448b8bac8200d7d3919d25397f1c8f5a33e41",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "377dc9f8f45c9e01e8b7a2eadb45b22651207c22a0450535cb71dcdd53dccbcb",
+      "reviewed_sha256": "963c29ba6559754fe8e86bcdf722a8524f929a8c1f878bae5ec68dfbf96a764a",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "b83f14e39f0e8ff412cc97fd9c485bb0fd79a932b3694e9481502f4c14fcb608",
+      "reviewed_sha256": "61b4742a58e040fe428464afcf607dfffab9a5c6bdf147e0599689c5619befa6",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "e7d321c5ff5162e3f084ebd199cf9b10421c24013c9500bd411d94f1d2ea958d",
+      "reviewed_sha256": "a86c4c81d9e1393721fab96786a1de9de18947f1cd9a3ca1fc564dbbb0d0e40a",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "619028ce2ef07becf1b6b3aabc57470918cb4134b3ffc65847c309fa13a0fc45",
+      "reviewed_sha256": "9d11219ca5c45ab68a59ea71703d4b955717fd0ff7b3fb6338654423feee626a",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "152103125fba52fa52f56e212e8da0238762465c841156a322ba87d27644f7f4",
+      "reviewed_sha256": "563c3a39806a091cdf81878fd5aaa1dc737c3e20cb88e2de15efcb05bf2929ba",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "bd36d5e32bdaac8e7af0826ac7909a0155bbe11764806d687f882075e6c7ff0e",
+      "reviewed_sha256": "31f01870a5db11a8027e021613ce3dbb7e0c26e827f6ea1dedb8254c4b75ffc8",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "2c1b0ae0fa24e6e5129f50fdbbb7e237393db3c77fa94d12b910752160753589",
+      "reviewed_sha256": "b78bc98998ed006932673d31a3ec1924b7ba35fca85f04b1a4fa79f2cb8ae9fc",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "726ec2cfabb2806416fb591dcafa0d27d66bceaed0f67c85a5f3ac85c8653e60",
+      "reviewed_sha256": "6a7c6a439eeddc72b8517daa6d86b83a16c75b9e359f19a97fb0964763b66044",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/chapter-calculators.js": {
+      "previous_sha256": "de139ebe72ff13df04f7a5293dbd5424df1f23f65df9ccdb25e9b52c6493dae1",
+      "reviewed_sha256": "f249d13d8b7bfb642aa3caedb7d4d29f89dc0681ffef520ad9fe5bdce7646c03",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/collection-workbench.js": {
+      "previous_sha256": "960f3fd59a04abfa58eda3597ebfa7f65698e845e9c57a3c8fdcb1240fec7765",
+      "reviewed_sha256": "27a97a4fdb53c34cad3d4dff979151180d146548aad9e38a233248577b6bda8f",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/i18n-en-ui.js": {
+      "previous_sha256": "4f74c2f8e3348d060045718ba1af1f3d0d7844ed052bba0bcbd1a8e7e2f6fdc8",
+      "reviewed_sha256": "c2ffbece0443d8feb5dd621907115947ecf59ce8f5a9026e498c66078747a439",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/index.html": {
+      "previous_sha256": "a3f87532f5010980e6162339ae473f69583576a0934b587950a6e072168eeed3",
+      "reviewed_sha256": "558d9d76ad91f340271ba409806eaf758c8eb1885e1eeb6e84919cef8255cf22",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "50fb51b19691684fcde5fb8a341795f564efc38af23b06bd8218b79d88b3338a",
+      "reviewed_sha256": "f82f53bc52831c864787d15fc44c3df682216ec5bf873b9a3a7da16509ea9f35",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "de3a1cb3465445fd9d27c40c9e8130fd94e559c7348276f9dbeb7b2e853a436b",
+      "reviewed_sha256": "d84cf4b139931a47605b527dc99398b0c717901462b7f76d18034eafed31d77a",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "3cc97f0102091ec54ce6235ab7b91ed9de13f5121a6f6b294d80500da9efdbfc",
+      "reviewed_sha256": "e608dc2fedcfad635a20137ae61ce6f23ec70b5503922a9fd9b97f28fd211e2f",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "672fa7115f96d9cf5ae05f6fc56b536cb9ea284c72e1bda7fdb5737067e41f80",
+      "reviewed_sha256": "20913fe6734c632cb58665078b11b7563f98101b93cafd7e6a1aa84606275a88",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "088b04c556bfec39cb247b81648de68f48c47135ab04b9197944287d2036f5aa",
+      "reviewed_sha256": "6f8796606b60d8643c99d2e5c05abc2e296f2f9887792633f750470fe7197853",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "ddbc3c97f752d180299b76f0aa651ef04796384a89f8f159b378d7f666c55a6a",
+      "reviewed_sha256": "f91bd014b032643bb105ed254545736af6605ed916e187eb55ee9968e0b53a9d",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "bc07e5bd3c942c50b829fd60c2a8800fec0e9d0c20fc090444dacca66db5c2ee",
+      "reviewed_sha256": "ac33df2977148bce5a2aaadcc50f2ec7b3ae7bdea92cececfcb097402afabebb",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "a39835b63dcc5d3f5ecd82fc77f9895043856249dcff454017fff08f320c24e4",
+      "reviewed_sha256": "979a626a128d2d0bcdc9bc42d8fafaf1431c8c9d4d0d33c3ef15865898ef67e0",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "a9714ee18f69ff31e268d00332b275bfdb7db5c3f1e2961e0ed1db4c17a99dec",
+      "reviewed_sha256": "2965002d4a9ecec4683c06c2a5884088b799fe8cfbcd4779d47eb089417f6ed1",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "95383ef574070aeb5dfc077fa9925e0ae38fe015347570b5156b7fc82cce4a08",
+      "reviewed_sha256": "29e356f1ccd7d5fc2f052df0a93f635bb1f288970ea1f49a1d8023de85be0a36",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "437dd637b7e613220fce5089c2be2f48a2d9a0d61e155de4ed85b11d591abac6",
+      "reviewed_sha256": "59d6438424131f76e6a91ed813c50b56f52d3aaa2b6415f0c078444504241ea2",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "8742ecac5dfb141f1603b54d279b8c316f2148a0596be87ba97cfbbbe5af41ee",
+      "reviewed_sha256": "0c3474b43ccb945647d33dd69e16c1d6922c3ff462629a1f4732c5672d9a55bf",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "e366e3bcb69c620268f5ddcca798edf9cef3511b4f63ca873849d741cf1fb494",
+      "reviewed_sha256": "549095e933c36b78817b0e64266840fdd1e915084780a4406246434ecb07b303",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "1f2f964cb31143c1708d1db8abda1b04a5c2c0c8a250b5836b2d59aa404846fd",
+      "reviewed_sha256": "18da146bfb2e963e75a0b2f5462fc72cc7d44f952e0728f63da12a197f6166e0",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "bdcf4fe3285087a8d158f99a239f9e8ffc9e54bd4fb72e979729c9b59cecda9f",
+      "reviewed_sha256": "b241383bce7a1c81b80c174f2c99a5aea9cd7b05ef76aca08c8e80e15fc5b1d9",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "ac257f658d2af5e5dedd6c5c141684fcf4d37e5b9ee533be9674943de3dfaa4b",
+      "reviewed_sha256": "ef76b72fecdd488269626233c24d266cd175db7c634f4fe8122367e2b0c78e7f",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "0a20dec8601c1a82ac5bb83eddd63e9fabfb611a6a5742bcbdf54c11023eb95b",
+      "reviewed_sha256": "c0c2ac61bd2f1d8182d78ad90b36d7c49ca5974dd6ae38f31cbc2b7867800749",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "57054f280a041a7b2c5f1cb3033fa8108512a82483bd268ce8bd5fcd6b641433",
+      "reviewed_sha256": "fdd1ecd112a980630a6c7461a9b3a3c9c1949cc92351ca91ecbdec68e592947f",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "3b63c34dc82ddfbc692a891c80890f73ff594a00128f1d915a92fe29534183d7",
+      "reviewed_sha256": "34493d31259c8ab98e49540c061abdaa1900d07194fb1f05821204ba54a41889",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "a4591de8d0b319e0ba53e5ffa06090c43cd75fd646d370e3eabb56b00c9589b6",
+      "reviewed_sha256": "1865ce655650589c57cf1c8d7c50f6dab28afd97eb40cc12dc9b8f3c73c62ccc",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "6d0db0aecb1bf3a7140849832aa55b2ac28e4cc1549f4f47f0ccaca3f8b8884f",
+      "reviewed_sha256": "fd35273217416a89ac8564a2cbb5a10625c2a4a2575e147cf56344b73d8f44b9",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "d047056c0f2b48422922b5dc56878d173cbc7ae7b295228079c69908bb6a606b",
+      "reviewed_sha256": "5afc1184348b4b80f648c99ededa2ba58d8d4e62671b06c96fb975b940e79e69",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "7bca797c6dc8afc1be55da17b18a0011b3dd0202a47a92a47995d14333a85ccd",
+      "reviewed_sha256": "8da7a3b87173f14e936772af5c0fd594c5fbef6565eb4f924c27d1f791846d02",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "1f7070e16561de2b7e16628bd2638ecfea9a6e0696eb9d5feb9f11eee869908e",
+      "reviewed_sha256": "88417d34ad94df0c14c203a3c36e04347ddd14b912daf402885748eacea39ff6",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "cc8fddb965755a3fb0102c520b980f391a1b45383b961b2b7255d983daf99bc8",
+      "reviewed_sha256": "0c09c60d6900606e756ad8ede39fec0647a1ccaa77b2d22c5be7c22c11fbf913",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "72d8781c98535bf5c10cabfdb323643ed898341ab91ce1e2881f74db21c452e2",
+      "reviewed_sha256": "b16e257a69f51575e951376b0d6fbf091c13272e3101fe05bf0c2d21d21ae67b",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "c219cd95f9c1479060ae8e327f0d54f2382f949b5792e60ded2bc63bf62be5c0",
+      "reviewed_sha256": "04a1d4ead9d6b33dfd2cc413a0991f749fdde96ed3ecc72ac653d91b07dc4020",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/reader-figures.js": {
+      "previous_sha256": "ce61061a41ae53f76d052b93067b39e6a5929aeba24ac927cb71d744f0a7b8dc",
+      "reviewed_sha256": "da1f698697f834b4c1c3226837b9e22c3006e37aa8a0a7c33e4e6c5a6216d6f4",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "831fff94db10c2ee81239ec85bdecb1b8fa0bcc0bd21e129b3d80e80ecb89a63",
+      "reviewed_sha256": "c44a25a211dfb458d78cc12c70b172167ca23404b7369750bdbb3bd5b1922ad4",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "26bc965e5c685409b68124a4f3c0495aa261fce1363ff15dbeb20e4f6ce51dad",
+      "reviewed_sha256": "72743b40daaf40abe00b354abd8d602678c62181c09aae299fb4e7b7f5c4a863",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "c7703b3cb7e32c2b2cea99df2bb23d1cc0c814082b006481ef088d7b9bbb52a7",
+      "reviewed_sha256": "cff8c9e777bce84864ebb16c208583f1627e8c3a76f36e6fa9cf3bf085e5fa6f",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "398a91a8affb1c3af2fc6dd7117af78f22df4463a2f519170abadfeb576e23ed",
+      "reviewed_sha256": "fe4a8304db57910f8a4793abaad73db15b06c51d2c698d67d042c2199e5d30f1",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "6d1c704bb95a73c634c26b4eae29f1a3dbd1c1f8e7f5e9bf45ff7ac61513fdd1",
+      "reviewed_sha256": "37cae22fcd3dfa5f3a38545a44f04edefa66df95bb42c70bc56053ed860e3a2c",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "3d2023eb59da594d4b1ce07386a820315f02b162d60975867f0d8af09dfff21f",
+      "reviewed_sha256": "8a3509aab65ba03f696de93fdbb958c4f962db801cf8cfdb171d8d9b480f7d2f",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "dd1cc831a7c7303f078121e72d759bb5fa3cf640ab5f8b511cb1bbde0a3ba5f5",
+      "reviewed_sha256": "f6aceea094db02074a93fd98673e0c124448426a72621c21d078629d2972e4fc",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "579b1c46e1f6b4d927e952d6fa18b8acec439abb5801c2d2e24d2caddabceff6",
+      "reviewed_sha256": "d6eb22abd60e8d6589194634706fcdec013b6628fbff616268403f7f754e3ea8",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "b39336720a0839a37763b83e2bcd44e5d76aef737a89783a143b725819fda466",
+      "reviewed_sha256": "18fc9120f3d02b30c6366668a3a6c808d0058d26963804f97f5ff159df7d5768",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "a5a1bc075c14fb1bf7f1cbb8e62835a945e15c80070cd36c49d352adb43838c4",
+      "reviewed_sha256": "051653e7d5ceee8d55f1fd65671f6b7208bd374dcfaa69af10fe3f1c3bfcab79",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "b7425601eab2d340a52a59550dcf43e1587ff22cfb7db2d2e167a64cd35abc2e",
+      "reviewed_sha256": "acafcfa03981375c402c13a1b325c2a5aa5b66d8354c9626312e45ef0790a453",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "86e3115c65fb0c84dd39f44267b78852fb82e0aee7d0e56358bfb0fe23ebf26e",
+      "reviewed_sha256": "8b8872b48f1c9f72e7eed025e618a6917a3127831a565d1e7412abc7a88b155a",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "b4a43bc4d1fe1e13fa36dbe9b9e31f5983e908f455ea7a710db8df398bbe14f7",
+      "reviewed_sha256": "92c56e40d65e88505f2c3e770f5eca64275cd94154528228931a9394988de236",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "141e8b68ee5f686b5e998a79b6e96ca8f57b2888623a371d2c0bb14f21ad719d",
+      "reviewed_sha256": "9011c00d468e8a1f48ec092f6a06c029514ca0c478f1d2486c4926ada2a9b075",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "050558afea6205a577e3ee7fd93ffccc508621952172ebf845c7ae9c6b9dd596",
+      "reviewed_sha256": "d7280150287a62d8796ce3035ab3b386d61e6c0952fb0000c73d63624e0ec0d2",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "97e80cefd217a2d127d1f3ded9f89f213ef50e2df95d4346663bafb265b696a4",
+      "reviewed_sha256": "ec844505cb995f51e0832b6e077b1576cabb29269741f085f3bcef0e93a87704",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    },
+    "scripts/check-chapter-packs-perf.cjs": {
+      "previous_sha256": "53320838078d5d144a65b0bdfdfc0c714f580ee024d5033e6bcb4c9e60b59755",
+      "reviewed_sha256": "dda294acc7d92c8c26ede93ef70502be52498c220135d5eec0fe26cc46f3e581",
+      "scope": "Wave 120: 402-Q Interview Hub list-card Note/Copy/Share actions ([data-ivc-note]/[data-ivc-copy]/[data-ivc-share]), [data-open-notebook] in Flashcard Tools, and ?track=/unmastered=/q= cold-hydration & live URL sync; 105-Chapter 4-Step Visual Flow Strip Note/Copy pipeline ([data-flow-note]/[data-flow-copy]); /roadmap/ & /about/ (#reader-trial) 0-CJK parity & Physics Probe/Notebook bridges; -3.1 KB per-page (-443.1 KiB across 146 HTML pages) inline dist/reader-figures.js compaction reducing initialReaderJS from 164.8 KB to 161.7 KB (locked <= 163 KB)."
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": [
+          [
+            "sched-ext-hugepages",
+            "当通用 CFS/EEVDF 配额调度在多 Chiplet 大内存机器上遭遇跨簇缓存失效时，进入 sched_ext BPF 专属队列与大页治理。"
+          ]
+        ]
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "sched-ext-hugepages",
+        "prereq": "先掌握 P0.1 Linux 进程与 CPU 配额、P0.2 虚拟内存与 OOM 账本，以及 P0.5 CPU 多级缓存与 NUMA 拓扑。",
+        "required": [
+          [
+            "cpu-cache-numa-cxl",
+            "理解多级缓存行与 NUMA 拓扑延迟后，深入四级页表 STLB 覆盖半径、2MiB/1GiB 预留大页与 Linux sched_ext 末级缓存亲和 BPF 调度。"
+          ],
+          [
+            "virtual-memory-oom",
+            "在标准 4KiB 按需缺页与 OOM 账本之上，治理透明大页（THP）同步内存规整引发的尾延迟尖峰。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cpo-ocs-liquid-power",
+        "prereq": "先掌握 C2.4 超节点互连与智算中心（NVLink 机柜背板、RoCE 胖树与液冷基础）。",
+        "required": [
+          [
+            "nvlink-rdma-fabric",
+            "掌握超节点铜缆背板、RoCEv2 胖树与基础液冷账本后，进一步拆解 1.6T CPO 硅光引擎、MEMS OCS 光电路交换与 120 kW 机柜同步功率脉冲治理。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": [
+          [
+            "serverless-wal-pageserver",
+            "对比共享无状态主从复制与新一代云原生“WAL 即数据库 + 多版本 Pageserver”存算分离架构及秒级克隆分支。"
+          ]
+        ]
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-wal-pageserver",
+        "prereq": "先掌握 C3.6 LSM-Tree 与列式存储引擎、C3.4 存储备份与时间点恢复（PITR），以及 C3.5 主从复制与故障切换。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解不可变分层归并存储结构后，拆解 Pageserver 基于 LSN 时间轴的 Image/Delta 多版本页物化引擎。"
+          ],
+          [
+            "storage-recovery",
+            "将传统全量备份加 WAL 时间点恢复演进为“日志即数据库”的无状态计算分离与 O(1) 秒级写时复制分支。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cilium-ebpf-cell-architecture",
+        "prereq": "先掌握 C4.5 Kubernetes 网络与 Service/CNI 机制，以及 C2.5 io_uring 与 eBPF 内核可编程数据面。",
+        "required": [
+          [
+            "k8s-networking",
+            "看清 Pod CNI 与 ClusterIP iptables 转发瓶颈后，升级至 Cilium eBPF connect() 原地翻译、Maglev 素数环与无 Sidecar 分层网格。"
+          ],
+          [
+            "io-uring-ebpf",
+            "将 eBPF 验证器、XDP 与套接字钩子原语落地到万级微服务负载均衡与 C(64,4) 混洗分片爆炸半径隔离。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": [
+          [
+            "cilium-ebpf-cell-architecture",
+            "跨可用区架构仍可能因控制面毒丸全局覆灭，延伸学习单元化密封架构（Cells）与组合数学混洗分片（Shuffle Sharding）。"
+          ]
+        ]
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": [
+          [
+            "mla-dualpipe-kv-pool",
+            "在跨机专家并行 All-to-All 通信瓶颈之上，引入 DualPipe 双向对称微批重叠与 MLA 低秩潜注意力协同加速。"
+          ]
+        ]
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mla-dualpipe-kv-pool",
+        "prereq": "先掌握 A1.9 FlashAttention 与 IO 复杂度、A3.8 MoE 专家路由，以及 A3.18 多租户推理网关与前缀亲和路由。",
+        "required": [
+          [
+            "flash-attention-io",
+            "在分块在线 Softmax IO 优化之上，用 MLA 低秩潜投影、矩阵吸收与解耦 RoPE 将长上下文 KV 显存再压缩 56.89 倍。"
+          ],
+          [
+            "llm-gateway-routing",
+            "将网关层前缀亲和路由下沉至跨机 RDMA 全局 DRAM/NVMe KV 记忆池，并用 DualPipe 双向流水掩盖 MoE 跨机通信。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "multimodal-computer-use-cascades",
+        "prereq": "先掌握 G13 多智能体窄契约与浏览器沙箱，以及 G7 智能体任务评估与独立产物验收。",
+        "required": [
+          [
+            "subagent-browser-harness",
+            "在单向分仓浏览器沙箱与宿主事实核验底座之上，构建无障碍树 Set-of-Mark 视觉锚定与 180 ms 界面静默防竞态屏障。"
+          ],
+          [
+            "agent-evaluation",
+            "将离线确定性评分器前移至运行时在线门禁，驱动高性价比的大小模型级联路由（省 71% 成本）与时间旅行轨迹回放。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "sched-ext-hugepages",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "cpo-ocs-liquid-power",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search",
+            "serverless-wal-pageserver"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "cilium-ebpf-cell-architecture",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing",
+            "mla-dualpipe-kv-pool"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness",
+            "multimodal-computer-use-cascades"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 105,
+    "reader_mastery_claims_added": 0
+  }
+}

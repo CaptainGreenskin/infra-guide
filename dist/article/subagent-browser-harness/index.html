@@ -5,225 +5,8 @@
 <meta name="description" content="剖析全历史复刻的 47.22 倍词元膨胀灾难，构建窄契约任务简报、反应式唤醒信箱、Git 工作树双空回收守卫、单向分仓浏览器沙箱与 BROWSER_HOST_FACTS 带外事实核验体系。">
 <meta name="theme-color" content="#315dce"><title>多智能体窄契约编排与浏览器沙箱：工作树双空回收与带外事实核验 · InfraAtlas</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2036%2036%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%2236%22%20y2%3D%2236%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%3Cstop%20offset%3D%220%25%22%20stop-color%3D%22%23172554%22%2F%3E%3Cstop%20offset%3D%2252%25%22%20stop-color%3D%22%232563eb%22%2F%3E%3Cstop%20offset%3D%22100%25%22%20stop-color%3D%22%234338ca%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20width%3D%2236%22%20height%3D%2236%22%20rx%3D%229%22%20fill%3D%22url(%23g)%22%2F%3E%3Cpath%20d%3D%22M7%2023.5%2018%2029%2029%2023.5%2018%2018Z%22%20fill%3D%22%2393c5fd%22%20fill-opacity%3D%220.32%22%20stroke%3D%22%2393c5fd%22%20stroke-width%3D%221.4%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M7%2018.1%2018%2023.6%2029%2018.1%2018%2012.6Z%22%20fill%3D%22%23bfdbfe%22%20fill-opacity%3D%220.46%22%20stroke%3D%22%23dbeafe%22%20stroke-width%3D%221.45%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M7%2012.7%2018%2018.2%2029%2012.7%2018%207.2Z%22%20fill%3D%22%23fff%22%20stroke%3D%22%23fff%22%20stroke-width%3D%221.45%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cline%20x1%3D%2218%22%20y1%3D%2212.7%22%20x2%3D%2218%22%20y2%3D%2223.5%22%20stroke%3D%22%2338bdf8%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2212.7%22%20r%3D%222.9%22%20fill%3D%22%231d4ed8%22%2F%3E%3Ccircle%20cx%3D%2218%22%20cy%3D%2212.7%22%20r%3D%221.4%22%20fill%3D%22%2338bdf8%22%2F%3E%3C%2Fsvg%3E">
-<link rel="stylesheet" href="style.css?v=4623749481b0"><link rel="stylesheet" href="course.css?v=71fb8dba4112"><link rel="stylesheet" href="curriculum.css?v=ab5ef7d4d270"><link rel="stylesheet" href="reading-comfort.css?v=ed66b3b38d7b"><script data-early-reader-figures>/* Early pre-paint theme/language/hydration bootstrap & SVG figure viewer. */
-(()=>{
- try{
-  const r=document.documentElement;
-  if(r?.nodeType===1){
-   const ls=typeof localStorage==='object'&&localStorage,loc=typeof location==='object'&&location;
-   if(ls&&(ls.getItem('cloudinfra-dark')==='true'))r.classList.add('dark');
-   const q=loc?(loc.search||''):'',p=loc?(loc.pathname||''):'';
-   const en=/(?:^|[?&])lang=en(?:&|$)/.test(q)||(!/(?:^|[?&])lang=zh(?:&|$)/.test(q)&&!!ls&&ls.getItem('infraguide-lang')==='en');
-   if(en){r.dataset.infraLang='en';r.lang='en';}
-   if(/\/(?:article|track|module)\//.test(p)&&ls){
-    const pref=JSON.parse(ls.getItem('infraguide-reading')||'null');
-    if(pref?.large===true)r.classList.add('reading-large');
-    if(pref?.focus===true)r.classList.add('reading-focus');
-   }
-   const clean=p.replace(/^\/infra-guide(?=\/)/,'')||'/';
-   const hasHomeAct=clean==='/'&&!!ls&&['cloudinfra-progress','infraguide-reading-position','infraguide-course-progress','cloudinfra-checks','infraguide-bookmarks','infraguide-notes','infraguide-quiz'].some(k=>{const v=ls.getItem(k);return !!v&&v!=='{}'&&v!=='null';});
-   if(en||(clean!=='/'&&clean!=='/about/'&&clean!=='/start/')||hasHomeAct){
-    r.classList.add('infra-hydrating');
-    setTimeout(()=>r.classList.remove('infra-hydrating'),1100);
-   }
-  }
- }catch{}
- const figureSelector='#main .training-figure',svgLink='a[href*=".svg"]:not([download])';
- let view,opener;
- function isEn(){
-  try{
-   const dl=document.documentElement?.dataset?.infraLang;
-   if(dl==='en'||dl==='zh')return dl==='en';
-   if(typeof location==='object'&&/(?:^|[?&])lang=en(?:&|$)/.test(location.search||''))return true;
-   return typeof localStorage==='object'&&localStorage.getItem('infraguide-lang')==='en';
-  }catch{return false;}
- }
-
- function createView(){
-  const dialog=document.createElement('dialog');
-  if(typeof dialog.showModal!=='function')return;
-  dialog.className='reader-dialog reader-figure-dialog';
-  dialog.setAttribute('aria-labelledby','reader-figure-title');
-  dialog.innerHTML='<div class="reader-dialog-head"><h2 id="reader-figure-title"></h2><div class="reader-zoom-controls"><button type="button" data-reader-prev hidden></button><button type="button" data-reader-next hidden></button><button type="button" data-reader-fit></button><button type="button" data-reader-zoom-out></button><button type="button" data-reader-zoom></button><button type="button" data-reader-close></button></div></div><p class="reader-pan-hint"></p><div class="reader-image-stage" tabindex="0"><img alt=""></div><p class="reader-image-caption"></p>';
-  const stage=dialog.querySelector('.reader-image-stage'),expandedImage=stage.querySelector('img');
-  const caption=dialog.querySelector('.reader-image-caption');
-  const prevBtn=dialog.querySelector('[data-reader-prev]'),nextBtn=dialog.querySelector('[data-reader-next]');
-  const fitBtn=dialog.querySelector('[data-reader-fit]'),zoomOutBtn=dialog.querySelector('[data-reader-zoom-out]'),zoomBtn=dialog.querySelector('[data-reader-zoom]'),closeBtn=dialog.querySelector('[data-reader-close]');
-  let scale=1,fits=true,aspect=0,lastImage=null,lastFigure=null;
-  function galleryList(){
-   const all=[...(document.querySelectorAll(figureSelector+' img')||[])];
-   const active=all.filter(img=>!img.closest?.('details:not([open]),[hidden]'));
-   if(lastImage&&!active.includes(lastImage))active.push(lastImage);
-   return active.length?active:all;
-  }
-  function humanizeSvgStem(img){
-   const raw=((img?.currentSrc||img?.src||'').match(/([^/]+)\.svg/)?.[1]||'').replace(/[-_]+/g,' ').trim();
-   return raw?raw.replace(/\b([a-z0-9]+)/gi,w=>/^(cpu|gpu|tpu|npu|kv|mla|cpo|ocs|wal|lsm|ebpf|cilium|rdma|roce|nvme|pcie|numa|cxl|hbm|oom|tlb|cfs|rpc|slo|sre|rag|mcp|gui|rl|ppo|dpo|grpo|ddp|fsdp|tp|pp|io|acl|cas|dns|tcp|tls|vpc|k8s|csi|cni|hpa)$/i.test(w)?w.toUpperCase():w[0].toUpperCase()+w.slice(1)):'';
-  }
-  function enCaptionFor(img,fig){
-   const secH2=fig?.closest?.('.article-section')?.querySelector?.('h2')?.textContent?.trim()||'';
-   const cleanSec=secH2&&!/[\u4e00-\u9fff]/.test(secH2)?secH2.replace(/^(\d{2})(?=\S)/,'$1 · '):'';
-   const stem=humanizeSvgStem(img);
-   const h1Txt=document.querySelector?.('.article h1')?.textContent?.trim()||'';
-   const cleanH1=h1Txt&&!/[\u4e00-\u9fff]/.test(h1Txt)?h1Txt:'';
-   if(stem&&cleanSec)return 'Figure · '+stem+' — '+cleanSec;
-   if(stem&&cleanH1)return 'Figure · '+stem+' ('+cleanH1+')';
-   return 'Figure · '+(stem||cleanSec||cleanH1||'Systems Architecture');
-  }
-  function syncTitle(){
-   const titleEl=dialog.querySelector('#reader-figure-title');
-   if(!titleEl)return;
-   const enNow=isEn(),list=galleryList(),idx=lastImage?list.indexOf(lastImage):-1,multi=list.length>1&&idx>=0;
-   const counter=multi?(' ('+(idx+1)+' / '+list.length+')'):'';
-   const zoomTag=fits?'':(' · '+Math.round(scale*100)+'%');
-   titleEl.textContent=(enNow?'Architecture Diagram':'图解')+counter+zoomTag;
-  }
-  function fit(){
-   fits=true;scale=1;
-   const frame=getComputedStyle(stage);
-   const limit=parseFloat(frame.maxHeight)-parseFloat(frame.borderTopWidth)-parseFloat(frame.borderBottomWidth)-parseFloat(frame.paddingTop)-parseFloat(frame.paddingBottom);
-   const ratio=aspect||expandedImage.naturalWidth/expandedImage.naturalHeight;
-   const width=Number.isFinite(limit)&&Number.isFinite(ratio)&&ratio>0?Math.min(stage.clientWidth,Math.max(1,limit)*ratio):stage.clientWidth;
-   expandedImage.style.width=width+'px';expandedImage.style.maxWidth='100%';
-   expandedImage.style.maxHeight=Number.isFinite(limit)?Math.max(1,limit)+'px':'none';
-   expandedImage.style.margin='0 auto';stage.scrollTo({top:0,left:0,behavior:'instant'});
-   syncTitle();
-  }
-  function zoomIn(){
-   const first=Math.max(1.5*expandedImage.getBoundingClientRect().width/stage.clientWidth,960/stage.clientWidth);
-   scale=Math.min(fits?first:scale+0.5,4);fits=false;
-   expandedImage.style.maxWidth='none';expandedImage.style.maxHeight='none';expandedImage.style.margin='0';expandedImage.style.width=(scale*100)+'%';
-   syncTitle();
-  }
-  function zoomOut(){
-   if(fits)return;
-   if(scale<=1.35){fit();return;}
-   scale=Math.max(1,scale-0.5);
-   expandedImage.style.width=(scale*100)+'%';
-   syncTitle();
-  }
-  function syncChrome(){
-   const enNow=isEn();
-   const list=galleryList(),idx=lastImage?list.indexOf(lastImage):-1,multi=list.length>1&&idx>=0;
-   syncTitle();
-   const hintEl=dialog.querySelector('.reader-pan-hint');
-   if(hintEl)hintEl.textContent=enNow?(multi?'Scroll to pan when zoomed · Keys: [ / ] switch · + / − / 0 / Esc':'Scroll to pan when zoomed · Keys: + / − / 0 / Esc'):(multi?'放大后可滑动 · 快捷键：[ / ] 换图 · + / − / 0 / Esc':'放大后可横向和纵向滑动 · 快捷键：+ / − / 0 / Esc');
-   if(prevBtn){prevBtn.hidden=!multi;prevBtn.textContent=enNow?'‹ Prev':'‹ 上一幅';prevBtn.setAttribute('aria-label',enNow?'Previous diagram':'上一幅图解');prevBtn.setAttribute('title',enNow?'Previous figure ([)':'上一幅 ([)');}
-   if(nextBtn){nextBtn.hidden=!multi;nextBtn.textContent=enNow?'Next ›':'下一幅 ›';nextBtn.setAttribute('aria-label',enNow?'Next diagram':'下一幅图解');nextBtn.setAttribute('title',enNow?'Next figure (])':'下一幅 (])');}
-   fitBtn.textContent=enNow?'Fit Window':'适合窗口';fitBtn.setAttribute('title',enNow?'Shortcut: 0':'快捷键：0');
-   if(zoomOutBtn){zoomOutBtn.textContent=enNow?'Zoom −':'缩小 −';zoomOutBtn.setAttribute('aria-label',enNow?'Zoom out diagram':'缩小图解');zoomOutBtn.setAttribute('title',enNow?'Shortcut: -':'快捷键：-');}
-   zoomBtn.textContent=enNow?'Zoom +':'放大 +';zoomBtn.setAttribute('aria-label',enNow?'Zoom in diagram':'放大图解');zoomBtn.setAttribute('title',enNow?'Shortcut: +':'快捷键：+');
-   closeBtn.textContent=enNow?'Close ×':'关闭 ×';closeBtn.setAttribute('aria-label',enNow?'Close diagram':'关闭图解');
-   stage.setAttribute('aria-label',enNow?'Architecture diagram, scrollable':'图解，可滚动查看');
-   if(lastImage&&lastFigure){
-    const rawCap=lastFigure.querySelector('figcaption')?.childNodes[0]?.textContent.trim()||lastImage.alt;
-    const capTxt=(enNow&&/[\u4e00-\u9fff]/.test(rawCap||''))?enCaptionFor(lastImage,lastFigure):rawCap;
-    caption.textContent=capTxt;
-    expandedImage.alt=(enNow&&/[\u4e00-\u9fff]/.test(lastImage.alt||''))?(capTxt||enCaptionFor(lastImage,lastFigure)):lastImage.alt;
-   }
-  }
-  function stepGallery(delta){
-   const list=galleryList();
-   if(list.length<2||!lastImage)return;
-   const idx=list.indexOf(lastImage);
-   if(idx<0)return;
-   const nextImg=list[(idx+delta+list.length)%list.length];
-   const nextFig=nextImg?.closest?.(figureSelector);
-   if(!nextImg||!nextFig)return;
-   const nextLink=nextImg.closest?.('a');
-   opener=(nextLink&&nextFig.contains?.(nextLink)&&nextLink.matches?.(svgLink))?nextLink:nextImg;
-   load(nextImg,nextFig);
-   fit();
-  }
-  function load(image,figure){
-   lastImage=image;lastFigure=figure;
-   expandedImage.src=image.currentSrc||image.src;
-   expandedImage.alt=image.alt;
-   const width=Number(image.getAttribute('width'))||image.naturalWidth,height=Number(image.getAttribute('height'))||image.naturalHeight;
-   aspect=width>0&&height>0?width/height:0;
-   syncChrome();
-  }
-  prevBtn?.addEventListener('click',()=>stepGallery(-1));
-  nextBtn?.addEventListener('click',()=>stepGallery(1));
-  fitBtn.addEventListener('click',fit);
-  zoomOutBtn?.addEventListener('click',zoomOut);
-  zoomBtn.addEventListener('click',zoomIn);
-  expandedImage.addEventListener('load',()=>{if(dialog.open&&fits)fit();});
-  window.addEventListener('resize',()=>{if(dialog.open&&fits)fit();});
-  closeBtn.addEventListener('click',()=>dialog.close());
-  dialog.addEventListener('click',event=>{
-   if(event.target!==dialog)return;
-   const box=dialog.getBoundingClientRect();
-   if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)dialog.close();
-  });
-  dialog.addEventListener('close',()=>{
-   if(dialog.open)return;
-   const previous=opener;opener=null;
-   if(document.querySelector('dialog.reader-dialog[open]'))return;
-   document.body.classList.remove('reader-modal-open');
-   if(previous?.isConnected)previous.focus({preventScroll:true});
-  });
-  document.body.appendChild(dialog);
-  return {dialog,fit,zoomIn,zoomOut,stepGallery,isFitted:()=>fits,syncChrome,load};
- }
-
- function activate(event){
-  if(event.defaultPrevented||event.button>0||event.altKey||event.ctrlKey||event.metaKey||event.shiftKey)return;
-  const target=event.target,figure=target?.closest?.(figureSelector);
-  if(!figure)return;
-  const link=target.closest('a');
-  if(link&&(!figure.contains(link)||!link.matches(svgLink)))return;
-  const image=link?link.querySelector('img'):target.closest('img');
-  if(!image||image.closest(figureSelector)!==figure)return;
-  view??=createView();
-  if(!view||view.dialog.open)return;
-  view.load(image,figure);
-  try{view.dialog.showModal();}catch{return;}
-  opener=link||image;
-  event.preventDefault();
-  document.body.classList.add('reader-modal-open');
-  view.fit();
- }
- document.addEventListener('click',activate);
- document.addEventListener('keydown',event=>{
-  if(view?.dialog.open&&!event.altKey&&!event.ctrlKey&&!event.metaKey){
-   if(event.key==='+'||event.key==='='){event.preventDefault();view.zoomIn();return;}
-   if(event.key==='-'||event.key==='_'){event.preventDefault();view.zoomOut();return;}
-   if(event.key==='0'){event.preventDefault();view.fit();return;}
-   if(event.key==='['||(event.key==='ArrowLeft'&&view.isFitted())){event.preventDefault();view.stepGallery(-1);return;}
-   if(event.key===']'||(event.key==='ArrowRight'&&view.isFitted())){event.preventDefault();view.stepGallery(1);return;}
-  }
-  if(event.repeat||(event.key!=='Enter'&&event.key!==' '))return;
-  if(event.target?.matches?.(figureSelector+' img[role="button"]')&&!event.target.closest('a'))activate(event);
- });
-
- function enhanceOpeners(){
-  if(typeof HTMLDialogElement!=='function'||typeof HTMLDialogElement.prototype.showModal!=='function')return;
-  const en=isEn();
-  for(const image of document.querySelectorAll(figureSelector+' img')){
-   const link=image.closest('a');
-   if(link&&!link.matches(svgLink))continue;
-   const trigger=link||image;
-   trigger.setAttribute('aria-haspopup','dialog');
-   image.style.cursor='zoom-in';
-   if(!link){
-    image.tabIndex=0;
-    image.setAttribute('role','button');
-    const rawAlt=image.alt||'';
-    const enLbl=(en&&/[\u4e00-\u9fff]/.test(rawAlt))?(((image.currentSrc||image.src||'').match(/([^/]+)\.svg/)?.[1]||'Diagram').replace(/[-_]+/g,' ')):rawAlt;
-    image.setAttribute('aria-label',(en?'Zoom: ':'放大：')+enLbl);
-   }
-  }
-  if(view)view.syncChrome();
- }
- if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',enhanceOpeners,{once:true});
- else enhanceOpeners();
- window.addEventListener('infra-ready',enhanceOpeners);
- if(typeof MutationObserver==='function'&&document.documentElement?.nodeType===1){
-  new MutationObserver(()=>enhanceOpeners()).observe(document.documentElement,{attributes:true,attributeFilter:['data-infra-lang']});
- }
-})();
-</script><template id="reader-full-runtime"><script defer src="runtime-01.js?v=31925940d087"></script><script defer src="runtime-02.js?v=d5f3f7142188"></script><script defer src="runtime-03.js?v=353d3880e884"></script><script defer src="runtime-04.js?v=865ac2fc0a5f"></script><script defer src="runtime-05.js?v=2d5718afbcb4"></script><script defer src="runtime-06.js?v=8dc3f9d3323d"></script><script defer src="reading-comfort.js?v=38245cac022e"></script><script defer src="site-search.js?v=5db4ac3dc794"></script><script defer src="app.js?v=8e020ecb93c1"></script></template><script defer src="/reader-assets/reader-bootstrap.50eeb070e583.js"></script>
+<link rel="stylesheet" href="style.css?v=7d1ab4ecb8a4"><link rel="stylesheet" href="course.css?v=e858fd427e97"><link rel="stylesheet" href="curriculum.css?v=54b7991cc99e"><link rel="stylesheet" href="reading-comfort.css?v=e0030a9450fc"><script data-early-reader-figures>(()=>{try{const r=document.documentElement;if(r?.nodeType===1){const ls=typeof localStorage==='object'&&localStorage,loc=typeof location==='object'&&location;if(ls&&ls.getItem('cloudinfra-dark')==='true')r.classList.add('dark');const q=loc?loc.search||'':'',p=loc?loc.pathname||'':'',en=/(?:^|[?&])lang=en(?:&|$)/.test(q)||(!/(?:^|[?&])lang=zh(?:&|$)/.test(q)&&!!ls&&ls.getItem('infraguide-lang')==='en');if(en){r.dataset.infraLang='en';r.lang='en';}if(/\/(?:article|track|module)\//.test(p)&&ls){const pf=JSON.parse(ls.getItem('infraguide-reading')||'null');if(pf?.large===true)r.classList.add('reading-large');if(pf?.focus===true)r.classList.add('reading-focus');}const cl=p.replace(/^\/infra-guide(?=\/)/,'')||'/',ha=cl==='/'&&!!ls&&['cloudinfra-progress','infraguide-reading-position','infraguide-course-progress','cloudinfra-checks','infraguide-bookmarks','infraguide-notes','infraguide-quiz'].some(k=>{const v=ls.getItem(k);return!!v&&v!=='{}'&&v!=='null';});if(en||(cl!=='/'&&cl!=='/about/'&&cl!=='/start/')||ha){r.classList.add('infra-hydrating');setTimeout(()=>r.classList.remove('infra-hydrating'),1100);}}}catch{}const FS='#main .training-figure',SL='a[href*=".svg"]:not([download])',sa=(e,k,v)=>e?.setAttribute(k,v),on=(e,t,f,o)=>e?.addEventListener(t,f,o),hasCjk=s=>/[\u4e00-\u9fff]/.test(s||'');let view,opener;function isEn(){try{const d=document.documentElement?.dataset?.infraLang;if(d==='en'||d==='zh')return d==='en';if(typeof location==='object'&&/(?:^|[?&])lang=en(?:&|$)/.test(location.search||''))return true;return typeof localStorage==='object'&&localStorage.getItem('infraguide-lang')==='en';}catch{return false;}}function cV(){const dlg=document.createElement('dialog');if(typeof dlg.showModal!=='function')return;dlg.className='reader-dialog reader-figure-dialog';sa(dlg,'aria-labelledby','reader-figure-title');dlg.innerHTML='<div class="reader-dialog-head"><h2 id="reader-figure-title"></h2><div class="reader-zoom-controls"><button type="button" data-reader-prev hidden></button><button type="button" data-reader-next hidden></button><button type="button" data-reader-fit></button><button type="button" data-reader-zoom-out></button><button type="button" data-reader-zoom></button><a data-reader-dl download></a><button type="button" data-reader-close></button></div></div><p class="reader-pan-hint"></p><div class="reader-image-stage" tabindex="0"><img alt=""></div><p class="reader-image-caption"></p>';const q=s=>dlg.querySelector(s),st=q('.reader-image-stage'),im=st.querySelector('img'),cap=q('.reader-image-caption'),pB=q('[data-reader-prev]'),nB=q('[data-reader-next]'),dL=q('[data-reader-dl]'),fB=q('[data-reader-fit]'),oB=q('[data-reader-zoom-out]'),zB=q('[data-reader-zoom]'),cB=q('[data-reader-close]');let sc=1,fits=true,asp=0,li=null,lf=null;const gL=()=>{const a=[...(document.querySelectorAll(FS+' img')||[])],v=a.filter(x=>!x.closest?.('details:not([open]),[hidden]'));if(li&&!v.includes(li))v.push(li);return v.length?v:a;};const hS=x=>{const w=((x?.currentSrc||x?.src||'').match(/([^/]+)\.svg/)?.[1]||'').replace(/[-_]+/g,' ').trim();return w?w.replace(/\b([a-z0-9]+)/gi,m=>/^(cpu|gpu|tpu|npu|kv|mla|cpo|ocs|wal|lsm|ebpf|cilium|rdma|roce|nvme|pcie|numa|cxl|hbm|oom|tlb|cfs|rpc|slo|sre|rag|mcp|gui|rl|ppo|dpo|grpo|ddp|fsdp|tp|pp|io|acl|cas|dns|tcp|tls|vpc|k8s|csi|cni|hpa)$/i.test(m)?m.toUpperCase():m[0].toUpperCase()+m.slice(1)):'';};const eC=(x,fg)=>{const h2=fg?.closest?.('.article-section')?.querySelector?.('h2')?.textContent?.trim()||'',cs=h2&&!hasCjk(h2)?h2.replace(/^(\d{2})(?=\S)/,'$1 · '):'',sm=hS(x),h1=document.querySelector?.('.article h1')?.textContent?.trim()||'',ch=h1&&!hasCjk(h1)?h1:'';return sm&&cs?'Figure · '+sm+' — '+cs:sm&&ch?'Figure · '+sm+' ('+ch+')':'Figure · '+(sm||cs||ch||'Systems Architecture');};function sT(){const t=q('#reader-figure-title');if(!t)return;const l=gL(),i=li?l.indexOf(li):-1,m=l.length>1&&i>=0;t.textContent=(isEn()?'Architecture Diagram':'图解')+(m?' ('+(i+1)+' / '+l.length+')':'')+(fits?'':' · '+Math.round(sc*100)+'%');}function fit(){fits=true;sc=1;const f=getComputedStyle(st),lim=parseFloat(f.maxHeight)-parseFloat(f.borderTopWidth)-parseFloat(f.borderBottomWidth)-parseFloat(f.paddingTop)-parseFloat(f.paddingBottom),rt=asp||im.naturalWidth/im.naturalHeight,w=Number.isFinite(lim)&&Number.isFinite(rt)&&rt>0?Math.min(st.clientWidth,Math.max(1,lim)*rt):st.clientWidth;im.style.width=w+'px';im.style.maxWidth='100%';im.style.maxHeight=Number.isFinite(lim)?Math.max(1,lim)+'px':'none';im.style.margin='0 auto';st.scrollTo({top:0,left:0,behavior:'instant'});sT();}function zI(){const f=Math.max(1.5*im.getBoundingClientRect().width/st.clientWidth,960/st.clientWidth);sc=Math.min(fits?f:sc+0.5,4);fits=false;im.style.maxWidth=im.style.maxHeight='none';im.style.margin='0';im.style.width=sc*100+'%';sT();}function zO(){if(fits)return;if(sc<=1.35){fit();return;}sc=Math.max(1,sc-0.5);im.style.width=sc*100+'%';sT();}function sC(){const en=isEn(),l=gL(),i=li?l.indexOf(li):-1,m=l.length>1&&i>=0,hn=q('.reader-pan-hint');sT();if(hn)hn.textContent=en?(m?'Scroll to pan when zoomed · Keys: [ / ] switch · + / − / 0 / Esc':'Scroll to pan when zoomed · Keys: + / − / 0 / Esc'):(m?'放大后可滑动 · 快捷键：[ / ] 换图 · + / − / 0 / Esc':'放大后可横向和纵向滑动 · 快捷键：+ / − / 0 / Esc');if(pB){pB.hidden=!m;pB.textContent=en?'‹ Prev':'‹ 上一幅';sa(pB,'aria-label',en?'Previous diagram':'上一幅图解');sa(pB,'title',en?'Previous figure ([)':'上一幅 ([)');}if(nB){nB.hidden=!m;nB.textContent=en?'Next ›':'下一幅 ›';sa(nB,'aria-label',en?'Next diagram':'下一幅图解');sa(nB,'title',en?'Next figure (])':'下一幅 (])');}fB.textContent=en?'Fit Window':'适合窗口';sa(fB,'title',en?'Shortcut: 0':'快捷键：0');if(oB){oB.textContent=en?'Zoom −':'缩小 −';sa(oB,'aria-label',en?'Zoom out diagram':'缩小图解');sa(oB,'title',en?'Shortcut: -':'快捷键：-');}zB.textContent=en?'Zoom +':'放大 +';sa(zB,'aria-label',en?'Zoom in diagram':'放大图解');sa(zB,'title',en?'Shortcut: +':'快捷键：+');if(dL){sa(dL,'href',li?.currentSrc||li?.src||'');dL.textContent=en?'SVG ↓':'下载 SVG ↓';sa(dL,'aria-label',en?'Download high-res SVG diagram':'下载高清矢量 SVG 图解');sa(dL,'title',en?'Download SVG (D)':'下载矢量图 (D)');}cB.textContent=en?'Close ×':'关闭 ×';sa(cB,'aria-label',en?'Close diagram':'关闭图解');sa(st,'aria-label',en?'Architecture diagram, scrollable':'图解，可滚动查看');if(li&&lf){const rc=lf.querySelector('figcaption')?.childNodes[0]?.textContent.trim()||li.alt,ct=en&&hasCjk(rc)?eC(li,lf):rc;cap.textContent=ct;im.alt=en&&hasCjk(li.alt)?(ct||eC(li,lf)):li.alt;}}function sG(d){const l=gL();if(l.length<2||!li)return;const i=l.indexOf(li);if(i<0)return;const ni=l[(i+d+l.length)%l.length],nf=ni?.closest?.(FS);if(!ni||!nf)return;const nl=ni.closest?.('a');opener=nl&&nf.contains?.(nl)&&nl.matches?.(SL)?nl:ni;ld(ni,nf);fit();}function ld(x,fg){li=x;lf=fg;im.src=x.currentSrc||x.src;im.alt=x.alt;const w=Number(x.getAttribute('width'))||x.naturalWidth,h=Number(x.getAttribute('height'))||x.naturalHeight;asp=w>0&&h>0?w/h:0;sC();}on(pB,'click',()=>sG(-1));on(nB,'click',()=>sG(1));on(fB,'click',fit);on(oB,'click',zO);on(zB,'click',zI);on(im,'load',()=>{if(dlg.open&&fits)fit();});on(window,'resize',()=>{if(dlg.open&&fits)fit();});on(cB,'click',()=>dlg.close());on(dlg,'click',e=>{if(e.target!==dlg)return;const b=dlg.getBoundingClientRect();if(e.clientX<b.left||e.clientX>b.right||e.clientY<b.top||e.clientY>b.bottom)dlg.close();});on(dlg,'close',()=>{if(dlg.open)return;const pv=opener;opener=null;if(document.querySelector('dialog.reader-dialog[open]'))return;document.body.classList.remove('reader-modal-open');if(pv?.isConnected)pv.focus({preventScroll:true});});document.body.appendChild(dlg);return{dialog:dlg,fit,zI,zO,sG,dl:()=>dL?.click?.(),ok:()=>fits,sC,ld};}function act(e){if(e.defaultPrevented||e.button>0||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;const t=e.target,fg=t?.closest?.(FS);if(!fg)return;const lk=t.closest('a');if(lk&&(!fg.contains(lk)||!lk.matches(SL)))return;const x=lk?lk.querySelector('img'):t.closest('img');if(!x||x.closest(FS)!==fg)return;view??=cV();if(!view||view.dialog.open)return;view.ld(x,fg);try{view.dialog.showModal();}catch{return;}opener=lk||x;e.preventDefault();document.body.classList.add('reader-modal-open');view.fit();}on(document,'click',act);on(document,'keydown',e=>{if(view?.dialog.open&&!e.altKey&&!e.ctrlKey&&!e.metaKey){if(e.key==='+'||e.key==='='){e.preventDefault();view.zI();return;}if(e.key==='-'||e.key==='_'){e.preventDefault();view.zO();return;}if(e.key==='0'){e.preventDefault();view.fit();return;}if(e.key==='d'||e.key==='D'){e.preventDefault();view.dl();return;}if(e.key==='['||(e.key==='ArrowLeft'&&view.ok())){e.preventDefault();view.sG(-1);return;}if(e.key===']'||(e.key==='ArrowRight'&&view.ok())){e.preventDefault();view.sG(1);return;}}if(e.repeat||(e.key!=='Enter'&&e.key!==' '))return;if(e.target?.matches?.(FS+' img[role="button"]')&&!e.target.closest('a'))act(e);});function eO(){if(typeof HTMLDialogElement!=='function'||typeof HTMLDialogElement.prototype.showModal!=='function')return;const en=isEn();for(const x of document.querySelectorAll(FS+' img')){const lk=x.closest('a');if(lk&&!lk.matches(SL))continue;sa(lk||x,'aria-haspopup','dialog');x.style.cursor='zoom-in';if(!lk){x.tabIndex=0;sa(x,'role','button');const ra=x.alt||'',lb=en&&hasCjk(ra)?(((x.currentSrc||x.src||'').match(/([^/]+)\.svg/)?.[1]||'Diagram').replace(/[-_]+/g,' ')):ra;sa(x,'aria-label',(en?'Zoom: ':'放大：')+lb);}}if(view)view.sC();}if(document.readyState==='loading')on(document,'DOMContentLoaded',eO,{once:true});else eO();on(window,'infra-ready',eO);if(typeof MutationObserver==='function'&&document.documentElement?.nodeType===1)new MutationObserver(()=>eO()).observe(document.documentElement,{attributes:true,attributeFilter:['data-infra-lang']});})();
+</script><template id="reader-full-runtime"><script defer src="runtime-01.js?v=31925940d087"></script><script defer src="runtime-02.js?v=d5f3f7142188"></script><script defer src="runtime-03.js?v=353d3880e884"></script><script defer src="runtime-04.js?v=865ac2fc0a5f"></script><script defer src="runtime-05.js?v=2d5718afbcb4"></script><script defer src="runtime-06.js?v=d033e87a9e3d"></script><script defer src="reading-comfort.js?v=546e88cd0362"></script><script defer src="site-search.js?v=5db4ac3dc794"></script><script defer src="app.js?v=8e020ecb93c1"></script></template><script defer src="/reader-assets/reader-bootstrap.324dcfb128a4.js"></script>
 
 
 <link rel="stylesheet" href="learning-connections.css?v=b5ba8b50851f">
@@ -240,7 +23,7 @@
  .static-mobile-nav a+a{border-top:1px solid var(--line)}
 }
 </style></noscript>
-<link rel="canonical" href="https://captaingreenskin.github.io/infra-guide/article/subagent-browser-harness/"><meta property="og:type" content="article"><meta property="og:site_name" content="InfraAtlas"><meta property="og:locale" content="zh_CN"><meta property="og:title" content="多智能体窄契约编排与浏览器沙箱：工作树双空回收与带外事实核验 · InfraAtlas"><meta property="og:description" content="剖析全历史复刻的 47.22 倍词元膨胀灾难，构建窄契约任务简报、反应式唤醒信箱、Git 工作树双空回收守卫、单向分仓浏览器沙箱与 BROWSER_HOST_FACTS 带外事实核验体系。"><meta property="og:url" content="https://captaingreenskin.github.io/infra-guide/article/subagent-browser-harness/"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"多智能体窄契约编排与浏览器沙箱：工作树双空回收与带外事实核验","description":"剖析全历史复刻的 47.22 倍词元膨胀灾难，构建窄契约任务简报、反应式唤醒信箱、Git 工作树双空回收守卫、单向分仓浏览器沙箱与 BROWSER_HOST_FACTS 带外事实核验体系。","inLanguage":"zh-CN","url":"https://captaingreenskin.github.io/infra-guide/article/subagent-browser-harness/","mainEntityOfPage":"https://captaingreenskin.github.io/infra-guide/article/subagent-browser-harness/","dateModified":"2026-12-02","author":{"@type":"Organization","name":"InfraAtlas"},"isAccessibleForFree":true}</script><link rel="preload" as="script" href="/chapter-packs/subagent-browser-harness.js?v=605aee59cddf"><link rel="preload" as="script" href="/chapter-calculators.js?v=780e98b9d072"></head>
+<link rel="canonical" href="https://captaingreenskin.github.io/infra-guide/article/subagent-browser-harness/"><meta property="og:type" content="article"><meta property="og:site_name" content="InfraAtlas"><meta property="og:locale" content="zh_CN"><meta property="og:title" content="多智能体窄契约编排与浏览器沙箱：工作树双空回收与带外事实核验 · InfraAtlas"><meta property="og:description" content="剖析全历史复刻的 47.22 倍词元膨胀灾难，构建窄契约任务简报、反应式唤醒信箱、Git 工作树双空回收守卫、单向分仓浏览器沙箱与 BROWSER_HOST_FACTS 带外事实核验体系。"><meta property="og:url" content="https://captaingreenskin.github.io/infra-guide/article/subagent-browser-harness/"><meta name="twitter:card" content="summary"><script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"多智能体窄契约编排与浏览器沙箱：工作树双空回收与带外事实核验","description":"剖析全历史复刻的 47.22 倍词元膨胀灾难，构建窄契约任务简报、反应式唤醒信箱、Git 工作树双空回收守卫、单向分仓浏览器沙箱与 BROWSER_HOST_FACTS 带外事实核验体系。","inLanguage":"zh-CN","url":"https://captaingreenskin.github.io/infra-guide/article/subagent-browser-harness/","mainEntityOfPage":"https://captaingreenskin.github.io/infra-guide/article/subagent-browser-harness/","dateModified":"2026-12-02","author":{"@type":"Organization","name":"InfraAtlas"},"isAccessibleForFree":true}</script><link rel="preload" as="script" href="/chapter-packs/subagent-browser-harness.js?v=ac6876fe62dd"><link rel="preload" as="script" href="/chapter-calculators.js?v=886bfccc903e"></head>
 <body>
 <a class="skip" href="/article/subagent-browser-harness/#main">跳到主要内容</a>
 <header class="header"><div class="header-inner">
@@ -248,7 +31,7 @@
 <nav class="top-nav" aria-label="主导航" data-six-pillar-nav="1"><a href="/outline/">全栈大纲</a><a href="/article/gpu-execution/" data-pillar-nav="hardware">01 硬件体系</a><a href="/article/linux-resource/" data-pillar-nav="systems">02 系统内核</a><a href="/article/database-index-locks/" data-pillar-nav="data">03 数据·AI Data</a><a href="/track/cloud/" data-pillar-nav="cloud">04 云原生</a><a class="ai-nav" href="/track/ai/" data-pillar-nav="ai">05 大模型系统</a><a href="/track/agent/" data-pillar-nav="agent">06 智能体系统</a><a href="/courses/">剧场</a><a href="/labs/">实验</a><a href="/interview/">面试</a></nav>
 <div class="header-actions"><div class="infra-lang-switch" role="group" aria-label="Language Switch / 语言切换"><button type="button" class="infra-lang-btn is-active" data-set-lang="zh" aria-pressed="true">中文</button><button type="button" class="infra-lang-btn" data-set-lang="en" aria-pressed="false">EN</button></div><button id="search-open" class="search-open" aria-label="搜索知识库"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>搜索文档</span><kbd>⌘ K</kbd></button><button id="theme" class="icon-btn" aria-label="切换深色模式"><svg viewBox="0 0 24 24"><path d="M20 15.6A8.5 8.5 0 0 1 8.4 4 8.5 8.5 0 1 0 20 15.6Z"/></svg></button><a class="github-link" href="https://github.com/CaptainGreenskin/infra-guide" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 查看公开源码">GitHub <span aria-hidden="true">↗</span></a><button id="mobile-menu" class="icon-btn mobile-only" aria-label="打开导航" aria-expanded="false">☰</button></div>
 </div><noscript><details class="static-mobile-nav"><summary>导航</summary><nav aria-label="主导航"><a href="/outline/">全栈大纲</a><a href="/article/gpu-execution/" data-pillar-nav="hardware">01 硬件体系</a><a href="/article/linux-resource/" data-pillar-nav="systems">02 系统内核</a><a href="/article/database-index-locks/" data-pillar-nav="data">03 数据·AI Data</a><a href="/track/cloud/" data-pillar-nav="cloud">04 云原生</a><a class="ai-nav" href="/track/ai/" data-pillar-nav="ai">05 大模型系统</a><a href="/track/agent/" data-pillar-nav="agent">06 智能体系统</a><a href="/courses/">剧场</a><a href="/labs/">实验</a><a href="/interview/">面试</a></nav></details></noscript></header>
-<noscript><p class="container evidence-note">正文与目录可直接阅读；计算器、搜索和本地阅读记录需要启用JavaScript。</p></noscript><!-- APP_START --><div id="app" data-static-path="/article/subagent-browser-harness/" data-static-version="f453801e5766ff06a3b98512e409f21edff3dccbda3a8e35358e2625919b59da" data-static-article="subagent-browser-harness"><main class="doc-layout" id="main" tabindex="-1"><aside class="sidebar" aria-label="章节导航"><a class="side-home" href="/outline/">← 全站大纲</a>
+<noscript><p class="container evidence-note">正文与目录可直接阅读；计算器、搜索和本地阅读记录需要启用JavaScript。</p></noscript><!-- APP_START --><div id="app" data-static-path="/article/subagent-browser-harness/" data-static-version="48dc81cdba547b4b998c3cfb73951930df3f36faff52de712e60b427bd8d90ed" data-static-article="subagent-browser-harness"><main class="doc-layout" id="main" tabindex="-1"><aside class="sidebar" aria-label="章节导航"><a class="side-home" href="/outline/">← 全站大纲</a>
   <div class="side-heading"><span>Agent Infra · 目录</span><span>15 章 + 1 实战</span></div><details data-directory-module="agent" open><summary><a href="/article/agent-runtime/" ><span>G</span>Agent 运行时与 Kairo 实践</a></summary><div class="side-links"><section class="directory-group side-directory-group" data-directory-group="agent-runtime" aria-label="任务与工具"><h3 class="side-group">任务与工具</h3><div class="directory-group-items"><a href="/article/agent-runtime/" title="Agent Infra在解决什么：从模型提议到任务完成" >G1 Agent 组成与执行循环</a><a href="/article/mcp-protocol/" title="MCP协议与真实SDK：发现、调用、进度与取消" >G1.1 MCP 工具协议与 SDK</a><a href="/article/agent-security/" title="Agent的权限边界：谁授权，在哪里拦截，怎样限制效果" >G2 Agent 身份与权限</a><a href="/article/agent-sandbox/" title="Agent 沙箱：隔离、资源与生命周期" >G3 沙箱与执行隔离</a></div></section><section class="directory-group side-directory-group" data-directory-group="agent-recovery" aria-label="状态、恢复与验收"><h3 class="side-group">状态、恢复与验收</h3><div class="directory-group-items"><a href="/article/agent-recovery/" title="工具已经执行，任务却没完成：持久化、幂等与崩溃恢复" >G4 持久状态、幂等与恢复</a><a href="/article/agent-memory/" title="上下文、运行状态与长期记忆：三种信息不要混存" >G5 上下文、状态与长期记忆</a><a href="/article/agent-evaluation/" title="Agent怎样验收：任务结果、执行轨迹、拒绝行为与成本" >G6 任务评估与产物验收</a></div></section><section class="directory-group side-directory-group" data-directory-group="durable-workflows" aria-label="工作流、检索与观测"><h3 class="side-group">工作流、检索与观测</h3><div class="directory-group-items"><a href="/article/durable-workflows/" title="持久工作流：事件重放、接管与提交" >G7 持久工作流与接管</a><a href="/article/agent-retrieval/" title="检索与上下文：让答案有可验证的证据" >G8 检索、证据与上下文</a><a href="/article/agent-observability/" title="Agent 观测：任务、重试与成本归因" >G9 任务追踪与成本归因</a></div></section><section class="directory-group side-directory-group" data-directory-group="kairo-practice" aria-label="Kairo 接入"><h3 class="side-group">Kairo 接入</h3><div class="directory-group-items"><a href="/article/kairo-practice/" title="Kairo 接入验收：任务、权限与结果证据" >G10 Kairo 接入与综合验收</a><a href="/article/tool-gateway-discovery/" title="大规模工具动态发现与执行网关：双元工具保缓存与读写并发栅栏" >G11 工具动态发现双网关与读写栅栏</a><a href="/article/context-cache-compaction/" title="上下文前缀缓存与成对分阶段压缩：三温区排布与超长输出落盘" >G12 上下文前缀缓存与成对压缩机制</a><a href="/article/subagent-browser-harness/" title="多智能体窄契约编排与浏览器沙箱：工作树双空回收与带外事实核验" class="current" aria-current="page">G13 多智能体窄契约与浏览器沙箱</a><a href="/article/multimodal-computer-use-cascades/" title="多模态计算机操控与模型级联路由：GUI 视觉坐标锚定、确定性轨迹回放与置信度成本级联" >G14 多模态 GUI 操控与验证器模型级联</a></div></section></div></details><details data-directory-module="practice" ><summary><a href="/article/production-readiness/" ><span>S</span>综合设计与工程实战</a></summary><div class="side-links"><a href="/article/production-readiness/" title="综合设计评审：让Cloud、AI与Agent形成一条可验收链路" >S3 跨领域系统设计实战</a></div></details>
   <div class="side-progress"><div><span>本主题阅读进度</span><b>0 / 16</b></div>
    <div class="progress-bar"><span style="width:0%"></span></div><span>仅保存在当前浏览器</span></div></aside>

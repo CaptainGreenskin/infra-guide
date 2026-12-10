@@ -1,0 +1,3368 @@
+{
+  "reviewed_on": "2026-12-09",
+  "base_source_commit": "5f41129b8cd7e4e707ea138381a808b7fd41143a",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE106_DIRECT_SVG_CANVAS_DRAG_STUDY_NOTE_LOGGING_AND_RUNTIME_SLIM_2026-12-09.json": "5b6078c3bffd1e96c158be50a330184f3ddeb48546d7e1bca8ba4858a81aac12"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "68abec6b43dbe424a268cc4209fffd310b5983484830a75a3f2722032bb9b781",
+      "reviewed_sha256": "3ca5780367da52a0816b80db061e6c16398cdf1b1d72dd2a67242ba344a5800d",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "9eace2dc0c76e1dd561c4fb6e9e7df97cc50681f1c0f838003859a6dfdf04cc9",
+      "reviewed_sha256": "774200979d08e5e59a960d63b957eb6f9d62c3e0ec9fe9457e66d85eef223dcd",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "243e1031cb1ec1276f413985c4e0e86796afab9884ff7e0dd7610c549e0f36a6",
+      "reviewed_sha256": "3795b061c8f8ec6644bfad7c5962f66ae7fc73d7ebcaeb10136ddd01af299930",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "b61f345270bed01f6a04072c48040d863eb30045d8f3f8bfa0b11f5df6d68520",
+      "reviewed_sha256": "ce9f3e5c57db2e13c832cfdea4cab2a6c06888bffe56e2555a332586bf4e316d",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "ef940b508a453ae5a7cd96880832a99015a96e953374bcf4c88c28b4bb7c5c1d",
+      "reviewed_sha256": "9d9adec6d8b06cce81cf43a9682f5b4f762b29f248c9b4a08e97a80495a979d0",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "6885df7c3c9664f913924ebfc85ffe8a945d53968fb6d5733d32c77971fe27d6",
+      "reviewed_sha256": "55a708767897a3d86d678b88dc2137cf059746174164cb8cb2a630ace2170ab9",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "4a5e48ea8f2d5eede2036f0df0e5fc37dd8fc6ce4355f9cd5202fcfdf9f1b599",
+      "reviewed_sha256": "a79513596c53452c48c182c0fd06be38616ac033e7c285219aa94779ad27ae66",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "7d89476dddbf5b7e7f843bff40fa8f8feccda94bb5f6e27ba9a4e3aff0289909",
+      "reviewed_sha256": "6896ec327bc9e1acea1dcbaac3a4f02078e5b7939fe7eb83028290ca3cd8a2c3",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "68867961e013445676e255303faef6f56e44300d94017cba090432280ac9884f",
+      "reviewed_sha256": "dc350d4d75cccb6a37d4d00483aeec21c6f93a8f335da576c77b41ea3051b544",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "37c1cfcb6d93ca9aec89c19f470fcf515da3ecb95ef634fdad35cfd1c8e9cf2f",
+      "reviewed_sha256": "62430bf862d62ba5e15c3dc33fdd80a059afbd14be128ae785b2ab6119d2c9ab",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "c4878f4bc8fee5883ac2d75cac8ff3881e44294a9f601e7189aef3d586529f53",
+      "reviewed_sha256": "93726c09cf1db3fb937c7fdedced9f2768d05015e675367601ba398343d6c4a5",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "ca2fb82c51270e0d9c4468c2e945d602e5712ce8b992ba57a6b4c58dadd225b2",
+      "reviewed_sha256": "2b85556a1581b9c0c71fe24591a29ddf9e3f8648f4e1cd8ee14c549bfa2bc888",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "42e8478a4c4027e7b7073773f05f55cc606d08ebb67d9b2ac279e7c2711e1106",
+      "reviewed_sha256": "a4c8a3a8c5aa15850340c6b80a46f5795c7b228407c673a3f5ed9b7ba703544a",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "aaa59c4197202a1a455436f5e98460bcaae473f8fb8b1876bd8044faa69ef3c3",
+      "reviewed_sha256": "01c627d246968667ae7273b96d8383ebe963a609af95bd704d28b82022ba91fc",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "90318ba348520cbc9170082a95649fbc8463b815727400826bc3d9b1f334759d",
+      "reviewed_sha256": "005482be0ce349b15044a6f233e2ebcd9c57eddd9e953e99e23a71f7f337dd20",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "a8b1721626325473c81a8513865eeefb6c9bd58eaa184b576e2d6eda48c998e1",
+      "reviewed_sha256": "1ab47b7ce0d8dd0fb02d05802a640ee8b91ce574f99fe04d854740fa6133f82e",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "b34b8876025f1e588014c6dc1fbbba54813ba13a5503ce2ca0fd3d8351d183e5",
+      "reviewed_sha256": "d412ce1114ac531c731b93b83f34ddface0854fab85c47ede7a52a8555e83bd2",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "3658dc857a051b30f2e7f71a4fe486a08cb6fd269fc5622d6458b3e5c4a06ae8",
+      "reviewed_sha256": "ae7e491fe6e17b3675988371e4de92c55ca72d4b5e6f76d6a646a9de71bf1f1f",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/cilium-ebpf-cell-architecture/index.html": {
+      "previous_sha256": "0dd28543dbc1826751f578e9b58b2f613854ea6b97e0b45bd1110bbe941db5a7",
+      "reviewed_sha256": "72e96503c7ac17722041e34b308866537e1985600e328c669288cde46e88d8d2",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "7d7c5a42f47b82e3f300ed052f46662907627a228b69e5e6d70e1c45e9e9e4c9",
+      "reviewed_sha256": "c0ce09017ecd7e3779b99e873867e59a0b47d6f13687a24683fdde9a18cb4318",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "ddc93e7e8d76a37973660ab4617cf757060664c063a6fdc3d80384482533c445",
+      "reviewed_sha256": "0d7c1cde36e43d7a7769bcf16cab0c328760b5123ab82743042f20820dc808a3",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "eed8cc38a09a28889b099f21ba2131703ef53d11ddf8ae07d0f5b58243cccdb0",
+      "reviewed_sha256": "4baafebbcdc28afbdec760cdfdd0fb3491b464ddf6f63600b6a8ee17f5e1cad9",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "2d1fa1c1006fd139eb166dd6b67ae8f92a8054c7439d1310f775bdf1cf95b1a7",
+      "reviewed_sha256": "7ee6c1653290332261235ce5acefe0189de5949e377aecb23777c69f20b910b1",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "aaf4b8c1f9463f83734a3e88447e2f5753f072056b94978d015ef683d4ee77c6",
+      "reviewed_sha256": "047f5b05b5330820f9c3777aad7fb834f710a479b8ba9d0ff1fc10d3287df3ee",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "a4c9ea0935b5a9e2b248fc67b754475d9d7cc13c5a802cb3813fc913b45aec3c",
+      "reviewed_sha256": "f954307c789632e735082965aef7104b851dbe9d33dc54a783ed1a89432d3572",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "11399d725b87f52b336530b762d286e86f63dd5585991039a7a81e52bb01d225",
+      "reviewed_sha256": "95bd54dc14fce3be6d37c8f2f2588c8fa932e1febf4cd081cbf36847ca2437eb",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "34dbe3831b2be34ed0e7267f39de881cdf0f9f3a5529607be496865f49fb54de",
+      "reviewed_sha256": "5253c372cb1ebb73ef61c16f0406dac4bb40b9ff3571503a9b4a4875b1a5fc0d",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/cpo-ocs-liquid-power/index.html": {
+      "previous_sha256": "ad02c362a1127502b059e4bb85c0a6c75d76c93689f4d526e55579063a83732d",
+      "reviewed_sha256": "9602d86bbbee02adfbf7e55fb5698876dde4485b61527d284fdf8455bc1436b0",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "eabe1211e4d2bf3fe9fe595789d3b8ff3681e7ee44d7303ad0c3b61d52d71654",
+      "reviewed_sha256": "0d4ea71432a7a165252d7940611d6743177d2652dfb2c08f3a6d79308b4be573",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "19aaf7da07e1ee228a1b8dbc0f3a215fd0214ecc1f2d155564fd9f2c1833d4a9",
+      "reviewed_sha256": "3fd2013f4db96c4c2089127c21c27697ac4cc8698612ff8e9e436df675a50b6b",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "325d986d8415a76c03b7208b815876a5ed2d7ea33d8b37b614ec83cc83f94866",
+      "reviewed_sha256": "f7d4187ae596709a60fa96d7ee00804afa8da3dbda04ada6b348822d6ce0263b",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "9ff88fd4c4123aa1febb296da29dd497e160f32943269f1e507834161a3b7e0e",
+      "reviewed_sha256": "b34658478f488b151cc595e8a6fa3684570be04c6ad7b9729488d6eb0ebbc9ab",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "7d794b6bd1da49b7136886e269ace7c4d3c0d596893d2d14112c8f22b974e82c",
+      "reviewed_sha256": "963330e65e4b441ea19539f98240d38ea9289302bb28145e284ff949d5aa636e",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "6c396d1cd9bae9b10fff7bd64e21e9e16ee2bca1691b3c95b05addc3bb304ec5",
+      "reviewed_sha256": "c446f1b5944d1069e6833fd0e6caca8bd2e2e2186ea23a2e470baaa730637051",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "70cca5ce003ad24285cd1a30834d0607cd2def424c7748a6f6e101462935eae9",
+      "reviewed_sha256": "ac8732447bb700b164047bfa9f009619d6cc282fa9b2f9a2390e700c3e5c53c8",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "d2f33dba35f1a6adff258a37681f9c53a4f1ed5e2faa239017b773f196b0a830",
+      "reviewed_sha256": "de02654dd7d2df5c5c8b72b2402dd264c6d38a770ab0728984aeb9216349aa53",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "571e3741fe74daa260aefea39f9005ff581c118c0635cbec74b527c434389e2f",
+      "reviewed_sha256": "72674f502531b70f0852d53f31756db1234badc0863b167efa8e69c5bcc16a58",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "19d7e91ac1cfac8e8be33fa7dba20e1c7338cd581a7eb8550b4160a2af280e71",
+      "reviewed_sha256": "2891826046f3416bb2b8afbe73366d1929657f71f5ae7f7d6d011617e7e0473c",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "ef7dd5f2c9f51bb0c554d320b6bb87e936f2e7fc3d93aebd67609eb280ebeb48",
+      "reviewed_sha256": "1b2bdfc4aefe733f12c1134ae895f6d07eecc0ee4170b18485916d19e0cb13b9",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "2e282cccca7f16e61d8496625b55494db5134b2027d002a9406416035db940df",
+      "reviewed_sha256": "bf16f807e81f179ef08cabb60ff5a1485d1189206e0bca4d57d93dcfa3776b58",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "16eb91854b5f84fc44a4ea11c957fdf2ee37c851c419c798f14dd9bd041d80e6",
+      "reviewed_sha256": "472cbaded6f93bfe97ab96670201457f6cd2ab68b6c1c558795ecdeb69f416d7",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "e461fa2675eef5922aa63257aad46d9be61db3a548ecb2278c0a92073a232c0b",
+      "reviewed_sha256": "c74a2265f44ef890a6e306e3aa17e096ac2b5cfe3127fadedd8c02d9b24f1c58",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "16494b99910f2912fcf9be3d2b05ae63523b8a475f70252b9eb50a79ffdd294c",
+      "reviewed_sha256": "a0e2bc3e2f0c16ae811843657b22c8e57c6d62a623aa7309f8011814adb3df88",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "a839981ec2d6ebd05dc8c8a432d3ff1fe8b954cbbb191d5b090ab46ab0879968",
+      "reviewed_sha256": "0d15a3ea92633e197dfb99abaebc5dbc39a6e4ac8a0b6970274a8f0026f55fe0",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "6f5935cbb3ebd6b43ff1025d1e8b48fb4cae403ca3b300ca2fa22f53e6cb72a0",
+      "reviewed_sha256": "494e027b9b3c7e878b18779a71d99d20a2c313ce659334e6aa3c5403af1939c4",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "a68c2e54e17efe206cdba7a1e6b9f957955398515fbb66132eb2d66e7ee0372e",
+      "reviewed_sha256": "9095b6569e7b62a387f68be4a941c6b526c64713cbfa4884f7bde09363f9d56d",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "09adeb711ac3011755a1b39b02cbe7ecf9bf95806e43cbb76a104aabcf0956f9",
+      "reviewed_sha256": "01d914d1c072b089c47c5b144d83771f637e803ac68271423acf7b8bcff8f952",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "8afcce00ee4eddbeed2dc25dd17a86e4c80a7baab8298e1e1288ce355bac84fc",
+      "reviewed_sha256": "3d32374c6106ea1bccf5df84c4c57a627ed7b49dd2416fd23b6044bd080128ff",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "3a93f0125860b319208eeb1b3ecdad4769524256ec1bc59e1077a8da1e3f77f5",
+      "reviewed_sha256": "63932390579d5eafb793bc53b06ab4188ad2278497f72634396ded6f531cd9c4",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "f48eb92d802ac0f9cd85c2a51ce2a5901c62f6d3716378444f99cc8a76bf8011",
+      "reviewed_sha256": "94329d0bf1cbde061bff3d79831890e1f5ea9a5e229934255a2a49189497828e",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "9c76061e76be874d95b147afe0e2063cf9ee64dcddd971f40d1e28553ace1285",
+      "reviewed_sha256": "9b8af2aeb4687952037df004979bcd8ccc94b682b07d369a197fec00921c55a0",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "6d4e62259a42d7b0bb57e69d63e040daa7da5c80f400daaf59748faaffc92ee0",
+      "reviewed_sha256": "5adcd43618adc9a8dc30869646cd51f844d5c48703396be59cafff28ee185a94",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "78c9dc07c06768d1880891fd0f036fd3c1b1c238c13b6278d79eb73f8ed00198",
+      "reviewed_sha256": "fe9d75a4d800af2b8ec49573c86fbd341e74937c80531e150d0a66ed8f183dae",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "24005902cb04f225684ce9250ea4db14094878ba9189a346710904fbf43f361d",
+      "reviewed_sha256": "ac0fad55d65284d5bd8d3b7475fa85e0305f9f829a0377742ef053e90988ce1a",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "41566a1c24e2f8c3bfaaf2be6d0fbc241fe98fe8ec3d8b2d061fc207e91e0566",
+      "reviewed_sha256": "f7a619e4a72b8f16bd5e339cf3d226ebfa49a20f1d079de8e263f2b3cff21b43",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "0d70508bce1e42fda6941f7bea315a86078675c6c85c65c85e764a5cee43cc0a",
+      "reviewed_sha256": "f0352ca317e340ca8180f1c4440d18d355377a4033ce1084cfb05ff16408d891",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "e850c54ce4dd7ef778a5c4e4c8fb349a625855677ed0c8b37b1551507d1fecf5",
+      "reviewed_sha256": "a43ce2f384d1dc1f082d1ff1fae5742b4b88ffc22ac1e0d87940ca0c6c7e0e95",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "17e2fc103b4c9da20b009aaa08b430ff4f501e37fcf450ecf4b577d38455887b",
+      "reviewed_sha256": "caf9fc618655fca195ee5cdd593ad13f4149bb5e9d94975181ea966a373e7e50",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "aa75744e43499ab74c08f2b4c898c23562ec9fc41fcdc4ad343251d5d8c625fa",
+      "reviewed_sha256": "1ec4e27c7d56d228dbe0b6311f372cc70fea9ed61c2e8c341c033a6d37752881",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "e15031baf909d3afacea945b7340458e800773c00def578179888c7f4f9404b3",
+      "reviewed_sha256": "fac6800743f6fc7d46ba730c41e79df8e223d67a809ce41a00febb89d9f09b6f",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "ef265823ef0e4805b4bbd2957b31c9e04f7762495b356935723680030e7becb6",
+      "reviewed_sha256": "76ad9d0f23d91458aba3fdde1c4abedba96c7ed76ba69975e4520ef994c703e9",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/mla-dualpipe-kv-pool/index.html": {
+      "previous_sha256": "ad3e334563cf337dbaa628091e91a1778f1142ff7d8492507ffb89687b489398",
+      "reviewed_sha256": "e14140ce3dfa791cbc94f52aa53dd522658ce29ddb777773dc24eb93d122c1b6",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "f699bfdad477ddb3ffeb17cf97d28d2b94055e4ece54dbef75cd87c2b5a87439",
+      "reviewed_sha256": "73989c31a9910534ab4f6185ac4145cba7197e4a9f721be2d5de4b080295db38",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "4c180fd0c0dbde76fdf4075ec9edaafb3cb2aea3ab9efcaefbd7c566c50e06bb",
+      "reviewed_sha256": "c3abe01f3561d1c49832f0e3f4a62eb2e68de78c49d8ea4ca1946d5845d0d091",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/multimodal-computer-use-cascades/index.html": {
+      "previous_sha256": "255313309b03fa9446053cd0cea0bbf5a442007743540e6b29cbe792adb029cf",
+      "reviewed_sha256": "a9e0acf15aceabb02fb1c3b3003b3053e8bf3aab1da4f53e25cc5c2b7847aaaa",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "681e8b97296dd0c191a0c3d4bef7aa19075476dc3f229bb6c178430b7465f714",
+      "reviewed_sha256": "6d2280dde2d6cfa5bdaf0b57735716764839df28464d9fa3e4c6b11eb72daf2c",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "a3a7905933bd6695904ee7115ead90be1e8ff3ca2f0ef7d737cbddc0f05975f9",
+      "reviewed_sha256": "8901d017b60af61efd8062e8d2254de0e97cec93b6319469cdff9f0d646ed477",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "b90c1456a27be03db6ef84739762f9df8824c4767522c484d4059e0eb57288b7",
+      "reviewed_sha256": "e8712077d763d3fc8061c2748504e2bd28d3525c413ac9c3d4559e3ef53007cb",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "389c33ddf1ded524b57c563ee3cb3c377fc81512b80e8f8c0a94392c73a59074",
+      "reviewed_sha256": "333c8da869501fc720b8d26aadbf666c6d2c2f2b6a4705e895358a75d816660e",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "1f70f3ab861f2eb9a1d552d2f9489bd0306e8e95b331d3c208bdcd2c2666172a",
+      "reviewed_sha256": "d06a7ae5854760015eb49afc53d0784d3198f5e456053493de103f298dd52387",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "bc7e3b83f64c7b95ad3a5af048be336fc86d18e0a95051352d086393629e4a63",
+      "reviewed_sha256": "6ccf6524d56920e82ec3d14be5f6f45d952a5b80a67068406e909d5f3e077d01",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "03de81e6f2dbe797c38595b4a826baa90ca60d04f1a968004253dcb247e95200",
+      "reviewed_sha256": "301109dd2ca067cfec0efcc493a02fc32a4efeb4ac3ca471c30a7127e13b6337",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "0397ba35dd5134d8878c4cccbce7f5d77020c496445f8c81300932b946546dfe",
+      "reviewed_sha256": "bc2bcd0d2c9a0a9b9bc3e53b6d63e7fcc7f8f3ff9b2f389dfc4ec94734135c95",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "0e19610fdfbd92ab3b5393a54227c64e0f0b2475cb85043942e14e21ba6be409",
+      "reviewed_sha256": "8670600537e4ef0159328b198347d7129f13bdcae6e5274d9d88a2ecd241d32f",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "f0d85aed9dcb3ab75d110c8e833a0db1c3745ba222bc1cccf0c15f49e2b789f8",
+      "reviewed_sha256": "e4f05c50bdcb03309e1da00e84be400e58b1fb8fbe5c1b7b9f2dbc10e8c1be61",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "21670855a76d8d3f65f2c2b065eedf19883bd68491ddf559d86689ff3e12db27",
+      "reviewed_sha256": "b9e3b3640a2dd5659f17dc1cd9113221846a0f5e5691fc2fc7ab2f16bed23fe5",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "ed4416c2dc076a4b51dc0dd53f2237535e8e8187ac18de0fcc6ca63e56b40990",
+      "reviewed_sha256": "e0ed1b9ce73ca35b9b86cd60b56a8895f9e31b1b933f87ba38312b368530e96f",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "c519f7466af756dc006bd2841ed1579f6ad1639edbac93d69ea8f4bfb1472e3f",
+      "reviewed_sha256": "cf0dca974b6b4b9a06fc5de214e859b943aa88e2f918991909d31e502a553f38",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "bf88ea634e174342fcb0af2d58d1cc1af6bb90237e6fc84fc47b53881bc2a33f",
+      "reviewed_sha256": "7f2118abe30834f48b065486291cf0a6e4eb6b939819359520c932c817f82ef0",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "dfd6b07789f2e822e178931ae78ce2aeeae74f1ec046e54674e508df598e0d4a",
+      "reviewed_sha256": "b0de858368208d649f118c68d5b88cec7bdc5fd6216fb172f19db8723567b975",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "62c797070754c6143bc4f224c7df3150d40aba38505369b3bb047ba19cdaee4c",
+      "reviewed_sha256": "998a36b09ed3e072fe56c73b6ccc2b6b9cc1e5a501749f4e95da48ae2ef85c0d",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "aa7c028b100c2c414510d6027f4a95827c866759011909bba8932da057002f51",
+      "reviewed_sha256": "35e224bc83587b0bf0b6c249491b15192179ee8f86eac5b2afa419564362f664",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/sched-ext-hugepages/index.html": {
+      "previous_sha256": "144a13e580dd8c51c18c023ca3574d337927995b08d153b6408ff64a98dc74a3",
+      "reviewed_sha256": "6315346f74c247d6ab910705ef42fae1511311a8d7b4c661564e157009fe6219",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "fa319808692d9ecaed04a4dc29c8f7802c5d47589936feafe745f8a317467ee3",
+      "reviewed_sha256": "814628d10064cbaf9855d635777abb8cdaed4852c75fd1773f4ddb9338fc2281",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "c60a6c3649231344ee713e6ba54f3e4962c315902627cd93046eddc73b933c9d",
+      "reviewed_sha256": "72abe19d0e28b21f1b0b2bf7cc8638a99937e433144757ccfcd578bc203141e6",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/serverless-wal-pageserver/index.html": {
+      "previous_sha256": "8894a7114ab602afb6c891386188b79a850673e3d7a65090e43e43aac4890c1b",
+      "reviewed_sha256": "dd7aa35d387368d791e14133bdecd41788b40e50d659c99b7587750d5b484af2",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "072f1828e23ae1ffc3ab59791f1144b7e7c3881e82514d1cb08fc39e674cc0ed",
+      "reviewed_sha256": "85ddaa43b08f8acccac7a469cbadd2448efa1f8fb126ea8b52f40d817b6e0998",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "80de0d30e0819874fa9da112b5fc365f7cfc52561a6b0cdd9c63892ac81e4b25",
+      "reviewed_sha256": "7356eae919337b6a9250015250c24422970d68f89206d165b0f68168de759565",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "607718e3d3245495f3d7ada1135578fb4d17ed65863181804a8195cdd417db67",
+      "reviewed_sha256": "cf17a1129bf7aa630789d8f34dbf79099d4308900db3e9c1d84cc25bbd3f9d9c",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "3bd6f0675aa8ac183922f2c8cb437cadfb8114a46676af7958046a78e8a3a6a1",
+      "reviewed_sha256": "1b1b44abe893190f130eabb6678852b84db244730e11ce274bf78ad223e37e85",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "966eaf2ba0b8a6fba7c07b6b17cf05d3930135f61c68ee7e6d29b8961d25ff4d",
+      "reviewed_sha256": "4509fa6c6d80265fb9963a663cb2c532b93831dc924811bdb27d7987f34cdf0f",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "0bf8234f2c566092628a54e672b4e0fe5ab64594390665af526659b5343d084b",
+      "reviewed_sha256": "b2f634a194aae37bf16ec02e847cd61c0fdf6ca600edcd50407426904b3cf31e",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "b4619574d416f2b3c347f7acbb38c04573769724c0602c1bfcd9763bc8f564da",
+      "reviewed_sha256": "f6ceac16d15b5008fa314e7f4edae7c343d2567fdee0d7607ee486ff5ac1b548",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "c6bedea172c56746ff07da1d8578f064b0de184a163e3ece05ce37fc0aee143b",
+      "reviewed_sha256": "51d6be8102e2eaaebb8613afa4f3f6f601d3353247a9184ec3ef77ad2d4b0fff",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "e63f1fc3781d93f1d981c101d898746bb2c98d06d3cef9d6268e980e94ccc970",
+      "reviewed_sha256": "52e323e51c8bfb2feca55a3ed1b071a9c6cc3f2220696033283220b6c326958d",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "e686bd3bf7d2383b1779cef44a30b6749cdcfe440fe8cef5139b916166fb7875",
+      "reviewed_sha256": "64b5708e176ce0c61807c757fcf7568754dd00a3c70d8210bf6ddd6a521cbdf0",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "266a6b9567f0d5f57fa7c234f66d841505cb1ac2d417b4371be248a89b3b8a13",
+      "reviewed_sha256": "e8f5e42a495b5e0fdd2794ec110a783af472a526e85cc795b506773022fbb765",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "bd9b822a58fba84a0a09255210f507cb19d7e690bc706810ed1e1b513e580ea8",
+      "reviewed_sha256": "a256f94a6eeb808609bbfbdbc82138e92377d5e3969f07ed6502160a7baca70b",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "fbafdd0257dc7f53b2e4caf1fa9549b16cbc134bb8e93ad2b424ee1430bac4c6",
+      "reviewed_sha256": "322e08f1c09eb0bd8d8cf340190669f390942f63ff8635cf31d1926851144843",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "f93741789ae79e18d47c292c3305526a2570ed974bad3a117662d5def4f29a11",
+      "reviewed_sha256": "0b7924f93c807cddd54445cac168547fcb1bdee1598babddb8155cc39849a8d4",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "4eaa0aa5a23be926b2c6677565f1e13191810d7bff423a89b91dba990dd974fb",
+      "reviewed_sha256": "12ac3856adbfcda380133fe6fda5f731032e9067a34a3c5c3c9e22e689e946dd",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "93cfd79c2c804d361c3980e1bd4a8ba55b39041acec5786002023de2507ea18a",
+      "reviewed_sha256": "609b56e5738b596b003b27f8da33a345482fc846a4d38cb8d72c91941a9e877c",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "d3856e8aa7ccb0afb08b64382b7a0a2890ca854a707a8ce8133b52e6edddc41a",
+      "reviewed_sha256": "8a056b2b67551832d364449a605e58d5d1d80a518d9262a9c3a5c74c740edd0b",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "68d254ef309513a9b298ab41b6ab1e6da6b33e24b69ab45d2bde1bba6ac34c97",
+      "reviewed_sha256": "15b2ef59e241cc81fb4806e1b39e5e499307f934112dc6680e3550acd5ceea00",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "8ddd958a90c385c2167525f069bc3d0d17a8344417a9ff3f4ff4e50095469f0f",
+      "reviewed_sha256": "c1131c080077c45ef69fa8d883a2a0aa6ca1bdbfda48e3759950d5039b0cd385",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "fc5bae16688759f92541090468437f0f73b6d689076f61ae95c9dd606561800c",
+      "reviewed_sha256": "6c8ed42e3ba716b14daf2dcf86f5916f0879fc576ac9584d46e73390bd39701a",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/chapter-calculators.js": {
+      "previous_sha256": "a70cc57c1f6d2ec92361e0685e3cffd5fffcc87d8864dab1d85b8f018c1790fe",
+      "reviewed_sha256": "a416aea5a4ef340347dbbeb7addcb72b420e182afd7949e87a890b5a3ac294eb",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/courses/player.js": {
+      "previous_sha256": "d392ac965e4cc6c98389edb017f66fe756b815a32524a162b4448ff543b5a024",
+      "reviewed_sha256": "7a5ec3d1dccaacadb6be92c136ded6e1e322c849bdc4b31b76e9119611f8971f",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/index.html": {
+      "previous_sha256": "b57452fb67d619fe405e746b1052f6be7ee9603ff9726a87fd66012efa52182a",
+      "reviewed_sha256": "840e1cd6c84e2a1a09feaf677ce3bf0b1afc3ea9f8201a4900b69840e5cfa6e3",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "edde9d00515ceb4d2bb9f57e8c3f557e4629eb47312b64d5963c6faf3a050daa",
+      "reviewed_sha256": "c4de231b313e32d6b6b34658fd15807f8ccbf45300d735c367e7d6ac780003b0",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "0b5a3c988cbdd15180f6d73fcbdaaf06e56193fbcbf47f6cb55c0ff41b2f51a6",
+      "reviewed_sha256": "848a2fd4c2a72681b949f62265741936b41b28d33ea5e955834b8c6ea48bf214",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "5dc5a43219f78059c066a001c878e99cad2749e3cd2c74d31ccc108b9d7a956c",
+      "reviewed_sha256": "90eccd3b5b622c282fde015032605d6df95d1359fbac7b06691c879e3108d7f6",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "d3082839bea70e6b4212cea0f32911bf4ebcb1bfdcf68a994bb76d7d209a454b",
+      "reviewed_sha256": "2be5850614f4219620335d73b6541e217c99ade0978abf6a9737f437bc8942c5",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "115dffe37607f7c8962a9c7ba8b1feffa37a1cec40dbf6142403a896b5617454",
+      "reviewed_sha256": "f6e7584cbb7ff10802f8763f77a8e59916b1c842de25803719bc35da6aa6cd35",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "2f0dc2ab4457c90e03a8dd6b74a0ef8fcbed947ca11570bae752508b90b7e400",
+      "reviewed_sha256": "c01b38e32d651efd6fc8a25439441b9f0155f54d441e01ee22092c41bb36ef99",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "7fbdfd293f0ec9878a06c0337f7b376b3c32cce1641534e900175df70d9d692c",
+      "reviewed_sha256": "9aed6a61eca32e9f411facaf203c32c4d328a84b19e3e5da5e6e2454a10c94db",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "ab1793070566bf25b610bcb7552ac2067acaf3649b3f25e16927417f49704045",
+      "reviewed_sha256": "13fc9e590b109cee6e551d597cfc835a3eeb8a045b1c5e644f1c735433a03760",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "a16b5ce95682ef664360154735e9e5da55f5b7a9ff8ea8a02c03563deb32af3d",
+      "reviewed_sha256": "2b81e6f514ec22a5cb6fc6982b91de9d4c0d7d3a205cac7b1138678f534bc2fe",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "1aac6c5a0cd30230bd91f3f6035b06dd179f6f42dcd244d657a43a65adb04dda",
+      "reviewed_sha256": "8f9868114a119a5c11386a22d68a871a35421fb75dc1a6285db567f9c14122c9",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "907c8d6bb853998aa92540dc42d939ed768d75d434e5727614a0bef5740e17eb",
+      "reviewed_sha256": "b7e326810f47867e3c778a577726c3b530311be7e30aea1736b78f3c113ad698",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "c88c5d1f766acc7c9cdf2015e9e0138df00e2f6eb48d4d75dbd16b2369dad5d3",
+      "reviewed_sha256": "8982e26e89e824ab60a6e8cb31d3de7011963f1b0b9f44db0f7698c2bfe1a2e8",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "79fb4c4a401ecbbb47edfee8ce0cacf45c844e44467ec0e063fedfc97b595523",
+      "reviewed_sha256": "61ba901533e6ee8300f1b7b51f9bb7d1048f8d76a2209b83d243451c240f0921",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "59c00f679776b63f49d17ba8dbc47ddbc71aece26e16ea296a0d9c0a68001556",
+      "reviewed_sha256": "bdd5f0c86c4e0a0a1da5e7f12eef5c24265ff3ab0bfa72eddca86ef5160535e0",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "6ab91d830a6b1904e244171d9af4569f1d7d5002e768537fa4ec5500ac6dcffd",
+      "reviewed_sha256": "d620d8b48f72c433a8409b1b739de27ce291601321e0db3ca1f3583c66568135",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "c478f20114acaede1efcb2be70c25008bca9f8e75cfed6ed103489c271b4d0e9",
+      "reviewed_sha256": "a468481ab07869799269924aa9eb3372e1e76e090356ce9a303ac263361e8705",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "bab8e0aab615c7d0eee59a89542479a05af7bf86aec16f6f803beb92981ce88d",
+      "reviewed_sha256": "d8094e30c1bfd77c5610cc342d63bfb9cd68f7ae949a6081e2eae4c9790f8402",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "dad9a204a5beb808853338f40fb5f632ba8ca14f9956598b0edcf0483f74f722",
+      "reviewed_sha256": "2d703fb5e5509ceeb5bc592fdb0f1eaf84401f4bad1fb7f03bad900a5dbe27d8",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "f1b440bdb3c02d79faf1d07f2470c77d4e3d6663f0e03099df46e156b89454b0",
+      "reviewed_sha256": "151d3aa011bf18037c8436d7ed00daaf8d9711391928fe05ba6ac2b348829a75",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "e26bb552d4e9b8acdd3d00da3f90a7d40d5ab5c044094dfebdc7b3a422fccbc4",
+      "reviewed_sha256": "0b6a70280f3a836d5f165eafa972b3b002c395048d6a18f7a1fb61c88dd91cc6",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "5f3cb63f2f4791343f6be758c2f2650919abef4677fef9d23ab6cc6a02c04880",
+      "reviewed_sha256": "53aa5e80896899eebb3fb3b5b876ad859b5ecd5e099dec047f8387197020cea0",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "93054c60b1c4c41fbfac548cc91c0824651a8fb571debc9f9334d1d87c145c81",
+      "reviewed_sha256": "8caff586b7fd59fbf361076675ed5d9f551f2e759444b4caea162a27a11b268c",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "259dec0b8695e3f52af6e29b8cb409fee15e4f651096bb27fa67daefa7bf34db",
+      "reviewed_sha256": "be38a27b8ba83ae6ca219346415b922c7b2619a84e0b8180c650ec964e4d1423",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "1c74a1a53cae4880f9eaf003d1404594b64149336a03aff255c0a27a25eeb5a4",
+      "reviewed_sha256": "7e1b0d123839b83f8ac50746a2d29ca090da58db399ebaae28e4533772d5be01",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "942d3e8b479f5e9a77aac920f1ab4a35b470b4673bee65cb5540d6808aeb0150",
+      "reviewed_sha256": "9ff667d1bd64e892f5defd3b24b7e7509bda2d67ec97b02bc80c6158eb6878c0",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "796a4e47b4a9b44b4a63f3735005a79e6b7317aa1e28fc1cd75943685430d9a9",
+      "reviewed_sha256": "af2aa45122ef0fb22d2a6688949f91233432d256c363903c997a44571d0a6fc7",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "7476397edadbfa1c68f70b4b4e3810590d3c914e6d95d95b6ad65fe07294e2ed",
+      "reviewed_sha256": "7b799dcbf9f6196d4b709c40756f41e1ce3e870c3a7b12d2208cd32e7cf912fc",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "777c4db5fae9d666b6deb038c447c220adc41e3e11b73e7d73150d2f0a2afffc",
+      "reviewed_sha256": "0996ac37feb014809a9054851e3338d98dc142719f421660d9502c76c71e905e",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/reading-comfort.css": {
+      "previous_sha256": "2ebb54d0ef65340ca634d87664a4e0b6de83e2f389296f030636e5bb854b83cd",
+      "reviewed_sha256": "3a09f730b85517f22068a1d28a122926200d9d67f8bcf5e7d31166c0ccf273ac",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "00d713c5d1a4d619aed511179f1f2551564bf4ee073b7f331ad8d50dc4e01b41",
+      "reviewed_sha256": "03b51c14dc8a08c167dcf6657c0cec4c3cf063e733711993edef92d3cb7b5ed4",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "2d0e434574114750391d6d4bf50b739084e4bb9b71e52e2d32cb8bc302b3d970",
+      "reviewed_sha256": "afd1218d6ece48404495feed705675afdea40e23beb759b762f1227493a73378",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "065d945a87200acadc361c25cc57ad301ea7cde850d29bac10e0b3959b6d6e77",
+      "reviewed_sha256": "56ffd812ec58ba8c0fe1ca7d16db3b23deb50e83da8043a2f9c00dca961b26cc",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "8dc59d8945ee9bda7f8ff1dd86073c4a4e4335a4bed9895120c3d78de0511dcb",
+      "reviewed_sha256": "9aa061f90747694d538ea066ab3d4c71762c1885a25994fcd5b18ab727aba009",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "729a7a257b03be5e7802cb50b2e67a3e2fdc0a3d3e682a377c22d00bcbfe5ff1",
+      "reviewed_sha256": "3cde384788985075a713cf3e1ca8f2bc98b5bf59bb6f9a350ee3c22e607c2cbe",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "8396e9fcc34bee5260237d5bc88e734fbf142d1452bb8117a38affa357e33de8",
+      "reviewed_sha256": "6ed5b8da1a9f4aa2c51c38f79a6c5378bd1a388f4b8ef6db45bda4b3d0d0c8a0",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "bcf2c83e637ff73f70b826bca42bc630e8dd99424308452ce1555d91b668ae64",
+      "reviewed_sha256": "d9f5d328d23bbc7cde08439d4e45fc669388a902633ef72b3f4deed8fb268aa3",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "1b8dc96b3c8e84bc48fbd2d18f61e688d1524bc5b1ca3f7a9f0257290c37aa9b",
+      "reviewed_sha256": "8f84657c6c482b9e4e6a0ab90bd62c2c106a2d8424081c200c3953d529e5449a",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "5ee7c217c20eee616ba5ded30e43a0316e8e051366fbc374c8667c7090db4c92",
+      "reviewed_sha256": "de228d002cb7a5adab62cd2e76858f94ef4312c11fd13bfc5c66f2fae603e75c",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "d2f85e9b747db1ddc5c376de049e23dfdc17aab3ed2aaef10504b28f94b55729",
+      "reviewed_sha256": "f63cfd3296feb216db3f4bbbe0361e3391e541c05e246b69fd8c78d375047163",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "07d25a4ea3798c4c3d341c842e4e5d9444304139f7f9c2896d36a32c83a064e0",
+      "reviewed_sha256": "a91152619ac7f04f6f969b51aa2c90d0e2939a18f835efc69e626a0aa43fe002",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "0f608585aa7d051bcad9e4cd6be3433242acf5bd4ac1ecec001bcd3f5e99d973",
+      "reviewed_sha256": "e02894927957cfa65b63a6863cb45d6a0a1c0624c319727ca176a9bb9bcc5d78",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "20b9e2c862f4ece096544ffe396d307d301a4737a9424b938f14e6faa280bca1",
+      "reviewed_sha256": "166a4751f036ce06eace9b45e24736b15f12f17dfdbceb12a824c92e86edeb53",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "6fcd688b70fd545ad33b3d704c731191695cadf450b2906031987e9cb41acaa7",
+      "reviewed_sha256": "8a3b95d855ba8191317f416fa05b748add72edffd31dc9815a20ca142901f17e",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "ed509ff59a38cabeb9c2536b3abd1a48d2a6d0a1bd2dce23cd80787794b93840",
+      "reviewed_sha256": "c39fb6bb550ead03afb5d7838775b422500aaa4bee50c4dec4af0faeb9919c9f",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "scripts/check-chapter-packs-perf.cjs": {
+      "previous_sha256": "6c3a5eef432c87c9cb6718f7c7519300159fc4478c813058438eb73f6ba62759",
+      "reviewed_sha256": "ef80c43af1a10459b7f736d8209f198e9500f8d6ddc57cab51df8705fd522628",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    },
+    "src/course/player.js": {
+      "previous_sha256": "d392ac965e4cc6c98389edb017f66fe756b815a32524a162b4448ff543b5a024",
+      "reviewed_sha256": "7a5ec3d1dccaacadb6be92c136ded6e1e322c849bdc4b31b76e9119611f8971f",
+      "scope": "Wave 107: Add 48 named 3-regime engineering presets (16 engines x 3 regimes), shareable & cold-hydrating ?itw= physics deep-links, WCAG keyboard SVG canvas scrubbing across all 105 chapters, and symmetric Studio ?takeover=1 auto-launch with copy/reset & aria-pressed parity."
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": [
+          [
+            "sched-ext-hugepages",
+            "当通用 CFS/EEVDF 配额调度在多 Chiplet 大内存机器上遭遇跨簇缓存失效时，进入 sched_ext BPF 专属队列与大页治理。"
+          ]
+        ]
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "sched-ext-hugepages",
+        "prereq": "先掌握 P0.1 Linux 进程与 CPU 配额、P0.2 虚拟内存与 OOM 账本，以及 P0.5 CPU 多级缓存与 NUMA 拓扑。",
+        "required": [
+          [
+            "cpu-cache-numa-cxl",
+            "理解多级缓存行与 NUMA 拓扑延迟后，深入四级页表 STLB 覆盖半径、2MiB/1GiB 预留大页与 Linux sched_ext 末级缓存亲和 BPF 调度。"
+          ],
+          [
+            "virtual-memory-oom",
+            "在标准 4KiB 按需缺页与 OOM 账本之上，治理透明大页（THP）同步内存规整引发的尾延迟尖峰。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cpo-ocs-liquid-power",
+        "prereq": "先掌握 C2.4 超节点互连与智算中心（NVLink 机柜背板、RoCE 胖树与液冷基础）。",
+        "required": [
+          [
+            "nvlink-rdma-fabric",
+            "掌握超节点铜缆背板、RoCEv2 胖树与基础液冷账本后，进一步拆解 1.6T CPO 硅光引擎、MEMS OCS 光电路交换与 120 kW 机柜同步功率脉冲治理。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": [
+          [
+            "serverless-wal-pageserver",
+            "对比共享无状态主从复制与新一代云原生“WAL 即数据库 + 多版本 Pageserver”存算分离架构及秒级克隆分支。"
+          ]
+        ]
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-wal-pageserver",
+        "prereq": "先掌握 C3.6 LSM-Tree 与列式存储引擎、C3.4 存储备份与时间点恢复（PITR），以及 C3.5 主从复制与故障切换。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解不可变分层归并存储结构后，拆解 Pageserver 基于 LSN 时间轴的 Image/Delta 多版本页物化引擎。"
+          ],
+          [
+            "storage-recovery",
+            "将传统全量备份加 WAL 时间点恢复演进为“日志即数据库”的无状态计算分离与 O(1) 秒级写时复制分支。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cilium-ebpf-cell-architecture",
+        "prereq": "先掌握 C4.5 Kubernetes 网络与 Service/CNI 机制，以及 C2.5 io_uring 与 eBPF 内核可编程数据面。",
+        "required": [
+          [
+            "k8s-networking",
+            "看清 Pod CNI 与 ClusterIP iptables 转发瓶颈后，升级至 Cilium eBPF connect() 原地翻译、Maglev 素数环与无 Sidecar 分层网格。"
+          ],
+          [
+            "io-uring-ebpf",
+            "将 eBPF 验证器、XDP 与套接字钩子原语落地到万级微服务负载均衡与 C(64,4) 混洗分片爆炸半径隔离。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": [
+          [
+            "cilium-ebpf-cell-architecture",
+            "跨可用区架构仍可能因控制面毒丸全局覆灭，延伸学习单元化密封架构（Cells）与组合数学混洗分片（Shuffle Sharding）。"
+          ]
+        ]
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": [
+          [
+            "mla-dualpipe-kv-pool",
+            "在跨机专家并行 All-to-All 通信瓶颈之上，引入 DualPipe 双向对称微批重叠与 MLA 低秩潜注意力协同加速。"
+          ]
+        ]
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mla-dualpipe-kv-pool",
+        "prereq": "先掌握 A1.9 FlashAttention 与 IO 复杂度、A3.8 MoE 专家路由，以及 A3.18 多租户推理网关与前缀亲和路由。",
+        "required": [
+          [
+            "flash-attention-io",
+            "在分块在线 Softmax IO 优化之上，用 MLA 低秩潜投影、矩阵吸收与解耦 RoPE 将长上下文 KV 显存再压缩 56.89 倍。"
+          ],
+          [
+            "llm-gateway-routing",
+            "将网关层前缀亲和路由下沉至跨机 RDMA 全局 DRAM/NVMe KV 记忆池，并用 DualPipe 双向流水掩盖 MoE 跨机通信。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "multimodal-computer-use-cascades",
+        "prereq": "先掌握 G13 多智能体窄契约与浏览器沙箱，以及 G7 智能体任务评估与独立产物验收。",
+        "required": [
+          [
+            "subagent-browser-harness",
+            "在单向分仓浏览器沙箱与宿主事实核验底座之上，构建无障碍树 Set-of-Mark 视觉锚定与 180 ms 界面静默防竞态屏障。"
+          ],
+          [
+            "agent-evaluation",
+            "将离线确定性评分器前移至运行时在线门禁，驱动高性价比的大小模型级联路由（省 71% 成本）与时间旅行轨迹回放。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "sched-ext-hugepages",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "cpo-ocs-liquid-power",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search",
+            "serverless-wal-pageserver"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "cilium-ebpf-cell-architecture",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing",
+            "mla-dualpipe-kv-pool"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness",
+            "multimodal-computer-use-cascades"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 105,
+    "reader_mastery_claims_added": 0
+  }
+}

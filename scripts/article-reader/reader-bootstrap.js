@@ -1,6 +1,6 @@
 (function(){
  'use strict';
- const version=__VERSION__,articleIds=__ARTICLE_IDS__,trackEntries=__TRACK_ENTRIES__,runtimeURL=__RUNTIME_URL__;
+ const version=__VERSION__,articleIds=__ARTICLE_IDS__.split(' '),trackEntries=__TRACK_ENTRIES__,runtimeURL=__RUNTIME_URL__;
  const base=document.querySelector('base')?.getAttribute('href')||'/';
  const hosted=value=>base==='/'?value:base.replace(/\/$/,'')+value;
  const pathname=base==='/'?location.pathname:location.pathname.startsWith(base)?'/'+location.pathname.slice(base.length):location.pathname;
@@ -8,9 +8,10 @@
  function failed(reason){
   document.documentElement.setAttribute('data-reader-fallback',reason);
   if(document.getElementById('site-recovery'))return;
+  const en=document.documentElement?.lang==='en';
   const banner=document.createElement('aside');banner.id='site-recovery';banner.className='site-recovery';banner.setAttribute('role','status');
-  const message=document.createElement('p');message.textContent='阅读控件加载失败，正文仍可阅读。请重新载入重试。';
-  const retry=document.createElement('button');retry.type='button';retry.className='site-recovery-retry';retry.textContent='重新载入';retry.onclick=()=>location.reload();
+  const message=document.createElement('p');message.textContent=en?'Reader controls failed to load; article text remains readable. Reload to retry.':'阅读控件加载失败，正文仍可阅读。请重新载入重试。';
+  const retry=document.createElement('button');retry.type='button';retry.className='site-recovery-retry';retry.textContent=en?'Reload':'重新载入';retry.onclick=()=>location.reload();
   banner.append(message,retry);document.body.append(banner);
  }
  function full(reason){

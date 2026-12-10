@@ -1,0 +1,3363 @@
+{
+  "reviewed_on": "2026-12-09",
+  "base_source_commit": "5f41129b8cd7e4e707ea138381a808b7fd41143a",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE108_CALC_SANDBOX_NOTE_PARITY_STUDIO_DTH_DEEPLINKS_AND_PLAYER_SLIM_2026-12-10.json": "ea462535ee6271d7b8050904565a54a3c89c4ac332a306a29667b7f7fe986a2c"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "a4073f47e3b1093128b087ac27ca7839f52dd2ad3cf5135fb9e14d5921980d54",
+      "reviewed_sha256": "cbf8a81f638caf5376fad4496253664ffab1f3ebe3fc2325bba483b8ed7d20d5",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "96070cba624e0d18cec9a5442e2f34578a0f4e7a3ecc3d5962367ff3f9599754",
+      "reviewed_sha256": "bcecc7d44b7172b0358fd2f6c6a5ca5339ef9eb0edad02a54b4329234a377e1f",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "2d8717f4c9dd680d9069fec2d019050080a98743166016ddc7b8af6f0e895d97",
+      "reviewed_sha256": "605552eaaa84f3aec6cddb87214e16eb96ce9d30bad54f4879a0190dca2f3763",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "d784558520e33e9b4ddd2aa8c26a1f627cf7ef4b54a606ed3fe425e22ba26000",
+      "reviewed_sha256": "39cbdcb7c869cf27b4989be2b64f299c2d8d78f299336b92bddf4117da9aec9f",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "74e46a87c8e76001d36fea7c68545c30db622ba7dffb82fa2c33e9301e38c503",
+      "reviewed_sha256": "5dd174800a8d6ac43dcba48726ee105814028f495296d9a324ffe0353026181b",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "a5beb0c77adf32a6ab26335efbe0ad23f4d971783e701d90d8b9bc9f151760ac",
+      "reviewed_sha256": "dd99422980263598dcdd54d3f690edfbb63ba489c1ddbe63fc7ba6d0cb775c66",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "38815ffd7062f03b6881bc07da0d72a9ba7148cbf3256e100b9848d0d8b9c019",
+      "reviewed_sha256": "c586b2b95f83433c592a865ae27088bd6c9546153e5f062917528148863af1cc",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "9f0a3eda774c9c167edfd5a580308346d45700f8113e08f1e19b707996d93c6c",
+      "reviewed_sha256": "eebd383ca6677dabd11021737b73acfedf6c4e0615a7fed40149a6793a67f55b",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "e5c9bb77ddac4784bc15e9144dbb6b3ec292c90ea60be3357a27b50d0bb112d7",
+      "reviewed_sha256": "45e70d743b1a7ac23ad306cfadde256ca8d855eed25b90c38d1511c8576b5a0f",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "af491d5a5dbd4de9f58b194deea46adda3ce3fa87f23f372c7a548eab3e5b4a0",
+      "reviewed_sha256": "d5e55b985e90d8d9a6b007e441059dbaaa4e63d58d37cd09e06bf593bf787f97",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "6d8aeebc6548e517ef83db7348a7b984cfa51e30ab134d396ce2351364dfb463",
+      "reviewed_sha256": "4af2d79f31128eb7f344943d2f46ab43eb8452ce2cb624c21f6aeff4c8866df2",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "0045c3314cc461862548583ca7d607c39ac317a059d2180cabc59731d7c39dec",
+      "reviewed_sha256": "09c76c87b3ac08f9109b93e1d00e6e90470a78379b87ab0bd1afdd7381a83b18",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "73413707c0ea41d74c648b1121a356a684c4429f4c9d82af5eea14643dfd09a2",
+      "reviewed_sha256": "923eb163218ab8da025b057742053e37f1e24baa07b6527c79a34e5d02337305",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "faf88655633ad7e2af5336f325f784b171ec84109defb976159c0747da2dafa1",
+      "reviewed_sha256": "7957fe5c31931e25b95751baa42364491532d38eaf637957e3e2510ffbea486f",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "1a5a1255d46a1752b4ff36ea2cb0375593f0d171faf31d4d90ef55e91842ffcd",
+      "reviewed_sha256": "35fcfdfdc0b59f62c8a74d1806ef0374bb920d33a1e2ec506a702b1715bc82b8",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "e68a2d7b9a4dab041ae460f498b67e7ffd33351bcf7f6ef0ad9f72cfb146d37f",
+      "reviewed_sha256": "97339f37362a1ca1969d85081e41c5bd7c17c970f065f120ec23f3c43dd15058",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "06ca86dc2f340f6a27af554a399d7a4d54efc2aae65085e2b81333a5b780ed85",
+      "reviewed_sha256": "51ea5ffdbde5395027bcbf66c2e9b35ddf44c7ac3e1a484faa91031efa83652b",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "bdaef9440df98482123c964507206c8f65e42f3731befd45b60855ba47c1fd6c",
+      "reviewed_sha256": "e93772144e3b42347cc52abff3200ca4caa7425312c22e1c2e894d2578f5755e",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/cilium-ebpf-cell-architecture/index.html": {
+      "previous_sha256": "ab3a006d39681d23c698564ff1c06365fe421c1f341b46558bc2c8d7432db454",
+      "reviewed_sha256": "a22963c979494c42e5cd1fdbeab9363fd982ab8a08cd6919a5a83863b923a349",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "edcef17418acee373affe569a48d5913ff0a887045630c5227ce9fdcf813ebd4",
+      "reviewed_sha256": "4e041ad79a0d1660be93dfe14620288aad0814f55c6d05340ad4dbc35a1a9cc0",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "2bf235ce8f92e8c0943f5029e5fba6ade72ae411a815f57c775e9a01419902fd",
+      "reviewed_sha256": "1214778f8eee2570a2c5b6ed58828beccd82c9f5183ef35c03449b86eba9acb1",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "bdb955faf841be5c53fead53c667643542cec9a19f33cc5ccf86764c18a733e1",
+      "reviewed_sha256": "3a9b5c59d8392702f04c8659a70a87b495497429ddd46468007a04f7b12607cd",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "646ca2766f50c290f63a38a9f9a7e3404e50228c3d6ef9a062d0917511aea9e3",
+      "reviewed_sha256": "2ce1a43456cfc9c1b3eb5fb854feb5f5382e0697cab01afe4dd60fa0e3a8763d",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "077cc124f210d20310c0e23f565d8d62ba878c6ea23e0950abe5a941420219f5",
+      "reviewed_sha256": "805895794562d85d33ff1315db19733e20a15dec1de5cc99988f0f18e2e3e75c",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "abddb0a4c355adf42a1f73a25f6fb8c0c0711c2208d50598d35511d1bbd80af6",
+      "reviewed_sha256": "d111ad995d6969680e497325879a922bd6170e7040b2b4c454cfcd2ed5b1a979",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "a92323bfda5d9317c3e86a5ea8f0d57854ede5b69bcb8f93f5422e82b11da245",
+      "reviewed_sha256": "66cbdf3c5e95d16a6da2fd47d74b39e6a6297e40d8ccd730ae3b39e15f96b7b1",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "77c497d6b5d8f4e7f2b0d9bb0a6ede6f6c864e6e21bb5f655bcf7cfb510b6c6b",
+      "reviewed_sha256": "7eac9cc61cd0c1a00ade17c015b99c2d69d54c15103e2e263cfd9d2b109ec4bf",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/cpo-ocs-liquid-power/index.html": {
+      "previous_sha256": "02498843f90ea1ee1a1e6091c8813f388c8209ae952cfba08b0354debd8e365c",
+      "reviewed_sha256": "d127e2ce64ad1884ecd5a622085bf3ac3f94195deb595ed66dd314de75955714",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "0858e49badc1cdcf76774e3f142ad5d9d18827c39e44bc75935d6a186789f61d",
+      "reviewed_sha256": "91261765c92b58e7d9ecb193ad736d9ff1793ee464923d100f0c2f85e9ef55ff",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "200365908044da48ce2f6efcc809857f60cdc024ece5be2f9e55e4a500c48b80",
+      "reviewed_sha256": "b73a525ad8acd1973604c3504e813b2eecdbd8a942705c407b0864c45ff368f1",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "430cba5eb85e7b1e626f4df20abdb40e69b6b73fa93aa1f616b280586146ab03",
+      "reviewed_sha256": "25e8bb09eefa83060954b5b014cce943ed813a47dc57db4e2409cd5fd4b9dbe8",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "dbb297e5ffd3a6c2a743b79704fb5ad36540619b2a37f401b9162bf7ca4fc5d9",
+      "reviewed_sha256": "8dd9acd5404483dd0f492e278806dbe62cab3a91d0a9d00f1f25d5ea69cc1dfb",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "d3ae46e5c2f097cb124295f401d57d6a0530cec1f55bc12c32a27da08f4a4ec0",
+      "reviewed_sha256": "e8b54019e20001c527530171bd681b8989974ef243c04015ae0eff6413ccbed6",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "3c554b12b10686b3626dd8ff8690ac32ce0a6dc67610e94828a5db6afaa2a0ba",
+      "reviewed_sha256": "5334311411a6bbe81bdf89290f5d5bcedb5f52eb37d9a70be49a18b67c7857c4",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "8072044f0db32782978ccdf24b736f306119324bf7e4f56141e06b45dc0e25f2",
+      "reviewed_sha256": "5f38a9dcb3ee638715ea2327dc44f32fb109a03326660b25e10d368beb2e5a35",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "80e6bb02152d3bd23ba265fa35be41b2ea03ace5210473492c932672f1550b9a",
+      "reviewed_sha256": "6bb91f3e1d666a240051bd0673494d15dc178f7579ea8ed5e6b69a8d481bba8d",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "2cc6d3c6d2eb714fc5662cc931323adf68eeaa607c26f0745fae31eef9aa5e49",
+      "reviewed_sha256": "c3452bd9d25cf58b01f8197dcb46f88184ce25ce06b1e4f0338f29fda0bee00a",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "f15533de5c810e06f8d8c854de514239967c1e669d62c50e57bb8a919a37c75b",
+      "reviewed_sha256": "76dd2c94797d0b1e3f91b97301867dcc73dd7a9dc6af797f4bc28f5fafaaa833",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "44b8890b4c7264028eb70ad30f71c9cd1d8f17089b2ac13f04e80a1b41677b7f",
+      "reviewed_sha256": "41a2e5e09d53b543b020363faa42e1d2cd9aa894fe4c479262f62ae7fd16cb06",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "d458b6ce380c19c79a0799ca51a36669452a3e0b904a8aa648df0d4f22e5a815",
+      "reviewed_sha256": "24a1ff0949bcf44e1424fe8e8a787bcbce98cf6cf0391cfd61a7c6e7533f0a67",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "0f92d11c797a555c1ee0aead204d6566091bb3fc00d52eda0117d96b864263e5",
+      "reviewed_sha256": "46b60b83d3399f0863c15d45bb72a8123eca6abefbe85353898566dbbc2b91cd",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "be24d2f36b2941ec1909924e26c2959a94432d2ba9ddfa36f79bf92254b4aba3",
+      "reviewed_sha256": "ffb3c24356f3596af227c326d420a5fcf915a3980b03e940018265449c324d37",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "519feb558076977efd08254edb15a694c54ead8c1220bed21a266d95a9b5d8b1",
+      "reviewed_sha256": "56334890f60bd76cec443acb79cd75ef782e3c469f219821ebc199c25e37d413",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "96ad29fdee18725d62fe68f5f88779962f618dd9a9cdbc18444f584f8f7b5c63",
+      "reviewed_sha256": "bc28c603fe8a2ddb1b0025cc1fb64229af12ec1698c1d816bf675ccaed73b735",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "580dd75c032979aa212f6c97e0c7f2cf29b53e7526ea9d70b17f3aa537885e00",
+      "reviewed_sha256": "20bfcbb3b6f2452961fe26f5e29008c0bf08dea9704e0bcd3a6d8c2995120551",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "d48884676e97c3cb5afc0d5fd2e1ad5d4e47c08adc94be2f2e7617811376319c",
+      "reviewed_sha256": "7786993f031d1b32bdc07bf930f2143e6fab878a9aa9ec8604af1016f49800f6",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "d4bf632f70100718c6070b266bd1148aef6985df74b20a181a894432879bbb40",
+      "reviewed_sha256": "4675774009570e5a9b06f874b10c9450ba3be9efbfc90035afd1db31efbd64f0",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "401c78332ce35df0750f4a598e54fa89419d6818edcb4136bd314ca4ed0a9240",
+      "reviewed_sha256": "7c1321e0ec6efc69c6babedf8b1b241acd99649dc9bf7bb17dd17df64b23c0b6",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "2882f420482f542756db42e3550ea2ab9111292a9b34c8d32a3d0263a8d70365",
+      "reviewed_sha256": "0ecbed4a201e8be7555659bc9a346b8434585a3e9ab0d25bcb8e7394513b9c1c",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "c7b671f6faabd21b026a1500074d58d0ec97ec6ff36be7df1af6561664e8c440",
+      "reviewed_sha256": "2063bfba5c19d27e6a01aa108f76280937f9bac7a902ac2a1a4bde81fa52fdd3",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "124e88ad021f9011cda3ee0dbe09364524b9a141e1c15fd86b465ea8d4972c81",
+      "reviewed_sha256": "e90bf382ff994ebc81660a2ed1e1e5024c6a4ca0c17b040432542254a4573694",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "b022069e8af956e706e890f8efb005c5d6bce1a809485351833a66bb213ea629",
+      "reviewed_sha256": "cec1b75d90b8b20d3036012b4c969bf982baea025e49aea2e12befe150e7cf14",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "ed9f73f159dede2918a47822c1d15cf482585f3af1de08090c337d58cd3110f9",
+      "reviewed_sha256": "1196ab0972981ee8eed16af489da4566981a1ac3ef83bfef7db5ce35ed0fff2a",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "9f634ab15d83ced07f8936e9826004b832dcac2e63192ce8802112cdf36d63ee",
+      "reviewed_sha256": "c1e284ba35e6abae11f3623eb70ace81ca2c8902a7ea62ad4343cd0e726986ab",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "715a38c196ee36e8d6fa5b17542cfd79b2ef2017e04043c99009dc8738168d63",
+      "reviewed_sha256": "99094787be7eecce6ee4e915a7ac02deb7188bbaa7ead99bebf3615db47b6d34",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "9d253d07c2e63d8978ce6e384ecdd8f80a6023c8c7a8a3353efd7c5592d92f62",
+      "reviewed_sha256": "8fcf9f3cef81cb9fd5af49c8076b4958f272da9908e08d727bd4268e8b07ca9e",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "ec6998b3d03fda45be241f55fd19d2fec4dd409ba31f3a7f861021873727a906",
+      "reviewed_sha256": "d0d8cc62bf3e83ae17a1bb3a87bcafd586b376826182c4b86df2c3d75bf18f71",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "25f8460b5f07c255c660d7abe0578ca29b88ea172a0a22e288737867035e59c8",
+      "reviewed_sha256": "8afee3cd50e97d1d4cca15627d3c1fcb5f5add0181e1c5f48d0facafcef745c8",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "99efe89ae2dd9ee5a029c889e15ae543ca33a711d9879c20e96d80ea679d0707",
+      "reviewed_sha256": "f806c55d261636597bea3d71bc667be0f6c417cd4b2daf6bc335da8cc53985ff",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "c3102bfc3d48984e701910982e296cc6970b88c57bc044a26df2a8d383a02323",
+      "reviewed_sha256": "bc9db52933de57cf429eed96c4edd4754f6f306576d0e144a512b5c6cbac17c9",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "4b019b85f6d2ff3d17ef9f8081e61ffde86e56810e96de19ef94097ccef745aa",
+      "reviewed_sha256": "1e0379f616fe9b1faf072cc5b6bf3bc64ab95fedc8d2f2e2f67fcdc2f3f35c1b",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/mla-dualpipe-kv-pool/index.html": {
+      "previous_sha256": "a82d810f8766fa557cc5e67a402ebdf44e7a387e9ec2db23328241a9e7862e13",
+      "reviewed_sha256": "a6a7b996a7c709d92edf70c38447eb89b19d00753dcaaa97706354bfcf47e77a",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "c160a24be997dd079510df32c7bb2c75014bd77e204411cf6fc74160aec26cf4",
+      "reviewed_sha256": "e6282a96fca75620112871124d5b3d34dfe822b284f9c2e1c15d3c7b5ec6172e",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "40aca9d0355d82fb459e1ef317e11c53f2e20659b205d97ad1de09b143f588eb",
+      "reviewed_sha256": "845f5d79976f6898d1f75cb00f5084246221308271421e60e2e9bd55394572d3",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/multimodal-computer-use-cascades/index.html": {
+      "previous_sha256": "b92e614b1f4eb94c43e0d60fd727efd4b07c1f8723c87dcfb21d94bc63a706ca",
+      "reviewed_sha256": "8a7ae4d8a78d963cd55377cbe2c5f407c70c4fd844fe4cc367961c0e1e64cd28",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "b0e3b15d6f57fe2f3034fa6e3167527d37acb71b3a5697fb25c692ff707c69d6",
+      "reviewed_sha256": "6bad4b23d3c72771e64d1a34af135c63b0b6ac8b803a0775dc475ccacee83332",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "be723aaac3c4a33104e5372b6c5062fea8faad8bda1eec634f50d0923f5abceb",
+      "reviewed_sha256": "a687b5e26e0cdf4e84ebd61baa67f8fa6447ec253c88bd69236b51030ad0ec1f",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "60d7a6af4dfba284834c2ee83ff8b99bb0f65b1b68a85d5035df9224b76703ee",
+      "reviewed_sha256": "e2dd82d926d1fbfdb8f2bbc434175062b9a7753012d16cb6f824e084f57c2fc3",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "af728e4076acfe12ff923c175f32066e4cd640b9b6e48e0b3931830ec0144ddf",
+      "reviewed_sha256": "2aa4aa81d0f0aba9b8acec2722051213bfde822fbe805d3609912fc9d1af8b87",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "3d71f56e3da29b9c30b78ce22013594dc4d4b20081ab2bc5d1a8c90de4ad1a53",
+      "reviewed_sha256": "79f9cf80a72d57e44d8044e681c69fd95b50eae5f4395f226c41a531df70a167",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "d2b3f316f473631adebcfbcb653b663df0f54757c09a7995a0b002fb07169d1b",
+      "reviewed_sha256": "2b6e7cc71b615cac6dd01ac05f2bedc251bc38bf0be82549a54ff0408d8f7625",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "b5fc209a56be49baf5dc9021b87800a43a33d27895e5d17cfeba8b31b8980820",
+      "reviewed_sha256": "f0ca513d79391e46296826433b2d617e4be80b6b69bdae18628beb0baab9bd3e",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "51c24b7b1edd3d481b0d911b78cf4199a2a5689f594eabc5107f8a866b3af739",
+      "reviewed_sha256": "16df5b1704402b57b666d7c38722ece1e16d9b50f4227330bb0d33e421b045ce",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "df6382c303173d41cd014c4fc7439e332a5e49e7ed631335d093f4af04a81bf7",
+      "reviewed_sha256": "e5a670068f4bf237a773641a995495a232c841bbba45b8b605449c6603d917f0",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "1382ae21c6dc2a5392a67c53befe992c8747e970a9882e2d3beb0e48d7e07a72",
+      "reviewed_sha256": "5c9fee6fc1ecd63422115832f45c78c71b93e5e10129caf93d2dc5b5e70d7035",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "3d403a34152d2015a7d0491288a15a9f193eca4b4b778b6b034cdd81a9edff90",
+      "reviewed_sha256": "64a545e2ac735fd5802b3ecab0ecd894a7d77b77fab312e92b566248c59d9545",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "f4cc0fa842b78771405d3e487a9069e8774c6bd469a31951d083079d2e3c7a2e",
+      "reviewed_sha256": "7b862b1df92734775e321b9b332191f9f6cf9384c8dcd762e9ea5fd56756a632",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "3030bd02c165fd13e83799ed59bb07d276e645cb730444d6de35de9b1b6eda43",
+      "reviewed_sha256": "4491718ac6b69e388abf12cb5ac87f64c5b0d1cdd62e650bd38c336147764b01",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "dd4c4ea8a3896ed20bdac3fe5e10d8234061d95a5aced05c96c44b7978c8cf57",
+      "reviewed_sha256": "b32b248bdc96757b0ed73c70a015ac1d8765d360265e84ce13b6396ddffabeff",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "006f266d9160d6f55a003ac1276eb2f6653f4d4755c67d51177c4b8ad11f912d",
+      "reviewed_sha256": "14ee865215673b2373dd254663c34272663e0c62bd21aeca9251e777bbc56e72",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "320c16fbd0ec123ba644d00cc1eee6cb0202e198c2e97c8760810d2a86647f59",
+      "reviewed_sha256": "c4cc9041a728af797fb183252d0d5db36aa428c0cd6d742ce77987367b0f8b61",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "fc41215a3938ace09debdcc8231acf762ca4e207050e48f5af673ddfc4697c04",
+      "reviewed_sha256": "47d98a7f785909073194f30eb00a0b702f9d0b3d0935f32f1450e04b6ade7c97",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/sched-ext-hugepages/index.html": {
+      "previous_sha256": "11bf396c1f89339445189950446e277d22472c4636788a5b4101b473535c6823",
+      "reviewed_sha256": "13152235c8b2dfbbc27a77a9f12670904fa6e9617e2743286e125997197018db",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "d562fc377c1957acff224ea277b5d6d5ec32f6ae5e7abd85bd442b1955724b32",
+      "reviewed_sha256": "d28d954f0a4a5696d8706272fc169896a6036bb17222ec0a381f307218e65bfc",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "37f9d819a6cce5dd5536254cb686fce8a27bcf82c2631382f5ae2f2cdd879611",
+      "reviewed_sha256": "e06e7bd739fd6c3f8129805c644a6f4875c8fc52b72f0348140871d30813f997",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/serverless-wal-pageserver/index.html": {
+      "previous_sha256": "9d1dd4e06907d881448fdab85fb5ddba345c48580cd914b4f07bd6f91b12aad6",
+      "reviewed_sha256": "564f76638c71150c70db0132e51e3e752a314bac5de8998380346f9fa15d3398",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "5ce26e25721cc468f91ebe2df29b7b0697ae1a0bdc2152a758203f47dc8e1014",
+      "reviewed_sha256": "bbbcadda180b5041579fa39a2f967a1c927d0bd7a21601585123e64bb1b02f4c",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "f977255717fcd6b3c9980f747b5702c8c016107c1e9e6ba01c255f0808376317",
+      "reviewed_sha256": "ed66e6e87623994f09fd812b4473c8222d7f0197ba208f20d07b2b8bb2c2201e",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "24693a0543af71f8add85715adf696faae6c3cf383b3a738bc644fd8cd6c8c3d",
+      "reviewed_sha256": "51bf20cae0472c5025f3a3ce44315ec3311fdd49bfac5e38d5fb5d2e3fa34e4e",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "bc0587bdf8f4084ba2c2dd25a89d15baa68a589da5967ca78badd279ad22d349",
+      "reviewed_sha256": "f4b6e25fe89d510569f5e118e09fcf7bd6fdad0bf4665c13a03a4f8c54fa20da",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "17dc0d02543a51f8c3543ed5e6a94f74bc5a612affb1068fbbeaac8734587814",
+      "reviewed_sha256": "054476ebc1ee0aa3070452d6ee3a17863994b75a93adf14d6f28e4c764e0dcf2",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "f6d8c6e3bf96d29ea509298adcdaff666c22a16632b7a16a2f2f94d68a2c484e",
+      "reviewed_sha256": "192c4049bb3eab0f596784d554565351f611234408c1fe3803faeb9b7b726d7b",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "907bf40ba0bb967d5632068051da7d3f4a9ae1dffa21d516cc83860f0568ae2c",
+      "reviewed_sha256": "6d59e6ce97c0dfc29d552ab4b3f45ed19e8b8c3aec691430f71c2d48f312b09b",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "29e9bd532adaa46c5581a53d17dd0a5d95bddc5b8c3db7011871c6b5795c5e25",
+      "reviewed_sha256": "b24f7cfe575fe32c25b5dafe69f7b85524d461b161ce805ca497005147c9f83f",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "4e5dccdb49c971890f557435735343d059c9a95048f987b582cf397fd96ce91c",
+      "reviewed_sha256": "bdceffb3c39b4a1a8bd27a3e0bc207173b9823a292d534f0a129cb3d5bdceb5d",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "8b140a4176c0dd04a3ae325a71b761dcb6c11e4fc44b6d7c6332923ea835d8b6",
+      "reviewed_sha256": "d04fb14233e2d712cb38a5f0af7ecedae0f31c81d59a1910c7db47fd1ccd6251",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "434adfb70348c17849999a1ec8dfc4520658098d62f612a0c2b7ae97a95238c6",
+      "reviewed_sha256": "0e2ff24e616edd9d492c1540a09a4b3285b6ecae071778b14c9093b17aac2b8a",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "33497c1d542d84bf11cd95d822c5b03cd48f004b07334531b1be841a1a4b5263",
+      "reviewed_sha256": "b1cb9f070effb1a1bb3a692b0893bb3d8d495448951e2b3903e7964a5f7f019a",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "9d9df0d871841af557e4273c57bc789d3403eba0cbba2991643cc4c74f6ebc14",
+      "reviewed_sha256": "4c47f759554cecf8d1f78ed23fc472d6c514b59847791d5f094f73b7ee377576",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "8afdc159a40e2e16fb2f6c39258321a8818847b66153d7e066e3855b3adc97fc",
+      "reviewed_sha256": "72bf58975f991f990664fc3b24a0c7f53c528103d99b49c4d047543f64ca261a",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "dc5498f9dd1b7090e20769ab8a28dd64c9fcae8cfd58afd3b65bdb0579d59c08",
+      "reviewed_sha256": "d8245bd8bc099064b87f3d993ea70fcdbbe6b6b476f387db936fdfe38fe55d46",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "a6b8116b29b0b19cf602e18bfc2db8b4805404a2f71eecd808f74433ec9c282f",
+      "reviewed_sha256": "31fcbacf5e9eea9196f4beafdf5a04b12facbdcdbafaf874fc6842fe359526c8",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "488ffd1c4178c2cadff01b0110d99116f37564ca3732c9d8c00260610c0d988d",
+      "reviewed_sha256": "89ff16b37a637458c275c67a367d5f0d2b99d5eee575421d1c19d90e2653785c",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "eebdc068ba8d6ceb1b9486969fab941cf1c6a931760ebf6f51eaaf8f5d3051d1",
+      "reviewed_sha256": "31de7e27ea2d7eab9cd3e97726b04f9292236262c94eaccc63b0393b63da539e",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "fc6a01a008db2e4bea14d23b037a58f922cc054c8236aeb44e13715f607a5877",
+      "reviewed_sha256": "897e3a84c35f378c9fc91a9e454a6a7da8efa5c8a13155737471537b33b85dd1",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "686ac4ddcdc17c114694bf94ac3becb12db2d11fa1fd121c36ca47b7cacc1594",
+      "reviewed_sha256": "4eb5f6e86cc908e70cae9205088ba4381db99ac6f8348752985e0ee211a90e2e",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/collection-workbench.js": {
+      "previous_sha256": "63d067aebcc47075206f63cb9c3d10e6e04a2cbde4e5e7ab35ab91daf663464c",
+      "reviewed_sha256": "ae70531b38423d0633277ce1d454fe88b9ca9c39b9a55f8c2b0ac7f2211c89ce",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/i18n-en-ui.js": {
+      "previous_sha256": "b14b6ea53b7521124b37d31180e917574c89100891a4aea2cadc124262ea5c69",
+      "reviewed_sha256": "bed94c254b1a2c887bbe14377067c6dc1f755423b39fcade26f6bdbb7056c4da",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/index.html": {
+      "previous_sha256": "14228016d86c0f0e4de02ec884de2cc8f97464954532b2abc3a2662e958cb485",
+      "reviewed_sha256": "345d788cb4d8e5249155aa1ab5bd46d15e1c76c3fc17f3106446d7795ce1aba3",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "d44c3c25452e78df11fdcccf11b8369f21c790cd0547e4b1d1d60cff0ea8eb0c",
+      "reviewed_sha256": "8b31721b64c2c378ed41eaf6c2f9269e9f7a0c1ef9fd56fd2700a843d6bf3fd3",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "1a7b12c31150d5c84dbc3600666b0d6488903d07091142fd54e7da3151e66545",
+      "reviewed_sha256": "fc3ab5afa6fe985a9f1ba388d106c6d7f2eb22130d640aee81c7c4c204c637cb",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "9abf48db61b94066392e29f9fd130689803a7f7f0e75ea4b2c4ddccfe27f8ad5",
+      "reviewed_sha256": "64c20e14464fdc282c9ecba400aa7eeba3737fcd33f0f976705ce5b4e57a1999",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "34000057742d8b00727715c7e62cb0aa2b647eef590af2e9400b7ecaa1fcd543",
+      "reviewed_sha256": "e0b6edbb42b19e8430fe85df157921448f49b56aee02bfb4825d4b5cba485841",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "0a2ba5937f5932634f0cefdd7f93b362d2b7dd3e042a4ae00583342ee0c400ea",
+      "reviewed_sha256": "b513163f110f4f956ce94be38c93b1c946eb1c48ec74cdae9854ffcf9c40944c",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "4f2ed3a780a335e8271559257269a909417c6c2bbca833a65c5c68084b373a3c",
+      "reviewed_sha256": "5afd3237cfcea3e2cfa806aaca953cd0f6f932a0369e0e465d4fd986cf46f4c4",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "758768a83171eaf50be05cee8ea08b6298aa147eb0a3d80c5a551f26ef30af92",
+      "reviewed_sha256": "2b491363f947b88998ce701aac6c074d546f15700459d185e1e2aea1316083dc",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "f5e8a8449851027dc2faf03daa59f3236649951230acac7c63eea1537e716884",
+      "reviewed_sha256": "ce68968e9be17283b65442b3dcf2d3e5343fba97dab95a9a782170f67dcf7d4d",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "b54ac7b50df6964f004376c549a6a62146effb74b1781b274e03e12ca743a3e9",
+      "reviewed_sha256": "6f5d159c7218d52395f58b32a64a22d1846fb134a9d23db42110751ac0f4f28e",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "c0cd6862c1cc899ceac77a00af8d30649c83a609084d930b564393782cb6fb74",
+      "reviewed_sha256": "869c59296a6441506fd3dd649b1f5272514576e8aa12511f69de9233413d610c",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "e8f9c42fe201b37cbdfdc27fb4725309c779500d4b2a14f4bf9fd91e906c201c",
+      "reviewed_sha256": "c32a4090f7527d44edfa6ba8fc5bcf71601e5606a3d82827fbaa9cc45cb316cc",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "66b7d1a26858b8851eba8b6fab838f42c0234dffa25ef69b1cace4a2b1177e3c",
+      "reviewed_sha256": "8ca64f16f9467c794b9558ddc9c022858a26ce5350b3315cbe006aca8e491889",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "743657358120c4f10c282b37c7de908e67058039325c93967a14a87e99a75f31",
+      "reviewed_sha256": "fd325ace2f2a071c4d1e2880250fb19f2bdb6a15987e23b79cb2da2b7258f01d",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "71739062db365975e912ce0a81a3a1ebf0989232db6354644aba1a003e8c7689",
+      "reviewed_sha256": "1ab6ca07d1d50679aa96c297a6214af5870e70eaf705477b20f8ce3a52f9cdb6",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "4832a4087d4bf58de5772870071e27ebd5012cef6032218d91841b9d8e6614d4",
+      "reviewed_sha256": "78e6aaa7e21857109d96cf7b322b6a39334f5260008b51a0cadde4a221af2f8c",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "3e398bd0eee10adc884c3444626c2390d56be0c2d133ffe997861fe212f8b719",
+      "reviewed_sha256": "05421b262aa395ba45925f6f140412009bfbe33dced67d334c6dfb2b2dd85557",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "2b6d384e6019ddbde5399e024116e31b68e521ea85ae4f7480f1a9ba7b0f5b28",
+      "reviewed_sha256": "e4a8d9e05fe737adfec5017df41d628eef41962ada223fd96a35daa8b66fba1c",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "fe83314eed951396350a8dcf550c438d913bb6760a1287da6808ce3ce21438ce",
+      "reviewed_sha256": "048ae619dd7d3849ed4912b1818f4f0a00f056662b2956f8b117bec43588ae16",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "dadc84adfe437179e5935610353536dffc5019baf0a8599820df49f8e89fd0c6",
+      "reviewed_sha256": "ef78da6cd379701fb788832235231525a6cb10b317292b2a05c8157f0140e5b2",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "718ff8954aa12bbd38d7c8cbb0027827233e5396d39b635aa3b92beb9ce54afc",
+      "reviewed_sha256": "c663f8c5708dab79f1853dd756992b286c27c539c874956b7f36dbf1bd2285be",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "e83a74d6e5d61adc6b08495dbca80d1080e4ad8992aded2acd5c7b54dc4dccb4",
+      "reviewed_sha256": "373668f743f478c03397cf07a3451b31f259b0f0a97a972ec29fc81073633a28",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "b18c20057d120107204aaaa59e1b71248d517b1ac2932ab2e49ac7eaa0f92d80",
+      "reviewed_sha256": "52adb2572d5017833f8c679449a371e365bb4ba257d58a2850003af7f204ee9d",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "aead10d60975f777d0fe9dfd62913a94f581e705322d0f91f8ad6acab142ee7c",
+      "reviewed_sha256": "cf1f4c5e7d4e4d6f003af7fc8c454d9b6dc09d425a6df5310dd7f4af51befda6",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "5e91e88683a7fa7c47a8d13fc102569ef6a8d5e9bf54895b8e4d0b2defc64931",
+      "reviewed_sha256": "d2a97d5fe0ca8b25823c3bb2845121709edd0f6b3db9c7cbad66118357646ce5",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "64e7ca75087311ee8ad238c65072585405d028c658f9c8dfdb279b71a4b94b23",
+      "reviewed_sha256": "2047f6fe8da61857be823aaca15f43f2d85d90f506135beda0f95a24c96044c9",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "d779e867b96ecc8bdb51a81840e6d91c4bc7534fe11dc3051e67b904296ef8e9",
+      "reviewed_sha256": "12df18c75aa958892d61f4337b44831ded8f57c914b8e0bfe5076785c26dbdba",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "9431a1ca4f0242788d2ec7e765657e7208a29ecc0b89ed2265bf180fc627cd82",
+      "reviewed_sha256": "0b9899935f5d0388ed3653bfd25fa160d57bb75da5f1e6057b7e10d393a83f89",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "12bec42d92183b249abea0673c0cfd6332b0632f3f889df08e965d2f6363be1e",
+      "reviewed_sha256": "5c2f0acee05eaad04055936f769f4862ae7166b2a5092971f1414afe12bf3551",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "f9ec20e0dd2b6dabd51add3f3843a242eac17808f642be47b69c935499711e6e",
+      "reviewed_sha256": "d79eeff2e7115b76fb9152cc6745b45a65f04f6c89f13b545f6b66aec1c34438",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "d1627b0427c18a0a4d0b94495f1913e29d4b3850bae55ba4ac025fe3a6b54754",
+      "reviewed_sha256": "7c5bf80ebc189d902df846bbbd2c5349caa225b9198f1bbc448644d3861de9d3",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "963f69875a240d43419d45872e9237ec349ce6654010109a05d7f9c332831eab",
+      "reviewed_sha256": "4a24dfa5612abd32f4ddc85d75129fce256fb7af92a53775130476ce08a23b37",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "804cdbd0b26bcb30c5edceab1341566290ecd97c296c8dc4958be466ee6c20c1",
+      "reviewed_sha256": "1531f042563c552dc3d527dd5753fcbf8703ad959356149a26191c6e484c99eb",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "7b5b0ed33ebc8ce4a371563234499c1bb7107a27d526dfe2646164dd2c243a0b",
+      "reviewed_sha256": "b2fa6b61408a026fdf50802f1eb2823033afc722014bab461793c9df5e98466d",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "1b4a23ba92abc62e1bc92894d1cba2e01675c69695eab19407c6f0faf6ac5518",
+      "reviewed_sha256": "7633671c3773e4ae4aebe98aad9708bb883aab6d4c895d9b128ce252eef39578",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "2130aa69e41442f5207a08f65062093d45eaecd79213820917f710029c198df3",
+      "reviewed_sha256": "ef37e583aa676fa7a7d38c6e18137baff44ec14833d22951db0980905bba33e3",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "c784fd160519eb1460bc0b28cceda64884502b07035102e1b47c1b83eb80333d",
+      "reviewed_sha256": "64e1f8f8208255cb9e7d247353d1bafde2c42cd319ad896e04e3f3e1fd359b57",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "5de74c62c744e596cf28dc452ee02c8d9e69e90fac3d9656ce31f1d1adf4250b",
+      "reviewed_sha256": "d0a1ce8dff11e18bb7765ce42b49c94362c3f59004483b8e82328610d9978818",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "d81ceff032932ac4275fff4917905b0988739cc1ef0679e0b06e7dcc0e2ee66c",
+      "reviewed_sha256": "129af88856a606373e9692add30f258d440610041998fbeb16674d04a7c14f4b",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "27cf80f661580941f660930c65ed5f56fb38ebc7734e7e65e8e0a5c36ff4611e",
+      "reviewed_sha256": "506c4912d984051d4fc37d3f3658753d2292ef989a9180c6bf218453b4d9c401",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "abe990b0fb5d13a005491235068180669caf9719833a4ce6f4d18eb6646d956f",
+      "reviewed_sha256": "b88046d8bf5d778ad6dd86bf2bf014e8c60916e507016027bfeb82658e7d1025",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "7cb11b45abe130a805f20de90192f830a392a431e224ed02faa54083f16a8465",
+      "reviewed_sha256": "2baea1cff8df61a62e24cbffe782cdca9b3a395cd5caf562b2f3bc51c0429281",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "85096c92565a5929024604b4e056cbbe912ac90e3712dd3f85b53556471428a7",
+      "reviewed_sha256": "4a5e7618bff5f3b6d5ba60498a1ee02d076f95eb4131d877feb28cf9fc45a069",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "d0d55123f98cf0986fbc4fbf5574b73c4d09676df38a1b235c39fe3ff97713c9",
+      "reviewed_sha256": "62b08782e70c5313620901b433b1bc0d5082a3ab81c2ebd71193306c64682f87",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "scripts/article-reader/reader-glue.js": {
+      "previous_sha256": "0628aee360d9a40f837c89d2b86fc8bbef5790cef9522ee90326f7b0aae32595",
+      "reviewed_sha256": "72992e74d6b803179398e9c71862424542ac93d53b7c14339cb981dcefbfb757",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    },
+    "scripts/check-chapter-packs-perf.cjs": {
+      "previous_sha256": "5c36363d66da0bf0711c0eedbe3184579daea2f22012d02b62408fb070c584dd",
+      "reviewed_sha256": "7c7cf73af957e8c52774bef283f89d0326b640bc382ca3af4e2119c1c6b5fd0a",
+      "scope": "Wave 109: Add shareable & cold-hydrating ?dt= runbook deep-links, ZH/EN state persistence, keyboard triage (1-4/Backspace), and tactile probe links across all 24 decision trees; add Copy Sizing & Reset controls to bilingual 4-tab Toolkit modals; slim collection-workbench.js (-9.5 KB) & reader-runtime (-270 B)."
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": [
+          [
+            "sched-ext-hugepages",
+            "当通用 CFS/EEVDF 配额调度在多 Chiplet 大内存机器上遭遇跨簇缓存失效时，进入 sched_ext BPF 专属队列与大页治理。"
+          ]
+        ]
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "sched-ext-hugepages",
+        "prereq": "先掌握 P0.1 Linux 进程与 CPU 配额、P0.2 虚拟内存与 OOM 账本，以及 P0.5 CPU 多级缓存与 NUMA 拓扑。",
+        "required": [
+          [
+            "cpu-cache-numa-cxl",
+            "理解多级缓存行与 NUMA 拓扑延迟后，深入四级页表 STLB 覆盖半径、2MiB/1GiB 预留大页与 Linux sched_ext 末级缓存亲和 BPF 调度。"
+          ],
+          [
+            "virtual-memory-oom",
+            "在标准 4KiB 按需缺页与 OOM 账本之上，治理透明大页（THP）同步内存规整引发的尾延迟尖峰。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cpo-ocs-liquid-power",
+        "prereq": "先掌握 C2.4 超节点互连与智算中心（NVLink 机柜背板、RoCE 胖树与液冷基础）。",
+        "required": [
+          [
+            "nvlink-rdma-fabric",
+            "掌握超节点铜缆背板、RoCEv2 胖树与基础液冷账本后，进一步拆解 1.6T CPO 硅光引擎、MEMS OCS 光电路交换与 120 kW 机柜同步功率脉冲治理。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": [
+          [
+            "serverless-wal-pageserver",
+            "对比共享无状态主从复制与新一代云原生“WAL 即数据库 + 多版本 Pageserver”存算分离架构及秒级克隆分支。"
+          ]
+        ]
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-wal-pageserver",
+        "prereq": "先掌握 C3.6 LSM-Tree 与列式存储引擎、C3.4 存储备份与时间点恢复（PITR），以及 C3.5 主从复制与故障切换。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解不可变分层归并存储结构后，拆解 Pageserver 基于 LSN 时间轴的 Image/Delta 多版本页物化引擎。"
+          ],
+          [
+            "storage-recovery",
+            "将传统全量备份加 WAL 时间点恢复演进为“日志即数据库”的无状态计算分离与 O(1) 秒级写时复制分支。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cilium-ebpf-cell-architecture",
+        "prereq": "先掌握 C4.5 Kubernetes 网络与 Service/CNI 机制，以及 C2.5 io_uring 与 eBPF 内核可编程数据面。",
+        "required": [
+          [
+            "k8s-networking",
+            "看清 Pod CNI 与 ClusterIP iptables 转发瓶颈后，升级至 Cilium eBPF connect() 原地翻译、Maglev 素数环与无 Sidecar 分层网格。"
+          ],
+          [
+            "io-uring-ebpf",
+            "将 eBPF 验证器、XDP 与套接字钩子原语落地到万级微服务负载均衡与 C(64,4) 混洗分片爆炸半径隔离。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": [
+          [
+            "cilium-ebpf-cell-architecture",
+            "跨可用区架构仍可能因控制面毒丸全局覆灭，延伸学习单元化密封架构（Cells）与组合数学混洗分片（Shuffle Sharding）。"
+          ]
+        ]
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": [
+          [
+            "mla-dualpipe-kv-pool",
+            "在跨机专家并行 All-to-All 通信瓶颈之上，引入 DualPipe 双向对称微批重叠与 MLA 低秩潜注意力协同加速。"
+          ]
+        ]
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mla-dualpipe-kv-pool",
+        "prereq": "先掌握 A1.9 FlashAttention 与 IO 复杂度、A3.8 MoE 专家路由，以及 A3.18 多租户推理网关与前缀亲和路由。",
+        "required": [
+          [
+            "flash-attention-io",
+            "在分块在线 Softmax IO 优化之上，用 MLA 低秩潜投影、矩阵吸收与解耦 RoPE 将长上下文 KV 显存再压缩 56.89 倍。"
+          ],
+          [
+            "llm-gateway-routing",
+            "将网关层前缀亲和路由下沉至跨机 RDMA 全局 DRAM/NVMe KV 记忆池，并用 DualPipe 双向流水掩盖 MoE 跨机通信。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "multimodal-computer-use-cascades",
+        "prereq": "先掌握 G13 多智能体窄契约与浏览器沙箱，以及 G7 智能体任务评估与独立产物验收。",
+        "required": [
+          [
+            "subagent-browser-harness",
+            "在单向分仓浏览器沙箱与宿主事实核验底座之上，构建无障碍树 Set-of-Mark 视觉锚定与 180 ms 界面静默防竞态屏障。"
+          ],
+          [
+            "agent-evaluation",
+            "将离线确定性评分器前移至运行时在线门禁，驱动高性价比的大小模型级联路由（省 71% 成本）与时间旅行轨迹回放。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "sched-ext-hugepages",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "cpo-ocs-liquid-power",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search",
+            "serverless-wal-pageserver"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "cilium-ebpf-cell-architecture",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing",
+            "mla-dualpipe-kv-pool"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness",
+            "multimodal-computer-use-cascades"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 105,
+    "reader_mastery_claims_added": 0
+  }
+}

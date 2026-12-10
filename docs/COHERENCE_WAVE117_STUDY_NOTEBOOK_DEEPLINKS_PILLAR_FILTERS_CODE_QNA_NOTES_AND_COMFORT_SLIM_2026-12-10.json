@@ -1,0 +1,3373 @@
+{
+  "reviewed_on": "2026-12-09",
+  "base_source_commit": "5f41129b8cd7e4e707ea138381a808b7fd41143a",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE116_TOOLKIT_DEEPLINKS_CANONICAL_MATH_DEMO_ACTIONS_MODULE_TRACK_PROBES_AND_TOAST_GUARD_2026-12-10.json": "0117cb0232add81ef834528c2808ef2f5e5b9cbe97cc0298fb4ad53295ccf969"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "0d3b049c326f3f21d7419bb2dfb0b631e6adc2ce933d32c42ce0f082354f0aea",
+      "reviewed_sha256": "a26eea2f9237db0c7d00594971f9d73c7755d8cd897a1fdcbddb9ba17386d1c1",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "5cdd6064152e035deb471827ee7e34d957c17465f27ec25210b1d8f77a52e563",
+      "reviewed_sha256": "19485081edba39fbb3b90bef90d4c283ae710efb81d347addf65434c4ba7ebbd",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "fdb797da1b654c162c8f1c17f0cd71afb6f8cb7ce6e635ad591ed3aaa0b2234b",
+      "reviewed_sha256": "adb18dab19429d928f6e839be974cbfb5761328711e0651fda4c23526401974f",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "76acb7d2b2dc742c4dc120c9f8f07363c03b0eb8d8db4b5708f7b8ba405722f7",
+      "reviewed_sha256": "04052d47fb5c5a229e13472d38b59e4e9756c1cb73d737b5fca63deefef83046",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "c9fec02b542bb5f74a59919cd25f284e2c4da76b8dcbbf74a6980c202aa10b0d",
+      "reviewed_sha256": "05435e9dbf475c34b85dcfb2487c0c3868cd1c6cb1aa83f8f90cfb045b87dd39",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "f530f0697713dca54969acb1fdd008fee51421181af1038f6e14653ecac6296f",
+      "reviewed_sha256": "ea9c8f04b0d35aa869dcce26e7b9d0ade1962043f40a825128df26ba629a0de1",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "57061f5b2a3642fc494eb7d1e55e2fdf3337ac62e391ade0b8a5a687277c735f",
+      "reviewed_sha256": "7a44f7168cedb5a45e3544536247a739298d9c687b3c6b37079f146fb5a9a25a",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "b26c8e23b6846abc04b2bd7051eeda912fe6c843505d48c77ec7ea0015da99dd",
+      "reviewed_sha256": "7339363a856577e338637f874efc0df54e11709e098e02ebe145d4f0b57ad149",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "49bc91772d2ff4e20e54d4a3e7fec85551e2819e976b3e0e4aaed3ddd76cc2a5",
+      "reviewed_sha256": "5474d106f13d7e49479ac63df56609ae652f2fcb8e934650cf3525ce7b62b496",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "14ca4396e803693bc652541218ae058a9a713ddf9e0af4a72ed3fb7f1ade562a",
+      "reviewed_sha256": "f669119eeea97040893d74709e467c07928d7df09fb88d16e3f028de3746f5c6",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "75229336e58690da775021ab698cc9b33d73d8f89781d77399369077c02529b1",
+      "reviewed_sha256": "15c06e806d1c2bf44bb55a31d337b819115db6daa0ca3f5cc7450574f1ab83dd",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "9f3bb8f7c38f0c4043f59b3e9af71f526db00c8492a396bce1b72ecd73e52cc3",
+      "reviewed_sha256": "7c142922babdd823aac80504d0c3eb220eac0b0eb738f093ecfd5db8f92b41e7",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "548578e37cdcbb15be96e60a3977d46c34cd88cdd783bc0dab36050af73ace4e",
+      "reviewed_sha256": "ef1ffad856bf7fce371964b3c229a5dfc30a2a91ecd05ca1295f0eb0afc936ad",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "bf597ff3edd5ba2093a87eb341a04a973902ad2dc578cec1f7d2bf23262cccd3",
+      "reviewed_sha256": "8ee4d35fbaef591e8cb1cd80e15f3790cec6b412b8279b439d257cdf21080910",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "482549856c8eeb389d867c0a0e4babc07643bf658175e1c6acf55a6fe1fbbcf8",
+      "reviewed_sha256": "cebb80f880ca42db48ff6ea8a5892edf97ad6d37cb6b3a6aeff4fe93919f1149",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "6cd9d65671d200d5c065766c259d767f0bd034f4c7c21e2abce416b24112c3ec",
+      "reviewed_sha256": "1aaf7a95de32788b674dd48b062b93a26a1fa8f4702edcde848e8bbe56217d60",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "9a3e1a23042d8737eee1c7a403cb055cacf456fc2aee06a1a0a4545401c3b2dc",
+      "reviewed_sha256": "95b65b047f9b91ac8631c4d2fcdfc828007ea7fb746be6d73ff843f452f6c4e2",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "0565cfa6a0f508d1d499e2d74c9fc69349d15afa504868f8be7003e420e112fd",
+      "reviewed_sha256": "a64b350c25ffaa4362a3e1da9ed4de1c45d03a35263f2afde35d0e9c03e4f062",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/cilium-ebpf-cell-architecture/index.html": {
+      "previous_sha256": "629154197806582cdeb339d72b3f1bda1c7beebd24128bf5e90b347783f66996",
+      "reviewed_sha256": "c4a7a74a61d33014053168f9c4c3ec5ddade4c3fa614b2ff5390370638b198d2",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "88992e262041dbb5695732263dee308a2916f4c20fbaecfd29b242db2ea6dad5",
+      "reviewed_sha256": "956ad450dd35d0ed7198493f8e7875c3267a4b025480f0a70dd5e9cf9de3d8e5",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "481a35f2570e3f53f6a33abe356505119e528b74edc56d3df2b561b08d82bd00",
+      "reviewed_sha256": "b27975bfbb4a17a7a2a19117942a079aea74066ffc92bff2687345ff4b6fda12",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "736e7d3e15b39c58dec8c479b2353fc663cf889f3e0271f9490f485e586e7b15",
+      "reviewed_sha256": "6e5ae53dab68dca8e78adb018a34668717fcc7d4fb50baf251767fa856002436",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "80023edbce1ac0b949a1c18c7b2f68c5efd1426e79858a52394f70d89a95107d",
+      "reviewed_sha256": "725d528e96a4065e343f30460fd9859c3004a30f0a285f4a8a76a7317e837ba2",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "1edd58b67dc506448f3480d7a5c3480d0d333e9a9d912ff257a10c49fd0c0c52",
+      "reviewed_sha256": "3e5844bb8ef8d7a117e0c37c7e6f9e2caf8762047906ad921fedbe0c702ee8b7",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "9f75fe01ba5661973920d50e168f8d330b89afed72975bed43c99edf66479ade",
+      "reviewed_sha256": "e6dd57a793c84342fa0a3ab0301a49daae8665b3e1871bec36ac6222ab1de8f6",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "3ffd320a9e2e6bd0e306df928f3de0479ae8def0e66bb53342ea1cc86d8ba849",
+      "reviewed_sha256": "1cbbd748a64f2f354aefa1ced948434ba5a1ca36684529c3dee3c246479cda22",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "9e1dc5d27dbdf85aec0b6e835dd71ed58cc077a9228dcf3bbb0f689490759127",
+      "reviewed_sha256": "5fc1f1c3d89c2b240a38c624b3e090cad0b063037f6a6f1aa869209484e0f2b6",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/cpo-ocs-liquid-power/index.html": {
+      "previous_sha256": "eb59d077d2e5a35682398484c9eeacf4cf4d0268dba01149f7342129550ccf49",
+      "reviewed_sha256": "c29e1ab0d3070f1adeab52c054d697ebc8939eca52f8be35f36ce2ef1b4267ff",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "944cadf51d5e49c04d607cf6e083b177249a74c5477f4c6139f60db16bea9d8b",
+      "reviewed_sha256": "35701401cdf00d34acffb42ccbb670769f767e5c28c11772fd0bd3b9d097e312",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "4fbc79cbe8d0f49cd93330efa2584f5ad7968bef28969de58195b8dbb66c1c14",
+      "reviewed_sha256": "8354e08aed84b7bfc5cf31b4d6228d20f04699a93206cef9b3d8ad612456336f",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "4d7e15f613dc5690bcd58700d2a08414daaab0f4c6fda17150c0ac0c08f714ac",
+      "reviewed_sha256": "3cf750a7df20ab66b375a4206d8e1c433df2dd31fa5d2174fc14deb423e12f33",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "984e5f639db710f9af5c895c225e054b8385493c2ddf7ef57c3c1671487d6cd6",
+      "reviewed_sha256": "4590b4274fd4319433eb55b53ce7a5b97b0745bac6bf72eb1b9fdfe1b4b21405",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "cb9ecef6ad2eb8d106ddcb758828626eb9fc4f87e62bde71d1bc2ff0aa65f325",
+      "reviewed_sha256": "85194d1bf8aca3b261f111a64b1e49f37de0bacbcd589372166a4779d6ad5662",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "747d2167e305b0bff86f7d97eb0e65b35d737f341d5d3a891dd240e4721a4b28",
+      "reviewed_sha256": "8aedde144b487f61eb2a38104000cecb874aaa795cdd61e1c16c3a17c3895eb1",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "b59ce592c927e54a0ff1d1882c6fe6f6787d4f8fc1747502e027fefefb7b2ed0",
+      "reviewed_sha256": "9028b5b2d724bcdc21f57013b9d9f190984ebeaf53c76522a43bd6cdd1248814",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "6ba3be5cd6ded1bfd60e86b02e4f7b12e9cf238c0bfd0843f4db9b0ad9cd8766",
+      "reviewed_sha256": "42e3be7c84e397be0da19ddc324a80d9e710d7fe3d2e336a1fb057a612b2fabd",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "645ae53bae9b78a501791f964df6c9243061f982519c266adeca6b11e0ecca5a",
+      "reviewed_sha256": "31e6535d08485f290342585b5afe80e616faa34496aa7b01b1206e31ab1fc115",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "7a6168e8e9d5f4beccb376ca4171d39cbfd53dd79cb15fd39fae8e9f9799069f",
+      "reviewed_sha256": "9ae3ac07fc09e1858dd87c35517ea689f231b084eb17680176d300effb61428a",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "c566afbdc8fc320a891aa903cbc717b3252dad0be1af625630a2db1e4c184a5b",
+      "reviewed_sha256": "d5b3040f32bfc9f0f888d8691cbb6e5fc035eb5a986e9bc39eae6e33aafd37cd",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "ca36ec5a7cb429ae86be5aa2057cdb9d4b7c165c961d440074f965124918ecbd",
+      "reviewed_sha256": "764f0a091da731749db519e6fa154ef480ab4e98537efb62d34831d0a97ce6ef",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "1ddd9380b4bb1c90ef702998d1d5e01a87b4b957a5584cdd8cab343698d9824e",
+      "reviewed_sha256": "ab8fdf0a9aa49d068d8098b38ff1781500b2fa68b656c675a9217be048689d88",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "b8cef93f5fb7a18f96f9f223b18b32c7fdc959358ecca9550d218c627e2f8c4d",
+      "reviewed_sha256": "d339cdf75c12e1916e685c96776388b96de9ffae73228ca26ef9d2ccf6b94c02",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "eda499bf0b180e01a37d025890e42b4b29f79dd4193466db69b9f67aceea64a7",
+      "reviewed_sha256": "5a281eb91c64ea54fb572bbbb919bd8fe3ed883db754e0e094ff8556173a5438",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "55b09017f694bc2d2e3277d85e95cf9cd7136e086ee9908b5bb74452149bf7ea",
+      "reviewed_sha256": "dad00de6fab7593d96b20b19ddb90a38565ea033a9b88e11e07d1ae52332c661",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "9669720e6c4d222fae76baea06baf932f8daf97571ea419c76343f45c043967a",
+      "reviewed_sha256": "0620555ee9e8108fdcf873c73966308322e8eb4569fe3a3eca48de79361fc612",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "ff81dd67b7e6ca453033ff89c3e8e0efff2c688edf9e7e94c11d65f9b30020e6",
+      "reviewed_sha256": "07cff8f8bbf9af144728761c232295959f520cb1103c60077cbf39b9c0d09cc7",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "dc75ea3823e7b43fce9b3ba85e538494347851851ac81f1577e9483f3e10e01c",
+      "reviewed_sha256": "1870af9bdc99e737c7ed5b314480026d5298d6aa5a6bc564a7e9487b592aea7e",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "29ced6954abd6f65bda4e82b56fb83956d0ef6963ea273a4d57cc11194657fa0",
+      "reviewed_sha256": "50dbdcb74ad58c9394d51a19056c23280df540d5e373c1ff3492f58691a036c3",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "e7321027dbd931d1a4f30e1bdcb61d860a50f54ddf404d031e72341481adc744",
+      "reviewed_sha256": "127b68e6a2323261d3dedc8f2e04fe24f7aabb731df7e0c5440cc1ba18d0e991",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "b5f8d4298211aa19424e2a8291b56ba6db1f13245136da41c3414e33a79585fe",
+      "reviewed_sha256": "59fd2a5a55bba47c88ac15289bc0725a2d88a5b269f48aa1ddfe699914832eb8",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "3e71d7730fe19b44e3f8bca32ee34ba1b6b86dd79b2e8ad2bbca53a356ab868a",
+      "reviewed_sha256": "2c713311820cbfc662021e7edd8188aebe89f9b95f611c41cc3627ddceedf16e",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "2796e634d733cf9ba3941e5dc84f64db7e44fb5417e9e989eefda2c2ebc532f6",
+      "reviewed_sha256": "ddf2d0866627ac05264d0ce14d7d32adf2e3a8b98c6a6535a6f80e68b0921822",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "92ea9051c5ae2c45cc25a04419735f8c78e53c640a4556b0a656c368b32ff6bf",
+      "reviewed_sha256": "aaed15a9628dadc43da666d6a4dea0f19ad9c7695ec38583c87d0faea7038c2c",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "2536fc5035383ad4293f9e3e5ee3f4e9678920edee921fa7398d1a97af36a662",
+      "reviewed_sha256": "8935256b8f9f4bf075aacd53d7f6d298aeb4d139d49f584a6c448aada07e9b54",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "746ad86709926350ca0576c9db95f1436a10df0640cbb0a958b92c0b933919cd",
+      "reviewed_sha256": "ffad57d07942120e2297d5128d266b44e8ca18cfb335bcd8cd8f3849ec4ef3bb",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "4da99464f74dfd9165ee20bb5de57348e4a67f4f9c602ad48cd52ff5f3a1331e",
+      "reviewed_sha256": "48e1e49e6a8f0764b4666bc7a43ec043846e3fde4499e7545bbbf923cc0fb3ef",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "9986dfe02e24e8b21f699bfbb4b1e078b3236c9dd1e0c63dc9c393721437b5b0",
+      "reviewed_sha256": "7caf1b9adb6787c4eaf49e663ae86ce0693db931a6118cf397f7ac8e862b4e8d",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "f2b82d59ebab3a2f1a034c5394e41fc36bacdd068e523fe6c1c566a0853a0934",
+      "reviewed_sha256": "79f5f486b5ecd317e28cebf38bb21aca596855b042f684b7d9510429e80c1871",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "fac6762e046891cd5f30ca80734eb14737a1ec87532dc4601a18200e84a66331",
+      "reviewed_sha256": "3665e21626235698270d22a870497d6e01dadaf988a867c9f7ea34d8e6b6a6be",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "767e0c1ede43bea7b45e95539f98565667702d197c9caffe968cfa2148eae873",
+      "reviewed_sha256": "4bd41690ca109f08ea4477b56bad5bc22018bec506a246eeee0f160039f8ef38",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "bf66ee66039e0789ef32f4786ed7dc35fa234b684ecdac5bdf081d1c05f8678d",
+      "reviewed_sha256": "12a286ab51807129f85c87ac4786ad2ff3efa8d7df0fcca6f64fc69a5089fd37",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/mla-dualpipe-kv-pool/index.html": {
+      "previous_sha256": "0a99585114746d59d3b424a4b890d774331083f7e078007289b3f59152bd5890",
+      "reviewed_sha256": "36a6b891398663813d4343c71c03e558802bc2b8116ba0029c9f2a3dfea3cb02",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "a785f7de0671c2dfcbeace5104da6dfef113ec987e0542da40386226d795df0a",
+      "reviewed_sha256": "f603e546105677aecf2d1bd7efd7f163b9048fb708876c89dff34d6d254985f8",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "157ea8141f35b467e8f3c99aa01242b333ecaaabaac02ea677e4af958dafeb98",
+      "reviewed_sha256": "25ed328e7f9c97ffeb608b8014c32f1f15b3d598f63d7c9357a0a42392c7cfc1",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/multimodal-computer-use-cascades/index.html": {
+      "previous_sha256": "72714b169680afb278c1ef15ac1e47204f8a81e84f0b36f64b52b80255005110",
+      "reviewed_sha256": "5b03e6e9a0994b491c356c2924abec006ad5c4cc431b39ad1be00d22b98c637f",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "b7a7220dfd21fc3e3738bc0f0b6b04a567bfd99b325a12ab6bb2d189637e4b45",
+      "reviewed_sha256": "cf7ae1515765c1b82d107baa5f613d9b5763cc6fd0ba7767748f5ca3501a3e91",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "4bf519294e48d56c8be2c7fd020272ee6774d7694e85eccef8f8128b3a933be9",
+      "reviewed_sha256": "59abb3dc90bb41d5a93ea8f494eb2be6c5349b07e26ab720ae5b1aed294f97df",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "025341fbe2de9e9b70ce852c79f1d856dfdc2fdb4682be0a47a3cbbea1080828",
+      "reviewed_sha256": "d4a3b7583e6ca557646beca1dbb9a8a021344d7cef5cf0d5fbf6c1231ef976fd",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "8fa6d675172624dca2a57cabf4833d8b1abe7911bc9930375517105917826208",
+      "reviewed_sha256": "181b3aa22b8cf4ce181205c9880ae0d22204d2e75490406e93f2047f8a66c0ae",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "56685d2db516a38a09ed774bbf4ae751468e84dae802189dca687132b84357e8",
+      "reviewed_sha256": "6c03faa10e37c9ec5fb7f770ffa604d0e73526c199d45a725b5c2e46b9b84592",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "d95b6ba333fde5c62db1afed6f8653e1919c92c10548eca5e7f4d77c15a498b2",
+      "reviewed_sha256": "d6f5ec4ec97ba57201f9c2944ebd3d4bf8c3b824fa984dd9146798df56c4be32",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "9d5b7bab3df5b210022d8347e0d5a16f0fd4de22bea6fe2a341a0e9ce36af71c",
+      "reviewed_sha256": "52a408a26a029b821a55770cb229ea0c99ae49bde47fd453e9f02c090246e4c3",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "b93ef9a065434b52d1bbc7ed8cdf53d700a46c2de036d8d046f063f228c35293",
+      "reviewed_sha256": "294b3826c5b2a448872c0b7b85fb8193bd6a796322e6efa89187251efdb0117c",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "94b4969bba5cfdea70e9e7446564fca5a47b4ea0f20435e9efc491988febc685",
+      "reviewed_sha256": "e1f4fec1709cf2b80e7ccbef27d9e43b60fc3b30ac07dfd22b19df88b718744c",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "bf1ca02b58253999a6491eaa836ff3ae03e033c360d2be952f9ca35576b646ac",
+      "reviewed_sha256": "be789d4ea8df50d94f199dd25cb20dc7a3fae29ddee79616da659efc665321f6",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "1085397cb51cc14500dca1a283094279092d19f2b8c0f8bce2984da2568f1d72",
+      "reviewed_sha256": "2e95764bb836e425feaa7fa08f74ab3947771d17fede653f7d2f60185174b45e",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "e9c04b1d865c6bc57105dc6b88f9511f7a2cc446bd43aa84878f4a0571b7232f",
+      "reviewed_sha256": "b2b2b1dfabea46d736d0bea7e22aefcd481a85fc5071e6dc9f81829723b28618",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "beba6ed570165363d30e0e33eda8634c82aaea74bdb27fc7f249554e4d282b07",
+      "reviewed_sha256": "de71abd7a3bf164aae74f9f48cc0a9896e555da4336e44f5c63a6b4a72f72a37",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "b9c7f3e3677d7b197b51d9a75a3f4df99ccaf7837c96161a8910f6fad971ce6b",
+      "reviewed_sha256": "36b96cf48b304576556d03be0fa9d843412d465e52ffdc4ddc09c815b21806e5",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "9be773ed39842e7318784e9d9e7c779b42ef094904c451c9cc29bdb3c39b9684",
+      "reviewed_sha256": "0f6b5c3cf863774696edccd791a1e8812a13124bd2ab0752d6e7fe293a8c705a",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "9056c0aa81b41123d416e9fa6b226bab8842ae9ee9fb2b6db0f9cfe1a2795d55",
+      "reviewed_sha256": "0da4c66336c65c781b009841a2c0e1f203bd5ea186670903a431248b00829e36",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "915e19ea1e4c3f8918bc6a65b8bd178fcd4e0fac0002ac9ea2ce1d695a4a1742",
+      "reviewed_sha256": "8fdbf320a841d7687015361d99328a83f4eb6be1a9769ecd9150b738a21c731e",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/sched-ext-hugepages/index.html": {
+      "previous_sha256": "7cc5d86073fa5430e9d3aa93d9f607d459da3597791314191d05fbd058c14afc",
+      "reviewed_sha256": "f61223bc1111deaf51699afbba17a008883d2cda428596bedbd8c6e76e36fff1",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "3038e8630f43e49fac1a04becd10e41c56f16b4e573bf98bec0575db01bb6e54",
+      "reviewed_sha256": "8cd3627db2756ddd4fdf298b6b370760786d2c66fb5471cec4b5a8506f3db858",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "8468870b038a683a51ebd0b5e6e9c4914ca9f6968012b6b8cdac46e848359577",
+      "reviewed_sha256": "14793e411a648e181a552e893b7b48d854fd7ea4bd83a56911a4ea5dbc8c38ac",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/serverless-wal-pageserver/index.html": {
+      "previous_sha256": "b3d52d73e0917dca2b01bf0abb554aa1c2e0fc975ddf29f7ee2698b8d4ba09a1",
+      "reviewed_sha256": "bb8a0731f625914b15c1c9a26cc8335423f4376a7e82cb9c175c7a3f1a089576",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "9f10c94f5334db5fe293e59e1e69c23904d5559527ee785f98bb79f673607a61",
+      "reviewed_sha256": "de32ddc3be465195798cbeeb8c5c05fbbd6e2fab1834eb62d3e92bbd5df895e8",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "e8eab97e06d774d50f8f6b072b4577eac45e938cda821f8ebb699521c56aca2e",
+      "reviewed_sha256": "6d34047f58865f5dcc676b073601ab004dc79daba3aa4679db231bea6d1fdf78",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "72ae2dba91bf6e3a6849f1e626f39da554b64aab3e24f4e08eba0c716b210b18",
+      "reviewed_sha256": "2d99e7b0db38ad55736b82ec4bcb4812f1255d28937a47d7d7644f9c9bddab8e",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "2ef27fc644deb3b84544591917eb292c9350922078ed9bd6b172f1f26d5eb1a1",
+      "reviewed_sha256": "43ec8236ffe919e2a6b452bc207817ad0f6f197c91a400bc70e521e3e046996a",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "ef2d74a8bbe66d9c64563423a8eab3dd19fc6b1be9c1426145451e84bd542f45",
+      "reviewed_sha256": "de170867012cfc6a162bc7d44fe3408cee668331e7e4cd2e12cf29e387ef23fa",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "80f38c2777327446d5bed00b80fc5f0f6dfa370b336f0f4077fd2fe7c0f16b9d",
+      "reviewed_sha256": "df455cee302ed0f945afc26196ecbec93cfcb382e2340b3292195783e34a061c",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "94e25cd5c73bb41c6baf9f2bdc313656de72b962cbffb1bcf3cbb538c930568c",
+      "reviewed_sha256": "239b09c1b898e075b1e581507086b2c988a7891be5cfd9388d86dc79ca65d751",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "90f999347572cf13c8e45629f529687539851be278f6d99e53f270e1f328cedf",
+      "reviewed_sha256": "90884d81d3233186c7e9acf305b2168700d4455ff97714ac6f453b1cebcec7c0",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "e545a4be33bd4c32f072d2059db088df1e1eef8ea26c56471e0e5a70df12a269",
+      "reviewed_sha256": "1052cf2147e41454e584e01ef7ecd4afefd299f78ce342f57ebb554e4abca333",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "a9d1081d5d88f1105a74a9e4ea3027fb14c760fbcdf142fec4203e8e129f27c0",
+      "reviewed_sha256": "39bb0e838e6f112e61e5925f241b42818f07768d25332194f225fd198834933b",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "fb8ec176b4bc38b11e590bd34a87b53282c7772e4dd0a77467325c46ae695574",
+      "reviewed_sha256": "321de9a1a2379ecddc39ce23e97aee76d7f90b9e2a5e5bdb063ccfead94833db",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "97894af9779f044686fad3ade15889bb54c2cc454b0d633e65a47d556ba9c4b2",
+      "reviewed_sha256": "53304b94b4352b682a97456282ba11b6cdc13dca6f4f914e74d66faa2d0b461c",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "89b02932057b86a1f6d56f413781ed24308d7b1d5ea4271b03cb9ba8218b0e1b",
+      "reviewed_sha256": "ff177d043cf9010112f04689fd7e801c6bcb8314e7cedf7f15e65984c99354a6",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "daab384da692c93cefc1d115ef3a39d983709c66badc6936b0628025566205c9",
+      "reviewed_sha256": "0896603b8f52ecd79c2d08d8b4e7716c05133d429031de0bb4c4dca8331c7bcc",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "9c7309eef8f0f6d3a668920a0cdc1c784d817108e8d95136fe46b1a040596967",
+      "reviewed_sha256": "d75b5e9f43f2e93a825a902346114e03dafbb1fa998a08e5f01ef393825f51f8",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "7bf8979a7a1b400930368328639305b61c9a07b1cefdf3557087d5b2c1fca304",
+      "reviewed_sha256": "4494e7d5785658fe16ee6f4ea6b34f7c52d594cd67c3aa743007d746dc1db48a",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "3c196eaee9ae27bcfdef41146ed9b7cb23a18c1065d81ee1521357d80e8aab8f",
+      "reviewed_sha256": "0a7d712603e6337f91f359540563d3305144645de6d8e91da0e16c28dec8d9ee",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "a17f2207937ed1e08fb7223d1b4367e752bc141af069566e4b7138bc9e941e1d",
+      "reviewed_sha256": "6df346fad838963137730d425c95a8ca750ed3edc28e122e5311b26c8c281b39",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "8efc068bda5a8ddf421dbd5057ea8433ff9cd4dfe47ca6f53475790bb46bcef9",
+      "reviewed_sha256": "4f5b5f54cfb102b6b24317d5c812a3448167504727ca35771749ac61d1755166",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "3e8ee06e4f9c6d3eda4b2540615dc1c95bc53bc0a6ae379032547508b54c8ed7",
+      "reviewed_sha256": "23fd27a5d85f3e29b17623d2857788f79821d74235d4b698f459b6d37a16c1ee",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/chapter-calculators.js": {
+      "previous_sha256": "541a9b45e4a1a171cf8a0741b7ca75b356e1730ca960121baebd3bdf3cb54f0d",
+      "reviewed_sha256": "31f2cb7739fc7cb98a3fd2ab1c620de66c490cfc9ebe2801aee236b9617c5c6a",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/collection-workbench.js": {
+      "previous_sha256": "4ea5fecbace382d3a48518d971bdccee60457c747ca3166f81dbe7d6bf7893b1",
+      "reviewed_sha256": "869197f926550f56d88eecd3ed002e06df0bd30cb62470d2073760d200f5f581",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/i18n-en-ui.js": {
+      "previous_sha256": "d7cc25aa7f09c324052f02e95e05e9bdeff9a19b195bda1cef26f9c3e22d6df4",
+      "reviewed_sha256": "759d164ea6cac526a1254500e19488ace63acd07be29cd84ce83a2788cc525ef",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/index.html": {
+      "previous_sha256": "12503256c3c6acb5117110e308cd6268508af2b0aef7e7c20030c99a0686c08e",
+      "reviewed_sha256": "5eafa3270d90db2938e2a9b3d9ce90fbcfa0b831034b640f015f64bdc2feae02",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "635d4eb67fb19dd2aa15e62bfcd08e10f32e43c035ae57e1bbe407884f74eab3",
+      "reviewed_sha256": "3d57f90bbf15a21783bddf88ce435c7abdf99dcad378a6305358085468893ce0",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "25c7bc60c0e9bc6ec81e728d111c4b676311ed609f8a54085f98c27f2d886204",
+      "reviewed_sha256": "36d613f2dab171c2d830d9e6a9c9611ebf5bd85cfbda71eb6b018c8d69ca8dd6",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "624696055cf2dfd4aff7d91ac11c2d31a0a4b780ba3c45612fa58edf8a749eb1",
+      "reviewed_sha256": "a313265ec66f093a631168175e5652f995560e6c749424858c32f54840481760",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "4da9aeaf0a212ab109f1415add5e9cb69664949914d2270b81711e2c35991901",
+      "reviewed_sha256": "cbfa58d8cd0421270b53dcda52753a5a87f0eaafcf2b7e71432da8d8f5e70a73",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "78910b2e632c5faa1d20a617c24707c2c4c3e7633e8157cf5b5d149a8d5d3d68",
+      "reviewed_sha256": "dd5b738ed223e1e3dee530335d53d4f2a520f9f15add2ab159a27e24ad1bf83a",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "d5cfbf2c627bb713a18637bf2094feb47d4aa4faa3cfcd832f9ff5344d217aa8",
+      "reviewed_sha256": "a9757548f27052b205c04e878133d40dba4fc1362bd32e36892949eae3faf730",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "e245a5b5d3fa9a71a96e9db1e12d57c3aa15e92aae7887654cb5206f01ecf910",
+      "reviewed_sha256": "94a32ab28df8707cdd2f9b1016430f82e093fb3c8d1a3b767faeb5040d151c23",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "ee2e48795503dc43e061e04312221025edfa8414a451b412c0dccc562cd2cf92",
+      "reviewed_sha256": "66182c0d37262648cafed975c44f64a8dddce49f3eb5691ec60a65283b6f7ad8",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "5e617acdfb052bd6f102261243def5bf1bdceb634a7257e0d502300260dc8c53",
+      "reviewed_sha256": "1aaab149a075e0317c4892344a4f71dfec58eeb27eac010f869f373c1002e12b",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "4d62c629e3e44d988c052bf06697f3744375b8b5e18ee4e84341da707a072ed0",
+      "reviewed_sha256": "eb7e3b402a2d42afd543bc9cf265c78db30be9a2eae998de66e1ef009bd089ba",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "1f12b89b6bdfaebee6c081615302a4f5a872dd5cb9c34140a7b602446c2e9931",
+      "reviewed_sha256": "059550d2f35fb930106b447299c6566745d0279219ffb0bc20e415da97bb8e31",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "137ac6ad78e23665c61a0f7ae2093fed8cb053de5cef38f09cec762ebde0ce5a",
+      "reviewed_sha256": "29f9071829e25640aaea1b38ccc388f5198eb8799e2b1f24c8f9ee3f46f1ceb2",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "093cac6e6a5f93e35b3262ac642e4bc91a80e73d474fb388da9404d47cd9732e",
+      "reviewed_sha256": "39b6e7b2024f5ee73edca84799fb7c208683d0fcaf275d42c65efabd8c086345",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "686a59e09fc11da092a39bae90b9a0da236946288ea0d4afef1f7d893fea1762",
+      "reviewed_sha256": "d1db30649cb63c728baa0840b52c74927d2565b5117c6286261d226ffce73845",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "c3157818c214994bb94f79f6fe5a0fb3fe43c3fd9e85e3f906e835e3484bb3f4",
+      "reviewed_sha256": "cb016a0f56e2b309056eb09b0bb6d69d60aae9c487c13b9be1fd3d9413ba3644",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "d346e2135f2178e2a627287a55c11979022f06ed15bef880fb507ecc2fd5145d",
+      "reviewed_sha256": "a1867419e817202d5e0c081e5be6581ae55037cb2c18954bff1152a643cbe070",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "960fac008d6fef42be2dba4a53a069c4a7b37d9470ff89c4589b1611c4808a17",
+      "reviewed_sha256": "6b2fc7290bea3c422736ae92adb4b76966e506084697a59213fe2e32ec4520fb",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "a1e0f7bc4aece88ebccfad431b4c92f4500e7c35629e8012e13d1d44941d8df8",
+      "reviewed_sha256": "89bcb4fc8ac14fbe03632bde7fa4814bcb7c8081644331e034a0fce9961a0e8a",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "7214e5fcdadd1e66d7b752398fecc41928625ac93f7f145e6d978c5cc4f79f14",
+      "reviewed_sha256": "ef750778f9de7b790672c81d8db30e96275fb2fa2c6aff2a08717c13296d8477",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "e5d7fb06cd8b160e47cfccfc5538d2f145fd463299a9650827a57d5045f66480",
+      "reviewed_sha256": "8fa1f80ce5d1661b732aa38896bc566ae08b1e01d4a26f9b02fb222093315195",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "1b36e55320228a0d03719cfc6076c6270234e852241c23c53979458c45a13ac0",
+      "reviewed_sha256": "be44dab4293d8f475fe4bf1439e4d9993bc00427f6dcf604bf7f6434928d8e39",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "3578e2e8ecd585acebeb8bb23a56262f667fbde98ba91c11ab2b42dd721f4c2b",
+      "reviewed_sha256": "f42b5fe5a5490dbbcaa73f8636bdf20bcafb5faa426640ad9b45db968e70f376",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "0caf4d403bba144fc4d77cc1f47b15f7727ac79f0aca21d7419321b9815dc781",
+      "reviewed_sha256": "51d5dddac35e9c0a9e7ca4dd97b6c01fd8a5252872f362636e40353f3a50dc41",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "2ad83c54515e56709327dc950e16824c894ee36b6b7a7358c1a85dc18faee9fc",
+      "reviewed_sha256": "d3df7bb14862029861a037375c78ac64f21a636f3cf48e3e059c36f40e219998",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "086a6c36204b85d9b66c58fc931aebe5db0356341276b63f59c2d62e22f2d4fa",
+      "reviewed_sha256": "dfa5ccd38f26d10ee827812f172d96eef1019fa722f47dc5fc93f1e1e52a6d2b",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "cc8dc6a06a5df56c7f66ada0c77538d89e2558659d947f01cd14800b0cd9df2a",
+      "reviewed_sha256": "08095822f3a6d5c28c3b6f2358136bdc475c56d981e419bff5abeecc9429702d",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "765287bae9eb9405536a6a128b92e8dd941b6d890955690bab13e33ecb67f551",
+      "reviewed_sha256": "6372e7e6c0284ec04697f495f9e9cd737438ec45fcc0cc3b5feeb8f90c3cafe9",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "8c7f3d96da05022c7b00c092abf554ddf3190bab33ed4a54a08f7a466082bba7",
+      "reviewed_sha256": "1003574d6ee34ee77502422919283861bfdb158dd4db0337eb1075c751c0fa08",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/reading-comfort.css": {
+      "previous_sha256": "96d2c563bf5bee4644c7fefc734ad7666d1f24b5281e0d7ef7665968fefbcfed",
+      "reviewed_sha256": "e0030a9450fc55e3f70d31283db8568e9819b52b95ff0f2445caffce2d4e47d3",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "5f783bdec067c83c09f54a8dcec0dc6814ffb84573344d9152868530e982d2c0",
+      "reviewed_sha256": "546e88cd0362c4b9f69ca66cd9ca362d0a9a80c9cd47a87d4e0c1be87e0f6bd0",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "faf7cf7033922ae327957ad82dae63c1b40c0278223b3a4fe14c025dad20edaa",
+      "reviewed_sha256": "dc90e0094f0df5e3e196c0bc0e303d788c5624b3adbf8965c990e3b034fc042e",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "3f4f998d4e443a48fded6a52cc71d7a3d5e580c802ed49ded30fedc43700d47d",
+      "reviewed_sha256": "176da306134fb86c98eb35c6bb71594eb25309cadba71b08892525a5a59f3305",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "e8e90d8f66faa6deeff3a3c9f7dc1933b2378f17ef92fece3092273d87875cfd",
+      "reviewed_sha256": "6c60491bcde02db658edab268b913c03201092a2783d76abbd92d16bb2948f75",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "fcba419ebc830ad7f256e5c630003bff23f8faf85c8040fe59fa08e93ab21912",
+      "reviewed_sha256": "b1bab7ba39d94dcf6148336c4fad72ace3017c66a252c33498779ecf2744d1e0",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "edc0ac0acc8131278b4d46a5c204008f502498a3949a1db30a619f9d661948ea",
+      "reviewed_sha256": "11da426ce510193655c1290d8328609548594d84b5cb40302c465285794e550f",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "f616fff3e5668cd7cee2f57543e3a5e7a12b7a7098a56c7c97364708c1e67bdb",
+      "reviewed_sha256": "bd10679836c866baf15b3e76e8c27920959a5eb37e74a340aea76bc455d39d1d",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "5a8807229dbbff6a3539631370dcf8ed8bfad8b8d8ca3fff9bd800d1a6c0e199",
+      "reviewed_sha256": "f4d27dccec3b8973d03ba0f8dce204b7f870e0e4ccd99bcd67fdccfaa7238aae",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "0c31cd7206e82b9ef51ebd0b6dd6769914ee99cccf7911a7e03077c30b7ed715",
+      "reviewed_sha256": "cf83354a6c13603cd5e9d763c0a9956a72520b7d47bf277275a308d8d62749bb",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "b6ec52d6a597235a6096611e748297c1f8f53b9110d1ab772f9f1064d401c08b",
+      "reviewed_sha256": "74d597a4a93ec7e12a18804a227b33c72d284df245253fcd50f0de7c6b6580e2",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "e6776de087ca04a4091de44786396b893f771aaf590815ec9463127b438848ed",
+      "reviewed_sha256": "40d13f1bf04816108cef253db5ba77cbcd4ef0d24025f5220ff576caf06609d2",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "628fd15cfc1e2f92f50f76f8583c2716d3e21caacfc6fb902e041a7284c63301",
+      "reviewed_sha256": "0f5fb3b37c64d266284ca7059a683422db93b78f14c9ac06f9e7737a95bc666d",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "e5b41eb2ce8e2250aa186c2fa999b159a4e282f37755eaef9504c40dce5bf089",
+      "reviewed_sha256": "b2cb7d3bf19f11540b3930a0d9649b89571e80f3b2dff0bf1adb7a1d26cbaf99",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "f17daa2ae9704a7bb3a434b0606f61d8557552f1d8f038d16a98055a65ba86dd",
+      "reviewed_sha256": "e17a24c7da0b2d1b4ae3c95674a183de98778fdec97f4570d1f8639161a6f32d",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "81ec72172bde92ba195a62c44706fbcbaafc47c733132510bf03bf591dcc9ad6",
+      "reviewed_sha256": "0a58ac0198b0dcf669264ebbe6a66c718468664ad2c6e19776dab0c296c7b4be",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "8f63a00c107152bfcb1d1ec0fa2dbcaf6eb97dc22b39be0dbc8d1fe2628b0020",
+      "reviewed_sha256": "550c9c701553b1792e8b34910a5e21cfe7b6c9161f28aa0d9d5a0a4e66b93686",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    },
+    "scripts/check-chapter-packs-perf.cjs": {
+      "previous_sha256": "f8c1e4795e486b0aa3470c2f0d86da3dce35967a2332ba0f1d280eb7c2dc58c5",
+      "reviewed_sha256": "b3415ab6050744f415ede6d7e82978051627943d41c020eb659e6e5ffa430995",
+      "scope": "Wave 117: Global Study Notebook universal ?notebook= URL cold-hydration, 6-Layer Pillar filter strip with aria-pressed, single-chapter Markdown copy & Escape-to-clear; 105-chapter code snippet ([data-note-code]) and 315 Quick Recap Q&A ([data-qna-note]) study-note logging; Outline EN .chapter-note-pill/.chapter-star-pill parity; reading-comfort.js pillar ID compaction."
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": [
+          [
+            "sched-ext-hugepages",
+            "当通用 CFS/EEVDF 配额调度在多 Chiplet 大内存机器上遭遇跨簇缓存失效时，进入 sched_ext BPF 专属队列与大页治理。"
+          ]
+        ]
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "sched-ext-hugepages",
+        "prereq": "先掌握 P0.1 Linux 进程与 CPU 配额、P0.2 虚拟内存与 OOM 账本，以及 P0.5 CPU 多级缓存与 NUMA 拓扑。",
+        "required": [
+          [
+            "cpu-cache-numa-cxl",
+            "理解多级缓存行与 NUMA 拓扑延迟后，深入四级页表 STLB 覆盖半径、2MiB/1GiB 预留大页与 Linux sched_ext 末级缓存亲和 BPF 调度。"
+          ],
+          [
+            "virtual-memory-oom",
+            "在标准 4KiB 按需缺页与 OOM 账本之上，治理透明大页（THP）同步内存规整引发的尾延迟尖峰。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cpo-ocs-liquid-power",
+        "prereq": "先掌握 C2.4 超节点互连与智算中心（NVLink 机柜背板、RoCE 胖树与液冷基础）。",
+        "required": [
+          [
+            "nvlink-rdma-fabric",
+            "掌握超节点铜缆背板、RoCEv2 胖树与基础液冷账本后，进一步拆解 1.6T CPO 硅光引擎、MEMS OCS 光电路交换与 120 kW 机柜同步功率脉冲治理。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": [
+          [
+            "serverless-wal-pageserver",
+            "对比共享无状态主从复制与新一代云原生“WAL 即数据库 + 多版本 Pageserver”存算分离架构及秒级克隆分支。"
+          ]
+        ]
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-wal-pageserver",
+        "prereq": "先掌握 C3.6 LSM-Tree 与列式存储引擎、C3.4 存储备份与时间点恢复（PITR），以及 C3.5 主从复制与故障切换。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解不可变分层归并存储结构后，拆解 Pageserver 基于 LSN 时间轴的 Image/Delta 多版本页物化引擎。"
+          ],
+          [
+            "storage-recovery",
+            "将传统全量备份加 WAL 时间点恢复演进为“日志即数据库”的无状态计算分离与 O(1) 秒级写时复制分支。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cilium-ebpf-cell-architecture",
+        "prereq": "先掌握 C4.5 Kubernetes 网络与 Service/CNI 机制，以及 C2.5 io_uring 与 eBPF 内核可编程数据面。",
+        "required": [
+          [
+            "k8s-networking",
+            "看清 Pod CNI 与 ClusterIP iptables 转发瓶颈后，升级至 Cilium eBPF connect() 原地翻译、Maglev 素数环与无 Sidecar 分层网格。"
+          ],
+          [
+            "io-uring-ebpf",
+            "将 eBPF 验证器、XDP 与套接字钩子原语落地到万级微服务负载均衡与 C(64,4) 混洗分片爆炸半径隔离。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": [
+          [
+            "cilium-ebpf-cell-architecture",
+            "跨可用区架构仍可能因控制面毒丸全局覆灭，延伸学习单元化密封架构（Cells）与组合数学混洗分片（Shuffle Sharding）。"
+          ]
+        ]
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": [
+          [
+            "mla-dualpipe-kv-pool",
+            "在跨机专家并行 All-to-All 通信瓶颈之上，引入 DualPipe 双向对称微批重叠与 MLA 低秩潜注意力协同加速。"
+          ]
+        ]
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mla-dualpipe-kv-pool",
+        "prereq": "先掌握 A1.9 FlashAttention 与 IO 复杂度、A3.8 MoE 专家路由，以及 A3.18 多租户推理网关与前缀亲和路由。",
+        "required": [
+          [
+            "flash-attention-io",
+            "在分块在线 Softmax IO 优化之上，用 MLA 低秩潜投影、矩阵吸收与解耦 RoPE 将长上下文 KV 显存再压缩 56.89 倍。"
+          ],
+          [
+            "llm-gateway-routing",
+            "将网关层前缀亲和路由下沉至跨机 RDMA 全局 DRAM/NVMe KV 记忆池，并用 DualPipe 双向流水掩盖 MoE 跨机通信。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "multimodal-computer-use-cascades",
+        "prereq": "先掌握 G13 多智能体窄契约与浏览器沙箱，以及 G7 智能体任务评估与独立产物验收。",
+        "required": [
+          [
+            "subagent-browser-harness",
+            "在单向分仓浏览器沙箱与宿主事实核验底座之上，构建无障碍树 Set-of-Mark 视觉锚定与 180 ms 界面静默防竞态屏障。"
+          ],
+          [
+            "agent-evaluation",
+            "将离线确定性评分器前移至运行时在线门禁，驱动高性价比的大小模型级联路由（省 71% 成本）与时间旅行轨迹回放。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "sched-ext-hugepages",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "cpo-ocs-liquid-power",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search",
+            "serverless-wal-pageserver"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "cilium-ebpf-cell-architecture",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing",
+            "mla-dualpipe-kv-pool"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness",
+            "multimodal-computer-use-cascades"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 105,
+    "reader_mastery_claims_added": 0
+  }
+}

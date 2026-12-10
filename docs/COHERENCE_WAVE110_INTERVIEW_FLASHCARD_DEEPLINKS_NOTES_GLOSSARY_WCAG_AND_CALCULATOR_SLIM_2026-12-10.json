@@ -1,0 +1,3363 @@
+{
+  "reviewed_on": "2026-12-09",
+  "base_source_commit": "5f41129b8cd7e4e707ea138381a808b7fd41143a",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE109_DECISION_TREE_RUNBOOK_DEEPLINKS_BILINGUAL_TOOLKIT_COPY_RESET_AND_BUNDLE_SLIM_2026-12-10.json": "7640bc1f689abf69868be101e1dc0163ad9c94623a97a1f42a375a3f12132fcc"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "cbf8a81f638caf5376fad4496253664ffab1f3ebe3fc2325bba483b8ed7d20d5",
+      "reviewed_sha256": "70215b22f56381da017c4b51364ac4309ea4d4b27f7368d599fdb011e1ffd8f8",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "bcecc7d44b7172b0358fd2f6c6a5ca5339ef9eb0edad02a54b4329234a377e1f",
+      "reviewed_sha256": "ab1296d8a681133057d745e85057bfe0df09f0a1bd5d2f84ccd438f8d52a02fb",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "605552eaaa84f3aec6cddb87214e16eb96ce9d30bad54f4879a0190dca2f3763",
+      "reviewed_sha256": "e9c10d742cfe417ffb392d6ba1717ef67722481341a86ed13aff84eff04295ae",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "39cbdcb7c869cf27b4989be2b64f299c2d8d78f299336b92bddf4117da9aec9f",
+      "reviewed_sha256": "84150d0462abea8b7e4ed81fd71ff9b25a52b20c8e68e8df83f8f6a076962297",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "5dd174800a8d6ac43dcba48726ee105814028f495296d9a324ffe0353026181b",
+      "reviewed_sha256": "dfc5b28605122b7f0dae2d7c23f6fc824071504f445699e4504f818e871a1cbd",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "dd99422980263598dcdd54d3f690edfbb63ba489c1ddbe63fc7ba6d0cb775c66",
+      "reviewed_sha256": "6045b5771d8e6c151970a53b7a2565326975d8a25c50392ea239c780267a609f",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "c586b2b95f83433c592a865ae27088bd6c9546153e5f062917528148863af1cc",
+      "reviewed_sha256": "df38d4ea18c71b9a949f023c47b369ddbecfa04d42a13f48c793cfee919dd9b6",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "eebd383ca6677dabd11021737b73acfedf6c4e0615a7fed40149a6793a67f55b",
+      "reviewed_sha256": "77198ddceaa71301253bd5c03453852afbea4e152bcab2c9c154eb3034830986",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "45e70d743b1a7ac23ad306cfadde256ca8d855eed25b90c38d1511c8576b5a0f",
+      "reviewed_sha256": "5d821257af06ac0e06621ada5fcbc31c2fda8fd766b19eec46aa1c23c5fc4493",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "d5e55b985e90d8d9a6b007e441059dbaaa4e63d58d37cd09e06bf593bf787f97",
+      "reviewed_sha256": "57841e0717cc4cd06ba0af020ba164b089ad4c6fe15dbd2c3a84cdb58aa3233c",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "4af2d79f31128eb7f344943d2f46ab43eb8452ce2cb624c21f6aeff4c8866df2",
+      "reviewed_sha256": "a8bac04f055238264023c8b5f0e250c02a11303668f885ad66d673c3120e53ee",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "09c76c87b3ac08f9109b93e1d00e6e90470a78379b87ab0bd1afdd7381a83b18",
+      "reviewed_sha256": "634c24062d80ef556672621f5faa3b268ab9828c3c123b940ade725e5cbccb05",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "923eb163218ab8da025b057742053e37f1e24baa07b6527c79a34e5d02337305",
+      "reviewed_sha256": "e7802a59383fd941b2010a93891173afbf2faebf66f576f98e96bf9d154dd86f",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "7957fe5c31931e25b95751baa42364491532d38eaf637957e3e2510ffbea486f",
+      "reviewed_sha256": "8558267af5061108028132f440763ad2aaa8959e00f90f1dfd825033801c5d01",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "35fcfdfdc0b59f62c8a74d1806ef0374bb920d33a1e2ec506a702b1715bc82b8",
+      "reviewed_sha256": "f7f630cb5f27c786be7ee9707f9eb3bace3516722810314f3326b57e39a03398",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "97339f37362a1ca1969d85081e41c5bd7c17c970f065f120ec23f3c43dd15058",
+      "reviewed_sha256": "c16e0c153c7534434e4909ad10da274d5bab5db30bba508f82546ac76535e64f",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "51ea5ffdbde5395027bcbf66c2e9b35ddf44c7ac3e1a484faa91031efa83652b",
+      "reviewed_sha256": "5dbd50a0c13ae19ff203886d89e62079ec209b53e254ab7c24f9aaa5e6ff408a",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "e93772144e3b42347cc52abff3200ca4caa7425312c22e1c2e894d2578f5755e",
+      "reviewed_sha256": "92f15db326fe3da9e86fd027acea6eb4329423067bd0f091419e08bd86f81f74",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/cilium-ebpf-cell-architecture/index.html": {
+      "previous_sha256": "a22963c979494c42e5cd1fdbeab9363fd982ab8a08cd6919a5a83863b923a349",
+      "reviewed_sha256": "50c020b7ba52d97edcf01e430dfbd592b5091de7ea08894534ff07fb332caed3",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "4e041ad79a0d1660be93dfe14620288aad0814f55c6d05340ad4dbc35a1a9cc0",
+      "reviewed_sha256": "aad8e6b2d87019751ab9525c113f4404290afea4d5ed9376b8e9519eb257d65b",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "1214778f8eee2570a2c5b6ed58828beccd82c9f5183ef35c03449b86eba9acb1",
+      "reviewed_sha256": "dd4072d86816bd5cfdb4307fd6fd21e75139f779e41b1b40a7721077bcd6eede",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "3a9b5c59d8392702f04c8659a70a87b495497429ddd46468007a04f7b12607cd",
+      "reviewed_sha256": "10fa61c128824b152b551a2650004840786e4d4f8e3a8434c58492a68c8af288",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "2ce1a43456cfc9c1b3eb5fb854feb5f5382e0697cab01afe4dd60fa0e3a8763d",
+      "reviewed_sha256": "19720b910028e390678c488ec550d229e70b776e52a32b30a6d48aacbe5208ca",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "805895794562d85d33ff1315db19733e20a15dec1de5cc99988f0f18e2e3e75c",
+      "reviewed_sha256": "e24b9f78480cec0b74c6084aba0e9e27cc4a04046d9b58428765179f4126dc0e",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "d111ad995d6969680e497325879a922bd6170e7040b2b4c454cfcd2ed5b1a979",
+      "reviewed_sha256": "908fb52844bd91d9df76634209a011690b3b1c43475c5807bbe68be81cbaff1c",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "66cbdf3c5e95d16a6da2fd47d74b39e6a6297e40d8ccd730ae3b39e15f96b7b1",
+      "reviewed_sha256": "6455794c81865f3458ea356c53d397ec0567dcd7c61eb8be9f2e171bf2a44300",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "7eac9cc61cd0c1a00ade17c015b99c2d69d54c15103e2e263cfd9d2b109ec4bf",
+      "reviewed_sha256": "9911de6f6d615fc92a5e07f3d02965d209d0580603b26b8d9251ea9a47188362",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/cpo-ocs-liquid-power/index.html": {
+      "previous_sha256": "d127e2ce64ad1884ecd5a622085bf3ac3f94195deb595ed66dd314de75955714",
+      "reviewed_sha256": "4912573177ac088b972e9774ef9a838b5cbc4aa904f928b24a91150b4c4a4737",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "91261765c92b58e7d9ecb193ad736d9ff1793ee464923d100f0c2f85e9ef55ff",
+      "reviewed_sha256": "37a2b160aced0f2270b0a25c053375c482c07ea4d0dc1d942190c8d11b112d78",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "b73a525ad8acd1973604c3504e813b2eecdbd8a942705c407b0864c45ff368f1",
+      "reviewed_sha256": "2d768d4f6d963c8c8de04dbb49901e0dc3c0828974f9f22dedd1aeb3af274abc",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "25e8bb09eefa83060954b5b014cce943ed813a47dc57db4e2409cd5fd4b9dbe8",
+      "reviewed_sha256": "ec5ab2302513ee8745ba96f6bce193477564ab2a448d15e6a0c409f457f7811b",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "8dd9acd5404483dd0f492e278806dbe62cab3a91d0a9d00f1f25d5ea69cc1dfb",
+      "reviewed_sha256": "e508caed186d504cefd5bbcfc0e1e42b2abaaf564df32bf779a7cc170b5eb740",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "e8b54019e20001c527530171bd681b8989974ef243c04015ae0eff6413ccbed6",
+      "reviewed_sha256": "b5654a8eaf9bc8e67c8b8349d392f91f1c8335371d060793106740a58d21ca7c",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "5334311411a6bbe81bdf89290f5d5bcedb5f52eb37d9a70be49a18b67c7857c4",
+      "reviewed_sha256": "48277d816a78125099918efbd5b017fdf8342b991b169e69da8301e8c19e552e",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "5f38a9dcb3ee638715ea2327dc44f32fb109a03326660b25e10d368beb2e5a35",
+      "reviewed_sha256": "fb992bea7998d1e78fefa8eafb919e485b54bbfa9f8ff22236121b20c45eed6f",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "6bb91f3e1d666a240051bd0673494d15dc178f7579ea8ed5e6b69a8d481bba8d",
+      "reviewed_sha256": "bb480e6ebaf40fb91ee5b06fc0ddda0df279b915241fa97311bb58b47e84a81f",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "c3452bd9d25cf58b01f8197dcb46f88184ce25ce06b1e4f0338f29fda0bee00a",
+      "reviewed_sha256": "ac82fc5643bf08d4fb848b1e12d7a0772dc80ea6c78fd93256cfb9791baad4ce",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "76dd2c94797d0b1e3f91b97301867dcc73dd7a9dc6af797f4bc28f5fafaaa833",
+      "reviewed_sha256": "98ac2b2de8e5a38ec8c8c95c90133b74bcd667b039d355c078b706f09ae4019a",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "41a2e5e09d53b543b020363faa42e1d2cd9aa894fe4c479262f62ae7fd16cb06",
+      "reviewed_sha256": "735db7ee31f0ebbb38f515e3fdc868acf300f1c7a93f42f538660486401816c0",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "24a1ff0949bcf44e1424fe8e8a787bcbce98cf6cf0391cfd61a7c6e7533f0a67",
+      "reviewed_sha256": "a02fb25aa303f4d9298b746122fc1d17d6d35efe6dbe3566fd0debb7b24337f6",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "46b60b83d3399f0863c15d45bb72a8123eca6abefbe85353898566dbbc2b91cd",
+      "reviewed_sha256": "62081f0e7bfc229f858f488b4338d69020ac81f6bd599f26749269b3cc311fea",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "ffb3c24356f3596af227c326d420a5fcf915a3980b03e940018265449c324d37",
+      "reviewed_sha256": "24d88799566bf972a646422777787a0141c119e2e860ccb26ae53a5ae55cd1b6",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "56334890f60bd76cec443acb79cd75ef782e3c469f219821ebc199c25e37d413",
+      "reviewed_sha256": "ca1c8f415c62d424326c039fdc09dd25068bb0948c2073ce3c87e876ff30d0ea",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "bc28c603fe8a2ddb1b0025cc1fb64229af12ec1698c1d816bf675ccaed73b735",
+      "reviewed_sha256": "514dabfa2f0c7b55f4265a9900764522463448ad096a79d808393de86f928b22",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "20bfcbb3b6f2452961fe26f5e29008c0bf08dea9704e0bcd3a6d8c2995120551",
+      "reviewed_sha256": "13e50a7a5c435f01db3c31dbc7479636b9739296ccb39ff0c3d18155f51d3d97",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "7786993f031d1b32bdc07bf930f2143e6fab878a9aa9ec8604af1016f49800f6",
+      "reviewed_sha256": "a69e36ff6e00a1d829acbe9858d0988de3cbdf884eac8a476a63f7d602840cbc",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "4675774009570e5a9b06f874b10c9450ba3be9efbfc90035afd1db31efbd64f0",
+      "reviewed_sha256": "e32e8f9b237a8fc2c59ca6299b16fa9e049f1c6103f40985aad8e17c865fc8e8",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "7c1321e0ec6efc69c6babedf8b1b241acd99649dc9bf7bb17dd17df64b23c0b6",
+      "reviewed_sha256": "8b98f17f817f87cd9ea63fa06f4a51cfb23c79513ab7e61b641a225eda1d1faa",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "0ecbed4a201e8be7555659bc9a346b8434585a3e9ab0d25bcb8e7394513b9c1c",
+      "reviewed_sha256": "27591ba75e8b00210eb529c7388b8969a07d2537495b7bb377b29fd61939f3cf",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "2063bfba5c19d27e6a01aa108f76280937f9bac7a902ac2a1a4bde81fa52fdd3",
+      "reviewed_sha256": "5cc304e777fbc25a99bf796137380f7801cda1071c33559018d3812e5118df0a",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "e90bf382ff994ebc81660a2ed1e1e5024c6a4ca0c17b040432542254a4573694",
+      "reviewed_sha256": "7a0a8a59611b938f6010e742eb2e89233546a5c70b680cd78b2dbae336e2c6ed",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "cec1b75d90b8b20d3036012b4c969bf982baea025e49aea2e12befe150e7cf14",
+      "reviewed_sha256": "8d92902a9bdb28fb6aaf7ba66cd76dcbf570480273b2cfa4a47e0d0e87622962",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "1196ab0972981ee8eed16af489da4566981a1ac3ef83bfef7db5ce35ed0fff2a",
+      "reviewed_sha256": "1738dde9d45be80b87a8c4c4124852e0008508b47ccaf8195ee931066586d1f7",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "c1e284ba35e6abae11f3623eb70ace81ca2c8902a7ea62ad4343cd0e726986ab",
+      "reviewed_sha256": "78501457890877b2779387bb1f33fc9dbc05f36330eaddae698dbf298d31182e",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "99094787be7eecce6ee4e915a7ac02deb7188bbaa7ead99bebf3615db47b6d34",
+      "reviewed_sha256": "81ce1d3084cd270693470b189edf2d247ea1222415a276a23b32b256f9f28e14",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "8fcf9f3cef81cb9fd5af49c8076b4958f272da9908e08d727bd4268e8b07ca9e",
+      "reviewed_sha256": "46149790e7eb90cf78b32eb846bbfd917b2491e56900803302d38341d476b138",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "d0d8cc62bf3e83ae17a1bb3a87bcafd586b376826182c4b86df2c3d75bf18f71",
+      "reviewed_sha256": "e004a8d67ba93adae8d35b444b337e69e91154058aa32812594feeda8e4d78c0",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "8afee3cd50e97d1d4cca15627d3c1fcb5f5add0181e1c5f48d0facafcef745c8",
+      "reviewed_sha256": "d89810d086cd7d3a70a4f6f819f7680527a097ab9cf4c4d6b4e4f8d27095b7cd",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "f806c55d261636597bea3d71bc667be0f6c417cd4b2daf6bc335da8cc53985ff",
+      "reviewed_sha256": "3461a5174ac48d0e220be01262bd3194c063e3711f9f8266250989c61f96fdf5",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "bc9db52933de57cf429eed96c4edd4754f6f306576d0e144a512b5c6cbac17c9",
+      "reviewed_sha256": "fccbe843668f4d872671000c83e4d0f6787a53aaec17393d28f82237be8b2494",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "1e0379f616fe9b1faf072cc5b6bf3bc64ab95fedc8d2f2e2f67fcdc2f3f35c1b",
+      "reviewed_sha256": "f1319b3bef86b8e46383c6e6d82d2945d703a6a45996436f9f378a436e299ace",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/mla-dualpipe-kv-pool/index.html": {
+      "previous_sha256": "a6a7b996a7c709d92edf70c38447eb89b19d00753dcaaa97706354bfcf47e77a",
+      "reviewed_sha256": "80b8844a9923232ab3957c1e1cf15d6801df312adf16cf8dcc7cef063542cd4b",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "e6282a96fca75620112871124d5b3d34dfe822b284f9c2e1c15d3c7b5ec6172e",
+      "reviewed_sha256": "49a414a1b736a059da106a8375f39203375a2e785c04999aa1b2ab609c1c088c",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "845f5d79976f6898d1f75cb00f5084246221308271421e60e2e9bd55394572d3",
+      "reviewed_sha256": "780a9d5286ee7f80c29820d471b1bdf1611eeaa447717aa76d1fb86f261d5f2d",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/multimodal-computer-use-cascades/index.html": {
+      "previous_sha256": "8a7ae4d8a78d963cd55377cbe2c5f407c70c4fd844fe4cc367961c0e1e64cd28",
+      "reviewed_sha256": "51d220d361fc2d4e45b9a471ed46e430ade7b260df95dd3161bc7b52556e2a7e",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "6bad4b23d3c72771e64d1a34af135c63b0b6ac8b803a0775dc475ccacee83332",
+      "reviewed_sha256": "6c31251726facce19627f22fd1b410a4e38f36b835d380f8825d54ec1151ef5c",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "a687b5e26e0cdf4e84ebd61baa67f8fa6447ec253c88bd69236b51030ad0ec1f",
+      "reviewed_sha256": "153194c095dd82b099f95d8ef2c1fb5f2f2672d8c19d5d76c02cf2cbffbe11be",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "e2dd82d926d1fbfdb8f2bbc434175062b9a7753012d16cb6f824e084f57c2fc3",
+      "reviewed_sha256": "2386ad6dfd802173dd32a8a3a6182250521415959c57815b7fdc3959870b0b3a",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "2aa4aa81d0f0aba9b8acec2722051213bfde822fbe805d3609912fc9d1af8b87",
+      "reviewed_sha256": "7326e874962d6521dfe0f742606a6ce65d51f6ca273976ce3d3b2c2be73c42ce",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "79f9cf80a72d57e44d8044e681c69fd95b50eae5f4395f226c41a531df70a167",
+      "reviewed_sha256": "dd25981ac489582e3adf09c6c9f947912346d1bf88a94cfce210aad44b7bf908",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "2b6e7cc71b615cac6dd01ac05f2bedc251bc38bf0be82549a54ff0408d8f7625",
+      "reviewed_sha256": "d4bc08ed8c3c54fba93b5ff649c7e9c73e9df32d5bc912929cde099b57a75b0d",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "f0ca513d79391e46296826433b2d617e4be80b6b69bdae18628beb0baab9bd3e",
+      "reviewed_sha256": "621d0a87f599c9fef93dedf350a9f84303a05474078338a972cfbcf2446be25a",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "16df5b1704402b57b666d7c38722ece1e16d9b50f4227330bb0d33e421b045ce",
+      "reviewed_sha256": "c037835b38e5f7c614a92702704009bbbfa9cb9f0363f4add7b93fcf52e273c3",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "e5a670068f4bf237a773641a995495a232c841bbba45b8b605449c6603d917f0",
+      "reviewed_sha256": "5e4aab9464f250e486163b85f3ef0d4d24b54511c58281d7aa7db1d8a10937c5",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "5c9fee6fc1ecd63422115832f45c78c71b93e5e10129caf93d2dc5b5e70d7035",
+      "reviewed_sha256": "f65fbeeb384f565001eac6cfc47b33e755a097e575b6eab2113ae0cb847c3d76",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "64a545e2ac735fd5802b3ecab0ecd894a7d77b77fab312e92b566248c59d9545",
+      "reviewed_sha256": "8f316a20f7763e68f4a20c8aae4d5fc6b125aa0b17448f07813f5666c7d3f326",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "7b862b1df92734775e321b9b332191f9f6cf9384c8dcd762e9ea5fd56756a632",
+      "reviewed_sha256": "6aac810354b5f1fa35c918fed995483f3e16194437c269eca48a761f3c8165f2",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "4491718ac6b69e388abf12cb5ac87f64c5b0d1cdd62e650bd38c336147764b01",
+      "reviewed_sha256": "1217000353eb443e9de6875a533070529488ec023ffba1a99cb223be63f4b6ee",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "b32b248bdc96757b0ed73c70a015ac1d8765d360265e84ce13b6396ddffabeff",
+      "reviewed_sha256": "71c98a90d9d846c9065fd707ea8324d372112610bc2e093041da341fd4c3262d",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "14ee865215673b2373dd254663c34272663e0c62bd21aeca9251e777bbc56e72",
+      "reviewed_sha256": "40811f495f32124f3285f16bb6a50dda44d81985270ce4a2e52bc63c55c7128d",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "c4cc9041a728af797fb183252d0d5db36aa428c0cd6d742ce77987367b0f8b61",
+      "reviewed_sha256": "013fe642bf09132db541f61a785ae01fe87ab684b677f70fae25a97863a01a32",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "47d98a7f785909073194f30eb00a0b702f9d0b3d0935f32f1450e04b6ade7c97",
+      "reviewed_sha256": "1f248e53d053d381dd4d933aed9f7b5adcc95a3b61ad19e0d4fb5526c4bc2100",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/sched-ext-hugepages/index.html": {
+      "previous_sha256": "13152235c8b2dfbbc27a77a9f12670904fa6e9617e2743286e125997197018db",
+      "reviewed_sha256": "830d55a64e0c1d9ed56da55c03bce5e83d5b574b4b7aa72eee41425af09a0e50",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "d28d954f0a4a5696d8706272fc169896a6036bb17222ec0a381f307218e65bfc",
+      "reviewed_sha256": "b63abc6ec9fa00b540b2c366e4d4bbe1162854698e13c68db07f52607f08d100",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "e06e7bd739fd6c3f8129805c644a6f4875c8fc52b72f0348140871d30813f997",
+      "reviewed_sha256": "5b523232d839f8521f283a9f3018df7fd62a93818b0f480b4f1a4663123b0542",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/serverless-wal-pageserver/index.html": {
+      "previous_sha256": "564f76638c71150c70db0132e51e3e752a314bac5de8998380346f9fa15d3398",
+      "reviewed_sha256": "965e0760881705d6ea0950fb6791e8df8cd9a159db8ecf05112fdf1176c0e63c",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "bbbcadda180b5041579fa39a2f967a1c927d0bd7a21601585123e64bb1b02f4c",
+      "reviewed_sha256": "742a0b84bf0bdc6e497668a9cfdf601fb1af5cc644e36c61a295c51eb98ba0ec",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "ed66e6e87623994f09fd812b4473c8222d7f0197ba208f20d07b2b8bb2c2201e",
+      "reviewed_sha256": "cc95e94bd7d0cb7da4c3013b1091dd3c1a3285c51083626f709ab6242d897611",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "51bf20cae0472c5025f3a3ce44315ec3311fdd49bfac5e38d5fb5d2e3fa34e4e",
+      "reviewed_sha256": "0051f6fc0d2f1074f028fca6cbe5d1ed9a82d003680a9c04ac064bcf8e283e27",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "f4b6e25fe89d510569f5e118e09fcf7bd6fdad0bf4665c13a03a4f8c54fa20da",
+      "reviewed_sha256": "7831ef29e9aa4ccf4217707a504f559013366b14238040650e29926a2b086bd2",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "054476ebc1ee0aa3070452d6ee3a17863994b75a93adf14d6f28e4c764e0dcf2",
+      "reviewed_sha256": "70bf82d615ed4b1c5ef8ab1ea5a30d210dfe501327d2b0b1cfc0559c3348008f",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "192c4049bb3eab0f596784d554565351f611234408c1fe3803faeb9b7b726d7b",
+      "reviewed_sha256": "36183ae3382bb5e10b0066fdf2354816d4414be3fb3f8d2353e9c62f5bfafa3a",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "6d59e6ce97c0dfc29d552ab4b3f45ed19e8b8c3aec691430f71c2d48f312b09b",
+      "reviewed_sha256": "7ceaf93a4830088c6d2d4f0300601fcfa13233f364ba4f978015b6a0598b97f4",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "b24f7cfe575fe32c25b5dafe69f7b85524d461b161ce805ca497005147c9f83f",
+      "reviewed_sha256": "aa73e20a9da2cc84405623150d72edf7d8b4ed6adff0f1f7a02308ecf74b2cf2",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "bdceffb3c39b4a1a8bd27a3e0bc207173b9823a292d534f0a129cb3d5bdceb5d",
+      "reviewed_sha256": "4880e57a1d623dfd51e2f40a8fdde12cb324d9db169a5eff1ba2fdf787fbfcc8",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "d04fb14233e2d712cb38a5f0af7ecedae0f31c81d59a1910c7db47fd1ccd6251",
+      "reviewed_sha256": "3d8bb957991fdd9444efef1a952419c2cd766458836f0b96c72d32d4bcd74eb9",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "0e2ff24e616edd9d492c1540a09a4b3285b6ecae071778b14c9093b17aac2b8a",
+      "reviewed_sha256": "3a5107bdf27a9fced2b4f287ec09173746317a0aa1ff61e67825dce929ebefb7",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "b1cb9f070effb1a1bb3a692b0893bb3d8d495448951e2b3903e7964a5f7f019a",
+      "reviewed_sha256": "4c44069c5fb6a98b4344ad4326d1747b934ee477f0fcc59e2839a3493bc08adc",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "4c47f759554cecf8d1f78ed23fc472d6c514b59847791d5f094f73b7ee377576",
+      "reviewed_sha256": "8c5bc2e1fde9395fcf582e4c6e0bb32092ce8f2d1130cc82d541ed780355291a",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "72bf58975f991f990664fc3b24a0c7f53c528103d99b49c4d047543f64ca261a",
+      "reviewed_sha256": "9755af86cf1571f73383a25a10e925b59676888ac27615448bcebf46d114c38a",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "d8245bd8bc099064b87f3d993ea70fcdbbe6b6b476f387db936fdfe38fe55d46",
+      "reviewed_sha256": "57ecc2809e89bac42d45bd2e5df98bc3effada961c906dee75b01c5bc7afbc82",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "31fcbacf5e9eea9196f4beafdf5a04b12facbdcdbafaf874fc6842fe359526c8",
+      "reviewed_sha256": "bc41128ab83dcf2311fcd4ce09137a8a3e6e1ac03bec13f4e98650fb9848712c",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "89ff16b37a637458c275c67a367d5f0d2b99d5eee575421d1c19d90e2653785c",
+      "reviewed_sha256": "c0d445aa61217d1ca85e5f032138d059b1452008a09760245cc1c313adcfd8b0",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "31de7e27ea2d7eab9cd3e97726b04f9292236262c94eaccc63b0393b63da539e",
+      "reviewed_sha256": "a3832d331293a0e848c297583aa5e9dd94b36c3e1f1803452342762793bfb93f",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "897e3a84c35f378c9fc91a9e454a6a7da8efa5c8a13155737471537b33b85dd1",
+      "reviewed_sha256": "51c274454dc9d7672735e39898f404b5da4e767c53543d8f2e2fabe9b7aa93eb",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "4eb5f6e86cc908e70cae9205088ba4381db99ac6f8348752985e0ee211a90e2e",
+      "reviewed_sha256": "3d23081ff8d0519fc3e069b948621f83cc9e91bc8da55d1ce085b01e5e34baf7",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/chapter-calculators.js": {
+      "previous_sha256": "0433631ab9eefe03fe3bde0b0316d7a246ddd02e03b3e52835877acf16e5c544",
+      "reviewed_sha256": "badc5aca623eaa37f9541076ac70da8d96277a3cc3cc69e220737cf46a6ef201",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/collection-workbench.js": {
+      "previous_sha256": "ae70531b38423d0633277ce1d454fe88b9ca9c39b9a55f8c2b0ac7f2211c89ce",
+      "reviewed_sha256": "2ad4551cd5f2570769428aba695b01c8252b6b544df3e7aec5f39ccc2c9c0278",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/i18n-en-ui.js": {
+      "previous_sha256": "bed94c254b1a2c887bbe14377067c6dc1f755423b39fcade26f6bdbb7056c4da",
+      "reviewed_sha256": "612f0d581fd4e15485ac83905e4375c1c3c5df93ed676bbc195f5435833595de",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/index.html": {
+      "previous_sha256": "345d788cb4d8e5249155aa1ab5bd46d15e1c76c3fc17f3106446d7795ce1aba3",
+      "reviewed_sha256": "a39915c9643c9577af3819c809deb0881b4296b937a77b2c1cf118d33c18fc27",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "8b31721b64c2c378ed41eaf6c2f9269e9f7a0c1ef9fd56fd2700a843d6bf3fd3",
+      "reviewed_sha256": "a432de33f529d0089ab6e71461b985d11ca498d66f69f68901237f901abc4013",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "fc3ab5afa6fe985a9f1ba388d106c6d7f2eb22130d640aee81c7c4c204c637cb",
+      "reviewed_sha256": "cae28c6c8b49e3c3065647138e365b9516b11c04decd2d1b31ef3d46dbec60f4",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "64c20e14464fdc282c9ecba400aa7eeba3737fcd33f0f976705ce5b4e57a1999",
+      "reviewed_sha256": "136b2bd5d8d16def2eb253bcdb8ac79ef2ee7804d0b43c9a297815065b9e8ef9",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "e0b6edbb42b19e8430fe85df157921448f49b56aee02bfb4825d4b5cba485841",
+      "reviewed_sha256": "c71eb9496347fea272d4d474ea5e84a76a99597b768380f09232f7cf2118641d",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "b513163f110f4f956ce94be38c93b1c946eb1c48ec74cdae9854ffcf9c40944c",
+      "reviewed_sha256": "e9ad35a5b27aebb3e0a484a249d2617f122d3eb233174e065557c806d8f57df2",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "5afd3237cfcea3e2cfa806aaca953cd0f6f932a0369e0e465d4fd986cf46f4c4",
+      "reviewed_sha256": "78719d6e08e36ae64246b210efdadc07961562a34c9a5f60cedab7734b0288d5",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "2b491363f947b88998ce701aac6c074d546f15700459d185e1e2aea1316083dc",
+      "reviewed_sha256": "ce729f7b03ccc83ea037d65c37b3b03a7f9a8da19b5bd15c2464efab62ddc56f",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "ce68968e9be17283b65442b3dcf2d3e5343fba97dab95a9a782170f67dcf7d4d",
+      "reviewed_sha256": "971089421b909b62360e05084d2957941c7c57ed927e98d7e3a29eb2354b225a",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "6f5d159c7218d52395f58b32a64a22d1846fb134a9d23db42110751ac0f4f28e",
+      "reviewed_sha256": "470180dd16ae635a4f11b67119cef0441f9d948ae5bdcfbf9f5204a783c554e6",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "869c59296a6441506fd3dd649b1f5272514576e8aa12511f69de9233413d610c",
+      "reviewed_sha256": "f3955d43c5d63798da05777b0d047bdda20d32c91b02f2e176e995accf50f67f",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "c32a4090f7527d44edfa6ba8fc5bcf71601e5606a3d82827fbaa9cc45cb316cc",
+      "reviewed_sha256": "8c40dbc511dabac848a18b44f49ba0bfa918df4b3783d2c51db72db5fcfd0b6b",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "8ca64f16f9467c794b9558ddc9c022858a26ce5350b3315cbe006aca8e491889",
+      "reviewed_sha256": "a3620df818873c62a374e1aa68f8e9f7a1c5da099bcebf944d61dfa3fbe4f1ec",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "fd325ace2f2a071c4d1e2880250fb19f2bdb6a15987e23b79cb2da2b7258f01d",
+      "reviewed_sha256": "60028282d84db4b653e5f9bc08adbac1ad47f6e3f0a4f9a6fd32b5bb278695a9",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "1ab6ca07d1d50679aa96c297a6214af5870e70eaf705477b20f8ce3a52f9cdb6",
+      "reviewed_sha256": "dffb474f77b071013ded77b881a7b84b4f17376508ea5c4e7130e4fc0eb15789",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "78e6aaa7e21857109d96cf7b322b6a39334f5260008b51a0cadde4a221af2f8c",
+      "reviewed_sha256": "84c3835a7024d5f504c82242b8b8e876a7ac5908ff63d5cab1b47038be0b6556",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "05421b262aa395ba45925f6f140412009bfbe33dced67d334c6dfb2b2dd85557",
+      "reviewed_sha256": "7d15f79e15242f9e95f0ffcad6a02f63aa3573676a521bfd97814fdda162925f",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "e4a8d9e05fe737adfec5017df41d628eef41962ada223fd96a35daa8b66fba1c",
+      "reviewed_sha256": "6c3744aef6d9d13c109993fff9e2904861933298dc80fc8502ff9220889d60dc",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "048ae619dd7d3849ed4912b1818f4f0a00f056662b2956f8b117bec43588ae16",
+      "reviewed_sha256": "6df7296e944060cfc289739390c9b6f641f057b6dfca3b6134cae245ccafd725",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "ef78da6cd379701fb788832235231525a6cb10b317292b2a05c8157f0140e5b2",
+      "reviewed_sha256": "27b69a0b33a3c4436cf913938bdb24bbb5501956ad11a8e5cc3e04b7b76ec61d",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "c663f8c5708dab79f1853dd756992b286c27c539c874956b7f36dbf1bd2285be",
+      "reviewed_sha256": "75e69519e745f76824c6b21f5ccf0c858d311b0fb7132d1dced3a3098f44cca7",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "373668f743f478c03397cf07a3451b31f259b0f0a97a972ec29fc81073633a28",
+      "reviewed_sha256": "ba25a196d9efaedc179f7c44db717d45bae27c92e1699e4351f42449d227c94a",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "52adb2572d5017833f8c679449a371e365bb4ba257d58a2850003af7f204ee9d",
+      "reviewed_sha256": "087342ab4e45869fbdca454b1f083c4fbc47c1d34034ef4f313d4d3017996160",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "cf1f4c5e7d4e4d6f003af7fc8c454d9b6dc09d425a6df5310dd7f4af51befda6",
+      "reviewed_sha256": "8b987541a0c104c18af2b965af77fe87b74c70cc406cc28c1de5ade7170b0f35",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "d2a97d5fe0ca8b25823c3bb2845121709edd0f6b3db9c7cbad66118357646ce5",
+      "reviewed_sha256": "4d2fb8fa9d1f783cf4e4fc5873181d7b3ec784ac6f9c0058ba8020a784aa05e8",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "2047f6fe8da61857be823aaca15f43f2d85d90f506135beda0f95a24c96044c9",
+      "reviewed_sha256": "bc5b4b3679bb1239800e932b5f3849b9e066be5f014eab12496630219e4a6078",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "12df18c75aa958892d61f4337b44831ded8f57c914b8e0bfe5076785c26dbdba",
+      "reviewed_sha256": "7b0967a155b47a6065a43f41b39e303b7d3b6184cd678825054116af549c8705",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "0b9899935f5d0388ed3653bfd25fa160d57bb75da5f1e6057b7e10d393a83f89",
+      "reviewed_sha256": "1b07133b5baa64c508c17a3843dbd988118bfc32a5c0077d49382a048734251d",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "5c2f0acee05eaad04055936f769f4862ae7166b2a5092971f1414afe12bf3551",
+      "reviewed_sha256": "9c95563078404c050d741a5d286ffc8d91a6db4c179bf920658a2d779f1c5275",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "d79eeff2e7115b76fb9152cc6745b45a65f04f6c89f13b545f6b66aec1c34438",
+      "reviewed_sha256": "5ed7b925839e26d6fd05187ae7f58f524b7feb808e491054957f6f89f18f91ee",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "7c5bf80ebc189d902df846bbbd2c5349caa225b9198f1bbc448644d3861de9d3",
+      "reviewed_sha256": "a9376cbf0b1198a70de4ced72fdfd76d2f7aff28086f31e6d381e44b22f32c8a",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "4a24dfa5612abd32f4ddc85d75129fce256fb7af92a53775130476ce08a23b37",
+      "reviewed_sha256": "a5e366706421798f1aef932df5a0b8ecf96ea86a24e875d1b34feccebf3c9249",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "1531f042563c552dc3d527dd5753fcbf8703ad959356149a26191c6e484c99eb",
+      "reviewed_sha256": "a60b3068474d94f82781fcfa9d4469482b78514f02caae8e251260651a4425ae",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "b2fa6b61408a026fdf50802f1eb2823033afc722014bab461793c9df5e98466d",
+      "reviewed_sha256": "7db85d44cb1057c2d4ec90939cb7be287ed722508becc9514b55db69832e1f19",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "7633671c3773e4ae4aebe98aad9708bb883aab6d4c895d9b128ce252eef39578",
+      "reviewed_sha256": "785bea78e1f7bf5a6e56190d403a0b885c6da4e115d49da01bf3e4c862e0d5f1",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "ef37e583aa676fa7a7d38c6e18137baff44ec14833d22951db0980905bba33e3",
+      "reviewed_sha256": "b136a9b9fa287c77ba41c395d08a16047b7a77e48d56c5a8d3768192d20406fe",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "64e1f8f8208255cb9e7d247353d1bafde2c42cd319ad896e04e3f3e1fd359b57",
+      "reviewed_sha256": "cfbb3a131dac38d4c4c88790e69638a2010522ecd518b34edcce40308281b86b",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "d0a1ce8dff11e18bb7765ce42b49c94362c3f59004483b8e82328610d9978818",
+      "reviewed_sha256": "e63e6121775bb099b34c55a7680fd343753c86862fbda4bb03d60e63c263adcc",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "129af88856a606373e9692add30f258d440610041998fbeb16674d04a7c14f4b",
+      "reviewed_sha256": "d1c8e4bd6ca0e7933ddea3c0a54e9fb2898593ec877141581ce2b5b93e96cff4",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "506c4912d984051d4fc37d3f3658753d2292ef989a9180c6bf218453b4d9c401",
+      "reviewed_sha256": "167191220ea566a5b4752fce9244cce5875cc09d5e6fc8a997c1f82af3a83e74",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "b88046d8bf5d778ad6dd86bf2bf014e8c60916e507016027bfeb82658e7d1025",
+      "reviewed_sha256": "52a4c9243cbd66d612682b9d2ff224bfccf1ffe1f951dd20d8d04905d1f6ec94",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "2baea1cff8df61a62e24cbffe782cdca9b3a395cd5caf562b2f3bc51c0429281",
+      "reviewed_sha256": "4d9ca44db504cf22bbe3e5415f243b4dc140b5f7604cdeccebb02a98d9af81c0",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "4a5e7618bff5f3b6d5ba60498a1ee02d076f95eb4131d877feb28cf9fc45a069",
+      "reviewed_sha256": "478cfc71eceae4f6580ff9c0cf0a8c382729653cd849e8799c5ec083a9a7c0eb",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "62b08782e70c5313620901b433b1bc0d5082a3ab81c2ebd71193306c64682f87",
+      "reviewed_sha256": "5624243b1371ffa22069b886056f12d374f8ee4d56cbb87541f952b400a227f8",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    },
+    "scripts/check-chapter-packs-perf.cjs": {
+      "previous_sha256": "7c7cf73af957e8c52774bef283f89d0326b640bc382ca3af4e2119c1c6b5fd0a",
+      "reviewed_sha256": "764622cfa1180d67ff21477681e31678d6589a14a26fbcdd4af59a86bc3606ea",
+      "scope": "Wave 110: Add shareable & cold-hydrating ?deck=1&id= flashcard deep-links, study-note saving, Q&A copy, instant 0-CJK EN core-card fallback, and tactile probe links across the 402-Q Interview Workbench; add WCAG aria-haspopup/expanded & term note-logging to inline glossary popovers; slim chapter-calculators.js by -11.25 KB."
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": [
+          [
+            "sched-ext-hugepages",
+            "当通用 CFS/EEVDF 配额调度在多 Chiplet 大内存机器上遭遇跨簇缓存失效时，进入 sched_ext BPF 专属队列与大页治理。"
+          ]
+        ]
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "sched-ext-hugepages",
+        "prereq": "先掌握 P0.1 Linux 进程与 CPU 配额、P0.2 虚拟内存与 OOM 账本，以及 P0.5 CPU 多级缓存与 NUMA 拓扑。",
+        "required": [
+          [
+            "cpu-cache-numa-cxl",
+            "理解多级缓存行与 NUMA 拓扑延迟后，深入四级页表 STLB 覆盖半径、2MiB/1GiB 预留大页与 Linux sched_ext 末级缓存亲和 BPF 调度。"
+          ],
+          [
+            "virtual-memory-oom",
+            "在标准 4KiB 按需缺页与 OOM 账本之上，治理透明大页（THP）同步内存规整引发的尾延迟尖峰。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cpo-ocs-liquid-power",
+        "prereq": "先掌握 C2.4 超节点互连与智算中心（NVLink 机柜背板、RoCE 胖树与液冷基础）。",
+        "required": [
+          [
+            "nvlink-rdma-fabric",
+            "掌握超节点铜缆背板、RoCEv2 胖树与基础液冷账本后，进一步拆解 1.6T CPO 硅光引擎、MEMS OCS 光电路交换与 120 kW 机柜同步功率脉冲治理。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": [
+          [
+            "serverless-wal-pageserver",
+            "对比共享无状态主从复制与新一代云原生“WAL 即数据库 + 多版本 Pageserver”存算分离架构及秒级克隆分支。"
+          ]
+        ]
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-wal-pageserver",
+        "prereq": "先掌握 C3.6 LSM-Tree 与列式存储引擎、C3.4 存储备份与时间点恢复（PITR），以及 C3.5 主从复制与故障切换。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解不可变分层归并存储结构后，拆解 Pageserver 基于 LSN 时间轴的 Image/Delta 多版本页物化引擎。"
+          ],
+          [
+            "storage-recovery",
+            "将传统全量备份加 WAL 时间点恢复演进为“日志即数据库”的无状态计算分离与 O(1) 秒级写时复制分支。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cilium-ebpf-cell-architecture",
+        "prereq": "先掌握 C4.5 Kubernetes 网络与 Service/CNI 机制，以及 C2.5 io_uring 与 eBPF 内核可编程数据面。",
+        "required": [
+          [
+            "k8s-networking",
+            "看清 Pod CNI 与 ClusterIP iptables 转发瓶颈后，升级至 Cilium eBPF connect() 原地翻译、Maglev 素数环与无 Sidecar 分层网格。"
+          ],
+          [
+            "io-uring-ebpf",
+            "将 eBPF 验证器、XDP 与套接字钩子原语落地到万级微服务负载均衡与 C(64,4) 混洗分片爆炸半径隔离。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": [
+          [
+            "cilium-ebpf-cell-architecture",
+            "跨可用区架构仍可能因控制面毒丸全局覆灭，延伸学习单元化密封架构（Cells）与组合数学混洗分片（Shuffle Sharding）。"
+          ]
+        ]
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": [
+          [
+            "mla-dualpipe-kv-pool",
+            "在跨机专家并行 All-to-All 通信瓶颈之上，引入 DualPipe 双向对称微批重叠与 MLA 低秩潜注意力协同加速。"
+          ]
+        ]
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mla-dualpipe-kv-pool",
+        "prereq": "先掌握 A1.9 FlashAttention 与 IO 复杂度、A3.8 MoE 专家路由，以及 A3.18 多租户推理网关与前缀亲和路由。",
+        "required": [
+          [
+            "flash-attention-io",
+            "在分块在线 Softmax IO 优化之上，用 MLA 低秩潜投影、矩阵吸收与解耦 RoPE 将长上下文 KV 显存再压缩 56.89 倍。"
+          ],
+          [
+            "llm-gateway-routing",
+            "将网关层前缀亲和路由下沉至跨机 RDMA 全局 DRAM/NVMe KV 记忆池，并用 DualPipe 双向流水掩盖 MoE 跨机通信。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "multimodal-computer-use-cascades",
+        "prereq": "先掌握 G13 多智能体窄契约与浏览器沙箱，以及 G7 智能体任务评估与独立产物验收。",
+        "required": [
+          [
+            "subagent-browser-harness",
+            "在单向分仓浏览器沙箱与宿主事实核验底座之上，构建无障碍树 Set-of-Mark 视觉锚定与 180 ms 界面静默防竞态屏障。"
+          ],
+          [
+            "agent-evaluation",
+            "将离线确定性评分器前移至运行时在线门禁，驱动高性价比的大小模型级联路由（省 71% 成本）与时间旅行轨迹回放。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "sched-ext-hugepages",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "cpo-ocs-liquid-power",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search",
+            "serverless-wal-pageserver"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "cilium-ebpf-cell-architecture",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing",
+            "mla-dualpipe-kv-pool"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness",
+            "multimodal-computer-use-cascades"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 105,
+    "reader_mastery_claims_added": 0
+  }
+}

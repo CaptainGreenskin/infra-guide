@@ -27,10 +27,23 @@ assert(!shell.includes('interview-bank-data.js'), 'interview-bank-data.js must l
 const readerManifest = JSON.parse(fs.readFileSync(path.join(dist, 'reader-runtime-manifest.json'), 'utf8'));
 const rrAsset = readerManifest.assets.find(a => a.file.includes('reader-runtime.'));
 assert(rrAsset, 'reader-runtime asset present in manifest');
-assert(rrAsset.bytes <= 150 * 1024, `reader-runtime.js budget exceeded: ${rrAsset.bytes} bytes > 150 KB`);
-assert(readerManifest.initialReaderJSBytes <= 168 * 1024, `initialReaderJSBytes budget exceeded: ${readerManifest.initialReaderJSBytes} bytes > 168 KB`);
+assert(rrAsset.bytes <= 148 * 1024, `reader-runtime.js budget exceeded: ${rrAsset.bytes} bytes > 148 KB`);
+assert(readerManifest.initialReaderJSBytes <= 162 * 1024, `initialReaderJSBytes budget exceeded: ${readerManifest.initialReaderJSBytes} bytes > 162 KB`);
 const comfortBytes = fs.statSync(path.join(dist, 'reading-comfort.js')).size;
 assert(comfortBytes <= 30 * 1024, `dist/reading-comfort.js budget exceeded: ${comfortBytes} bytes > 30 KB`);
+const comfortCssBytes = fs.statSync(path.join(dist, 'reading-comfort.css')).size;
+assert(comfortCssBytes <= 170 * 1024, `dist/reading-comfort.css budget exceeded: ${comfortCssBytes} bytes > 170 KB`);
+const styleCssBytes = fs.statSync(path.join(dist, 'style.css')).size;
+assert(styleCssBytes <= 24 * 1024, `dist/style.css budget exceeded: ${styleCssBytes} bytes > 24 KB`);
+const curriculumCssBytes = fs.statSync(path.join(dist, 'curriculum.css')).size;
+assert(curriculumCssBytes <= 37 * 1024, `dist/curriculum.css budget exceeded: ${curriculumCssBytes} bytes > 37 KB`);
+const studioCssBytes = fs.statSync(path.join(dist, 'courses', 'course.css')).size;
+assert(studioCssBytes <= 36 * 1024, `dist/courses/course.css budget exceeded: ${studioCssBytes} bytes > 36 KB`);
+const comfortSrc = fs.readFileSync(path.join(dist, 'reading-comfort.js'), 'utf8');
+assert(comfortSrc.includes('_checkBootGlossaryUrl'), 'Expected universal ?glossary= URL cold-hydration in dist/reading-comfort.js');
+const readerFiguresSrc = fs.readFileSync(path.join(dist, 'reader-figures.js'), 'utf8');
+assert(Buffer.byteLength(readerFiguresSrc) <= 10500, `dist/reader-figures.js inline head script budget exceeded: ${Buffer.byteLength(readerFiguresSrc)} bytes > 10500 B`);
+assert(readerFiguresSrc.includes('data-reader-dl'), 'Expected SVG Lightbox direct vector download control ([data-reader-dl]) in dist/reader-figures.js');
 
 const runtimeManifest = JSON.parse(fs.readFileSync(path.join(dist, 'runtime-manifest.json'), 'utf8'));
 const completeBytes = runtimeManifest.bundles.reduce((s, b) => s + b.bytes, 0) + runtimeManifest.standalone.reduce((s, f) => s + f.bytes, 0);
@@ -57,6 +70,7 @@ assert.equal(packManifest.enHash, hash12(fs.readFileSync(path.join(dist, 'i18n-e
 const enUiPath = path.join(dist, 'i18n-en-ui.js');
 assert(fs.existsSync(enUiPath), 'Missing on-demand dist/i18n-en-ui.js shard');
 const enUiSrc = fs.readFileSync(enUiPath, 'utf8');
+assert(Buffer.byteLength(enUiSrc) <= 455 * 1024, `dist/i18n-en-ui.js budget exceeded: ${Buffer.byteLength(enUiSrc)} bytes > 455 KB`);
 assert.equal(packManifest.enUiHash, hash12(enUiSrc), 'enUiHash matches dist/i18n-en-ui.js');
 vm.runInContext(enUiSrc, ctx, { filename: 'i18n-en-ui.js' });
 assert.equal(vm.runInContext('typeof globalThis.__infraBuildEnUi', ctx), 'function', 'i18n-en-ui.js registers __infraBuildEnUi factory');
@@ -66,6 +80,18 @@ assert(fs.existsSync(cwPath), 'Missing on-demand dist/collection-workbench.js sh
 const cwSrc = fs.readFileSync(cwPath, 'utf8');
 assert.equal(packManifest.cwHash, hash12(cwSrc), 'cwHash matches dist/collection-workbench.js');
 assert(cwSrc.includes('data-tk-tab="frontier"') && enUiSrc.includes('data-tk-tab="frontier"'), 'Both ZH and EN toolkits include 4th Frontier calculator tab');
+assert(cwSrc.includes('data-toolkit-note') && cwSrc.includes('data-toolkit-copy') && cwSrc.includes('data-toolkit-reset') && enUiSrc.includes('data-toolkit-note') && enUiSrc.includes('data-toolkit-copy') && enUiSrc.includes('data-toolkit-reset'), 'Both ZH and EN toolkits include Save to Notes, Copy Sizing & Reset controls');
+assert(cwSrc.includes('data-dt-share') && cwSrc.includes('data-dt-copy') && cwSrc.includes('data-dt-probe'), 'Decision trees include shareable ?dt= runbook URLs, Markdown copy, and tactile probe deep-links');
+assert(cwSrc.includes('data-fc-share') && cwSrc.includes('data-fc-note') && cwSrc.includes('data-fc-copy') && cwSrc.includes('data-iv-probe'), 'Interview workbench includes ?id= flashcard deep-links, study-note saving, Q&A copy, and tactile probe links');
+assert(cwSrc.includes('openStudyNotebookDialog') && cwSrc.includes('data-bench-notebook') && cwSrc.includes('labProbe'), 'Expected global Study Notebook modal and Labs Hub ?env= deep-links + tactile probe pills');
+assert(cwSrc.includes('syncOutlineUrl') && cwSrc.includes('syncProbUrl') && cwSrc.includes('syncResUrl') && cwSrc.includes('data-open-notebook') && enUiSrc.includes('[data-open-notebook]'), 'Expected Outline, Problems, and Resources URL deep-link sync (?pillar=/filter=/track=/q=) and Outline Full Notebook button');
+assert(cwSrc.includes('data-atlas-probe') && cwSrc.includes("u.searchParams.set('atlas'"), 'Expected Home 6-Layer Full-Stack Atlas ?atlas= deep-links and Tactile Physics Probe link');
+assert(cwSrc.includes('data-spc-probe') && cwSrc.includes('data-search-save-term') && cwSrc.includes('data-rsb-copy') && cwSrc.includes('data-wc-note') && enUiSrc.includes('[data-rsb-copy]') && enUiSrc.includes('[data-wc-note]'), 'Expected ⌘K Search Tactile Probe & Glossary Note controls, Role Roadmap Checklist Copy, and Mock Workshop Drill Note logging');
+assert(cwSrc.includes('data-compass-probe') && cwSrc.includes('data-tc-probe') && enUiSrc.includes('data-mod-probe') && enUiSrc.includes('[data-tc-probe]'), 'Expected Tactile Physics Probe & Study Notebook bridges across all 14 Module Hubs and 3 Track Cockpits');
+assert(cwSrc.includes('syncNbUrl') && cwSrc.includes('data-nb-pillar') && cwSrc.includes('data-nb-copy-one'), 'Expected Study Notebook ?notebook= deep-links, 6-Layer Pillar filters, and single-chapter Markdown copy');
+assert(cwSrc.includes('syncHopUrl') && cwSrc.includes('data-hop-probe') && cwSrc.includes('data-hop-note') && cwSrc.includes('syncPersonaUrl'), 'Expected Home 6-Hop Request Panorama ?hop= deep-links, Tactile Probe, Hop Study-Note logging, and 4-Persona ?persona= deep-links');
+assert(cwSrc.includes('data-lab-note') && cwSrc.includes('data-prob-probe') && cwSrc.includes('data-prob-note') && cwSrc.includes('data-res-note'), 'Expected Labs, Problems, and Resources Study-Note logging and Problems Tactile Probe bridges');
+assert(cwSrc.includes('data-ivc-note') && cwSrc.includes('data-ivc-copy') && cwSrc.includes('data-ivc-share') && enUiSrc.includes('data-about-probe'), 'Expected 402-Q Interview list-card Note/Copy/Share controls and /about/ 15-Min Guided Trial Physics Probe + Notebook bridges');
 vm.runInContext(cwSrc, ctx, { filename: 'collection-workbench.js' });
 assert.equal(vm.runInContext('typeof globalThis.__infraBuildCollectionWorkbench', ctx), 'function', 'collection-workbench.js registers __infraBuildCollectionWorkbench factory');
 assert.equal(vm.runInContext('Object.keys(globalThis.__infraQuizAnswerSummary || {}).length', ctx), inventory.chapters, 'collection-workbench.js hydrates all quiz answer summaries on demand');
@@ -92,6 +118,34 @@ assert.equal(vm.runInContext('typeof globalThis.__infraBuildChapterCalculators',
 for (const fk of ['cpo-liquid-rack', 'sched-hugepages-wal', 'cilium-cells-maglev', 'mla-cascade-frontier']) {
   assert(calcSrc.includes("'" + fk + "'") && enUiSrc.includes("'" + fk + "'"), `Missing bilingual Frontier calculator profile: ${fk}`);
 }
+{
+  const itwBlock = calcSrc.match(/const INLINE_TACTILE_CHAPTER_MAP\s*=\s*(\{[\s\S]*?\});/);
+  assert(itwBlock, 'chapter-calculators.js must define INLINE_TACTILE_CHAPTER_MAP');
+  const itwMap = vm.runInNewContext('(' + itwBlock[1] + ')');
+  assert.equal(Object.keys(itwMap).length, inventory.chapters, `Expected 100% (${inventory.chapters}/${inventory.chapters}) inline tactile physics coverage across all chapters`);
+  const itwKinds = new Set();
+  for (const art of articles) {
+    assert(Array.isArray(itwMap[art.id]), `Missing inline tactile widget mapping for ${art.id}`);
+    assert(itwMap[art.id][1] >= 1 && itwMap[art.id][1] <= art.sections.length, `${art.id}: inline tactile widget section out of bounds`);
+    itwKinds.add(itwMap[art.id][0]);
+  }
+  const presetBlock = calcSrc.match(/const ITW_REGIME_PRESETS\s*=\s*(\{[\s\S]*?\n\});/);
+  assert(presetBlock, 'chapter-calculators.js must define ITW_REGIME_PRESETS');
+  const presetMap = vm.runInNewContext('(' + presetBlock[1] + ')');
+  for (const k of itwKinds) {
+    assert(Array.isArray(presetMap[k]) && presetMap[k].length === 3, `Expected 3 bilingual regime presets for physics engine "${k}"`);
+  }
+  assert(calcSrc.includes('data-itw-share') && calcSrc.includes('data-itw-studio') && calcSrc.includes('data-itw-canvas'), 'Expected shareable ?itw= deep-link, Studio takeover link, and WCAG keyboard canvas scrubbing');
+  assert(calcSrc.includes('data-lcb-reset') && calcSrc.includes('data-lcb-copy') && calcSrc.includes('data-lcb-note') && calcSrc.includes('data-msim-copy') && calcSrc.includes('data-msim-note'), 'Expected live calculator & dual-layer sandbox reset/copy/study-note controls across all 105 chapters');
+  assert(calcSrc.includes('data-pop-note') && calcSrc.includes('data-pop-probe') && calcSrc.includes("setAttribute('aria-haspopup','dialog')") && calcSrc.includes('data-note-notebook') && calcSrc.includes("k==='o'"), 'Expected inline glossary popover WCAG aria-haspopup/expanded, study-note logging, tactile probe link, chapter Full Notebook trigger, and Key O shortcut');
+  assert(calcSrc.includes('data-quiz-note') && calcSrc.includes('data-eic-note') && enUiSrc.includes('[data-eic-note]'), 'Expected Scenario Quiz ([data-quiz-note]) and 60s Bilingual Interview Pitch ([data-eic-note]) study-note logging');
+  assert(calcSrc.includes('data-cdemo-note') && calcSrc.includes('data-cdemo-copy') && calcSrc.includes('data-cdemo-reset') && calcSrc.includes('[data-training-topology]'), 'Expected delegated Study-Note, Copy Snapshot, and Reset bars on all 6 canonical mathematical & topology demos');
+  assert(calcSrc.includes('data-note-code') && calcSrc.includes('data-qna-note') && enUiSrc.includes('data-note-code') && enUiSrc.includes('data-qna-note'), 'Expected bilingual Study-Note logging on 105-chapter code blocks ([data-note-code]) and 315 Quick Recap Q&As ([data-qna-note])');
+  assert(calcSrc.includes('data-mastery-note') && calcSrc.includes('data-dir-filter') && enUiSrc.includes('[data-mastery-note]'), 'Expected Active-Recall Mastery Card study-note logging ([data-mastery-note]), probe jump, and Contents Drawer filter ([data-dir-filter])');
+  assert(calcSrc.includes('data-flow-note') && calcSrc.includes('data-flow-copy') && enUiSrc.includes('data-flow-note') && enUiSrc.includes('data-flow-copy'), 'Expected bilingual 105-chapter 4-Step Visual Flow Strip Study-Note & Copy controls');
+  assert(calcSrc.includes('data-cgc-note') && calcSrc.includes('data-cgc-copy') && enUiSrc.includes('data-eeb-note') && enUiSrc.includes('data-eeb-copy') && enUiSrc.includes('data-eeb-probe'), 'Expected 105-chapter Executive Systems Blueprint Note/Copy/Probe/Notebook controls and Concept Genealogy Note/Copy controls');
+  assert(calcSrc.includes('data-primer-note') && calcSrc.includes('data-primer-copy') && calcSrc.includes('data-dw-note') && calcSrc.includes('data-dw-copy') && enUiSrc.includes('data-dw-note'), 'Expected 105-chapter Industrial Primer and Industrial Deep-Dive Note/Copy controls');
+}
 const glPath = path.join(dist, 'glossary-data.js');
 assert(fs.existsSync(glPath), 'Missing on-demand dist/glossary-data.js shard');
 const glSrc = fs.readFileSync(glPath, 'utf8');
@@ -99,6 +153,7 @@ assert.equal(packManifest.glHash, hash12(glSrc), 'glHash matches dist/glossary-d
 vm.runInContext(glSrc, ctx, { filename: 'glossary-data.js' });
 assert(vm.runInContext('Array.isArray(globalThis.__infraBeginnerGlossary) && globalThis.__infraBeginnerGlossary.length >= 530', ctx), 'glossary-data.js hydrates >= 530 glossary definitions');
 assert.equal(vm.runInContext('typeof globalThis.__infraOpenChineseGlossaryDialog', ctx), 'function', 'glossary-data.js must register __infraOpenChineseGlossaryDialog modal controller');
+assert(glSrc.includes('data-gl-note') && glSrc.includes('data-gl-probe') && glSrc.includes('data-gl-copy') && enUiSrc.includes('data-gl-note') && enUiSrc.includes('data-gl-probe') && enUiSrc.includes('data-gl-copy'), 'Expected bilingual Glossary modals (530 ZH / 705 EN) to include Study-Note logging, Tactile Probe deep-links, and Markdown copy');
 {
   const enEdCtx = { globalThis: {} };
   vm.createContext(enEdCtx);
@@ -135,9 +190,11 @@ const ge4Count = [...ivCountsMap.values()].filter(v => v >= 4).length;
 assert(ge4Count >= 60, `Expected >= 60 canonical chapters (57.1%) with >= 4 sharded Principal Q&As, got ${ge4Count}`);
 assert(cwSrc.includes('interview-role-strip') && cwSrc.includes('data-rsb-drill') && enUiSrc.includes('interview-role-strip') && enUiSrc.includes('data-rsb-drill'), 'Expected 7-Role Targeted Mock Interview Pipeline across collection-workbench.js & i18n-en-ui.js');
 
+let totalPackBytes = 0;
 for (const art of articles) {
   const packFile = path.join(dist, 'chapter-packs', art.id + '.js');
   assert(fs.existsSync(packFile), `Missing chapter pack: ${packFile}`);
+  totalPackBytes += fs.statSync(packFile).size;
   const packSrc = fs.readFileSync(packFile, 'utf8');
   assert.equal(hash12(packSrc), packManifest.hashes[art.id], `${art.id}: chapter pack hash matches manifest`);
   vm.runInContext(packSrc, ctx, { filename: `chapter-packs/${art.id}.js` });
@@ -166,6 +223,7 @@ for (const art of articles) {
   assert(hydrated.hasEnPitch, `${art.id}: bilingual interview pitch hydrated without eager 1.65MB EN bundle`);
   assert.equal(hydrated.ivCnt, ivCountsMap.get(art.id), `${art.id}: pack ivCnt (${hydrated.ivCnt}) matches sharded interview count (${ivCountsMap.get(art.id)}) and is >= 2`);
 }
+assert(totalPackBytes <= 5360 * 1024, `Total 105 chapter-packs budget exceeded: ${totalPackBytes} bytes > 5360 KB`);
 
 // 3. Verify Studio course-data.js sharding + 0-CJK visual stage parity across ALL 126 Studio episodes (1,832 frames)
 const distCourseDataPath = path.join(dist, 'courses', 'course-data.js');
@@ -175,13 +233,16 @@ assert(fs.existsSync(distCourseDataPath), 'Missing dist/courses/course-data.js')
 assert(fs.existsSync(distCoursePlayerPath), 'Missing dist/courses/player.js');
 assert(fs.existsSync(distCourseEnPath), 'Missing on-demand dist/course-en-data.js shard');
 const courseDataBytes = fs.statSync(distCourseDataPath).size;
-assert(courseDataBytes <= 465 * 1024, `dist/courses/course-data.js budget exceeded: ${courseDataBytes} bytes > 465 KB`);
+assert(courseDataBytes <= 415 * 1024, `dist/courses/course-data.js budget exceeded: ${courseDataBytes} bytes > 415 KB`);
 const coursePlayerBytes = fs.statSync(distCoursePlayerPath).size;
-assert(coursePlayerBytes <= 580 * 1024, `dist/courses/player.js budget exceeded: ${coursePlayerBytes} bytes > 580 KB`);
+assert(coursePlayerBytes <= 558 * 1024, `dist/courses/player.js budget exceeded: ${coursePlayerBytes} bytes > 558 KB`);
+const courseEnBytes = fs.statSync(distCourseEnPath).size;
+assert(courseEnBytes <= 915 * 1024, `dist/course-en-data.js budget exceeded: ${courseEnBytes} bytes > 915 KB`);
 const courseDataSrc = fs.readFileSync(distCourseDataPath, 'utf8');
 assert(!courseDataSrc.includes('InfraCourseEnglishData ='), 'dist/courses/course-data.js must not inline InfraCourseEnglishData');
 const courseEnDataSrc = fs.readFileSync(distCourseEnPath, 'utf8');
 const playerSrc = fs.readFileSync(path.join(root, 'src', 'course', 'player.js'), 'utf8');
+assert(playerSrc.includes('data-dth-share') && playerSrc.includes('data-dth-note') && playerSrc.includes('data-dth-copy') && playerSrc.includes('data-dth-reset') && playerSrc.includes("urlParams.get('dth')") && playerSrc.includes('saveEpisodeStudyNote') && playerSrc.includes("urlParams.get('dir')") && playerSrc.includes('episodeProbeHref') && playerSrc.includes('episodeNotebookHref') && playerSrc.includes('copyEpisodeFullScript') && playerSrc.includes('ensureInstructorActionBar'), 'Expected Studio Director Takeover share/note/copy/reset controls, Episode Study-Note logging (Key B), Full Markdown Script Copy (Key J), Instructor Action Bar, Physics Probe (Key W) & Study Notebook (Key K) bridges, and ?dir=1&q= / ?takeover=1&dth= / ?mode=instructor URL sync');
 const startIdx = playerSrc.indexOf('const lessonsData =');
 const preCheck = playerSrc.indexOf('if (!lessonsData');
 const afterCheck = playerSrc.indexOf('const esc =');

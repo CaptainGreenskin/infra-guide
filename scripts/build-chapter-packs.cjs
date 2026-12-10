@@ -99,8 +99,19 @@ function buildChapterPacks(root = path.resolve(__dirname, '..')) {
       }
     }
 
+    const rawGuide = source.plainChapterGuides[id] || null;
+    let slimGuide = null;
+    if (rawGuide) {
+      slimGuide = Object.assign({}, rawGuide);
+      delete slimGuide.walkthrough;
+      delete slimGuide.sectionHints;
+      if (Array.isArray(slimGuide.pain) && slimGuide.pain.length > 1) slimGuide.pain = [slimGuide.pain[0]];
+    }
+    const rawWalk = source.chapterDeepWalkthroughs[id] || null;
+    const slimWalk = rawWalk ? Object.assign({}, rawWalk, rawWalk.svg ? { svg: String(rawWalk.svg).replace(/>\s+</g, '><').replace(/\s{2,}/g, ' ').trim() } : {}) : null;
+
     const pack = {
-      guide: source.plainChapterGuides[id] || null,
+      guide: slimGuide,
       neighborSubs,
       neighborMins,
       sceneId: source.chapterAnimatedScenes?.[id] || null,
@@ -109,7 +120,7 @@ function buildChapterPacks(root = path.resolve(__dirname, '..')) {
       quizzes: source.chapterQuizzes[id] || null,
       genealogy: source.conceptGenealogyCards[id] || null,
       primer: source.chapterLecturePrimers[id] || null,
-      walkthrough: source.chapterDeepWalkthroughs[id] || null,
+      walkthrough: slimWalk,
       simKey,
       sim: simKey ? (source.microSimDefinitions[simKey] || null) : null,
       deepSim: simKey ? (source.deepMicroSimDefinitions[simKey] || null) : null,
@@ -124,8 +135,7 @@ function buildChapterPacks(root = path.resolve(__dirname, '..')) {
       } : null
     };
 
-    const js = '/* Generated per-chapter companion pack; edit src/chapter-companion-source.json */\n' +
-      'globalThis.__registerInfraChapterPack&&globalThis.__registerInfraChapterPack(' +
+    const js = 'globalThis.__registerInfraChapterPack?.(' +
       JSON.stringify(id) + ',' + JSON.stringify(pack) + ');\n';
     const fileName = id + '.js';
     expectedFiles.add(fileName);
