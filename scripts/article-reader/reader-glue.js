@@ -1,97 +1,65 @@
-const readerAbort=new AbortController();
-const listen=(target,type,handler,options={})=>target.addEventListener(type,handler,{...options,signal:readerAbort.signal});
-const searchCatalog=__SEARCH_CATALOG__,searchSuggestions=__SEARCH_SUGGESTIONS__,searchKnowledgeCount=__SEARCH_KNOWLEDGE_COUNT__;
-const searchAssetCache=new Map();
+const readerAbort=new AbortController(),listen=(t,k,h,o={})=>t.addEventListener(k,h,{...o,signal:readerAbort.signal}),searchCatalog={url:'/reader-assets/search-catalog.'+_cH.slice(0,12)+'.json',sha256:_cH},searchSuggestions=__SEARCH_SUGGESTIONS__,searchAssetCache=new Map(),_iI=Number.isInteger,_err=m=>{throw Error(m);};
 let latestSearchQuery='',searchGeneration=0;
-function loadSearchAsset(asset,kind,shardCount){
-if(!searchAssetCache.has(asset.url)){
-const pending=(async()=>{
-const response=await fetch(hostedPath(asset.url),{credentials:'same-origin',signal:readerAbort.signal});
-if(!response.ok)throw Error('HTTP '+response.status);
-const bytes=await response.arrayBuffer();
-if(globalThis.crypto?.subtle){
-const digest=[...new Uint8Array(await crypto.subtle.digest('SHA-256',bytes))].map(n=>n.toString(16).padStart(2,'0')).join('');
-if(digest!==asset.sha256)throw Error('搜索分片校验失败');
+function _lSA(a,k,nS){
+const c=searchAssetCache,u=a.url;
+return c.get(u)||c.set(u,(async()=>{
+const r=await fetch(hostedPath(u),{credentials:'same-origin',signal:readerAbort.signal});
+if(!r.ok)_err();
+const b=await r.arrayBuffer();
+if(globalThis.crypto?.subtle&&[...new Uint8Array(await crypto.subtle.digest('SHA-256',b))].map(n=>(256+n).toString(16).slice(1)).join('')!==a.sha256)_err();
+const p=JSON.parse(new TextDecoder().decode(b));
+if(p.schema!==2||p.kind!==k)_err();
+if(k==='catalog'){
+const ok=w=>/^\/(?!\/)[a-z\d_/-]+\.[a-f\d]{12}\.json$/i.test(w?.url)&&/^[a-f\d]{64}$/.test(w.sha256)&&/^[a-f\d]{16}$/.test(w.token);
+return p.staticReadingVersion===staticReadingVersion&&[p.routes,p.shards].every(x=>Array.isArray(x)&&x[0]&&x.every(ok))?p:_err();
 }
-const payload=JSON.parse(new TextDecoder().decode(bytes));
-if(payload.schema!==2||payload.kind!==kind)throw Error('搜索格式不匹配');
-if(kind==='catalog'){
-const valid=row=>/^\/(?!\/)[a-z0-9_/-]+\.[a-f0-9]{12}\.json$/i.test(row?.url)&&/^[a-f0-9]{64}$/.test(row.sha256)&&/^[a-f0-9]{16}$/.test(row.token);
-if(payload.staticReadingVersion!==staticReadingVersion||!payload.routes?.length||!payload.shards?.length||
-!Array.isArray(payload.routes)||!Array.isArray(payload.shards)||![...payload.routes,...payload.shards].every(valid))throw Error('搜索目录版本不匹配');
-return payload;
+const rows=p.rows;
+if(p.token!==a.token||!Array.isArray(rows))_err();
+if(k==='routes'){
+if(!rows.every(w=>Array.isArray(w)&&w.length===2&&_1(w[0])&&w[0]&&w[0].length<=3&&Array.isArray(w[1])&&w[1].every(n=>_iI(n)&&n>=0&&n<nS)))_err();
+const m=new Map(rows);
+return m.size===rows.length?m:_err();
 }
-if(payload.token!==asset.token||!Array.isArray(payload.rows))throw Error('搜索分片版本不匹配');
-if(kind==='routes'){
-const valid=row=>Array.isArray(row)&&row.length===2&&typeof row[0]==='string'&&row[0].length>0&&row[0].length<=3&&
-Array.isArray(row[1])&&row[1].every(n=>Number.isInteger(n)&&n>=0&&n<shardCount);
-if(!payload.rows.every(valid))throw Error('搜索路由格式不匹配');
-const postings=new Map(payload.rows);
-if(postings.size!==payload.rows.length)throw Error('搜索路由格式不匹配');
-return postings;
+const vR=g=>Array.isArray(g)&&!(g.length&1)&&g.every((v,i)=>Number.isSafeInteger(v)&&v>=0&&(!i||v>g[i-1])),vS=s=>{let u=s?.proseNorm===void 0;return s&&[s.heading,s.text].every(_1)&&(u||_1(s.proseNorm))&&(s.proseRanges===void 0||(u&&vR(s.proseRanges)));};
+return rows.every(e=>e&&[e.id,e.title,e.desc,e.path].every(_1)&&moduleFor(e.module)&&_iI(e.order)&&e.order>=0&&Array.isArray(e.segments)&&e.segments.every(vS))?rows.map(restoreSearchEntry):_err();
+})().catch(e=>{c.delete(u);throw e;})).get(u);
 }
-const validRanges=ranges=>Array.isArray(ranges)&&ranges.length%2===0&&ranges.every(
-(value,index)=>Number.isSafeInteger(value)&&value>=0&&(index===0||value>ranges[index-1]));
-const validSegment=s=>s&&typeof s.heading==='string'&&typeof s.text==='string'&&
-(s.proseNorm===undefined||typeof s.proseNorm==='string')&&
-(s.proseRanges===undefined||(s.proseNorm===undefined&&validRanges(s.proseRanges)));
-const validEntry=e=>e&&typeof e.id==='string'&&typeof e.title==='string'&&typeof e.desc==='string'&&
-typeof e.path==='string'&&moduleFor(e.module)&&Number.isInteger(e.order)&&e.order>=0&&
-Array.isArray(e.segments)&&e.segments.every(validSegment);
-if(!payload.rows.every(validEntry))throw Error('搜索条目格式不匹配');
-return payload.rows.map(restoreSearchEntry);
-})().catch(error=>{searchAssetCache.delete(asset.url);throw error;});
-searchAssetCache.set(asset.url,pending);
+async function loadSearchCandidates(v,cur=()=>!0){
+const tm=[...new Set(normalizeSearchText(v).split(' ').filter(Boolean))];
+if(!tm.length)return[];
+const cat=await _lSA(searchCatalog,'catalog');
+if(!cur())return null;
+const gr=[...new Set(tm.flatMap(routingGrams))],bk=g=>routingBucket(g,cat.routes.length),ps=new Map(await Promise.all([...new Set(gr.map(bk))].map(async s=>[s,await _lSA(cat.routes[s],'routes',cat.shards.length)])));
+if(!cur())return null;
+let cs=null;
+for(const g of gr){
+const l=ps.get(bk(g)).get(g)||[];
+cs=cs?cs.filter(s=>l.includes(s)):l;
+if(!cs.length)return[];
 }
-return searchAssetCache.get(asset.url);
-}
-async function loadSearchCandidates(value,current=()=>true){
-const terms=[...new Set(normalizeSearchText(value).split(' ').filter(Boolean))];
-if(!terms.length)return [];
-const catalog=await loadSearchAsset(searchCatalog,'catalog');
-if(!current())return null;
-const grams=[...new Set(terms.flatMap(routingGrams))];
-const bucket=gram=>routingBucket(gram,catalog.routes.length);
-const buckets=[...new Set(grams.map(bucket))];
-const postings=new Map(await Promise.all(buckets.map(async slot=>[slot,await loadSearchAsset(catalog.routes[slot],'routes',catalog.shards.length)])));
-if(!current())return null;
-let candidates=null;
-for(const gram of grams){
-const slots=postings.get(bucket(gram)).get(gram)||[];
-const matches=new Set(slots);
-candidates=candidates===null?[...matches]:candidates.filter(slot=>matches.has(slot));
-if(!candidates.length)return [];
-}
-const rows=await Promise.all(candidates.map(slot=>loadSearchAsset(catalog.shards[slot],'entries')));
-return current()?rows.flat():null;
+const rw=await Promise.all(cs.map(s=>_lSA(cat.shards[s],'entries')));
+return cur()?rw.flat():null;
 }
 function suspendSearch(){
-searchGeneration++;latestSearchQuery='';
-clearSearchSelection();
-$('#search-status').textContent='';
-$('#search-results').innerHTML='';
+searchGeneration++;latestSearchQuery='';clearSearchSelection();_sSt().textContent='';_sRs().innerHTML='';
 }
-async function search(query=''){
+async function search(q=''){
 if(readerAbort.signal.aborted)return;
-latestSearchQuery=query;const generation=++searchGeneration;
-const current=()=>generation===searchGeneration&&!readerAbort.signal.aborted;
-if(!normalizeSearchText(query)){
-renderSearch(query,rankSiteSearch(query,searchSuggestions),searchKnowledgeCount);
-return;
-}
+latestSearchQuery=q;const g=++searchGeneration,cur=()=>g===searchGeneration&&!readerAbort.signal.aborted;
+if(!normalizeSearchText(q))return renderSearch(q,_rS(q,searchSuggestions));
 clearSearchSelection();
-const _enSr=typeof getInfraLang==='function'&&getInfraLang()==='en';
-$('#search-status').textContent=_enSr?'Searching chapters, concepts & code…':'正在搜索相关内容…';
-$('#search-results').innerHTML=_enSr?'<p class="search-empty">Matching canonical chapters, concepts, and deterministic labs…</p>':'<p class="search-empty">正在查找匹配的章节、知识点和代码。</p>';
+const en=getInfraLang()==='en',st=_sSt(),rs=_sRs();
+st.textContent=en?'Searching chapters, concepts & code…':'正在搜索相关内容…';
+rs.innerHTML='<p class="search-empty">'+(en?'Matching canonical chapters, concepts, and deterministic labs…':'正在查找匹配的章节、知识点和代码。')+'</p>';
 try{
-await new Promise(resolve=>setTimeout(resolve,100));
-if(!current())return;
-const candidates=await loadSearchCandidates(query,current);
-if(current())renderSearch(latestSearchQuery,rankSiteSearch(latestSearchQuery,candidates),searchKnowledgeCount);
-}catch(error){
-if(!current())return;
-$('#search-status').textContent=_enSr?'Search shard failed to load — please retry.':'搜索数据加载失败，可重试。';
-$('#search-results').innerHTML=_enSr?'<button type="button" class="btn secondary" data-search-retry>Retry Search</button>':'<button type="button" class="btn secondary" data-search-retry>重试搜索</button>';
-listen($('#search-results').querySelector('[data-search-retry]'),'click',()=>{if(current())search($('#search-input').value);},{once:true});
+await new Promise(r=>setTimeout(r,100));
+if(!cur())return;
+const c=await loadSearchCandidates(q,cur);
+if(cur())renderSearch(latestSearchQuery,_rS(latestSearchQuery,c));
+}catch{
+if(!cur())return;
+st.textContent=en?'Search shard failed to load — please retry.':'搜索数据加载失败，可重试。';
+rs.innerHTML='<button type="button" class="btn secondary" data-search-retry>'+(en?'Retry Search':'重试搜索')+'</button>';
+listen(rs.querySelector('[data-search-retry]'),'click',()=>{if(cur())_sr(_sI().value);},{once:!0});
 }
 }

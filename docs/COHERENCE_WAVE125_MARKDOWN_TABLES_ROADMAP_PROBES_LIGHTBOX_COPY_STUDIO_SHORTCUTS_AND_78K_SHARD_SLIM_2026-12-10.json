@@ -1,0 +1,3398 @@
+{
+  "reviewed_on": "2026-12-10",
+  "base_source_commit": "c8b635642dd90c8530b95405cfb910e23b793ff3",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE124_ANALOGY_FIGURE_NOTES_INTERACTIVE_SHORTCUTS_STUDIO_SELFCHECK_AND_21K_INITIAL_JS_SLIM_2026-12-10.json": "69750d0a71150e615d10777a9227835e2b2728687637e39c3cbaca3fc8147c6c"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "7e2a75e89d3345a00b67a9d08ce9276642544a9628faec59abb57a9a9c8ecc48",
+      "reviewed_sha256": "ba82fa4c5822d5bdae4650d6aa5be91459f53bf7a2be564f6996182cc521ca81",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "ab400f6a59aa23c812a58f8e9917d510d4ffa7055030403788fd49ac3d905803",
+      "reviewed_sha256": "070f59d0079e8e20173cee657391941a21e5f88e79f338f9c2a552694af3eeeb",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "16116d645b6a5210b7c97e5103b1bc8af826d404dd769f138212ab2adad59530",
+      "reviewed_sha256": "507ca3a613d50e7ed5eba860494f07a663a27e21d26caaae2e0ae9dd2e3e875b",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "ac5d91c451154717f7f29cb6007841bf69d239cf6f02007d83cbd69f3753129a",
+      "reviewed_sha256": "c0f31b214ded06e975f603359f5e7a4dbd83cbd774c4c0830e4e2b8648248f79",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "afef30a3b4f00e50907a267c55ca56fbfcf469fc7e32de30365d522266ff8270",
+      "reviewed_sha256": "d34c3a4be9ed08404d0902752d292c24cec639cee0bd9626188bfc2d05729f0e",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "54131c4984b96964b6e17e8a22ba7a6d8435f68878e3358ce8d59c738f95de39",
+      "reviewed_sha256": "18072884659c28a3fae4a342fa8391976ef8ff27d8db0d15c834cb6be0cab415",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "ebe33c3f93c3659df1cee023b4b3ee0c5681441c2a2645245c876af6e58cae9b",
+      "reviewed_sha256": "cbc0da70c1a34ba151422e2129467a16e24d09273bb6de631f9eb79280494294",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "edf207de45d1ccb61ba474f0068c56e7ebb89de96b006630bec892d4d29afaa6",
+      "reviewed_sha256": "3219a705ca02864239c155633f0b8238b58e875183e365dcc0e0534e699dd4e2",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "603e49712439ae0f1d60051dfa5b90554df2992c3c0598c36f21f5c8d66c1601",
+      "reviewed_sha256": "2f6249af03a26cb85e1e78ae35a068c5c5d8c5e811a5bd4ff20a4ead5f7eaac3",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "b22c28a3c5f9954c8c9780363434fdfe4a3a3ec3af25fa63cbdb9a53eccc5734",
+      "reviewed_sha256": "288df8c628bfd4d191783101fcdb4516cd49a86a6adb71470e11e3ec3ec80b86",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "95755d42439a66910ea4b2742b76f9b1121f35f3bf4e96b94f788215fa5914ce",
+      "reviewed_sha256": "fce4280bd03de6115c493b69ea0da2b8779c46e1e530b5ae9d4b31278a6fd30e",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "25642c9dc1c8be93fbcde870f338c56ae6918e811249aacd9b5e46245e5da4bd",
+      "reviewed_sha256": "e6e5f438b218eec83383de4e7cf8a95d16d6b97ba619e741442965f497c6bbc2",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "78dbd61dce31c342ee458648fe3d6eab6c21ff75b86ff5b9edddf7b2bab24ce1",
+      "reviewed_sha256": "007b1050e730f1abae41c546803d357cdfe199f3093a88152e4c3195d7c7889b",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "5869fa8b212f8eae3c3315da9d2fc4940b23cbccfbcb4b0e02bdb6199a3d4f17",
+      "reviewed_sha256": "fe929efc241691b4c5056327bcc3a49dcac13df9f827bbe3d05678d7d67d6cc5",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "071ba45a766239bd67010e7d57d22d4d1c8411768f39c309ef619c92d039a4f4",
+      "reviewed_sha256": "2069fbf801b1d0df5cc62ea51486d3ade88cb820c8a920b4a63435987d713588",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "f04047c1eeb121adcd378242efa609ede6c63e6751f6954900ac05281a0d947e",
+      "reviewed_sha256": "36dcdf6d6b8f2003d13d07804e2fc4b2f0f4c2de622bfad891f2c5eca0bdfda7",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "8c7ca57b68d2d70abb1de584a568ac187278eabfa06a423ef0f5fe8ecc937f94",
+      "reviewed_sha256": "46819d2eda4fd181ed1c2fa8298656f9c5f4911cd584842b1aaa66c168d81123",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "12a05e5ae630e277452eb08c7fa59f2270d6ec6f9a2e182b5bcb0c78f5453d73",
+      "reviewed_sha256": "5cadc68d231cde082a75804e65c0f7ef154bf8a39d5aadfebc37a84bb4d4f07d",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/cilium-ebpf-cell-architecture/index.html": {
+      "previous_sha256": "c2ac736176611c92a18e759d25cfd4f6b23dd5188e93bcdade74f0342df9b331",
+      "reviewed_sha256": "2c5f6ea5b4d6cc11b4e23de18eef220f4f81d3e4fac5901266740f6a745f2de1",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "0f29b7a94cb63c43f2ac5d2910a62f63c6f7de3485b44d93c7670c8fa435b0ee",
+      "reviewed_sha256": "f2ce6ad407d12352d1158aa6d6cdcdb2f66f2e7e52ee5847ad692f19fbc96c8a",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "67c7d37448a94c281bbc96385604efb4c543cc3a307ab3704925956d1bbb8174",
+      "reviewed_sha256": "eec2a3c4c839ad90da70cf4a3d681e3912b496057451aba6280b5fcf1fbfc210",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "2d75e1f7deacc01d396406456cfd25ff9716023bb32572b7923aaca37ee4e7c0",
+      "reviewed_sha256": "d241cc98565dfe8b049c0d043eec223ae6c4939290baf97f9759fc36050c3cb6",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "397330ee3962290b88928b443e7b2f821f7c1ca4cf06ac7a37473254cfb23fdd",
+      "reviewed_sha256": "8f8b954290280caffa9e4012b3ae87d6e25f82337c8265caf4c61b3b2a30d6e3",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "b089d38bc52bef8a64bdb84e5067ca6b7451dcdf64b79c28eb71d26a3a46d27d",
+      "reviewed_sha256": "b15c3fd4700d92c9d24f1be514a593af66969279ea2cbef5e7ba7aca913b29f4",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "da573a2c30470b02a15a539bdc940a7a594d150b2214602f7b5b410f1546bf02",
+      "reviewed_sha256": "9cb72ec608fbcdfccfc772d25a799b91eaf54bf64ada4d594327b5e17f3335ea",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "4d56bed04d27722b8c1e3bbfc4d7ea360ce0b4d57e05b18a283f228611de89ca",
+      "reviewed_sha256": "30489b0d99ca1b7be0f32e21b373cf9ca9809f57d8dc3e5d8db6241b7ec7ae19",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "960fb34d26962e4f7339e5e4f2064fa27e53197a5139bb89b0c49f4270b3f5a2",
+      "reviewed_sha256": "8f434ef6016ef588f3b21e0ad4f6346cc050413631e85cddc68abc1b88c042d5",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/cpo-ocs-liquid-power/index.html": {
+      "previous_sha256": "3b957a790cb9572540c6e97210b26ab4acb172cfa8cb9dcf777d22aacf95ea63",
+      "reviewed_sha256": "a9d2764aa7ef3fb596595610290a814614c103870a524c3897d673d2504c70e6",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "3609744397e7117bc2365a3ac231b87f6d1020e3f2b405b7f8066b12e46ddb71",
+      "reviewed_sha256": "9461a1a4ced9adeeccf9c51eba7619356cc777944d74646b659e24e831528f5c",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "462b5e82519b1092685b72099af678386080b045a4698d678fff8230d19f7afc",
+      "reviewed_sha256": "a9003e7bba4a1151d181155bbf8e54008fc9a46db4438581fe0d78d3d87955ec",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "4a0d4d6a47c997b4f0659dcfcec6309a1d2a7067338f231c13d990c0d561bdb3",
+      "reviewed_sha256": "998e2d00605b819003460baadc3f71cfdfada688c3a9b65d84da9a42c6df8576",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "3780796c0713badd436b57e98895aaf250db154497f662478c87468188c1326b",
+      "reviewed_sha256": "33c813e4e4ca2db5264b4985995e39fcdb8948ea53414a1d2a11bf7434fe045f",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "6a891e403c9adaaa2d43d983b1f808b0d284da30017ecf68e3afc2cdf7b74c11",
+      "reviewed_sha256": "e3b1fb526a566f0984c5347bf9c836528a12f87ce9be0c764289e7ed0453b0c9",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "016ef006c5ef0e2b8fef24a684ba053ce68e2add76023245dc0a7001df85e46c",
+      "reviewed_sha256": "258979d6067149b0d551302af105c5ee0cbc3df67e581c4af90cbc10a8d2311f",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "9cf03ec63eee9698aeb3ee98a4f3efd18b4d8a7a406ebb42194a2c523acb02c5",
+      "reviewed_sha256": "4b3c76309185706c40f7aa8b3d6061bc78c1135bc91b0e3124111e6f9ef97d5a",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "1f756e16c7610b2194902a8e631105bad18027d9c7ced563961751b73d287b48",
+      "reviewed_sha256": "084cc8d8590666e7e2f19b5a2d03955e458d679c8ac32a44bad6f07c2cfe5e48",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "f3d3bd7904c29f6705691bbc65c9de26eacd343e677f9f64e6c2e9b4f963e526",
+      "reviewed_sha256": "9ec9178ba8151edbf1130c615214d81d2d3dd69cc3e0af2976ead4b695415710",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "24f415450ec94a29e914caf02f234dbc3992fc67c8ab0e7d0abbd49840d0c761",
+      "reviewed_sha256": "b728e8eb512f4d56ac7919973dbe078fde762271794f34ed72cb39137296c233",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "225aed011187c36788a3cad33672a899fb03f9e9da3d24933d9c1fc1b4f932bc",
+      "reviewed_sha256": "04699065c1da61dab65fd2d27c584e3a63508c80bfdb276c38a72f3dc6010ee5",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "434c51102b8ade75ad7360af859970968e1d10009d24f1e74aaa3594cc9b102a",
+      "reviewed_sha256": "0d4f6c337d8d813b8a860762fba6ae0cb3b83821fe6b6fb4b19fb81f7208760f",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "afd1ad4bc829bef1c61d779588d1812bf508a03ca287f84ea9cc5a1b075f0adf",
+      "reviewed_sha256": "6d26ac5680112206dda6da47791fb697fb37cd72c2458085f99896377151c1a9",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "bee2beaca3fa74bca1b89ba7fbe0f8390504d1fe696a4abc370bf2c7c3b0db6c",
+      "reviewed_sha256": "3758b6babcb7aa628747acbbeae58fce776ad9c3529a9803bb4dfa23d46f7574",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "f6a86e07335cc035385c32169c65440bf9bc7f58002bb8741ddb4164f55954b2",
+      "reviewed_sha256": "12980f53375ec38be6ed51d8380d3df3577398306ddbfb5b3afd9023c83eb1d0",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "f2ba1f014a93273de7f046ae4a749974cfce3a01d4ea4f69b6010b7861f789ad",
+      "reviewed_sha256": "e9273db397d257963630772be520215b595a16f983c6d838c956752a4769551d",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "c7f77b1cf1694848c5a2476d1a32756140d862da0c594d8ecb24bc0b5fd3b851",
+      "reviewed_sha256": "88541d05d4a04e8b767123da7ac474b5d7e6f7eac611feae45d44d1b88c52acb",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "d53e48508cb5d566bbd70f4a6626793e123c3d8feeaa756237157f77fd5fb136",
+      "reviewed_sha256": "a215a4c0a482db950d57207889282774e0e3c485d835af2c1380bf1885bd107d",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "60b42e1b69261fb93f3ff31ec87b83f97560741eb298d276341441e2bea2ed01",
+      "reviewed_sha256": "b70576228fe499488195e8491e6ada94ef66d5025b1de9ea792aa294721cdb7e",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "3dddfedcfe0d5487c42762794a9c259a16b25d5283fd5e4afdc49f20b0864e3d",
+      "reviewed_sha256": "c5f75aa27f3714f01ceecaa720109e786f6eb3dda0c828c0d0423a3919b673ca",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "023e8624c594bdd9b7631a4c9cc1e1362a5643c80a8f530588e61005d57b4f21",
+      "reviewed_sha256": "d2165ac7ad7baa7b2df5fb88c4e8bf17f91b2d0b1cc747646b6e595ca1f6da78",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "48e3e428e967f4fdea041ef716473b2b226a6299532559109c95d745dfa0b59d",
+      "reviewed_sha256": "62dee07843051529a1df40ad5cd50b62fee46573a3c6d335187beb767199ba5c",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "173fd994c775e4df0c19a963c82d0bc470e4def7ecd6b435a96e91608e0d6aca",
+      "reviewed_sha256": "9181a9f86788b64de706c59346f9679e152c75d6fe6f7ee15aa5fc821d4638eb",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "22bdee96ae120f83a5ed47dec319b19a204bc0ddfd45e54aa92b08077c6916b5",
+      "reviewed_sha256": "b91d5def0145e0db89a4895675e6dae82ff72802a795350d58a7f8693bf5687c",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "004012a422db8a471546e03df8d5ffc27f33d15f4f675dbf1719846b83059bb0",
+      "reviewed_sha256": "6693b5d9c75e8c7ea6dfd09b144c3adfbefcf0a6e9efa53f91260c36f5078521",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "442fe3197c7522331533382614d26c946f9ccb16e7e8dd1bd9df3fe11a2afc32",
+      "reviewed_sha256": "3766496121707ba9db7397b49ad8d392d9e975f1ca4563099f7e6ee27de768e3",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "1fc0dea374ba976e27335f3ff5e80c0949de96b22d94128e7f59db5e896d2ac8",
+      "reviewed_sha256": "9e118f398c9799cd97a9c3d3405769a556b2854226a69c59139c2894b09c93c4",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "f83a19fe02ef940e1da98009c58491cfa7c02662d258ed8ed008b86b43bc9092",
+      "reviewed_sha256": "8950a87e703e99f5949813e97d92dfa96a6f3771ce3600b261a7c6c8f03efa0a",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "30c127b4370194eba350bc091287b4dc1eb68935f8342837ce0d5fcbb0c86a4c",
+      "reviewed_sha256": "2fdd1df8f3a342fb6f06a34a3c624a884c1389c1cc1dbc0b7dd7a7016d47dbf3",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "101037ad797a2e848d946da25280e4e634b2d0b06afd97602b8904c9f939cbd9",
+      "reviewed_sha256": "6a17855767427d58fbfa74cf3d519ece17f29d1a70448f3f93c3eeaa728950be",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "ad81554fc1d4f2d0f1d02fcec5a1b8dd93e14a1285e8287f97b3d9bea0f0b11a",
+      "reviewed_sha256": "418f79f7c84df82e9950e6fa7f96a98a73d122a511405f3d69571b7edd29b8c3",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "b04a9d34921b729ccf47d30beb250d71ca9222f73aa7ac00f83b440a580a510f",
+      "reviewed_sha256": "026d489e51fc8cafcd908a71b08ae2fea5b634340a5cd65b56ec681400d4bb5a",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "23a6dfd2e1c82a3cd0415131c49a634addcabfab3b97b90ccc69f13b26cc0412",
+      "reviewed_sha256": "ab04ce7f2a6c226e88ea8facff87ad59d11ae0a1a35ceb5c8bf8296e6c239c46",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/mla-dualpipe-kv-pool/index.html": {
+      "previous_sha256": "4d35deec4399623cf44ebb4087bf3407a362d57299ba2f7e1c940e5fbb246ac9",
+      "reviewed_sha256": "a3ff451142e3933deae225f52b9b5808c47a6d3d05809c2721b2833378bd01be",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "4f2b740dafdf48300484505ca0ef1bb889927adcc77ae331782df620d9653c70",
+      "reviewed_sha256": "a2ec3cd7c5bf2e9f3696299cfa9de55a233953b02414d02ccb9b9bb237723e87",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "cb875222742e9edcd9632e6fc2b31e6dd01daca3184da4310a20bb6a18455f28",
+      "reviewed_sha256": "16107129ae33f82bf316d01a722d523c2243dffdc80e335dd62645d4ecaa11c5",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/multimodal-computer-use-cascades/index.html": {
+      "previous_sha256": "fe1e38d054a3e53b9dd15ac755aca3a592db88b1a77cf59451a48c9578e2cae9",
+      "reviewed_sha256": "7bd5ae372f77389c8e8edc9099e622e3d67e91d0acb1a33dc721c679cc20083d",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "85da1e562a15fc4285bb60b05c33f1db2c35cb8ff79a17039af250446b8c3b24",
+      "reviewed_sha256": "5bff600ab821c7131b8b8bb2457928699c04e8711822cf798ba2a9f63e817c4f",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "404b989faa0f88a10cfaf10db70fcc1080b0174b687c2ff631cf54185f3f67d4",
+      "reviewed_sha256": "afc91907ff334bc2fc458e8a25038d35d23913ab4151017e3299f5cfe63d318d",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "899d32795ffe2e9a736e88b2dacdabd2768bc8f90f22ee1b432aaafaa93deff8",
+      "reviewed_sha256": "4fded1a6ae99d73db053be786ef2e74ae6336387829b9d29a5f948ef6ba734be",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "e3b275c2d55fe25cddb94f9a09e3a35a183d960101fb57d05119e3e0c0e03658",
+      "reviewed_sha256": "4403448a861b2b88e031df2eac866d7f085c4c465ad434c355a01436cc09ee9b",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "306ce3560185272e1d36d680e4760a8c9ff2dc95560e31ba82d22875f233d678",
+      "reviewed_sha256": "9f12b3c12f8346df4d8cf296e52473f176b7970a0ca7660874c75ea89198225a",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "5ec9be1942834d23e1eb6db2c8d998e2ab72a83697a1e37e814d4e75aad03b91",
+      "reviewed_sha256": "431221e6666a163cef56259a0d87f7282b72f7f2f83a8f891f2e000e6b226ff1",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "917ee24707d9cc4ae99cfa679b3da96f6340b6a056e66d1745191e37534c3c92",
+      "reviewed_sha256": "f39fafbd28a275520811d56ddea6cb9bdb6999456e305050c04d90683cd04f0b",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "51da645f366e41ae41e75daf1e75d3b66b1b5a5614459d12a89270de6a07d0b5",
+      "reviewed_sha256": "090990acde3937869e6807f2c94e395c74f860d04b8d874fb80a294f1246daae",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "6b017b2f79881397a46575dc113b6fb570de835a41229822f0a6be06df8ea726",
+      "reviewed_sha256": "91999e26e3a12b81ecf5af1059134e63b60f857354aa74488ccc8b3d47b33a93",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "e934a87e7479880aad4f78f3bc3c2bbf287c6040d52f5100bd2e91205df2b89c",
+      "reviewed_sha256": "2156f6848fc1b35317e6b6d0ece76cae7db06adfeb1055980e0af87a00708b77",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "dc4d0388cca03f59cae273d923932c6140c9ac7fe62021193e020e84294ea74c",
+      "reviewed_sha256": "2921d1b67a72d7bd77dd10b0a6da7577ce2322b4448b19ff70f98e83481c33f6",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "aab8f7f99eb2724962d413c2f07f35b804d43b9e7148bfe4b5e31fd02fa6243f",
+      "reviewed_sha256": "572edc93dfae7314985cc0d5bc2b35bb50f42b80b240a6086de148d78be5c933",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "90ac366d6e65392bd90b35a6a3e6a1cc0fbf8d934af541b88bac9fd653c41231",
+      "reviewed_sha256": "bd4577e310eb2a2d1152f74952f6492252c02d376269b4b3a5f718620e6e4e47",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "8e13dfd377dd49d8a515fb41d1c3ce2fa605683cccd9f7e505b574267e3b2354",
+      "reviewed_sha256": "09c1e9261e6b2d4ee5b02e6bc6007b50f41ed189bd7fbeadc5de8b585d4d6bf6",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "a5cad19f20d87120c37a5e22254d7d6dada806753cf4c92ead9d8b4cd0d48bd7",
+      "reviewed_sha256": "c12083a0a38f6149d6fa371a1a59a833f7f9f80bf2fb11d6d8f1405b55a1cb9a",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "40e8bd4794a2651dff55a1042f56144b450a00e7b903dce41b5b3deb12ebab63",
+      "reviewed_sha256": "cbcb919e92d406de43614052c405c4e584552d193bffe079f415bc2c3ff9a62e",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "ef3b3ee5a7d6945720fb8ee18b727e817a1d031da7ec6ac3eb103adebbff871a",
+      "reviewed_sha256": "d91527f46d63d86e6c109746d6a696bba91ea925a8d84c78ab23e25f3ae36f2d",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/sched-ext-hugepages/index.html": {
+      "previous_sha256": "1a0012d332ec62493e922906e3f44a9e570db7434f44c3d502c9b4613f3992e6",
+      "reviewed_sha256": "3c505badf63e50285963c374581a12665b31f7ae8745bf5dc72f1f0cf33f44cb",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "247822168b39dac5a2e75545158bbfc53066367b6c025a4a756df00fd5dd542d",
+      "reviewed_sha256": "5b96bf04b3fe70c3e843e7a5ea87cb748250907c98eebacc52e89b771a3e14db",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "870726e0cbaba19122b614260d9373a4b67f17b4a71ca2728b39c6ae031f1f26",
+      "reviewed_sha256": "9798900c58e8d4b7b0b107e0e2270df8ecfe75922df96e757716bcad1f7bb03a",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/serverless-wal-pageserver/index.html": {
+      "previous_sha256": "fd1e44eb1f1703c7d04c7610a9cf91bcd933a3db03d3d5dae67b56d7fb4a926f",
+      "reviewed_sha256": "107ac234cbf46a885d4b1d56de9926b5ede5f42a1f81ef6f371b6d2a1acbc424",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "4099aa096d55dcaaa72a6921ec09083ddcd995003004c8f7bccd75f4f333e214",
+      "reviewed_sha256": "eee01d6b219b10829816a13cee0025cea6eb9830ebe7fdf73b491c34d5824bea",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "1f798f07a2cb506c60d44ce2fb649a179c8544c8a41b9c34f0a57f850638e124",
+      "reviewed_sha256": "69937f9c724c75b78d049e507c61ef49136053296c85738d24e2f1fa69d8272e",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "705f2fa599f9270fbb324e8d21d834d0dc31d2a2ada34dad4929178fcdc87152",
+      "reviewed_sha256": "2717efd531f8a63f5b86eb51caa9040ad0e386328a6a51c1644070dee9ce51d5",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "e6255d1092dfdc99950d3618b162e910053249b42aa8d54065ba7c3cec4d5542",
+      "reviewed_sha256": "f301ef883871d62bf2d10d625d50395b60418dab502a3c248d23b6c3995c026a",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "85b35febaa2a66fa71da99135574431f53816cc59376727350705f872c25d419",
+      "reviewed_sha256": "ad32938d89f6e02c4656875ec41d195a21f06c2f0268d4afb56a8d4191e32cbc",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "1c26fed7e2204e86feb1f3e661f7f86174a5ff04d22eb15ab3a4b7c4e0ca2672",
+      "reviewed_sha256": "f0c2aa2ac6c4802ce4703bc6ea730ee812be63c7573ec93165ac58611f9850b6",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "2a551d3251a9672c00a2280e025eae1426fbf079df73550c19cdd59499a4beeb",
+      "reviewed_sha256": "5bba498e44360b87967dd265491c3a81757213a03c54cdbdf72c80028590557e",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "8b8cbd5182ebf74b06827d002c9a902579e5ca97f00a5d3553ac6ac9717bb400",
+      "reviewed_sha256": "c8431205dd86a19f3820bd7bddd47bfdb6ea6b04d46a46c1751b9abc8c01222a",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "65549818775d0edfe5f1358546605d5a3f7d42bc19e5a9f4949dc1caafffda83",
+      "reviewed_sha256": "4b3a8322394555b01e84a6431b13b639125cb474678e36828d1823ca6e10d864",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "8a7a24b73242022abbba7b1bf16c98170e9b39707568d77d95e7f82a6d331790",
+      "reviewed_sha256": "047e50e7d11bfda22ec0a426b1b9261e2ed99e085ab1b779892d3a53c5bd2db0",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "53aa1d5786cc624850e052d98339e7ce354f5ae8f5029e440210c4fbfd695047",
+      "reviewed_sha256": "35ba6094d949264c520c1428539d2d7d23c2705e09ffd7db4ec46606d757d667",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "f40bc9021b519964e246efb4a682a3112f2fc2c4eeb6d0d80aa6ce9cdd4b091f",
+      "reviewed_sha256": "927fbe25d4c248b5594d1b4bf12724f10143b627aef5d2a9c39359dd2edc5122",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "da4e8a958aa007e992d3a61644b148f95948c6a23ea147c9d3a9f0a8c5ed112e",
+      "reviewed_sha256": "1a32d8be2f9ca34a713c675ebf7c2b6e5d9cd89dbc1161219cd41655fce39b51",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "0150479e5ebdf2107232f24d7f4dc9bf8fd8191afe51ed0964217665ad4a1243",
+      "reviewed_sha256": "e8a046140c6f9ec5834e854652cdff8bf46bd77812459bf9037e2bfd1ec13e8e",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "936f382201fd99187be5b8e650ba1024242b25d337f9fd5cb36796abff393ed1",
+      "reviewed_sha256": "57bd41527fa2b80fc66ba18b5a1093b4547dd8426720276f29cd0886f3b671f5",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "4d1e69e05cde508d312134596e1386aa8b6cee9140269ecb527f5ac58903ac89",
+      "reviewed_sha256": "39233fd227f779c5ffb0bf269216bc3800f5f2c58191ef0306b77b83cee97c6c",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "fcfb82287de1ce2749639a59d9207f7931efdce8061cb0f418fb3810b397ac7f",
+      "reviewed_sha256": "9424a39fca7b12574ce44f4bce2da8f1f38d1a73db0dbc5533dfb0527498ee32",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "be00dcff3f3888475a79a50d5455443f55fe4b0ae8420bd58736e90fddf14039",
+      "reviewed_sha256": "9d9f397c9ed67431c973fb51789d043a4d241a3faa9531409e9c2f4d0a00167e",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "e0a72da5358e39a5cdd162591eb88ce8acc5ad41f97bbbeea4eed01c15ccbd3f",
+      "reviewed_sha256": "83efd9a76f68b270d74f0647613b3d999384e02fbe77c4d1e572ae2e73326c23",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "7035dbbaf7f98c4c6aceb844cb1723a41753857be7fe3c20f16d05c45279cebd",
+      "reviewed_sha256": "9b620d0d6d2a39a3c01fc388c257482557287f07b232eba1334e37b6466551d4",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/chapter-calculators.js": {
+      "previous_sha256": "b0c9510e723de613c3e39255cb23462c2b7dcb2856f758066be0a8d94ac1ddf7",
+      "reviewed_sha256": "2f0c8ffa2520f8fa05218ccac468399cc1c7cf1055531b3d55525685d98c9d6f",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/collection-workbench.js": {
+      "previous_sha256": "93b9ba1a27380a7bae70a58c863a39e8475e62b164a8d6ea7790bfb5848ab41d",
+      "reviewed_sha256": "71d6e8c4fb41098dfa7dbaeb2ae6af8d1a60ef2577da911329df1a76398bce5f",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/course-en-data.js": {
+      "previous_sha256": "3de26e42e28299bc2dde9304572c01bdd31a0948eb219f54a0e17e30f10538c6",
+      "reviewed_sha256": "253e8691f108613fcb6efe64ee62e60c13214fef4fd0db3d650674631b6ca3c2",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/courses/player.js": {
+      "previous_sha256": "e1695ae35dad2f61f7c1fc4ee178567d129c6d88477c4376842366a7f87fae17",
+      "reviewed_sha256": "2074852f77a24cc4707157c0b65cb02711504a97f1547a65c4dc4a55d83b2461",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/i18n-en-ui.js": {
+      "previous_sha256": "0565bc5e88d037c18e79ac2e3b02a631c9a77dbe3cb85787a64718792adece60",
+      "reviewed_sha256": "1ad260ea379c642bf757e4dc00538a3aa8be05701d1a73edf20c6951ef9f7087",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/index.html": {
+      "previous_sha256": "3b02808463d840c1b49c946001e0043e419d747962316112fc0de4b53c86b764",
+      "reviewed_sha256": "883867413d9faa6b0325c2935b8f44e8c9f1da98a6c718b9da53e5c9d4b8e263",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/interview-bank-data.js": {
+      "previous_sha256": "191210570c9c79f2e642bd5e6df1bc2a8cbefbbdad8be007ca69b6b3f3064bae",
+      "reviewed_sha256": "ac67b62187f2b1e6aed0eaab9699daee20d40e2292777d754cb661e2bb75d3be",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "a9f7998a36a0cd697574fcf96c1bdfd30a23a5a92e43fdc6f7a6d8f0f1bc8821",
+      "reviewed_sha256": "cb8c5dbd0d551c27c3fca58ee21f29a668cbd066a67d93217a14748d01968826",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "6b260e74fa5fbeba3996264698674dbdcab27627a76545d8c11c9f18738d6d42",
+      "reviewed_sha256": "16500382f870b84a555c7be25666b45fa649e727ac4c97e0cec65f2d9a3a9f36",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "8ae78e04ccd43277d0d8f8742a317cad2cb5ecaf3fe26bbba30641806767e770",
+      "reviewed_sha256": "c8e8b4dbca8cd904bf449eb36ad62841c59b08629624d253895a800bdbf81c64",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "48c53a847e4165b71094c4721aee0027030026bc5d05b4649757c7b837c10ac1",
+      "reviewed_sha256": "aea708d4235a1a352073b2c01a1810281ec38a16811b674f8ca789e38fd6776b",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "55e7d97c89cb8e51d4c200aacefca253e4b01c780a64e0a511a297a0fe847ede",
+      "reviewed_sha256": "7e18d37f61a98b08ccd9797b5c877e0d4c25aad77a57a476d9cf0b8fa2a81c7b",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "8e47d25d2ca16dcf8cd65df2071c50fcb6762262f10362d3be0bd38771961d7d",
+      "reviewed_sha256": "90228cf8b306270edff5392ccb78d1fe04d73ded8659a04a061b882c9e4ac3ca",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "b3374435da7b091a6383eaf3ab2ddfab3676fa2064f086184ac207b81a1a9104",
+      "reviewed_sha256": "765f4950018bd387c42cbdce23226d92afaa08f19922e051e03874fbed3064d9",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "d0998637a5473c0c037b2a726856928063ba2f7a326eb00278127a8421c9404c",
+      "reviewed_sha256": "a028744757c73193bec1c7e1f81bb4275a6d00ce571ef574bd541c07c5419671",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "69669c759dd526570d614e77ab39e52cecd4abf4097fe3e8ef3b944994a10e85",
+      "reviewed_sha256": "a61ae9eec28fe5f827b4e1bd4887358fd3f074465d03a1a19d8956ead8c49928",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "6667322ca1f9c5c4d21e5e2069739a38c6a60de792431741b9b7a4a5f69687f9",
+      "reviewed_sha256": "b3852474bdd5feb4589caf56e3f4a3b478f7ac0ba432000e599667878fd7f77c",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "22f4fe8e943184710df1efebd351c47906d93ef40fce148e850215774cbc1671",
+      "reviewed_sha256": "aee2e77685657fe65313381004017691712373b428a5c36c11d5170c68d06c1a",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "c1a7514b23d081867dcd08ed0d255fa057ee3e830930a5e3461196a4dab72e25",
+      "reviewed_sha256": "fcb35f7259cd7286bab0eaea1be33e6c62ca4e7c1abc2b9ca5f96f53f71eb56c",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "8fdde59811582e13720361297206ff350c0910eb244203b66816988d314e7268",
+      "reviewed_sha256": "ccb527cdedd56143e0839229696996bc985e673da882723e74c7a719237b821f",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "da3f26773556ea737419fb11681114ff5152bec6b4963ef25ad48ba4e256dd8e",
+      "reviewed_sha256": "b656f42ffe06e89d7387f2807dc76c1f17455a86ea6689f0ecf4633fb2fc65df",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "67384dc76afeefe58afa814ccf2bbd67856aa1046b4acfdb6a886ea2fbbad2f6",
+      "reviewed_sha256": "00b78d2b7f833d16e3bed8dd53a760ef5ee2b8317a29509cff2bf6b688620aab",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "8bc57c4de6eb6545f531d17bd6f47bc6214a56758709592732a38e2761df63bb",
+      "reviewed_sha256": "6c4470e9ee3a55089197abaae64ef4ac83992fe1f22ca03c1c5d19b3d66e3cba",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "e2950de277c7fdd0fe482b74b6be5f0d7f8db1a0c162478906f001ca8eb729eb",
+      "reviewed_sha256": "06eca7f4642266a511fe2022cad72497fb17a3b5298a6652ba61c9d64fbc9f06",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "a4c77c59c11403e90abba4ca01b107fe375bcb4390ecd5fbfa6c60df5adb82b9",
+      "reviewed_sha256": "11defe070b2cc0d01490f0264a646ca8b9637252e83b7558c57663ff9d8fdf4b",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "014f7428c079ac3df2815090799659746d8b0dab6ef856acee84636b9ca42383",
+      "reviewed_sha256": "579760e6b3ba39b9e1b9d88ba5209816f25519e0412a044a51af0bff3b720636",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "cfae6e3de7a44f542c4f017e471a20cc0344052316ad09f0ba554d21888d2c11",
+      "reviewed_sha256": "b9fcbdf52a047228d8ca41314c177e977b902dc0edaa124510cac810b4cd307f",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "58ec8ed007c053ae9b498692cebb19ea49d720c9117edbedf27829a5203eadf5",
+      "reviewed_sha256": "bc2ee06dea6d443571d65d7bf0f7fdf83f51379b495f4c89bf121348a8dc8662",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "9f68d6cfa87d66005bf5ec00a13416513108633a713d57ad4ab5b6148f36cf4b",
+      "reviewed_sha256": "c579cc9e2c9a6bd5949090f4fa4dd23c3adf4480151fee03d9b7fbd4a83f9287",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "86e15ea34ab58a34a51bc1fc26585c6fcf7fec34bbf7066277424a9c3248075d",
+      "reviewed_sha256": "23933e5c149b43a497edcae7d6edc0161b2990149845737f07eebdb074cc1eee",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "b74a9ca89060d707337d09f0fcb88a136c7d36a887225babf00c68862ecca92c",
+      "reviewed_sha256": "f81460fa4c11d780b18fe9fb3bb52a125380be99ffdf735c94da2d46bd49a698",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "6d0e0f5b479537149c6da2479ecbd0c94f48a025105826107d26f2905531cfb4",
+      "reviewed_sha256": "ab925539f0dab5b86e68660ab27efb5072adee9b25a672fb5d16df1df0604a58",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "6e195be50b64d832844da5d0a19462a686a13d48940e9a1ada534f8e869fe3fb",
+      "reviewed_sha256": "a196fb0aee9214dbfe8fdf17966d238263cb236db2701cff88af32faa00288ce",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "07287f1686bec9a51b2025e4d28bd57d9298832918a201e087d7b609f51325d6",
+      "reviewed_sha256": "e0074372bae7c67e07fe1399b45af7b04a3b68ab6f910afc5c71c2336c6c2252",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/reader-figures.js": {
+      "previous_sha256": "da1f698697f834b4c1c3226837b9e22c3006e37aa8a0a7c33e4e6c5a6216d6f4",
+      "reviewed_sha256": "d150bbc9dba64a2df25a3285c354c0bd39e1ac2bf534ec1864bcf69d7a6ffa50",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "4e54c786998d656f8d54d31899f6bf9e9cc4c661775b1dc550cc14abdee14c25",
+      "reviewed_sha256": "5577fca7aa9eac303aebea434a69f7c1be5d6058af993c052f92a6d0c86d9ec2",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "e829aed5a4b1f2c0a0c0bc6e1dd669f03c8c0597712cf429d2c8ea831580c4a3",
+      "reviewed_sha256": "9384929218fc156deb2fe3e1fe137a1dde190d0e4e92b27b235d9b0efe71926f",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "c66cbc5ebdf428a1792e9e04ea42086081aa56695d881f56a8fb6c00080cd484",
+      "reviewed_sha256": "d6594b190d5acabd0cdf05b0716f7294ac05a9e93f0bb80177a493d730eec5f6",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "2feb87c3b9e8eeddeda44209201750d671cea8a6238b3aed326690a734bb9418",
+      "reviewed_sha256": "3b21f3e90afba2f85c016dd9457f1dab63371bb13a75f3f98e876a6d603f9437",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "cef244b03ca474d2611283ad4d5966c33c8d1d1001069a29eb6627475948ad42",
+      "reviewed_sha256": "7b0e78bc140711260794938f77b0ab1622a68eab83d83476819b735c937c8951",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "04f39da2190386144c6ce726aae27c9921fe9b0eb36b96c29de8c890910b14ba",
+      "reviewed_sha256": "c828739f2016b3b31e75daba662cfa786fd10b9061b9b74905faf0877cf673b2",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "eca32fb8c7accde4274ee8717faf64fbf52827bbdcdac2a54461bca70ec2a059",
+      "reviewed_sha256": "fef93fcb9dfa2dc34dd2bdc75797985ccea6e8a12fb9b068db5779a719efc1fc",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "07a2e83e084ec68c580f3736e8f0ce65a66c29e507c161dbde938e06e0915478",
+      "reviewed_sha256": "098865380ba777a72e84e9da7c02ff5a5a8aee818216c01f08a9f74de3d0b68a",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "a4e12f669e63f2a455bbb18c2c1bf42f18c87825d9c73a63b8361545d4a64188",
+      "reviewed_sha256": "41f2261867cf61267cbcb48e4620729f08abda710e089c4aec96d6f97abb8d38",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "08a97d68fa7de2051c95d73342308be96a65bea38db30bbfe921046021f0174c",
+      "reviewed_sha256": "baa6dbcce6f746d8b984838e7e40e659d2387508ca1beef682470526bbcbd673",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "991c335c4ccd99933f61eba99f49d0c277f68056fcdfd2701cd77f5f696bdcdd",
+      "reviewed_sha256": "3ccc143f7f2eec3019321b23976dedf39d339e862a56b2fddafc64dab7c474c6",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "1e44fdd7bc51979d29ccbda2ce263f1e8876bfa05ca63357010a8b6caa5fd858",
+      "reviewed_sha256": "7c8cafbadb424a3e12a593b761ce605209b056c80353f74855cdd9b321975eb0",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "1c60bdf320149d5a19d34cac4f753e8138c0ca482f8c385eb55572d78395cc0f",
+      "reviewed_sha256": "3be4f80061dd4cd8de68846e044088c45d3df32bd96649cc7394726657ce602a",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "cf6a715dea21c4df97a022436d6e8fd4bcc82f85391391855759a87a52923fb4",
+      "reviewed_sha256": "4ee0946dae40c1518ca638b3864e0cae8f13d0f676119a9ebce74a7bfa03a993",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "07d640c84ba8e77ebd29661a1ff1678a24c9037ae8dc5a4c870e3e6aca98d90f",
+      "reviewed_sha256": "80086cae0877a7a32708c694926a69937334a28aeda07e5b8a8d0acf4be21487",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "79286fe575a5bad10b233478d0ed7a1c804015c3b997c0c4db00d6d18f7cc8fd",
+      "reviewed_sha256": "4303dd386af867d194d1a4a776283556901de6f052e5978aead289faacce5bd0",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "scripts/build-chapter-packs.cjs": {
+      "previous_sha256": "f914a82d21dc3b92c14a0e72a63168eda4c1a13d8427313ee6e3c8c3eb83df05",
+      "reviewed_sha256": "cfbf15915d989bb96d747fe9f82e71d9cc5938930ac3d73c542ecdb4f5b22a54",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "scripts/build-courses.cjs": {
+      "previous_sha256": "ac4a7590037abeb54c0d7359a3284fe93b142208824ef60c3668ec11969055fe",
+      "reviewed_sha256": "482f88d7f0251dbbe397ada153d7da1a1efc0ce40ac4657cff4d27b844f6a115",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "scripts/check-chapter-packs-perf.cjs": {
+      "previous_sha256": "7de5ccbda38af894d808f8e41b1c2e98197efce7bbf33c9047a75fc51c2461a7",
+      "reviewed_sha256": "9e0aa711f90d32bab3b8765ae3de8115a9aac3c63db8eb0d27e146d67423173e",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    },
+    "src/course/player.js": {
+      "previous_sha256": "e1695ae35dad2f61f7c1fc4ee178567d129c6d88477c4376842366a7f87fae17",
+      "reviewed_sha256": "2074852f77a24cc4707157c0b65cb02711504a97f1547a65c4dc4a55d83b2461",
+      "scope": "Wave 125: 105-chapter Quantitative GFM Markdown Table Note/Copy, 7-Role Roadmap First Gate Physics Probe & Role Plan Study-Note logging, 146-page SVG Lightbox Markdown Citation Copy, 132-episode Studio click-to-run shortcuts modal, and -78.0 KiB lossless tabular slimming across course-en-data.js & interview-bank-data.js."
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": [
+          [
+            "sched-ext-hugepages",
+            "当通用 CFS/EEVDF 配额调度在多 Chiplet 大内存机器上遭遇跨簇缓存失效时，进入 sched_ext BPF 专属队列与大页治理。"
+          ]
+        ]
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "sched-ext-hugepages",
+        "prereq": "先掌握 P0.1 Linux 进程与 CPU 配额、P0.2 虚拟内存与 OOM 账本，以及 P0.5 CPU 多级缓存与 NUMA 拓扑。",
+        "required": [
+          [
+            "cpu-cache-numa-cxl",
+            "理解多级缓存行与 NUMA 拓扑延迟后，深入四级页表 STLB 覆盖半径、2MiB/1GiB 预留大页与 Linux sched_ext 末级缓存亲和 BPF 调度。"
+          ],
+          [
+            "virtual-memory-oom",
+            "在标准 4KiB 按需缺页与 OOM 账本之上，治理透明大页（THP）同步内存规整引发的尾延迟尖峰。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cpo-ocs-liquid-power",
+        "prereq": "先掌握 C2.4 超节点互连与智算中心（NVLink 机柜背板、RoCE 胖树与液冷基础）。",
+        "required": [
+          [
+            "nvlink-rdma-fabric",
+            "掌握超节点铜缆背板、RoCEv2 胖树与基础液冷账本后，进一步拆解 1.6T CPO 硅光引擎、MEMS OCS 光电路交换与 120 kW 机柜同步功率脉冲治理。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": [
+          [
+            "serverless-wal-pageserver",
+            "对比共享无状态主从复制与新一代云原生“WAL 即数据库 + 多版本 Pageserver”存算分离架构及秒级克隆分支。"
+          ]
+        ]
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-wal-pageserver",
+        "prereq": "先掌握 C3.6 LSM-Tree 与列式存储引擎、C3.4 存储备份与时间点恢复（PITR），以及 C3.5 主从复制与故障切换。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解不可变分层归并存储结构后，拆解 Pageserver 基于 LSN 时间轴的 Image/Delta 多版本页物化引擎。"
+          ],
+          [
+            "storage-recovery",
+            "将传统全量备份加 WAL 时间点恢复演进为“日志即数据库”的无状态计算分离与 O(1) 秒级写时复制分支。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cilium-ebpf-cell-architecture",
+        "prereq": "先掌握 C4.5 Kubernetes 网络与 Service/CNI 机制，以及 C2.5 io_uring 与 eBPF 内核可编程数据面。",
+        "required": [
+          [
+            "k8s-networking",
+            "看清 Pod CNI 与 ClusterIP iptables 转发瓶颈后，升级至 Cilium eBPF connect() 原地翻译、Maglev 素数环与无 Sidecar 分层网格。"
+          ],
+          [
+            "io-uring-ebpf",
+            "将 eBPF 验证器、XDP 与套接字钩子原语落地到万级微服务负载均衡与 C(64,4) 混洗分片爆炸半径隔离。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": [
+          [
+            "cilium-ebpf-cell-architecture",
+            "跨可用区架构仍可能因控制面毒丸全局覆灭，延伸学习单元化密封架构（Cells）与组合数学混洗分片（Shuffle Sharding）。"
+          ]
+        ]
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": [
+          [
+            "mla-dualpipe-kv-pool",
+            "在跨机专家并行 All-to-All 通信瓶颈之上，引入 DualPipe 双向对称微批重叠与 MLA 低秩潜注意力协同加速。"
+          ]
+        ]
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mla-dualpipe-kv-pool",
+        "prereq": "先掌握 A1.9 FlashAttention 与 IO 复杂度、A3.8 MoE 专家路由，以及 A3.18 多租户推理网关与前缀亲和路由。",
+        "required": [
+          [
+            "flash-attention-io",
+            "在分块在线 Softmax IO 优化之上，用 MLA 低秩潜投影、矩阵吸收与解耦 RoPE 将长上下文 KV 显存再压缩 56.89 倍。"
+          ],
+          [
+            "llm-gateway-routing",
+            "将网关层前缀亲和路由下沉至跨机 RDMA 全局 DRAM/NVMe KV 记忆池，并用 DualPipe 双向流水掩盖 MoE 跨机通信。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "multimodal-computer-use-cascades",
+        "prereq": "先掌握 G13 多智能体窄契约与浏览器沙箱，以及 G7 智能体任务评估与独立产物验收。",
+        "required": [
+          [
+            "subagent-browser-harness",
+            "在单向分仓浏览器沙箱与宿主事实核验底座之上，构建无障碍树 Set-of-Mark 视觉锚定与 180 ms 界面静默防竞态屏障。"
+          ],
+          [
+            "agent-evaluation",
+            "将离线确定性评分器前移至运行时在线门禁，驱动高性价比的大小模型级联路由（省 71% 成本）与时间旅行轨迹回放。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "sched-ext-hugepages",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "cpo-ocs-liquid-power",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search",
+            "serverless-wal-pageserver"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "cilium-ebpf-cell-architecture",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing",
+            "mla-dualpipe-kv-pool"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness",
+            "multimodal-computer-use-cascades"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 105,
+    "reader_mastery_claims_added": 0
+  }
+}

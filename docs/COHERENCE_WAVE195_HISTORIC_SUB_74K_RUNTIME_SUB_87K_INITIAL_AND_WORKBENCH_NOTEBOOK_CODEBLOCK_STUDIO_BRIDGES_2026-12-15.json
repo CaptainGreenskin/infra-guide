@@ -1,0 +1,3383 @@
+{
+  "reviewed_on": "2026-12-15",
+  "base_source_commit": "c8b635642dd90c8530b95405cfb910e23b793ff3",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE194_HISTORIC_SUB_75K_RUNTIME_SUB_88K_INITIAL_AND_LABS_RESOURCES_INTERVIEW_FLASHCARD_OUTLINE_BRIDGES_2026-12-15.json": "30cc6a9c254b1b0cbf58c6fca662f6bdb2a0904eea429b46fd3893df0ddf7043"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "854d38e2011b5aab8566c65cfa3776ac620d90cbf029f88a9e03689c35683c9f",
+      "reviewed_sha256": "4fbb04feff22fe200214554dea0835f601ee59a39a9684908557a54746c45eeb",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "3f66cdb4a2fd02b551a2974a33ac31f88f3b9a05d3e800a7ceaec02e6c9f42a9",
+      "reviewed_sha256": "0b37314584520288e94d21999ee0c8f4bdb5e3b1ce2e467ab0cddf3dfbf58a96",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "b3bf21f181149b3a9a30b7e195103ce59a4ae15dad9d45e681e75f83db15c700",
+      "reviewed_sha256": "89da8d1d202f48bec60bd121e2df3174feca2033e70d59f42a782bf640121162",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "ced4c571180f9c565ddb525afbde108b2dfdc810b9eeff856a6253e4c762c58d",
+      "reviewed_sha256": "413bb19c8bb4f85e7bbc79b8ea9f7715c2e9a9290372d16e8c7c8bb442689284",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "73e8b70ab8ce021b580dda12ceec9613b72bd9bc73a876320d4e669964aaf6de",
+      "reviewed_sha256": "610f8af548ee90f9796cde9bcdff3eb466ccddba1b71c7f9b6abc3db4527d496",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "bedf64d4b385a6f6558ebe166da16b7bff040f4617ee0634a7b5f293209e9d19",
+      "reviewed_sha256": "293cfb73697946649ebc74c22a0a7dcef5a3a71b694c9eb55260840be8fe7a6b",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "a15141b498c9b54f171d268113cafa4a99e939ffdf335da2c3b30eede9d07dec",
+      "reviewed_sha256": "e0db31b665177c65807bada1ded87ba60e66e89271f39c3c4b13f87005398632",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "ac3af414552ba099e001a525e2e7f3bf0f934e636b2a9ac70031e4573403628d",
+      "reviewed_sha256": "690450695d40e39312b262b29cc763cd133e53da77c0d8df544b5b3061b34316",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "fa40d8d7d7de77da9af7c36d4a94f4f2549d965049c9a080e110d8613f124798",
+      "reviewed_sha256": "ab40a7c636a3ea6308a848ec59ede73ade5139eb66765d0cab44b4321553e24c",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "9b1bd3e709f98d3fdba3d2999e43570a5557df6a820888d807bee721c0e05d72",
+      "reviewed_sha256": "6d58db3826e3bdd4bc5828eac00d3d5ddec9e0a6122b786d9bee7c5bd1b06078",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "a56adbf4e4352c89aab6c66bfdff94b03560e150bebd7454e7618539c178b3be",
+      "reviewed_sha256": "eb608a17e277a71476355adc7022d30e3dc7860a313abda90585e76e07ecac1c",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "b6e4229b3539a3a20653f296ac189752291ea8152971947efdeae7cc97e7ad3c",
+      "reviewed_sha256": "312b87d7d7ddfe3ebcf41b03c383ada07b128c30932f6dafbeaee94bb699bd3d",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "05e40d439151d97d4370d67e30768e5048ea8f0af4b0f076fe01d4a836b3c8ed",
+      "reviewed_sha256": "35e73e1c6ed985bc9130313261b982ad97b9abb8b3c4f3f74093025e71d37448",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "c0a68014af6b6b5020b9bdf0ddfd3c9623dad9f77e5cfb069e2d5869c431feb9",
+      "reviewed_sha256": "27f759ca7dd602296684179cd247ddbe35afc312519ba73865e3dd007d5e0ad3",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "e28566c4d61f2fab6cf13ea1205e878bbd2542cde46e5b057122315302f33a16",
+      "reviewed_sha256": "b8bb6a2769e6a36a8811181c32fa1032691a1691eb04b844eebe2f41a6eeea77",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "4fd7d0a4d7eaff40e162358f96aa940930456d4721f2b70948c61b75dde11ce9",
+      "reviewed_sha256": "bb66fa4a11d22ad671dce198dc89dad0dec034b3ac0b54551da67c4b2a096494",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "1c430748f13e058c29a0da884003b8aa29917d7a7d0f3b8aa8ad3eb8d66ffcc5",
+      "reviewed_sha256": "e75ef155607b49f9e6808e753b33115ea4b3b08097ce1e5de12d2cbf53dca899",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "3581d64f6e65b5890c9c80fc6eae44d864c6922839f5e7d11d3066df65f52660",
+      "reviewed_sha256": "a46cdfddf49db19d2775fdc68c50279ec205bd3fcec1f59dbf49cb8b31b33565",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/cilium-ebpf-cell-architecture/index.html": {
+      "previous_sha256": "b381baa38de8d97b2d4dff38efdbf142fd15822c2e2344fa7a962c24a387a597",
+      "reviewed_sha256": "64689a3d1f058f8984d8d56b03d56f44912b75c12bb519fcce5a2de956645ccd",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "6fdd75afc8bb85acd9a1148d8ae26b927af39b1c1eef868f465dc0f9d93b6e1b",
+      "reviewed_sha256": "2d88995ad208319b9b4a8ca9ae80f78319eaa9d19c5e0fb6fb19e0bc2ab70c76",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "8607034612ed83e0127ca3c552aee7f639149025106136ec35e7145a142a1c72",
+      "reviewed_sha256": "320a75c85e05fb57c44ffae77339ab686400aa48db314180a3554177acd7648a",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "282c3183d25466a0735e02a8b40c468985b7c68a708110caf5ad9be3554bb1f9",
+      "reviewed_sha256": "27731e23428efe5c8085d10a8b108e9db7f1652ffe67caac39c13cf09a38e29a",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "e0c662a86928eb23f3e3a94acb640f47d41ad3b663740da26a048a6001a2b293",
+      "reviewed_sha256": "cdbf9a81e35c3f0e7ce35a9cb5c0d602b7085777fdcbda4ee8dc7fe5c85c2de4",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "1b1ab7a46cf459262b23ae29ff6f54ab5eba9b362137318118ea267daebfb29e",
+      "reviewed_sha256": "215f9e91f00c43aa253e4e7b9dfa521306be1a1a4692eb1c225fafbad3b42a16",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "a785ea90f79b3efbb448d2a5415717020cb4aa843a36e2810e5fb8a997f49995",
+      "reviewed_sha256": "a68f226fc57f1f172a69e5798c1be9497607c1dcebf7e232ee3f1de4335e9b2f",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "16b649aeaddda08e8df07db43dfe976a384f05d2927f0027a213ad0542b9b9ed",
+      "reviewed_sha256": "57b92ca2fbf1d06d56851ff79d59f87aeb015a4feee4395c340c2f3e25422574",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "b5d95b7161fb524ed7c7d17f1ccfdc4a4da5d682b762bb803be32430de101b1c",
+      "reviewed_sha256": "0f8e54facefdab6ff02ab4ad2deb44cba48cbf0b583e08b06bb6b3871467f08b",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/cpo-ocs-liquid-power/index.html": {
+      "previous_sha256": "a5181cc45dd122f0b7041bc49ac72a2d84183a46c52255b9cfc92082d55c1119",
+      "reviewed_sha256": "63b16c0c0a62a1f9f850fc59a27b79083082381b2a6c658e6f2020c03996b357",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "18f489e9eeb377dcdc1c6ff4557ddd642c9a2a0bee998c96862362e2b2a0e758",
+      "reviewed_sha256": "7bf3041371aeae25c9aef876586e7a886ac0f15cae033c7612bc2c660e3b37dc",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "502c49d884d936dce85308d58daa0f69882be8dcc8caa24ab96a19c1b52fc3c3",
+      "reviewed_sha256": "7a73b40dbac3b6c743a9b4fee2798f9c2fa29f5dfd38ff4e68c494ac50eba1e3",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "c3ed13db4b2ac880aeefa60f09f2c4338b728df0768161ed4ba0d57ea770c45c",
+      "reviewed_sha256": "9aaac3eaa782424f4b8a8867f8b70467b23c5382965d6deb384086e65a575952",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "f557f849ad03bbfafbfe655d513dc5f9b660fc19edcec87da45ced41962e1879",
+      "reviewed_sha256": "ee33e2e0ed65ce4465acd809ac53061e636f86add5a9c20f6af0aa2d30848b4c",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "270a75e4fd2013656a80173ce669200799674b0d65c1866a09f236af99504554",
+      "reviewed_sha256": "f0503ab5baab4c3c596f2245d8b162ffd878618bd32db127bf69a945ee0fb3a7",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "692828782f7081e2a09b55c5e6dccf7da4df7f994983a2ba779d84d548b2bc3a",
+      "reviewed_sha256": "9ff63fbf9d36375ea7446308f08aa1bd64b9adca978b8531712b63e2e00c4874",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "897cb88ea49fb8274594ac01a2c84b2a3ada22265560e3278e1e17e355668a5f",
+      "reviewed_sha256": "3bfc43974273c2528e2b7d0b0cdf0511b08947f82c1d58d50bf1aa0b83f6e0f5",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "cea3fed15b4d6290752842187e498194798af446baf14913db33c9dfbb44c6a0",
+      "reviewed_sha256": "b8d6ac8d3e38f7d278d7378f8d10e1e02ca81f962b9fe01581658c68d22226fb",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "aedc8bae3871b9e20b12e45c8f7deb7c113a8fdd8fe1e27a4745a91a6c96701f",
+      "reviewed_sha256": "2a881e6f0eebe08603aca98b2b45c516b52513632e0cab3038fc66ec6b6593da",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "39c7bbb0d5aac84cb77b16850f58504ee2e340c16416e99b89561dd3a6164bd1",
+      "reviewed_sha256": "3a76438f6f9bee2d9c2a20c040789c5f58fa0161c13b5a7997018a9c556b9e2e",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "008ed35e4475553919c65d2a78b409c0988f5b6220ef7c03d94b2b738270a037",
+      "reviewed_sha256": "46d6d08d6f8c37c4dc5ed39e50e71023e52ae967f76fe94d1ca1c836037a9de0",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "f0a6f46e35eef62349c7a032c2b67213ce35226e8daef72616f81907ab692cf4",
+      "reviewed_sha256": "dc27734b5dc1d1821d2bbd46dfbf54c3c18cb2051aa63bbedb7930e7bba07b5c",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "006f407b36eab4f462902d4320c12bdef0485ecf9e96ab3df4696f5e11b95f76",
+      "reviewed_sha256": "5a1326ceca6c9044205b4b4f819eae3405a7d2cd1099e342c8b147ea0f410581",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "d1f8f095156735daffce350cfa327d3dcdfcf54217b2d656a0746cbb8eb34e06",
+      "reviewed_sha256": "48a593a01fb4cf6f12693e1a2d5e45978726fbfc36f87af442e33b01fd61f38f",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "ab62ca2e7eb1771f167194f27bfe7dd2ee2d3002498022724b85b1825ef6347e",
+      "reviewed_sha256": "625824b30f25c04b77ab04df0e320895a2a3edbf0afa24a87e0e8cdddf2bf394",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "5db31f075c7cedf9cb5fc229cef0ebfe1381fa43e0b62fc80fd4022dbdf21c15",
+      "reviewed_sha256": "d9bb37ac372559eb7ad525200ad189a29962ff2e3c32f3918e00449452199218",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "3a983a5d752e629fdf74ec3fcdd231910cf788abd64bd7c1bba302a028d269ae",
+      "reviewed_sha256": "62ca7686c8522d537b58c003dbaf2d824a0a6ed6737132bcd4cd6fed4f803467",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "5cafe40ed45deb150077b2457013e59270e0bee9f03a8e3c4f6f1a29959a6d02",
+      "reviewed_sha256": "18ff03aee31ea1e34b7275e7cc6d5c66db0aed97535c182391edfa1caad1134b",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "ff096fb907e76146847ca4a65578f0919904fa86cc95b58cd81ca6909a7adfba",
+      "reviewed_sha256": "8e6443702c9b2b919f6f632b2fb9b3ea800d324e137648acc516c1be57eac708",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "abc9ae3fcf7bbf5703647d7355f8b8e90dddd9cb52710abbffdc22d1d0d8288c",
+      "reviewed_sha256": "d7c741e3118e93a3cd1fefd2e47c21c37e2df7060e06c3b94107a0131024daf4",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "3b6c84389bdd1cfb4ef96381cf9a9ee820c8899709d92ed48805aa8facb901db",
+      "reviewed_sha256": "b60e51d30c233eb52f4fad04e7ea0fdba66a0a2b4ba7eb1d70bb5d55673d4532",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "939df0e7d8d4dab8878f575025875c2b00fea3a8b4a6abbf63c881c0ee86c7a1",
+      "reviewed_sha256": "818b1341a3d92fcacb47f331bb3e1d02444606ab59f965c7f71088389efb7060",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "51aa173899242d5e8fc7055cb3324fe4047ecc1b83642dee62c218cd096af188",
+      "reviewed_sha256": "4b10a089ca67a08e1ad56d9d6a9e4de9776d003b065bf69861de782f61f27c97",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "d9caa34d279a06068ac80943c9a2b50da6246e88002d682c0565a1f3fa4f731e",
+      "reviewed_sha256": "2969f9876de058cb942510706ce84c88697ad9f047bb8de4174df4b5a3776072",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "5181a7831ccd8ceb7aa923326ac3b35997907794e8240334e03a039fad0a23da",
+      "reviewed_sha256": "be76eb749f0f5d12139ce3b1186d49e795a42674f2dd6b5c8e9a1c92c0087be8",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "9468815fa1e6c4ab752c83b35dab2380383f6a807cfe156816eb2aa7a19fa14e",
+      "reviewed_sha256": "d5ff44c3d2e8b1cea049068db58ed9d2b568e794bdef75a397bad9c205d60edb",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "20541f43f3eb9ac929c5b5e3f9d50bece278b9964601bfa73c2f62023b3e0d98",
+      "reviewed_sha256": "8bf09e14a4d003ac9f8d0b145a1a1a92a3d7cb50d424833fe3295b7b4f7287f7",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "015aff66862e3e0c6b0787bee773afa36157146b60d44258c83d54b99423ac0d",
+      "reviewed_sha256": "0d43cde360396386d67d345f2bc16f7cedc174351a4cf8e46b86ebe171e209e9",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "cf333cf3ee3fa71f95f70281b7fbaa3a4e33aa7fae002368a8b74c73627afeae",
+      "reviewed_sha256": "0194ad4c02489ead6f8be9a28ecdebad44ef7fb000adb91d2d73cef7ff39896d",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "d6f28be6e6f7496a29ca144e7fd9e8564b2b2b0ed0b162b28faa526bf4d84a6a",
+      "reviewed_sha256": "f0af04ba9f2d24ea3a99081ea29730da4c4b2f133a2187b8fbe0d2e995c92ef8",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "8bb145850a3bdaf25b9ae97459a82c967db49f62850672ad50812b951af6db40",
+      "reviewed_sha256": "7fb0f22bb024f46cf3a6724b6547a706b32c43a635f10bca4a9fdb8fb7c4fb04",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "057449a5dc368cab258cc3b5f5ff96a208382da572f7ddf18393c7f04c3164f6",
+      "reviewed_sha256": "ba938f5c0d2cd1d7407ec802d5a9d38861292103e903097e42d1f12c2c5ad107",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "43900f4df36b2bbc7cabe3b013e2548c6351b59f491d1719331ad1ece4961558",
+      "reviewed_sha256": "3cdfbf604e50d7226c671a6da159a2547ac69ff0161b6045d21e3c616f743c45",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/mla-dualpipe-kv-pool/index.html": {
+      "previous_sha256": "a15b188ea26bfcf9a0cfe949162bf7d0e0c363ef46e4d299c510ff0cb22b06f2",
+      "reviewed_sha256": "6c7318843b4f7dd5c3fbfd0dbb2742c9079d293f51521bc0d1091976ab89156f",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "d7c1ac3a20ae1b5cab9f7b14857a264cccf498dc2dc1b7a90ed1ac81a687b77b",
+      "reviewed_sha256": "823425c73eeee7dd6697486c39675144f80c62559928178fa55ba0cc48d20a72",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "03b26f5562807d7e2d456471da9c8f9bf296987ff55d929d643a01cc07b1ee4b",
+      "reviewed_sha256": "7d7a891192187fa458f3183ab3a5a8e7f0e8078b605032a8cdf4925681a431b9",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/multimodal-computer-use-cascades/index.html": {
+      "previous_sha256": "4a39db4d366a02be70026821e0084c4244bb461036010318585fce8b30a76f28",
+      "reviewed_sha256": "77ed2a64ca6bb74afd198414ec8d70e56f136c9bb841a64c184b95e53f728f3f",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "1db0e49dec1829ee5d4b0b964f83a442388feb2dba6fcf68a07872afbc1048b8",
+      "reviewed_sha256": "2a6c63c3d0c8aac4ba7a46051147811fe5b1e138a1dfc49aa76208abdbb2ecb6",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "6494950006e35265a1c97fd4de47210070cdfdf250595ccc337c66fcdffb0f4e",
+      "reviewed_sha256": "b29029d979239c0fe6b59248d7ea8afd26672ae3a975b98a87f5e1b6aed5577c",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "ee0cf9246ef1377be8de5d7c087d6ef880e8b58d6b6f786c8a9a2dafa2b524db",
+      "reviewed_sha256": "c30ebbb949e34964809201500a47803dee16f69701e16a8f842e21a140559bac",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "3b989e4fd6ec7354e0ae49ebdcaaffba6d548e611bfafb31a9a0c6358da170cc",
+      "reviewed_sha256": "7ad4204e30a86fe90b6eb5e4e6c74190b06626b5bc68e49e2446178327dfc0f1",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "faadaf7614badb27862d1a671239b35f716cc36805b282a1c20c6855a3fd1235",
+      "reviewed_sha256": "95618159e2945dae0127b408a6b345dfc2d4dd4cdbaa3f62e55950172442213f",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "49edf7ba5cd9d2865f89b98ccb5a101a2894074058100631895457058b2d93ac",
+      "reviewed_sha256": "4184983ab57f3f81b52a6c03972111b359fdd4eba3f6c6e791427b7a9f2e65df",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "e35eb2124c9c49450cb1e31e9238ef9be20b90f21906a354d46b5e83bd167d05",
+      "reviewed_sha256": "f86997f0937448e0d18d8b96a1f5e6a4f3494c4301a3ca7938142986433a01dc",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "077d99544e674e31c21343d26685e4b81302d075f7cb7c8200d4fff6f5bb2be0",
+      "reviewed_sha256": "0ed3f8277d9ef73b036df886199dbc4f24729ba20552b515925c24b3ee9960c0",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "44a956d9b3f43b619ea3dbf5371b8baf1d09281225cea96844ba13f1a3e7d901",
+      "reviewed_sha256": "f40077594a6fa701f2f0b15ffb7ce2ec748309b0d64797f755462f42880fe51b",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "cf0582da2a2e971b8923a50ee96f1b379090d241dc5647a9026e81af9279b54f",
+      "reviewed_sha256": "6f15103a070ca24bf2002eb43863bc9925547ca9f70b81c4e8a20fb4e3d8a9ec",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "715f64845a6c07146e072d8d700c226770b86e90babe8e68edf9c478a578cd59",
+      "reviewed_sha256": "ad7bee36c94987ff709dd32b4546e9b4f1c4be813e75c0da7c4ff72512f7dd54",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "a0b6bac911816b82c47598a6422963a2154656dc45874c666209ac337a06180a",
+      "reviewed_sha256": "0075c276887e9993cd9a214b8f76118017496cd387a67bb25d8e459d81a382f4",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "eff42ea6fadc3f1d7cdba6dee3dad5fc5e618b35dc24b44083a9cc29ce88f096",
+      "reviewed_sha256": "5e8a7399c59a58b8bdc1334d006427b27fa07e88d9865ccfdc2620f85df2dd62",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "d9bbb38d29f5e5596e041026ba9a9034564d8e005f12d5a9d55d815f7838e55e",
+      "reviewed_sha256": "a1e54bcd1fe4ff40544c5338f724a51644dd0c018c99cf547a9c4a597eeae156",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "d0590d9fa41f97d6b538930b44b164023e2326b0a6ffe6df3c601e38d4908219",
+      "reviewed_sha256": "aec9aa28d45a33b5a1f5e9e3e7d7ee54e5dbcf198bb047f692e542631461471c",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "c1802e7fea39507e14c819b783558b08c0114dfce6d680ab818fe797f9ffc52a",
+      "reviewed_sha256": "25f9c901bbcf85017e1b2cb52bb521f4d6b5ebb28e853a8f6ba78f59605bfc56",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "0379655967cbdea7ef62be4cecd39bf39710b128e19044922cc5ee3f7566cab3",
+      "reviewed_sha256": "0e0460e576b80e8f51a0f1ff1049434554c09cf456c68a846c0fcbea8206d45f",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/sched-ext-hugepages/index.html": {
+      "previous_sha256": "47da1c3ca5af8e6bee991453bb389aa4d06b16854e5034d4d292e792ce4fd068",
+      "reviewed_sha256": "dc002010206c3ab6adc68f7f82b4e96626a8157841adb68bf5bd2006459dae3c",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "50cf8c64403cf760d73d6920324bed25d2dfee5071d21b8319fd12f72d03c0e6",
+      "reviewed_sha256": "e94c5cd6c49c1f9c26ea9e64b545d3a088307ccaf061a8c05cdcd179ae4b230f",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "2fc9b81935f06665629562157c186973ae4b88ace543966834b0a8b257ebe168",
+      "reviewed_sha256": "42d48bfa9f1fc4b735c0256d27e73c88a45b2fe0f16cefdce1c96bcddf167689",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/serverless-wal-pageserver/index.html": {
+      "previous_sha256": "6ed60e0b62d3d4c2bb3d5569671cb75ae7fc54a525177376aae1281cd29fac73",
+      "reviewed_sha256": "c17c6a92d57ff478ffcc7994d2e9386756b6d7930bd65117e911c5cd6e8f6017",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "a6ceab31bea16157ec3b464baa20c8fba8b7e8e1e5304f3c4fce962e19a68c32",
+      "reviewed_sha256": "48dbe8f02dedf658015d9f1d2198a87f8533e839c73e5e51582588efbb17e548",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "3e4e317822cc3de09a3860362774bae9ad4bdd4978054e82d7243ee9639defdf",
+      "reviewed_sha256": "4c0999ec45c84995b0530cdc6a157d917724dc8890f600fbe7ef7e653b6dc00d",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "a8de9d6309ac35c88300fc94644a169cc7586846b8c34a81b4cc0a86b7421f3c",
+      "reviewed_sha256": "d0f1d6879a20d69e258bc13154cfd8662d3b97314ad422699459a2871b17d84f",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "14a31f35678e42b929c5c481468a10032ed99c9b2ba7b7d472d9a93b1188567f",
+      "reviewed_sha256": "29fc48a70beddd5113c24b98553199212849bd1838c64a3702f97cea3911319e",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "321f4fe28497a064a9ad52c097b6bdb85c8befb1aa9c07deeccf174b79947bcd",
+      "reviewed_sha256": "5e65fefb41afeb6277b8e92f6221ed830ece22c883e640ea6e1d80cf560a6fca",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "5fd79dbef88b5fcc6ab5a1b1dc9ed2e5e0f4cf3aa63f9ffc277b4f77259d5c93",
+      "reviewed_sha256": "b05cdd3f12b8f523d32855cfacdb2f4f4891985572537b257153db87a7308515",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "fb4eb8ebad9c3219c88ae87c8b1aecb522c8bb64383cbe0ea2f280bcadc174fd",
+      "reviewed_sha256": "5c951f56a27b922b2daf2c715189f9aadd65542b40b87b126aba4db91dd584a7",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "d1e7dcfcdc7944d7cf245f78f58c4cfd7003451d855286530a3fcef83867bf0d",
+      "reviewed_sha256": "b57f3aa8fcd546b5eaf99c45bcfb0adb9d1e4db21f05fe660f42f39dedc71df3",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "b5e4839cee4964bcaf177fa99d775a832c18596d0060357c1aae0fe11d0fe073",
+      "reviewed_sha256": "50fd4af703ae6cd94e9786a1e93cb09f0a5699ce6a2b24b4fd2414b7113779bd",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "eb61a5cbb983f85b1049c623479838d6f790016961b1bb54ef3559322b348886",
+      "reviewed_sha256": "a103a06fe66c6d60b95f925c96057c78bfc00e53371bd01f171bd501a4ffa673",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "671914eb29ba9947a2b81239411413a661865238b0741fed18509f8394fa7f72",
+      "reviewed_sha256": "cee923b087f5162dfe8fe5a10561f02c8c05abf6ee8e1edbc6b376accbdc9102",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "156fd22b732b34b4c08e5f27362fb8994d01a0e07499fa81a30f2ef5647cfc0a",
+      "reviewed_sha256": "354e65afcd8d8fa1eb0f7dec34c40cf95bf183774a0d93262b3bf3f4e91af6d6",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "9c9d96cfdc7e954a1d93db83a4fda0132d10ad79c66e8164eea7e3d48b5e7b01",
+      "reviewed_sha256": "4c2d0f96d8954a5ed4839749a7a6659b69ba8a024cc6b9c7bacc8428bff74f68",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "364ccaa3e6c88af98cb12203019810b424a513643df9320e7b4783f37bb9c6b7",
+      "reviewed_sha256": "86a0805d251a28b28322f9f84d809d462f83713015be67fce6e42fe30284a93a",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "97ce2e6d8de4dd1fb747697407b2f73ea194f6cd9799889d5ec74b70af45adea",
+      "reviewed_sha256": "ff0ffd6bd7b24cfbbf367cdcad7291983ed516cc0ec87c967c2c29b69722937e",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "1cd4b2aeb0e7886c75e789db3a0e3e91ed6d3f74c5c35c7dc7296113c24979e0",
+      "reviewed_sha256": "f0380204a20299c893033ed77b825c087064b04206f7984ba7f4cc01eda7b769",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "f576b766d381323e9ee51483abb21f1a7a6907e9cd0084f1edf0b0864007e88b",
+      "reviewed_sha256": "9936f7a9bef06bc7cf17d4fe26cd21cac77498c8ed9088508c0219dacc5912e0",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "dbff201c15c0304277bd267827e1c4533034b6680ebe77c1cf1c9619dda2e0f3",
+      "reviewed_sha256": "76903ad528cec03d3f0abb3569e25b9b757d6df56932db104fd932f46e1d8151",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "5cec82afae5c73cbaca97ab2a11800b7b97fee36d86ba0bb51e8fa5f8fe1c29d",
+      "reviewed_sha256": "fb71c8e3481abb84ccdc91cba281af0325a3d97e83729f81affe1569163ac80b",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "d9bffd04679222927bcd1856ce10bde882295b954697b9f2fb473bb6a0c9f82c",
+      "reviewed_sha256": "da53878ef0ad096ab5b2ceea2888e0a0da33c60791fb436128da372e072473fb",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/chapter-calculators.js": {
+      "previous_sha256": "752c15644256b105626a40f0995b0930b9b71d76152f7be9590c7cb0f01352a4",
+      "reviewed_sha256": "e4c849176f927e48e0b50fe26683e67244846472e885bd791e61e804f4e8b33c",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/collection-workbench.js": {
+      "previous_sha256": "04a31e91f0691d44a933a4f4f0f8a59bf9347c7e4fe4faf1551aee32a619e507",
+      "reviewed_sha256": "b18b8914ae9929a96858bfcce1117423abcd1d0ef7658455d783e7ea3f228b3f",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/courses/player.js": {
+      "previous_sha256": "f0b36d0744d6cd006fa8bb662b5dbb28dd16d139cb3c17a27300774164deadfe",
+      "reviewed_sha256": "968e2e1251e48619bb920a23c4f14edac1587ab4ff993ba350db8c5b7210aebd",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/i18n-en-ui.js": {
+      "previous_sha256": "bb4b63a33d50469780a000bca81e52e2be7498377a4af3d0bbf35ffb0cfffb3a",
+      "reviewed_sha256": "010101f7b6507c35aa08773fb59ac2c2002350675b65d5e3f706175a69662a64",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/index.html": {
+      "previous_sha256": "6a7f2be62fb726cfdb5df203aeff6dedade2b6faa84ff14b8d5f2f2f3958764b",
+      "reviewed_sha256": "94a7a0bc81f12a0e1e36519954328e8ff8a2b14f599a828aeb29536451f85e37",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "9dc8badbeda1937029f259df9fd155d7e7ed937e1d2198492bde5f96929b55c6",
+      "reviewed_sha256": "dd8d2d0c5d2d57811374e61cc24167003c61ecf83511e20dbeff24e0fafd2eb3",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "2735cc00826dd2657cdc5b04697680aaa4fa9e33a11e2d79d69fab85fe54c039",
+      "reviewed_sha256": "5591df7cc8019a0679f576eae0bda7babf644fa8f3ef80b5dc3f0a67138f5209",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "e22ad237995625bb7e93ee3016665267f0d0d47586cbb814a14b0126dbd116a2",
+      "reviewed_sha256": "3de671ea5176d2c0681ea3e9481dad8d3b8bf4a48026df5b79f77776422a14af",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "10755eaa97c9cb89088660d4241d19a2500cb9d60227f8fa3822c24531cfa784",
+      "reviewed_sha256": "755fe1ec30d857fa376f9b4ffbbc0605c41da123a2291b3d92b03f3206a4af97",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "edfa06ec3774880b4b2b4171ed6cf5c81c42294ba75e72814dd2172f8433fbc8",
+      "reviewed_sha256": "d921e5dd094d11d57e74716b0e5355968cd70c8cf2bdfbbe2e661416c928440a",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "428eda279817f84a4f840677c88baf92a1feb59b6046fbb25567f0e44540793b",
+      "reviewed_sha256": "ffdda074de1c8116a291a3190583c40e3bdf4de2cfc3b730764ddb069dcb8d4c",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "bf5202b97d6222d2a0b071ab72866d4acf47625f65ec77487e693d8f2e4112b1",
+      "reviewed_sha256": "86e7de3ecad6416452d87d3e607ab330c4b0dd5eb6d4872973284e085c8f5951",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "f10de07dc4d9bebe5225235a43f525122b7be0f2cf5d5f572862f16f2e34344a",
+      "reviewed_sha256": "d6eee87fedaeafcd9d0c9ec912a3dff97b76d480343aff330e3dc9a57e15a793",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "5c98684a5b44649411b96baf8ed571dd04c865a009009f3f2843c13b67cb9fa2",
+      "reviewed_sha256": "a4e22b5579ef6ef44a398f30285553bf9d2c5e139f41ef0f278d9984c87402e1",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "6a5784f6065781fe0c27e2e6fb3bec6ea94d0245264dff596d2ea74bd926d4f4",
+      "reviewed_sha256": "b1f43097adae8d686b46b55c092633ca062ea5cf89d808fe2320ec194944ef90",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "c623a86b447ed23c1cc4c477372f05e7119f4994da0c10a7352882d308503c26",
+      "reviewed_sha256": "89ad9e14f3d0871be469351ec0811eb42c6afb7e62666e4c8c26742be6d7fb03",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "e92aa30db0ca25ca0a8e7f8e06f39a02b1c9164682b39e174a532b0446166c39",
+      "reviewed_sha256": "050381fdaef27b38fb135c4b6561b006d1317a791a09c11c0f73897e3a94690f",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "5d19851e339c278eb773b7bba255ca090c401af0c1b9f45061d5e9009ba1de57",
+      "reviewed_sha256": "e77b97acef3cd8f1ea0fd9322aadba5298b89bc05c53e2625114a30f9cb441bb",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "4502c0598c2d5f219ea14d3942b8ed4fcac16d80efba5c2ba6739cf892f31e9d",
+      "reviewed_sha256": "b41118ce637f79dd962aa1ae2472efd62e1661ab7b3c23df071b926e806eb633",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "4a0df27f7c282117ac5a5e8c1846c61b5830e813a73ea92b5e5cae25e988e923",
+      "reviewed_sha256": "25779a9d145a14efb35b775920e81385607a349ead7ff63d14098a00802d18cb",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "a025b2c8941ef0f0f3cb65e5c0ca1c457e8a227b0942ac285fd6ab406e2f9ee0",
+      "reviewed_sha256": "8ae70b6a9c54e2902ac468e3ace2ed534f9c38c10a62a15a4081f590ccc59dbc",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "63cf715e3040282a5e50b044671670a7d39269927bfbc1571666c7a710b0dc58",
+      "reviewed_sha256": "89940a3f26d59ab679162417a0555f22d1401752eea3d8168b6202554f3332e4",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "820ba4d2d48c02d5795977f7713e32fac214fcfb6621c3462abc1aa16e8fcfa0",
+      "reviewed_sha256": "dddfd39c3b64ed7a416d6ab4d1df44b78da10690db7fbade01fbe506f9139300",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "d707a042f71cc6fe93c2ab4488af4c2812aecd745498986c005909945d59c75b",
+      "reviewed_sha256": "573d4a2ac548337b2d017e7b6c18a7d3cc45f5c0b33ec9542dc3bc7688ae9509",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "97224d480f3a33c2de5ed2fd92d9cf08449c4b300618e3c81ab86472c6d708fb",
+      "reviewed_sha256": "0e1ceebe5ef006a30548e81d54454a1868268a4c901239bf2f7d7d646d9d302e",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "a660c8176b88f6aba7de499cec0110f99a981b2d12d7e8b2670161cc2daf0d2c",
+      "reviewed_sha256": "bf03ab9fe42b5d8e1cdfaf9386e09ddfce8442697801fc4c4d8fb74bd75a27b6",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "1e250623b94d51a1fe50704471a1714a5e9fab27a2cf4edd9db891e28c73a255",
+      "reviewed_sha256": "d455fdf1730b2c88ed0fe31279a916fa03cd7c8b620b6b3460b633ede43f9889",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "d30b949bc1f1e2e57c00ddcbc39572cdc9a9db216980164c902d2db18f8ea1c9",
+      "reviewed_sha256": "5811544d95390f40cb79ec7d3020f509c9b4c1ce655c0e6d98d3d22f3a90b794",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "f68a572bad83dea6d6fd18a59a6a0628cc3265527f6595908c3f0c9c3328fe29",
+      "reviewed_sha256": "32fa337073b9fec3049c3d186dda7bd92e0284e331caf70f302098a52cdfbc02",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "1e3dfb36dba8210510374d8e455c8822f0820add8777ec0b6c538d36665b11d3",
+      "reviewed_sha256": "f93904e2e0d0cbc8e232a3c4d0b91f15f7bb262392a0aaeca6dd401e5b2a095a",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "750523aeeb7434dc88528bd79fd8af3fdd0798adf63c5cc373e3509c9145ccac",
+      "reviewed_sha256": "768fa0c7203d2e02d6945bc4317fe30c383ff83036d88fd1b964ef393f8445e9",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "7aa7f1fb8e02987e93ad343732904f3a7e0f3a140cae1268a062b3994622102e",
+      "reviewed_sha256": "66136cfdf3950dedb04c1bf9c0800430747f8d4d55447eff3174ace0e3484307",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "5aa305ca4de80f41297e7a4c046e6a39b9a2f6a4ae56eb6cdc3b8148d3967ce5",
+      "reviewed_sha256": "956203075583cd5bcbe279ca9c030c75c771063204410ee2b8067569e0116eda",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "f07b8e539e59e96d0a935f9d1cbca6753df196fc7af1436efb7420f62a99e4ef",
+      "reviewed_sha256": "352fa8d9b3808c429ebf5884cc15354e69c2ba2779a4fea0f47826ecb22e4f66",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "2f7b5dc81cd3a4b363da63207ebed1b1eb8964a0d2174a671b002b1c2f876f62",
+      "reviewed_sha256": "55c30b77e54a3700c6fd7fc8f057690f83e341198da086402a408d134c1cfd1a",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "2bd278782ffcb3a9c7f9277d3f3fb41a8b32a9b04ee537509e09eeefd70d2633",
+      "reviewed_sha256": "d599e72f06f8156c61b62fe54c0009f7613616a5d450e38d6d48dea8d5c7218c",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "5c4e836a9eafe27b2a60e5fb9ec38eba48f84451276f5d8725698bef1421820c",
+      "reviewed_sha256": "72d427f1260db0fda8cbed4c145b9c6537468a9e9f4d5dd373bedb1e4b4164db",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "ff994f2cb406a54b80d2e4ceedca1495e73d28acce09e125b54dbde8e652e64a",
+      "reviewed_sha256": "000ef088571db75a612423ac843dc9ceff4f1c3480f6f09cc2cc9edb281320cc",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "40cc1a8d4826a202d800600650efe57236f7ab2a03af8706b33bc738c368de52",
+      "reviewed_sha256": "9accbe8b3a93dd0536aa1ad2c57a582e38ece33ebc513b2a9c76a9fd597b54f1",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "aa980712882427fa7b0cb95634d68c396a098188482c2ff26c4caafccff82615",
+      "reviewed_sha256": "e6b5a93d7906dc57881832f92db0c21ea7c4f5535e87b0b5b61873bf94b4d8ef",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "03d5f904839407cbb3d649709b4df223aeaa23c62c4107c26b1aff151292a952",
+      "reviewed_sha256": "be9b91e76517ff5ff120b465df92c5b9a24990e9e653a212b4e558c4029060b0",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "56f9ec3c7bd7004ef7e550aed0e488033b5f1632ddfaa7afcb49f9005bc533ea",
+      "reviewed_sha256": "e0ddd0a3387c3a58d3dde40503a342104b922119b36ab43f9449aeab3e69cc37",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "1ee7a108e0ccadeefafa7e5d75a7521a42ef27e8934df2208e443fb1530675a8",
+      "reviewed_sha256": "ea41a1e0e623355c19efd5d7ee9101c8acc192152401e6ac955c3221170ee5b5",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "41af28f6744c1a4d41362a1155606cd7d4821030421ee482994df7cfa1fd5a3f",
+      "reviewed_sha256": "6fcd93d2391975500ca1baae592270065ab367f20b80278f03455bb91b4812ff",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "fe290c26f6fc54f4c57d23c57f59d87e43f614a8c0d9ca50e697a359fd9ce8df",
+      "reviewed_sha256": "49abebd6b5df2df8333b4e56eef152fea57c513b8b79a8520f203637c8f924f2",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "73ebae608d83e581c2761192c3bee60034a8b78e2e114276bf710ed660291a04",
+      "reviewed_sha256": "9fb6b3ccd1a51091c95d670ffaa658222c9a45117df1149bf7ee78fe2ba2e74f",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "53d1af1be8d99cdc15a3b00096ac91fd10a081568e1e878213e27650a78a3977",
+      "reviewed_sha256": "c585e1dfa7519d6cbf7cdaa7cbd352eb11125de88a2acda8ddde46b56de54caf",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "bbbf6c23feb4d061c290e9506da17d041ead5262f7c603f54344fd14462e0ea2",
+      "reviewed_sha256": "940e5c936a5c9d187ab911683aadd11564db53923c9e58a3a8ec0695fba6bc0f",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "scripts/article-reader/build.cjs": {
+      "previous_sha256": "c2ee8783133d1d96a759065e29f7d075be4b2d5579b2552ed2d1b4d659593771",
+      "reviewed_sha256": "9755ddbecc9bd0d2cc0b78b358510a928727e05397b1f519b50b46efa31fc84f",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "scripts/article-reader/reader-glue.js": {
+      "previous_sha256": "9d25bc43eb0079e88fa5034f027b25625f1807aa660be74bac1f13c8cbbd7da0",
+      "reviewed_sha256": "523f167f2d07938fb7ae08f23099d981c100794dd470f94a0b4861b4a00b4c74",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "scripts/check-chapter-packs-perf.cjs": {
+      "previous_sha256": "8736da9ba7d00cd930c4e5166160a3ff3da691873557cb1e13e5b9170b8ec84d",
+      "reviewed_sha256": "9a997c397d80a3e82503babe10173086580b28031bc11a109654b438c85e0ec6",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    },
+    "src/course/player.js": {
+      "previous_sha256": "f0b36d0744d6cd006fa8bb662b5dbb28dd16d139cb3c17a27300774164deadfe",
+      "reviewed_sha256": "968e2e1251e48619bb920a23c4f14edac1587ab4ff993ba350db8c5b7210aebd",
+      "scope": "Wave 195: Shatter historic Sub-74 KiB reader-runtime.js (73.92 KiB / 75,696 B) and Sub-87 KiB initialReaderJS (86.65 KiB / 88,730 B) via Z-template BPE inclusion, compact restoreSearchEntry & initSinusoidalPositionDemo, and zero-alphabet hierarchical packBootIds; add bilingual Home Personal Study Workbench 5-pillar bridges, Study Notebook 5-pillar entry attributes, 105-chapter Code Block [data-notebook-code], and 132-Episode Studio Stage Header Glossary (Key Q) & Sizing Toolkit (Key Z) bridges."
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": [
+          [
+            "sched-ext-hugepages",
+            "当通用 CFS/EEVDF 配额调度在多 Chiplet 大内存机器上遭遇跨簇缓存失效时，进入 sched_ext BPF 专属队列与大页治理。"
+          ]
+        ]
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "sched-ext-hugepages",
+        "prereq": "先掌握 P0.1 Linux 进程与 CPU 配额、P0.2 虚拟内存与 OOM 账本，以及 P0.5 CPU 多级缓存与 NUMA 拓扑。",
+        "required": [
+          [
+            "cpu-cache-numa-cxl",
+            "理解多级缓存行与 NUMA 拓扑延迟后，深入四级页表 STLB 覆盖半径、2MiB/1GiB 预留大页与 Linux sched_ext 末级缓存亲和 BPF 调度。"
+          ],
+          [
+            "virtual-memory-oom",
+            "在标准 4KiB 按需缺页与 OOM 账本之上，治理透明大页（THP）同步内存规整引发的尾延迟尖峰。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cpo-ocs-liquid-power",
+        "prereq": "先掌握 C2.4 超节点互连与智算中心（NVLink 机柜背板、RoCE 胖树与液冷基础）。",
+        "required": [
+          [
+            "nvlink-rdma-fabric",
+            "掌握超节点铜缆背板、RoCEv2 胖树与基础液冷账本后，进一步拆解 1.6T CPO 硅光引擎、MEMS OCS 光电路交换与 120 kW 机柜同步功率脉冲治理。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": [
+          [
+            "serverless-wal-pageserver",
+            "对比共享无状态主从复制与新一代云原生“WAL 即数据库 + 多版本 Pageserver”存算分离架构及秒级克隆分支。"
+          ]
+        ]
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-wal-pageserver",
+        "prereq": "先掌握 C3.6 LSM-Tree 与列式存储引擎、C3.4 存储备份与时间点恢复（PITR），以及 C3.5 主从复制与故障切换。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解不可变分层归并存储结构后，拆解 Pageserver 基于 LSN 时间轴的 Image/Delta 多版本页物化引擎。"
+          ],
+          [
+            "storage-recovery",
+            "将传统全量备份加 WAL 时间点恢复演进为“日志即数据库”的无状态计算分离与 O(1) 秒级写时复制分支。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cilium-ebpf-cell-architecture",
+        "prereq": "先掌握 C4.5 Kubernetes 网络与 Service/CNI 机制，以及 C2.5 io_uring 与 eBPF 内核可编程数据面。",
+        "required": [
+          [
+            "k8s-networking",
+            "看清 Pod CNI 与 ClusterIP iptables 转发瓶颈后，升级至 Cilium eBPF connect() 原地翻译、Maglev 素数环与无 Sidecar 分层网格。"
+          ],
+          [
+            "io-uring-ebpf",
+            "将 eBPF 验证器、XDP 与套接字钩子原语落地到万级微服务负载均衡与 C(64,4) 混洗分片爆炸半径隔离。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": [
+          [
+            "cilium-ebpf-cell-architecture",
+            "跨可用区架构仍可能因控制面毒丸全局覆灭，延伸学习单元化密封架构（Cells）与组合数学混洗分片（Shuffle Sharding）。"
+          ]
+        ]
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": [
+          [
+            "mla-dualpipe-kv-pool",
+            "在跨机专家并行 All-to-All 通信瓶颈之上，引入 DualPipe 双向对称微批重叠与 MLA 低秩潜注意力协同加速。"
+          ]
+        ]
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mla-dualpipe-kv-pool",
+        "prereq": "先掌握 A1.9 FlashAttention 与 IO 复杂度、A3.8 MoE 专家路由，以及 A3.18 多租户推理网关与前缀亲和路由。",
+        "required": [
+          [
+            "flash-attention-io",
+            "在分块在线 Softmax IO 优化之上，用 MLA 低秩潜投影、矩阵吸收与解耦 RoPE 将长上下文 KV 显存再压缩 56.89 倍。"
+          ],
+          [
+            "llm-gateway-routing",
+            "将网关层前缀亲和路由下沉至跨机 RDMA 全局 DRAM/NVMe KV 记忆池，并用 DualPipe 双向流水掩盖 MoE 跨机通信。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "multimodal-computer-use-cascades",
+        "prereq": "先掌握 G13 多智能体窄契约与浏览器沙箱，以及 G7 智能体任务评估与独立产物验收。",
+        "required": [
+          [
+            "subagent-browser-harness",
+            "在单向分仓浏览器沙箱与宿主事实核验底座之上，构建无障碍树 Set-of-Mark 视觉锚定与 180 ms 界面静默防竞态屏障。"
+          ],
+          [
+            "agent-evaluation",
+            "将离线确定性评分器前移至运行时在线门禁，驱动高性价比的大小模型级联路由（省 71% 成本）与时间旅行轨迹回放。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "sched-ext-hugepages",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "cpo-ocs-liquid-power",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search",
+            "serverless-wal-pageserver"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "cilium-ebpf-cell-architecture",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing",
+            "mla-dualpipe-kv-pool"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness",
+            "multimodal-computer-use-cascades"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 105,
+    "reader_mastery_claims_added": 0
+  }
+}

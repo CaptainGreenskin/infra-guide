@@ -1,0 +1,3388 @@
+{
+  "reviewed_on": "2026-12-10",
+  "base_source_commit": "c8b635642dd90c8530b95405cfb910e23b793ff3",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE135_FLASHCARD_PROBES_DTREE_NOTES_MOBILE_STUDIO_BAR_AND_13K_COURSE_EN_SLIM_2026-12-10.json": "f3aad7f81f144876c7e65efdb2670c790f05f7b45df7827d4979ec8d216a273e"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "2a9ca2e875ff7f152b088ed531bc1ab93f662b53c654472c046ce0728f74458d",
+      "reviewed_sha256": "8bad4de26ecb2a2dcf6f9567f48402434828e340d6a5cd6eb097384800da87a0",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "f34738b5fcc3f12e58aa5716e60de948a92031b12f160c1c0186f9f8b8bf041f",
+      "reviewed_sha256": "3957af11354d0770344540ea7459ca3278eb0456340fc067ba15b11e84d28930",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "31ad49e5f2693094ea193d358bb24cdaddaa73092c8aa03a640f901983ee27a5",
+      "reviewed_sha256": "b6c8f202fa917bd4dd8396bdb48a7b3157dad98e8dbd04e0e02c4e296a5017cf",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "3ed4372aabf0522fe45822228485c75cdf8436e3b851d3cfa93e11cc619b38e2",
+      "reviewed_sha256": "5776bee17a62e829de2a99e119a0481e2d95a6fa10664fe2c3130b507fa7dea9",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "9068e59516a1c71cd1bd530a1610e346d59ce895377c22fa6dc42cb1c6cfdb04",
+      "reviewed_sha256": "e28d7ef5e2dab396eedf4ebd39b4c8dd23c201f7ceec7c849c5bf7f36b99b7e1",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "f48f5720ae0ae84069301927c8bdd57b757e1f2d889841fbb5f37b627b46b3b8",
+      "reviewed_sha256": "7cf6a3274792b93fe37a4c85d1b80131ae8483426e243650a09966b458763e52",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "31d3af6742bf0b253c38395e3f62b09af41284b8b4f6dad7311071663b5856d8",
+      "reviewed_sha256": "90bf5a9f9425991dd8acdac379b41b80e2062f76d91401a5dea721457eda70f7",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "4997c053343e2a6bf91e74272f4960fb8d003895353d9d7005b1fa5b0b61df93",
+      "reviewed_sha256": "fe030a6d7444bdf3a28761858d722a2c0765e548dd442a9b0c744d24c26b565b",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "c66b8ce592fe50f595c4ef5c01869aeaa5ecb17cd108eadf8429e3bab87abe1d",
+      "reviewed_sha256": "4ce1abd75100bd051bd88fb1a52c045c36aedadc425355e2e0b39a68b8d9148e",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "0331a5cc6767ce73dcc08fa470275f2bc16f32576a2a0529590f305bd035dafa",
+      "reviewed_sha256": "e362a765a82e39090232ee576195a52aed6acc92fca6ffd5c7f150728a9aeee3",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "4b04faa9920c8c9e1d772dd3ddd6958e8343eb4032631f8992b09582cba29260",
+      "reviewed_sha256": "0ffd25a54dad9c167a2e291a5cb0483ea6d81bd3c60bd89173f97e25e638437a",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "f3148820d16a03cd8bfcd3d28195ce3161238b5b6521ce084d46d1c7d4c81378",
+      "reviewed_sha256": "410382977e7f8409178b007d760f72248706ba1738120ce66fcba52b622f1c9a",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "08924f6fb01eafd1d611691166e0cbed3802e4570f43db92eb35c55004f48254",
+      "reviewed_sha256": "96ad549bbac0900e2ca26bb3799d02adfae471d64c033ae49443be9c09e1b646",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "ff755ae9dbddbe8c58f91488ae7ef8aa59f6ac69d6a5693325ebb85aa95fa97e",
+      "reviewed_sha256": "43345a5843493fbc3af9808c6f7ac5ba3ab0c35999c9a7795d509887a593c4b0",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "7739b588e964e3482abdf177f5552565930e43d13de5443c473083f795f6f5a8",
+      "reviewed_sha256": "44c3efa452e7d28dd7c1f399ef5b6380e2eae6187d6d49e4832164a8345e1195",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "9943caf32665feb7874728cf6497c0411d084eb0893e6281c97432c93b891173",
+      "reviewed_sha256": "d482b8d63339122a7581313efd931626370c790edd90823afeba22ca96fd76fb",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "6e09dad2f0f67c2ac47819e89fa4d27d74fb8cf03b8d86c95d40cdbe7a676b8b",
+      "reviewed_sha256": "091d1cef6812deec14ea43647f841a4a94ee78b36952d1a33dcb61f0ec300a1c",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "777aeae24545c78cd7fd5cee8807a8646cf4a3bf7e63c60d71ec821092a44df5",
+      "reviewed_sha256": "0db5273a3224d430ad6ec76bc57a6334f5e53a763347aca4972d21e1ee8475f4",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/cilium-ebpf-cell-architecture/index.html": {
+      "previous_sha256": "76c00afaa98307c565449d52d01ba7f14c9b91c3f8809d8ce902860f7c636641",
+      "reviewed_sha256": "471f472a2cccd1281f15da2134e2050809a5a21d427f78a5aeba06e4b9760293",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "7b2a904b4cb91e2a239dfe8540e41bce04c8e5489aa62d4b3e7e5afeec9d2a74",
+      "reviewed_sha256": "38d1cab80f2b5dbe5240820d4164732afb1ddedf94d92cdea6906cab2e351eef",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "19be3dc7f356ac6506bd9776777cab4c4150ced2d13e009cf0476623d5137c73",
+      "reviewed_sha256": "304f85a2b72bf193e8651a1b02966dd49de7feb5d608d5c033821b55c60dafee",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "2d62626ce49f25bba86307c742375dc0ebc1af2d2536724f2bee0e2dba50731d",
+      "reviewed_sha256": "462b70c73ba09ff322e8d5d600eec7ae28556a86aba46731c93bc4b310b88eb8",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "b0722ba9e887ad3f4aee7604440f44b95f99d8d45730303deb43555ac7dbb972",
+      "reviewed_sha256": "fa2520ad8d0313ddcdbce640eef63d02983662d54b7754da9837c0362c40bf68",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "b4cd910c56012337a56ff4f1aa009404eb87bb3a5fa420d6a60e263e7e02136d",
+      "reviewed_sha256": "a64e1d9d1db451bf9dc25ceb0d768beeef9b0b52856da7c766d40d1d119b67b3",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "82e0342a7b42a9c8267c70ae827ebeef9acc243ee163afe427f5018c9565aac6",
+      "reviewed_sha256": "6de3e19e4ce9f8ec8ea170fcb338f96a3a95dd5ee26ee6b7cfa1841fbb57d602",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "4cea0756ad802e3519f86feae970ec939e011d86a54a88bf1c5845cb15e0fedc",
+      "reviewed_sha256": "93633514634a9e46429528b0ed9eea4d536ff354a7fd46ae68ccb22ad04e6e7e",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "1ed5b2f63550b12672c2ddc77c50e8cc545587489d69c91c4f3c9844d8bd2b57",
+      "reviewed_sha256": "c2082e0db8857316ca885b8e5b8fd91a769188bb79dcad54e19b20c33ba43e93",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/cpo-ocs-liquid-power/index.html": {
+      "previous_sha256": "27c22862a4c20f90ad0eb2d4db51c384edd57a4e0007ea3e262a7b35c378476a",
+      "reviewed_sha256": "f119e4b2c00aadaa9852691408b616d26bf18b8667d614b44c91f59f8b133303",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "b48a55ed51ad145b8828c5515ebd4da945a46cd71dca5e090c1d5c99cf74c3ba",
+      "reviewed_sha256": "c77117bb38191d61b4c202b100edd4435e2d96a0a84cf3967cfcf94f7f8dd755",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "b3364d15fdb3e78dcb4f9a4a5b7d4b123249a7416e29714e273007bf04b44c51",
+      "reviewed_sha256": "f3542007b82ffd4a3db08fb86e87ddf67f612cd9355817f90c1b94998f469278",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "51cbac7eca3a96adaeecbc6c58d9feaa5cd7e822bb144f31d15894db38e41855",
+      "reviewed_sha256": "81e94d6f4ad6a317e562ad7f260cd26a6ab4fbc37e3d8958d8265ad3bb47e09e",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "82aa4ffe286cc8a30e9708ac27b048e1e3a822ceec8fa957904c71eecb449c9f",
+      "reviewed_sha256": "e697ed51152d5798a68b524d2a47d9b211bbe83e67f37ebb5d064d20bb1703fd",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "bee42076313bfa0cc15c1cc7b21785c678a0f7706b77829b3723a7683338d69b",
+      "reviewed_sha256": "822394e77b46bf2bc29d060a1316933beb03de4820706eae372617b7b89fa21e",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "e3dd6cc6c0e9da0e59631a6f9e2e876b06b3222788b8e1e0a34ad644ab963d70",
+      "reviewed_sha256": "acef484330d72ad62761942f9e185caf875ff43c2e20aed19629a285cf88bb8f",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "44637dc110d54d21a3d8d0a13ed43bd5ae80da6e92232ad6eeebd3c0fc555493",
+      "reviewed_sha256": "e6c46f95d45ea2002d3041949cecdd99c1a519c97b61cf78c974eb46bfc5a65b",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "d4f76441ccf945cd12c7a2866123ca08aab0939c1425ff22b96e9c3a54af76eb",
+      "reviewed_sha256": "31b516b22a21cf80dbd075dc4c1e1402892785411f80f69700c4947654e14c17",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "d620421a32f0aa732e969b31e9edfabf31523ba7a526ec44ec64fe129a7c9b6b",
+      "reviewed_sha256": "fe856b7708d31397bf36183196eac786881c886df0eb88dc48c7d0cbb00197a9",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "c4a39a91517f941e040c6d0a61b9c87c121d207561f7b551bc619cbbecf99f4b",
+      "reviewed_sha256": "0a426e4bcb033cc6b97d602d3cabe2c292d373e8bf1f1d0b12ec54ec28eda22f",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "07d20d302c275583e1cd72afc72ee415645412672fc011d75bc1399cfb094ff7",
+      "reviewed_sha256": "1a022a4f51c30ffb7d5458065c6e5ce3559ceb7ce00f17bc43bb67303b81c356",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "786e1458d4eaf3e679f3e74f867fa31d42428e140ed0bd2a1ec8e39459466ec6",
+      "reviewed_sha256": "f4ee09e42aa61c1c03a925effa79bd0e299c801e87fb2bb081fd564789589972",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "399d91a3a0044047120e3fea06b309c5e5a7cbc78d6956945cd041e11054f98a",
+      "reviewed_sha256": "ff8b7cbb5f56b97d9051da401df07e4ae1e44cc4d1c328398ffbbf81ead6bddf",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "9f1551940bc9c88a212bdf735724b35ad461323f9a1b1dcc26f8c923470d40ab",
+      "reviewed_sha256": "ac14a9bfff35e4dad0fbca118c93ec92289953f18d261971e17df1ba038ab2d1",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "140e4a26068c15b470372a500e8d709fb66dd0a0021e292823800dfbf3da11b5",
+      "reviewed_sha256": "5bba4d8c048e1839ea8cb6e23ae6a40b0d1e45bb7e84d18897fdf48cfda3a6d6",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "cfc7c17b0e1d47b86f4abdf8c3603eb2651895febd3e7cdb2bf0fc0bd83bdb8f",
+      "reviewed_sha256": "28501cdf44c01b12331400a0bd646a391385f382c458646abf725aa817f7ce76",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "a0e361c7b8bbda353c3f49788180799dd91efb8dca94f36e62c16954f207801c",
+      "reviewed_sha256": "e4d8049d241b3ee844a4ad2ac2358ac7d85de87c296a474a8d6ab7bc6bd9d971",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "9514057a18637a2714c8dfb726532141ffc8db61e43fc1157c5f245ba5596a3e",
+      "reviewed_sha256": "f1d068ddd0bf060ac7486fa4093e938780143f26e61a9eca946b13e3a06b40c8",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "604b8a2dfba032a1e3b5a1cff0136bef38dc5038199397f1dc3df2a2a8a62765",
+      "reviewed_sha256": "d45f79074997da5444ed8cfb95336175cef4c8d76adbeeb0334acd81a6fe00bb",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "ac96c69211463f15206a5e9c60e159d41ee35c6ca21ee52b95bc7d3996fba1f0",
+      "reviewed_sha256": "451a8230a540f816df6dd22e7c39922910f04c12da343be2fbaec5829cc776a2",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "58ca7c04e9b86332f200dd350f72da0d7e840ea8a3417ca54f5ce725459512ad",
+      "reviewed_sha256": "21f69e444e9ab89f35dac34e9a334ac32c2af813b8459ebb7eff183c67ef78ee",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "4e561c0ef5dc05bad44202f747c37313ab7256ae56e1e5597eb453d5aa28633d",
+      "reviewed_sha256": "46f609eae06e8471c322faa2777a934da57183406680227cee72de8d1f3ffea3",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "fdd680f7b374bac8cc946a3f60057559d4ed934aa0ba46136782148437414111",
+      "reviewed_sha256": "ab7d75b7d76d6e1761c6f31f35e5b8c82365df0b4a035fc199eebb11a87437b9",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "a4724b08f0fe78f5683b9f9501c926cc797f4a524b0d3a983412f46548cd1a60",
+      "reviewed_sha256": "34b02462229b206e31908e384d1d5af3603aa90b9cfcca4ad842200549c02cc9",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "8a44d2d7f7f5972d5bb7ab5fa274d1a150ae7417164597101b949f082b604783",
+      "reviewed_sha256": "f06d43e8771be67cb92903a5c5a57d058621d0017bb4f5a36b9ee617e30512cf",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "9d42ee659d2261a23c221004756b6cbe887de1938619f738df444156761f1b3a",
+      "reviewed_sha256": "251717b40414c7c9780c543e4083f0485f5a26d40c3e86aae42fe904b2290892",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "de07941af32e700f4d8ef0e9156548a0362b6b78cf9a230782d998b8c166e67e",
+      "reviewed_sha256": "000c7a7059ac3f95d433d5290f1048ece9f2b1ad38bb26a303b42a3cee55244b",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "9f1762c356f8ab952afc5ec12376a60d8c65567915d189f22ca4abde1d7f0c9a",
+      "reviewed_sha256": "789a89139942845c9dc056c5e1d91b2ac1dae52075b29ea01bf0518413eab703",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "63d6f9eb3e403874b954f020ccb76bdfb9749cb67dbc64d98fb9d172c1e5a143",
+      "reviewed_sha256": "56a5f5de7d42ce0baa034214125c8ea4e999edb1aed8e0700c625987675a018d",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "f135ede03e21b7566943e64953c054b7b49e3b7382f175deca8e2dac775cbccb",
+      "reviewed_sha256": "556bffb239ecf529452111766233bb78bb7b47e6713dbf3f259f3bb4b7aff891",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "3dbacccbff5f6d6b9d68bcd0b27afabfbbe5750b62f250842c759a2c6a2acf1b",
+      "reviewed_sha256": "4d00e248deefcc6671b2388eef81afaa72ea177b3348f83ead6592dffddcfd04",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "ca9fd9cc51642f9acd8b1c1aef12c52df89f02d55d953217a5f73fc68f2fbdf8",
+      "reviewed_sha256": "e196a5158235a0313c153a80b0ee67b17e9e927c77f430399b2f917d113e9dc8",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "d6fdb864b63559d2829707ec373dca8800ecfbe32903338adaea6ba358277f32",
+      "reviewed_sha256": "d1fbceb684a80f1b545aefc80213b5ffd1b95454c86d3a023713cfff8e89df4a",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/mla-dualpipe-kv-pool/index.html": {
+      "previous_sha256": "3292ab064875d62fe8cb49fea786cd7d5a0264d49f6186a68e2540856b9d5f8f",
+      "reviewed_sha256": "8cc031782de30dc6472a4938f3a4a6ff3924baac3fdb22fad8546d84c52d0a3c",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "d06cb960301468828163c408d76b609c653f394fb58d1087724492c0a3bac6fd",
+      "reviewed_sha256": "ce0d9e34b18a556b05266fd56f9b89d1a9effdeef58a55a08c16c2233a309d84",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "04df834934ba2638b8fadcdf3f470eef16e6b1bfec1c03cd312e07b458baee1a",
+      "reviewed_sha256": "aba1d63849b42425c25ad817a209eaf15f3e8657ede355fee1b6c9f31104cfc5",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/multimodal-computer-use-cascades/index.html": {
+      "previous_sha256": "f3845fac336b62732a75fa5de6f44018e6271f24a721a2d142be6536f09508b6",
+      "reviewed_sha256": "4d33f2e8d951ecb0a792a8b9f1119d89728950f37655324249f4a05ae2e59f48",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "f59b453995278a7829826dab146cee28bb2202ab8d524b1cfa340397468ac3b0",
+      "reviewed_sha256": "6192b287800d30d83e032b1d60a4983369446320e9619784fb72b801cdddfbbd",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "2506ce4fb610d297dc1aca9e5147e39d6320559068e3050b143c5cb012741587",
+      "reviewed_sha256": "a60f156d7b240e4e92a2598294497fdc05d859d6cdb4d353ff9e4997baf1d926",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "5bd31c8fc98dc8d0aef819ad236369ac03984622060d7dd60b2872e3b543fefd",
+      "reviewed_sha256": "299e2afa8aee905557047228fd0dc7eaecd4038fcf71211ff8118ff58189575f",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "1ff0e81a22ace6415156500332d6718854f71bffb7c93db4c17050380977426b",
+      "reviewed_sha256": "c26c06c2a71e7c900798774501b58c27e300b9766b6bca8eead415f0fc7e9b77",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "a9e2f222d9c5610e41610a6131e5693347190007da4e9d6e6e6dabba0e087978",
+      "reviewed_sha256": "89ffec2fa4c8f2a547814deb969311fe1cb4a6424607fda0d482dbe8f2b50268",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "25d8b8b454bbce9ee2b0c419961af5117922c163ac6a56acb35f4ff79d07c105",
+      "reviewed_sha256": "e3f652c526568b02c24d11a749accffade757049b8ab8949cbf10e6213e7becb",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "f846e59c6d8eb2858c3469cf86292d002705f4f9aacb3fe83b09bf3d8cde8047",
+      "reviewed_sha256": "7dbb97f0c7e247fcdddb0a94a28af7bb20dc5f71fc084a5974c13cc715edfca8",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "e8def9f9cfbb6badbef387e98b69acfcfc2c88445b35159a16e7f0daa765f5ae",
+      "reviewed_sha256": "d7e86178115fd5f00a6adec28d4e25135c49f61869b1948f115a5b0794300fad",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "483de7f3a8a6c7eba7667ec8f5b2487e0a67a5c29ab868f00c6cd32fd3173b89",
+      "reviewed_sha256": "7d8e811ffb8885ead1540b6a9c7f8318776c116860fe9383303fee830b0199b7",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "62f2d4b83ef42b037cb628d6e28e346523e044bcef9891991e8d1227865ac9ed",
+      "reviewed_sha256": "bb044dd151bde64f5b8db23ae7b13d15395c0283d318b19568e525f73f78e22e",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "cd4b9f36425bd5f35d9b91298b05c752c5d9645ee3c8c21856ff4a7150fae141",
+      "reviewed_sha256": "ddc585e4c6c903238d2370646175544d1d7dd8c5c358f3412fe042b19cc0ae60",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "73adfb4018e900e7b56ae2c4e8b6350fc16128f17232375baad8ab84c66a9d5f",
+      "reviewed_sha256": "912cd06e18fed0049c32d2be765a0a7dfdaf569a40d5cdc5489adb2a075dfbed",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "87a156550dd2c1e1efe1c3a7e6db63fee1e8ead919388a2aded97b800ce918b2",
+      "reviewed_sha256": "4978c66e00885fc9891d059aca3291061c7e5ce9146a45c38ca544d5828fc4ce",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "761515afbe984ce8f56bd1b7ca564f73aef20ab1d2073cd6da1bb67eb777d5bf",
+      "reviewed_sha256": "4bb3da7ba185066524fd7747bbe294b4aab8ca477304d64316c7f29ad4af3121",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "070bfade15908bb8554d61651854c284eae782f21b8d93c34104568e0a685ed8",
+      "reviewed_sha256": "f816c9814858d10a6b8dd39d091460b054ced199558d86cda0e58e0d54f69a6f",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "508370075ef3b67a5f1ffbe3ae3a213902c48a8bcb1a9d11f70d4338f20023ff",
+      "reviewed_sha256": "4fff0d80abf78864c52af923722d40bfc0651cfcd147ffa1bd9e9e1b9bde2298",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "b333c752a9e92137b26f08e75a57f73cdb04aa50d96e0a0c2812c47ab72cb0ce",
+      "reviewed_sha256": "aaf731ed7ab7d23c33382a37bdc0cc2e615e3475425953219d5a8d5154ad3a26",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/sched-ext-hugepages/index.html": {
+      "previous_sha256": "a55f28365d93ca094f9583af53a72308c935ee3857eb1b8353cf1335b22b96d1",
+      "reviewed_sha256": "b05b3c67f9816c4130ae2f4d44b62dd3d54c716fbf3a4dceaf913508bf35fd14",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "4b72582ba9b7d0605e303fcd8775c226c60576fb900b243a59df0830c43a715e",
+      "reviewed_sha256": "69b73bd4302f08d1ddaab1723969fe424db6fa5265c021e3c3652ee84b269548",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "4d919aecb55c6479ec9fac21fef265a5e925917e3e3a28bfd59bbad04f997843",
+      "reviewed_sha256": "2550d06de13301f0ac22893e93fdab898ac024537e8e8c6cfaf91fae9b335f98",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/serverless-wal-pageserver/index.html": {
+      "previous_sha256": "1ddebfab79855dea3cc7ac7ff90f3a7de6a344b66a9f5bb51c370c235d09c107",
+      "reviewed_sha256": "295b32e34bd64c3d75872350a724832c41307684cc0459c99821f0252197d14c",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "761e0d796f643df9429cb40fb20b938125597657e92bb06ef451014b9ceafea2",
+      "reviewed_sha256": "5539360c6a825655186c14607792fae2e46ce322dc8eb186c8fecd7662e60d03",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "3714f67c81555c94dc8f977e599541c084c690d2e906d9af7c81ef34b07d45fd",
+      "reviewed_sha256": "ab345b45f186230e23b9a91bc4c0ff554851cfb4acb7db6102d9f1803cf40ba5",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "2b5833e64a65825c2ab144a338bf126147f2618935e1311e2afcfc80b07f028d",
+      "reviewed_sha256": "a3e8768b4ee7f635ff5e3568666ac2c9632412bcb5a6f57237009677a331b165",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "122e7bcb550a13b8c9f52c012ce1ec3b5e658b23301f249efdae55d1dd393a1c",
+      "reviewed_sha256": "91e99600a080b081e8b9a24caef9a65e4bd3604b685651c9275b15fc90734f21",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "dd4c729ba9077bdae8b8a6aa259c69a7fcb268c9b34458448911810ad643ed9f",
+      "reviewed_sha256": "d4757fab8d7f9c0c0e39d983623baae671d1b268ad62291ad6b598eb2a04acd5",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "27d05ae3674b8648cd08b0613648f7b004f41fc00487571b6eec68e2230b3ca1",
+      "reviewed_sha256": "9dacd95f54085a1ea81b6189f1981924937b4785dfb081b27efff2d88ca5951f",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "9ae6a56a2fc41f4fe2a49dbfb7461812b2027952c96aac3c4ccfae63c75e53e3",
+      "reviewed_sha256": "a071142210ce3dc871215b0c33ea2be8989e0c01912bdc1badc66697f12b35f8",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "fbd621851edbb06690cc750eb03fb1aed58a305335da76a7581a350e6f30e606",
+      "reviewed_sha256": "34c2f1620dcb7c14e17ed63f04494c914ed94b35a5ea1691c8bb9c0c8a490bd2",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "a4ae72f9154ada9e0ec8954da15be22e8ef209b787f1edfa2c3a538dee1ace7e",
+      "reviewed_sha256": "bc3f1ae83fe5d79e1ca9410d220bb9f2c7865a662d4527f31ac82d18eb6219b2",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "a5761c7cca31d710bccb91606ea29e70de922253fef9cacb13dfe6ecfafc8554",
+      "reviewed_sha256": "df97e3539c59f4a63e8860b4299ec9891ab70a3730fe41d6fcffd4572f020ad0",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "8a2ca15611923b9fbbedf66f56bad27b5f276d4466ece40ff360adbcc2f70f2c",
+      "reviewed_sha256": "649cf4d1426eccb782a60c2f8181a2d65d631af4ebaf0d5409ab0d787e119c3a",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "ec041b98c5705c6a311e8d206e0326d837aae511faeb47b642f0aa85ef8d248b",
+      "reviewed_sha256": "ca7829a54e1d5b83e3db53d501c3c256d5730522fc5ebd20be9621a9c915d67d",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "864b88c2f2a111c84419c6e6d782986943a216401f71bd9e5a88cce2315dfdb3",
+      "reviewed_sha256": "098d04c2246f6b41f6222774096453ab23c010b373348c204af0dca9e4ebabf2",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "ae3a8a45de07f14ec1dfdad71f657efcfda308496d3841452863d5cc84b26a36",
+      "reviewed_sha256": "05a25385bf2605bc346ff18986a8f7b7f908e222b287d80bf3b9e550c31a24ee",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "8086cfa2e3b03bd2e4b732dbcd55bc1b753e0f38ba459f587e934c65439cf0c6",
+      "reviewed_sha256": "e8332ad5c9f3bf718737ba30f3227213a47a4e6f05419d79a554698f32aa7258",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "ce6b7b5b3bc086ecc14b76fc94fb28fff1265d84045984a25b7bf82e7dcb0028",
+      "reviewed_sha256": "4f8b1c4f892880a077a40ef7e7b43b14af220e69be6a3254c1798daffa06ac79",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "90bbc57e8507a038d3a5106b6c648e05d7d223376e32b2ad39a845058024e9f9",
+      "reviewed_sha256": "e2375426e68a5272d26a173d68863d016f00026160c02c7453092c30f773398d",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "49ed76af39699ddad2b6b77c7602a2e412eca6bdcd30f9ae783d425c70348697",
+      "reviewed_sha256": "a3d83c42a63ff57c181df6e3e6280d264a3a59cb7fe147ee6a9731e4d15763cb",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "1e5d930a428191b51318d960cd411f64940d674bf24c6d158a8fd3fb6dad72bb",
+      "reviewed_sha256": "8ed9e4332a27c4aa56bdad1cc982b3c5acaf74e1e6d6a6fa1768de51564bf601",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "d7e80134b01a1d9e7684a142ff476913ec06fa668621708a7ed6931ffacb8dbf",
+      "reviewed_sha256": "4eb999e094b56054be1eb623b3cb7007576adfc9ee63b1687fd0b4affe328f97",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/chapter-calculators.js": {
+      "previous_sha256": "ef0fe5813ea09e042fcfe345e9c967751cefa0da3b014c36689827753922b735",
+      "reviewed_sha256": "01845fa37a25e1c737b5a3866731f57efcc8a739d964211c482040892b262df1",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/collection-workbench.js": {
+      "previous_sha256": "05a6f27d6fed4159f78dfd646d334090a8389400799209287e90eb299f647392",
+      "reviewed_sha256": "988f1c77afa457bd8e484878bc1afe308dee9d03d029969efb572ae21def13c4",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/courses/player.js": {
+      "previous_sha256": "fec4bd0f4578341801798d42351e76df0e5bc65dcbc8d94ca77971862787c572",
+      "reviewed_sha256": "85de9614f465baa66cce6e91b52943c9a97d346ef321f9470e72dc5967dee505",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/i18n-en-editions.js": {
+      "previous_sha256": "0e0945fa4434d6ce42c7be55d084394e0c5dff864a3322f92339260adf101567",
+      "reviewed_sha256": "acd2eea450f197f8150e5737dcd8caf7bd84599745a6c74f2ccc90ff04a17333",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/i18n-en-ui.js": {
+      "previous_sha256": "aa40509d90eeca2897e3a472b971a940678f85e763e57636cccb3409da72ca72",
+      "reviewed_sha256": "083e5cf2d63cb07994f7f280624c56fac6c7e1b2a2d88e2e98ee4f82e68ab6f9",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/index.html": {
+      "previous_sha256": "83eaad10fe7b46e82a087fe7641c4ac9cdb1d7d9c5da76687f21f1e829e28834",
+      "reviewed_sha256": "911c8566bc8633622ac9096fc4be89d05eb32013b8d875fe394b5707612dea38",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "496780cfb1aa0ab48c5695ee07755c42ad5af15bb6e9606548198ef2a36d42bf",
+      "reviewed_sha256": "5854c62b6530fc97e3fff3c59db042de520e2c8642ec6c17a7ac4fa32285990d",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "8d021913a1cdb2123bdc64bf8270615a82eaee0fad7a98957cb6574ed2f8f9fa",
+      "reviewed_sha256": "7843e65d329a95578781c171f00f2df5f7bfe08a33e371814c2385a87734cff7",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "43f399add1b2bfa21e3f4926ac0ae64886c4bd8aa9e34571c7dc2b8c1b0a6c71",
+      "reviewed_sha256": "b5bdc3211876c95f279dd9ca9593e4cf8809c06c10b13d8a108deac534587d00",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "b1b89ece39e71580a03e0a942385e97340f441116514221873feca43ad3c4fdd",
+      "reviewed_sha256": "533fd9dbfb811beee8d2c789bcb69e184292222da7b895259105703bd241c30a",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "7aaad0b02259c7bfc06f903c394afa700cc40b3aff3860bf28e8204a95ed62b7",
+      "reviewed_sha256": "af553134405c9ccdc29e6333efba26b9e38cc9de0f5d3c40261197f268d7ef32",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "8dd07ee380627cc1914bc063d0adaf11334e1a3419c718de93f7d3a5db81d0a8",
+      "reviewed_sha256": "390ae13f26f1babb087c5351b1f53c9a8ee774c6d4b355b934aa55fde75e5045",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "873feab68d3dee25f57d31e7425726df81fb6f228e1e8e01e73e42d9e5a9a58a",
+      "reviewed_sha256": "049022dfae6f394dac3b5d0c15e10fc92597885d1f90f15c8973005a07fcb748",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "ca5ddb89d10ac78b7ba36968f16dd4c228f939e7aa9a7b6fc84ba103fc979061",
+      "reviewed_sha256": "bc83829bb3735cc46bcde844ef75a45465175bba4e3338fae6f9bf6bfe8aa965",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "3018ae3994177b22829af066eef3336b1c3ceb35d0604db8dadba8e01dc16a05",
+      "reviewed_sha256": "17ba7b17e454b398dcd8d443b9e78fd1700aa2348dcf7a5d159b8976a2dd72e7",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "c50adce1887311f783d94dae58690be8e60fbff1b8c6725563eb0f7211c7841b",
+      "reviewed_sha256": "37ba4d76888a67ea2f6a45ed807eac1fb3a94681ac41261dc530dc1ccc200717",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "5f15761871cc257b2cca6afe234b5760d3d3ce16a11f412aad8c4b219bf3a4fd",
+      "reviewed_sha256": "3391dddf41a2fd05b53c65d6ad8765f64927913a9ca87dc850fcf543ab2310b7",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "796b09b4b2e6fd4b5ed85b72261dd2bc4b7b7d9cd5edc801670f0b70b88afaf8",
+      "reviewed_sha256": "1c8330e96c7c8a66a35c15b0c48ba2d0e975b8da111abd09cceda95a4233755c",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "fae6b34c5b34c2e38285f0b290b3329d116ed8e7fd873b7849b5761e54703442",
+      "reviewed_sha256": "1d3a5f78eb7688b7b8426f18cd1f749f3c80b52ce068b130bb43d0ef3632c2cb",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "30b6f71a02c621302858546557999edace13c37008d1e6db639777c46de25bea",
+      "reviewed_sha256": "9f2759547606260ada8678e61fcaf6b42af195aeba888eb55e2343eaef220f9e",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "a49acc0d05a05ed0553b666acf6949902d2e585cb6db79b4612f2051bd545e95",
+      "reviewed_sha256": "a33f07bf35966cdc847de295e16cbc21dea7b6d2c262e83dc5033903df3deae0",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "8baf8159ebcfe1c5650df4f9641e68258a500c70eaf3fb971bbbe00f336434d4",
+      "reviewed_sha256": "1cbf109cd2bfca54cf4f050cd6b5cb5e78866e5ae28949488ebdd3e59a448f2f",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "c8df41289369364914aa78f515e69e2fc5789aa30cd6333759ca9b95e099a0fb",
+      "reviewed_sha256": "d3768f9ce5dcf9fb6d5f7d89970d51828962debd01f1915dd056e73cea6f5119",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "23a9402b3e2ef31267aa3f075e87d990a8397cfac5b621582b93a22b4885bf20",
+      "reviewed_sha256": "abc7ac0b33ba7d8648f8ba1f9b89e4751f66f52f233c871f660124d2d4ff1774",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "071d98178cc81948b061671e6a9e0a6e0954011671f90e48ad416c028219399a",
+      "reviewed_sha256": "0bde4de652825c1f158abea51ed459ced9e0ca2fc27bf888b89afce7410d969a",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "cb534586737a7e2abad927795e854733ddb46dfc02639f87dc1fa984a44b44c4",
+      "reviewed_sha256": "95c88eb0a1f940ddc57a2930b783c4ef2e9bf91a3d79dd9d3a49777da378c177",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "e50351ae1fc2a9eaaf7a6fb017256089ff6cad56b3d765bcda6f3d85ed535337",
+      "reviewed_sha256": "2df257ed663074c4ae93784dd99b5c04549d53de176ec14a65855539894fee70",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "02bbfe0fa21d1c76194c07004492c26f19a2e5fb3dcf6d155ed96e57a9169b8d",
+      "reviewed_sha256": "cc432710f9400fd1e89ae5b5db0e767a838631698633c9c5a64ca289965c2992",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "ba5e95c919c8465454afd4a91c4fd915d7fd3be5e6bc0a5cd0b2e5d6d4f34f8d",
+      "reviewed_sha256": "0b6430da5f0a21977cf37043d7065a7b001ba3119527f9fb3acf75a2e6b3442e",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "6f0444ea6bc09b314cf833b149da40c89a39eea5f9e9c210e431466e407f5b12",
+      "reviewed_sha256": "990b443342f260a395a7371153d18f87649bc34984b3341155545aee443fe97d",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "10da72905268a5262a615c91162bfb69ed3cf813fb3b9c3d0527b5568f085606",
+      "reviewed_sha256": "c4b994d8aef63a4ac8cf29d50b1b7365d2816630111b6196f8dc4f7602cf7aee",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "5f55a5d46316072d15c113a6bc570c59417d9c9f9e09d3ea21298fa83b9e5606",
+      "reviewed_sha256": "7df42d25993df6928d6a6cb0be37a41f89f1e248172e4c10ced90ac353460330",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "87ac1c0fff13e773e3d7f05d997b6eb4030cd3aabbaa1af89c9793efc5a82444",
+      "reviewed_sha256": "76b5d97d23ac7941975962934c7aab647703dcbecea1a82b52e889027deeb1c1",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "59deea7246b75ccfb68e39ce9c9ec84fcda9645f3d0f4e6ea6f8f78c37919644",
+      "reviewed_sha256": "76110623d72ca997fe399d5d2d5daa180b5f23607131875999c71b1d83d4fa00",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/reading-comfort.js": {
+      "previous_sha256": "22ea45d88ee78edacaed3bd6bc914e4ec84b15c6984d9156a13f16df61bf02ca",
+      "reviewed_sha256": "37e94ff7dfaa646db73af5e17970dd4fe6d5221e318cd58d752301e447bea17d",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "e2baa92a4b0e35de28b615c33660affa8eb12343c6a8b58e76792df41ad2625f",
+      "reviewed_sha256": "9673465955ed9971c37bc24e3e6144e259eae054d33e52709b27171da0f4fa7f",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "235e176a4cbf6f26a012bce14d6aa05b83234a0d21cca375a179ed52887c3cd9",
+      "reviewed_sha256": "c3a68e24e3f6785c098309e031ca65644af2dcfb958f448c6ec79e65d378857e",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "79b06fc233ebb1447102826bbc907ce30c2548832048204a821e00f4b40a050f",
+      "reviewed_sha256": "b72ca3c1f188f13504048c68b8a752df2cb33d9aa394d6151262e10463caec6c",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "0c6d847fe740d5027e2c9c76d1b4e59e52aa799cd840ae1c798d9cc31de8ad06",
+      "reviewed_sha256": "1fe62f01ce8225d4f434dff3d727c265e359b60ccc3f6bbcad93abe957b16412",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "5e53636eb503bef54da620f112a4e6f4122d0dc54f7bd7559bf8d61ce9a0dd84",
+      "reviewed_sha256": "e1841418db1fe026e88dac48e7fd96338fdf1385de164461363ed23ad49e6899",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "71d4663278f099f7c038540df666ccf835eecebf0f7d93512b77a19315043945",
+      "reviewed_sha256": "c2bfc5c8df1f094eade8aab7f3ee43828130716d53cb83e7f116ac6f9833ef06",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "7140663f1b67c2e4b50e361f6fb95243d3889bda9c5eb2942952bb3964eea5a0",
+      "reviewed_sha256": "dd02866f9f6f14988f8cb45ee78a34d993f79425e7547b9951bee0aaf155e419",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "7ae3961c2adc0288afed47cf0a8088a2b1dcb16970825d26dac0202db6f2ceea",
+      "reviewed_sha256": "8d97275f04875e343f364c84f8c2e5a63efcdef8840613d8c0e4ff33609a3e39",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "e0559e59378e53926cf1b25f56bae6caa2e90f4f04d598a1e306bb5001afbbf2",
+      "reviewed_sha256": "7b4542ea182feead4cbff49cd62097e5ded57a5572650aa828e01b4627bf49b4",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "8da7a4e8cd8220d80a7cc5e0324a9bff9eef02ca6ee1a32275172acd1b4a5f2f",
+      "reviewed_sha256": "0f31427d672293f369608f3051434305fc8bed1263b7c34d217928dc46072af2",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "2445ece7de2d57df41aaf69f19c56aaa3eb1142ee918e11aeed884f9e23e9793",
+      "reviewed_sha256": "19d8b35e052c6df71c630c823b4fcb4c54db5e55e9d41d4aed7278d591de378e",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "02b5103f3d4efd72fecd002a28b388fa8aeddaf1922fc8dc9a6013d1692d7394",
+      "reviewed_sha256": "25502732e2e1d2bbac4b8e1435372bd1ed776b678728bfaccd3b36249efe263c",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "0e03c1930730408f5dd7169c71e0ee5c41d2434af6268cf36b3ba6c805771a92",
+      "reviewed_sha256": "c7bd68c97af2fa96f1ab9e2e911adf03e0fbc284948bdf0c3256286cfb1175a9",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "5e1996c0c88833d2fee5144898338e2c76f7f727ccc6eeed793d5e1e36792a0f",
+      "reviewed_sha256": "ecdfa62b52695515dd1771e85406c9d8b964b6eafe4246a522ee8591b6b96881",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "4837239d42dbf25b46cebf7e4bf0dc4b1485a4550bc00e2dd1bf28c83ec75727",
+      "reviewed_sha256": "c3537220895b3bcf7ab668858d4eeb2b64a0e67453958c029ee5f502a7f6ffd3",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "scripts/build-chapter-packs.cjs": {
+      "previous_sha256": "eaa87e3a9df27dbda48fe758a2338ff7b1450cd1da233ad41a85a01c1306cf4a",
+      "reviewed_sha256": "0cb01c10a655e493a4ccbd105fe21d95cc178144e5b7f92a109a3f01ef17e099",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "scripts/check-chapter-packs-perf.cjs": {
+      "previous_sha256": "770823eff139222434ce05e1ad67af73e598b427f63f37dccdfac48e96cd7c17",
+      "reviewed_sha256": "1f395205f1074e3901592b97ff29f9b940c387efce20172ab6e1293f28fd7341",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    },
+    "src/course/player.js": {
+      "previous_sha256": "fec4bd0f4578341801798d42351e76df0e5bc65dcbc8d94ca77971862787c572",
+      "reviewed_sha256": "85de9614f465baa66cce6e91b52943c9a97d346ef321f9470e72dc5967dee505",
+      "scope": "Wave 136: Deep-pack i18n-en-editions.js below 1,700 KB (-12.45 KiB), add 105-chapter Contents Drawer Probe jump & Markdown TOC export ([data-toc-probe]/[data-toc-copy]) + Chapter TTS paragraph rewind ([data-tts-act=prev]), add bilingual /about/ 15-minute guided trial runbook export ([data-about-copy]) + /start/ & /about/ Chinese workbench hydration, and add 132-episode Studio 2.0x speed (Shift+S reverse step & ?speed=2) + mobile companion Director Takeover toggle ([data-mob-takeover])."
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": [
+          [
+            "sched-ext-hugepages",
+            "当通用 CFS/EEVDF 配额调度在多 Chiplet 大内存机器上遭遇跨簇缓存失效时，进入 sched_ext BPF 专属队列与大页治理。"
+          ]
+        ]
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "sched-ext-hugepages",
+        "prereq": "先掌握 P0.1 Linux 进程与 CPU 配额、P0.2 虚拟内存与 OOM 账本，以及 P0.5 CPU 多级缓存与 NUMA 拓扑。",
+        "required": [
+          [
+            "cpu-cache-numa-cxl",
+            "理解多级缓存行与 NUMA 拓扑延迟后，深入四级页表 STLB 覆盖半径、2MiB/1GiB 预留大页与 Linux sched_ext 末级缓存亲和 BPF 调度。"
+          ],
+          [
+            "virtual-memory-oom",
+            "在标准 4KiB 按需缺页与 OOM 账本之上，治理透明大页（THP）同步内存规整引发的尾延迟尖峰。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cpo-ocs-liquid-power",
+        "prereq": "先掌握 C2.4 超节点互连与智算中心（NVLink 机柜背板、RoCE 胖树与液冷基础）。",
+        "required": [
+          [
+            "nvlink-rdma-fabric",
+            "掌握超节点铜缆背板、RoCEv2 胖树与基础液冷账本后，进一步拆解 1.6T CPO 硅光引擎、MEMS OCS 光电路交换与 120 kW 机柜同步功率脉冲治理。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": [
+          [
+            "serverless-wal-pageserver",
+            "对比共享无状态主从复制与新一代云原生“WAL 即数据库 + 多版本 Pageserver”存算分离架构及秒级克隆分支。"
+          ]
+        ]
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-wal-pageserver",
+        "prereq": "先掌握 C3.6 LSM-Tree 与列式存储引擎、C3.4 存储备份与时间点恢复（PITR），以及 C3.5 主从复制与故障切换。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解不可变分层归并存储结构后，拆解 Pageserver 基于 LSN 时间轴的 Image/Delta 多版本页物化引擎。"
+          ],
+          [
+            "storage-recovery",
+            "将传统全量备份加 WAL 时间点恢复演进为“日志即数据库”的无状态计算分离与 O(1) 秒级写时复制分支。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cilium-ebpf-cell-architecture",
+        "prereq": "先掌握 C4.5 Kubernetes 网络与 Service/CNI 机制，以及 C2.5 io_uring 与 eBPF 内核可编程数据面。",
+        "required": [
+          [
+            "k8s-networking",
+            "看清 Pod CNI 与 ClusterIP iptables 转发瓶颈后，升级至 Cilium eBPF connect() 原地翻译、Maglev 素数环与无 Sidecar 分层网格。"
+          ],
+          [
+            "io-uring-ebpf",
+            "将 eBPF 验证器、XDP 与套接字钩子原语落地到万级微服务负载均衡与 C(64,4) 混洗分片爆炸半径隔离。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": [
+          [
+            "cilium-ebpf-cell-architecture",
+            "跨可用区架构仍可能因控制面毒丸全局覆灭，延伸学习单元化密封架构（Cells）与组合数学混洗分片（Shuffle Sharding）。"
+          ]
+        ]
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": [
+          [
+            "mla-dualpipe-kv-pool",
+            "在跨机专家并行 All-to-All 通信瓶颈之上，引入 DualPipe 双向对称微批重叠与 MLA 低秩潜注意力协同加速。"
+          ]
+        ]
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mla-dualpipe-kv-pool",
+        "prereq": "先掌握 A1.9 FlashAttention 与 IO 复杂度、A3.8 MoE 专家路由，以及 A3.18 多租户推理网关与前缀亲和路由。",
+        "required": [
+          [
+            "flash-attention-io",
+            "在分块在线 Softmax IO 优化之上，用 MLA 低秩潜投影、矩阵吸收与解耦 RoPE 将长上下文 KV 显存再压缩 56.89 倍。"
+          ],
+          [
+            "llm-gateway-routing",
+            "将网关层前缀亲和路由下沉至跨机 RDMA 全局 DRAM/NVMe KV 记忆池，并用 DualPipe 双向流水掩盖 MoE 跨机通信。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "multimodal-computer-use-cascades",
+        "prereq": "先掌握 G13 多智能体窄契约与浏览器沙箱，以及 G7 智能体任务评估与独立产物验收。",
+        "required": [
+          [
+            "subagent-browser-harness",
+            "在单向分仓浏览器沙箱与宿主事实核验底座之上，构建无障碍树 Set-of-Mark 视觉锚定与 180 ms 界面静默防竞态屏障。"
+          ],
+          [
+            "agent-evaluation",
+            "将离线确定性评分器前移至运行时在线门禁，驱动高性价比的大小模型级联路由（省 71% 成本）与时间旅行轨迹回放。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "sched-ext-hugepages",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "cpo-ocs-liquid-power",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search",
+            "serverless-wal-pageserver"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "cilium-ebpf-cell-architecture",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing",
+            "mla-dualpipe-kv-pool"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness",
+            "multimodal-computer-use-cascades"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 105,
+    "reader_mastery_claims_added": 0
+  }
+}

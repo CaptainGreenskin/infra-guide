@@ -1,0 +1,3383 @@
+{
+  "reviewed_on": "2026-12-10",
+  "base_source_commit": "c8b635642dd90c8530b95405cfb910e23b793ff3",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE123_886_SECTION_NOTES_TOOLBAR_TRIGGERS_STUDIO_BEAT_RAIL_WCAG_AND_RUNTIME_BUDGET_2026-12-10.json": "302e460d1b6eb4adbdd8b7ed545256d635d58aa0d68006f20079625dec3c221d"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "ea9e5c974d946ff8a521551ba366628d446a4ed3c714170f9f1c9849be4b6c82",
+      "reviewed_sha256": "7e2a75e89d3345a00b67a9d08ce9276642544a9628faec59abb57a9a9c8ecc48",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "a638d6dff55c312a8672236b34958b6a68d6116cda84d2829265a95d4932b45a",
+      "reviewed_sha256": "ab400f6a59aa23c812a58f8e9917d510d4ffa7055030403788fd49ac3d905803",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "8055d792a630be7435550b6c1fd5318b243c0c42a508e683362e7f60051b9710",
+      "reviewed_sha256": "16116d645b6a5210b7c97e5103b1bc8af826d404dd769f138212ab2adad59530",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "926346281d3f1c1d1e9a8fe715d86940f9bb8fdc6218de47259eaf1488f482cf",
+      "reviewed_sha256": "ac5d91c451154717f7f29cb6007841bf69d239cf6f02007d83cbd69f3753129a",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "9a49c6ea22760e602fefff452a016e7fe87cdd40dd63a90603212eb52643e38f",
+      "reviewed_sha256": "afef30a3b4f00e50907a267c55ca56fbfcf469fc7e32de30365d522266ff8270",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "095a4ef9c5e4129a4ceac1373031f07bfd36b14171f5076344a8497012fae4bd",
+      "reviewed_sha256": "54131c4984b96964b6e17e8a22ba7a6d8435f68878e3358ce8d59c738f95de39",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "0b8997243a6ae825c9bb7ae63193bee435b6549a8b3993b3d980f67d7c3f089b",
+      "reviewed_sha256": "ebe33c3f93c3659df1cee023b4b3ee0c5681441c2a2645245c876af6e58cae9b",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "4b164c564c4a0b8bc6153e17851b0cb641b974f910258868f103c8c6d3982623",
+      "reviewed_sha256": "edf207de45d1ccb61ba474f0068c56e7ebb89de96b006630bec892d4d29afaa6",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "0ec8d97961d7ad8644b4bd40a5a4e9e72047cdd372542d509cfa420ee1ca765c",
+      "reviewed_sha256": "603e49712439ae0f1d60051dfa5b90554df2992c3c0598c36f21f5c8d66c1601",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "8b367cdec3f35b58b86891c407d72a98193dd7c4f201259fa84a31e9bdab5776",
+      "reviewed_sha256": "b22c28a3c5f9954c8c9780363434fdfe4a3a3ec3af25fa63cbdb9a53eccc5734",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "201f5172321b9d98b7f7f7e0d8fdc4c35ee1a8665fabb692df1b3c122cd96d6a",
+      "reviewed_sha256": "95755d42439a66910ea4b2742b76f9b1121f35f3bf4e96b94f788215fa5914ce",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "1a774b5a1de77f5110ea5c449ecdba7bcf7d622636637ad3316041a4dc03400d",
+      "reviewed_sha256": "25642c9dc1c8be93fbcde870f338c56ae6918e811249aacd9b5e46245e5da4bd",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "a9b7e443c32e4322f2e93fa9cd57e73a64bbccfc55e43e5ca150795018297ebc",
+      "reviewed_sha256": "78dbd61dce31c342ee458648fe3d6eab6c21ff75b86ff5b9edddf7b2bab24ce1",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "62c2367532cab6139c676703ce50f60c345a776fbf0e62a83ba830de10e3781d",
+      "reviewed_sha256": "5869fa8b212f8eae3c3315da9d2fc4940b23cbccfbcb4b0e02bdb6199a3d4f17",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "20e8f2630f0e6d496c2914f05073963a75c604992867ba9e8bdb4be6afb6ea41",
+      "reviewed_sha256": "071ba45a766239bd67010e7d57d22d4d1c8411768f39c309ef619c92d039a4f4",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "53196eb77074db3389bfb423e78eb3aa9f51b1710d51f6ee8feeb4298faf69c1",
+      "reviewed_sha256": "f04047c1eeb121adcd378242efa609ede6c63e6751f6954900ac05281a0d947e",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "4cdef44a092086ae95160c8a6332e1038737433879f447d250cbc1d3591420a8",
+      "reviewed_sha256": "8c7ca57b68d2d70abb1de584a568ac187278eabfa06a423ef0f5fe8ecc937f94",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "2f7cb2ff92dbf6ede18a555ccc8a6933740e4e242742e8c61fb20904edd0a657",
+      "reviewed_sha256": "12a05e5ae630e277452eb08c7fa59f2270d6ec6f9a2e182b5bcb0c78f5453d73",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/cilium-ebpf-cell-architecture/index.html": {
+      "previous_sha256": "39e441cfccebf85db0771489fdafd35d63fdbdda3e7c281cfd1444a6ca169d6c",
+      "reviewed_sha256": "c2ac736176611c92a18e759d25cfd4f6b23dd5188e93bcdade74f0342df9b331",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "fee4a1613dadbe4dc97afede24004061e22f1e23b0e9db383a0860fe772b74d8",
+      "reviewed_sha256": "0f29b7a94cb63c43f2ac5d2910a62f63c6f7de3485b44d93c7670c8fa435b0ee",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "0e80997a90f1c567e632cb750d96f10e55b2661d9fb5aaae23296d3af36a7db3",
+      "reviewed_sha256": "67c7d37448a94c281bbc96385604efb4c543cc3a307ab3704925956d1bbb8174",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "0b9f195023343edb627b6997423cda0c1cffb9e6c3a2ec6fdabe3e841ffe2e8c",
+      "reviewed_sha256": "2d75e1f7deacc01d396406456cfd25ff9716023bb32572b7923aaca37ee4e7c0",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "ca4d92568f08480d28ffa66b16771c1c574af88a37aa14ad2b403d8b9ac6b746",
+      "reviewed_sha256": "397330ee3962290b88928b443e7b2f821f7c1ca4cf06ac7a37473254cfb23fdd",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "5bac7015618c38ad9ec3ad040190911061d07742fc9917e4730af3e2321556a8",
+      "reviewed_sha256": "b089d38bc52bef8a64bdb84e5067ca6b7451dcdf64b79c28eb71d26a3a46d27d",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "256481db176055bb98698b7cd183fdfd5668e9d650caa45b165c163b58891df9",
+      "reviewed_sha256": "da573a2c30470b02a15a539bdc940a7a594d150b2214602f7b5b410f1546bf02",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "e973f852028156ddb4df57345f654b64ca1c29016931e758a84ae266fcb6ca49",
+      "reviewed_sha256": "4d56bed04d27722b8c1e3bbfc4d7ea360ce0b4d57e05b18a283f228611de89ca",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "90ba93e1a8bc163f0c748418ffc809043ebe5f256f41f0a1757e45295ec51e40",
+      "reviewed_sha256": "960fb34d26962e4f7339e5e4f2064fa27e53197a5139bb89b0c49f4270b3f5a2",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/cpo-ocs-liquid-power/index.html": {
+      "previous_sha256": "35ec962638f846eeb50ba6ae32cbb513800f1dc108bfa0db7715d81c8a03a677",
+      "reviewed_sha256": "3b957a790cb9572540c6e97210b26ab4acb172cfa8cb9dcf777d22aacf95ea63",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "bfdec676fb69f89d5645d70dcb55d3fbd5dd0591066285bd8739a4be1b5d2913",
+      "reviewed_sha256": "3609744397e7117bc2365a3ac231b87f6d1020e3f2b405b7f8066b12e46ddb71",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "284c7a7219ea17f0547e3ab4fb7023c08de82b6b4012086222124deda6613651",
+      "reviewed_sha256": "462b5e82519b1092685b72099af678386080b045a4698d678fff8230d19f7afc",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "807196c795d7dfcc6605787d02daa0a4e8bf224e0fd53cb17de63ca719609b93",
+      "reviewed_sha256": "4a0d4d6a47c997b4f0659dcfcec6309a1d2a7067338f231c13d990c0d561bdb3",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "f26fa523c031aba93366cff2fd2086ccea6f1fb85a1a27801463fe137d2e1c7c",
+      "reviewed_sha256": "3780796c0713badd436b57e98895aaf250db154497f662478c87468188c1326b",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "a3798ee8041f040475ecb91dc91cb5c954f8d50e1b15746938577c33b396b911",
+      "reviewed_sha256": "6a891e403c9adaaa2d43d983b1f808b0d284da30017ecf68e3afc2cdf7b74c11",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "aa630a5efaddaaabe7a676b438aea8a823641f4412669fcd3c9c5e1b19e29b0e",
+      "reviewed_sha256": "016ef006c5ef0e2b8fef24a684ba053ce68e2add76023245dc0a7001df85e46c",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "db529ba8d3158422b6148964be3f1f18c6a9d29e17082e6729a669f49ce6fd85",
+      "reviewed_sha256": "9cf03ec63eee9698aeb3ee98a4f3efd18b4d8a7a406ebb42194a2c523acb02c5",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "c1303f51e70fca00df49b945385e8b2d66f48dbae92798bd791aa5d0d8b1966b",
+      "reviewed_sha256": "1f756e16c7610b2194902a8e631105bad18027d9c7ced563961751b73d287b48",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "75daf3ee85977125dd4aa14339371e9b9c96ed0dcdffab44553726faaa5752a9",
+      "reviewed_sha256": "f3d3bd7904c29f6705691bbc65c9de26eacd343e677f9f64e6c2e9b4f963e526",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "b56071eff2ee5a1ece6ffad75f21d7c135726c62e632be09ffe6505882397982",
+      "reviewed_sha256": "24f415450ec94a29e914caf02f234dbc3992fc67c8ab0e7d0abbd49840d0c761",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "35a2b1e30124e830c89c446307d1f5dad3533c5f6bd1396ccf23046d50126b65",
+      "reviewed_sha256": "225aed011187c36788a3cad33672a899fb03f9e9da3d24933d9c1fc1b4f932bc",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "e11242e0d3fa69576216ab4026854648d93ae43c181cb353f620849a2203597d",
+      "reviewed_sha256": "434c51102b8ade75ad7360af859970968e1d10009d24f1e74aaa3594cc9b102a",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "27963710b4ee3ca72cd08b83c5807ec41165785201149d17a7dea480d968dacd",
+      "reviewed_sha256": "afd1ad4bc829bef1c61d779588d1812bf508a03ca287f84ea9cc5a1b075f0adf",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "4490a86e9474874c8287739d68b6daa8d00ee83d9c66ab07946fd29d90a41263",
+      "reviewed_sha256": "bee2beaca3fa74bca1b89ba7fbe0f8390504d1fe696a4abc370bf2c7c3b0db6c",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "9e048151ba8534b0e37d0249514f6a909e67907768409b5d4d3366cae3395f20",
+      "reviewed_sha256": "f6a86e07335cc035385c32169c65440bf9bc7f58002bb8741ddb4164f55954b2",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "9e480efdd711a4b016a685a7370dd5b7690c434904895c504081d5a610931b40",
+      "reviewed_sha256": "f2ba1f014a93273de7f046ae4a749974cfce3a01d4ea4f69b6010b7861f789ad",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "d90ac0f77f8ad50a8c50cbc54cb8187a0dbeb3b75e8b387820a6024d08013fba",
+      "reviewed_sha256": "c7f77b1cf1694848c5a2476d1a32756140d862da0c594d8ecb24bc0b5fd3b851",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "9332ce68f0f241afb9fbbe495ec8ee635ccb94f0f093d8ccdb9fd0d71270895f",
+      "reviewed_sha256": "d53e48508cb5d566bbd70f4a6626793e123c3d8feeaa756237157f77fd5fb136",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "ee6ab7b6669cc4571423d71bbacb3d71909b2cf692ba74183bd8cd6a31e6a146",
+      "reviewed_sha256": "60b42e1b69261fb93f3ff31ec87b83f97560741eb298d276341441e2bea2ed01",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "d13ebb430133fe0f7f6f4fc294373a30caeea8122e45d937b88e255c69d81621",
+      "reviewed_sha256": "3dddfedcfe0d5487c42762794a9c259a16b25d5283fd5e4afdc49f20b0864e3d",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "f1bb3363fbcdb9c151356e77c677af9a32cb501f67bce830a185a84e040634db",
+      "reviewed_sha256": "023e8624c594bdd9b7631a4c9cc1e1362a5643c80a8f530588e61005d57b4f21",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "faf2322c33790b4ab8ed545af465bace9801c85bd2c173579aee5e65a43072d5",
+      "reviewed_sha256": "48e3e428e967f4fdea041ef716473b2b226a6299532559109c95d745dfa0b59d",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "e795c36ac9f1364c74ad0e5c9d9d6910117d90a293c68977aaf39b1c9bad3578",
+      "reviewed_sha256": "173fd994c775e4df0c19a963c82d0bc470e4def7ecd6b435a96e91608e0d6aca",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "46ffd5e9b60b473d9f7a528a8f57d437286a53cc81ff89ec4b4aaf1de4ba4059",
+      "reviewed_sha256": "22bdee96ae120f83a5ed47dec319b19a204bc0ddfd45e54aa92b08077c6916b5",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "5e2e788aac29e8da4719d08972651b3b53580127f882e488664540572e967cd5",
+      "reviewed_sha256": "004012a422db8a471546e03df8d5ffc27f33d15f4f675dbf1719846b83059bb0",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "384f23ebdc23674f8024f88e8abf92ed0898cd07fa4de81df6aab5ec9dfe9950",
+      "reviewed_sha256": "442fe3197c7522331533382614d26c946f9ccb16e7e8dd1bd9df3fe11a2afc32",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "8de16e1e705ea2dcff9274842e89252ba1726e6c0bc55b88ea0b56ff0701a6ec",
+      "reviewed_sha256": "1fc0dea374ba976e27335f3ff5e80c0949de96b22d94128e7f59db5e896d2ac8",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "10934e0d6278b066e6917ffe8749708c6bd3b71e6600c27cf077bd88e0d262ad",
+      "reviewed_sha256": "f83a19fe02ef940e1da98009c58491cfa7c02662d258ed8ed008b86b43bc9092",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "121d3ad26d60e82cb8ce716649da9e2070b58d3b79117612917ef305a58f72ae",
+      "reviewed_sha256": "30c127b4370194eba350bc091287b4dc1eb68935f8342837ce0d5fcbb0c86a4c",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "39652bae6cb54102ccd4f749d6ece92f7b199230a3b90d59fb01762aae0b6d29",
+      "reviewed_sha256": "101037ad797a2e848d946da25280e4e634b2d0b06afd97602b8904c9f939cbd9",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "1b52f5928312b90d9f4016d6040661d8a384aa4dcc8e29c719fcc5d00feeadf7",
+      "reviewed_sha256": "ad81554fc1d4f2d0f1d02fcec5a1b8dd93e14a1285e8287f97b3d9bea0f0b11a",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "f5ac835561c3c8abbbe6baa12c729e3647b75001ac73bfc2f84a1701d309af56",
+      "reviewed_sha256": "b04a9d34921b729ccf47d30beb250d71ca9222f73aa7ac00f83b440a580a510f",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "4eb83f6d64168eeaf7eac865b609a98a0a836439d89cd27757f42c52f7396d9c",
+      "reviewed_sha256": "23a6dfd2e1c82a3cd0415131c49a634addcabfab3b97b90ccc69f13b26cc0412",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/mla-dualpipe-kv-pool/index.html": {
+      "previous_sha256": "4b0047bb0a4b8e0a463ae65f67e0b066fdc02422309e3460710c8de97c7d75ec",
+      "reviewed_sha256": "4d35deec4399623cf44ebb4087bf3407a362d57299ba2f7e1c940e5fbb246ac9",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "32a4c457cc4cb453c9e810684da3002bd019c268ae00acd884f4466639fcefe1",
+      "reviewed_sha256": "4f2b740dafdf48300484505ca0ef1bb889927adcc77ae331782df620d9653c70",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "e8f3b3520d6e8d94cea3c37beaa465c148d5b1e1cee407d0793116fb50241df4",
+      "reviewed_sha256": "cb875222742e9edcd9632e6fc2b31e6dd01daca3184da4310a20bb6a18455f28",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/multimodal-computer-use-cascades/index.html": {
+      "previous_sha256": "a0122b17e2e035d8a973d93e9e540589b436e1c7c1d1e4479e96851002e73522",
+      "reviewed_sha256": "fe1e38d054a3e53b9dd15ac755aca3a592db88b1a77cf59451a48c9578e2cae9",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "10917fdf8cdac0539f9a21e48a4ddaa32adce3481bd062ce1a170f9b46eb2656",
+      "reviewed_sha256": "85da1e562a15fc4285bb60b05c33f1db2c35cb8ff79a17039af250446b8c3b24",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "e0ec44d0eaa673ce600300b0cc2bc344e0b1d8e2b2f14d15f5c4bc7494cb5cab",
+      "reviewed_sha256": "404b989faa0f88a10cfaf10db70fcc1080b0174b687c2ff631cf54185f3f67d4",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "d31fc642cbec1495fab13d3799c3a7c1fa17276e83ed290062ff2350f820ce12",
+      "reviewed_sha256": "899d32795ffe2e9a736e88b2dacdabd2768bc8f90f22ee1b432aaafaa93deff8",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "dcbd4aaf07fdb7a3e2039edba322a17c42aa6592faedca0f5e11d5d7ce9a2c01",
+      "reviewed_sha256": "e3b275c2d55fe25cddb94f9a09e3a35a183d960101fb57d05119e3e0c0e03658",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "6eee18bb054bccaa760e9fdff33fa5bf7e30d3e81b89492c8c62b824468cb08b",
+      "reviewed_sha256": "306ce3560185272e1d36d680e4760a8c9ff2dc95560e31ba82d22875f233d678",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "f3fc1f35931e5bdb254eb89bda5eede9d1faa2a11fec856495d0d18251b4febe",
+      "reviewed_sha256": "5ec9be1942834d23e1eb6db2c8d998e2ab72a83697a1e37e814d4e75aad03b91",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "73287f8145cf5d6c476a2e94d51ee341e41549afcb5814a9277eaee325e78899",
+      "reviewed_sha256": "917ee24707d9cc4ae99cfa679b3da96f6340b6a056e66d1745191e37534c3c92",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "2f80c00ec492960851d5d48882dba7fab48729bbc8a36e456c44253bdbeae576",
+      "reviewed_sha256": "51da645f366e41ae41e75daf1e75d3b66b1b5a5614459d12a89270de6a07d0b5",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "c2bec4a9a2bb2692d42c62f670efe1bffeec3aadb881ff90961bf98b0448fb39",
+      "reviewed_sha256": "6b017b2f79881397a46575dc113b6fb570de835a41229822f0a6be06df8ea726",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "70daa6c5526387387fa6a5b9a33cce2a5314751bcf71fe4bd70e3883a1318a2a",
+      "reviewed_sha256": "e934a87e7479880aad4f78f3bc3c2bbf287c6040d52f5100bd2e91205df2b89c",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "99a0c641df23d04e9cd56767cb5d173ad58743ac52f3f28496f3b920d5e4d81c",
+      "reviewed_sha256": "dc4d0388cca03f59cae273d923932c6140c9ac7fe62021193e020e84294ea74c",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "1ec5a9c6dfbabec5abbec089d629f83894bd7455dbc5b74fa4a366b92827acd6",
+      "reviewed_sha256": "aab8f7f99eb2724962d413c2f07f35b804d43b9e7148bfe4b5e31fd02fa6243f",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "404da7e044c8d6e388ee3c51bcf7c3ddad850a225e124350b9f99335fbaf4177",
+      "reviewed_sha256": "90ac366d6e65392bd90b35a6a3e6a1cc0fbf8d934af541b88bac9fd653c41231",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "4f28f417c9bfae5e90c439b4d81f62f1d90923a66d2542d2e451d12c5619e888",
+      "reviewed_sha256": "8e13dfd377dd49d8a515fb41d1c3ce2fa605683cccd9f7e505b574267e3b2354",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "cda9c0c0fb5537411163dbea9d9f33bd7ffa39cfaa86a231b6ce3c2d25688e51",
+      "reviewed_sha256": "a5cad19f20d87120c37a5e22254d7d6dada806753cf4c92ead9d8b4cd0d48bd7",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "e80cc221f11181a06279d99692048ca37c0216ba5a03c5c8769a6a143c6c26a7",
+      "reviewed_sha256": "40e8bd4794a2651dff55a1042f56144b450a00e7b903dce41b5b3deb12ebab63",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "8acdd8e030251dce406e55d5ac59869398acf9353c13b5ee95dff819676b2ee1",
+      "reviewed_sha256": "ef3b3ee5a7d6945720fb8ee18b727e817a1d031da7ec6ac3eb103adebbff871a",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/sched-ext-hugepages/index.html": {
+      "previous_sha256": "0bdb6d32118d2d28ba5c9a01a49a55104aa6e8396c77cd78ac482bb720468bf7",
+      "reviewed_sha256": "1a0012d332ec62493e922906e3f44a9e570db7434f44c3d502c9b4613f3992e6",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "baee9493ed3bafb5c3539f70f1b38d1cf05d7ac28ed3b747267a928448d8322c",
+      "reviewed_sha256": "247822168b39dac5a2e75545158bbfc53066367b6c025a4a756df00fd5dd542d",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "5edec9047be33123d79020e39999ee45b8baf3f35313445bfffdeff5da973422",
+      "reviewed_sha256": "870726e0cbaba19122b614260d9373a4b67f17b4a71ca2728b39c6ae031f1f26",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/serverless-wal-pageserver/index.html": {
+      "previous_sha256": "a002ddc17138eb72defb5730e87fe1d161f5806203deac52792bc585ee5772f2",
+      "reviewed_sha256": "fd1e44eb1f1703c7d04c7610a9cf91bcd933a3db03d3d5dae67b56d7fb4a926f",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "91e0490feb7b4d1020dd97abea876f85374cac80e33777032c0c7a10531d044b",
+      "reviewed_sha256": "4099aa096d55dcaaa72a6921ec09083ddcd995003004c8f7bccd75f4f333e214",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "b52ac201a0d04780d7cff61085702ab9856121e680d410599327eaa9fee68aa8",
+      "reviewed_sha256": "1f798f07a2cb506c60d44ce2fb649a179c8544c8a41b9c34f0a57f850638e124",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "8ffb8f6e6c27490f8946128d8ed8560e1248f424b8b40a6fe1eb8894ada52062",
+      "reviewed_sha256": "705f2fa599f9270fbb324e8d21d834d0dc31d2a2ada34dad4929178fcdc87152",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "eb909f21884052062e2559659db7fe83b4b032cf418678c0bf6c0061d223af13",
+      "reviewed_sha256": "e6255d1092dfdc99950d3618b162e910053249b42aa8d54065ba7c3cec4d5542",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "6aa7c8570d70f540ca32d978e09f19aaca62cae7b32af7843978f9aba67a45f7",
+      "reviewed_sha256": "85b35febaa2a66fa71da99135574431f53816cc59376727350705f872c25d419",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "678e9f1ebe3149731093c5244f9633bff9fc2e0dd441c1e3c91a6884054d7423",
+      "reviewed_sha256": "1c26fed7e2204e86feb1f3e661f7f86174a5ff04d22eb15ab3a4b7c4e0ca2672",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "9ed8c109b55555e9f2ffd2c344e1eacf896804a4addd4656934dd237cb4d7745",
+      "reviewed_sha256": "2a551d3251a9672c00a2280e025eae1426fbf079df73550c19cdd59499a4beeb",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "f2373cde58068b998034fffae3d34f9459dfef50c30f9b52cd2a12f979fce8a5",
+      "reviewed_sha256": "8b8cbd5182ebf74b06827d002c9a902579e5ca97f00a5d3553ac6ac9717bb400",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "a122ff0c0fe11ce75921de8bcb0aa9b51d4b0aa6de044aca6f6e8b81237c6b43",
+      "reviewed_sha256": "65549818775d0edfe5f1358546605d5a3f7d42bc19e5a9f4949dc1caafffda83",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "5ebc1520179991ad30f413d3167cff54927e5038b1262e3a3941e350c7b4c27d",
+      "reviewed_sha256": "8a7a24b73242022abbba7b1bf16c98170e9b39707568d77d95e7f82a6d331790",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "c65ca4caea15e37c7257783cf826710e074e65efb19d1b034600a087d4d0a934",
+      "reviewed_sha256": "53aa1d5786cc624850e052d98339e7ce354f5ae8f5029e440210c4fbfd695047",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "53d2c273dd486e96e54f676c2c18f0bf5b728bb4f452a57368da26dbf234a3f5",
+      "reviewed_sha256": "f40bc9021b519964e246efb4a682a3112f2fc2c4eeb6d0d80aa6ce9cdd4b091f",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "b1989643455c3ae82aecd14ae6c069094940c9b7829c2ca52eac96641653b788",
+      "reviewed_sha256": "da4e8a958aa007e992d3a61644b148f95948c6a23ea147c9d3a9f0a8c5ed112e",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "d7dce35c08b97ac50040f5f514fc731bef009e83eb5ec4f5984c12273535197a",
+      "reviewed_sha256": "0150479e5ebdf2107232f24d7f4dc9bf8fd8191afe51ed0964217665ad4a1243",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "4f01c1162515ac8601cf13f1e59480efe149ff4e943e1d2719a134bd43d47426",
+      "reviewed_sha256": "936f382201fd99187be5b8e650ba1024242b25d337f9fd5cb36796abff393ed1",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "e874d570e074470ddb7932fdfc11a9a48ff4690b81883f33436c50aa9d9ada3c",
+      "reviewed_sha256": "4d1e69e05cde508d312134596e1386aa8b6cee9140269ecb527f5ac58903ac89",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "6d7502595c99c8387ddf178a41f0f68de566494ade3623c317a7b2856141d675",
+      "reviewed_sha256": "fcfb82287de1ce2749639a59d9207f7931efdce8061cb0f418fb3810b397ac7f",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "7751fc60bd451233e5172e80a14d6efc925e9f63be42745ef2c872472c65c4d7",
+      "reviewed_sha256": "be00dcff3f3888475a79a50d5455443f55fe4b0ae8420bd58736e90fddf14039",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "89b67a577b20faa4b421fa61ba865c2bdc4c1ab934250a7b8a7bb0385a049948",
+      "reviewed_sha256": "e0a72da5358e39a5cdd162591eb88ce8acc5ad41f97bbbeea4eed01c15ccbd3f",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "bf9144f7666dc404ad9d77760a5106cba9f289ddb62af5ae7d8af5a4f005803c",
+      "reviewed_sha256": "7035dbbaf7f98c4c6aceb844cb1723a41753857be7fe3c20f16d05c45279cebd",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/chapter-calculators.js": {
+      "previous_sha256": "32025541d4b50cb60a3ab5dbd208861c52715ab40de2348bc70fc4d8cf370822",
+      "reviewed_sha256": "b0c9510e723de613c3e39255cb23462c2b7dcb2856f758066be0a8d94ac1ddf7",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/collection-workbench.js": {
+      "previous_sha256": "27a97a4fdb53c34cad3d4dff979151180d146548aad9e38a233248577b6bda8f",
+      "reviewed_sha256": "93b9ba1a27380a7bae70a58c863a39e8475e62b164a8d6ea7790bfb5848ab41d",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/courses/player.js": {
+      "previous_sha256": "a1a1513b639ec0e39230fe526fb89a7c25ea43fb92b159074d584493f6c1b468",
+      "reviewed_sha256": "e1695ae35dad2f61f7c1fc4ee178567d129c6d88477c4376842366a7f87fae17",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/i18n-en-ui.js": {
+      "previous_sha256": "82047486e01718b9cd69660973eb9785d6ffd889066ea0f22c427f1f7f4eac0d",
+      "reviewed_sha256": "0565bc5e88d037c18e79ac2e3b02a631c9a77dbe3cb85787a64718792adece60",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/index.html": {
+      "previous_sha256": "4ae76e598f1c90e0bfd00785b8e6c8fe6c1fb508300067702d0fc32372eb87bd",
+      "reviewed_sha256": "3b02808463d840c1b49c946001e0043e419d747962316112fc0de4b53c86b764",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "4fa34845634685edd58bcd2eea16798aabbf45af875718c6b39ebb305cd44adf",
+      "reviewed_sha256": "a9f7998a36a0cd697574fcf96c1bdfd30a23a5a92e43fdc6f7a6d8f0f1bc8821",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "74fe45e8bf1b1fb280800fd61b422a5c8bedc9b5e56dc86765e2657bc24f22da",
+      "reviewed_sha256": "6b260e74fa5fbeba3996264698674dbdcab27627a76545d8c11c9f18738d6d42",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "e24aa0cd4227e268de203b5830bd83f0d1975b0ad8bc2d292d9ea4268254ffe5",
+      "reviewed_sha256": "8ae78e04ccd43277d0d8f8742a317cad2cb5ecaf3fe26bbba30641806767e770",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "f110825aca69e64f3fdec7db959d8ee9f5ba2db4f12687161978d11e35b10b43",
+      "reviewed_sha256": "48c53a847e4165b71094c4721aee0027030026bc5d05b4649757c7b837c10ac1",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "fb1799d6b7246521e768187cce0f1594a43aee7fe51f64daf50cac6ebd7f4f78",
+      "reviewed_sha256": "55e7d97c89cb8e51d4c200aacefca253e4b01c780a64e0a511a297a0fe847ede",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "446f1772b063186e4d43f552abaef193293718c846438fce16454abfd1c7f57d",
+      "reviewed_sha256": "8e47d25d2ca16dcf8cd65df2071c50fcb6762262f10362d3be0bd38771961d7d",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "7c0790b55f486e9cbd33c197685442d3cc3a0456958263d5a90ea51976c60750",
+      "reviewed_sha256": "b3374435da7b091a6383eaf3ab2ddfab3676fa2064f086184ac207b81a1a9104",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "99ab4e855c7fdc6bf47364abd1597737357165c4a6cec91f2e6c6a86e5ac9f91",
+      "reviewed_sha256": "d0998637a5473c0c037b2a726856928063ba2f7a326eb00278127a8421c9404c",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "a66f02a114048b7df0e01f648b557b8c6c6084557e3b4a582124a603d6fbbfdb",
+      "reviewed_sha256": "69669c759dd526570d614e77ab39e52cecd4abf4097fe3e8ef3b944994a10e85",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "144489425d75b08ebd90c71b13a6465e42892ad8de7dea75da560e9d2866e0de",
+      "reviewed_sha256": "6667322ca1f9c5c4d21e5e2069739a38c6a60de792431741b9b7a4a5f69687f9",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "f080fa210cf2d103baeb0c5b482f37124010a8c78487e4322e4c5c518d26bc7a",
+      "reviewed_sha256": "22f4fe8e943184710df1efebd351c47906d93ef40fce148e850215774cbc1671",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "6bfe277d6f9f1a7ebb44f214014f97c32c101e1b02549fbdac6323c488e28799",
+      "reviewed_sha256": "c1a7514b23d081867dcd08ed0d255fa057ee3e830930a5e3461196a4dab72e25",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "97c4b7acf547027cea7edeef537443cb5afbc105019b5eee9ecb285ca5554dfd",
+      "reviewed_sha256": "8fdde59811582e13720361297206ff350c0910eb244203b66816988d314e7268",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "2b0ac29133fca06716c7f4df6ec950a5491f11b13971f711336c142544cce6ed",
+      "reviewed_sha256": "da3f26773556ea737419fb11681114ff5152bec6b4963ef25ad48ba4e256dd8e",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "81282c311b2fd7b6ba46e0b27dbd96af3662e8db118f5a8be2b2c8d8ff2118c0",
+      "reviewed_sha256": "67384dc76afeefe58afa814ccf2bbd67856aa1046b4acfdb6a886ea2fbbad2f6",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "a0666a7da1ea5fb7cb610f408c80e15856e56457afe8abcbadacbef034ad2f34",
+      "reviewed_sha256": "8bc57c4de6eb6545f531d17bd6f47bc6214a56758709592732a38e2761df63bb",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "5b36194b0c5b1867b05d2c2d1e97799f2cacf00ed8dfa8e03f1acb3fe81cb97b",
+      "reviewed_sha256": "e2950de277c7fdd0fe482b74b6be5f0d7f8db1a0c162478906f001ca8eb729eb",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "ccb91685a53b7fe0ac6d1e6b40c0e151e2b53f3c375beb503543c2f139ab8d28",
+      "reviewed_sha256": "a4c77c59c11403e90abba4ca01b107fe375bcb4390ecd5fbfa6c60df5adb82b9",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "608edf62448886c73f2332591a53773a8f287635aadd1deed6690840e41c475f",
+      "reviewed_sha256": "014f7428c079ac3df2815090799659746d8b0dab6ef856acee84636b9ca42383",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "9d6d08bb79b431003de25e86f02fc44d15827ef9e9b1552a49bd095e13e30b1d",
+      "reviewed_sha256": "cfae6e3de7a44f542c4f017e471a20cc0344052316ad09f0ba554d21888d2c11",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "18f1447c1e6b6009d6c1e72b9f4f5ff978ddf956d0605d9e3ac0f154279d7582",
+      "reviewed_sha256": "58ec8ed007c053ae9b498692cebb19ea49d720c9117edbedf27829a5203eadf5",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "9c779eb141cc6a8ffed1b917474bddfe9fd483e54710271699798beb93de6161",
+      "reviewed_sha256": "9f68d6cfa87d66005bf5ec00a13416513108633a713d57ad4ab5b6148f36cf4b",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "9e778b42901ec3dbed0ac2d2d4a46d46b56bd1e2ba1bfccdf4f75d6ca1c08e83",
+      "reviewed_sha256": "86e15ea34ab58a34a51bc1fc26585c6fcf7fec34bbf7066277424a9c3248075d",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "1bbc762093e89f44aa5c18f192ed97e9aee87c4a946bed0aaf625a7dbbc31d8e",
+      "reviewed_sha256": "b74a9ca89060d707337d09f0fcb88a136c7d36a887225babf00c68862ecca92c",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "05229c6c59bd1f27bf23f705463874211d0f79c9912738d2d181c7a62ae6b19d",
+      "reviewed_sha256": "6d0e0f5b479537149c6da2479ecbd0c94f48a025105826107d26f2905531cfb4",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "905c94842ed86b6c51bd098ee218068af5472fea4834c94f08b9fd3224791150",
+      "reviewed_sha256": "6e195be50b64d832844da5d0a19462a686a13d48940e9a1ada534f8e869fe3fb",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "ae910ec07e4b18f3a546c54dd2e5871efd4aff0217ce16a5136912cee1f48b13",
+      "reviewed_sha256": "07287f1686bec9a51b2025e4d28bd57d9298832918a201e087d7b609f51325d6",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "afe5af89009cafc1bdaa6932b7437c83537709e24917a4e0d0ccc37051aa6e0a",
+      "reviewed_sha256": "4e54c786998d656f8d54d31899f6bf9e9cc4c661775b1dc550cc14abdee14c25",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "f1802ef790088d21a8142408e4a3469a33bd80c5dd6488b39bbc507e4fd13ef7",
+      "reviewed_sha256": "e829aed5a4b1f2c0a0c0bc6e1dd669f03c8c0597712cf429d2c8ea831580c4a3",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "9d09652b0145ebace6fa137652f1c3711d36b6649b5824505cf03927fb78e9eb",
+      "reviewed_sha256": "c66cbc5ebdf428a1792e9e04ea42086081aa56695d881f56a8fb6c00080cd484",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "e9f8c792881195343d3cb13db0a465bf18ebc4c42f9234b9a18b5561eae8574c",
+      "reviewed_sha256": "2feb87c3b9e8eeddeda44209201750d671cea8a6238b3aed326690a734bb9418",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "47f8163b41f9cd9ae8d161726e5aae75dd036e8b9b22845bb9d4a5549e47b7f4",
+      "reviewed_sha256": "cef244b03ca474d2611283ad4d5966c33c8d1d1001069a29eb6627475948ad42",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "63a00e368733a190023490ae37222c008ad183f42e887cae98e0209e4be25cd5",
+      "reviewed_sha256": "04f39da2190386144c6ce726aae27c9921fe9b0eb36b96c29de8c890910b14ba",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "e1ad477695fe48c50ceeb1dbede6d980e606c2ff63d1b0fec6701a7836b1a8fa",
+      "reviewed_sha256": "eca32fb8c7accde4274ee8717faf64fbf52827bbdcdac2a54461bca70ec2a059",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "50abb0d4be5003c37e4f201ad22a65991b3c755a25073aeb8117468b487b5718",
+      "reviewed_sha256": "07a2e83e084ec68c580f3736e8f0ce65a66c29e507c161dbde938e06e0915478",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "71874950f82c61f6b0433418ff283505147ec1afedfc24dca98b2b4a453bfc40",
+      "reviewed_sha256": "a4e12f669e63f2a455bbb18c2c1bf42f18c87825d9c73a63b8361545d4a64188",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "739869fa37c5ec0471fcbe1d588486ea28d2037cf6b223c3eee68e14119a7aa9",
+      "reviewed_sha256": "08a97d68fa7de2051c95d73342308be96a65bea38db30bbfe921046021f0174c",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "0e1cd972218fc498ab4b653c5350d56ebbe6d92aebeb39a6eddd22bd80620f0d",
+      "reviewed_sha256": "991c335c4ccd99933f61eba99f49d0c277f68056fcdfd2701cd77f5f696bdcdd",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "7820cc1de7bea97dc331178bb6524a6c79f52474b03ed89e2962031b7daf40ad",
+      "reviewed_sha256": "1e44fdd7bc51979d29ccbda2ce263f1e8876bfa05ca63357010a8b6caa5fd858",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "188e477fab30711e38202555e712e070ebb61f264abf748c5037508ec094a0b6",
+      "reviewed_sha256": "1c60bdf320149d5a19d34cac4f753e8138c0ca482f8c385eb55572d78395cc0f",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "0ea4a87f0cbbcd9a45bcd2d6d551e86cc7c4c5d62678dcd3964150aceffc6bdf",
+      "reviewed_sha256": "cf6a715dea21c4df97a022436d6e8fd4bcc82f85391391855759a87a52923fb4",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "278ac783e8b4667fbeed345192464ba81929113df5b415cb83a17f35f17aa94d",
+      "reviewed_sha256": "07d640c84ba8e77ebd29661a1ff1678a24c9037ae8dc5a4c870e3e6aca98d90f",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "5310f02b56bd4ce60c0f8e76500ba893540ebbc1386ffb46bc0ba156a99cd2f2",
+      "reviewed_sha256": "79286fe575a5bad10b233478d0ed7a1c804015c3b997c0c4db00d6d18f7cc8fd",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "scripts/article-reader/build.cjs": {
+      "previous_sha256": "43490c88fadbe7baf1efee38e8c09ce8561da596cb106cb385a95004f5362e35",
+      "reviewed_sha256": "057737755e482fbe0226bae9f690ceac02499a69600827bdc2c283e03bec27cb",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "scripts/build-chapter-packs.cjs": {
+      "previous_sha256": "329e5f11cda6fd64c691469384c50f0526d7517da69a88234ded35c4c45130da",
+      "reviewed_sha256": "f914a82d21dc3b92c14a0e72a63168eda4c1a13d8427313ee6e3c8c3eb83df05",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "scripts/check-chapter-packs-perf.cjs": {
+      "previous_sha256": "f6ecb10e9a7162a101663b8bb396243c07ab9773793d7f530da26114452dc81b",
+      "reviewed_sha256": "7de5ccbda38af894d808f8e41b1c2e98197efce7bbf33c9047a75fc51c2461a7",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    },
+    "src/course/player.js": {
+      "previous_sha256": "a1a1513b639ec0e39230fe526fb89a7c25ea43fb92b159074d584493f6c1b468",
+      "reviewed_sha256": "e1695ae35dad2f61f7c1fc4ee178567d129c6d88477c4376842366a7f87fae17",
+      "scope": "Wave 124: 105-chapter Core Mental-Model Analogy Note/Copy & Architecture Diagram Guide Note/SVG-Lightbox Zoom controls, interactive Reader Shortcuts click-to-run actions, 132-episode Studio Self-Check Q&A Note/Copy + #step-nav WCAG roving navigation, and -21.3 KiB critical-path reader-runtime/initialReaderJS lossless tabular slimming."
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": [
+          [
+            "sched-ext-hugepages",
+            "当通用 CFS/EEVDF 配额调度在多 Chiplet 大内存机器上遭遇跨簇缓存失效时，进入 sched_ext BPF 专属队列与大页治理。"
+          ]
+        ]
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "sched-ext-hugepages",
+        "prereq": "先掌握 P0.1 Linux 进程与 CPU 配额、P0.2 虚拟内存与 OOM 账本，以及 P0.5 CPU 多级缓存与 NUMA 拓扑。",
+        "required": [
+          [
+            "cpu-cache-numa-cxl",
+            "理解多级缓存行与 NUMA 拓扑延迟后，深入四级页表 STLB 覆盖半径、2MiB/1GiB 预留大页与 Linux sched_ext 末级缓存亲和 BPF 调度。"
+          ],
+          [
+            "virtual-memory-oom",
+            "在标准 4KiB 按需缺页与 OOM 账本之上，治理透明大页（THP）同步内存规整引发的尾延迟尖峰。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cpo-ocs-liquid-power",
+        "prereq": "先掌握 C2.4 超节点互连与智算中心（NVLink 机柜背板、RoCE 胖树与液冷基础）。",
+        "required": [
+          [
+            "nvlink-rdma-fabric",
+            "掌握超节点铜缆背板、RoCEv2 胖树与基础液冷账本后，进一步拆解 1.6T CPO 硅光引擎、MEMS OCS 光电路交换与 120 kW 机柜同步功率脉冲治理。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": [
+          [
+            "serverless-wal-pageserver",
+            "对比共享无状态主从复制与新一代云原生“WAL 即数据库 + 多版本 Pageserver”存算分离架构及秒级克隆分支。"
+          ]
+        ]
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-wal-pageserver",
+        "prereq": "先掌握 C3.6 LSM-Tree 与列式存储引擎、C3.4 存储备份与时间点恢复（PITR），以及 C3.5 主从复制与故障切换。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解不可变分层归并存储结构后，拆解 Pageserver 基于 LSN 时间轴的 Image/Delta 多版本页物化引擎。"
+          ],
+          [
+            "storage-recovery",
+            "将传统全量备份加 WAL 时间点恢复演进为“日志即数据库”的无状态计算分离与 O(1) 秒级写时复制分支。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cilium-ebpf-cell-architecture",
+        "prereq": "先掌握 C4.5 Kubernetes 网络与 Service/CNI 机制，以及 C2.5 io_uring 与 eBPF 内核可编程数据面。",
+        "required": [
+          [
+            "k8s-networking",
+            "看清 Pod CNI 与 ClusterIP iptables 转发瓶颈后，升级至 Cilium eBPF connect() 原地翻译、Maglev 素数环与无 Sidecar 分层网格。"
+          ],
+          [
+            "io-uring-ebpf",
+            "将 eBPF 验证器、XDP 与套接字钩子原语落地到万级微服务负载均衡与 C(64,4) 混洗分片爆炸半径隔离。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": [
+          [
+            "cilium-ebpf-cell-architecture",
+            "跨可用区架构仍可能因控制面毒丸全局覆灭，延伸学习单元化密封架构（Cells）与组合数学混洗分片（Shuffle Sharding）。"
+          ]
+        ]
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": [
+          [
+            "mla-dualpipe-kv-pool",
+            "在跨机专家并行 All-to-All 通信瓶颈之上，引入 DualPipe 双向对称微批重叠与 MLA 低秩潜注意力协同加速。"
+          ]
+        ]
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mla-dualpipe-kv-pool",
+        "prereq": "先掌握 A1.9 FlashAttention 与 IO 复杂度、A3.8 MoE 专家路由，以及 A3.18 多租户推理网关与前缀亲和路由。",
+        "required": [
+          [
+            "flash-attention-io",
+            "在分块在线 Softmax IO 优化之上，用 MLA 低秩潜投影、矩阵吸收与解耦 RoPE 将长上下文 KV 显存再压缩 56.89 倍。"
+          ],
+          [
+            "llm-gateway-routing",
+            "将网关层前缀亲和路由下沉至跨机 RDMA 全局 DRAM/NVMe KV 记忆池，并用 DualPipe 双向流水掩盖 MoE 跨机通信。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "multimodal-computer-use-cascades",
+        "prereq": "先掌握 G13 多智能体窄契约与浏览器沙箱，以及 G7 智能体任务评估与独立产物验收。",
+        "required": [
+          [
+            "subagent-browser-harness",
+            "在单向分仓浏览器沙箱与宿主事实核验底座之上，构建无障碍树 Set-of-Mark 视觉锚定与 180 ms 界面静默防竞态屏障。"
+          ],
+          [
+            "agent-evaluation",
+            "将离线确定性评分器前移至运行时在线门禁，驱动高性价比的大小模型级联路由（省 71% 成本）与时间旅行轨迹回放。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "sched-ext-hugepages",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "cpo-ocs-liquid-power",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search",
+            "serverless-wal-pageserver"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "cilium-ebpf-cell-architecture",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing",
+            "mla-dualpipe-kv-pool"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness",
+            "multimodal-computer-use-cascades"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 105,
+    "reader_mastery_claims_added": 0
+  }
+}

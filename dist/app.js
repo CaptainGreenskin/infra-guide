@@ -243,7 +243,7 @@ $('#search-input').addEventListener('keydown',e=>{
   if(!focusLocalSearchResult(href)){location.assign(href);$('#search-dialog').close();}
  }
 });
-document.addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();if($('#search-dialog').open)$('#search-dialog').close();else startSearch()}});
+document.addEventListener('keydown',e=>{const q=(e.metaKey||e.ctrlKey)&&e.key?.toLowerCase()==='k';if(!e.altKey&&(q||e.key==='/'&&!$('#search-dialog').open&&!e.target?.closest?.('input,textarea,select,[contenteditable]')&&!$('dialog[open]'))){e.preventDefault();if($('#search-dialog').open)$('#search-dialog').close();else startSearch()}});
 function applyTheme(dark){const en=typeof getInfraLang==='function'&&getInfraLang()==='en';document.documentElement.classList.toggle('dark',dark);$('#theme').setAttribute('aria-label',dark?(en?'Switch to light mode':'切换浅色模式'):(en?'Switch to dark mode':'切换深色模式'))}
 applyTheme(readStore('cloudinfra-dark',false)===true);$('#theme').onclick=()=>{const dark=!document.documentElement.classList.contains('dark');applyTheme(dark);writeStore('cloudinfra-dark',dark)};
 $('#mobile-menu').onclick=()=>{const open=$('.top-nav').classList.toggle('mobile-open');$('#mobile-menu').setAttribute('aria-expanded',open)};

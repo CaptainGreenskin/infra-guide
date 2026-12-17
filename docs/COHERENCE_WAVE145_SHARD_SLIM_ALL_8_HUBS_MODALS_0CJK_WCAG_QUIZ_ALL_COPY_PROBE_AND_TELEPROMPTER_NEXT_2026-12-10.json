@@ -1,0 +1,3368 @@
+{
+  "reviewed_on": "2026-12-10",
+  "base_source_commit": "c8b635642dd90c8530b95405cfb910e23b793ff3",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE144_SUB_120K_RUNTIME_HUB_STUDIO_0CJK_WCAG_MASTERY_DONE_NEXT_AND_STUDIO_MOBILE_NEXT_2026-12-10.json": "da0414b5ceab8f16bd6e199cd59408b0461d96a1bfe7af51312af6b0b03dfe62"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "0e21034e48768a5c22bc92802973c86a9fcdd8dd854cae37c7d88328a033bd19",
+      "reviewed_sha256": "6135b1ad1e3655a8960352663c4c8a402252e22480047396c259ef826fc661f8",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "f8e3e57858d7d5c3ae82b80487947500fa760fa0d9ab479dc087dc33e006d012",
+      "reviewed_sha256": "a17d03b088017c763e1bc2cd71e17b9a24e882b22e3b17c501b2e365d9ae93d2",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "5f91c353256b0ab224dc39d717a71362f82d6341a9c7a458c0a410f5085c682a",
+      "reviewed_sha256": "a7a106fd7a31aa76b29c961dd845cfe59d03cbfca8fea0bedbfd4dc6a00057a1",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "ac67e5adbeaf0a04dc620151695ffa96c396bc3292fc2f21bf5c8e5310789dd1",
+      "reviewed_sha256": "933274e8c8f2623f11be1fa3d2292df7ca44800d3a2fce49cbfea3af8356d570",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "bf4575b29164292b3482e37edc696992ac04f4d40f3de658cdd17d795af0021b",
+      "reviewed_sha256": "7ac78cb2399e81b07d907563bc5288d5dae914ac990122917215a4b2403189c3",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "954c463cae798792176f85252a367b27e5a58898a6e4ae6d79a1bd7384bbc10a",
+      "reviewed_sha256": "67d11abf59977e772f359ac35d246954658a54f5302b40166da912fdd4f0d99f",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "6644ef6978769a6fe765e40d7db0ce97d7d4aba06462bd961e9a44f91760f327",
+      "reviewed_sha256": "9347568850a9edbdc4064b9ca84745c1d2e58d75b37614277ed24d5cea998908",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "aec1087845711514fd8e3a7ca5e4bbb6cf663b3b0b4da913600793759951c16e",
+      "reviewed_sha256": "1aa272555614caceccbba8d0e7c9740eb0a6e998d14d3d5f5b6bb40ac0eca846",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "d40cdf433f996f1e076ae33e829e4c05e4ed7ceb01479db3725c6d9832c20a98",
+      "reviewed_sha256": "611b280e5cd346735f7dadd7402003381c69eebd7b52407edd24e370f07542c9",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "032d8bd5e03b38e423562b0d10ed212fe21b282ff9c052e5199d1f9cdc61ba1b",
+      "reviewed_sha256": "05e1affda0df019a810611b465f50acccb8e0517506d1cdd03cec7096eb4cc0d",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "9fc93e6fd71cbbed2d7a2b61e79589d8847592690c89704836903fbe4a4c2fb4",
+      "reviewed_sha256": "3c300e68c2bd06a830fca9c2201cbd94223ff92ffd2ec32e65253dd02bf568cd",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "bfde7e5ae9d56addf4cc37114fa2a15f8c3a968e39ae7770786491e372bcca5a",
+      "reviewed_sha256": "4411a108538d4583d3af4c308107aa6e844ffd9dafcd55bf9cf09559ee12c48a",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "0a7aa66cdcc01dadb04bf74f0dec3d443fc99bffba001f43b8272b854ebebfd5",
+      "reviewed_sha256": "7b45c23a8659554fc2103ff0f383a02fb395db97896df422651f7d2e6e35603d",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "38a4ea942bd649637d704cad4fb85e613db4fbf8db59fe48fea128dd0f909ec4",
+      "reviewed_sha256": "a169aa105f4a6c5ac6e536f753b228a526360cf99e0adb42cd4045cf2a05b0c3",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "719fceca431ed749310e8b20371f450751a44317991333ab80f1d7d50fb3ebc8",
+      "reviewed_sha256": "8effbb7054796c6470cfc84ff5bc4e14592bb1a306d73ceba3adb46fbc31f3a8",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "9eb19ff84e969bc6f6d029f96b656679b582f4adf7ac7d3323bdbbbd5eababb6",
+      "reviewed_sha256": "30c95d492742ef63a2be48944b97966726ddef90c38f3412027683d23b622884",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "919824a5903faa85edc13bf3814571c63fca7cb0a099ab83f3ec91459caea5ec",
+      "reviewed_sha256": "694b1be352ad9cd8c2a695d4afaac3cf76aa591a9f8de3ade1a18abd5a489e01",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "78539701d41e072066ce562ae810ca6daaec756020739a6b1271cbeda58b58e2",
+      "reviewed_sha256": "c492bb0625f05f9eaf7d50940f3d710647fe383fed66b889005ceadc59e90687",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/cilium-ebpf-cell-architecture/index.html": {
+      "previous_sha256": "6a2fe33c1bbec033bdb853a0aa7b8d8d326e2c8b5fd96aa5506e4c98a8e508a1",
+      "reviewed_sha256": "42f00d3f08478e6a47857bac6cfb682aa9581bd4629137685677944c1ad7e726",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "4e880a60285c4e3f13ef1f04392c1b6f2cd4e397c8c8da1ebab309e3f679203d",
+      "reviewed_sha256": "96f5b4d90a0e02ae7721a7ccb30905a683e0554bdbeddd924d2ca4c01f1b43be",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "e3e1216611b6f0534c7e4ba6e2ee37d6113d8af3b5ad5ba2cc205c61b7cfe113",
+      "reviewed_sha256": "39bb08d8bd7554a0d6921747105f27aae4993ac574519f6a18bd5f37098d9004",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "06cd747fb3bf01df825f32b083c3471e4cf18a265618ea03c306198f6a10a6be",
+      "reviewed_sha256": "38386e44e60d560ee8007f7ccc267ec92b8fd57068786f3e6db007aa3368492e",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "5a0f62232fbbeacebfef8c7ece91f4ffffd2946e7b521811d49c3a3065f338cd",
+      "reviewed_sha256": "60035350b53c5ca599ab484af9e509fad5817ea2bf8b42d2b1d4ff75e885f8e5",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "ddc9ce32afe0ebb2e59334629e3dbf8a822c2001bc87d931a40473e706d0bb4a",
+      "reviewed_sha256": "b11515753c4a65bca6d5eb5bb0e5d6732b78ff57f80691dea77c6e883ad582d0",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "f6446cf8a13c3aa59101cdd062c98af0810f3fabd458886a21a5a700fc847ed2",
+      "reviewed_sha256": "5077c45cb9c7307291da4371ed27319b5ed49cc0328fc832840f852d12131cd8",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "32514a5030d4c35d1123cb2e1089ce31fe1d652046315ca5769f5e69c1c88cda",
+      "reviewed_sha256": "5f3edb288dbc2d1ddcc001b98452016dca317e183f73981e93ff9bfab98d7d9d",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "b80fee9d72e0caa89a58b1abef41f268f032719adafffa0323dbee8fd38e6687",
+      "reviewed_sha256": "ddbac5f7b85d8038eaa9ee1186f7a834b78698df7e57a7ce179beae6ef7dcde5",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/cpo-ocs-liquid-power/index.html": {
+      "previous_sha256": "f98550ba8c29d85fa04cebbfcd908d6c1980e91258231525fc8adb422b8c43fd",
+      "reviewed_sha256": "b9e2b9fe944e20635a513a196daaa0cb6a913a0a5001f8d8183bd5cc79495b76",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "dda8b31a152eacb067b00bac1f1d1b49a9b42e15feb0235b9e47862afe11faf5",
+      "reviewed_sha256": "ebb827b7b31216ef021bf553de4fe8a408dc8272a77098e8a4fb9d2f1cb1500f",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "85b55ec0bce57612e1e7fef1979450478b617e55cd11cf0042aca2b9c9ec2b06",
+      "reviewed_sha256": "6a2e8ddff602fb7f13a656796538a66ff719277252f65db5c9e1c880ec81958e",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "31a5ce28f5ea4c3e2afd75c9d3f75bde6aef0091a7a00d2d6306585b13b8becb",
+      "reviewed_sha256": "f82c312e842962157a3035bf7262ed4dc31c2f0ee944b9d2761bd7b6156b0b64",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "0e92f475fc3f55f9f3359d0cc23778b26c726998862765f35bd08a1448d74034",
+      "reviewed_sha256": "bd0f107ae9cc52deb9a56fa5e0b9550e8b849204404e919717810d10279188a2",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "ae100192f6a6c0b3efeb25df564e12e9bd0dec1a275881cfe700eb86c0084bc9",
+      "reviewed_sha256": "d899e3a96b7a5af31f7ef9b6294e67c48d6f913d1e7d9e1b0c692b39bc5290ff",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "bee95f123faf296cb65dc4ab30539bf2e25cf374c4634aaaf55060db6c778653",
+      "reviewed_sha256": "f6b7126e9419025f07a43b9771a173470e5826abc1c701aeac1d6d2046e24592",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "15d31aa365b4805835c1a13ff0943682f6bbf36bd5b5453786f3d9602f70cdf0",
+      "reviewed_sha256": "998247b459a9324125365d41d9061b00e42fa996809391857c6a11df39975afa",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "72e18bad5dfb759301ef00a673af68ac7d71b0d43dc5e9360b109fa68200a18b",
+      "reviewed_sha256": "225c1b5df8f91b76192de6aaafe04a368acd5bd6db1ffdf0eb430a4b9d243ad5",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "bd10a40abf8525f92b0ca3b85d990a26997b200cdac11660db176d09f3482fe8",
+      "reviewed_sha256": "b5d0c795d1a0499c7316f68c8c574f5fcc1a2db41f3a8f27a97522f552390fd2",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "71fa8f3e96d8b29c730fc80a6b0ab0980916e4aabc187bc415ab7c7cbda84667",
+      "reviewed_sha256": "089eaaf69aafa3a183602fea2f9494c8cab06a332c3f32ffe6f5fb9d30d7f18d",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "ba253a1ceb81c1d0b80213ca9f75e6704e3e6d1a603b7b260a194266fa90ab66",
+      "reviewed_sha256": "57e5c898c376a95a0b2a069d9f7889569e99acef9d2eb70e96d54c53fe1a3e1c",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "d7969e63cb579ca265d01d6126cac7c3e597c28eb0c71cd277e5d1e82abdddf5",
+      "reviewed_sha256": "08c73cf2bc214556024a79499b29cb09042cded7cf00d7766d3424a39534de15",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "59b83f107ed0bc2ad07645b9a34f3830e902f70e64b946818c48c4e634c7f4e7",
+      "reviewed_sha256": "d3fa10b39566e946399760a9728065f39df73bc519740823f118e45b411c5b58",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "a0835f99fed770e6c3af8bc0c8311e23700455091e61552d28f6014b6fb9d043",
+      "reviewed_sha256": "80ef0b1e045c751f92879e4e0a8b47c69a1b4506b24555ba0fd1181bd35ef8c3",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "1cd912eca984da53b49fea7fde9670e74f624b12a4f23b3430060677f27e3276",
+      "reviewed_sha256": "9ad67674567482c584a4a12a810990fd29e657f1059ad3002b59a8f341e5148b",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "7fa689773c4ced622c4114b399e591c911906d00ccaa092af914edf6166df023",
+      "reviewed_sha256": "ea13dd1800121123a4ee028f01828c9ba587f0963ce50351694ef2f13e25cae5",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "1519249c3207960c80158c23cb7cb042d178ca9c7c90c4f4f65b4f48fc115b1a",
+      "reviewed_sha256": "b80b9ceed779ec4f708edd250f3fdc723934a6dec485555a1be410c18beae057",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "f253754e85c9c66e32273e2468ff981a70c4718f5aaa8bf7a0807368ad425819",
+      "reviewed_sha256": "9af1d6aeab7a15897ff8d630d3906d1b2e26b911319b6de527e8c81acf7d42d8",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "3ada1549f30e0f1373f5aade2dc0074db79f3dd051a88cab497fc4d491f9e8d6",
+      "reviewed_sha256": "03fafc9e9bce89e46b6ecc3ff6f2b9766218bf73d743aa7f57d865d3a6463da4",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "4cff066b5f531622fdfd940d2f77d0c340ae2bf6cdbaa0cd2bc4e3613a04925f",
+      "reviewed_sha256": "e39ac3e31b2a9bfc49efaed50481530e3ec6bc6ccb7111e928baedfedd66afb2",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "34c37f28ebe4c985155578d7a7c1d44045b18ae7a0cc267389df6f026f9d7339",
+      "reviewed_sha256": "8dcabe0565b2def90738e64be9e30c920a860aaea6509cb0c64e7e0d3b95de88",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "1a5e88c986ca01d2a983f146ed5a69182fdf88f573d790d6a8248d163b3fdfd5",
+      "reviewed_sha256": "4a8a3c701eb046da2583f56cf1597dc3ace2652b44c17a55ad47bd0b48d081cf",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "f19528501c5e1adee6fab335047a1f531a91d3074e29586662519eed9bb87d70",
+      "reviewed_sha256": "c86c798f6ae91d8f42ac4d9fe9f8c64e83f173cc61a867083284cfe9c90d13ff",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "6ec348902e58321f3991c469bb709261f84b87eb179e37cf580aa60107dcc9a8",
+      "reviewed_sha256": "9ebc5c987d68d48356589f47ce62695d954a9da1f38e4005c67d6a7e7249124f",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "8c17bcb32e14a5f06d30dd04cf659a488bb0406819aaa899941b1f6947a75a71",
+      "reviewed_sha256": "ff1d9c5f3293d3aa8392be769d3de853f9e6506f35452b05ad681c51c4d45b71",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "ee32a21f80d838f8bb98378e984c4249af59cf0b7196c0159d898cc9e1d767bd",
+      "reviewed_sha256": "5d31f4d9f9dbbe44f8f31265ecd0495e14c8f25505bad01a4792ca9da2d646d2",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "b4071bd90359a2135f43dfd57828ddc5de1d7064a677055ddc39d176c58e6466",
+      "reviewed_sha256": "54bec927686acfdcf49f9a93de3c016ee77f504cd1a6383988aee7f609afa7e3",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "4cf865e3b4722a542a8755204d846b21f2178edb902aeb9f454e15b0d4655305",
+      "reviewed_sha256": "c72f96cf1d96a3f1f5bad4cd817262573fa793f854d4ed433706e726ead86e39",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "e15bc896efd4f482235e4298acf39c887e2f589cada067881eaf448860e1e286",
+      "reviewed_sha256": "67379ff3d0057c803c016774f3e8e9b000c2e1a5607f88074017b210ca5380ec",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "cca6ab76b3339c3ad92c54fed0da5b695bd3ee4a229d361ba56a38592aef4103",
+      "reviewed_sha256": "957057de32aa08df77bccf7b02605bacdc6642f351491d3b4bb95e57245f0ef3",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "0619f0706c1419187fe08278e8e7ee2047b5f3d6f0af3a199b0b7aa001844780",
+      "reviewed_sha256": "423ca4af64142847896d0fba2722143b146698f0f686e990064a4dcbccedb191",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "5b6ba7188de0d0fcdd4e8a3cb7bb25b57229af04307f24005bcec1ce6bb3529f",
+      "reviewed_sha256": "292549bd4827e4a1b5e27c10f77ec85d6fc7bd082dd3ac729ffe4befa6a48684",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "c6d06d4714a05e3283b715793d1139015746156f67d13829748a2512f2baed37",
+      "reviewed_sha256": "4e6f1f2c14cadb97ad6ac328f6ac398351aa46bf967fdb4bef59eaa7f85ab196",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/mla-dualpipe-kv-pool/index.html": {
+      "previous_sha256": "709cbbbaf45750d5692df9f6eb3b7cdc418b176f26594002d01a0af81a122b70",
+      "reviewed_sha256": "6231514a4230f74604acf76274bb802ab1233c5f447e8822b4049650468baf6d",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "ab759ff49b6045d860f63045f5df2a7ec1886c66e173911aae3c5fa3eeb28a5d",
+      "reviewed_sha256": "0c54fef94b173e2f4b0203471b7ee5d2034649e77e7e9dba4a4b68ada8cd5449",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "cb08d957f7b3738e6cd4e6e33a4c2d4e805d981e03103699c51567b599328697",
+      "reviewed_sha256": "26f860ff75cc88558a45f5d7c5557bf359c6b6eeca2ef11e578edc2c6090f73e",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/multimodal-computer-use-cascades/index.html": {
+      "previous_sha256": "2e38a1cdf791db2c8a62e18cc536f5f923a3bbb9ae2861bd90c1028389afb624",
+      "reviewed_sha256": "7c088c36a556cb2722afd9231fd05ea13c1f8cc2d6a7f7a7089f49828815cd60",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "0edac561ca83d707120d075e1f410615c9e8328405fb75332c6ef6a583f0ac98",
+      "reviewed_sha256": "7b3ac2ade9571d85b807dfce577bcd6370486dadaeb8ddbc2b4d277564e2626c",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "6c87987ab1ad52a8136a8d0102583d953ed5f53e1597de04f9d965bf1b89df33",
+      "reviewed_sha256": "88034ceac0c94cd1b0678fbd2860191b1fc32bf3c3959eff0a91954fe371957f",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "9bb27d3b18b42ae391c41603e07ad38103ebeaad9b0f9884ff184e3af3d7bd6c",
+      "reviewed_sha256": "d32d35e9614c43edf2b680680abea88b6bf31b32d10205d4a34e9ce2f56a75ba",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "3191425cfc21ffeadbae31f11bd3e3b88e1c373c444aea27632022187a053bb0",
+      "reviewed_sha256": "0f953f9a953857d893245b38d595463b75e12cade2774f0628f7c169f0df8100",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "75077c41bae052939976ac8bb8a1bd31d14a036791c4e4036f5deecf036545a3",
+      "reviewed_sha256": "684dd021699e7e3db2ac923789bd1662357307d482776ef643221e0a6aa6251f",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "798066f34eca69b4ab56811ca0b9383bb5bb84b433cb7b42c315280d53b2fb9c",
+      "reviewed_sha256": "72a2c258a9b77a9804ca12cc27e0128e21bbaa191459c082f8e190ff798012c0",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "dec0cbddda44af5b542e26d5e662f5c6f4d3c58235f6d01f821d5d9bd74c1ea6",
+      "reviewed_sha256": "18e6d8e98db2699ca95a32320b7ccc1d2d89a4aeff2a6063d3b0f8128a17a6a1",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "50eb575265d5cd82dbfbe93dc33b7019ea6bd86b5519aa8d1943267c477ac8ce",
+      "reviewed_sha256": "36092f8a23757c4f803d7441e80cf1f21f5c5bf25e0848d91f70cc82acf9337f",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "bb6d1b4ff8dcd65a03dd08019d98a1ace21e7295668402ed609fa97da4b4aa50",
+      "reviewed_sha256": "451c21d68c7c0185420d6460c49782cb999f0fc2e8d54c84d4cd40525dca4d06",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "58b192ba887296490db2e281de6afd963dad408d6befce7665b5d2c6e06ab60f",
+      "reviewed_sha256": "e14a21d698ce5ce2be625b1a0f1738de106585aea758d20591a73e48cd23160a",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "fcf8622e47e6b98abe314711c2e21a0b436ceeb29d4d37d8b78b0f2d2cd041b0",
+      "reviewed_sha256": "edc3760e36bea4f1c96aa79dca6efc9c355c80f7e185da40c685218ec7788ef9",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "627d892110380eb55d695430ca6f42b8641a470dcbd8d34d8abe7a64d8c922ca",
+      "reviewed_sha256": "74d26a6f061b70fde369f46bbc891975d809cfac21fb7390f74a3607b997910e",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "0a415717f1b53070a0d8f5809c9f66e985195485e1f78878374d8876ddae3ad0",
+      "reviewed_sha256": "d60162bdca87a0a6efb88d7453cb604801bee977189c31dcd64b2ff8d347c6e1",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "3a06b94d6f030f3f86f4e1c41d98e4b4ba18b8989673276bdc6c7df76b3384e5",
+      "reviewed_sha256": "10cb0f6b0f86a0ade1a82a751d3a49f31fcd89b2da46ce83c58f118198600238",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "747621d56b3f837ea9a91f13de77fe2bd6579d97ab0c5eaa4f9ff15a00b00380",
+      "reviewed_sha256": "74849dd1c4f0761135371015b59027cc07f7f2c2f168dd39a0112dc9f97d40d8",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "8234af016b48aadfc09c71ffe7205446a0835c4f6d46da845bf9b011a3029c50",
+      "reviewed_sha256": "80020380456f6f2f3010ef89aebc4711e34e99ae83ca88e1156ea2a9f152c4d4",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "6d5ae2db9f80658c3f434a3c140bda9bf7ce107b194531c78cd5d45cb4bb4920",
+      "reviewed_sha256": "800f8faae12fb1213a95e67209f0d3f90f5a6edcab0ca63598d02b50d26a4a9d",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/sched-ext-hugepages/index.html": {
+      "previous_sha256": "b5082170f545865c98fd89d1ff237fa0cec49ae3fa3bfc76ec2a9fdd77499b8e",
+      "reviewed_sha256": "5151f700975272bb52ab786f84cca9c5967d888daf5ed242dfa26dbae732ea60",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "4474a986efb4471352f4dc10e33f37e1d4f97568e2c2e13f92539806f9e33514",
+      "reviewed_sha256": "d420aa0e01b3da4b485a4dd5aeafedff634cdbabe0552073d49db60d50710d04",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "6e6bef4027874aa13294dd994ff07db15fc128656d4d32faa75e193435865d2f",
+      "reviewed_sha256": "60b745d35c2592a224d07d62ace0b29a32e937056d6eaea0fc07040d80950541",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/serverless-wal-pageserver/index.html": {
+      "previous_sha256": "5a444582f50d4f54dcb91d2215b4092ba24c6cbe34f4c2fb10b9d5d4591b1c26",
+      "reviewed_sha256": "b7eded55784495b3b5cdd1be7ae071b00f93d87f4c9b79273da10ada30d069b9",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "97ee3e898df253a0f46d714e928ad53775b13da9fabfd45f589541c8704bc157",
+      "reviewed_sha256": "31c725bca8c6372103eb97ed41c1b142d82f728377c26e5ca90e7cee68fb6163",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "b17b3281849f61d238e4bc7a341a3ec5bd22b0bdb6cada0308798b4f84ecbeb1",
+      "reviewed_sha256": "e89a48c59c3348f0d323d5a72bd180974077d8692336eaee31d2f60d7dbdb240",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "121424e13c2a48b3f676cf9adad60a09d1d0cddd1567bec70a19b40790f78af2",
+      "reviewed_sha256": "a98ec55bd31ed0305a8be013dfd9ab5454d27ac772d0806f611fa001bfd85587",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "31c9b31a8ccc6caf92db80afbc486640fb1ba4ba4c73d9ff069aa8201dcf16f1",
+      "reviewed_sha256": "dc76819baf418a82276655b3e09cce479a1b9411b4c4b414b4b1524a0cda0d81",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "1ab5f62bc8e7d64f29e276fd8b6d67de5e309479de6c3a14fb080095df074290",
+      "reviewed_sha256": "01fcddd1c73baa6a0d23039fdd6e455d2c15787cd25dba5ddbdff3e78ca6dce1",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "c930bfeb985423296982ef5f96cfa3381709408ac81a7c7feb8fd95a180896cd",
+      "reviewed_sha256": "c3198056767c302b738a94617d707b1d4fb6af2860c2ae1fd0233e41bf2aa0cf",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "a92ed864133424ae3b6e7edfdaaeffa142956ced8630139ce99c0eb151977790",
+      "reviewed_sha256": "e802083f495d4df62333fdf4a98739c13931b1bac306b9022c39c51511f046c7",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "5e4d48cb968042f07648dd3e0d153bae37d46fb93919265b70a52ab1b3dbd7c1",
+      "reviewed_sha256": "5ee84afeceee37459a1da3755e2b3bbbb324c31cb14cdbbba104c98fc34675ec",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "a049713542875cee04717723be696355fb84c4869081d4809f9c6ad5e9cfd536",
+      "reviewed_sha256": "1d60741e7775b1d7123be4244b33a6c28ba099bb26f8a77690a1b499eb43eaf8",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "73530863e0e8aa2184290d68ed36c9b654ba08b282fed359ba6b24e77bd23d70",
+      "reviewed_sha256": "c1117beac3a9bfa41757879a91677dd8142d8013468898814f612e08fbdd96b7",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "a2eeeb38d5ac0ca7094ba26695a4b589a2aa11c01ec21e452138f3ea461643da",
+      "reviewed_sha256": "fa74e6127cc6316bc7b3328002a1c2e234cb5c2c15b29c5c3e99a5453985acea",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "e34fb144d83d0e229296b70c85de46751b6d12c05d3225adc6ef5cbca161ca53",
+      "reviewed_sha256": "1274fc2493e6ce6211166777cc4d9ada70da3493d7111bdc5805602fb05daf88",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "2cdb6872b4e34185ba79aea01b7c14a5781b63f3d74fd2ee3d14b4f77c878c79",
+      "reviewed_sha256": "97e653388af2b9919c16c773b60df81bcff736b8e89d91aa07e85507447685f7",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "54c68b76584833589d0d43b7498a1feeea40cf09957432c87d9a56e99edff60f",
+      "reviewed_sha256": "32e345263bc4bd19230e3e3cba39da455d5be0790d4584631c446691a9faaa2d",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "06690eaa328ecaab14a24e577709334885c042bf80e22f29c11bcfa5cb55d206",
+      "reviewed_sha256": "ac9dc72a3c314bc79b42458140f8f04dfb17904c283fe2bdf2b8ad44f635c451",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "889baf99b8e6ee4f23488f4fed3dbf83f28a8eec8b72924eb9fde7c55dbdb3cd",
+      "reviewed_sha256": "200a8ddd5f43c1e21fbecdb4ac34e061a0b9f56012e48e732e300c96c8d5002a",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "ddef62c6fc3c1b16d170d67838e7f21d18621506ca03bff91c10969425b0167d",
+      "reviewed_sha256": "68d9c6e08908530efb39f3e9de1c4491b398d3b1cb572f5b55165f57b861e65f",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "a40737267e81bca8966e3830977b3bf236475f5b39fe1cdc2bf3bce9187fc672",
+      "reviewed_sha256": "1df9014f1fd113daa568754f84c4232ac8439264a028a489d3d69c2e6c1925b4",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "40f8a8ac71ed803e5cb76595450f37868bbfd8488021b76ca448e12081b34ffd",
+      "reviewed_sha256": "d50a2c7a2102cc0115c9640f9f3b8ac0375e972a6576ee49e0777777911ef046",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "7e090a94f05a83f76194a3a6092696ccea8d92fac324eedb313d53733f120225",
+      "reviewed_sha256": "94049c4cef4fb59c2a3dbf138231bdaf13118d782fe8462a5fa5d0b740587aae",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/chapter-calculators.js": {
+      "previous_sha256": "2f66b8922bb133d47374b6bf7276921aab1a52a83298a9414dc6891279a98ac0",
+      "reviewed_sha256": "9ebfd3959091bb6cfe24f8ffd63f52dd38f7fb4858852d5e54c80de7c812e67c",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/courses/player.js": {
+      "previous_sha256": "512020db5ad9bd8a9ee8b8e7047a0c39c83cd4315dfef8f2aa5b503e075789c8",
+      "reviewed_sha256": "6446a02df94661ac75427343f8d383f46bf4e5896df1bab9e86de2eef03a0c2d",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/i18n-en-ui.js": {
+      "previous_sha256": "baf9cf12032536f0d4e0694f7d37535a361fe23257bf14b14d74ebcbe4776132",
+      "reviewed_sha256": "4c9942933272f2fc39ae344e2b79ba7c779bd704f607aa02517b3247046068e8",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/index.html": {
+      "previous_sha256": "186bf05d18536992e371127655844e96a719918db5c0e39013e785274e06e021",
+      "reviewed_sha256": "425db737081940d021700d4cb91a0e05c773133821a374e33acfa5d5da8ec909",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "aec160ce2da9f6d009a5a11a36d1c97ee4c1161c4aaa4114699045d2bb9c19c2",
+      "reviewed_sha256": "5d332355e7d41fdfd9d5d6740744ade649c7237308bd952f23036a2fba0d9bcb",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "120bbee8cfad2e4ae5f628a097816063db941cb8ecfb122a55e8ff621acd561f",
+      "reviewed_sha256": "37f368ab0f2f7c97473bc2f5b6d20959c94bd81ea45666ef845bfc3709f21082",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "54d3c8d64e27005a6a7d765367ee3b4549734b2f13a9a5813fcfe9cc69d0bbe8",
+      "reviewed_sha256": "a53587a22a0ef125db91d782c99083307d944329f83f93b72af30e920a5ab3d6",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "08f425f5f627be27289acff4bd1050824ff14a7fb4b1ed35c66ec644dab7e04d",
+      "reviewed_sha256": "74dbc0fc88ca5591c24eb7dde6f0016443b0be44144668f18af64199a97ebe35",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "eade68fbf3b7933f9190f0f4903412187fe5f13bea770a9b5d06f1ddd59c32ce",
+      "reviewed_sha256": "7b9a20139a0dcd3452def6d99bb20167104045b97c1d3057db8ab97cde15cd25",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "79a89d590732112622ddc7162c62695021b3d83632aa44b6a30a5cc26d6ceb0f",
+      "reviewed_sha256": "b0736a9eaa8ecabda7d4546e9fc1658cbcee799c729fa07a9fe2d714ba1a7bf9",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "4bf4648a6cc970acbbcfce26dac7efbef167df86fe41df4b4eeef20091cc8363",
+      "reviewed_sha256": "a03df24d5db8412422d9fd78e6fcb5896243ec66265752f1bcde466ac5f01267",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "f7b944d4f79d45aabec0e9d262eca7c8333b01108e2e738217058b372e0f6784",
+      "reviewed_sha256": "372d87836d48038d225ad916225f9d8eeb77845ed39eeb2b53b5dc008b8895d8",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "e3d58f795bb591958b97f4feae3d5264da6ddf9a7220e1cb2768d88eb140d44d",
+      "reviewed_sha256": "cef3305e081692db31d2bdf249ea4110050c5b954cb613e3b15c9e390604de37",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "d1fffcfca9b3be12a75b904705164d4450ee0cd0cc78f0f8a965933667188b18",
+      "reviewed_sha256": "aaeb800caf8917662553681995a7eb5a7c8a606084d92d8df8f806d7c399f839",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "5ef2f56240f06155ffdecafeded34d1c2c3967c88d91e9fbcc7356b0e5dc60f3",
+      "reviewed_sha256": "b3583df7487933fdc88c41ec1bffb7e1bbb8f2e7eee3f33401d7f9eef06ebf5d",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "b2876f867842d6783c949320d9db75e2b244fd09f5d5d382a8178f8c58ed307d",
+      "reviewed_sha256": "ab4dc3c58c1d3fce3b74c24b2bf66ba6aa54d9bf28f7c1b237c262d08171a484",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "35d73d52d4e8dd7083353c12b20c5be143edf50f812fccc59149935db98eb4c9",
+      "reviewed_sha256": "7c85e088ffa026a36154043f9882eea5c60d6f0a18c61923edce7814b89702f7",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "ef65d6330d2fa7e8b462a13369825105167f0f247a577b86736b8cd2b1bd9a9f",
+      "reviewed_sha256": "70fc4a8be71181cda7b63a76a3160d41e8e408beb250194a27f0367868b82061",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "5f101ac8653763d9eb5bc72f783feedc36e050f7b757669c892322a416ba7bd3",
+      "reviewed_sha256": "cb52bed47fbbee841ee643e1dc9535411f2d56a289d5184af2823dce69057abd",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "9af002e2b30ee5b7ef4d8e6199fe832625227f9e52bcbc9ced5cfa79d0dd2bb6",
+      "reviewed_sha256": "a48fe9c769d5fe1d2c7a2e8e182c4b2e34cff39b0f5e4a5776d0eb5b33625a00",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "afb6ea38c73af8eafc0cfd9613fb64851065e9488084c612753f2133188069fd",
+      "reviewed_sha256": "443b497323cc6e094e5d226148cecaaa572950b9ac4193afd21cf7bb36180a96",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "e59cfd1b3c6be6e69f0ac8fa65918b3e5c7ae8b211f31c63ea89f0d39409d75d",
+      "reviewed_sha256": "5fed5929d4e899c460a2fce78eb74ae9c8ff7773e0556a546447689d44850acf",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "58ba3f47567719d39ce0ac6c52e29e2bc805062c29f16c77bfb732b542063819",
+      "reviewed_sha256": "f4cfed1bad8b0d991ecf849bbf0c7839f5de31b8e0fa2681b62dfaf6812b4dcd",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "3230effa30aa3866b72b9918220bc47255217b6b0ada7e5aced44262fdef310d",
+      "reviewed_sha256": "48f2ed5ad1c36113b13e5343e71670c196759b594d35c25668233cc3fe8a7e03",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "bd96a4857479cca8bdedae6e624a849982a2bb6d19063067bb11fdcf841a292f",
+      "reviewed_sha256": "36ddadd936f8e558aa6acc761c95aa05594cbb465d36f2840b37e01f61b04a17",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "f77d14e344f41171163f52e0ad0963fe268bb2700889fbdedc64f828e7d0f79d",
+      "reviewed_sha256": "d39765d3c9d8d7e873021cd67323c0591eb6c13e80d2f744d432274e681e29bd",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "6252481ae36b6ce1fc8bee606b854f2c405940b1aea9d33820d5ed2d19612aa7",
+      "reviewed_sha256": "d2ba29fb4e432465ce0e6021079f421879799d2785074d82e0418992defd1743",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "811cc9ec2523d500ddce418f3f23b1600ea5897e650e3d665ccd67bde17df378",
+      "reviewed_sha256": "93a208dac7a37a73b4ef351e21f3752e0a89cd36b3ae6a38fcf1bd5d0b8663c1",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "3bf71176afb9cc84b1ada54cfd86ca6c3adf6b38263536f4c0aa919c4517bd7f",
+      "reviewed_sha256": "5a934745c903b75826f5145ab3b85582a0f486ca1edb45bf3f0414e93120155c",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "4ed40e520f0550678bb54e887e38a77090bbdd162ae26fa8ca573b70824697e2",
+      "reviewed_sha256": "3c95d28e861d3e7ddb5d29d8b7b9f533fa91cf71d093e2354a9a0eba3c77f13d",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "87d401fd2c00d374dab86a28976e1682bb58859c0629976cc01eac5843cd554c",
+      "reviewed_sha256": "c250de237e83df41a9a86ed69752604ad8a3ae40e510f2ec202719056265ddb2",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "aff8bb72dfd5eb8afd0bbf7cb4ee28ec671bd10ab35e29ebd58695d304d0bced",
+      "reviewed_sha256": "e9f36b14135ab53d8166357975da7f40e3950309bff11c7e8a0cd8b9d830f379",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "25d461377d7059b94db03d112daa373f53827e148a9e911b06a3f2cb9bcffe77",
+      "reviewed_sha256": "52d9c858cf02e61c468c8f40e8f7219f1cfb53557e2fab147c68e593b9f29134",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "a8c495490274b2b0f0904c3023d30022231fc5fbee5f62784d0ca5d41ecdc36e",
+      "reviewed_sha256": "09e78b65ea6c28b090980f06be8c8be97a6396dced6737921039abd8ce233e0c",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "1b4ceea2e2151a15d6312f15ec166aa4d37e48ce8e5b8b62ca9d829f55867eef",
+      "reviewed_sha256": "1a100687ef5bd255fe1c17393c440cfbaab08db816306bd1e4773a186b3c5d43",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "642b075a493933d315c8867b23e2a488a901ee17a9e49bc568b61ce16282d816",
+      "reviewed_sha256": "7ecbc3481bb98162e74876d11ea34c57cd56520e8590d70844fa3fbcdb64acf2",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "662206585d95f65f0165193fbf377175dac6974f73385aab22ee87ff2fdb9bc2",
+      "reviewed_sha256": "620f170b5efacb3cab90f45d8d939efb718c0e47b2ef0326b773a53ea90cc78c",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "ba9920131b6d894ce69afc1133ee534b5de29174b6ec776aeebc2b4b30ce5a92",
+      "reviewed_sha256": "dba72fdb705b7ded0f3a0ae554ee4cb2a77a2f02a935a1040d0745b4de1cda6f",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "ec8ef2c72e47505be8040e2b43b6ad7de906536ba486f357a04ea8170d09e37b",
+      "reviewed_sha256": "82ab8fd43449a31d08d8fdb028cf6febce18e5adc649f962b31d3dd96b1c9757",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "49d979e7becdf1a4909ba3ff4abfc88f37bcfbba85300dbcffdd981807304453",
+      "reviewed_sha256": "ec1697d3bc68db5e00068a1012919b4a6298258b36df132ec6a06c1db82856af",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "6d716e8c8afaac7a810033748079be2fdbdeba2416e5aac482b61ae4ab8e17f0",
+      "reviewed_sha256": "e4ca78067b2ea343f58e307f56df3872b1d29876a09b63c5ebab3def27eb6db7",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "ab851bd0b867b652e7a67aadec2c497d0871f2fa0ffda32a0fe272a09f69ad1b",
+      "reviewed_sha256": "c1f04dc99b5737dbd2a6822345708f303e75f9918bed0ce3bbaf639860d4c6f2",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "bc3409a41871370b5ba2205346e51cf05a646e19be9c50a7eab5bf27480b36b5",
+      "reviewed_sha256": "2d9e7bcfc3cee6834d0fad6dcc50d540924fbc0a8fa13744e0e4441470b9fd0b",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "04f6c7d3576c27878b3b7ff402aa1edcfb0f5b7b1d20387388f30c5067e2923a",
+      "reviewed_sha256": "0cec9e3ebb173dd5634bbbe491b6dc9b6fc16fde0e06f5f4324f2a008f3a5100",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "36ebece5df0aeba6fe4a07b63c02d14bd0c02812b914345009294e800aa5d508",
+      "reviewed_sha256": "8f04e45e63a25ed22a8ac29462f6b38707d341a5e8c51f36608ff78863477d14",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "13de3cbe47d8e05406b12f4a4280477238f18398beb0fc3e25ac8e44559b7ab3",
+      "reviewed_sha256": "5ec163f98b527b95fcbd93903ffe93bcaf34cfd162539be181beed3ef5b98433",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "aeadb2995442af0d23ec76b3d4b66b6de5abff1d7219cc4f476b079711e7143c",
+      "reviewed_sha256": "8903c78f196cd98fd86f5e59e9acd3f66faeb23abd2a95b0eea669916dfeb069",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "scripts/check-chapter-packs-perf.cjs": {
+      "previous_sha256": "fdd3ec8585154b12c2ebb70c7c0a33a8c10a963956f2389e28e6bfc7f8163303",
+      "reviewed_sha256": "faaaad88464fafca0f456f26c71ef3d59a513e95877a439a495242861a2837ae",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    },
+    "src/course/player.js": {
+      "previous_sha256": "512020db5ad9bd8a9ee8b8e7047a0c39c83cd4315dfef8f2aa5b503e075789c8",
+      "reviewed_sha256": "6446a02df94661ac75427343f8d383f46bf4e5896df1bab9e86de2eef03a0c2d",
+      "scope": "Wave 145: -6.1 KiB lossless slimming across i18n-en-ui.js (435.92 KiB <= 437 KB, 62-token decisionTreesEnData) and chapter-calculators.js (293.34 KiB <= 294 KB); 105-chapter Scenario Diagnostic Quiz [data-quiz-copy-all] Full Sheet Export + [data-quiz-probe] Physics Probe jump; 132-episode Studio Speaker Teleprompter [data-notes-done-next] Complete & Next; and real Headless Chrome CDP 0-CJK visible + WCAG aria/title/placeholder verification across all remaining 5 Hubs and 4 Modals."
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": [
+          [
+            "sched-ext-hugepages",
+            "当通用 CFS/EEVDF 配额调度在多 Chiplet 大内存机器上遭遇跨簇缓存失效时，进入 sched_ext BPF 专属队列与大页治理。"
+          ]
+        ]
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "sched-ext-hugepages",
+        "prereq": "先掌握 P0.1 Linux 进程与 CPU 配额、P0.2 虚拟内存与 OOM 账本，以及 P0.5 CPU 多级缓存与 NUMA 拓扑。",
+        "required": [
+          [
+            "cpu-cache-numa-cxl",
+            "理解多级缓存行与 NUMA 拓扑延迟后，深入四级页表 STLB 覆盖半径、2MiB/1GiB 预留大页与 Linux sched_ext 末级缓存亲和 BPF 调度。"
+          ],
+          [
+            "virtual-memory-oom",
+            "在标准 4KiB 按需缺页与 OOM 账本之上，治理透明大页（THP）同步内存规整引发的尾延迟尖峰。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cpo-ocs-liquid-power",
+        "prereq": "先掌握 C2.4 超节点互连与智算中心（NVLink 机柜背板、RoCE 胖树与液冷基础）。",
+        "required": [
+          [
+            "nvlink-rdma-fabric",
+            "掌握超节点铜缆背板、RoCEv2 胖树与基础液冷账本后，进一步拆解 1.6T CPO 硅光引擎、MEMS OCS 光电路交换与 120 kW 机柜同步功率脉冲治理。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": [
+          [
+            "serverless-wal-pageserver",
+            "对比共享无状态主从复制与新一代云原生“WAL 即数据库 + 多版本 Pageserver”存算分离架构及秒级克隆分支。"
+          ]
+        ]
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-wal-pageserver",
+        "prereq": "先掌握 C3.6 LSM-Tree 与列式存储引擎、C3.4 存储备份与时间点恢复（PITR），以及 C3.5 主从复制与故障切换。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解不可变分层归并存储结构后，拆解 Pageserver 基于 LSN 时间轴的 Image/Delta 多版本页物化引擎。"
+          ],
+          [
+            "storage-recovery",
+            "将传统全量备份加 WAL 时间点恢复演进为“日志即数据库”的无状态计算分离与 O(1) 秒级写时复制分支。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cilium-ebpf-cell-architecture",
+        "prereq": "先掌握 C4.5 Kubernetes 网络与 Service/CNI 机制，以及 C2.5 io_uring 与 eBPF 内核可编程数据面。",
+        "required": [
+          [
+            "k8s-networking",
+            "看清 Pod CNI 与 ClusterIP iptables 转发瓶颈后，升级至 Cilium eBPF connect() 原地翻译、Maglev 素数环与无 Sidecar 分层网格。"
+          ],
+          [
+            "io-uring-ebpf",
+            "将 eBPF 验证器、XDP 与套接字钩子原语落地到万级微服务负载均衡与 C(64,4) 混洗分片爆炸半径隔离。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": [
+          [
+            "cilium-ebpf-cell-architecture",
+            "跨可用区架构仍可能因控制面毒丸全局覆灭，延伸学习单元化密封架构（Cells）与组合数学混洗分片（Shuffle Sharding）。"
+          ]
+        ]
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": [
+          [
+            "mla-dualpipe-kv-pool",
+            "在跨机专家并行 All-to-All 通信瓶颈之上，引入 DualPipe 双向对称微批重叠与 MLA 低秩潜注意力协同加速。"
+          ]
+        ]
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mla-dualpipe-kv-pool",
+        "prereq": "先掌握 A1.9 FlashAttention 与 IO 复杂度、A3.8 MoE 专家路由，以及 A3.18 多租户推理网关与前缀亲和路由。",
+        "required": [
+          [
+            "flash-attention-io",
+            "在分块在线 Softmax IO 优化之上，用 MLA 低秩潜投影、矩阵吸收与解耦 RoPE 将长上下文 KV 显存再压缩 56.89 倍。"
+          ],
+          [
+            "llm-gateway-routing",
+            "将网关层前缀亲和路由下沉至跨机 RDMA 全局 DRAM/NVMe KV 记忆池，并用 DualPipe 双向流水掩盖 MoE 跨机通信。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "multimodal-computer-use-cascades",
+        "prereq": "先掌握 G13 多智能体窄契约与浏览器沙箱，以及 G7 智能体任务评估与独立产物验收。",
+        "required": [
+          [
+            "subagent-browser-harness",
+            "在单向分仓浏览器沙箱与宿主事实核验底座之上，构建无障碍树 Set-of-Mark 视觉锚定与 180 ms 界面静默防竞态屏障。"
+          ],
+          [
+            "agent-evaluation",
+            "将离线确定性评分器前移至运行时在线门禁，驱动高性价比的大小模型级联路由（省 71% 成本）与时间旅行轨迹回放。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "sched-ext-hugepages",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "cpo-ocs-liquid-power",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search",
+            "serverless-wal-pageserver"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "cilium-ebpf-cell-architecture",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing",
+            "mla-dualpipe-kv-pool"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness",
+            "multimodal-computer-use-cascades"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 105,
+    "reader_mastery_claims_added": 0
+  }
+}

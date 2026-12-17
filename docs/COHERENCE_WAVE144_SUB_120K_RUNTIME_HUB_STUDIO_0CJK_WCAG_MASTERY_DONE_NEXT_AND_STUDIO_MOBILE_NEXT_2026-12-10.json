@@ -1,0 +1,3373 @@
+{
+  "reviewed_on": "2026-12-10",
+  "base_source_commit": "c8b635642dd90c8530b95405cfb910e23b793ff3",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE143_17K_RUNTIME_WORKBENCH_PLAYER_SLIM_WCAG_0CJK_ATTRS_CSB_PROBE_SHIFT_M_AND_STUDIO_SHIFT_D_2026-12-10.json": "c0b4ca0261a15f5354c94143e2973bf9d195cddaf10f7dc612ef24d8ad087b18"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "322352e61be4dc78ccae011c02f4551d8339a047bd43e058bfa122f3d81ea248",
+      "reviewed_sha256": "0e21034e48768a5c22bc92802973c86a9fcdd8dd854cae37c7d88328a033bd19",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "744b85ede8d8fad1c8f113e992ec69f3e8ca92db4dfbb9964b54e9e7ef584068",
+      "reviewed_sha256": "f8e3e57858d7d5c3ae82b80487947500fa760fa0d9ab479dc087dc33e006d012",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "809241eeef90bd0b125a02f594ab84db823108762a60429fdf83060163187bb5",
+      "reviewed_sha256": "5f91c353256b0ab224dc39d717a71362f82d6341a9c7a458c0a410f5085c682a",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "2b8a2589f90d18e6ceba66cd614c223a39d1bcbdce350810673f62cd8eca1075",
+      "reviewed_sha256": "ac67e5adbeaf0a04dc620151695ffa96c396bc3292fc2f21bf5c8e5310789dd1",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "e74116eef3f1d0012742a77ecceef5acfa5833bb597e0fbe908a6e25bdd4a780",
+      "reviewed_sha256": "bf4575b29164292b3482e37edc696992ac04f4d40f3de658cdd17d795af0021b",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "70d57be69260b6ef30ccb950ef2f2c24fdc49aa8190fc6effa1684c4562538ec",
+      "reviewed_sha256": "954c463cae798792176f85252a367b27e5a58898a6e4ae6d79a1bd7384bbc10a",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "e13451cd2b3a8adbe309e743f16e9286b85ae823a96b3c53d70a27f408e45f1e",
+      "reviewed_sha256": "6644ef6978769a6fe765e40d7db0ce97d7d4aba06462bd961e9a44f91760f327",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "b533ae7804178c2ef50d322b19c010d0b2d01beeb0c028f0b8ef94588284e6a5",
+      "reviewed_sha256": "aec1087845711514fd8e3a7ca5e4bbb6cf663b3b0b4da913600793759951c16e",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "b7f2dc95fcd966b5758c9ed27ac39b45db0be00f3097656d3838b9ba462fc038",
+      "reviewed_sha256": "d40cdf433f996f1e076ae33e829e4c05e4ed7ceb01479db3725c6d9832c20a98",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "8aab9a98b1d33db438a9216060191ffba2cbfa355d2bae12c45923de47c0bb0d",
+      "reviewed_sha256": "032d8bd5e03b38e423562b0d10ed212fe21b282ff9c052e5199d1f9cdc61ba1b",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "fc46084c1c380a236cc0cebb938b740becc282d6dddc2d6c3c22dd91161947c5",
+      "reviewed_sha256": "9fc93e6fd71cbbed2d7a2b61e79589d8847592690c89704836903fbe4a4c2fb4",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "7c577c83007412ec43a8a1f1013be0d7da4a0ecaee4675b111d4383fe690f951",
+      "reviewed_sha256": "bfde7e5ae9d56addf4cc37114fa2a15f8c3a968e39ae7770786491e372bcca5a",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "a388a70acf9e7f85212a6aa1479619012c978a90f63bdf225c15b94c8ad85ada",
+      "reviewed_sha256": "0a7aa66cdcc01dadb04bf74f0dec3d443fc99bffba001f43b8272b854ebebfd5",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "749f4c6cbb2c3fb0103a6db925475c6557b0e558e770ac796077303ed70a1824",
+      "reviewed_sha256": "38a4ea942bd649637d704cad4fb85e613db4fbf8db59fe48fea128dd0f909ec4",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "eba194236beca3b2fb840a9b4bc572a9690622fb49c541954d4c71283b2c5a23",
+      "reviewed_sha256": "719fceca431ed749310e8b20371f450751a44317991333ab80f1d7d50fb3ebc8",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "090da4d688cf0dbc7b62878fc07d3fa7d5083dd05a8c586b2544880d48e3c4ce",
+      "reviewed_sha256": "9eb19ff84e969bc6f6d029f96b656679b582f4adf7ac7d3323bdbbbd5eababb6",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "04405ea6bddac2a55dbb9dceb4cb09c64366e96d38ea1dd94e1190e77efa2b4a",
+      "reviewed_sha256": "919824a5903faa85edc13bf3814571c63fca7cb0a099ab83f3ec91459caea5ec",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "5239b139fcaedc78fb5a669703a07c522a7d155515a7704d1274f06528234403",
+      "reviewed_sha256": "78539701d41e072066ce562ae810ca6daaec756020739a6b1271cbeda58b58e2",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/cilium-ebpf-cell-architecture/index.html": {
+      "previous_sha256": "05955b132cec9133f8df691267bb54dd2a469205040be74ed172aa49beab366e",
+      "reviewed_sha256": "6a2fe33c1bbec033bdb853a0aa7b8d8d326e2c8b5fd96aa5506e4c98a8e508a1",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "d8d2a6a4820050aba2e46c179030c19398ff591280831b8e29a17eb75be31142",
+      "reviewed_sha256": "4e880a60285c4e3f13ef1f04392c1b6f2cd4e397c8c8da1ebab309e3f679203d",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "816fc4a6b9e7d246e452525f67d0fcc422cf61d67ca7918aac3b562416328265",
+      "reviewed_sha256": "e3e1216611b6f0534c7e4ba6e2ee37d6113d8af3b5ad5ba2cc205c61b7cfe113",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "47fb9774eb75caedb928a13da3c63fdf94ef3850fc182d93890b4b8e21bd98de",
+      "reviewed_sha256": "06cd747fb3bf01df825f32b083c3471e4cf18a265618ea03c306198f6a10a6be",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "345fdfea3a9911efd27012374bc1dc95be14548917fb425cacf7521fbb56c884",
+      "reviewed_sha256": "5a0f62232fbbeacebfef8c7ece91f4ffffd2946e7b521811d49c3a3065f338cd",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "ce623b3e7f0cc9357acc953f5716d2347e0c67fbb6756d1ac4ef845d30f35651",
+      "reviewed_sha256": "ddc9ce32afe0ebb2e59334629e3dbf8a822c2001bc87d931a40473e706d0bb4a",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "0a4c410291cf93dde897cdf29b9a76e22c551988a4bbffbf2ca710b39e3c14d8",
+      "reviewed_sha256": "f6446cf8a13c3aa59101cdd062c98af0810f3fabd458886a21a5a700fc847ed2",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "e308ff38fda1e2ca29cad5f7d1dc86c95bd27596dd7aa5505028ab80cd7c6fd6",
+      "reviewed_sha256": "32514a5030d4c35d1123cb2e1089ce31fe1d652046315ca5769f5e69c1c88cda",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "8f3649e22734b9a300b102d68d8ec0592d8890058e4af61f0343932f2a83736f",
+      "reviewed_sha256": "b80fee9d72e0caa89a58b1abef41f268f032719adafffa0323dbee8fd38e6687",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/cpo-ocs-liquid-power/index.html": {
+      "previous_sha256": "4fddcbb2c113583f6eb8424c988085d9f3640777b58c2ccc582a6780078e4b5e",
+      "reviewed_sha256": "f98550ba8c29d85fa04cebbfcd908d6c1980e91258231525fc8adb422b8c43fd",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "4250af73f46204e2b754039b3e629f32868cbd12c882c24dd66c6ab953c6aa44",
+      "reviewed_sha256": "dda8b31a152eacb067b00bac1f1d1b49a9b42e15feb0235b9e47862afe11faf5",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "29024a92e8fefaf11c6a0d397795083742151e8503cb19a960033ec01602146d",
+      "reviewed_sha256": "85b55ec0bce57612e1e7fef1979450478b617e55cd11cf0042aca2b9c9ec2b06",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "1a52aaf40f49b8cff90c8b03e86b49d2cb2cf8be2bbd30c6e11196f3af7b1be4",
+      "reviewed_sha256": "31a5ce28f5ea4c3e2afd75c9d3f75bde6aef0091a7a00d2d6306585b13b8becb",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "6d5d6f16348fa09d5ad9e852536d1531150d68d4fee15e94131e04d652d93437",
+      "reviewed_sha256": "0e92f475fc3f55f9f3359d0cc23778b26c726998862765f35bd08a1448d74034",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "0edc7c5aac5972997c4295b06e4504cadc209384da71119a29e096ecbf0a3670",
+      "reviewed_sha256": "ae100192f6a6c0b3efeb25df564e12e9bd0dec1a275881cfe700eb86c0084bc9",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "65b7a95e69edc1447d4e82af6f312d3a839af0153fe21eb5781be81294ac8dd9",
+      "reviewed_sha256": "bee95f123faf296cb65dc4ab30539bf2e25cf374c4634aaaf55060db6c778653",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "42b24e34f7c6a75db2b5e1eae2aef78f7060d65079dc27a1f11aa3b50f3571dc",
+      "reviewed_sha256": "15d31aa365b4805835c1a13ff0943682f6bbf36bd5b5453786f3d9602f70cdf0",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "432452a9eac0345bb5eb625892bad3d28f049af4c8526a7cbf9351d61a824a39",
+      "reviewed_sha256": "72e18bad5dfb759301ef00a673af68ac7d71b0d43dc5e9360b109fa68200a18b",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "c25909a5ea6ab09d1e782588d5bad922dbb7aae9e5a73dc959e0be1b804e4ec4",
+      "reviewed_sha256": "bd10a40abf8525f92b0ca3b85d990a26997b200cdac11660db176d09f3482fe8",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "870f43faec2d0cd04de80f3484446f6e0901c095ed85f6af58283879973bb4bd",
+      "reviewed_sha256": "71fa8f3e96d8b29c730fc80a6b0ab0980916e4aabc187bc415ab7c7cbda84667",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "f3b7d739f953e282d7e4f5d6377f01ffaef314291cdf44057f9e3a766871e5f6",
+      "reviewed_sha256": "ba253a1ceb81c1d0b80213ca9f75e6704e3e6d1a603b7b260a194266fa90ab66",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "48f75abb981b2750f4bc6a8ba002e9f56de91e517aa98e736eaa7077199c63ce",
+      "reviewed_sha256": "d7969e63cb579ca265d01d6126cac7c3e597c28eb0c71cd277e5d1e82abdddf5",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "156d562205d406ca4ac26471cde6a5b24b178fcbdaa4e4405294ffd9986a44cb",
+      "reviewed_sha256": "59b83f107ed0bc2ad07645b9a34f3830e902f70e64b946818c48c4e634c7f4e7",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "2be304ed94e709d38c8c640db9c2339b24473956651c85b28644aeac2cf566bd",
+      "reviewed_sha256": "a0835f99fed770e6c3af8bc0c8311e23700455091e61552d28f6014b6fb9d043",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "476bc6aca0198068399874e93c562e0ef5d6265c6b63b2351632c4e33356a182",
+      "reviewed_sha256": "1cd912eca984da53b49fea7fde9670e74f624b12a4f23b3430060677f27e3276",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "f854f79cab5b10bb898c3c6b0a2f4c4bea8ecff25a7b52387d98edba30f9cc0c",
+      "reviewed_sha256": "7fa689773c4ced622c4114b399e591c911906d00ccaa092af914edf6166df023",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "72f3eb13f6e68eb109a23261a2a8218196fb51b00029ee1f3c82e91ee942bc08",
+      "reviewed_sha256": "1519249c3207960c80158c23cb7cb042d178ca9c7c90c4f4f65b4f48fc115b1a",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "cafc5a26bc4530cdea0a89b414f76c36338198453ac016a2db53d026cc664563",
+      "reviewed_sha256": "f253754e85c9c66e32273e2468ff981a70c4718f5aaa8bf7a0807368ad425819",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "9ba43c82c2a648e3e850cc8d59d39d9e8eb740be45c03e303e65f0408c651dcd",
+      "reviewed_sha256": "3ada1549f30e0f1373f5aade2dc0074db79f3dd051a88cab497fc4d491f9e8d6",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "1068995ec83981b7f0be3274521c041bac609e1cfc3cc50d4e846f25287f5a1d",
+      "reviewed_sha256": "4cff066b5f531622fdfd940d2f77d0c340ae2bf6cdbaa0cd2bc4e3613a04925f",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "cfa9a14f912ea12b579deae3dfc8ce02756cfcde0e8317b9b7bbbb3d39e6c83e",
+      "reviewed_sha256": "34c37f28ebe4c985155578d7a7c1d44045b18ae7a0cc267389df6f026f9d7339",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "9df999b08558555837f1d4d3f854c85bd2b83391c13ad86df87bbfbe627030cd",
+      "reviewed_sha256": "1a5e88c986ca01d2a983f146ed5a69182fdf88f573d790d6a8248d163b3fdfd5",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "b102e0834e4f47e59a6b0e67698037ae74954220c9a20b5a266c0d3ab520dec2",
+      "reviewed_sha256": "f19528501c5e1adee6fab335047a1f531a91d3074e29586662519eed9bb87d70",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "541e15dd6586e32d6b524bc7dfabff183dbaea9ca0171b1494ebaa31c54f5458",
+      "reviewed_sha256": "6ec348902e58321f3991c469bb709261f84b87eb179e37cf580aa60107dcc9a8",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "c20cee728cf5c703120a23a7201dc357a4b9644c0b9ebd29b0fa611d60d22e77",
+      "reviewed_sha256": "8c17bcb32e14a5f06d30dd04cf659a488bb0406819aaa899941b1f6947a75a71",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "fb53c81b5364d8eca375d0eec5d3a9c5e44c32b0957f56bfddfe3d61552d8ac8",
+      "reviewed_sha256": "ee32a21f80d838f8bb98378e984c4249af59cf0b7196c0159d898cc9e1d767bd",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "6e4de0c5403c22026562241f63f0367d1b81a04553172eb95a7153eba55b0577",
+      "reviewed_sha256": "b4071bd90359a2135f43dfd57828ddc5de1d7064a677055ddc39d176c58e6466",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "b622d779963f1fb0c3665826b46b39fb5d849b8eaea6b110bb6962a051df9323",
+      "reviewed_sha256": "4cf865e3b4722a542a8755204d846b21f2178edb902aeb9f454e15b0d4655305",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "18219d094f9def0d38937894693e6900b5409da75362e1756888f09d2ea10936",
+      "reviewed_sha256": "e15bc896efd4f482235e4298acf39c887e2f589cada067881eaf448860e1e286",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "a370e185af246bdec347a00f5ead2a949221db53b41e5f5c132b2ffb9a538983",
+      "reviewed_sha256": "cca6ab76b3339c3ad92c54fed0da5b695bd3ee4a229d361ba56a38592aef4103",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "14acad76f681c8cef8703d2982cdcb311f8107cdb3ec2a4fab738851127c2ad9",
+      "reviewed_sha256": "0619f0706c1419187fe08278e8e7ee2047b5f3d6f0af3a199b0b7aa001844780",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "a04d389cbd316c6e9a7e5cafd4818a197d39f0b7c189cc491cb441798feddac6",
+      "reviewed_sha256": "5b6ba7188de0d0fcdd4e8a3cb7bb25b57229af04307f24005bcec1ce6bb3529f",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "4d9a6ff3408e0112a97fa41e5ad708d421b9a98093c2695c2b8741fd3740d833",
+      "reviewed_sha256": "c6d06d4714a05e3283b715793d1139015746156f67d13829748a2512f2baed37",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/mla-dualpipe-kv-pool/index.html": {
+      "previous_sha256": "9ac1890a6a08382149243ca3deef5389d512d418c9d29e192902f688fb61cfe1",
+      "reviewed_sha256": "709cbbbaf45750d5692df9f6eb3b7cdc418b176f26594002d01a0af81a122b70",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "28ee60278743aa8f6c8745353042804d15f62f613d5ecc458c102fb7b15ca41f",
+      "reviewed_sha256": "ab759ff49b6045d860f63045f5df2a7ec1886c66e173911aae3c5fa3eeb28a5d",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "73b9482ab0bb7c0afc84de3bbf491adf031396b49f2e8e424d2c1313e7881649",
+      "reviewed_sha256": "cb08d957f7b3738e6cd4e6e33a4c2d4e805d981e03103699c51567b599328697",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/multimodal-computer-use-cascades/index.html": {
+      "previous_sha256": "0f6919e4a40cc2c96137f6d3f1238ab918b045a8e6d219a34725ec6a9f85a1ec",
+      "reviewed_sha256": "2e38a1cdf791db2c8a62e18cc536f5f923a3bbb9ae2861bd90c1028389afb624",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "7db91836b597650919e0489b9c18583839832a1f002a35c163c4fff7ffe70a89",
+      "reviewed_sha256": "0edac561ca83d707120d075e1f410615c9e8328405fb75332c6ef6a583f0ac98",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "a229f0fa3903ae19a18ef7b71261484a1f56b12708be53b3f042fa86a301aea6",
+      "reviewed_sha256": "6c87987ab1ad52a8136a8d0102583d953ed5f53e1597de04f9d965bf1b89df33",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "1670fd2cbd44b0563d05533e7ae96dbdd474c8af1440d4b3e9777a54529cea41",
+      "reviewed_sha256": "9bb27d3b18b42ae391c41603e07ad38103ebeaad9b0f9884ff184e3af3d7bd6c",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "528f90e852be36ed66bab5f2be96caba70a1cd6d5d60f79751fffc032755c36a",
+      "reviewed_sha256": "3191425cfc21ffeadbae31f11bd3e3b88e1c373c444aea27632022187a053bb0",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "3fc71d442de79fc0cc482bf5cc95ad9835d3d2cafd263a60f0914e0246a4d0ea",
+      "reviewed_sha256": "75077c41bae052939976ac8bb8a1bd31d14a036791c4e4036f5deecf036545a3",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "455c7050227f4a225b0fc3821a0e7680c5ca56f43d34f9e7660b41cef3349d2e",
+      "reviewed_sha256": "798066f34eca69b4ab56811ca0b9383bb5bb84b433cb7b42c315280d53b2fb9c",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "ccc922956ae23c88ed39cd96854a883721709b4722588217c42f21b2d97f486c",
+      "reviewed_sha256": "dec0cbddda44af5b542e26d5e662f5c6f4d3c58235f6d01f821d5d9bd74c1ea6",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "19d89081c601cfd7992b631e517fe7bf960c72af92762a23dc264115cfc194cc",
+      "reviewed_sha256": "50eb575265d5cd82dbfbe93dc33b7019ea6bd86b5519aa8d1943267c477ac8ce",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "6f11a4ed408568778b5fe78c30f987089539f373f5dfbd63365b64e2ffd794d8",
+      "reviewed_sha256": "bb6d1b4ff8dcd65a03dd08019d98a1ace21e7295668402ed609fa97da4b4aa50",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "201da85c4d93fa3404934d854ec159e6a0606830d8b4ccca2408fc923aa6f32e",
+      "reviewed_sha256": "58b192ba887296490db2e281de6afd963dad408d6befce7665b5d2c6e06ab60f",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "37310847424b2b3ac11789fd72d0a0c915c0909c96df4ae0fefaadf0cb959828",
+      "reviewed_sha256": "fcf8622e47e6b98abe314711c2e21a0b436ceeb29d4d37d8b78b0f2d2cd041b0",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "53cb7e64d92b8a13d9dc98ddd821598cf34f05154e7ed233a39047cfb4d1fb90",
+      "reviewed_sha256": "627d892110380eb55d695430ca6f42b8641a470dcbd8d34d8abe7a64d8c922ca",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "a44534aebedd2a918940b716b20891ebb466ffa0256e8349905060d35d8b4144",
+      "reviewed_sha256": "0a415717f1b53070a0d8f5809c9f66e985195485e1f78878374d8876ddae3ad0",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "e062e3027e9cdb19baf5a51cad8d491c8f7385a0742e013e1caa0fda1069c19e",
+      "reviewed_sha256": "3a06b94d6f030f3f86f4e1c41d98e4b4ba18b8989673276bdc6c7df76b3384e5",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "e5b67508f5d14217300f5a470bd7e47cea7b969f2fe4ef11fb9de5f54abd8529",
+      "reviewed_sha256": "747621d56b3f837ea9a91f13de77fe2bd6579d97ab0c5eaa4f9ff15a00b00380",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "82960c1f5290d1a75253db4883a41896502b2c9b5b601db826806b29d4a90f65",
+      "reviewed_sha256": "8234af016b48aadfc09c71ffe7205446a0835c4f6d46da845bf9b011a3029c50",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "b85dbe8906aa3d9a1573b7a29747e1315b66eadad21e27bb835fbbd1b9ee1a64",
+      "reviewed_sha256": "6d5ae2db9f80658c3f434a3c140bda9bf7ce107b194531c78cd5d45cb4bb4920",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/sched-ext-hugepages/index.html": {
+      "previous_sha256": "0a2353f173f48b4077d19594568d459b4a75d9b55d3d1b9689b7ab8425e96ef7",
+      "reviewed_sha256": "b5082170f545865c98fd89d1ff237fa0cec49ae3fa3bfc76ec2a9fdd77499b8e",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "61a341d468cb81ccbfd60a179f7df1842db3a8bfe4385cde90194c758a6248b8",
+      "reviewed_sha256": "4474a986efb4471352f4dc10e33f37e1d4f97568e2c2e13f92539806f9e33514",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "e72465f8b3b725b21a9fb8bdcfa7a7316a72814de57d8a671f2f9fb5a46aebb0",
+      "reviewed_sha256": "6e6bef4027874aa13294dd994ff07db15fc128656d4d32faa75e193435865d2f",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/serverless-wal-pageserver/index.html": {
+      "previous_sha256": "37f9fc3bc1efee0c22e9c48d3d077f38465b4944e792eff8758400f550f36a51",
+      "reviewed_sha256": "5a444582f50d4f54dcb91d2215b4092ba24c6cbe34f4c2fb10b9d5d4591b1c26",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "be9e9694a65b47626b3511bd6c3b17f62d22d0c600c1aac5c1b6a15e8dfdc0c9",
+      "reviewed_sha256": "97ee3e898df253a0f46d714e928ad53775b13da9fabfd45f589541c8704bc157",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "3f030694a35c84e7810756da0615e31510e80b199ec7fc804b6372996d94be4f",
+      "reviewed_sha256": "b17b3281849f61d238e4bc7a341a3ec5bd22b0bdb6cada0308798b4f84ecbeb1",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "c57c7e4cee28e3a5b1ddb72362525380dbbd7453d6b2f18063246f293d476c53",
+      "reviewed_sha256": "121424e13c2a48b3f676cf9adad60a09d1d0cddd1567bec70a19b40790f78af2",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "0ec4bb0b7e22d4f5accf92c0cd92ae4cda4a51d62a272714e3b331e1166f21f8",
+      "reviewed_sha256": "31c9b31a8ccc6caf92db80afbc486640fb1ba4ba4c73d9ff069aa8201dcf16f1",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "e875900738ce24801162edd5f927ca301e15c8a256f68b0dfb8d4d6705c3bc89",
+      "reviewed_sha256": "1ab5f62bc8e7d64f29e276fd8b6d67de5e309479de6c3a14fb080095df074290",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "dbf63417b20e25080a82ed21dd7dcb6b5a10ff5c1be061444dca05dfe5b351cc",
+      "reviewed_sha256": "c930bfeb985423296982ef5f96cfa3381709408ac81a7c7feb8fd95a180896cd",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "2791e0a0f218ac23af7b615a31bf32d8d0577f089568a669f4c67c91338fa7ca",
+      "reviewed_sha256": "a92ed864133424ae3b6e7edfdaaeffa142956ced8630139ce99c0eb151977790",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "ec44612c9f42762f4bc62facddc3be135bce1189bdbdc810102e73de63bddea4",
+      "reviewed_sha256": "5e4d48cb968042f07648dd3e0d153bae37d46fb93919265b70a52ab1b3dbd7c1",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "b4b6715c8994901f9402e481f3c7ca8a5ee19a2243630b37530c6a4e7c916690",
+      "reviewed_sha256": "a049713542875cee04717723be696355fb84c4869081d4809f9c6ad5e9cfd536",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "7f8e4c775e957bc3a8af254b6d8f851f5ead2bf1b8288fb958a7c27f74b2e764",
+      "reviewed_sha256": "73530863e0e8aa2184290d68ed36c9b654ba08b282fed359ba6b24e77bd23d70",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "f224dcfd5db5c1241aab6a044ac41eac69f31f818335b4e0347a92e03a06c52a",
+      "reviewed_sha256": "a2eeeb38d5ac0ca7094ba26695a4b589a2aa11c01ec21e452138f3ea461643da",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "b1d2218c6dfbec8eb26fec37f4bbe2afa09bf05b138f04cc4cc66e4809ab626b",
+      "reviewed_sha256": "e34fb144d83d0e229296b70c85de46751b6d12c05d3225adc6ef5cbca161ca53",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "2790de1b982c2968a22f7e94de34549af0768d3ece1b1d42391781d6bc23c4e4",
+      "reviewed_sha256": "2cdb6872b4e34185ba79aea01b7c14a5781b63f3d74fd2ee3d14b4f77c878c79",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "efb104fea8f655f5ba6eb97b1375541dd9a3ed2995aaa1dbde1413f7ab0d1599",
+      "reviewed_sha256": "54c68b76584833589d0d43b7498a1feeea40cf09957432c87d9a56e99edff60f",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "a64e3e5d3af31bf19fd807c57836f163e5d693c6199be74c312d75193f8c9d79",
+      "reviewed_sha256": "06690eaa328ecaab14a24e577709334885c042bf80e22f29c11bcfa5cb55d206",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "9f3530686aa1168a05d0c457026f9c9d5663dd12f739aeab1a975add9bcd4753",
+      "reviewed_sha256": "889baf99b8e6ee4f23488f4fed3dbf83f28a8eec8b72924eb9fde7c55dbdb3cd",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "2160ab3f293f743be3d1cee906d9aa84595352158a3048d50c63669a09d96b59",
+      "reviewed_sha256": "ddef62c6fc3c1b16d170d67838e7f21d18621506ca03bff91c10969425b0167d",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "8cff49d2582ca910537c19d6b88853482a82433bbe454551a72f29c8c4a43abd",
+      "reviewed_sha256": "a40737267e81bca8966e3830977b3bf236475f5b39fe1cdc2bf3bce9187fc672",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "db1fe03e8ecaf08a7b32d1f0ca9f3b668229be16c038e819690ba3156823553f",
+      "reviewed_sha256": "40f8a8ac71ed803e5cb76595450f37868bbfd8488021b76ca448e12081b34ffd",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "50a80bc80487b9536833be2853d3b887c815efd7ab57eab122b6d9e6e2a99f0d",
+      "reviewed_sha256": "7e090a94f05a83f76194a3a6092696ccea8d92fac324eedb313d53733f120225",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/chapter-calculators.js": {
+      "previous_sha256": "9f5a0f9d2e653ab9de7d7a38de71699ffdf1b76019b44e37dcc24c28f80057a2",
+      "reviewed_sha256": "2f66b8922bb133d47374b6bf7276921aab1a52a83298a9414dc6891279a98ac0",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/courses/player.js": {
+      "previous_sha256": "081bc7bb3a7deb3b873400f07d667709918535aae114be3fb3cec84e81b9d345",
+      "reviewed_sha256": "512020db5ad9bd8a9ee8b8e7047a0c39c83cd4315dfef8f2aa5b503e075789c8",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/i18n-en-ui.js": {
+      "previous_sha256": "a9b5bfd2e9e2444c87cf2e12e4b1a411a158c3ae2e3857a0fb1f202e720dc16e",
+      "reviewed_sha256": "baf9cf12032536f0d4e0694f7d37535a361fe23257bf14b14d74ebcbe4776132",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/index.html": {
+      "previous_sha256": "92e310c806e0a5db67a0f827924f7a031ba5a81c8ad59769cb91f995b72304ce",
+      "reviewed_sha256": "186bf05d18536992e371127655844e96a719918db5c0e39013e785274e06e021",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "889c2a3e4c52baab9a3fab7d7eb509b82d5ca9a2266d1243d7318b683b0c6662",
+      "reviewed_sha256": "aec160ce2da9f6d009a5a11a36d1c97ee4c1161c4aaa4114699045d2bb9c19c2",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "a0a8068a9b8fdced31144a72671454160ac39c7cbc41e35e5dd379a7f036bf3e",
+      "reviewed_sha256": "120bbee8cfad2e4ae5f628a097816063db941cb8ecfb122a55e8ff621acd561f",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "8fc8cdb96363d4505b8dba47891ebc55e1bc10cff9e6d83d0cf59441df89256d",
+      "reviewed_sha256": "54d3c8d64e27005a6a7d765367ee3b4549734b2f13a9a5813fcfe9cc69d0bbe8",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "4450f0ad76a4ed03d860233a673d306ed8eda3c7ed3395263def4e606731c1ae",
+      "reviewed_sha256": "08f425f5f627be27289acff4bd1050824ff14a7fb4b1ed35c66ec644dab7e04d",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "96090883394ef01876268561ead97bbe285623d19c775dd4f6ac018fca9479a4",
+      "reviewed_sha256": "eade68fbf3b7933f9190f0f4903412187fe5f13bea770a9b5d06f1ddd59c32ce",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "2f04dbd0aba5a458e19c2172687439a4746374ed5b81fb2fdec40b6f3004f59d",
+      "reviewed_sha256": "79a89d590732112622ddc7162c62695021b3d83632aa44b6a30a5cc26d6ceb0f",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "407bc0daff45be989190bbb3d956d3187afb6e6baa9a344b0f99eaaab63f37c7",
+      "reviewed_sha256": "4bf4648a6cc970acbbcfce26dac7efbef167df86fe41df4b4eeef20091cc8363",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "c12942a2402cfa89163a03ef607fd7419854dd76c861a442634965d896454609",
+      "reviewed_sha256": "f7b944d4f79d45aabec0e9d262eca7c8333b01108e2e738217058b372e0f6784",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "5334784d422def6cf6fae526356c477d355ff066d0e31fb7eaa140b982192767",
+      "reviewed_sha256": "e3d58f795bb591958b97f4feae3d5264da6ddf9a7220e1cb2768d88eb140d44d",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "5d80454e584c438a1f244bd69e935cf495cb4984f8eeeeca95c9af7ee9954fcc",
+      "reviewed_sha256": "d1fffcfca9b3be12a75b904705164d4450ee0cd0cc78f0f8a965933667188b18",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "51b0afce64fbebde001d249aeb7e5c8bf445157d9dd9257185cde30449d61cd3",
+      "reviewed_sha256": "5ef2f56240f06155ffdecafeded34d1c2c3967c88d91e9fbcc7356b0e5dc60f3",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "d8d4c264e4e6e22e9c8104100dca900b558eb9fc83282fb7de2cf4dc5d1af196",
+      "reviewed_sha256": "b2876f867842d6783c949320d9db75e2b244fd09f5d5d382a8178f8c58ed307d",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "88bba1b8fa572e86532579a69ef30f117569d2858ca8684b61e0244ea688734c",
+      "reviewed_sha256": "35d73d52d4e8dd7083353c12b20c5be143edf50f812fccc59149935db98eb4c9",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "cb745b0a56bba0090e460c6fffc54f97ae21ab6f3c5efb34d657e21fe1c8c92f",
+      "reviewed_sha256": "ef65d6330d2fa7e8b462a13369825105167f0f247a577b86736b8cd2b1bd9a9f",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "579b80e15a5c79fb34be13266db0796ff67ad92acf81bdcdc08dedcf5d8d156f",
+      "reviewed_sha256": "5f101ac8653763d9eb5bc72f783feedc36e050f7b757669c892322a416ba7bd3",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "01a4958e8909f340529b857f59a845e08f48ac3bcf91439e5a8f0f764b389478",
+      "reviewed_sha256": "9af002e2b30ee5b7ef4d8e6199fe832625227f9e52bcbc9ced5cfa79d0dd2bb6",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "5110b19987a4a6845e4556ef712d6251216e2c6e12b8667f8ec597a4cf96bc7b",
+      "reviewed_sha256": "afb6ea38c73af8eafc0cfd9613fb64851065e9488084c612753f2133188069fd",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "cecd0eb7aa722657ebce1f926f231b85bcf4a131d551a3db97c7edb740404c1d",
+      "reviewed_sha256": "e59cfd1b3c6be6e69f0ac8fa65918b3e5c7ae8b211f31c63ea89f0d39409d75d",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "4cb2a5efd32d5306344bbdec3274465245ab97d9c3f4b81caaaed3b1efeabe21",
+      "reviewed_sha256": "58ba3f47567719d39ce0ac6c52e29e2bc805062c29f16c77bfb732b542063819",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "09c01dc6233ad349a311e5f2791df4a101f44de211e71f3e1ba053d7aa82e0ac",
+      "reviewed_sha256": "3230effa30aa3866b72b9918220bc47255217b6b0ada7e5aced44262fdef310d",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "1e8f8e1cb5133aee3799e24d928f6fb86fc0c8dc646d0b554195bf0ec101223d",
+      "reviewed_sha256": "bd96a4857479cca8bdedae6e624a849982a2bb6d19063067bb11fdcf841a292f",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "22a51fe67432933412c28e5e3d7d2de1723a069165eb623cdb93ddcc26fa80a9",
+      "reviewed_sha256": "f77d14e344f41171163f52e0ad0963fe268bb2700889fbdedc64f828e7d0f79d",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "67078b51496de90532d671c440513638ab8e5f855d1b5090a4da82834d1cb0b2",
+      "reviewed_sha256": "6252481ae36b6ce1fc8bee606b854f2c405940b1aea9d33820d5ed2d19612aa7",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "597fae84c13e2e1a57443db6121aee63402804cd863cae4c23c8df2cfafa4a19",
+      "reviewed_sha256": "811cc9ec2523d500ddce418f3f23b1600ea5897e650e3d665ccd67bde17df378",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "676657e2594550421d99a2af4044070e48de2c0be5b5bcda27a7449a254bb522",
+      "reviewed_sha256": "3bf71176afb9cc84b1ada54cfd86ca6c3adf6b38263536f4c0aa919c4517bd7f",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "882c47efd5354cdf5753760a6f1e1bc29afd433e72708b18da14f75e6568fa5d",
+      "reviewed_sha256": "4ed40e520f0550678bb54e887e38a77090bbdd162ae26fa8ca573b70824697e2",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "1747b832a40ad7a76d72f9d833ce3c1403db21b5c28477fe01097c615084a23a",
+      "reviewed_sha256": "87d401fd2c00d374dab86a28976e1682bb58859c0629976cc01eac5843cd554c",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "043ce362b2ad6aa206a9f6a118e35c0d7ca159c35aeeeed0c88c48b86c3e174f",
+      "reviewed_sha256": "aff8bb72dfd5eb8afd0bbf7cb4ee28ec671bd10ab35e29ebd58695d304d0bced",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "64465c0740ca182a42c4227cd054bea10f7cd5ef4fb949af7ba727cf5a8a0f7c",
+      "reviewed_sha256": "25d461377d7059b94db03d112daa373f53827e148a9e911b06a3f2cb9bcffe77",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "3b0aec94d1c3f23be8939ecfade0d624f5c5c52fd3791bf7cc6a12af66e2306c",
+      "reviewed_sha256": "a8c495490274b2b0f0904c3023d30022231fc5fbee5f62784d0ca5d41ecdc36e",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "2c6a37c36109a96e77a484e607cbdbb095fc6afacf9aef4825293d2057e23349",
+      "reviewed_sha256": "1b4ceea2e2151a15d6312f15ec166aa4d37e48ce8e5b8b62ca9d829f55867eef",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "91f495fbac85a5a6ea57ef051ee7a2f4dc653e445403ab438d7562172dcf07b7",
+      "reviewed_sha256": "642b075a493933d315c8867b23e2a488a901ee17a9e49bc568b61ce16282d816",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "15a58e45f6cf8496a9ab6de070def7162ecff49f7f8960b1d5f3983adf6b4198",
+      "reviewed_sha256": "662206585d95f65f0165193fbf377175dac6974f73385aab22ee87ff2fdb9bc2",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "bda868bc5bb2ddbb787f28d1bc8e3a97db48122b69ee282796ae50653fef32c8",
+      "reviewed_sha256": "ba9920131b6d894ce69afc1133ee534b5de29174b6ec776aeebc2b4b30ce5a92",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "303833a998bbb3bafd23ebd5dd91a0b001044d6215d107b15db0c11b31965f81",
+      "reviewed_sha256": "ec8ef2c72e47505be8040e2b43b6ad7de906536ba486f357a04ea8170d09e37b",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "c7cebb13b058ae8bfb5cc63358caf66efb0f6c2d7f59d12da9719331653f13c6",
+      "reviewed_sha256": "49d979e7becdf1a4909ba3ff4abfc88f37bcfbba85300dbcffdd981807304453",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "1fd0e667a39abc2f5d35dd11567a2056575dcb804b638a1ce799617eed49f553",
+      "reviewed_sha256": "6d716e8c8afaac7a810033748079be2fdbdeba2416e5aac482b61ae4ab8e17f0",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "dc998c43d1422dfaae0321dcd75473dddfffb291f6f5efb675fd6ddc15632ff4",
+      "reviewed_sha256": "ab851bd0b867b652e7a67aadec2c497d0871f2fa0ffda32a0fe272a09f69ad1b",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "e608f33f7264f4f517b624fffd3f7e3fbba3c8da45999fe479a1704aa1b1994c",
+      "reviewed_sha256": "bc3409a41871370b5ba2205346e51cf05a646e19be9c50a7eab5bf27480b36b5",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "36df4126151c865dae7eb581888d0978c01806d9c808a11f4c944bd6f434004f",
+      "reviewed_sha256": "04f6c7d3576c27878b3b7ff402aa1edcfb0f5b7b1d20387388f30c5067e2923a",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "aaf719d0bfbde8e7a7e37444b0d29bddd7de94fc929214eb598dfac94aba9cd0",
+      "reviewed_sha256": "36ebece5df0aeba6fe4a07b63c02d14bd0c02812b914345009294e800aa5d508",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "58192f2a161587e77bb04587dbccc47f9f4a0bdaa5b7266f082938e3cf16ea8e",
+      "reviewed_sha256": "13de3cbe47d8e05406b12f4a4280477238f18398beb0fc3e25ac8e44559b7ab3",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "61c463a52428124170e61ff2d96e08e9874bef8fd34372d3f307ce7f05fb925d",
+      "reviewed_sha256": "aeadb2995442af0d23ec76b3d4b66b6de5abff1d7219cc4f476b079711e7143c",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "scripts/article-reader/build.cjs": {
+      "previous_sha256": "0c5115941b4848530c96dc277c9ebf2468cdf03784d298011a03362187ff999b",
+      "reviewed_sha256": "7e268e90e15a68f59df7c7878a88a0c3f237f0d17f1b9f5ffa6773b432f7a1be",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "scripts/check-chapter-packs-perf.cjs": {
+      "previous_sha256": "91bcbb596cfcad60c4f2cc96f7124dc27d4506db5fe0cdaac9b599479b083d3c",
+      "reviewed_sha256": "fdd3ec8585154b12c2ebb70c7c0a33a8c10a963956f2389e28e6bfc7f8163303",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    },
+    "src/course/player.js": {
+      "previous_sha256": "081bc7bb3a7deb3b873400f07d667709918535aae114be3fb3cec84e81b9d345",
+      "reviewed_sha256": "512020db5ad9bd8a9ee8b8e7047a0c39c83cd4315dfef8f2aa5b503e075789c8",
+      "scope": "Wave 144: historic sub-120KB reader-runtime.js (119.89 KiB <= 120 KB) & sub-135KB initialReaderJS (134.95 KiB <= 135 KB), player.js below 530 KB (529.79 KiB <= 531 KB), chapter-calculators.js 294.03 KiB <= 295 KB, and i18n-en-ui.js 440.23 KiB <= 440.5 KB; 100% 0-CJK WCAG aria-label/title/placeholder parity across Collection Hubs and 132-episode Studio (+ [data-course-lang] ZH/EN toggle fix); 105-chapter Mastery Card [data-mastery-done-next]; and Studio mobile companion [data-mob-done]."
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": [
+          [
+            "sched-ext-hugepages",
+            "当通用 CFS/EEVDF 配额调度在多 Chiplet 大内存机器上遭遇跨簇缓存失效时，进入 sched_ext BPF 专属队列与大页治理。"
+          ]
+        ]
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "sched-ext-hugepages",
+        "prereq": "先掌握 P0.1 Linux 进程与 CPU 配额、P0.2 虚拟内存与 OOM 账本，以及 P0.5 CPU 多级缓存与 NUMA 拓扑。",
+        "required": [
+          [
+            "cpu-cache-numa-cxl",
+            "理解多级缓存行与 NUMA 拓扑延迟后，深入四级页表 STLB 覆盖半径、2MiB/1GiB 预留大页与 Linux sched_ext 末级缓存亲和 BPF 调度。"
+          ],
+          [
+            "virtual-memory-oom",
+            "在标准 4KiB 按需缺页与 OOM 账本之上，治理透明大页（THP）同步内存规整引发的尾延迟尖峰。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cpo-ocs-liquid-power",
+        "prereq": "先掌握 C2.4 超节点互连与智算中心（NVLink 机柜背板、RoCE 胖树与液冷基础）。",
+        "required": [
+          [
+            "nvlink-rdma-fabric",
+            "掌握超节点铜缆背板、RoCEv2 胖树与基础液冷账本后，进一步拆解 1.6T CPO 硅光引擎、MEMS OCS 光电路交换与 120 kW 机柜同步功率脉冲治理。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": [
+          [
+            "serverless-wal-pageserver",
+            "对比共享无状态主从复制与新一代云原生“WAL 即数据库 + 多版本 Pageserver”存算分离架构及秒级克隆分支。"
+          ]
+        ]
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-wal-pageserver",
+        "prereq": "先掌握 C3.6 LSM-Tree 与列式存储引擎、C3.4 存储备份与时间点恢复（PITR），以及 C3.5 主从复制与故障切换。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解不可变分层归并存储结构后，拆解 Pageserver 基于 LSN 时间轴的 Image/Delta 多版本页物化引擎。"
+          ],
+          [
+            "storage-recovery",
+            "将传统全量备份加 WAL 时间点恢复演进为“日志即数据库”的无状态计算分离与 O(1) 秒级写时复制分支。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cilium-ebpf-cell-architecture",
+        "prereq": "先掌握 C4.5 Kubernetes 网络与 Service/CNI 机制，以及 C2.5 io_uring 与 eBPF 内核可编程数据面。",
+        "required": [
+          [
+            "k8s-networking",
+            "看清 Pod CNI 与 ClusterIP iptables 转发瓶颈后，升级至 Cilium eBPF connect() 原地翻译、Maglev 素数环与无 Sidecar 分层网格。"
+          ],
+          [
+            "io-uring-ebpf",
+            "将 eBPF 验证器、XDP 与套接字钩子原语落地到万级微服务负载均衡与 C(64,4) 混洗分片爆炸半径隔离。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": [
+          [
+            "cilium-ebpf-cell-architecture",
+            "跨可用区架构仍可能因控制面毒丸全局覆灭，延伸学习单元化密封架构（Cells）与组合数学混洗分片（Shuffle Sharding）。"
+          ]
+        ]
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": [
+          [
+            "mla-dualpipe-kv-pool",
+            "在跨机专家并行 All-to-All 通信瓶颈之上，引入 DualPipe 双向对称微批重叠与 MLA 低秩潜注意力协同加速。"
+          ]
+        ]
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mla-dualpipe-kv-pool",
+        "prereq": "先掌握 A1.9 FlashAttention 与 IO 复杂度、A3.8 MoE 专家路由，以及 A3.18 多租户推理网关与前缀亲和路由。",
+        "required": [
+          [
+            "flash-attention-io",
+            "在分块在线 Softmax IO 优化之上，用 MLA 低秩潜投影、矩阵吸收与解耦 RoPE 将长上下文 KV 显存再压缩 56.89 倍。"
+          ],
+          [
+            "llm-gateway-routing",
+            "将网关层前缀亲和路由下沉至跨机 RDMA 全局 DRAM/NVMe KV 记忆池，并用 DualPipe 双向流水掩盖 MoE 跨机通信。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "multimodal-computer-use-cascades",
+        "prereq": "先掌握 G13 多智能体窄契约与浏览器沙箱，以及 G7 智能体任务评估与独立产物验收。",
+        "required": [
+          [
+            "subagent-browser-harness",
+            "在单向分仓浏览器沙箱与宿主事实核验底座之上，构建无障碍树 Set-of-Mark 视觉锚定与 180 ms 界面静默防竞态屏障。"
+          ],
+          [
+            "agent-evaluation",
+            "将离线确定性评分器前移至运行时在线门禁，驱动高性价比的大小模型级联路由（省 71% 成本）与时间旅行轨迹回放。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "sched-ext-hugepages",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "cpo-ocs-liquid-power",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search",
+            "serverless-wal-pageserver"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "cilium-ebpf-cell-architecture",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing",
+            "mla-dualpipe-kv-pool"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness",
+            "multimodal-computer-use-cascades"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 105,
+    "reader_mastery_claims_added": 0
+  }
+}

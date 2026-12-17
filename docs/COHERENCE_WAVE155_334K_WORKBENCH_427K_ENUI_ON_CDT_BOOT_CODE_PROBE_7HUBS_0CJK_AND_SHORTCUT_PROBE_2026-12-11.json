@@ -1,0 +1,3383 @@
+{
+  "reviewed_on": "2026-12-11",
+  "base_source_commit": "c8b635642dd90c8530b95405cfb910e23b793ff3",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE154_SUB_115K_RUNTIME_SUB_130K_INIT_558K_PACKS_92K_GLOSSARY_QUIZ_PROBE_AND_PROOF_PROBE_2026-12-11.json": "ec1f56466fb2931fd8596649294f0ed28342548a1feb01aca422d4fe251d3cfa"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "063be43fc8f6f780a784b7cf5f0f5c6ee3251e44ac2056735e3a84760e3a07f3",
+      "reviewed_sha256": "baf66f35ad463c45bdbb8aa4fc821e29b81b36c67a098339f4b8b71628bd51b4",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "947938cdce8c275efd284cbb8b768b0c4cce916bae28446f4d8cdb787fd6a70e",
+      "reviewed_sha256": "bf20588b959ae2e9cfe2e4da4999fb7d3acbebd98243ba5a3872add96c00a888",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "9b5aee3f18c182d046f3f5354bf2d1e243252fa572b71e5ee0138f0e103c4830",
+      "reviewed_sha256": "43a0b2003680f4b279b32a131f666142c067678b30056a7809e6ee8cad355ce9",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "31a43012f0f1ca810335b8f3664ba5d127ef50395a4b2eb721e8c12d784fbb87",
+      "reviewed_sha256": "8743785ee81d243e04e75990f1419573c475184e018ac27f9836efb5060e1186",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "3a97a83eb88fc75bca33f003b1144b518064de619042a10308b799d95b0d1c33",
+      "reviewed_sha256": "f8e76f3bc364cd1b9f6b795ff60b60564fd0f28361269c5b0cf13e04b24238e1",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "174a95d8455d0096710096185438f2f543fbe89f2f0598c8b6c715fb404b3030",
+      "reviewed_sha256": "7e82b7786208d043016fc6c4e6bf3f699c5b0d0245530a7158ed338b260638c8",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "74da220475403e9c87c118010771a4872a37c08ace2dd2c46e24ca143d04486f",
+      "reviewed_sha256": "fc8022cb6cb67986538f3b45962dd299bc354564a28111647cea77104e4ba481",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "cac618398553e1b7777c01e9aa27e4366b2478d418618a82c4b62bc740873bcb",
+      "reviewed_sha256": "a72c9e5b2e76a7c378ca15192f4d3f297745f39ac5a68ff57540b3d4fe0b79a4",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "f8cfe656a69b22632e6873bf7bffbf4c382a223d9227b78860fa71c21059ac36",
+      "reviewed_sha256": "f3f3ac34f6b9842d6f7f73966ec50699edf5a5e7cb48009c866e14dcfad8bc4f",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "289029a4bccbd4537eeb399166abb93865c6f075f3b722df4a5114be84124e22",
+      "reviewed_sha256": "40b1c0de6d3a6060f1245ff39907a89ce686130be0b1039254c2a96944a05fdd",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "ea350d574daabbb07216e061685d41131d3d2db7c785c77a559903887c782f93",
+      "reviewed_sha256": "478fdff9a5a456ee0f26e3d81eb1d44755b2c58cf6b58d57c8dad49b775ade16",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "69b873043eb31cb12a576cc997d3b352d4cc526e6b5e6349d82bca7610f4f9d3",
+      "reviewed_sha256": "3c30ae13cd3e3b92a7139216375c2501ea4de1cae935b8f332c7328bcd312e50",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "cdfbb267de0532db3767f215027d0c086cfea8f85eac2a64be237dc862ea01bd",
+      "reviewed_sha256": "8bcb3056aab5b34cd1d92d2e640df96bc48b16b10e1c7deadd97ad61dd03310f",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "7d9fb4896320a285a5cd2ed8ee0ba3711e2231ba404cb3cab84439f41d95f8dc",
+      "reviewed_sha256": "abc4a59a4f423358121a0bb470423dba8ebcef9aa3452a20d4d9dc6a50b6995e",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "3c9848428220e2d3dae72053479fa810ef6681f6acdf218283c122eb08d281fb",
+      "reviewed_sha256": "ab819bb7589bf72d37d293140b058f58c70cc38829346de7bb0c38f8957ade51",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "b372d8674a191cc55ac12a1fb2904d642d6a7dcd35179bb4e93c1895149cc9c4",
+      "reviewed_sha256": "ee74d08b4c0e4c7141a76681783b3baa3d84f43f6a8aed6a46cac06656be9380",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "aed4e7d103e042173855d4df9c0809e93de4960ba6eeede9ed33c255d7d2f27f",
+      "reviewed_sha256": "d3840b46e0415bdc6ba84d8db12a8cb114f6cfdf9788cc7da4408ac4d07f89e7",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "670a1cb1d4232c27afaf90611285a4293ffcc3193322217500f1702c0dc92cc8",
+      "reviewed_sha256": "87d48d043acabb4b4c473c9bc3bea81fc8f0b9a4beaa633d113f867cbdf7b98a",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/cilium-ebpf-cell-architecture/index.html": {
+      "previous_sha256": "d7e7804248208861918007d3245b34f0cdc485d7f110783550fb6c72c0efa32e",
+      "reviewed_sha256": "4537bc128636464732f09cb5f6aa401810ff3031b5d3a707a8ab4e643aa192a2",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "3da2b9e21b2dd99b2f2af22c27ac9a756504324eeeec91b17e6cebe7cd332025",
+      "reviewed_sha256": "b13d9df9adffca6cff07e53a46d6f550ab8be052a48a50a36599ef4b8f397e06",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "f648f7e0bd9369732b2a0631fba600595aa98f8ac0af11f2f6e51cc44f87a3fd",
+      "reviewed_sha256": "11146595ddcd35283e57a70d7987f0f0f5b65dda8f97b1d02cac2b5e11bb86ac",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "959d79714fcb420bcb1b5c539bb5feb7f9358d47528b7ce2851fb8acdcca6cfc",
+      "reviewed_sha256": "c4033fb23f3cc541487d75aabe91549c0148c18c589838f50ef714a5f682a1f6",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "4cf6d1539ffedd81ae69ce540ac73c9d322c3c474e9d0e36235e8df5d1f81312",
+      "reviewed_sha256": "0b0bffea7e57cde51390e2713aeb55d3aa1a8121dd2f8b6c1e94cfdd8ccdd8dd",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "c0062dce329bf1c0793d509e53d68326654a13135b3a4457c45b2464e16be369",
+      "reviewed_sha256": "a401cce6bac5ce4cb506cd6f6c9e55298cc35d03c5d9007ff12aa3191f97a491",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "e37bdeec995d4b4d8a106f261d2fa52765087e3e04bfdbbd92b8b58bac026b5c",
+      "reviewed_sha256": "970228a71adbb47b0e32acf0ed692e966159e50412ae37fe7546ca61552cb2b6",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "0012e331d1d2b45eda91352c0453355fbf7ae4fa0a2f8f3a7f40b5d7735b3222",
+      "reviewed_sha256": "58602a6fbd98ef7cb557335675989cf8eb946dc75e94ee6b1bbfaa7e54df6eb2",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "c51bc187ca62c11f3668dca737b470ddaa677bff3e9418f540b890528092fc64",
+      "reviewed_sha256": "adff4504ffaed5f4a3b5931b26cda0075c9176bdb407d04286b0ee30a5e01fdb",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/cpo-ocs-liquid-power/index.html": {
+      "previous_sha256": "eb79c0b08198b9ccd261f8f6e77cdbf96395c6dc9f9028edeaddf62872e49613",
+      "reviewed_sha256": "29e1aabee761ea03c6e97223295d6b87d8584e283dc90ceb1152cb6099cfe114",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "67cd6707565233654306ff18d873628652808b3b1e9e5a4a1e98c33183861025",
+      "reviewed_sha256": "5cb144e38b38b7e2bbb4890c674561c8c462db81c6a5db16e16bfb316aaf5090",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "b0740e2b0a27ed9cfdc41ffc31b313ea817c6de7e907039b99c6c709959409cd",
+      "reviewed_sha256": "a9743f039632b91d21d9518d6741c67c742ccc12f2bc200189fa7262f8ff5421",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "31f446d1c453214ff8008afbd67fe95f00e3fa76da2ce83acbddb94f35c8ae7b",
+      "reviewed_sha256": "b4a4610f23a3d52e49e83a120a7b9cf03c7e8c2f0e6236e91d3cd055c7aa8bdf",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "7d4c960dfe97d1c4f80711e59b0ddb80851e4c37cbbc799e8eec581480c183c1",
+      "reviewed_sha256": "d760ec2791df10bfd045f1d56eae11edcd5701ec468a88ab888131b7d0f13333",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "ddae58b584ad0c1d7e101e66ee9cc85978ce563539912df082fc0b617b0f4685",
+      "reviewed_sha256": "22ef3a1fdfafa8340b6caef6bda92a49ae07c1acfcd417aa46a1c5b0ad63b98d",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "6661febd22ba7b4f0cd47589d0d439a5073893fcce82234345eecd4014a00286",
+      "reviewed_sha256": "7550941d93f01385229b7e064410a27ec794ad3f9bcfd27d42045a3f752fc2ae",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "9887217758df7bf418c4463170b00f7b470dcbef4c1376f336fffb72c32dc743",
+      "reviewed_sha256": "80fa386a88b8b8cd2bf68eb0e1cd66bdd5a9dee881245cf856fdf88aa13c6c3f",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "62693c126ff3f64bb2f115ae0915db0045c1449702627226d948522d60479bd2",
+      "reviewed_sha256": "d827fcbe6974f2c39ece2ad0b55ec33c870618c11bba880b34424df6b2898974",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "254d320de2fccfb393bd0fb2ff31666f0b71d8db43b2d2f45cad0b0861d4d7fd",
+      "reviewed_sha256": "df6e887372158f16d4be894758c8653c4cc7506bc29503d89eff1dcc62058609",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "8d31b4b4868835eb5c2d65c7f843387d8f161c53be3ee1b660c187ca6df248fc",
+      "reviewed_sha256": "3ccd693ca4fc95fa9cf248431a6526f85ec6f408a6dbcf22e175e597ab2cb9ac",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "3580b7fa65316bed41c56dd8e8fd7dc29661e3f9f7a7aabead26e2e25c80d1fe",
+      "reviewed_sha256": "ed9f4ee5c3469ce4962432afa25272f8e7af0e709ae2956180e8e3bf29405fa6",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "495fab3df57529e88a50488fda1be7b9f98acb5b4fd214f22d7421eef69a203a",
+      "reviewed_sha256": "7a9b3908c419ddfaf57a16d5df665d3e1b71cb146690e2d4e6bc1ed524020a0c",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "97889a6caa918b34f41fd588e872948a0c97270d8f1866275e08f199261182f4",
+      "reviewed_sha256": "f03ff5e897bcbd30d8f60183e92c2c8104622c687bc3c376a2c013edf8ef09d4",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "0166771384f25d15d7aa7308a906b2a7d1cf262dbe9f901bf1c715acc376e4ae",
+      "reviewed_sha256": "420a6dbe0b09b180e3231394c7e53e8d44d4aed63af18df58024d4b5109b8bbe",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "af2ffadd9b9819240866fe627e37d6d430ba394154c0e086c428c9766e2c7fa3",
+      "reviewed_sha256": "378bfca1170fc38b66f8b65259f2fba5d1948fc0f40fc31ba0c580e43b8daea9",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "ca018c66f775416030d6a5e2a0fd339a3107b88a3d5f003470f49e0d1a36a6af",
+      "reviewed_sha256": "b069dcb6cbe38548394a4542f8fddac9c9a7e9a389b1f8f6960315df13c8d630",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "0df2da9505803783c40b47c22a5a207de968a1a3a98338c03dccd58c93395958",
+      "reviewed_sha256": "af10508cc94fb49a9ac5faabea48169125d51e6b0c43d108c0d6c2d933ad8ad6",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "85e59875c3037e56aff8fdcdeb8d11d5e63cabd024f777427c0921d59ab2a00d",
+      "reviewed_sha256": "1cd72f6dc71a9e49e19c34fa6dce87ad3a1769ec61dcc02f606af74a10b4ef87",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "4fb435ec1bc2d15f917a5c96fae124233eab07146467a0e90be7c441d3a4f45f",
+      "reviewed_sha256": "ab9c39cc2f0310c59897a912a5fe8281d8bacb78453bb2cd9d966b1e4d09368d",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "d25aca9aba6c97acf92c42fe3b5f4d771d83a83d34a48e1d97610b2f7d22cca2",
+      "reviewed_sha256": "c9b4256812d2283c25331212f9f2c5fa65732989e27d1da66ae76cbdcb541c71",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "7eca70e2fd0c74fb9d9203feb876a1610726b6b5c039efdd0444e887221a59e0",
+      "reviewed_sha256": "024fd0778e325d82c6b257e239a84d680c20a1ecd8efc621eba3ac8d6c3a5631",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "a6c8748dbcd395534f26d4e053e2060fa36ede3ddad5f42ad42782b07a6e53aa",
+      "reviewed_sha256": "96c790c270fb5857121aebc35e1798f28744b340ca68324a7c9acd68a72ece4c",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "04f8de42a0e8f8ec5a29af4b37b2e9491313fd41a054845eebbcf3eb5bf449af",
+      "reviewed_sha256": "7c59eb78e178e60ab735f0d8e129eec832dfdc24bdadc76fb13d486f9453e036",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "15d7ba8c70c314fe9330c1c1ddafd68bd88a7da75dc07c2261fdf2c3bc73c78b",
+      "reviewed_sha256": "b9275cd3492e6b205751bf94610f880a25a770067549eb28046f0e51df2d267a",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "e9804e9dc63690ad1254bdcccaba565033ab38fa2b9cfe8ac2216f3f166b26c7",
+      "reviewed_sha256": "ea97c24b290c14cd332935c53c92742ad6ee78416fa274d9582e4ce4b20a0a55",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "be40212d083e33542e5e6376e40271adc28d0adafabbeaf7e9babf795b4b662f",
+      "reviewed_sha256": "a83e095c34519bc093637ef54dd0fb01ad6ada6fc84e850ebe3dd2040c94b729",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "1ddce450495ad1d0b3e22bda6dca19fdc28b34de49f20ca668a0469e016257f7",
+      "reviewed_sha256": "49b3a45b26b2e392f28da96f3e1b667a22769662385d7f98f8d9f0defc5cd7c6",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "cdeab6515b89436b36d9e3e5ede9a0e06753fc1f30770e94735ef84d5c3b85ba",
+      "reviewed_sha256": "5e1f87cc0273a9279849f2678a7a883694ee9f13344df364a40d20435b8a5881",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "2b46bdda8ab7832812ff5090925623b6b9266af55021932397e38f5201cff29a",
+      "reviewed_sha256": "936f01dcfc05e47be8eaca6c2bf0d1adadb78bdc6a8161297465104ce2b941ec",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "914686cfb380d2a3d9f4365a587a992aca94e06499401f2c5c47affab2776911",
+      "reviewed_sha256": "fa82958bd5a82746863b96cf4823e4a3bd7fb68ea3ccbcb622a96bf095a2d283",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "b0a7ca18c2f9ed4c5cb5bcc0117f3c31ef56ace2752db7a6314d93e6cb7ebe4b",
+      "reviewed_sha256": "5f32a03ffd5f275e2e9a024c631358e1b0fa1b293e84faa2899f9cc967050580",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "3c9cc467b8bce4f85589a17aa96de6852a3f6c8445c8ff131c2c1e082f8b51b1",
+      "reviewed_sha256": "9bcdc1cde65d22e0b89bcd21a2399dbc24b2ac96780306b2e66763448f5be73b",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "8c599ffc281006ec76156071c978cc94fdb47884b16b1b24152844e68ae5b1b9",
+      "reviewed_sha256": "6efe863f7e616216eba0815230471ecc9861e16c4ef32d3c92f397cc667f8ef6",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/mla-dualpipe-kv-pool/index.html": {
+      "previous_sha256": "65aeb95cbeafc5252e1a2302549564650ac15b45cf531117500693a5de4da790",
+      "reviewed_sha256": "caadfd7b37d183ef8be47271dc78c66adf95d0f4b7e83fde6c3bb90b5354cb07",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "6b378ff629a2e8852d76f6d47e7b5f6cb684158cdcc6eeb326e9a0ee6984ec0a",
+      "reviewed_sha256": "c7b3e4536bacdb47ff9b5c46ab3daba1bcca32ddec4c48d927cbbe12431761c2",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "60e522ad580c177a790f873c5a5398686fd439ef56be2d5cdbbae9fc1d9e4c08",
+      "reviewed_sha256": "ecda9d8fe3602bff7f34a89ba9f6126d0a2b7f9e2e6f5b69e8a5be774d3cf5df",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/multimodal-computer-use-cascades/index.html": {
+      "previous_sha256": "3d6b17ba649168d16dbb09b9ef91cdba8b8d39958e57c79862c2f414b51b2aea",
+      "reviewed_sha256": "5b04144b1ea2e5898dd4ed746e8bc0872ce8d6b6d2db17e5ac51986b2e0d10a1",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "39ef948bc7439acf6709bd80c6766f29852d42341fa996825c64f91c6e308d49",
+      "reviewed_sha256": "75d767bb31e9984cc4bc822f46b4f8f0718676025c797d3e1bfe9459e6e55ef6",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "d181960fb9844d582a3b037db9acbd4ec546ac61e6f43f9217d30654cbadfb67",
+      "reviewed_sha256": "cbd320f22e5b2392ac268543ff07155d2ab00eab0636558fc785178ea5701960",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "a6d7fa2d559341e5b0a5748997c8ba44f3cd2ed11c1720c44dd5917368b7989e",
+      "reviewed_sha256": "7a91629c8e35bb05a4eeec3a03d8df4d3c14fdf3100ae4254e5df817dd8b2d7f",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "14164dd42297edb426985b1e7194c5759acb30da66c4c2fe94788845791a4b2f",
+      "reviewed_sha256": "e5aaf3a5c6567e04d911d2c72a8ca4a3cf0ad9f7dcfdae8e4059adfa80236338",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "0c49e1009654bda49d4c0bb4a55c4fc30dffa32e426a39127ae78c072a5479f4",
+      "reviewed_sha256": "d4a90cefaa838b65c6b06b0e913de6698f887267b28d891b4decc26c719f7b6c",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "f9daa2351f0fc622f0a4a311b2c5fe020f91dec279c82f5f62db7756c6e0ed3b",
+      "reviewed_sha256": "d30d3999656d53d573565422386951cbad4474015dfbe08fa2ba5dec311cd7f7",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "0a24d636f48c6b202555a5fc1755ab905106d941d65d8a790b439f9eac7ab5a9",
+      "reviewed_sha256": "0ed8e40058435aa3703677e80aa9cea93a57198627b243a9bc92c89982461965",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "f4ff66334b954ad6c5333790a8a8dce0e347fc52d615b3b2e4866872a1aed42f",
+      "reviewed_sha256": "5d107370957eb64552f6a8292d2445e5a0b5f0d480b2b5f75b0527eb53250207",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "d99b0c11790de7042fbe5b941a40c99939a66728801c55b9e0cc3f8b142c1ad0",
+      "reviewed_sha256": "a55586eb23c8537506ac4194b4144fc7968dc22e6ebf988cdb783838efd67b0c",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "7881d7bfdb59a92b442074e90f65cfd98859364039b8b044baf3f7fa3f29e8a8",
+      "reviewed_sha256": "44d75b79a0fce08bb9b92788cc747fcf8f368a77056c23b3dc08a4ed10288476",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "a36063c8f5e5d8637f516866f38868d45d92b399c71c6fc89603e7bb6c64a728",
+      "reviewed_sha256": "c5be1c072f8f7530f8d8d9c7b055bb37bdc3d3ed20fc2d152b82dd6265f66a8c",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "f9dcdcc8ca782392dc1f4654a26ffc34b864b58665da8b255ead56dabe83d3cd",
+      "reviewed_sha256": "187cf7f4eb23c3050fd7882857424178bde30983ef40de84b90d56dd39d7881f",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "986799a3388a38b97b9635e8f174d1e029487327cb2d601fb4044457de3652f8",
+      "reviewed_sha256": "13082b7e0faf3661d3cc35301db9b9297a126d9fe39b53936e699fa03c21053d",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "b0bd08d4fb6c9458d00574d2c9ba1a86e2fdbaafdaf3912fb553df0fbfac9891",
+      "reviewed_sha256": "1048452e8beb9451b7a47c6887dcb1a90f720d154f82740fdd9be92e3038c4f8",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "716a75be6efe0b9ee83883f8c5421e39df486f7d39a33dbf526f35d9c7e0d9ae",
+      "reviewed_sha256": "c1dd9d22cdc8223ae51076e658585dc4101e305e27b39d54899d5f2872d9fb69",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "382175813771ec9020cbb0a8a46e53a9066c7bdba83522283b4963b870f1f5ee",
+      "reviewed_sha256": "cc65ba7e75dffff8634108300944d02c79ccff0ff316ec758129c4c7ef23a1d5",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "42d94dd779aa52bcc26a33ba9f892171be348c7b8b6cc0e61add7610b7e5d0a4",
+      "reviewed_sha256": "4b4fae940e56337225bb91c0f5e34f6cb302ea59b4c302d12be7275af8c8e556",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/sched-ext-hugepages/index.html": {
+      "previous_sha256": "21e631ed1f0aeebc089c0342a4fb326482488267969783352fd8df82f0773f7f",
+      "reviewed_sha256": "43495da225f21652e6fe44364f8af3b479b754f9017ed2849ff9aa3673fe21d7",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "8a43b231596b8d80287dc5f5e2b912c2a6098fdbb49c576e55cfa3d51818185b",
+      "reviewed_sha256": "71b588a2d392ffb998f8383e5f9d6bceed1a9664acb31cf58dd27ca8d8d4be18",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "9bb20299cbf4d52ba0392230ed16e4b8f4ecac8d4d72f7d5938576e01a0f80b4",
+      "reviewed_sha256": "acdb01c73d5bd19adef44cf9d2c81b8f65787f7094a679dd289a8d4afc24a4cd",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/serverless-wal-pageserver/index.html": {
+      "previous_sha256": "1f3aea8d5c5743595699fa69465589d5338a60928979165a1dfeb7f26f035915",
+      "reviewed_sha256": "ee1e32b9da90775da0f609060599eca9d00ca04edb50fe68357ac789943bb47d",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "c7e03f9a7f07a14ccab005d4754e396da074d456e991c2a8ffb4966f331c0c08",
+      "reviewed_sha256": "e90aa53f800b85548df806a4ebcfb43603fa113cc4208948e6c715677fecd9f2",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "45ff0b8a69729398547bfd09ad65645d8dbd93f57f89835cf0813af70d8b1cec",
+      "reviewed_sha256": "7d23094cce73f12e3f1f5ce05a1899476f2c036098c52ff20ecb68e7a1458549",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "0e32c84f69ca8dc082554bb3813150abb8fb1737a853b8626901556a695cda14",
+      "reviewed_sha256": "ec98fcdc95b47bfe20026d0bacfffbd452c35505208b994f45d1ff0f8adda5b2",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "886431fb8c7b63474f798b85f20abf1fb682e92db0c88d76b9c5cda7ca81837f",
+      "reviewed_sha256": "2faffed29850b90879c66787048b03bedb17b1bd1b60a73a8dab28c6b690b166",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "7eaf2a7ddbeae65b8cf34fc9966e54fe5ae384e31473a7f9235407dc0137c4cc",
+      "reviewed_sha256": "11e0f75d53e39c1a0b51aeca1a1940bc1035be5ae6d1a1afb24079a6cc9848e5",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "4b13389e09076fa8e14159ed0e5433251f67d86fc5a49d85f0f888f5f6ad4bb1",
+      "reviewed_sha256": "f04f277e09a751121a046922a18e5d77573882e5215ec0f0e2705340b3d3934a",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "3942b1dbda4480abd5470feb8d2788b3957cd99df94dcc81c464773be73ede49",
+      "reviewed_sha256": "916354cae60a9ef39382aa7bbced383f4216b5b4bda50c8c60cf1436cdc2e95a",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "959cc712cf032dd7a7e57f6331ee28307754f69f5cdc54180f64272c173e313e",
+      "reviewed_sha256": "6f41281f992d7be73b5abc41acf197dcbdcf20f3b73564f203d36955e3d15edf",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "71e39e05aa4158371d51131c5b9ee3d6f97314230cbab249a74cf8c422849934",
+      "reviewed_sha256": "c4c9348be26f2eba0327936265cda31f2668553bafb695dde66d0a04d2fefe97",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "bc595f1d9d62ce6ea08cf742c090bacc00dac8535108574ce949e37f3a5180d6",
+      "reviewed_sha256": "6f35149c40f2fae18ddb2d5d6b6627e1c943ecc2cb0e07a8cf0cf913b8495b6d",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "f6adaf315fdedc4c1b7eab42b66d22cc5517037e256159430395add348a5f080",
+      "reviewed_sha256": "ef790b8c06324b469ababac11d528a451ebb0b1b373775021cabbc1067b70919",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "721250aecaa182310ba96c5702af4a04fee4e3f8d6a940318002d01ac1236809",
+      "reviewed_sha256": "b5e0b7059a28ff1670538269588060888e6c43ed98df52999f2ad6ce736154b6",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "7a6dd2e1a2729d73c34e0991b42eff5263c63fc7b17b8d368a14c56666d05797",
+      "reviewed_sha256": "ecaee5f2b9dd85c550f6f1052714bea464f01f37668b7097bdd32d707148c054",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "2121071d15b0f78923939d1627147dda206b4f34a04832ee775eb676fa17aeb4",
+      "reviewed_sha256": "24a9acdc9b82fb114bbfaf33abab896fdf4946607be0bb457a2b62961c35cfc6",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "9b0280a29fa380dd84e967ee50e77edd639f0932836bd5c7979dd490abaac34a",
+      "reviewed_sha256": "241eb8f927d839e4aca0622b0d2cd521ac643edf09a9fd448be1fc9dfdfcc54b",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "099114c82ee97b909282efad793bc7ff39df484cd480143d1f2464a6d111db45",
+      "reviewed_sha256": "51fcb072c0f96aa2cd1d2d2ed8ffd396e2f25c30367719abfa3bcaecce7a49e9",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "e8e4836648f6af4b246cee6c944d8358b091b12bbbe6dda06755cc6f475028b7",
+      "reviewed_sha256": "eb04d16f58224eb2d8e5a3d9e3aa66033310765ccdcbe9f1d70cf5ca769bd560",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "454a7dc7c4b2b1e4f91353d9a60eeb0b8af2cc6bc802a4be6859a84438307729",
+      "reviewed_sha256": "5d53b1e0eb16cc59a379409067ea12b813de8b7d8d89d15b52d3564be7d49c8f",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "1c359347b85a242487f05cb66f4ce7d468d4c25377052f61ccfeea5077d09056",
+      "reviewed_sha256": "a63d188f313d5f39a66b3392f54340290d57d7d4e287c129df76c097b0e11e9f",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "c871cc60503875be589138734d4b228a94b73c23bcde69dedcdb288a2b29b45b",
+      "reviewed_sha256": "34d146713a13c3dfa47a8f4a33e0f22964b657ca96f8516c901c08674ee2a7a3",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/chapter-calculators.js": {
+      "previous_sha256": "5a44f145404c8f3e6f8d75396bd7a7abfc1f228a08202ee0d8f89d3660e013f0",
+      "reviewed_sha256": "22422b283fa07a18ae38c5e5c1f172099fb5bcdcb9b49bd0a1b3db5d83b23c7c",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/collection-workbench.js": {
+      "previous_sha256": "7889258cbb9516f37294b8bfc453c1d415d18fd7d149f6b4cd8a57d3bb0d9b76",
+      "reviewed_sha256": "88bc027e6a0a9d8e07e52c0bfed4d9a3d479efb3fdc9dc35a63a7c8f7af4bad1",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/courses/player.js": {
+      "previous_sha256": "0dccdb7293e3d524461f6186c41c4098441435c1fce89a6141f702d48f1d521a",
+      "reviewed_sha256": "64b962b1db8395015435e4c541e5cc159c6dd554f4419416a5cdfdf5a0ce4d7a",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/i18n-en-ui.js": {
+      "previous_sha256": "0a3ab274f83b3c5527919f2d233447e556a52b2d95971a7118a6d565d5019b08",
+      "reviewed_sha256": "6d82b44a448c9a5b6167ceec434fccf22f09028703beb316671facc6025d9e0a",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/index.html": {
+      "previous_sha256": "9c889542c90782ecde0c9a12d605473ecedf2b8be0e680ec458b4b78cffee608",
+      "reviewed_sha256": "215b6f9594e259978f1a16d99d0204f17e551384d8fb1d1c0878736189acb5c1",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "b1a24472c110b08052c8aaca3bca38452470996e6e1fe56fd8799cc6da5376fd",
+      "reviewed_sha256": "7fd6e37fe3a5d2739fadbdd30e75db95610dfc51251768cb3a97eb875c15ab44",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "65ceba209a41ca1ffecc5a14b02c3f6d10eff62811d7f2c8c526b7b5d02a4deb",
+      "reviewed_sha256": "e3beabbe086b9eb6929ccc3bf0d64a11d90219ef68b97b527e7a7b21bee52ea8",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "6349302e3934b20066e7b1236fc6db6182e18b0deac0a50214a8be80c4dc895e",
+      "reviewed_sha256": "fbd4d4e853132c4300cab574489c093b811c98a130ff375687c8250cdb6bfde9",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "6dc04c1a1e78d70634255b1f4721b34b510da68873fe96c179218a3f1cacb175",
+      "reviewed_sha256": "614ec5cf23a0f8067a90ec58a2a7a9424ffd07d9237a91cddb1a6232e4af3351",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "a0e9ffcf9632916458a6fe6000c9a776b30258a0dd8d5ccedd75ccc4f7460178",
+      "reviewed_sha256": "02524121d839bda53b8a7c577a2c189c08d8f0de1a731a89bcb72ac8efa3a73b",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "1be9e94158313db80e58525532d2effdf69e44e1e55230bd28390bd8cfdb3dfd",
+      "reviewed_sha256": "dc1bb63c26032e93fec1eb8fd1355f6ce5f58e72b36f9bb5a023016a38fe7d62",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "1009f85325a856db3a9a57bd5589f1bc3b4a5d0fc3ea8a4aaa61fd429cc40a6e",
+      "reviewed_sha256": "43d113d5b694f2335585623a79464a32f572e815580e079924f04109a54aed12",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "131d54b8f6e1861d353599e014c228f95c01ecfdcee6f3f121ee03c6a80cb520",
+      "reviewed_sha256": "1373128fb845ac97ee675ded1fcb05edcc4c5e52870c36f09c2753348aa6ca1c",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "8e3813877e662e4462b2d39b2655b140272b3438f5b10030947cec6b684997c1",
+      "reviewed_sha256": "54264b7614579a0ed946409c22aa77e1df2650d4a05d8df78209fe89ee5d899c",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "e16b91e3134f898b3ac69cab96098a90f8b97d08331430f58f256faae42c8976",
+      "reviewed_sha256": "020f474f6b4545ae6914880e3d2ef60a88686424b816325708b85e4600b34dd3",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "c540b565bfc555d212a419d4ecfaa77fa92631c9fc55a38f4c5f859c5a528979",
+      "reviewed_sha256": "1cecad884abe3dd78c322380dea37d454569aeaf2b0f649d7307bbe6c6bcd2b1",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "191113e10ec16913bdc109e5fa097509bbc0b4615763a280dba17ec971caeb8a",
+      "reviewed_sha256": "c8ee3cb9c806496adf88dea94bcbc372ee2089f0c8c77c46be6775208f477ca4",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "b8fc8750189537379488669ef3d35c7d571a3858c808229256b24ea1849dfbc2",
+      "reviewed_sha256": "8e8a66c76c53b2be46d5f35fb30a44fd60ca46b59c0dc91f03dd92f453191b24",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "69da669820cf1746926975e5b084904494a7e69ac06e7e01039c4d535947b939",
+      "reviewed_sha256": "ff3f54b74d574c401079415056954c4a89ced8bbd898feb71f5a95c344861a51",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "211b2e68c2d98c7318f41b0f17eaafaa8a756ba3e3c490a3826859593415ca76",
+      "reviewed_sha256": "753e79007e7c459c811415ee03a71cff485c3e20772c4aaf7f48d8fd3f6691ed",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "5f4d5dbf1a4d3a535617e5fa66c8f11ff6c51aa0c7c78fa73c19749926999484",
+      "reviewed_sha256": "c5e351f838f0cae45d60f00afb334a444785a2b411725ef55cabc72212c145df",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "0a8b896944a5ede66bba628086d9f4a8ba9c87c6b1bcc5301c882455383d19c5",
+      "reviewed_sha256": "589dac06ab7777acc3b25984adf75eca3d0485362cc4a429dcc3d1e099e5f888",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "fde9bb526b40419b4f90a3ea3d92bff332483235d1b98d97da27895193a1f62d",
+      "reviewed_sha256": "c9429d00662731862804da9b2c1159c90438e4e7bcf8e05f8b489d5a2b026147",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "4236564cd7c0a3f0471425b8a77f07c2c28ffd0f14df6b8d431571c302760891",
+      "reviewed_sha256": "24c8c51aec20fdb27ac4998007d6d193c260dd1ee63af45a1d16f06dde410cd6",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "c2eaf75a9aa57fd021bdd78057de928dd9904a55af608c8f68563a49cd04209f",
+      "reviewed_sha256": "5be96b413b6ad0ed0dabb1c9f7fc5c60ce6de02993f8805607774c7111e93b98",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "387e082cc08aebdb13f5dba17c76b7f0135b973f8a1d05d17ba4548b67f88177",
+      "reviewed_sha256": "c38a0d32d2d14027e10243e26cd43ebcffa6ac694b7dd8017cfe9504631e596c",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "8b99cf83d7e83876d036af8f1d93ff5b4109d6aede0982ef75e4c2594581eb78",
+      "reviewed_sha256": "328efb80849f773379edcecac17db3a7a868335ea3ecc4f0976ef2470127b625",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "2fc97f262f88f7af17e8f078d40d78761f4f388d5fa635f9bb4b7dea4c713590",
+      "reviewed_sha256": "625e807cbad478962718598dfe8b1849909b0b9c2878ade37ecae047e7ae6fd2",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "9ad95b5cac782263c1d2c7601e4b8519d62fb91e302af25b8bb830187a4fa9e6",
+      "reviewed_sha256": "e739f74f58468b9aacb58fb3cc5861d0edac776b71b6898f60e6e57cdbb316a9",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "e8352141950e1973e8e2aa3cc0ad2218fad0397242e6de5774861003c5169fdd",
+      "reviewed_sha256": "068c43531c5fa43d769c363f2ca2bf393d48d27524dae5e74bd5f1e1f43151d6",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "9a3203aef026ea3b84ba1a0a7f2c3ce797c5508679a7cfd972c260e0fc2f9ed4",
+      "reviewed_sha256": "9d6c74ef24826371c9d4552c0ceb41f8836a56d775c1293d8d022cb030e3353a",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "0e37e1fb16837477b23c5c652135abae855889c61c15482745dba57227458985",
+      "reviewed_sha256": "fb05667cc5da36127a94c729404701565594b6b418bd69b6a7e557d39ab4b8f7",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "0241526462def0f2c9bbf0561d131e96f37f37caf1abac55c28f11a4b3e8ba52",
+      "reviewed_sha256": "b04ace8871bf32228b0b77956ea8152e9f9eb70935d917ba2be67aea508b14d4",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "5e95e8c4685a20b5ad5b5dbdb4b0b68b94b7fd0a2a0421d94c74848dfe7e5ef8",
+      "reviewed_sha256": "918ed6157f71931af94cf69ea740fc7ffbbc90ea0ae7fbb533700c286dfb4637",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "b4e65c8ac860d6ce0c11eb2c49589d2ceb85f9964455adca7dfc3340a6c16667",
+      "reviewed_sha256": "7ebcd9339f87b2c6c148862c40af6d8ab9b11ca79883310630fdc24893a9d16c",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "d9569e54b826a4abcf475ea7f3278e322c8437721c4bad826c1dc13e6733ac71",
+      "reviewed_sha256": "1cabcf83e9e07a85b6bc1ecc18a51f201e53bf500c1e907995ccce443eb5aaa2",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "3fc85b5dde9ee2008599269939962a36b5847c2b8944577d875283106477085c",
+      "reviewed_sha256": "34dac6a189d1e4df4b30ab52db51aeec4828e1cecc2d9f56cf66de0933880bd2",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "0b8512659e8164dfe1dfd9e7318473a9a37f3555c53e9addb4e1427739e7cec0",
+      "reviewed_sha256": "94e949fb6fdf8b5423908b6556577afee7dc514ad4615dd43908de512bcd3c66",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "30280222bdf236449314a460abeab9091972b30b8295fceefbb1e614b88ad7eb",
+      "reviewed_sha256": "6b3f79030a17a0e2bf5c39c7f34b89705be5765525bf56777d16a98f16b62c27",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "885b1ef0e00f81dc307019804a293450dbf82468e7d8cfddfc0c34322ffcb064",
+      "reviewed_sha256": "87f2a928d580c2a9c3ba3e8e44c46a22c074c73c68714d842fa1c1fbae1bef3a",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "beb6e5dc07e34db428f06a6e9a58a7ed6bc5bf0957c9bb53c3242891bdf0e277",
+      "reviewed_sha256": "ccf701124356c5486115adacf3e940d2f57b54c1941d75573fc3238364e15475",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "68c6d9b5e1409a536a2bfd868fa4577f30d14548edecdc331e73a9ff8771bc50",
+      "reviewed_sha256": "3421d1f812c78f2e200370a2ce4ef3214eb8f009aeb507ed51d8ca30a7d8f255",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "2319aa94b3b24a31705d95fdc821ff3d2d6ff85f9d19acc1d6b85817f9025bbe",
+      "reviewed_sha256": "f545ae38d6ab978af311e0a60515bb20d528ff93a0fbde3d6f8b085e3380237b",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "e2ae4a831c543ac76f3596dfbb4403e5edc57bb8a6e856b177db715b28bbf03d",
+      "reviewed_sha256": "dbbdbcfece0f45392a52310057a75e9efb8510b199dcf29ebd62e4620a5de5e7",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "d0e9fad21bee1a4afbb4b84d458a17bf19c46a0977ce1297da3b9f8d199047e4",
+      "reviewed_sha256": "52f2f6667fee5356b1dc7b5bd12b9fc28b2720e1feb99329e366d673066afc54",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "87fdc321e29121b5abc2e045bcfb3c8f71fb6d86effffd25b1e9559d6b24e58a",
+      "reviewed_sha256": "6b1570a14da81d35dbe72dbb03564a0405888e1d17d299e610eeecd86ef2ec77",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "93f18ccabffedccb1c2489b2886d3ac2267d8bef7f6db769c0666f8e877eedc3",
+      "reviewed_sha256": "7e67e8f1ee99520ca76432f47e2eec8af304bc07697a933960e3021138185481",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "cdbf2220b3de279bff36f3249308151d1f28aa8dfbeecdf738353563c9302472",
+      "reviewed_sha256": "1592b4cb5bc483b6885faa08f468d82bcfef61ae764a6237b8c6864c49eaad5b",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "scripts/article-reader/build.cjs": {
+      "previous_sha256": "5d05915f1bfac829ae8c40c5f201155881d847155d560ce5963ebf26e0582fee",
+      "reviewed_sha256": "277b4cebe794d9804436a14c688cbe511407d7ca8581b543a189797ea7894a62",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "scripts/build-chapter-packs.cjs": {
+      "previous_sha256": "4727eb111f613367b2621b0bfad605b76c5f2ff383531fca9097dfe1a80f5e32",
+      "reviewed_sha256": "778470f010da4ea60fe60ab9c22349b278866a0cd8a51690069f56eb3005d82b",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "scripts/check-chapter-packs-perf.cjs": {
+      "previous_sha256": "3321d3062b1c2b12123140eac7d2b5bbbbabbdb9a749049cecc80d2ff374c4eb",
+      "reviewed_sha256": "1a277bfc2fb66e8deae10f1fdbc580f99cfdfb34a22de571cd6b33fe30d25473",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    },
+    "src/course/player.js": {
+      "previous_sha256": "0dccdb7293e3d524461f6186c41c4098441435c1fce89a6141f702d48f1d521a",
+      "reviewed_sha256": "64b962b1db8395015435e4c541e5cc159c6dd554f4419416a5cdfdf5a0ce4d7a",
+      "scope": "Wave 155: 334.83 KiB collection-workbench.js (<= 335.5 KB), 427.13 KiB i18n-en-ui.js (<= 428 KB), O(N) conceptDirectoryTitles boot hoist + template expression compaction in build.cjs (reader-runtime.js 114.87 KiB <= 115 KB), 105-chapter Code Block [data-probe-code] Physics Probe bridge, Studio Shortcuts Modal Key W [data-studio-run=probe] launcher, and 7-Hub EN 0-CJK visible + WCAG audit."
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": [
+          [
+            "sched-ext-hugepages",
+            "当通用 CFS/EEVDF 配额调度在多 Chiplet 大内存机器上遭遇跨簇缓存失效时，进入 sched_ext BPF 专属队列与大页治理。"
+          ]
+        ]
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "sched-ext-hugepages",
+        "prereq": "先掌握 P0.1 Linux 进程与 CPU 配额、P0.2 虚拟内存与 OOM 账本，以及 P0.5 CPU 多级缓存与 NUMA 拓扑。",
+        "required": [
+          [
+            "cpu-cache-numa-cxl",
+            "理解多级缓存行与 NUMA 拓扑延迟后，深入四级页表 STLB 覆盖半径、2MiB/1GiB 预留大页与 Linux sched_ext 末级缓存亲和 BPF 调度。"
+          ],
+          [
+            "virtual-memory-oom",
+            "在标准 4KiB 按需缺页与 OOM 账本之上，治理透明大页（THP）同步内存规整引发的尾延迟尖峰。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cpo-ocs-liquid-power",
+        "prereq": "先掌握 C2.4 超节点互连与智算中心（NVLink 机柜背板、RoCE 胖树与液冷基础）。",
+        "required": [
+          [
+            "nvlink-rdma-fabric",
+            "掌握超节点铜缆背板、RoCEv2 胖树与基础液冷账本后，进一步拆解 1.6T CPO 硅光引擎、MEMS OCS 光电路交换与 120 kW 机柜同步功率脉冲治理。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": [
+          [
+            "serverless-wal-pageserver",
+            "对比共享无状态主从复制与新一代云原生“WAL 即数据库 + 多版本 Pageserver”存算分离架构及秒级克隆分支。"
+          ]
+        ]
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-wal-pageserver",
+        "prereq": "先掌握 C3.6 LSM-Tree 与列式存储引擎、C3.4 存储备份与时间点恢复（PITR），以及 C3.5 主从复制与故障切换。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解不可变分层归并存储结构后，拆解 Pageserver 基于 LSN 时间轴的 Image/Delta 多版本页物化引擎。"
+          ],
+          [
+            "storage-recovery",
+            "将传统全量备份加 WAL 时间点恢复演进为“日志即数据库”的无状态计算分离与 O(1) 秒级写时复制分支。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cilium-ebpf-cell-architecture",
+        "prereq": "先掌握 C4.5 Kubernetes 网络与 Service/CNI 机制，以及 C2.5 io_uring 与 eBPF 内核可编程数据面。",
+        "required": [
+          [
+            "k8s-networking",
+            "看清 Pod CNI 与 ClusterIP iptables 转发瓶颈后，升级至 Cilium eBPF connect() 原地翻译、Maglev 素数环与无 Sidecar 分层网格。"
+          ],
+          [
+            "io-uring-ebpf",
+            "将 eBPF 验证器、XDP 与套接字钩子原语落地到万级微服务负载均衡与 C(64,4) 混洗分片爆炸半径隔离。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": [
+          [
+            "cilium-ebpf-cell-architecture",
+            "跨可用区架构仍可能因控制面毒丸全局覆灭，延伸学习单元化密封架构（Cells）与组合数学混洗分片（Shuffle Sharding）。"
+          ]
+        ]
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": [
+          [
+            "mla-dualpipe-kv-pool",
+            "在跨机专家并行 All-to-All 通信瓶颈之上，引入 DualPipe 双向对称微批重叠与 MLA 低秩潜注意力协同加速。"
+          ]
+        ]
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mla-dualpipe-kv-pool",
+        "prereq": "先掌握 A1.9 FlashAttention 与 IO 复杂度、A3.8 MoE 专家路由，以及 A3.18 多租户推理网关与前缀亲和路由。",
+        "required": [
+          [
+            "flash-attention-io",
+            "在分块在线 Softmax IO 优化之上，用 MLA 低秩潜投影、矩阵吸收与解耦 RoPE 将长上下文 KV 显存再压缩 56.89 倍。"
+          ],
+          [
+            "llm-gateway-routing",
+            "将网关层前缀亲和路由下沉至跨机 RDMA 全局 DRAM/NVMe KV 记忆池，并用 DualPipe 双向流水掩盖 MoE 跨机通信。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "multimodal-computer-use-cascades",
+        "prereq": "先掌握 G13 多智能体窄契约与浏览器沙箱，以及 G7 智能体任务评估与独立产物验收。",
+        "required": [
+          [
+            "subagent-browser-harness",
+            "在单向分仓浏览器沙箱与宿主事实核验底座之上，构建无障碍树 Set-of-Mark 视觉锚定与 180 ms 界面静默防竞态屏障。"
+          ],
+          [
+            "agent-evaluation",
+            "将离线确定性评分器前移至运行时在线门禁，驱动高性价比的大小模型级联路由（省 71% 成本）与时间旅行轨迹回放。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "sched-ext-hugepages",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "cpo-ocs-liquid-power",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search",
+            "serverless-wal-pageserver"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "cilium-ebpf-cell-architecture",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing",
+            "mla-dualpipe-kv-pool"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness",
+            "multimodal-computer-use-cascades"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 105,
+    "reader_mastery_claims_added": 0
+  }
+}

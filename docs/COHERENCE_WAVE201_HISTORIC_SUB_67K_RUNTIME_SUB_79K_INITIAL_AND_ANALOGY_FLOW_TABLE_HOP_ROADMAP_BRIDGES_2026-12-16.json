@@ -1,0 +1,3373 @@
+{
+  "reviewed_on": "2026-12-16",
+  "base_source_commit": "c8b635642dd90c8530b95405cfb910e23b793ff3",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE200_MILESTONE_SUB_68K_RUNTIME_SUB_80K_INITIAL_AND_LEDGER_PITCH_QNA_CODE_LABS_FLASHCARD_BRIDGES_2026-12-15.json": "212af8eae1ffeac7f9d3c90701588099ccf79bc14b17478a3d136e88305e926d"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "20add50512e6340fd69bc0125c90c4b0186bf32a092be80851310f853f3609cf",
+      "reviewed_sha256": "a98e50a54de63bb7acf3c22dedc2a3537f1b93894b982c547a64fc1c150fbe01",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "77f761b87c8305b251fb122267c48356a277848b99a22cac37a431684a1e7bb3",
+      "reviewed_sha256": "15b231c00c1647a7c6094be57fb4c96e0535b70b5b2cbcb77e1862836dfb8822",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "37960bdcbd647e79dfe8238b853e7f216fbf2a60eacbb17beda8ac74c3d20884",
+      "reviewed_sha256": "d35262f0933f41853244dd5498c978a9c2263b13ad17dd55f62bd929f96bd583",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "b6864690aa4f53222aad73d402493cb1a6bc72c260d25c604590804ae800c7e9",
+      "reviewed_sha256": "f065e294f3789995fcab98f58a3412158f22536fdb64ae0001b6764ff7c135b3",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "9ad61042050bb456908afdee538bb918b0dfa7f4fe2a8f7ef49051c357ddf7dd",
+      "reviewed_sha256": "188da0dd360d9c63aabc17ca5f1e89bd7cb5253e421eba915619141a80705b83",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "1cdb5e984ad8ad4a1041ac5e2eb87f7936a685abeeab9457871ffa679b32b7ea",
+      "reviewed_sha256": "53f17358d96e130d081418ba16e2a70418630ffb5444256f8a923f2aee1fe29e",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "90f51e1c3381e656fa2a412c7361903c2c63756cbb9ec45c09324d434d13a14a",
+      "reviewed_sha256": "4bdd74f12144ec0a390e0f4fe01fc866521ef64dbfd536baefca11423d6b29da",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "78b4d49c8454758f5ae063c4e6cf19a23951109d5bff22a0667d0b9900704c99",
+      "reviewed_sha256": "9a743ba6516da6a8955a4766d5917573e8ad93674c0ec4cd172f25448fbebf24",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "b48a77e41cf184a955728700e7460cc2d23f780414799039ce245a96fa28e24b",
+      "reviewed_sha256": "07a064213667ce018ddb61b9b8cc490a169c9dcc701f6300bbcc48020c2f8894",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "2e28b1a0a6dea8633f9e0b04d570845a77e31f7c7024464752ca4418fd835501",
+      "reviewed_sha256": "b04ad47893aaa3aa9ef66bdf648016d87398e1ba1861d1052a6e7f3a41b14b77",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "a1c0f3349325c6bebe121b01c2379429ea92b70b23a48310b7137c52f8fb0fa4",
+      "reviewed_sha256": "7e097bb31185c4ce35e7e7e1223ba19b4cba8110770b5903ddcb165f667c8d89",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "6cff4f43b90c10146659032a29dffb6dd51d2676737847c1b9d8def350909713",
+      "reviewed_sha256": "5963b804dd857f9dec713812f44960f472997d980d90b027ec7812e4d21c26d7",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "5a0bc3175513aefc71e3caeeedd31dddd0e0d2d282e46236a16e718ac8784cd8",
+      "reviewed_sha256": "c88ae30581eaf133fa76ae87fc61ca2e13c4d7600376fa7a13ee097a42dae29d",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "f906c4647b734b1f7aece365bd75ac5c0ae51b2fe1f6001c8183bd1f07b10eaa",
+      "reviewed_sha256": "4bb766ca20d85525b6924d6d66c2b03e90b03fb6ff3a2797c8851370b354173c",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "d520d7558d4e1edb39150a3cd5f507e0d695bd147d19aeaf2bb810b3055f9f9e",
+      "reviewed_sha256": "b53d96ddd7163934298c1a3a39a4438430111d331f7e95c523a8eb59e3fee15f",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "9b852ce7bcc2c68f346906d0b6890791bc6edebc93ba2c9588a80dd5201c44c1",
+      "reviewed_sha256": "307989e8d95639e9765d2678c449cb53d5d77b471c13b9c11ea379c5b084cdd3",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "cc42285a430a23e45338b5e82ae1fb181ae9d366c313c06aaa7f4557ba312f39",
+      "reviewed_sha256": "c9e4f3bbb849236cb887e431bbf61d6f500d8a3f3f682d4ec214dff72e7fac24",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "725a3e7eddbc61eecddd4328e6c784b4eaae11a14c07fff663042fa55a1aaaaf",
+      "reviewed_sha256": "13f663cbb1a2fb5c14998ec2f8cd266b463c591f3aecde2330d9e6c19b2a4461",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/cilium-ebpf-cell-architecture/index.html": {
+      "previous_sha256": "5cda710a15746b239d68a4e98e784ff718d30b963f4b05090d40d4e39f5ac9ec",
+      "reviewed_sha256": "52e224f385acdcae5b63cdb2e9916ad15e06e88801cb50ea8bf9ba446a9797e8",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "267e962e363c12f3b851dd9392baa36e59029ecc55f0a12b635479794ee2392f",
+      "reviewed_sha256": "f6f8a2bda73933ea43319f028ddb1e57bdb1abd9a5c988e9a781daa90bee6338",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "faa9a6f75e99520f4d1f9cf06f8e46179ebb26d35752147d020a31f2426cc426",
+      "reviewed_sha256": "736f3904a566d7af5f945bb0408ae83268ddd24e15a5fa9f18a83f689e207ebc",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "e18fdf9e874fc6ab01bd8aa194d9571ca5de11fa144ebf5b65f8f979fa69fbe7",
+      "reviewed_sha256": "6155e212c35dc78620951b259c0a70c94d65e137ecf63902ee79840c94adbc10",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "7fe13676618d28f40d2b787f5a9c5543f4071f8cd6db19d5a3264045b16fd835",
+      "reviewed_sha256": "ac257576d20c27b5dc7d83ce42b7cc3d2f152205d74fb2554335743ab0fdeb04",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "e0df8ac8b00120d57550ccb94e20dcf1684ab65e2980d73be34f5806e5094705",
+      "reviewed_sha256": "d841585b05ddae98654054d770635d1f4d029848dea5942ac996d46e827316a8",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "01db5ac38f8b6eb9391c816e8dc154ec71ee7a76e003faf7ec5b039c0b9fca64",
+      "reviewed_sha256": "bae0b0ea1a3d321e9cb3b34cae770ad7082e36e478894edf8595f24c91b4a043",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "2ddceb166d359f7e9a8fefa5c68101aaefb8c743589183f1da16148b1e80e98a",
+      "reviewed_sha256": "e4234d34339d9c821aa2bb90e1144a68795e4e3b35bebf27158c5b3d69fe098c",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "745a4b2b72af99ec81351ece742ac8edb0d22e93062d3c92194eeab5119f5805",
+      "reviewed_sha256": "ecfac1278c30cb07c715104ed3858666ee3ba85bb29aeeeeec37873f2e570fcd",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/cpo-ocs-liquid-power/index.html": {
+      "previous_sha256": "53973e96ca149c0af66065546d0a4705f2ded4104bc495b71c55094c3d6f63a5",
+      "reviewed_sha256": "66baf3ccb0409fa18e786839647bf996d4bd9d4973879922ab1814bba034298e",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "eaff60ceb3d896cf6d524b5f8043a012eab6d2853afbac37a2b772dca9da78bc",
+      "reviewed_sha256": "7d39f3a93c124735bb0a5ffee6f438867bf2448eeee7edd3a1042e74d72f88f8",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "ccb4045ff2c3c2ca8e833566b9507f0520c313fb6340e6e1acc69ef030e50235",
+      "reviewed_sha256": "577d8c436cbe880af39ef7360abeb9a7e581cc540bc8c917abac88501aca2811",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "8ae062ad8d4d125a57d01459558e6322dcf1f6297e59c9fba54fd17c0b938cd9",
+      "reviewed_sha256": "91dfbe4711585ace42dab8feb98128a694019fbe67d8aa9841c8c6b48eda0240",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "f29833473c12027772f84099a60748c127ae7cb4041886bbe00e0218771d865d",
+      "reviewed_sha256": "84286e5f766f8087077423a993305f06dc6d4afbe4727fa61b36f88161241df7",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "c6367afbed6037f8408a6dd9c1756f811ab5c9cf25595b1edd7124724367e55c",
+      "reviewed_sha256": "2e1661e8f998abcafbd7c6f31b493ecceed28e5f98d5d9de87d1b442fc4ad607",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "41f1d679505b67570557290cc81245a386e3ac0301dad9a3d5af8471bcef0e0f",
+      "reviewed_sha256": "6582ef677541530a635d3777d98809565d2b3f9eb0fbd826fd662da235ef83a9",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "432881eac9889d5932e5be24f407029951072c33632fba9275b378ecc78d1854",
+      "reviewed_sha256": "95f29d41381cb039cb0811630c3555a32e781dd19b3d75ee364c71acc1ff7278",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "298abf749c690af59c24692fae848b2f862126a258844911e684b0a9a56ff491",
+      "reviewed_sha256": "8e4edf9ec3c09e7490ba417108089d8ff734ab7ac857f5dad4da02c7c8b7d5ec",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "fea4d43ec374254359742c2abd988e36e96d30ee6f9f0acb4aeb8400fe167f5d",
+      "reviewed_sha256": "49340b5c50629c3d79a9a20d8f5fd3e168100985fa82e2c9aab584d4207b5244",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "9e8b4e94e22c318fb3d8b9e6bb3bca26647d66275e09e6afe776b46bbd77bfda",
+      "reviewed_sha256": "fe772edb8c05dafe04ce1bd3c4d1ff6dff9e4380c8a90501f58d20d7dc04f769",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "c37f5f78b81c862094b6b51c923f31442b7baa21636f0344a272fabbbe734c07",
+      "reviewed_sha256": "5f032e1860a1e078db74fef797f82e7d9c6f07302b4c8f2c5801764801d52c55",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "7e2fcbb6746305263be0e3cd10ef7ead7d2d51b16d7b22bc4753cdcd92e24924",
+      "reviewed_sha256": "07dbdf9afd92a3e41e174c756cdd4743bc44dba2ebe4b5f5359d93caf8f93d19",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "96e5c7138e6f2d26f21cd3ddb4f8ca7c42e60e1df9869aeb221dcf2095b4f5d3",
+      "reviewed_sha256": "520009d79daf63367caeeb8eb72928fa86770fd73f2e9cf382bfcfabc62d1ecd",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "f0754bc89870f7104bb122e189ca5c8319914167f9a4a90d4a826bd024660b7c",
+      "reviewed_sha256": "e382e57e59cf6cfa28d18ec72285be03427abba767291f102073416237f41803",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "7a107afaa63cc3ed16e7f99599eee8c3890e8aef33439f1f378f90ad3e40f99d",
+      "reviewed_sha256": "0f2939ba14133064e7deae3299d5f6f38723fd7a80d0a24a62101e2530a0dfbb",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "8868c1a164157cf6833de447dc5e29a71291a80eb08e45baa7ff55632e5b9329",
+      "reviewed_sha256": "54240e1b43b671b83e5cf25aeb29c6f5a8552a02083fda8c611e83ed16bf07cb",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "cc4724cda33eaa451ff34ebd5edf13b0ccabfcb76ca9baea2cc2f1e8ddf1ea9e",
+      "reviewed_sha256": "b586596f16687ef2fe30260610d8e428e28a212d4b613e756b7fce63ca54fa7b",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "0742a4d54fd3938e4d2084427ede4e1cebb1c35b7f161457930b3f63c6b5c8e7",
+      "reviewed_sha256": "46719db9b18aa18b793e2409ac94ea94c442a2afd6073fff7d444b6089dcaad3",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "8570db0f5895c93059390ec99e51322328c9bacda47e833eec865e0cd45ae1e0",
+      "reviewed_sha256": "1bcfec03abad7399212b022cec88d780ff8229a0b678b9244708aefbbb75f8b1",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "3fc0e67cd07797490aa6eeda6e07123869d5c5a3f5cf550a78719640367ea594",
+      "reviewed_sha256": "d632aa2deec011361a352df66b5d1beecd3b1f04e4170c93dabe0b5b500c2ec2",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "d63aa6a63bfad7d4f40464b125033da3cae7a0b848f3fdbc0c9383e03992c0e0",
+      "reviewed_sha256": "adc34f5bb36f677c702381a92c4d32661b1af55c34fcbcf3c3a24c189828f86c",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "472a9ecaf330b054ed182780c973b89a494456d929a07eb33ef4415931ec4e8a",
+      "reviewed_sha256": "8d2452543f9d28fbd8cb3dda7f97def1ed0d83e9da4a4863a14556c48e545e38",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "f0c92062e4c60d099f1ce8a4f7b1e848c0e6f21d37e547e50dffdfc9ff3ee14c",
+      "reviewed_sha256": "2e67bcc42124f017315838369d9fa3699bb6e660db2f3f3cbfbaf47dcb73e624",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "0f795c1696be146d6cecec980b0ed2538d8823ed052e9cbaae25a8ed5b8f78de",
+      "reviewed_sha256": "593e0d15bb5a0cc618a4509964469d6bc4db75e3089063a978904e698bbad4cf",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "3c4b0cf3ef52dee8e6cb6e414e21df72961a4730f42d60015d12bc22090e0370",
+      "reviewed_sha256": "1096f086311e077307db3dcc2e1d99912399ca549fa4f62f28d2a92433d1ce6f",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "1246721b08dea022113b86178931a198c927e172ec802fd3fcd5814aed8d5a68",
+      "reviewed_sha256": "e656c56b84b6e438e44114eb7967130c8a61e07d04aee75f53b0e3a06efc3691",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "c08045eb30f1f078384f23d3501a07f9ce012036e9babd6f821f9282aec696f7",
+      "reviewed_sha256": "b3387a6ab7c31d3ee89c24e3a9213ce027b498cdd9e50237d91bad1e2c7384ec",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "0171dfe87948a034449bb7cb0a2fccc661dd787ecb3dfcdb8a1d3bddd8b32ab0",
+      "reviewed_sha256": "329194d596ad09c27efff2ff969ba77497e5a695def254e0daf0c75ad06fa5b4",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "d714f304e8c5d24c7b60ece0692c1fa2130d0627ec435caa0d48dfbf3d483d88",
+      "reviewed_sha256": "0c2df1998b0afe9c72b5c8b040f83d04b1798c14577fb99a08df3c158de8b4e7",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "8b726555e3d05e44d2d3fcccf8a9bfbf4cc8e815859be391e1776d300ae6eb60",
+      "reviewed_sha256": "828bdbfe4381898943cc0cb3cdc83c29c733dde2e09fdda8a1ce3abb4200981c",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "be4898127052dcdfa5397793a5dc5d5b7554013f4ec196639df6807f84851899",
+      "reviewed_sha256": "c28f6a192a2b324a3e0954c6c53e44e60950de1b6ada3bfba6137c37cbabf77b",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "0f573391b075ccd33a4f592c2edc4db5b332933a43c876f8c9e045f4367d4629",
+      "reviewed_sha256": "e558e5afb6deacfbae843d6cc68b1cb585d6bc9a84da85d63b6bf9062ab507a2",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "1ace68359f678499b99a35125bc1e71c459ef35d9b598a47054a9d683972141a",
+      "reviewed_sha256": "be3328fb3c1467a83e552dd173464afb9add234dc6fb20f12468a439cf683124",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/mla-dualpipe-kv-pool/index.html": {
+      "previous_sha256": "6bea5f10c5cdeb421f0e473008e870e788b2f51f6b0b1a2b3c510313e4e2cf69",
+      "reviewed_sha256": "f0b385bb65de655d54f6b2986b7647c16ebd228f263ea7277255d84965f4c083",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "8ea8abb2e2b5e69d45d14a2914887fa4df1fd850e5f874cdb2679679ad06802a",
+      "reviewed_sha256": "a325bfd72c009649030c169e3dcc71a79d829d18e5e993d7cd9635ad51007533",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "2f7b6ddfa40e751c1f7a7cc7580fece7265e9a4219ea7614e164504711ea01d4",
+      "reviewed_sha256": "4ae328fd7f741e3e8c63475efe312b2ed5080071d5c9b2fbf8c0b3266540b044",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/multimodal-computer-use-cascades/index.html": {
+      "previous_sha256": "b86ae2229b60c0bcfe3473a519ff7840851fd949d985a9d2a37853950f1e32f2",
+      "reviewed_sha256": "679a343034ccbc620047a47ca51a929255fe9875b9c8a1493dc3c1f07061155d",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "14d94f1b5a95fa03be439a1328c7caeac2eb1c84a6efdc5cfbfcbc29ae6f0305",
+      "reviewed_sha256": "0e27e64438093555ed50500846e679ca56addc2083d2e69955852cbd450fce13",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "026ad877d729ec55e3d425bcc15a258aa5db1c979576fd4d4fec72202b5abd0f",
+      "reviewed_sha256": "046f2400658ef5a953cf2dc5e417aa830e5b6456ea3b6f9c7612a390b7583b68",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "85a1f53914fd60dd983b5ce89b847e11916e93831d52c73b05ccacedf5205b0a",
+      "reviewed_sha256": "79a46503a697d0f0067b14315a34814bd950fdc89af0d1f273ac99a5077df63e",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "d5210c6ac99f435c60533da998a1e77d78fea0003495a80f13959a402ba79551",
+      "reviewed_sha256": "2d070f8cce4805381d81e80da06e26733c7ede866f279773886c48bc4d4f311a",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "8dfb8cadc6e1b9fe632c440d17d23a9e8c125761118ec09f9e9c70b80c4fb665",
+      "reviewed_sha256": "28a63adf4838b5685763e6c8481ec5d4374185aee9a5afafe637b4d6d72ae2ad",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "1916d9ebcdeaa79a800b1535e884e41c55167048c52de99a7e441ba6ed76e64e",
+      "reviewed_sha256": "9a621a10d558545a8f1c5b35e2d339329b635fc37c977d8454736a63387c23a1",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "67426345c70aa35dfe7085357099987deaade5f1d88ded4477f23420048469e5",
+      "reviewed_sha256": "01d05b06d9a0e8e022082270ac5ae71b048f6382a1b69b244a9d97485843f808",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "51c5d2a23c6c4c21350632eba3575d0231a5dd78c1f36921274f09be9ffe8b8d",
+      "reviewed_sha256": "f02bf3b7397f895fb491b024c943a327779508fb0ec31a9b55062e3c1246cd72",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "a245e3a4875157e63bb11b09192801b3b4ce6ee52ac9161eea563b295776c4d6",
+      "reviewed_sha256": "88012b6aa34c12d46a88b3caf5628911f57e368b44aef2ec98730f3b90012e48",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "e83fb18048c139b57ec2d56ec28045224eafbce3a0891be6cb7e6172cba15419",
+      "reviewed_sha256": "36e8b939c1cd35d57b39d1686532923fa4b3181313f1d068aff181e8ec22d4fb",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "bb9db68fa72f01f874adf5df0ef8cb1cd29086b0a5f4213a9a8109e738245b13",
+      "reviewed_sha256": "a21da92c7dd5ca5df922ca581be805aebcc20b10f4f7e472bc1871f317ba95b5",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "6b9b83eb7cd4f509dfa8bbfd252dbff77d333ff6bfcbe57052e7f30489906d36",
+      "reviewed_sha256": "c7e84ec3177d8dccd45507c2d493402222ae0120a862e0566622ed032dcdfa73",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "783f2415b738b549c5162efbaeee95588c7a2eb1ca808fbec0d89dc1a7f709bf",
+      "reviewed_sha256": "7646ed0b6be9152c6b096391de4a0b56d1f046856d5658468534fe1a109d56fe",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "55d32c75859407f9a0a9ffd488bcb1eec9c5d1508669d4286743483b0d722695",
+      "reviewed_sha256": "90faf2ccf73dea7517952718b67e543ab0cc0675ee0777ad03397ef56af2dd1e",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "30c8aee15492b5908581e0bb75ea9b85daac08e3ea7c79d0a0f302a8e56ab833",
+      "reviewed_sha256": "fff27459cf92a505a1484eaa5bd8a0cd1924ddc1a6a63c6796f856e8dbe8e8e8",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "4d1cb401e79125a9af9514609d1548edd3bd79b26862591905108e21ca2c0d29",
+      "reviewed_sha256": "11f643bc5ef23c111247b1861b151d27b35fc67bb972d1c6533981a5b3ad4dd0",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "f074d2ed066b6c0c89bda2dd620029648b65a16f3011c181b9340b9a86ec070c",
+      "reviewed_sha256": "8fa2d5957922ad1e338569666f4a5360f4fe289a973a8555f799096d66faa257",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/sched-ext-hugepages/index.html": {
+      "previous_sha256": "aeba92a4544f96108687312ec9dbcb06fd9e19cc372b58265d977892f5ada4e3",
+      "reviewed_sha256": "7233e32f6c6be215fd0250a32701afdbb66a15153de4e17b0ed190e0febfbb40",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "d766860cd5eb31619602d1b9579a1d8db2cf3c098e7c135a521b9dc40870e1ce",
+      "reviewed_sha256": "dd7b14da9eab77a56c5999ae541f29d266894b7825e2398a4af20dc84704856a",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "f3cd397a5d91d7e4eaaf03e7a2eff4134f46ba2d9291db23eb53fef8821770bb",
+      "reviewed_sha256": "a30205dcd799859cbf7d4033f3a4237a55b95d839aab52d6b4de55900f06dfd0",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/serverless-wal-pageserver/index.html": {
+      "previous_sha256": "9ca0a47a34c7ea9515e4a7505d341f1bbb672b75a22df5ab1a0156008d718641",
+      "reviewed_sha256": "5f711bd067eb74fe0d07c981d13956e906fda9396c272839738170b66c454a5b",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "024ab8703ac8652d47a38b83ad1c09e804dcdbf0903bfe08e5ac4e7b5aa1bdc5",
+      "reviewed_sha256": "9e14c019bef5f9e00e01d3e55930250698ce815961ce7305a58b6ce103ee3370",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "3cb2198be527a0861c36a88999317fcd07b8b5ebd03e6628f5979291ad6737d1",
+      "reviewed_sha256": "d655649f117e7eb50ab83b03bd0fec23a5c6848aef1f35677a7d0e251df23c34",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "e7df62555112619b6ebe708e3077618d29b2b8ecde080e9949c2bc1f3a290919",
+      "reviewed_sha256": "89d2441434429ac134c86cc4323d62f7e12279a696f469503c24279a52184e5b",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "8050fa5e81a9c6952a1c12ba4c72f75aa205814767b10b721c904b8181c61888",
+      "reviewed_sha256": "025a679aacd286fb6c7cda875da35143c9c10f31c87518473b2dca5e4ceb31ec",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "90a7543795be9dfa6eb564bfc6d2d76d9f8c341ecd785c88fcfd79404b6dade2",
+      "reviewed_sha256": "05ebdc2bd929c632eedfb1987dffd7c52b9645fb76a937678553b21d45ab9ccd",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "09a7f93664beea693b17925b819d2d7b63078d7b6fd532665802ce1cf4e3369b",
+      "reviewed_sha256": "cb3b8592ea1d6e7d45fec3d72879321a9f2acf6ff344f00b566416a3c34f1d7d",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "022b8f3562e5ab1aa67826816212aa1f2598192927fe01a1a0be7c995c1eec15",
+      "reviewed_sha256": "51da93c885602bc6cb36d0d7b39bb8fdda8b7ad858da8d324efef417b346fd18",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "2b7f148b3e3aeedd466667c1334b9e6125086cc35d7fe27323bffd55ca248959",
+      "reviewed_sha256": "42e4de1802febfbed4967ed550be630fea5d4f345ec7b568fe5d82254d83f978",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "0e22c93ca7deb769c2ca9faf71752b45a687c2f2d85300eabea89bdb0a85be62",
+      "reviewed_sha256": "ae6bf009a0399743e07608c085033717bb1f785a6489f576857eafa1bfd0359c",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "142e2b5f883a3ee3c0e876898472c3749cf39d1ed89bbe7dcff26fded0280fcf",
+      "reviewed_sha256": "da36fb923edc59067d17cd5a6285b07ee1b9d28b1fd30ba721055c7b9fee867e",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "ab4b00089ec1e82fb2abd893e1f1d5f42e3624c364f1d411381a2a46ada5adfd",
+      "reviewed_sha256": "5d3183d02370d249c9c26512241a3af7124a254dda5141929e0cba3fb76bae37",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "ec9f83710eb2beaa0edd86156ba6f91c44c4d30b1f131020a9597ba56e9c47ba",
+      "reviewed_sha256": "c9e6d84e2de85af892d6a7c9818f4e63340016e05f1c8ab58b9582a61dde5167",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "3fb68c58853fbb794a1af752c4840d6db5a507fd97bfbd23af6112aecfec92c0",
+      "reviewed_sha256": "7a67cf2bb0520db5c2dbb6327e56aac3423d61a330a6f8ec62355a2623140c61",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "ef70ca5312128fea9da6f3d7a7b3bb20ad438216f2f38cbd846c416ac517aa33",
+      "reviewed_sha256": "c950321a6221a11ce973ab657ed86937a501e8f2410bdcf0f73055774e5ffdf8",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "9808ef8c1fc9acc1cb5c18fdd1b7934388227d172339d93bf24222bfd40075d7",
+      "reviewed_sha256": "85ae5764ead68cb9d6b5c86b6b6317022534c1c53a5e0abcc4f20d4580afaafa",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "e94c01a0b1e9145f9c1d2383eeb859738cf417b2b5f14a63cd2bf126044f7892",
+      "reviewed_sha256": "9e33ab184045cfc9c082b1b9364a5784ed0ad3d1fe5fda09495d8ceeb361e56a",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "b929ed0dc3e0f74348760dac900828b8048022c447c668fead5a0eadc6abecd3",
+      "reviewed_sha256": "4e8f87978a3ad215575a394ea123872476435067c5b4f9fef8cee86b2e1fbd25",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "abac9fe1eb04be8bd7ff533b6cd7cfc0babddde942cd8f82d93978ff7e0f5258",
+      "reviewed_sha256": "d95c2067c4fb9654e80b1d69dd51fdada92933cd68c2b73e4644ecba47a835e5",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "2f4bf84d831533a0f5faa16c38dfdbadeb2995b92edd53d90500ede89c06adf4",
+      "reviewed_sha256": "7a1d304f4db4c9a47d0c6bb1e8c1e2c4df547d31528172c31aebb3432207c384",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "279d72071666867dd1a32b59572601941b4a984ccb44a72bf0f73215dcd31252",
+      "reviewed_sha256": "4828b0ebf2ce59bf4d1c89231cc5cec3e7fa523724cc581fe7a55ade020b3b4b",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/chapter-calculators.js": {
+      "previous_sha256": "9b0913c49c6a2066f671266ac63adc29f0ee6c880c64ce8fef5c61a7d2defd61",
+      "reviewed_sha256": "63d9b25a2ebb676562b73fae571edd4e146b8d9a1fa6fed0244b784e2a2c306e",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/collection-workbench.js": {
+      "previous_sha256": "c0382b5ed49b8ca24a5857fe2790fc81f5c8643b0b75c5c409472064bd5c6c47",
+      "reviewed_sha256": "ea3528e516610f1e476c8e77796465516783b62f0be8751a9b5c8c9dc7d5f873",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/i18n-en-ui.js": {
+      "previous_sha256": "9d99f52a1b96d94e38347de8ca5496543c83296f8bbcdd2b562f0cbf7051fe06",
+      "reviewed_sha256": "978b4422db856e36817294a5a15aca3ed2e581a6054af9797ebdb0bb0e9502f8",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/index.html": {
+      "previous_sha256": "6b8de127c76de599ebe3ebf80a63ff9e88fe2aea44c81288badc42dc5d0e37fe",
+      "reviewed_sha256": "4d5168ff12669b54de6da5fd5e24bbeb072fc447e2f1052bfe8c7b32c37d418b",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "8c926e707f94df61049bf2e5e2c1487a0c047aa321369728530773b2ca7f6687",
+      "reviewed_sha256": "4bf77f3f605f998f952426daaa83ca1e130337a14b09b5ef6f2b0447eed9cfad",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "25a9a08c50285efda4026b594ce3ca8c186c813d5059cb34a170719a7b2731fd",
+      "reviewed_sha256": "41a68fa1fcf8e96bfe7546ff5ec80faf1b0820625f7fcb2c60c2fd2194259cb3",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "ac89a4e2992a8f547cdc565d03714734b62cd6afa1dd59a36bdbaffd05cb788c",
+      "reviewed_sha256": "067132eae171807398df6a359096d8b824f2d0dde63f8a9fdc660cb6605770b9",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "fd861788d67ca8162d5f1e217ce6246a102e0aaa4b05f95f8e69933728e94108",
+      "reviewed_sha256": "b4351ece5043b1794c16cbaed3b3f614dd0abab1996fdb6ac1e0f637bcbc54eb",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "3a4c3207bc384dbeb60c0e1b82e65849e9242fdbb27e2d3aa8acafb50c3a81fd",
+      "reviewed_sha256": "6d18e1d1fd6172df8b43672c9cd1a66cca90f96af8a5b815d2dc775900d791d7",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "1c541fc44a8c704cfed198d1781fa5cbdb9bc4e4a8e5561eaad6a12624273403",
+      "reviewed_sha256": "abdd5d20cfb3f633b5e9ee963f4352214414c8dc9dc0fdfe85f9986b2c2b316e",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "7168ba38515827fe01c3fcab26beffd309c5f5a6f5684cff699dfb3dc73d100e",
+      "reviewed_sha256": "67ff4fff16dba44d1e60b86f37406f2b001f5ba44da181230b3dbcd08155edfe",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "3e38fdc26b48bbfa24eb1380290f9eeab3765dd8a044a4418b960b27c530f500",
+      "reviewed_sha256": "a4f27dea5d37d2a7d3bf44c677a91d976426a4f732eae8ed7f4d7894a15de2c0",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "23ddb0f7b521af01ad7bc067a648ad1e85eae928928626ca04eed4d534871af3",
+      "reviewed_sha256": "2c0d90a3b0c3dc86922f808c69aca98eae7434c0f51fb0f6a3057a62213de054",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "e93a4cf9f9011022248eb28ffcd7df079c26637b9652ac2e6e9f903205a7cc6d",
+      "reviewed_sha256": "8ebf0ffff0f3e7f00b0ac79b12ccf8240056ce2c150988621ff3a3e6bad0757b",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "ef8486834b9a12789884324a954a9dfa6e9b920466f7d6328cff33f84fbdd619",
+      "reviewed_sha256": "240e0bcfbbfaadf35ad912476a5fa33c4fe29671858c9696a76302b67086ac8c",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "401e367a45ad4e747b79a8fa862597d4a0322130259ad6d6e6bc665bb685691a",
+      "reviewed_sha256": "872f8dc3800223799538c60915af120976923848f397b08c2eac2c7d10c10890",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "6eaef9f2677e7c63460ffafa8ca82337b6aaa4c919829824a48aad3f11b6c83f",
+      "reviewed_sha256": "b6653206250e982a74cb17b9b32b96c473a8d172deca9475c1806660e1be9e62",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "df461b486a9dbc2714494c94e3b176f5d47bd8f39eaaa26176f6eaa044eb0053",
+      "reviewed_sha256": "deb890e57a6dc7867c095b6e9979838ede3f42700b467ec1136ea0775c1ede6a",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "f71558305af73500b994b4c187d11da20a2874f924f8a479ebffba8d5cd1b896",
+      "reviewed_sha256": "c93017bcaf0fb0415170730d2bd2ee336305c1df65c6a46a0ae11878a075646c",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "a7a41e55d343db3b8b985ee1ecca4b208bdb9c028d2ce0a57e04dd7d4961cc44",
+      "reviewed_sha256": "f87c11e6edcdcf1a77049ba6b347fdd95f541feab91c788e48d8dccb78bb6d05",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "6868a8838d05f4f015c2bd1f4a993f175e99a9a9f6bdaf3232553314ec8db932",
+      "reviewed_sha256": "6334191e4ce7532d6d3d376353e606293e07bba3ac15495c91bbb5b5461c225e",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "bece430ec971f8918ac9e2ad2a7289a63f91c97d4ff36fc71b88ef2dc75dcc0a",
+      "reviewed_sha256": "3b37e58b06d7e6b6a39d1a18437594ebb7f557c87cf38b9d3c938c7a7d54a59b",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "9868f14f4629eb7fd9be28a8785120e618abaf6b04c8d4f6a03bef09f9968054",
+      "reviewed_sha256": "2e1909b06a1b875a7f09bce7b3ae66e4a9577250a2f8f5588874fe7ddcee0eb5",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "f59e51d9c3640af72559060d37f7e307651d77b5d90fd73e6773ec75b9b2e2cf",
+      "reviewed_sha256": "c3c881e4766a7d9e0e82eeb1bb9a4833873eabf216037472e131b58c8ca01f55",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "6fecd81a4d719870b34821a72ec7726ac18b72fa1b289c4e8e88b3aeadc0b12b",
+      "reviewed_sha256": "116a25789a417c445109c6472588029474b2e5f36088ff170dd1614ef057078a",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "93cb3e99914209bea09f8df924a7bddeed06a1feb789bca10c795d230f544fda",
+      "reviewed_sha256": "791fb751e4ecba389fe58c6a76ee123598f203a58b6cba70a528ecfa80994742",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "2751bd720dfe3327869a8d0298e2686948bb1c329c45ade33b841d64120bb9d5",
+      "reviewed_sha256": "24c1ea114ba7bc4cb754636061247d31c9d67638f06c7860b6f5adf0eb884fe3",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "ad824955ba50b6ce4076ff31f68dfe790c799ed0707ab1af9fdbbea5c88b9755",
+      "reviewed_sha256": "ff266b4ae156c31c81d8021ccd27189375a651c64b49b2ba7c0b59148964a8fb",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "c11e8fb2c0cfacc7e595eb28ab3a2391a048d8b3f3b238f3f641765035105d69",
+      "reviewed_sha256": "b6d7916194deb653a4b33d3cde354a1616adbc9a6e3f566c8cf003ec7168e1cb",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "046b55cf5d5a7d5c9d41a5e7785b69a35b943ee5d43164385bbba3ffeba5705e",
+      "reviewed_sha256": "a57152957b960fdc1b322a6eed4350af8b4d17eee7f08a4b9891a3fcd556ee93",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "3f17eb51420130ed285b6a7a19ee6d446a4658f0d41fc025ee75a804acefbec0",
+      "reviewed_sha256": "9996c07505f1277a5880efaa9a89961566fa7f2808f4f3751c1b07ca19a1ac69",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/reader-figures.js": {
+      "previous_sha256": "41fe6112cc3ddd9fef2e60c380758f44d51c6ca8fe4358c7c429ed7b9bdd4117",
+      "reviewed_sha256": "0ec62c7ba034b812629ec2358d929483d61d3aa9e0193302a85ff06463a35b49",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "959b18cc95152f13fd34c762e4fd667943530c03e470839eddfcfeb50506bf51",
+      "reviewed_sha256": "b06fd8341a9bc3cc5f31981f23fe6c5151bd448c53afeed868935fde9d42793c",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "bc7b3d490e7b4c43457e875119e8db942d5ee2842a6f5dbd80eb54abe0e3f1e0",
+      "reviewed_sha256": "3a82bf1d04ad66af00bb332d638b8a749456bd859bfaac0fcdb467712e974fd5",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "7ee4add7de6f003ff8dcf3cea2adc93a11a5a18e39028aa23999bf915b692b9b",
+      "reviewed_sha256": "0b78789a8f60ecc6098c4fa24cd1452bdd636539952de7c21d340432733176ac",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "c685c53f0da9528da6aba6ef9a36685f44e352d5e5069ce8697d431b612633ba",
+      "reviewed_sha256": "58749ef6c4cd872631bb730e8e8e8ec4759b41c72b252db1dfa2613eb6d341ab",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "53919cbe49c4e765baa7e002c125b2ad1b5ff7721ad0d9d0b6b306628e0be877",
+      "reviewed_sha256": "1a4c8c9f57cd4068e04543af8cec1976f6a0687bca3e22197be049cd95900acc",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "4c0aeae0fff347b4c2b649bdea4edee74be52767a96cb0b43f5f9676213d923d",
+      "reviewed_sha256": "7e5a1449539672d5c4b2fcf44ac4aa24bb2af816b3204ffeb5e05b3a5a01ac7f",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "5574d96e53ae737958a5ebd2b9588e19f17385738758573fdfd46b435ed96dda",
+      "reviewed_sha256": "b096aa0dc49ce50e42a4cc6fc2a3bd569cc41e3c3a9fca317b1d57b7226e5f40",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "031267f041a55a91f4ffed2541d3b9b668b2964d1a06b79c590f4dac81d29d88",
+      "reviewed_sha256": "45bdf36503a8d2d20f49fa141d526bd158386a36831333aa966e603a54ad3647",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "bc46813630bb2ed0e10aef10cbb8f00142f7d14717c0ca105e5cbf97c0919729",
+      "reviewed_sha256": "608c60828325d96aac6eabfc182b6630a062737b840e872ff731a91e101e8e8e",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "c4e7d21d79a1feff3a6e7a752010595d2d14a055e0b2ff55633fe08bb049a721",
+      "reviewed_sha256": "51b0a3c2887881ef3d4f2957b352ce581b3609e9800dce2d10a9dc1b2c3ee993",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "5a9a844371014f98eef48147bc5df8be27d334a1aabd04bb90d85f930d8ca154",
+      "reviewed_sha256": "f71df02d73f1a1cc36d8558d17ace1a81e91625a733fc3dbbdd0a05c5f6610a7",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "d3cea8b032b21875a3ea5901ded0bc6e13e6ceae049b7b0c3ad1614f06fdf641",
+      "reviewed_sha256": "ffe1d08607b4732b204e6bb6a905bce32812191eb0fbc912b98dc88f5ec326a7",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "5028d79d90160d88b6a73988502dcb1f2b79ad8cbbc1ccf331b89acbbe2b2cad",
+      "reviewed_sha256": "0d0a0ed7ae5ab16fc10e856324b69a33f98befb6549d216b195e102fa0aa793f",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "5067eef9f03800ac11e1b5b0e264beef4ed82b1edc16d1445986c4c1206f846b",
+      "reviewed_sha256": "d3ff9790b0c9034edefeca2d970e50a10d5f9853808009acba73912e64e0da00",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "6848bf0b03ba189635a87ea07fc77a05db7120557afc48f4a4fd395277a48000",
+      "reviewed_sha256": "11ff8ee6354d04f2a8ccc6a7443ac080064a5ecd816e41cc0f7ecb55ac3236a6",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "b4e2f867d012291c294439060b62bab0f2e36fdf8070e5e763ba17bbd839989a",
+      "reviewed_sha256": "07e3ffe93a4ba3bbbdd2112f755153a2f580bf0315d271ef78d1be58faacc5a2",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "scripts/article-reader/build.cjs": {
+      "previous_sha256": "f8718b0323362c6f007237b767ffa40f81e2fcb558f5c39e02f12208a2d6f8e5",
+      "reviewed_sha256": "32fc77ac5389a75d74928cdd4dc426f985c11975ce6103e399633c680719093b",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    },
+    "scripts/check-chapter-packs-perf.cjs": {
+      "previous_sha256": "cb80c3a575c0a4f427558e651915b1bb0ca0ad67bbe2d323f4bb1eef21a11a5b",
+      "reviewed_sha256": "4e938d28c717ee11407fe655f6996fe67c571b8a776923ff9a0953b72580ec89",
+      "scope": "Wave 201: Shattered historic Sub-67 KiB reader-runtime.js (66.98 KiB / 68,586 B), 8.58 KiB dist/reader-figures.js (8,781 B), and Sub-79 KiB initialReaderJS (78.96 KiB / 80,852 B) via contiguous U+0100..U+07FF 1,792-slot 2-byte UTF-8 dictionary, exact template UTF-8 byte scoring (_tB), arithmetic _CA elimination, and _oD/_gS/_sp deduplication; added Bilingual Glossary & Sizing Toolkit bridges across Core Analogy, Story Bridge, 4-Step Flow Strip, Quantitative Markdown Tables, Home 6-Hop Request Panorama, and 7 Role Roadmaps."
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": [
+          [
+            "sched-ext-hugepages",
+            "当通用 CFS/EEVDF 配额调度在多 Chiplet 大内存机器上遭遇跨簇缓存失效时，进入 sched_ext BPF 专属队列与大页治理。"
+          ]
+        ]
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "sched-ext-hugepages",
+        "prereq": "先掌握 P0.1 Linux 进程与 CPU 配额、P0.2 虚拟内存与 OOM 账本，以及 P0.5 CPU 多级缓存与 NUMA 拓扑。",
+        "required": [
+          [
+            "cpu-cache-numa-cxl",
+            "理解多级缓存行与 NUMA 拓扑延迟后，深入四级页表 STLB 覆盖半径、2MiB/1GiB 预留大页与 Linux sched_ext 末级缓存亲和 BPF 调度。"
+          ],
+          [
+            "virtual-memory-oom",
+            "在标准 4KiB 按需缺页与 OOM 账本之上，治理透明大页（THP）同步内存规整引发的尾延迟尖峰。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cpo-ocs-liquid-power",
+        "prereq": "先掌握 C2.4 超节点互连与智算中心（NVLink 机柜背板、RoCE 胖树与液冷基础）。",
+        "required": [
+          [
+            "nvlink-rdma-fabric",
+            "掌握超节点铜缆背板、RoCEv2 胖树与基础液冷账本后，进一步拆解 1.6T CPO 硅光引擎、MEMS OCS 光电路交换与 120 kW 机柜同步功率脉冲治理。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": [
+          [
+            "serverless-wal-pageserver",
+            "对比共享无状态主从复制与新一代云原生“WAL 即数据库 + 多版本 Pageserver”存算分离架构及秒级克隆分支。"
+          ]
+        ]
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-wal-pageserver",
+        "prereq": "先掌握 C3.6 LSM-Tree 与列式存储引擎、C3.4 存储备份与时间点恢复（PITR），以及 C3.5 主从复制与故障切换。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解不可变分层归并存储结构后，拆解 Pageserver 基于 LSN 时间轴的 Image/Delta 多版本页物化引擎。"
+          ],
+          [
+            "storage-recovery",
+            "将传统全量备份加 WAL 时间点恢复演进为“日志即数据库”的无状态计算分离与 O(1) 秒级写时复制分支。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cilium-ebpf-cell-architecture",
+        "prereq": "先掌握 C4.5 Kubernetes 网络与 Service/CNI 机制，以及 C2.5 io_uring 与 eBPF 内核可编程数据面。",
+        "required": [
+          [
+            "k8s-networking",
+            "看清 Pod CNI 与 ClusterIP iptables 转发瓶颈后，升级至 Cilium eBPF connect() 原地翻译、Maglev 素数环与无 Sidecar 分层网格。"
+          ],
+          [
+            "io-uring-ebpf",
+            "将 eBPF 验证器、XDP 与套接字钩子原语落地到万级微服务负载均衡与 C(64,4) 混洗分片爆炸半径隔离。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": [
+          [
+            "cilium-ebpf-cell-architecture",
+            "跨可用区架构仍可能因控制面毒丸全局覆灭，延伸学习单元化密封架构（Cells）与组合数学混洗分片（Shuffle Sharding）。"
+          ]
+        ]
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": [
+          [
+            "mla-dualpipe-kv-pool",
+            "在跨机专家并行 All-to-All 通信瓶颈之上，引入 DualPipe 双向对称微批重叠与 MLA 低秩潜注意力协同加速。"
+          ]
+        ]
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mla-dualpipe-kv-pool",
+        "prereq": "先掌握 A1.9 FlashAttention 与 IO 复杂度、A3.8 MoE 专家路由，以及 A3.18 多租户推理网关与前缀亲和路由。",
+        "required": [
+          [
+            "flash-attention-io",
+            "在分块在线 Softmax IO 优化之上，用 MLA 低秩潜投影、矩阵吸收与解耦 RoPE 将长上下文 KV 显存再压缩 56.89 倍。"
+          ],
+          [
+            "llm-gateway-routing",
+            "将网关层前缀亲和路由下沉至跨机 RDMA 全局 DRAM/NVMe KV 记忆池，并用 DualPipe 双向流水掩盖 MoE 跨机通信。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "multimodal-computer-use-cascades",
+        "prereq": "先掌握 G13 多智能体窄契约与浏览器沙箱，以及 G7 智能体任务评估与独立产物验收。",
+        "required": [
+          [
+            "subagent-browser-harness",
+            "在单向分仓浏览器沙箱与宿主事实核验底座之上，构建无障碍树 Set-of-Mark 视觉锚定与 180 ms 界面静默防竞态屏障。"
+          ],
+          [
+            "agent-evaluation",
+            "将离线确定性评分器前移至运行时在线门禁，驱动高性价比的大小模型级联路由（省 71% 成本）与时间旅行轨迹回放。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "sched-ext-hugepages",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "cpo-ocs-liquid-power",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search",
+            "serverless-wal-pageserver"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "cilium-ebpf-cell-architecture",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing",
+            "mla-dualpipe-kv-pool"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness",
+            "multimodal-computer-use-cascades"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 105,
+    "reader_mastery_claims_added": 0
+  }
+}

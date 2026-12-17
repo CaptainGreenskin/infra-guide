@@ -1,0 +1,3388 @@
+{
+  "reviewed_on": "2026-12-17",
+  "base_source_commit": "c8b635642dd90c8530b95405cfb910e23b793ff3",
+  "reader_trials": 0,
+  "status": "reviewed",
+  "preserved_previous_records": {
+    "docs/COHERENCE_WAVE207_HISTORIC_SUB_61K_RUNTIME_SUB_72_5K_INITIAL_SEARCH_DEEPLINK_AND_STUDIO_SHORTCUTS_URL_2026-12-16.json": "43e9fba6e6099c3c4362f77b347ed16830e288a46c8d1df4c347c7832c378e96"
+  },
+  "source_revisions": {
+    "dist/about/index.html": {
+      "previous_sha256": "4742a14d03743500ada9d758afbadc4192928ead2fe2f8122185261760e43e0e",
+      "reviewed_sha256": "55ef04bd4e6c2ea83c1d957f32c21e427e2dd6ab77171b295f71a90d6b5eafa9",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/agent-evaluation/index.html": {
+      "previous_sha256": "2b9b9fd0afd227138c3def9de420dda86f0182b737d379829069738311141006",
+      "reviewed_sha256": "2a39379254b74509579abdfe720b6d38bfecc95d1f76f918df3692abb477e9bc",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/agent-memory/index.html": {
+      "previous_sha256": "53b6d1030ba3bccdbca04912219418f18b533fcf9329810f402df717f28baa62",
+      "reviewed_sha256": "65eb65c5ec05bda84390dbeab6f67a8244226314a80352be3cd573fb810661af",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/agent-observability/index.html": {
+      "previous_sha256": "2c03e1dfaf9cc854250cb53acadee63436aec927a71ccfd3fe09f55d271d62ef",
+      "reviewed_sha256": "ff973a971ef80829a9763dd9ed164c691f4df2f6d1cc24b7983fc5939fb9a3cf",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/agent-recovery/index.html": {
+      "previous_sha256": "f0f71217855a28c76f793af72985ebd6ce82ea579844c4492bf72378b62d8c18",
+      "reviewed_sha256": "b8484c87e8ef90dfbcdb896132c17c6bd44a64f75240b2835d3a519fc989b529",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/agent-retrieval/index.html": {
+      "previous_sha256": "88c2ccd4a062400e8a476c63ea417afdc2b631aa5461a6622b04ad7430740c9c",
+      "reviewed_sha256": "ed13a05bc577bb20d2d466f6802d2d99f8f64a7fc8eab928decba1545c943041",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/agent-runtime/index.html": {
+      "previous_sha256": "e03fd6a12ca8a219e575176599bddf83c2fbd4e07cfa7833901b004ed4b23fd8",
+      "reviewed_sha256": "9f7364e1f1fa79f350380d8869add1491fe4c870bd702b5bbd00ed4e4715e70e",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/agent-sandbox/index.html": {
+      "previous_sha256": "d60a358ee92b418f0db83b302576ddbbad48710e06a5d3082af7ae41eaa3c78c",
+      "reviewed_sha256": "74b399f705f87dab13ffe254d58ecc8616f8dfba9a2212766efa8b5d60efe438",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/agent-security/index.html": {
+      "previous_sha256": "27274f6ff3b497e9c92305d62374ab1c4f5217165f72a05193b5d29c2f346fe4",
+      "reviewed_sha256": "c80698f6a9780831f40940b5653133aeeb8eb1e11e412ee56651f7028c0931d7",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/ai-data-curation-dedup/index.html": {
+      "previous_sha256": "2c106e0fc97703762be599d2605335c72d0709572eb28657ea1c41b34f2da71e",
+      "reviewed_sha256": "577ca4059aba0e89dadd45a6ffa055b1931e760c093b3f6f80bfa3418c758942",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/ai-data-mixing-packing/index.html": {
+      "previous_sha256": "9494bbf0d7db1f526b09c35aafda7acfe3405bf316a6228add8e1eb37e90ab07",
+      "reviewed_sha256": "d99a107a89f0030d64e50935864ee82e633884848dfe9395d87f238f4a23dc44",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/ai-lifecycle/index.html": {
+      "previous_sha256": "f48c8d18c569d3a0ddd2056ea973cd4aeb77487e3d0cbc7e2fe8d69c69fc20f2",
+      "reviewed_sha256": "f3af2c912adfa68d03e1975b3699f5d7ce798649a621203b06062798fe92a639",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/ai-multimodal-flywheel/index.html": {
+      "previous_sha256": "0f5305f847402b2cf2cf404c735e040778e57b16bb34fcf143b7171d0029bbf1",
+      "reviewed_sha256": "e96dfe382b4021b4d669644f3cc28c4ab35c1061510a249a030a1b5838b7890a",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/ai-synthetic-data/index.html": {
+      "previous_sha256": "d8ed550aea074eeb86fd482101383c42e23d09c2a4c31da256e18a95a1718b1e",
+      "reviewed_sha256": "d7b87aa31032db6e45e0449b7432b862d15a34dc444602b6d9e03afed148b59d",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/attention-mechanics/index.html": {
+      "previous_sha256": "878c5cdaa22627c8946c005a9a9675a0da7dab6b79d01b9b179b9c778a540cf3",
+      "reviewed_sha256": "0270d1a20a4f843157eca3f477863f5320d982d6acfe85d96407de19b5767219",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/autograd-training/index.html": {
+      "previous_sha256": "d0989d125c91511dbe47b51acec05ce31075e0384a84ebd87424a4f363b3a2f0",
+      "reviewed_sha256": "410c99fead9fd814c9bdca8bede29222ccdbb8b6e4e9847374a1e68841fae8a2",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/cache-consistency/index.html": {
+      "previous_sha256": "d764fae79d172b7094ad2aadb0798b006dda046b0dbac3cc601480cbbd9eee2e",
+      "reviewed_sha256": "cea41d9f61f3b8aaa9d8fa300a5bc01c7a389f3b8dd1f08fe208a661aede7e88",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/checkpoint-recovery/index.html": {
+      "previous_sha256": "174e5cf1140cefddbb99bbbee0c069319a193042160575b84fd3c33255335976",
+      "reviewed_sha256": "0fab0f7b4311fe74b024fa1044272779465364322789b0e420f7c43f503e0f0f",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/cilium-ebpf-cell-architecture/index.html": {
+      "previous_sha256": "0b7de3b8efd47cab8a683082c53816a17e0cbb54326a8a64e4dcc8a3e88b3b0f",
+      "reviewed_sha256": "378bb29326c57e62df735f119162ee0f242eb8455d1198ba21b2deac292b46b7",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/cloud-compute/index.html": {
+      "previous_sha256": "28b56e69c0e1aace2e2e2b9a16104842dad1329167935949be4ab302f61e5d3e",
+      "reviewed_sha256": "2d8b9ddc2125ab9c85f01d95b067062ea4a6750e8f3b596346854d9fdc2e0349",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/cloud-overview/index.html": {
+      "previous_sha256": "e60780c825c649e2a4048389cecd12e028c2a77e72ebbc9c70c68c26b65fe72f",
+      "reviewed_sha256": "d31ed51390573bbf0fd6ec29e2625eb089b0b58b4d450209ce0d9c47f3af54fb",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/cloud-service-lab/index.html": {
+      "previous_sha256": "7116eaa6b2fb385ae86e894a51b78c3ef89c2a3500bd59af9b1938966e1294a0",
+      "reviewed_sha256": "1db0b4c44080431e3a4fa3d86a230fa64a5295bafed36e0e5f294cf6b3e7a27c",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/concurrency-pools/index.html": {
+      "previous_sha256": "d07a10b627f5b8940b3afcef813a61fa706aea16a09457c0962c3dcf3d85845b",
+      "reviewed_sha256": "c19397a18568507ac90145152cfffdf253600e938dbbf29937193bf8db2a5e4e",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/config-secrets/index.html": {
+      "previous_sha256": "144a0a65f86c868053dad5cf455233ca0d0db58354ec05d12e63567602d8e6ca",
+      "reviewed_sha256": "3fc7eb81b1210ed9dd2f9a82c446c7094ff2ec75a8c7590963f983d718f1385a",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/container-runtime/index.html": {
+      "previous_sha256": "b784a2179e0bbe5cd35ebd13c20ceb3e0ae905ce3b1dbd9a9bfdb884ecdfb74f",
+      "reviewed_sha256": "cbf246deedcaf9693a462029d35323f4658820fea7a32a2c3bad357390b24cc2",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/context-cache-compaction/index.html": {
+      "previous_sha256": "a4a1c698d488e6d1b95dd1616bcfefd9ae8db8ed6386b2317e0091c8bf7b390d",
+      "reviewed_sha256": "f2bf02ab108d9d62ea5a1df555a12ed0d481ce2983e3f1c4a271da8388cff071",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/control-plane-consensus/index.html": {
+      "previous_sha256": "4231fe138ea8b970810fd7452e5669c60551429c23d2bef856c30de19a2a1c3f",
+      "reviewed_sha256": "64a502ade96612ae4d3dda392198344b364c6cdd941b903039aa20fd7406fb1b",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/cpo-ocs-liquid-power/index.html": {
+      "previous_sha256": "901ba3e6e830a8d1c2a5c4090293ad42987f3b92765768055c460711c3f896ac",
+      "reviewed_sha256": "513c256885676feda7659ee738624c87887c47b6c54dd4b0bd3d6912828bc0e2",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/cpu-cache-numa-cxl/index.html": {
+      "previous_sha256": "d8cd79fec673cdbd9c7699d56fd715dcc007b8dbec2af1497c7263ef05dc8e3f",
+      "reviewed_sha256": "29f6c8035e0dc3ddf145b51fb59811903cbda1d83a851e9911ccb84c274a1ce2",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/data-pipeline/index.html": {
+      "previous_sha256": "04f6a00bfc78fc785201a9d8e185ce72d51f6971ae324f5c0718fdfda58c10a5",
+      "reviewed_sha256": "bf66c6fd957396868dd6d451d5211c588098cb1656ce113485aec6195549776b",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/database-index-locks/index.html": {
+      "previous_sha256": "7153c76ef3935952d6598cb085d62bf50fe1c86d52b7f6cc90befb5f8d69020b",
+      "reviewed_sha256": "91d1eaf10e010ae74151ef1cf646b5c8f7dfe884c111f8261fbd435eb19a43c2",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/ddp-code/index.html": {
+      "previous_sha256": "a68eb268c231f32c546d8225acbe4ce977fb72a3facebcaaeb09a466b7f6f7b1",
+      "reviewed_sha256": "966d7459b5d4c840c59dd3ba18f0577ffdde1846992987e98bacc7a7697364e1",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/delivery/index.html": {
+      "previous_sha256": "34ddd129470eb472dfceb1940dbf5135b5bbae21b13764f9da23de9122eee874",
+      "reviewed_sha256": "747bfb27eb3dbd01869c7180347b87264aad812732403f4a9dc974b2f43c2b5e",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/distributed-systems/index.html": {
+      "previous_sha256": "fe4836e708352248c0fd65415310fa25f5c140be27c6e135fe81c0ee90ae0981",
+      "reviewed_sha256": "cb6a9781c38b3241fa0bc196673ca25c2a1addadb07bd702112394ceb62de3fe",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/distributed-training/index.html": {
+      "previous_sha256": "89e39be178f2965219eb36ee900f11d74624999e1fa73de33b26061487c7fbbe",
+      "reviewed_sha256": "7d2575661c2d69e38e16e72e3e5cd7cb1ec0df107af9e21a4e015205c59ac57b",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/durable-workflows/index.html": {
+      "previous_sha256": "4a7c1a4cc4cc04fac350c8fe7f2a9a90892ed667e133afdf5925009bf04279b7",
+      "reviewed_sha256": "3f38c9a4ca0ada08fe47b258da2f6a4db58812a264ce0c3d839beb4f8d185a90",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/elasticity/index.html": {
+      "previous_sha256": "d3c6be96e78f414298b343ce4991ef838306f3321469bb10c7ff0038f4030998",
+      "reviewed_sha256": "67880ce40952fc9d96b2711ddaddc2a4d51e86db9be9081ca8f67b81d301da02",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/firecracker-microvm/index.html": {
+      "previous_sha256": "2aaa9ff7fce73e48e5fcb85c84eafc339c647c56360d4c7a4c06a231b1387e8b",
+      "reviewed_sha256": "eac8ff5be615a6014d0e073b46bc1ee16d9bf042b670276f6282d982f620d466",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/flash-attention-io/index.html": {
+      "previous_sha256": "85c7005c022f8c22e97cc27c68f3f3540f08955e83c368b42149dc83943253f1",
+      "reviewed_sha256": "3acc56b45de5a7dc98fa425379055183e7eae08ba23da7d1dcddf6c7b178fb4d",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/gitops-reconciliation/index.html": {
+      "previous_sha256": "d29a0ebf05c93e3c0b5f3b878e5daae3d0255b1bc0bdba2ef21a027e388794a7",
+      "reviewed_sha256": "1e7b8e0af97bccd65ae7e9c5d8151e6dd7512d0a16b374cb1d17f0fa7e72b518",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/gpu-cluster/index.html": {
+      "previous_sha256": "a4cf0cb026f49e7c6609d6fd10d6e0353fa0d37299269e60464d8107d81b20f3",
+      "reviewed_sha256": "2f5f2c30d663a0daab657526dff06c7335d620c2f684041f71c1c1564d539645",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/gpu-execution/index.html": {
+      "previous_sha256": "7f50e2524e857d3795146e14a85bc79b2dd1fd6326af5e37eaaf52426cc59b1c",
+      "reviewed_sha256": "e7d80131c8741de1a41f68c7afe18c588fa382cd8ccb4dd270329177726790f4",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/gpu-memory/index.html": {
+      "previous_sha256": "4e2c626b40b31add31f25e958a268fef179608f2c78c3e4b52568cf7fa1f14fc",
+      "reviewed_sha256": "2ab7642975f39b2d285b1c8f325b124a4e237c2c93e8bed58b0f703f26a867cf",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/gpu-scheduling/index.html": {
+      "previous_sha256": "738c1e61fa3668d677155544da4dec841bb8f940adf97303e0fa15aae741a4d5",
+      "reviewed_sha256": "507df339a4d41f48db786987bb5a67dcbc1d5c5b76dbdd5b637a60e81eb4489a",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/iam-security/index.html": {
+      "previous_sha256": "6eadd724d30c7ed2d1f33c415e2811211374dd9ce278f9e8f37cf271f34cf740",
+      "reviewed_sha256": "77b89614d524af03fd14236fe4f77f027ad631b6a495fde04e3f6e3db384bc85",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/incident/index.html": {
+      "previous_sha256": "79bdad9fd495229002d03235e56e4566c8932ba44cf245aab7ff1da5226639f7",
+      "reviewed_sha256": "c16020c6552c5cef776fb7516ea4c773b0a04f896e089141e275740ca6bcfc72",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/inference-performance/index.html": {
+      "previous_sha256": "4a8f5a6591f272b2e47e6733fe8713482a12256150cd8323ee20e52e171c3f12",
+      "reviewed_sha256": "19b323893966c6c9689218ea5c0f1c479131abf23dfc8ca0411e7d4d34c15c26",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/io-uring-ebpf/index.html": {
+      "previous_sha256": "e0abdeb2a51c51657fb1bac5f8e759e11006f7ee3008e2b691ac93c2e8a687ce",
+      "reviewed_sha256": "8ffce92aad12233c886919ee411496e9c9cda9cd7ca759d0ec7d64d30a49f95b",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/k8s-autoscaling/index.html": {
+      "previous_sha256": "65e793ce06f5b7e33f4f58ac377e44dfeb6a2ef4e119ac447f8f56b4e2319ccc",
+      "reviewed_sha256": "92a1d8729a7c78fb8b131249ce1334ac6c1e98b188e81d62d00f54baf15b1b67",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/k8s-networking/index.html": {
+      "previous_sha256": "1cb7411bd306862327f0441660d6f91fef7bd84f4b484dca40a56a03f68d7c2b",
+      "reviewed_sha256": "2f16364b90481fd666acbfb615f6c1ca830676b2477624f1b3e62c9e276b52fa",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/k8s-storage/index.html": {
+      "previous_sha256": "e4458689a6d7c369bdc9c5625a8ec44cdc8dedc31341c6a1f27b9ee33b2166fa",
+      "reviewed_sha256": "6b316ef38751e9416b8eaae03793abca759f04f164e9f8981d749e4e611f7610",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/k8s-workloads/index.html": {
+      "previous_sha256": "62ff12451bc0365cb9c7c284eef7fbc91d917264714b93cf9b520f4058702f30",
+      "reviewed_sha256": "0e855d752d530426422113e3682ae8a72cf89075ddff2b7ff4324f7ee15034c8",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/kairo-practice/index.html": {
+      "previous_sha256": "be97b1136a69fcafa626a57de34cbd07d2042be68db9b64dc03e0b6db9a07711",
+      "reviewed_sha256": "02b760b3794a266a037c6c9dec54871ad8f36c8779925d057c95bb7d931d539e",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/kubernetes-basics/index.html": {
+      "previous_sha256": "f5cbe8c3d906997319a1607fba025d0a945ee65dc1f137178af2f99ed28eace7",
+      "reviewed_sha256": "f2508c070152a474f6dd869406bb30c1f40a9dc2f0640621e2d51f4d028f2836",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/kubernetes-training/index.html": {
+      "previous_sha256": "d0688f782545bfe4998e0da5a62779a8941d7e7663426eaa068a1395b000fca6",
+      "reviewed_sha256": "ceba9077d7e284aea88d80c27725124a6aa59f8e5fd4aab8d27dfd09b38b4281",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/linux-resource/index.html": {
+      "previous_sha256": "f714837f5d2d7da39e2b5e85c2e473c6b6d72a113ed3b260ab654f17046fc475",
+      "reviewed_sha256": "ba73a907528940c6f22f55d8cfcd4824eaa86676cdf9394eb7f49488d1857d8c",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/llm-gateway-routing/index.html": {
+      "previous_sha256": "789f7c306585a4e3b1bf617b980853612b3606ae99d38138b4ff2f49efa5e1bf",
+      "reviewed_sha256": "6e3ae7381e60ce8231dcbbeebfc496f90e31a61a4cec13fdcb41793e8ff03f67",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/lsm-columnar-storage/index.html": {
+      "previous_sha256": "40d7518cc3f78786aacdbc8b7a1e33f6f20f1cebd9b61bbc0b1f9334c97037cc",
+      "reviewed_sha256": "2eb46963b6288b275d84216d2919afea117663dc8425778ace85e56a01303ce3",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/mcp-protocol/index.html": {
+      "previous_sha256": "c06c83edd6d6912d0580265938610c06e35521d70b6ee96b0fecff73a6ba3f13",
+      "reviewed_sha256": "42a80e1a9f38070693582999810fe5c3100cf619108f0c6e27a1b545c55a601c",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/megascale-goodput/index.html": {
+      "previous_sha256": "adc6025786799cc02862c7a80917611eb5cbff9229f889ea9c9634c8fb1e77cf",
+      "reviewed_sha256": "75963b614898a3fb674ec022a7c45a8a3f954b114f767cea3faacc6f0357a932",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/message-delivery/index.html": {
+      "previous_sha256": "68cef1614c1049ff615d7c83db54cab489b3ffbc831dc82b188ccfeb527d8000",
+      "reviewed_sha256": "7fa1d17e2fa3779a781061f176115ae35333982b40059c0bc290fa8ca52f959d",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/mla-dualpipe-kv-pool/index.html": {
+      "previous_sha256": "b4df30e9df52a947613a1c4658325ae842d552549fb59cb75d35c096ccf93b9e",
+      "reviewed_sha256": "448eab774662479a0f47e3417e5370c5f5f8ef3b0e8b4acd9784bea978b3d635",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/model-serving/index.html": {
+      "previous_sha256": "191d0d2f11e6d0b88223b0fb596a6f53749f5f193ab7aa4f7161af88f2b07569",
+      "reviewed_sha256": "41acb49ba51186710259e812f6bdcee38f256767b7c74195caa004a0a31a1029",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/moe-routing/index.html": {
+      "previous_sha256": "32eacfe4030e64483ef48daeaa6fd4ee68e7ba7e62c65342bf5486b6b9378525",
+      "reviewed_sha256": "feb83ccb905bf4e0301021642d9e82f2cd978d8a3b609346a373f533a55607f6",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/multimodal-computer-use-cascades/index.html": {
+      "previous_sha256": "44f8ff1e5b73e59d9fe7fc3b15cedb848e5275ca83d4800606483ff23b9aa5b1",
+      "reviewed_sha256": "cb31a84de061741d23ef72f9e806e6b67511ce7caf03c18bc09c46c11037492c",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/multinode-lab/index.html": {
+      "previous_sha256": "813e03620851d4429562824756f37f2e9bb34da6cfba39d8b32ef87adf73cc95",
+      "reviewed_sha256": "6a2b4b8a5d076b8f2ea5322b32bc414ae595fa7ce235ffe70af778a21d9d8169",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/mysql-recovery/index.html": {
+      "previous_sha256": "8df0982afcf07a6af21cd977cf16d1d2ba486094c9d99c692b8cf759214b8689",
+      "reviewed_sha256": "17e845fec13dbee91e04564551709f57e73f098e3b14042e83693e2675d94794",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/mysql-replication/index.html": {
+      "previous_sha256": "17e09704504a3e8f6eb2989dde8f4b4b7ded98a825ecc576789a29db51832da0",
+      "reviewed_sha256": "ef0c7fa0525baa1092adc567e398127c90fdb7711dea38dec136cd46e022e993",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/network-diagnosis/index.html": {
+      "previous_sha256": "e7ca8d89a4956a13237e1fa7d80fa8e7122218362d56639312dde074589796cf",
+      "reviewed_sha256": "0b7ca191952587644fa352c6564281dd209c6269dab9a6f8fd5f97c68af53d89",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/nvlink-rdma-fabric/index.html": {
+      "previous_sha256": "ddce3293b71b59696d5b6a8a2ed8d7a4eba074f65c69feb857a36ed607baee55",
+      "reviewed_sha256": "d32f7f55017b1ea95de2ac7347b239abf1b5edee12faa7ec769ac9e536fe4f0c",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/observability/index.html": {
+      "previous_sha256": "edbaf1767fdc5fee7286dc913886cb8958563213e36a593099d757aa14c350b7",
+      "reviewed_sha256": "5d395badb328a5a8f7d7086fd5e18000a5200e9360e39a05746a525aef28bcc2",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/operator-profiling/index.html": {
+      "previous_sha256": "b2a1237aa684c891fec9c35507e0954b4d4a392c6c8e20dfb453655b891aa00e",
+      "reviewed_sha256": "f0578f066982382a2f7e2b865610dff9039439063d9123b897ac83a70927b40c",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/pcie-nvme-media/index.html": {
+      "previous_sha256": "f0061365da09a998293f2e93726657413e98bcac458bba0a134e60f4c3787c3c",
+      "reviewed_sha256": "310c59ad3a0f2e3afe59ea0471ba10c18224e89cea0a2dd0894c2c21317f4866",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/position-encoding/index.html": {
+      "previous_sha256": "9887b44ca05654e51db004d0c62917b57d8f2e4e2a4d2c3df98264419ceeefba",
+      "reviewed_sha256": "8c62574d45dce9056a991f91e5b99a83c5a57af7a716678f751663938c6f3feb",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/ppo-dpo-grpo/index.html": {
+      "previous_sha256": "b8ed9e5f3ba7eb61b1cdf4a9f74653818f8403c53fbe20549766a8f6a1315c8f",
+      "reviewed_sha256": "1e232267b383f65fefe697202e9e9e69e7fb15876562c18802ca51eff1131786",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/production-readiness/index.html": {
+      "previous_sha256": "156cb387deeabc19b953f2a6db39710a02aa7fa020dd9ee876d650a0fd66f468",
+      "reviewed_sha256": "486eea16cc3be3bbc02261687ca4fa9879679d230ff2b0a0fb5a66eb1ad0b863",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/quantization-serving/index.html": {
+      "previous_sha256": "3cefadcc93ab0fa2600a0b1b31dfad4467d640ab126a41c6665edc0c3dca0edf",
+      "reviewed_sha256": "c0262dc38c914c37d701413e3a9604e822a919cc044bc006134df7e380905322",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/resilience/index.html": {
+      "previous_sha256": "bc2173b295a24866c7c7653161ab8e50bc0595f27a8fe6fad2f08a5f4cfb0753",
+      "reviewed_sha256": "d8f8c696e53eff28163a93525cf7f26b59106f7d7a9fd4889734694e47258d44",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/rl-post-training/index.html": {
+      "previous_sha256": "cd77f16307880f5f26ab9d2a9a6e780dc5844d5ad5323d0cd15acd435dfc80d3",
+      "reviewed_sha256": "62092ca7a6baf24d6c58990f011ba19fa8407481700f4bd24bc5ac7f5cdba795",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/rl-rollout-engine/index.html": {
+      "previous_sha256": "ca72195f3e86a3d940b4a48eb9b5328c6665b74115a0dbe21848426cb1c2dc44",
+      "reviewed_sha256": "fe239fb0a4dc91e12e0653d75cab314f17f25503a914b7cb52075908745c9f58",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/rl-verifier-sandbox/index.html": {
+      "previous_sha256": "e02682e6ad85295a3e696c1d686ad16ae27e20f5066efc5fd0405ac14897466b",
+      "reviewed_sha256": "2b7f0d4175ae69e7413390e40be8973283ea3e66d8e7c5f3e6a19a7c0715a284",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/roofline-model/index.html": {
+      "previous_sha256": "ac686bbafd0ea19e0bc8da4b672a25e784935a61be585f46f83f2e60d75628d9",
+      "reviewed_sha256": "51e63c44ea16ca69c6629b9729a99db9bf5b6debbc4e31b28a644eb08cd5b351",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/sched-ext-hugepages/index.html": {
+      "previous_sha256": "40936abea5a5cd6828774537c7f5f3d0e7336c728a791835a1d29a15c2ac7215",
+      "reviewed_sha256": "cbb71916950a5914d554a2602922f16f7202db6dd2b123b7668d4957f0ee653a",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/scheduling-resources/index.html": {
+      "previous_sha256": "edaf9aa710fd110762d7e05e71c0a7472d77341854ea080c1016214410526ccd",
+      "reviewed_sha256": "8fab98b7652c550791433e5892f2b4e92011d347dd7ddc62d2cec4b8e58917eb",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/serverless-execution/index.html": {
+      "previous_sha256": "0e4ae66a9242b5555792878b26a04aaedd00c6afc5a3306862079954f8276285",
+      "reviewed_sha256": "79ccb0be0094d76f3b9bf51c27ed19ac936249b35289dc4e421b7163ae13043f",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/serverless-wal-pageserver/index.html": {
+      "previous_sha256": "c77668bab0be93faaf13e8a5beed97a021995ee8db5c5d44d87d3246c97187a5",
+      "reviewed_sha256": "6a0d32b7cfbef666b4b2c8f5752b0d6a4f263398387c50eb77ab5f82bfdd21b1",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/slo/index.html": {
+      "previous_sha256": "316e75fe4e33db31e531d37122e25e7131aa98483a0dddf9c5ef6027617c7def",
+      "reviewed_sha256": "03c8a7bdb016a00d76d84a234b14fdd38ef95545f4a68ac5d249ab2994791761",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/speculative-decoding/index.html": {
+      "previous_sha256": "958ec0e4c02e8b29b37d01ec0a5d9164079e5e9924d4e124c2eda32bf0efae7b",
+      "reviewed_sha256": "d774c4351a27276115b9291e4546ddb50c2c676ea2e452d9e2260b404d99805f",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/storage-recovery/index.html": {
+      "previous_sha256": "afdce713581398097fe4b70fb37830b5bdb828ed7cd25430a74721cc69e8e99b",
+      "reviewed_sha256": "26e5d20b3907621dcd724a7e0043b858305f99573597d98fc7852de1a8b5b3e3",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/subagent-browser-harness/index.html": {
+      "previous_sha256": "34c19360dcb8212600a494f03d6f2c930cd9960ed2c1f5e3aab233769e794cbd",
+      "reviewed_sha256": "06e64333af85d7ddc27d1396e461e4e62974962d7f8adccff825291ff6323b6a",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/tcp-event-loop/index.html": {
+      "previous_sha256": "2e91dbe61c00dda1a1c4b9d4c19d8c1182cc8c1c6deff6391e61d861de38268b",
+      "reviewed_sha256": "dd90cc7ad5483eb40fc35bcb4985ae7aac9d6807a96bf2a9a4b013787f3d919a",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/tensor-parallel-math/index.html": {
+      "previous_sha256": "9fbe764370dacfb0ba206c56c2c5c2707734720e0871a0c040187742c3a2034d",
+      "reviewed_sha256": "68c653b4b8ee2cbbfb4ab29f3d865947bd1d673d880bf83cb8e2bebaea03a46b",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/terraform-state/index.html": {
+      "previous_sha256": "4abd55fe9d957eaa2bf68b6072578a0b26b45fa2c5277bb3cdea152176afc7d4",
+      "reviewed_sha256": "b54d54c3fc6ee4f57609dd90829530f48be2edd01b2f37d9deab211821963791",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/tokenization-embedding/index.html": {
+      "previous_sha256": "007b06b6e675569a1d2f23085235b7462f24dd0ee7bacd884f928f3791d660dd",
+      "reviewed_sha256": "074d2852ee8202f45157e40bda99c9744cc6e0dccdc015156d58e2b9db16fbed",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/tool-gateway-discovery/index.html": {
+      "previous_sha256": "d23992d80a7b18cc381e33f1ef45b772c49887c8f470b64714389941aaaaa012",
+      "reviewed_sha256": "3f675e11daf96d90c37b6b232b272ec5f3473b3f1986e5e5523b8aed1773cce4",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/tpu-npu-accelerators/index.html": {
+      "previous_sha256": "0db237f651dcec30c281f2b8efb5ff213f7fb20f8dd27e636bc586827027d349",
+      "reviewed_sha256": "cf03c20ae89a0320103d068ae93aa656b2f1bb336f0fa40d60bef30d93365d49",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/training-communication/index.html": {
+      "previous_sha256": "691c6252b18051e7b491c25defaff1a36a8ea7f1d44ac29a185c566055b96449",
+      "reviewed_sha256": "b281af67f03082bc2fc81a05dfa6dcc9a955600309fcaf1d79919e17e171cd78",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/training-lab/index.html": {
+      "previous_sha256": "3e6130c2b1219ad314237111d35719ede6bb7daa5a74d5cca8d5a6f736513a9b",
+      "reviewed_sha256": "1ecc5b2a3344541a796030bf1405f2194dfeaf3d1ee39a31e6610323348cd91e",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/training-performance/index.html": {
+      "previous_sha256": "12a7a1cc77b3a54dd8efcebcfb931acb0c5a11f0589db382f0f13beebba55d69",
+      "reviewed_sha256": "95b38d0830888b29002a6378a879c87ee204fc76195c0292976fdf52dcb23ddd",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/training-platform/index.html": {
+      "previous_sha256": "d02921c2be1632cb57f4be824822f3f727073a3e380a5ccc3d52e1d9fa1b1937",
+      "reviewed_sha256": "24f51f16738016a5df4f6767e8b525994a7bd1c91d2314fe070e37801f4b8593",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/training-storage/index.html": {
+      "previous_sha256": "978521d8f04cc7baee415f0ce806417820e31d00c194790ae859f81cbb74b453",
+      "reviewed_sha256": "3566499e697b5fa1c2ad197df1f7207743c740aae115cd10f230cbbc4af4e5f3",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/transformer-block/index.html": {
+      "previous_sha256": "9d21c9c3645756647a3dcc7ddff314f1efb4a9e0456028c667b81b36810a93b0",
+      "reviewed_sha256": "f7c31da60e6acc4b701e62780f0b6f3a3bb74ee29a22c83e77dc55d7686d712f",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/transformer-model/index.html": {
+      "previous_sha256": "bff463e05134879c1fbb7e52979d6126510756b6dfbabb553a2edc53d62c0e94",
+      "reviewed_sha256": "51c3f0c4a85e9fcf23844ca705ead3bb3f64820182524509f2ce455faf694fbb",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/vector-hybrid-search/index.html": {
+      "previous_sha256": "b435a2df7f4acc035eddfa7bd5fbc9e1393a84e71a80717cabc71d98fc6311a4",
+      "reviewed_sha256": "a481fa4b500b76a66a153ea9c33fb53f0c6cac6a876a0d559ba28e9f78ec81b5",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/virtual-memory-oom/index.html": {
+      "previous_sha256": "c7322bbb07f57ab33cf131a49ffc318ef8298f1dc1cbbd50d57dc273261fbb85",
+      "reviewed_sha256": "c4b8167ab7d2416657bc2384a03583fd52567722181b9214c6392839b0d8f53f",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/article/vpc-network/index.html": {
+      "previous_sha256": "b65988c8e34c2d198bb672c5c9765851fa3df1bbfc77724211ebca1d30213740",
+      "reviewed_sha256": "f855aec44dc1b0995e20eca9d31a23be9847794b650eba7a355f90596f434e9f",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/collection-workbench.js": {
+      "previous_sha256": "13cba11d626dc8feb2a8e039c9d9aa4d6d7636f2132b68d533aa162b5f41919f",
+      "reviewed_sha256": "2a17c5ab78851cd3e3bd7d47c5f5be78cdc303f0ede765baf575ebb279472033",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/courses/player.js": {
+      "previous_sha256": "f0ce2977d612ccec0b32debb03717d47745571f9681ca728c991624430c1566a",
+      "reviewed_sha256": "70866046970078bfa81f4424aa28355c6d341c4804ed4e9edd4157f8906d0173",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/index.html": {
+      "previous_sha256": "cd302f6b606c5786a1d6f7ad0c12a72e9ac5b3fadf05becbb7750a5dcf96ed07",
+      "reviewed_sha256": "1c8a01f7477b9e8006ce57e25afcb4d81fad411e0c6d655c3cf2026159bdfda7",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/interview/cloud/index.html": {
+      "previous_sha256": "39de91eb06e2876905e1ec528ea3be74fb667541a51fd3acc649cd4dcfdad635",
+      "reviewed_sha256": "af3a0468d82b49dfa79f479775527ce28aabc1d2672801a76d5df892ca2078da",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/interview/coding/index.html": {
+      "previous_sha256": "e08f1809ebc7184452f6065f36666bbd8ea97b5be005ca1ab4e4e361813fe863",
+      "reviewed_sha256": "426f9c580a62661f107216118ab96415b6ca96cd73dc4ec25e3a0669365faffe",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/interview/companies/index.html": {
+      "previous_sha256": "557a49a623656b2a2ac0ff1dfafebcfa8f6ca7ecec4e0673116de10d84960a40",
+      "reviewed_sha256": "b416accc30dc886029f49b517e37971f63dbfedb1a03219114bc2416e3c36a67",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/interview/database/index.html": {
+      "previous_sha256": "e2e76c0f095ca839c1301bfb79ac9cb2faef2e9105248d5a823415487c77b644",
+      "reviewed_sha256": "910a5d7607ae1f297d83c47b9c49cd613f2eaa04b35689a083752aad6768c7ea",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/interview/design/index.html": {
+      "previous_sha256": "e6524c500bd5f713bf75d1c8a4ae17c77bfc153af4941d99d786ca8fc1e3a88b",
+      "reviewed_sha256": "f4bb73018711e51aad4e38f37a611e580d799520fb32ce5702253c2a074226a7",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/interview/experiences/index.html": {
+      "previous_sha256": "f3ee040794fe8746da4aa1cf76d29b474a357735c1790fd3543ab4fb59f8b54b",
+      "reviewed_sha256": "d84af2a30a0332a73f76fc3078be1b02e5b6ab58f5ac1235ca098a90c59bcc1d",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/interview/index.html": {
+      "previous_sha256": "7de9cdfbe57851baed932c6de0b93866944085dce71829780ec048ae5e280e27",
+      "reviewed_sha256": "912e9e2516331242a8e0fb93b3ea353578c83e87c93bafc1a7f1aaa8432252fe",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/interview/plan/index.html": {
+      "previous_sha256": "77904547b551d645b2c74b0ec7e72d5192c759a85a657a85edb93e7bf217a12b",
+      "reviewed_sha256": "4652a47e7323a1db915dca92cdc8e319faa7734b7246382e7b759958d4cbf47b",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/labs/index.html": {
+      "previous_sha256": "2881fea07dd720dcdcdf730c4749c11c82599c7bf86b48ad78dfdcd83dc05d9c",
+      "reviewed_sha256": "82febfe2c49d4e412f0b940d3f0a74d659b2e106b90c703890509dd1a07b4484",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/module/agent/index.html": {
+      "previous_sha256": "94b644d5fd194251a42742f579b0af08a7abc369e8d1cfc145fcab0a1148888b",
+      "reviewed_sha256": "82bbf22ffc40c91d61796829b9a383f24c552353e2782b7d3771bbfe4ea484a0",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/module/cloud-capacity/index.html": {
+      "previous_sha256": "a20fca561867422cc595dee59ff638668118816c762db9af0c5f68f65c39b375",
+      "reviewed_sha256": "189999b59c93d6413f42c2be319feda28b192eee595a13dd71cc3f7b71099cb7",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/module/cloud-data/index.html": {
+      "previous_sha256": "7dfebd625f4ba4235fd3612bb6cfa65d80223fa922908d0c8ba16734b0a0bbf1",
+      "reviewed_sha256": "412ac93e8de84feb21f825a101717c4e53fd71134f8b1ff0de8f76bb045cfc57",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/module/cloud-delivery/index.html": {
+      "previous_sha256": "fc3bdb8d98df8e114d9704ef23bd8479fd872ca86e07e1071853b84d27373834",
+      "reviewed_sha256": "dea396f42069999a622beafaca50e7290e70f15069e0c858e22bec0c62aa674b",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/module/cloud-security/index.html": {
+      "previous_sha256": "d624c5f563783ec0e2ea966f6d03f1ccc59b5035f0a4f135eddc0eb4d2710c8d",
+      "reviewed_sha256": "7b85b2e32c5665b8f364057a7c8c541ee2731241391f41b846f9fe5401d60be3",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/module/compute/index.html": {
+      "previous_sha256": "7688b240db440a26086f80b87fa2b9ef4200e932ec0dc7acdf751f97bd9cd61c",
+      "reviewed_sha256": "b4459cc85f037b277fb02e66d8a912121671e12bc46395c5cb8609c9b83021c5",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/module/foundation/index.html": {
+      "previous_sha256": "a23d0b9583dbc44f23b2e4d9484a8cd50f228abb0da076557c6e6c7e99f10be2",
+      "reviewed_sha256": "c3a380d746597654cbad62cb1958f2cfe38c08fd7b8e16216165e6975c26201a",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/module/model-foundations/index.html": {
+      "previous_sha256": "50898306a558cc960b79aaba83fff8acdc5cc77fd52556cc9feef6b0c13d0e8e",
+      "reviewed_sha256": "5db7edb3ef1975206e834df7601f0ae38089baee46ca3768328471dc0611a389",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/module/native/index.html": {
+      "previous_sha256": "ae444c9e12f9a5b70b108dbebfeae078f5e3242d7e97022a65d063408a4f9a32",
+      "reviewed_sha256": "814be0932e81a15d3034f38a317b4c0102dad6cb776c25c9e0bffcfff48e650b",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/module/network/index.html": {
+      "previous_sha256": "5104f88239429f32256a2505cb6ce2b73d2f81fbb0315c47128ab61bb8ec3903",
+      "reviewed_sha256": "7f0fdbc82c174d06537fb3de1594da2a22e2c580fb7515fd9114e56498388eb7",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/module/platform/index.html": {
+      "previous_sha256": "b68f8cf728f4424b35a85de8fca3225a9787ee2a1ea4a510d1baf0c178c520db",
+      "reviewed_sha256": "16ceecaae82a75c317fcef7708322add1082dd1676ae4754baeed49fa57d6907",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/module/practice/index.html": {
+      "previous_sha256": "5410ee83b7927f3c478ed1fb60e911b5ab19fa2e25e84c3a45ab1690086bce57",
+      "reviewed_sha256": "f0923c2d5fb2d640de813d15539554ab85a6e508d5550e15d51f3ae84312de99",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/module/serverless/index.html": {
+      "previous_sha256": "402896ce475ec738707c3afb85379210d9d8646c48f677ef1c1b06d945be835c",
+      "reviewed_sha256": "4fa8df70d912d562ff30d35c65e517b1a6f83997c16c6e9f2baedc81143115bc",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/module/sre/index.html": {
+      "previous_sha256": "1a702020e1a548401c7a745e44f081dff6be3b442c1c158339b79b9285adfabc",
+      "reviewed_sha256": "dff42df4694c35a34501d25f211c1e3f953bdfe5723bfe0004718503b50c5987",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/module/training/index.html": {
+      "previous_sha256": "e1a9d8a35b578655db56bf1a732ff4db387d2a4c74530c6309935e5ca1a2c725",
+      "reviewed_sha256": "cd1aa290f4aadd9f788c1e412145a612f942dddd578d41fcd6c009892ff15d6e",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/outline/index.html": {
+      "previous_sha256": "664a516470d4ef4e09f0ce1de9c9dba2edf62bf7e445c49a9236f2c0ab80c9d3",
+      "reviewed_sha256": "550d8322bff308648c9173479371790be14cc87ad09b124c18a3e69bf04ec5c7",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/plain-human-guides.js": {
+      "previous_sha256": "6c991a1533c06ac02c8f59d65b7c045268d0c08e526338878542052fe67b38e4",
+      "reviewed_sha256": "4b2f46f5a2dfe555341de0069775135c7272e1426c7d12385b19dea68f41cf1a",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/problems/index.html": {
+      "previous_sha256": "0dabde905c5d8d7fa3fd1e5b7bb0bcb9d0aec384fa85a91a38d52e0d959bb78f",
+      "reviewed_sha256": "a34d7d531feedf190cb3089d7296f167fef5c4cea71d059e6035642925e06b1b",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/reader-figures.js": {
+      "previous_sha256": "a4aaee9111d3259a23ef123cc4c1a20c7051466cbcc2c7d005bafcd7c7e72af6",
+      "reviewed_sha256": "b3a8e29e92799819fadac71d86c94dc3680a5f7a216a38866232b533e7f2d63d",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/reader-runtime-manifest.json": {
+      "previous_sha256": "8950dccde813dfdf46ab7f8e74797e13293a147b74a0ad61db174ab30c61997d",
+      "reviewed_sha256": "165022522c453417cee52ad320c4c04aac8de9164f79bd2bebbf9d8ab04cdead",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/resources/index.html": {
+      "previous_sha256": "aa123187b33120c5b85bd5d77a6c3f81334e00dd5309061023227422e350d529",
+      "reviewed_sha256": "07a487424dee5965ac52c88d46b5994e41ba4d0d27c8c8f5fff9730379b4748a",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/roadmap/agent-app/index.html": {
+      "previous_sha256": "76970ba228ee297fef4e47f001812b44ee50fece8faaac060546eaedeab77341",
+      "reviewed_sha256": "430c144ba6d7eecac6051f6ea9111bffa7a57ae5931af52e4092880ea632ea5b",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/roadmap/agent-platform/index.html": {
+      "previous_sha256": "16005c078ac5c952f408d7917acbe49dc1dc1ce5ff1b6830e687141ff8359534",
+      "reviewed_sha256": "591d9683963d02f2c140842143625d1ff27363258c63bb3704c4d2993dc6f300",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/roadmap/ai-inference/index.html": {
+      "previous_sha256": "bda2a7516ec5e675b5c922d2b0b7738a9342d376f8bcf13a1e2a0ea06541f19f",
+      "reviewed_sha256": "a88a5a7912c2949e95311c6102757cbc38c1403fa7461ab8b54cd473b13abe7d",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/roadmap/ai-operators/index.html": {
+      "previous_sha256": "662171d9f9474f4834cf09821dd8085521af13cf59d7ca9919e7247d599bef9a",
+      "reviewed_sha256": "00a7c7870c35171bd78b5caec8e3aff8d27f2da477f74cf2dfd41287e4628e58",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/roadmap/ai-training/index.html": {
+      "previous_sha256": "c1cddd43232bf9ca036dc412983f757d0f6014b561559b1328a2a42347017bca",
+      "reviewed_sha256": "dffecae80d3dd36a8165dff6a5b302bc332fd225e6e626043700b809dfb6ca10",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/roadmap/cloud-platform/index.html": {
+      "previous_sha256": "7c82b9f856e6b323114db4179d7d8a40af6ecde48d8abdb1fb2e859dc1342451",
+      "reviewed_sha256": "edb7ca91cbe1e17aeb24f8b2df2a0b63d493d41296dfbd1e1fde638774baef18",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/roadmap/cloud-sre/index.html": {
+      "previous_sha256": "7bfaa18b72ebcd5a0cf67a8030719a7faccd67addc984a06660723b3a9edb52c",
+      "reviewed_sha256": "2e1c28e08038abcec1d0ed7598a00f6aeffdd7e6d508e216c67bbe3a286cf7d5",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/roadmap/index.html": {
+      "previous_sha256": "23e5dcfb6a842bdf5cc4da704ee74cdd69f245aaf484f1a6f45f4db1b925da1b",
+      "reviewed_sha256": "cd40171b2e7bd787e3b49b46be85e07df8971debd002790d0843986abd19181e",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/runtime-manifest.json": {
+      "previous_sha256": "5977cb1bd27175310a7d8a3d891791b38eb17ab62d9d32bb9df4a850c2e42325",
+      "reviewed_sha256": "002d61d54d247861523b40c177d7947659dc86aa7ab5b4df5a0ef088a1cedfec",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/start/index.html": {
+      "previous_sha256": "466d18a317d33e7e73bfe0d9a5b93770598729a947ed46750e83312a255f9d63",
+      "reviewed_sha256": "4dd91dbf532063e1f8ee62d37dd45036ef932c2621c08c06b11794cf455feea7",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/static-reading-version.js": {
+      "previous_sha256": "10688bcef2aa356f8231b03462356fadbeb58aede2520c46de4d33f32c88c97a",
+      "reviewed_sha256": "324fdf4133bd8b54d4b5c2ef9704180f88d8a77e1c13fdb5f786d947eb58b682",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/track/agent/index.html": {
+      "previous_sha256": "64c3e6f1c58cd88a53e1dcfae217f1c1d95745ef7576bd0f59584b0feeb656d1",
+      "reviewed_sha256": "2b633609749bfc303da66aede314b4faf030a08848c59c58de7e8e1e51ba585f",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/track/ai/index.html": {
+      "previous_sha256": "7f0095abb21e5db35cd75a12fccf4241e956f7ea8b1837a6531222782665c43b",
+      "reviewed_sha256": "5ee0c4475fc61bc2d355188af69adcbd27cf78cbcccb69cbd49fdfd668e1951f",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "dist/track/cloud/index.html": {
+      "previous_sha256": "1fa2cb9249cf9ed39a6834f0627ae9cc9411638f53aad574e59eabbd47a01561",
+      "reviewed_sha256": "c57d3c2323b5756c7d0a10d0544d76f104ccd93ea693380bb057e39fcf9bf4ee",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "scripts/article-reader/build.cjs": {
+      "previous_sha256": "779e9f4e02efedfc7bc32571d83ffec27398f93ad210a1e42adb026d751cc709",
+      "reviewed_sha256": "3c070791ac9331ebe2360c0f7d61ba06d99271d938872c6e3a114d8df5af6df2",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "scripts/article-reader/reader-bootstrap.js": {
+      "previous_sha256": "f9b9bbc1931957f674f61f16f873909a53c633f88eb0585e7ab5662c0aa6457b",
+      "reviewed_sha256": "96ccb778c30bf7a3ec73b962ae514eb178bf5b162eb909fa91acce8b69ce8c03",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "scripts/article-reader/reader-glue.js": {
+      "previous_sha256": "42ea85fc49f47320be993eec9319d782db2395b4fccb834f9313f0246d34fee9",
+      "reviewed_sha256": "e119eda2147c87e9ba03874ffc53691e26eeeb0f3af01fb40f75ed8e144fb49a",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "scripts/article-reader/reader-startup.js": {
+      "previous_sha256": "a80bf58af1a4e87b9ed74ee5ab140022dbffde4139c80eddaab6d2e57dc13782",
+      "reviewed_sha256": "6629f1951b9e9fedb7755850a5b4c335333a354cbc0cacded9a573c9b6247009",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "scripts/check-chapter-packs-perf.cjs": {
+      "previous_sha256": "17457781eca412af30c237b614e21656653bf80046894109a8f2501657dca32f",
+      "reviewed_sha256": "1d87fd4eb30de0edb9634a9e143c8feb1eaf22552db7e9b4ea9aa936dbc20641",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    },
+    "src/course/player.js": {
+      "previous_sha256": "f0ce2977d612ccec0b32debb03717d47745571f9681ca728c991624430c1566a",
+      "reviewed_sha256": "70866046970078bfa81f4424aa28355c6d341c4804ed4e9edd4157f8906d0173",
+      "scope": "Wave 208: Historic Sub-59.5 KiB reader-runtime.js (59.44 KiB / 60,869 B) & Sub-71.0 KiB initialReaderJSBytes (70.99 KiB / 72,698 B) via preload-link chapter-pack fingerprint resolution + Z1/Z2 pre-split metadata tables + zero-separator bucketed bootstrap BPE, universal 146-page ?search= protocol (including 132-Episode Studio), ⌘K Quick-Launch keyboard navigation + Shortcuts pill, and bidirectional ?shortcuts=1 URL state sync"
+    }
+  },
+  "relationship_snapshot": {
+    "chapter_relations": [
+      {
+        "id": "linux-resource",
+        "prereq": "完成C1.1，理解进程在主机上运行。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务最终由进程执行，资源读数要回到执行与等待。"
+          ]
+        ],
+        "optional": [
+          [
+            "sched-ext-hugepages",
+            "当通用 CFS/EEVDF 配额调度在多 Chiplet 大内存机器上遭遇跨簇缓存失效时，进入 sched_ext BPF 专属队列与大页治理。"
+          ]
+        ]
+      },
+      {
+        "id": "virtual-memory-oom",
+        "prereq": "先读 P0.1 进程、线程与资源，认识进程、容器和 cgroup。",
+        "required": [
+          [
+            "linux-resource",
+            "进程持有地址空间；内存记账与限制解释它为什么会被终止。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "concurrency-pools",
+        "prereq": "先读 P0.1 的 CPU 与等待时间，理解线程共享进程资源。",
+        "required": [
+          [
+            "linux-resource",
+            "线程执行与等待进一步形成锁、队列和容量约束。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-systems",
+        "prereq": "知道请求有发起方和接收方即可；本章介绍超时与结果未知，不要求先完成Cloud课程。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cpu-cache-numa-cxl",
+        "prereq": "先读 P0.1 进程、线程与资源，认识 CPU 核与内存访问的基本关系。",
+        "required": [
+          [
+            "linux-resource",
+            "先理解进程与 CPU 执行时间片，再下沉到缓存行一致性、NUMA 跨插槽与 HBM/CXL 内存阶梯。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "sched-ext-hugepages",
+        "prereq": "先掌握 P0.1 Linux 进程与 CPU 配额、P0.2 虚拟内存与 OOM 账本，以及 P0.5 CPU 多级缓存与 NUMA 拓扑。",
+        "required": [
+          [
+            "cpu-cache-numa-cxl",
+            "理解多级缓存行与 NUMA 拓扑延迟后，深入四级页表 STLB 覆盖半径、2MiB/1GiB 预留大页与 Linux sched_ext 末级缓存亲和 BPF 调度。"
+          ],
+          [
+            "virtual-memory-oom",
+            "在标准 4KiB 按需缺页与 OOM 账本之上，治理透明大页（THP）同步内存规整引发的尾延迟尖峰。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-overview",
+        "prereq": "能运行一个简单程序，了解客户端与服务端。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "cloud-compute",
+        "prereq": "完成P0.1，理解CPU时间与内存压力。",
+        "required": [
+          [
+            "linux-resource",
+            "实际CPU时间和工作集决定怎样比较云规格。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "pcie-nvme-media",
+        "prereq": "先读 C1.2 虚拟化与计算资源，了解主机内设备挂载与存储接口基本概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "明确主机虚拟化与设备规格后，继续拆解机内 PCIe Switch P2P 通路与 NVMe 闪存写放大。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "firecracker-microvm",
+        "prereq": "先掌握 Linux 进程与虚拟内存页表基础、容器 Namespace/cgroup 隔离机制，以及无服务器弹性调度概念。",
+        "required": [
+          [
+            "cloud-compute",
+            "先明确云主机与虚拟化责任边界，再拆解 KVM 二维硬件页表、Firecracker 极简设备模型与 UFFD 快照克隆。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vpc-network",
+        "prereq": "完成C1.1；知道IP地址与端口的用途。",
+        "required": [
+          [
+            "cloud-overview",
+            "请求必须经过地址、入口和返回路径才能触达服务。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "network-diagnosis",
+        "prereq": "完成C2.1；会在终端发起HTTP请求。",
+        "required": [
+          [
+            "vpc-network",
+            "先有往返路径，时间戳才能定位连接和传输卡在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tcp-event-loop",
+        "prereq": "了解进程与文件描述符的基本作用；先读云网络中的IP、端口与请求路径，不要求已有epoll编程经验。",
+        "required": [
+          [
+            "network-diagnosis",
+            "请求时间边界继续下钻到字节流、缓冲和就绪事件。"
+          ],
+          [
+            "linux-resource",
+            "套接字由进程持有，I/O等待需要与CPU执行分开。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "nvlink-rdma-fabric",
+        "prereq": "先读 C2.1 云网络基础与 C2.3 TCP/I/O 事件循环，理解交换转发与主机协议栈开销。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "看清内核协议栈与套接字缓冲开销后，理解超节点 NVLink 背板与无损 RDMA 胖树组网。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "io-uring-ebpf",
+        "prereq": "先掌握 P0.1 Linux 进程、资源与虚拟内存，以及 C2.1 TCP 协议栈与 epoll 事件循环契约。",
+        "required": [
+          [
+            "tcp-event-loop",
+            "理解非阻塞事件循环与系统调用拷贝税后，进入 io_uring 无锁共享双环与 eBPF 内核直通加速。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cpo-ocs-liquid-power",
+        "prereq": "先掌握 C2.4 超节点互连与智算中心（NVLink 机柜背板、RoCE 胖树与液冷基础）。",
+        "required": [
+          [
+            "nvlink-rdma-fabric",
+            "掌握超节点铜缆背板、RoCEv2 胖树与基础液冷账本后，进一步拆解 1.6T CPO 硅光引擎、MEMS OCS 光电路交换与 120 kW 机柜同步功率脉冲治理。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-storage",
+        "prereq": "先读云网络与请求路径，了解文件读取。配套程序使用 Python 3.9+ 标准库。",
+        "required": [
+          [
+            "vpc-network",
+            "远程数据读取同时依赖访问单位与网络路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "database-index-locks",
+        "prereq": "先读 P0.3 的等待队列及 C2.2 的请求时间边界，认识关系表的一行和查询条件。",
+        "required": [
+          [
+            "concurrency-pools",
+            "查询除了读数据，还会等待连接与事务锁。"
+          ],
+          [
+            "training-storage",
+            "数据库把持久数据组织成可查询、可事务更新的结构。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cache-consistency",
+        "prereq": "先读 C3.2 的事务提交与可见性、P0.3 的共享状态与排队。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交和可见性决定缓存何时可能读旧或回填旧值。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "storage-recovery",
+        "prereq": "完成C3.1；理解摘要可以检查内容是否变化。",
+        "required": [
+          [
+            "training-storage",
+            "先规定数据的读取单位与版本，再定义一致发布和恢复材料。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mysql-recovery",
+        "prereq": "了解事务提交与回滚、主键和基本SQL；先读数据库访问与通用存储恢复，尚不了解redo/binlog也可以从本章第一节开始。",
+        "required": [
+          [
+            "database-index-locks",
+            "事务提交与回滚是解释各类数据库日志的起点。"
+          ],
+          [
+            "storage-recovery",
+            "基线、连续变化和恢复目标需要在同一历史上对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "mysql-replication",
+            "恢复日志之后，继续验证另一实例应用到哪一项提交，以及谁有资格接新写。"
+          ]
+        ]
+      },
+      {
+        "id": "mysql-replication",
+        "prereq": "先读索引与事务、存储恢复和MySQL日志恢复；会区分事务提交、binlog与业务回执。",
+        "required": [
+          [
+            "mysql-recovery",
+            "提交日志、恢复坐标与连续变化记录，继续连接副本应用和新写资格。"
+          ],
+          [
+            "database-index-locks",
+            "普通一致读与事务提交先确定，才能分开行版本旧读和副本落后。"
+          ]
+        ],
+        "optional": [
+          [
+            "serverless-wal-pageserver",
+            "对比共享无状态主从复制与新一代云原生“WAL 即数据库 + 多版本 Pageserver”存算分离架构及秒级克隆分支。"
+          ]
+        ]
+      },
+      {
+        "id": "lsm-columnar-storage",
+        "prereq": "先掌握 C3.1 云上块/对象存储基础，以及 C3.2 MySQL B+Tree 索引页与事务持久性契约。",
+        "required": [
+          [
+            "mysql-replication",
+            "掌握 B+Tree 事务存储与日志复制后，横向对比写优 LSM-Tree 分层归并与列式投影压缩编码。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "vector-hybrid-search",
+        "prereq": "先掌握数据库索引与锁机制、内存键值缓存水位管理，以及基础词元嵌入表征概念。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解段不可变归并与列式扫描后，构建 HNSW 分层小世界图、IVF-PQ 量化与多租户 RRF 混合搜索。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-wal-pageserver",
+        "prereq": "先掌握 C3.6 LSM-Tree 与列式存储引擎、C3.4 存储备份与时间点恢复（PITR），以及 C3.5 主从复制与故障切换。",
+        "required": [
+          [
+            "lsm-columnar-storage",
+            "理解不可变分层归并存储结构后，拆解 Pageserver 基于 LSN 时间轴的 Image/Delta 多版本页物化引擎。"
+          ],
+          [
+            "storage-recovery",
+            "将传统全量备份加 WAL 时间点恢复演进为“日志即数据库”的无状态计算分离与 O(1) 秒级写时复制分支。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "container-runtime",
+        "prereq": "知道进程、文件描述符和 CPU / 内存；内存基础可先读 P0 的虚拟内存章节。",
+        "required": [
+          [
+            "linux-resource",
+            "容器运行的仍是进程，隔离视图和资源限制分别作用。"
+          ],
+          [
+            "virtual-memory-oom",
+            "内存上限与进程地址空间不同，OOM要沿实际记账判断。"
+          ]
+        ],
+        "optional": [
+          [
+            "firecracker-microvm",
+            "需要承载多租户不可信代码时，对比共享内核容器与硬件虚拟化微虚机沙箱的隔离与毫秒快照取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-basics",
+        "prereq": "先认识进程、容器与资源限制；本章从API对象与控制器讲起。IP和端口可按需复习，VPC路由在容器网络章继续深入。",
+        "required": [
+          [
+            "container-runtime",
+            "知道实际执行对象后，再理解声明如何被控制器推进。"
+          ]
+        ],
+        "optional": [
+          [
+            "control-plane-consensus",
+            "继续沿已保存的API对象，核对多数派提交、读取、变更监听与快照恢复。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-workloads",
+        "prereq": "先读容器运行原理与 Kubernetes 控制面；知道 Pod、Service 和期望状态。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "控制循环具体组织副本、完成型任务和有身份的工作负载。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "scheduling-resources",
+        "prereq": "完成P0.1、C4.2。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "声明被接受之后，还需要为Pod找到满足约束的节点。"
+          ],
+          [
+            "cloud-compute",
+            "资源承诺与单节点形状共同决定放置可行性。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-networking",
+        "prereq": "先读 VPC 的路由与回程；认识 Pod、网络命名空间、端口与 TCP 连接。",
+        "required": [
+          [
+            "k8s-workloads",
+            "副本先有身份与就绪条件，Service才能选择实际后端。"
+          ],
+          [
+            "vpc-network",
+            "Pod与Service路径仍要满足路由、端口和回程。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "k8s-storage",
+        "prereq": "先知道文件、块与对象存储的差别，认识 Pod 调度和故障域。",
+        "required": [
+          [
+            "scheduling-resources",
+            "卷的拓扑与挂载条件会反过来限制Pod能放在哪里。"
+          ],
+          [
+            "training-storage",
+            "卷提供的是存储访问能力，仍需解释底层数据语义。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "config-secrets",
+        "prereq": "先认识Pod、容器和工作负载；授权与发布兼容可在相关章节继续深入，不作本章硬性先修。",
+        "required": [
+          [
+            "k8s-workloads",
+            "配置怎样进入容器，取决于Pod声明、进程启动和读取时机。"
+          ]
+        ],
+        "optional": [
+          [
+            "iam-security",
+            "继续深入凭据读取与间接授权。"
+          ],
+          [
+            "delivery",
+            "继续深入配置与代码的兼容发布。"
+          ]
+        ]
+      },
+      {
+        "id": "k8s-autoscaling",
+        "prereq": "先读计算资源、Pod工作负载与调度；本章解释伸缩反馈，容量与弹性章再展开故障域和完整时间预算。",
+        "required": [
+          [
+            "scheduling-resources",
+            "伸缩建议只有在节点能放下新副本时才可能兑现。"
+          ],
+          [
+            "cloud-compute",
+            "资源预算与有效容量把指标变化连接到所需副本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "control-plane-consensus",
+        "prereq": "先读Kubernetes对象与调谐；理解客户端、服务端、进程和基本网络路径即可。",
+        "required": [
+          [
+            "kubernetes-basics",
+            "先认识API对象与控制循环，再下钻其期望状态怎样持久提交和被观察。"
+          ],
+          [
+            "distributed-systems",
+            "部分失败与结果未知是理解多数派、隔离成员和重试边界的前提。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cilium-ebpf-cell-architecture",
+        "prereq": "先掌握 C4.5 Kubernetes 网络与 Service/CNI 机制，以及 C2.5 io_uring 与 eBPF 内核可编程数据面。",
+        "required": [
+          [
+            "k8s-networking",
+            "看清 Pod CNI 与 ClusterIP iptables 转发瓶颈后，升级至 Cilium eBPF connect() 原地翻译、Maglev 素数环与无 Sidecar 分层网格。"
+          ],
+          [
+            "io-uring-ebpf",
+            "将 eBPF 验证器、XDP 与套接字钩子原语落地到万级微服务负载均衡与 C(64,4) 混洗分片爆炸半径隔离。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "serverless-execution",
+        "prereq": "先认识容器运行环境、超时与重复执行；消息投递和事务回执在本章逐层介绍，数据库机制可按需深入。",
+        "required": [
+          [
+            "distributed-systems",
+            "托管执行仍会遇到超时、重复和未知结果。"
+          ],
+          [
+            "container-runtime",
+            "执行环境的创建、复用和状态寿命决定函数能依赖什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "message-delivery",
+        "prereq": "先读Serverless全景、超时与幂等、数据库事务；本章从消息代理、通道与确认对象开始，不要求已有RabbitMQ项目。",
+        "required": [
+          [
+            "serverless-execution",
+            "事件触发继续下钻到谁确认发送、谁确认处理及谁记录效果。"
+          ],
+          [
+            "database-index-locks",
+            "接收方事务把一次业务效果与稳定回执共同提交。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "delivery",
+        "prereq": "完成C4.2；理解不可变版本与提交点。",
+        "required": [
+          [
+            "k8s-workloads",
+            "发布改变模板与副本，用户结果还取决于数据和配置兼容。"
+          ],
+          [
+            "storage-recovery",
+            "可回退交付需要可核对版本与明确恢复目标。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "terraform-state",
+        "prereq": "先读交付章与文件/进程基础；本章逐步介绍IaC、提供程序、后端和工作空间，不要求已有Terraform项目。",
+        "required": [
+          [
+            "delivery",
+            "可追溯变更继续连接配置、状态记录与实际对象。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gitops-reconciliation",
+        "prereq": "先读Kubernetes控制面、工作负载和配置注入；本章先介绍GitOps、Application与同步关系，再进入实测。",
+        "required": [
+          [
+            "delivery",
+            "一次交付继续发展成持续观察、比较和调谐。"
+          ],
+          [
+            "config-secrets",
+            "声明同步以后，配置仍需真正进入进程才改变业务结果。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "iam-security",
+        "prereq": "完成C1.1，了解服务会访问其他资源。",
+        "required": [
+          [
+            "cloud-overview",
+            "服务访问资源之前，先区分谁调用、允许什么和范围在哪里。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "elasticity",
+        "prereq": "完成C1.2，能解释容量基线。",
+        "required": [
+          [
+            "cloud-compute",
+            "单实例能力要乘上有效副本，并考虑故障域和扩容时序。"
+          ],
+          [
+            "concurrency-pools",
+            "输入超过完成能力时，差额表现为排队或拒绝。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "slo",
+        "prereq": "会计算比例；理解请求成功与业务成功的区别。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "observability",
+        "prereq": "完成C9.1，理解有效事件的分母与基本请求路径。",
+        "required": [
+          [
+            "slo",
+            "先定义用户相关的好坏事件，再决定指标与追踪要回答什么。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "incident",
+        "prereq": "完成C9.1与C9.2，理解请求分母、时间区间与连接池。",
+        "required": [
+          [
+            "observability",
+            "信号只有放回请求路径和时间线，才能支持或排除原因。"
+          ],
+          [
+            "concurrency-pools",
+            "低CPU与高延迟可以由队列、连接池或锁等待连接起来。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "resilience",
+        "prereq": "完成C3.4、C9.1、C9.3。",
+        "required": [
+          [
+            "incident",
+            "先确定故障范围和恢复条件，再设计演练与切换。"
+          ],
+          [
+            "storage-recovery",
+            "恢复能力要由版本、材料和消费者结果证明。"
+          ]
+        ],
+        "optional": [
+          [
+            "cilium-ebpf-cell-architecture",
+            "跨可用区架构仍可能因控制面毒丸全局覆灭，延伸学习单元化密封架构（Cells）与组合数学混洗分片（Shuffle Sharding）。"
+          ]
+        ]
+      },
+      {
+        "id": "transformer-model",
+        "prereq": "了解向量与乘法即可；文中从张量形状和逐项乘加开始。",
+        "required": [],
+        "optional": []
+      },
+      {
+        "id": "tokenization-embedding",
+        "prereq": "先读模型骨架，知道隐藏维度、词表和 logits 的位置。",
+        "required": [
+          [
+            "transformer-model",
+            "模型骨架里的输入、隐藏向量和输出分数需要具体编号与形状。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "attention-mechanics",
+        "prereq": "先读模型骨架与 token 到张量的路径；能检查矩阵乘法形状。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词元向量构成Q/K/V的输入，形状决定矩阵计算是否成立。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "transformer-block",
+        "prereq": "先读 Attention 与 token 到张量的路径；知道分头、拼头与输出投影。",
+        "required": [
+          [
+            "attention-mechanics",
+            "注意力输出还要经过前馈、残差与归一化，才构成完整层。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "position-encoding",
+        "prereq": "先读 Attention 与 Decoder 结构；知道 Q、K 点积和因果可见性。",
+        "required": [
+          [
+            "attention-mechanics",
+            "位置关系需要进入Q/K点积，而不是只给文本附一个序号。"
+          ],
+          [
+            "transformer-block",
+            "位置处理必须放回每层实际计算与缓存路径。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "autograd-training",
+        "prereq": "先理解词元向量、注意力与Decoder块的前向计算；本章再定义损失、梯度和优化器。位置编码专题可按需深入。",
+        "required": [
+          [
+            "transformer-block",
+            "前向输出与目标形成损失，梯度再沿同一计算图更新参数。"
+          ],
+          [
+            "tokenization-embedding",
+            "有效标签、移位和掩码决定究竟在优化哪些预测。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-execution",
+        "prereq": "先读模型骨架；能解释张量形状和每元素字节数。",
+        "required": [
+          [
+            "transformer-model",
+            "张量计算被映射到执行单元与多层存储，才有GPU工作量。"
+          ]
+        ],
+        "optional": [
+          [
+            "tpu-npu-accelerators",
+            "完成 GPU 流多处理器剖析后，横向对比 TPU 脉动阵列与专用 NPU 的片上数据流取舍。"
+          ]
+        ]
+      },
+      {
+        "id": "roofline-model",
+        "prereq": "先读GPU执行与存储；知道矩阵形状、FLOP与字节的含义。",
+        "required": [
+          [
+            "gpu-execution",
+            "算术吞吐与数据搬运共同限制算子的可达性能。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "flash-attention-io",
+        "prereq": "先读Attention与Roofline；能解释softmax分母和HBM流量。",
+        "required": [
+          [
+            "attention-mechanics",
+            "分块必须保留注意力的同一归一化结果。"
+          ],
+          [
+            "roofline-model",
+            "减少中间数据搬运需要先有计算量与字节账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tensor-parallel-math",
+        "prereq": "先读矩阵乘法、非线性与自动求导。实战基线 Python 3.12、PyTorch 2.5.1、CPU/Gloo。",
+        "required": [
+          [
+            "autograd-training",
+            "切开矩阵以后，前向数值和反向梯度都要重新对应。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "operator-profiling",
+        "prereq": "先读向量矩阵、GPU执行与Roofline；不会写CUDA也能先完成本章CPU实验。",
+        "required": [
+          [
+            "roofline-model",
+            "先算工作与字节，再用实际实现和轨迹验证瓶颈。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tpu-npu-accelerators",
+        "prereq": "先掌握 A1.1 矩阵乘法与 A1.7 GPU 执行与存储层次。",
+        "required": [
+          [
+            "gpu-execution",
+            "对照 GPU SIMT 线程束与片上存储层次，拆解二维脉动阵列权重驻留数据流与静态编译边界。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-cluster",
+        "prereq": "先认识前向预测、损失、反向梯度、优化器更新与GPU执行；可沿自动求导和GPU执行章补齐，位置编码专题按需深入。",
+        "required": [
+          [
+            "autograd-training",
+            "一项训练作业最终要推进有效目标、梯度与参数更新。"
+          ],
+          [
+            "gpu-execution",
+            "模型计算需要被放到有算力、内存和通信的执行环境。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "distributed-training",
+        "prereq": "完成 A2.1，理解参数、梯度和优化器状态。",
+        "required": [
+          [
+            "gpu-cluster",
+            "资源分布后，要决定状态、计算与通信怎样划分。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "gpu-memory",
+        "prereq": "理解前向、反向与优化器更新；先读A2.1—A2.2，能区分参数元素、张量与数据并行副本。",
+        "required": [
+          [
+            "distributed-training",
+            "副本或分片规则决定参数、梯度、优化器和激活怎样记账。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ddp-code",
+        "prereq": "完成A2.1—A2.3；使用Python 3.10—3.12与PyTorch 2.5.1。先运行CPU/Gloo、FP32路径。",
+        "required": [
+          [
+            "distributed-training",
+            "并行策略需要落实为参与进程、同步梯度和一致更新。"
+          ],
+          [
+            "gpu-memory",
+            "精度、累积与状态寿命决定程序能否在预算内执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-communication",
+        "prereq": "完成 A2.4，理解 rank 和一次优化器更新。",
+        "required": [
+          [
+            "ddp-code",
+            "具体同步点和参与者先确定，才能定位集合通信等待。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "data-pipeline",
+        "prereq": "先读A2.4，理解每个进程如何取得训练输入；本章解释分片、读取与预处理，存储访问单位可按链接补读C3.1。",
+        "required": [
+          [
+            "ddp-code",
+            "各进程必须持续得到有效且权重正确的输入，算力才有意义。"
+          ]
+        ],
+        "optional": [
+          [
+            "training-storage",
+            "继续深入对象、文件与块存储的读取粒度和访问成本。"
+          ],
+          [
+            "ai-data-curation-dedup",
+            "理解训练侧读取分片后，向上追溯万亿词元预训练语料的清洗、MinHash 去重与防污染源头。"
+          ]
+        ]
+      },
+      {
+        "id": "multinode-lab",
+        "prereq": "先读A2.4—A2.6，再阅读拓扑、启动与验收步骤；实际两机四卡实验另需两台Linux节点、每台至少两张NVIDIA GPU。",
+        "required": [
+          [
+            "training-communication",
+            "跨主机执行需要会合、参与者和数据通信共同成立。"
+          ],
+          [
+            "data-pipeline",
+            "多机验收还要确认输入覆盖与实际训练进度。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "checkpoint-recovery",
+        "prereq": "完成 A2.4；本章 CPU 两进程即可验证。",
+        "required": [
+          [
+            "ddp-code",
+            "恢复目标是继续同一更新过程，需要对齐参数、优化器与数据位置。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-performance",
+        "prereq": "完成 A2.5—A2.8；性能数据需要真实目标硬件。",
+        "required": [
+          [
+            "training-communication",
+            "吞吐测量必须包含计算之外的同步等待。"
+          ],
+          [
+            "checkpoint-recovery",
+            "完成时间和成本还要包含失败与恢复带来的工作。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "megascale-goodput",
+        "prereq": "先掌握 A2.5 NCCL 集合通信拓扑、A2.8 检查点恢复契约，以及 A3.2 GPU 队列与 Gang 齐步调度。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "单作业检查点机制在万卡规模下面临 2.88 小时高频故障，需升级为两阶段异步快照、在线体检与有效算力闭环。"
+          ],
+          [
+            "training-performance",
+            "将单步 MFU 剖析扩展为乘以集群可用率的全周期有效算力（Goodput）。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-platform",
+        "prereq": "理解训练作业、容器与检查点；建议先读A2.1和A2.8。",
+        "required": [
+          [
+            "gpu-cluster",
+            "平台把用户训练意图组织成可调度、可观察的作业。"
+          ],
+          [
+            "checkpoint-recovery",
+            "产物和恢复点给平台提供可核对的进度与完成依据。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-rollout-engine",
+            "将单阶段训练作业契约扩展到训推共卡分时复用与在线权重热同步。"
+          ]
+        ]
+      },
+      {
+        "id": "gpu-scheduling",
+        "prereq": "先读A3.1与A2.2，理解作业、进程组与并行布局；普通Pod的资源放置可按链接补读C4.4。",
+        "required": [
+          [
+            "training-platform",
+            "作业提交以后，队列准入与整组放置决定何时能执行。"
+          ],
+          [
+            "distributed-training",
+            "进程组与并行布局决定资源形状和通信要求。"
+          ]
+        ],
+        "optional": [
+          [
+            "scheduling-resources",
+            "补充普通Pod的节点可行性，再比较整组作业准入。"
+          ]
+        ]
+      },
+      {
+        "id": "kubernetes-training",
+        "prereq": "先理解训练作业、分布式程序与资源准入；Pod/Job/卷可按链接补齐。真实GPU实战另需目标环境，不把完成物理多机实验当作阅读前提。",
+        "required": [
+          [
+            "gpu-scheduling",
+            "资源准入继续落实为工作Pod、会合和共同生命周期。"
+          ],
+          [
+            "ddp-code",
+            "平台管理的是一份有明确启动与恢复契约的训练程序。"
+          ]
+        ],
+        "optional": [
+          [
+            "k8s-workloads",
+            "补充Job与Pod怎样组织任务和执行进程。"
+          ],
+          [
+            "k8s-storage",
+            "补充持久卷、节点拓扑与放置约束之间的关系。"
+          ]
+        ]
+      },
+      {
+        "id": "model-serving",
+        "prereq": "知道模型根据输入生成输出即可；正文解释必要术语。计算容量前可补读A2.3。",
+        "required": [
+          [
+            "transformer-block",
+            "推理使用已有参数，沿前缀计算下一词元，并维护中间缓存。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "quantization-serving",
+        "prereq": "完成 A3.4 的 Prefill、Decode 与 KV 容量推导；能按张量形状计算字节数。",
+        "required": [
+          [
+            "model-serving",
+            "权重和KV的字节账是解释精度、打包与容量变化的起点。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "inference-performance",
+        "prereq": "先读A3.4，理解输入处理与持续生成；本章解释计时边界和聚合，通用指标与追踪可按链接延伸。",
+        "required": [
+          [
+            "model-serving",
+            "输入处理、逐词生成和缓存共同决定延迟与吞吐口径。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "补充跨实例指标、直方图和追踪的聚合规则。"
+          ],
+          [
+            "llm-gateway-routing",
+            "单机推理吞吐调优之后，上浮至 16+ 副本网关层消除轮询导致的重复预填充风暴。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-lifecycle",
+        "prereq": "先理解模型推理、服务版本与请求结果；训练检查点与恢复可按需补读，不作为推理路线的先修。",
+        "required": [
+          [
+            "model-serving",
+            "服务使用的是完整模型版本，发布还需验证语义与回退。"
+          ]
+        ],
+        "optional": [
+          [
+            "checkpoint-recovery",
+            "负责继续训练的检查点时，再补齐优化器、数据进度与恢复验证。"
+          ],
+          [
+            "delivery",
+            "补充发布兼容和数据回退边界。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "把离线评测门禁延伸为强化学习训练回路内的实时沙箱判题与防刷分监控。"
+          ]
+        ]
+      },
+      {
+        "id": "moe-routing",
+        "prereq": "先认识Transformer前馈层、softmax与张量切分；本章介绍专家、路由和分发，集合通信可按需延伸，不要求已有MoE训练经验。",
+        "required": [
+          [
+            "transformer-block",
+            "普通前馈层扩展成多专家后，新增选择、分发和原位置合并。"
+          ],
+          [
+            "tensor-parallel-math",
+            "设备上的参数与计算布局决定分发和通信代价。"
+          ]
+        ],
+        "optional": [
+          [
+            "mla-dualpipe-kv-pool",
+            "在跨机专家并行 All-to-All 通信瓶颈之上，引入 DualPipe 双向对称微批重叠与 MLA 低秩潜注意力协同加速。"
+          ]
+        ]
+      },
+      {
+        "id": "speculative-decoding",
+        "prereq": "先读Transformer、Attention、模型推理服务；知道概率之和为1，以及KV缓存保存过去位置的键和值。",
+        "required": [
+          [
+            "model-serving",
+            "条件前缀和KV缓存把普通解码连接到批量验证与回退。"
+          ],
+          [
+            "attention-mechanics",
+            "因果可见性决定每个验证位置能读取哪些历史。"
+          ]
+        ],
+        "optional": [
+          [
+            "rl-post-training",
+            "完成单模型推理加速后，继续进入在线采样生成与强化学习后训练系统。"
+          ]
+        ]
+      },
+      {
+        "id": "rl-post-training",
+        "prereq": "先掌握 A1.6 损失与梯度更新、A2.3 混合精度 16Ψ 训练显存账本，以及 A3.4 Prefill 与 Decode 两阶段特征。",
+        "required": [
+          [
+            "autograd-training",
+            "先掌握损失反传与参数更新一步闭环，再扩展到序列回报驱动的策略梯度。"
+          ],
+          [
+            "gpu-memory",
+            "混合精度下参数、梯度与 Adam 状态的 16Ψ 账本是推算四模型 36Ψ 显存墙的直接基础。"
+          ],
+          [
+            "model-serving",
+            "区分并行前向 Prefill 与逐词元自回归 Decode，才能看懂采样与训练两阶段的计算形态切换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ppo-dpo-grpo",
+        "prereq": "先读 A3.10 强化学习四模型数据流与经验池契约，熟悉对数概率与交叉熵梯度。",
+        "required": [
+          [
+            "rl-post-training",
+            "先明确演员、评论家、参考模型与经验缓冲区的职责，再逐项推算三种强化算法的目标与优势。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-rollout-engine",
+        "prereq": "先读 A3.4 PagedAttention 物理块管理、A3.5 连续批处理，以及 A3.10–A3.11 强化后训练流程。",
+        "required": [
+          [
+            "rl-post-training",
+            "在理解四模型显存与采样数据流后，进一步解决长尾解码气泡、共卡睡眠唤醒与权重热同步。"
+          ],
+          [
+            "inference-performance",
+            "连续批处理与键值缓存容量调度直接决定在线采样池的有效吞吐。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "rl-verifier-sandbox",
+        "prereq": "先读 A3.11 GRPO 组相对优化，建议关联阅读 G3 Agent 沙箱隔离边界。",
+        "required": [
+          [
+            "ppo-dpo-grpo",
+            "组相对优势直接依赖每条采样轨迹的奖励质量，需由防作弊判题器与多轮掩码保障信号真实。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "ai-data-curation-dedup",
+        "prereq": "先掌握 A1.2 分词与词表构建，以及 A2.6 数据读取与分片基本契约。",
+        "required": [
+          [
+            "tokenization-embedding",
+            "词表与分词质量直接受限于原始语料纯度，需先经 PB 级抽取、MinHash 去重与评测防污染清洗。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-data-mixing-packing",
+            "语料提纯去重后，继续设计列式随机访问格式、退火配比与无损序列装箱掩码。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-data-mixing-packing",
+        "prereq": "先读 A1.3 因果注意力掩码与 PB 级语料清洗去重管线。",
+        "required": [
+          [
+            "attention-mechanics",
+            "因果注意力掩码决定同槽拼接边界，配合 Lance/Parquet 存储、领域配比退火与 BFD 装箱消除空算。"
+          ],
+          [
+            "data-pipeline",
+            "将单机预取组批延伸至数据湖物理格式与跨文档 cu_seqlens 隔离。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-synthetic-data",
+            "真实语料配比装箱完备后，引入防坍缩合成管线与执行拒绝采样突破高质量推理数据瓶颈。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-synthetic-data",
+        "prereq": "先读 A3.10 强化学习后训练系统与 A3.13 可验证奖励判题沙箱。",
+        "required": [
+          [
+            "rl-post-training",
+            "后训练与推理强化高度依赖高信噪比轨迹，通过种子多样性防坍缩与沙箱拒绝采样提纯训练燃料。"
+          ],
+          [
+            "rl-verifier-sandbox",
+            "复用无网隔离判题沙箱批量过滤合成代码与数学思维链并构造硬负例对。"
+          ]
+        ],
+        "optional": [
+          [
+            "ai-multimodal-flywheel",
+            "打通离线合成提纯与在线异构多模态预处理、生产难例回流的持续进化飞轮。"
+          ]
+        ]
+      },
+      {
+        "id": "ai-multimodal-flywheel",
+        "prereq": "先掌握 A2.6 数据读取预取流水与 A3.7 模型产物、评估与发布闭环。",
+        "required": [
+          [
+            "data-pipeline",
+            "把静态单模态预取扩展为 CPU+GPU 异构弹性流式预处理与线上难例回流数据飞轮。"
+          ],
+          [
+            "ai-lifecycle",
+            "将模型发布后的线上真实挫败脱敏回流，闭环驱动回归基准与定向微调演进。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "llm-gateway-routing",
+        "prereq": "先掌握 A3.4 Prefill/Decode 两阶段与 KV Cache 机理、A3.6 TTFT/TPOT 性能口径，以及 C2.3/C4.5 七层负载均衡基础。",
+        "required": [
+          [
+            "model-serving",
+            "理解单实例 KV Cache 与连续批处理后，在多副本网关层设计负载有界前缀亲和路由与加权令牌桶。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "mla-dualpipe-kv-pool",
+        "prereq": "先掌握 A1.9 FlashAttention 与 IO 复杂度、A3.8 MoE 专家路由，以及 A3.18 多租户推理网关与前缀亲和路由。",
+        "required": [
+          [
+            "flash-attention-io",
+            "在分块在线 Softmax IO 优化之上，用 MLA 低秩潜投影、矩阵吸收与解耦 RoPE 将长上下文 KV 显存再压缩 56.89 倍。"
+          ],
+          [
+            "llm-gateway-routing",
+            "将网关层前缀亲和路由下沉至跨机 RDMA 全局 DRAM/NVMe KV 记忆池，并用 DualPipe 双向流水掩盖 MoE 跨机通信。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-runtime",
+        "prereq": "能理解HTTP请求与数据库写入；建议先读P0.4。无需先学GPU训练。",
+        "required": [],
+        "optional": [
+          [
+            "distributed-systems",
+            "按需深入超时、重试和未知结果；本章先建立任务与执行对象。"
+          ],
+          [
+            "mcp-protocol",
+            "把工具契约连接到真实MCP客户端与服务端，同时区分协议版本和业务结果。"
+          ]
+        ]
+      },
+      {
+        "id": "mcp-protocol",
+        "prereq": "先理解Agent任务、工具提议、执行结果与完成判据；本章直接用脚本发起调用，不要求GPU训练知识。",
+        "required": [
+          [
+            "agent-runtime",
+            "先区分任务、模型提议和工具执行，再把一项受控调用落实为真实协议交换。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-security",
+        "prereq": "先读G1，认识任务、工具与运行时。认证、授权与提交边界在本章说明；需要云IAM时再补C7.1。",
+        "required": [
+          [
+            "agent-runtime",
+            "模型提议要通过可信身份、任务委托与资源端授权才能执行。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-sandbox",
+        "prereq": "先读G1与G2，认识任务、工具和授权；本章解释执行资源边界，不要求完成Cloud或GPU课程。",
+        "required": [
+          [
+            "agent-security",
+            "业务允许的动作还要落到程序可访问的文件、网络与资源范围。"
+          ]
+        ],
+        "optional": [
+          [
+            "linux-resource",
+            "需要深入进程资源时再补这章；不要求完成Cloud课程。"
+          ],
+          [
+            "firecracker-microvm",
+            "智能体代码执行沙箱在底层基础设施侧常依托 Firecracker 微虚拟机快照克隆实现强隔离。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-recovery",
+        "prereq": "先读G1，了解数据库事务；超时与未知结果在本章就地解释，可按需补P0.4，不要求完成Cloud课程。",
+        "required": [
+          [
+            "agent-runtime",
+            "工具效果和本地进度属于不同提交域，需要用稳定身份认回。"
+          ]
+        ],
+        "optional": [
+          [
+            "distributed-systems",
+            "把本章恢复窗口推广到通用跨服务失败语义。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-memory",
+        "prereq": "完成G1、G4；理解持久化与版本。",
+        "required": [
+          [
+            "agent-recovery",
+            "持久执行状态、模型可见上下文和长期知识有不同用途与寿命。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-evaluation",
+        "prereq": "先认识工具权限、模型上下文与持久运行状态，可沿Agent权限与记忆两章补齐；沙箱可按需深入。",
+        "required": [
+          [
+            "agent-security",
+            "任务验收要同时检查完成和越权拒绝。"
+          ],
+          [
+            "agent-memory",
+            "模型看到什么材料，需要与实际产物和任务目标分别核对。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "durable-workflows",
+        "prereq": "完成 G1、G4，能解释一次工具调用中的提交窗口。",
+        "required": [
+          [
+            "agent-recovery",
+            "单动作恢复进一步连接持久历史、重放和多执行者接管。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "agent-retrieval",
+        "prereq": "完成 G2、G5，理解授权、上下文和持久状态的区别。",
+        "required": [
+          [
+            "agent-memory",
+            "长期资料经过检索和预算选择，才进入模型本次上下文。"
+          ],
+          [
+            "agent-security",
+            "索引命中不代替当前来源读取权限与版本检查。"
+          ]
+        ],
+        "optional": [
+          [
+            "vector-hybrid-search",
+            "深入底层检索引擎内核，拆解 HNSW 内存账本、IVF-PQ 压缩与多租户前置位图 RRF 融合。"
+          ]
+        ]
+      },
+      {
+        "id": "agent-observability",
+        "prereq": "先读G4和G6，区分步骤、尝试与任务结果；通用指标和追踪可按需延伸，不作为整条Cloud先修。",
+        "required": [
+          [
+            "agent-recovery",
+            "轨迹要区分任务、逻辑动作和具体尝试，才能解释重试成本。"
+          ],
+          [
+            "agent-evaluation",
+            "观察到的运行过程最终要与任务结果和拒绝行为对齐。"
+          ]
+        ],
+        "optional": [
+          [
+            "observability",
+            "需要通用指标和追踪机制时再深入；Agent主线可独立学习。"
+          ]
+        ]
+      },
+      {
+        "id": "kairo-practice",
+        "prereq": "先读 Agent 运行时、权限与评估。通用校验只需 Python 3.9+；真实接入需要目标版本与接口。",
+        "required": [
+          [
+            "agent-evaluation",
+            "接入平台前先固定真实任务和独立验收判据。"
+          ],
+          [
+            "durable-workflows",
+            "适配器要兑现恢复和效果身份，而不是只返回一个成功字段。"
+          ],
+          [
+            "agent-retrieval",
+            "实际接入还需核对来源、授权与上下文交付。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "tool-gateway-discovery",
+        "prereq": "先掌握 MCP 工具协议消息边界、智能体循环执行契约与沙箱权限隔离基本原理。",
+        "required": [
+          [
+            "mcp-protocol",
+            "掌握基础工具协议边界后，通过 search/execute 双元网关守住百级工具场景下的固定前缀缓存与读写栅栏。"
+          ],
+          [
+            "agent-sandbox",
+            "将静态权限沙箱延伸为执行网关侧的只读并发扇出与写操作独占串行屏障。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "context-cache-compaction",
+        "prereq": "先掌握 Transformer 因果注意力 KV Cache 复用原理、智能体会话状态管理与工具调用消息格式。",
+        "required": [
+          [
+            "agent-memory",
+            "在基础会话状态管理之上，按自回归三温区排布前缀并实现成对原子切分与超长输出落盘预览。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "subagent-browser-harness",
+        "prereq": "先掌握持久工作流编排、Git 分支与工作树模型，以及智能体沙箱隔离与间接提示词注入防御基础。",
+        "required": [
+          [
+            "durable-workflows",
+            "将持久工作流扩展为多智能体窄契约派发、Git Worktree 双空守卫与浏览器宿主带外事实核验。"
+          ],
+          [
+            "agent-retrieval",
+            "结合不可信外部检索证据隔离原则，阻断网页隐藏提示词注入与伪造完工声明。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "multimodal-computer-use-cascades",
+        "prereq": "先掌握 G13 多智能体窄契约与浏览器沙箱，以及 G7 智能体任务评估与独立产物验收。",
+        "required": [
+          [
+            "subagent-browser-harness",
+            "在单向分仓浏览器沙箱与宿主事实核验底座之上，构建无障碍树 Set-of-Mark 视觉锚定与 180 ms 界面静默防竞态屏障。"
+          ],
+          [
+            "agent-evaluation",
+            "将离线确定性评分器前移至运行时在线门禁，驱动高性价比的大小模型级联路由（省 71% 成本）与时间旅行轨迹回放。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "training-lab",
+        "prereq": "先读A2.2、A2.4与A2.8。Linux/macOS，Python 3.10—3.12、PyTorch 2.5.1；CPU/Gloo即可完成本章。",
+        "required": [
+          [
+            "checkpoint-recovery",
+            "综合训练把中断、重启与继续更新放到一条可复查时间线。"
+          ],
+          [
+            "training-performance",
+            "同一工作量与恢复边界才能解释完整训练成本。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "cloud-service-lab",
+        "prereq": "先了解容器与 HTTP；本地实验需 Python，原生实战需 Linux、本机 Docker、固定版本 kind/kubectl。",
+        "required": [
+          [
+            "delivery",
+            "综合服务实验要证明配置和版本真正改变用户结果。"
+          ],
+          [
+            "slo",
+            "完成与可靠性要以同口径用户事件验收。"
+          ]
+        ],
+        "optional": []
+      },
+      {
+        "id": "production-readiness",
+        "prereq": "选择一条已学主线及自己的实验或项目进行验收，不要求同时完成Cloud、AI和Agent全部课程。",
+        "required": [],
+        "optional": [
+          [
+            "resilience",
+            "Cloud选择恢复演练验收。"
+          ],
+          [
+            "ai-lifecycle",
+            "AI选择产物与发布验收。"
+          ],
+          [
+            "kairo-practice",
+            "Agent选择适配器与真实任务验收。"
+          ]
+        ]
+      }
+    ],
+    "knowledge_targets": [
+      {
+        "id": "service-model",
+        "module": "compute",
+        "articles": [
+          "cloud-overview"
+        ]
+      },
+      {
+        "id": "control-data-plane",
+        "module": "compute",
+        "articles": [
+          "cloud-overview",
+          "kubernetes-basics"
+        ]
+      },
+      {
+        "id": "fault-domain",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "resilience"
+        ]
+      },
+      {
+        "id": "vm-runtime",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "cpu-memory-placement",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "linux-resource"
+        ]
+      },
+      {
+        "id": "instance-lifecycle",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resource-contract",
+        "module": "compute",
+        "articles": [
+          "cloud-compute",
+          "scheduling-resources"
+        ]
+      },
+      {
+        "id": "vpc-subnet",
+        "module": "network",
+        "articles": [
+          "vpc-network"
+        ]
+      },
+      {
+        "id": "route-overlay",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "dns-discovery",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "nat-conntrack",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "lb-tls",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "transport-timeout",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "distributed-systems",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "io-model",
+        "module": "network",
+        "articles": [
+          "network-diagnosis",
+          "concurrency-pools",
+          "tcp-event-loop"
+        ]
+      },
+      {
+        "id": "network-boundary",
+        "module": "network",
+        "articles": [
+          "vpc-network",
+          "k8s-networking",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "storage-model",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage"
+        ]
+      },
+      {
+        "id": "storage-performance",
+        "module": "cloud-data",
+        "articles": [
+          "training-storage",
+          "cloud-compute"
+        ]
+      },
+      {
+        "id": "durability-consistency",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "database-service",
+        "module": "cloud-data",
+        "articles": [
+          "database-index-locks",
+          "storage-recovery",
+          "mysql-recovery",
+          "mysql-replication"
+        ]
+      },
+      {
+        "id": "replication-failover",
+        "module": "cloud-data",
+        "articles": [
+          "distributed-systems",
+          "storage-recovery",
+          "mysql-replication",
+          "resilience"
+        ]
+      },
+      {
+        "id": "cache-layer",
+        "module": "cloud-data",
+        "articles": [
+          "cache-consistency"
+        ]
+      },
+      {
+        "id": "messaging",
+        "module": "cloud-data",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "backup-restore",
+        "module": "cloud-data",
+        "articles": [
+          "storage-recovery",
+          "resilience",
+          "k8s-storage",
+          "mysql-recovery"
+        ]
+      },
+      {
+        "id": "container-isolation",
+        "module": "native",
+        "articles": [
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "reconciliation",
+        "module": "native",
+        "articles": [
+          "kubernetes-basics",
+          "k8s-workloads",
+          "control-plane-consensus"
+        ]
+      },
+      {
+        "id": "workload-type",
+        "module": "native",
+        "articles": [
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "placement",
+        "module": "native",
+        "articles": [
+          "scheduling-resources",
+          "container-runtime"
+        ]
+      },
+      {
+        "id": "service-network",
+        "module": "native",
+        "articles": [
+          "k8s-networking"
+        ]
+      },
+      {
+        "id": "persistent-volume",
+        "module": "native",
+        "articles": [
+          "k8s-storage"
+        ]
+      },
+      {
+        "id": "health-rollout",
+        "module": "native",
+        "articles": [
+          "k8s-workloads",
+          "delivery"
+        ]
+      },
+      {
+        "id": "configuration",
+        "module": "native",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "autoscaling",
+        "module": "native",
+        "articles": [
+          "k8s-autoscaling",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "execution-environment",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "trigger-delivery",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "event-idempotency",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "distributed-systems",
+          "message-delivery"
+        ]
+      },
+      {
+        "id": "concurrency-instances",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "serverless-cost",
+        "module": "serverless",
+        "articles": [
+          "serverless-execution",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "artifact-contract",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery"
+        ]
+      },
+      {
+        "id": "ci-cd",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "production-readiness"
+        ]
+      },
+      {
+        "id": "iac",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "cloud-compute",
+          "terraform-state"
+        ]
+      },
+      {
+        "id": "controller-api",
+        "module": "cloud-delivery",
+        "articles": [
+          "kubernetes-basics",
+          "distributed-systems",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "gitops",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "kubernetes-basics",
+          "config-secrets",
+          "gitops-reconciliation"
+        ]
+      },
+      {
+        "id": "release-strategy",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "k8s-workloads"
+        ]
+      },
+      {
+        "id": "rollback-compatibility",
+        "module": "cloud-delivery",
+        "articles": [
+          "delivery",
+          "ai-lifecycle"
+        ]
+      },
+      {
+        "id": "authentication-authorization",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security"
+        ]
+      },
+      {
+        "id": "workload-identity",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "secret-lifecycle",
+        "module": "cloud-security",
+        "articles": [
+          "config-secrets",
+          "iam-security"
+        ]
+      },
+      {
+        "id": "tenant-isolation",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "scheduling-resources",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "execution-security",
+        "module": "cloud-security",
+        "articles": [
+          "container-runtime",
+          "iam-security",
+          "agent-sandbox"
+        ]
+      },
+      {
+        "id": "audit-accountability",
+        "module": "cloud-security",
+        "articles": [
+          "iam-security",
+          "observability",
+          "agent-security"
+        ]
+      },
+      {
+        "id": "capacity-units",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity"
+        ]
+      },
+      {
+        "id": "queue-backpressure",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "concurrency-pools"
+        ]
+      },
+      {
+        "id": "scaling-delay",
+        "module": "cloud-capacity",
+        "articles": [
+          "elasticity",
+          "k8s-autoscaling"
+        ]
+      },
+      {
+        "id": "performance-budget",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "network-diagnosis",
+          "observability"
+        ]
+      },
+      {
+        "id": "cost-efficiency",
+        "module": "cloud-capacity",
+        "articles": [
+          "cloud-compute",
+          "elasticity",
+          "serverless-execution"
+        ]
+      },
+      {
+        "id": "sli-slo",
+        "module": "sre",
+        "articles": [
+          "slo"
+        ]
+      },
+      {
+        "id": "observability-signals",
+        "module": "sre",
+        "articles": [
+          "observability"
+        ]
+      },
+      {
+        "id": "alert-burn",
+        "module": "sre",
+        "articles": [
+          "slo",
+          "observability"
+        ]
+      },
+      {
+        "id": "diagnosis-method",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "network-diagnosis"
+        ]
+      },
+      {
+        "id": "incident-change",
+        "module": "sre",
+        "articles": [
+          "incident",
+          "delivery"
+        ]
+      },
+      {
+        "id": "resilience-patterns",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "distributed-systems"
+        ]
+      },
+      {
+        "id": "recovery-evidence",
+        "module": "sre",
+        "articles": [
+          "resilience",
+          "storage-recovery"
+        ]
+      },
+      {
+        "id": "mf-tensors",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-model",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-attention",
+        "module": "model-foundations",
+        "articles": [
+          "attention-mechanics",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-decoder",
+        "module": "model-foundations",
+        "articles": [
+          "transformer-block",
+          "position-encoding",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "mf-autograd",
+        "module": "model-foundations",
+        "articles": [
+          "autograd-training",
+          "tokenization-embedding"
+        ]
+      },
+      {
+        "id": "mf-gpu",
+        "module": "model-foundations",
+        "articles": [
+          "gpu-execution",
+          "roofline-model",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "mf-roofline",
+        "module": "model-foundations",
+        "articles": [
+          "roofline-model",
+          "flash-attention-io",
+          "tensor-parallel-math",
+          "operator-profiling"
+        ]
+      },
+      {
+        "id": "tr-step",
+        "module": "training",
+        "articles": [
+          "gpu-cluster",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-memory",
+        "module": "training",
+        "articles": [
+          "gpu-memory",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-ddp",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "ddp-code"
+        ]
+      },
+      {
+        "id": "tr-sharding",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "tr-parallel",
+        "module": "training",
+        "articles": [
+          "distributed-training",
+          "tensor-parallel-math",
+          "moe-routing"
+        ]
+      },
+      {
+        "id": "tr-collectives",
+        "module": "training",
+        "articles": [
+          "training-communication",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "tr-input",
+        "module": "training",
+        "articles": [
+          "data-pipeline",
+          "gpu-cluster"
+        ]
+      },
+      {
+        "id": "tr-recovery",
+        "module": "training",
+        "articles": [
+          "checkpoint-recovery",
+          "multinode-lab",
+          "kubernetes-training",
+          "training-performance"
+        ]
+      },
+      {
+        "id": "sv-contract",
+        "module": "platform",
+        "articles": [
+          "training-platform",
+          "ai-lifecycle",
+          "kubernetes-training",
+          "rl-post-training"
+        ]
+      },
+      {
+        "id": "sv-admission",
+        "module": "platform",
+        "articles": [
+          "gpu-scheduling",
+          "training-platform"
+        ]
+      },
+      {
+        "id": "sv-prefill",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance"
+        ]
+      },
+      {
+        "id": "sv-kv",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling"
+        ]
+      },
+      {
+        "id": "sv-batching",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "gpu-scheduling",
+          "inference-performance",
+          "rl-rollout-engine"
+        ]
+      },
+      {
+        "id": "sv-metrics",
+        "module": "platform",
+        "articles": [
+          "inference-performance",
+          "model-serving"
+        ]
+      },
+      {
+        "id": "sv-quantization",
+        "module": "platform",
+        "articles": [
+          "quantization-serving",
+          "gpu-memory"
+        ]
+      },
+      {
+        "id": "sv-optimizations",
+        "module": "platform",
+        "articles": [
+          "model-serving",
+          "inference-performance",
+          "ai-lifecycle",
+          "speculative-decoding"
+        ]
+      },
+      {
+        "id": "sv-release",
+        "module": "platform",
+        "articles": [
+          "ai-lifecycle",
+          "training-platform",
+          "ppo-dpo-grpo",
+          "rl-verifier-sandbox"
+        ]
+      },
+      {
+        "id": "ag-runtime",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-tools",
+        "module": "agent",
+        "articles": [
+          "agent-runtime",
+          "mcp-protocol",
+          "agent-security",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-planning",
+        "module": "agent",
+        "articles": [
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-recovery",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows"
+        ]
+      },
+      {
+        "id": "ag-fencing",
+        "module": "agent",
+        "articles": [
+          "agent-recovery",
+          "durable-workflows",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-authorization",
+        "module": "agent",
+        "articles": [
+          "agent-security",
+          "agent-runtime",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-context",
+        "module": "agent",
+        "articles": [
+          "agent-memory",
+          "agent-runtime"
+        ]
+      },
+      {
+        "id": "ag-retrieval",
+        "module": "agent",
+        "articles": [
+          "agent-retrieval",
+          "agent-memory",
+          "agent-evaluation"
+        ]
+      },
+      {
+        "id": "ag-observability",
+        "module": "agent",
+        "articles": [
+          "agent-observability",
+          "agent-evaluation",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-evaluation",
+        "module": "agent",
+        "articles": [
+          "agent-evaluation",
+          "agent-retrieval",
+          "kairo-practice"
+        ]
+      },
+      {
+        "id": "ag-sandbox",
+        "module": "agent",
+        "articles": [
+          "agent-sandbox",
+          "agent-security",
+          "kairo-practice"
+        ]
+      }
+    ],
+    "system_models": {
+      "cloud": {
+        "title": "一条请求怎样在受控资源上可靠完成",
+        "diagram": "v49-map-cloud",
+        "caption": "沿请求从左向右读；底部是管理请求执行的控制与观测，不是另一条串行请求。",
+        "relation": "请求通过网络到达计算进程，再读写数据；编排按声明安排这些进程，身份限定可执行的动作。容量与可靠性根据真实用户结果调整执行，并规定故障后的恢复目标。",
+        "anchors": [
+          [
+            "cloud-overview",
+            "请求与资源"
+          ],
+          [
+            "kubernetes-basics",
+            "声明与执行"
+          ],
+          [
+            "database-index-locks",
+            "数据与提交"
+          ],
+          [
+            "resilience",
+            "故障与恢复"
+          ],
+          [
+            "control-plane-consensus",
+            "控制状态与观察"
+          ],
+          [
+            "mysql-replication",
+            "副本应用与写资格"
+          ]
+        ],
+        "exercise": "教学组合题：Git配置已是v2，控制器显示健康，HTTP仍v1；消费者提交37后退出，消息又被投递；同时用户延迟升高但CPU不忙。画出请求、控制与数据三条关系，分别提出下一项证据。",
+        "answer": "配置对象、进程环境和HTTP响应分开：检查模板与Pod身份，不能凭同步状态判新版生效。消息重投按原业务身份查询接收方回执，核对是否只有一次37。低CPU不排除连接池、锁或下游等待，应在同一时间窗定位请求区间。再说明权限在哪里执行、有效容量如何估计，以及恢复后用哪些用户断言验收。这是跨章推理题，各实验分别取证，不冒充一个已运行的生产系统。"
+      },
+      "ai": {
+        "title": "模型计算怎样变成可训练、可恢复、可服务的系统",
+        "diagram": "v49-map-ai",
+        "caption": "上方是训练更新闭环；检查点用于继续训练，转换并验证后的模型产物才进入推理服务。",
+        "relation": "模型把词元编号变成向量计算。训练将输出与目标比较，计算梯度并更新参数；推理使用已确定参数继续生成。GPU、数据与通信承载计算，检查点保存继续执行所需状态，平台负责资源、版本与完成验收。",
+        "anchors": [
+          [
+            "transformer-model",
+            "模型计算"
+          ],
+          [
+            "autograd-training",
+            "学习目标与更新"
+          ],
+          [
+            "checkpoint-recovery",
+            "训练状态与恢复"
+          ],
+          [
+            "model-serving",
+            "推理与缓存"
+          ],
+          [
+            "rl-post-training",
+            "强化后训练与组采样"
+          ]
+        ],
+        "exercise": "同一模型能加载，训练loss下降；两进程结果却与单进程目标不同，恢复后轨迹又变化，服务首词元延迟也变慢。画出训练与推理两条路径，指出这三个问题应分别核对哪一组对象。",
+        "answer": "先对齐有效标签、各进程样本权重、梯度同步与优化器更新，副本一致不等于全局目标正确。恢复要按保存边界核对模型、优化器、随机状态和数据位置；若在累积中间保存，还要定义窗口如何继续或重做。推理则另拆排队、输入处理、缓存与逐词生成，不能用训练吞吐解释首词元延迟。最后区分数值、任务质量与目标硬件性能三种证据。"
+      },
+      "agent": {
+        "title": "一项委托怎样变成有权限、能恢复、可验收的结果",
+        "diagram": "v49-map-agent",
+        "caption": "模型提议经过运行时检查再到工具；工具观察先形成事实与上下文，才进入下一次提议。",
+        "relation": "任务给出目标、范围与完成条件，模型只提出下一步。运行时检查参数和权限，再安排工具执行；效果接收方记录实际事实，历史支持恢复。检索提供获准且足够的证据进入上下文，观测与评估核对过程和最终结果。",
+        "anchors": [
+          [
+            "agent-runtime",
+            "任务与执行"
+          ],
+          [
+            "mcp-protocol",
+            "协议与工具连接"
+          ],
+          [
+            "agent-security",
+            "授权与效果"
+          ],
+          [
+            "agent-recovery",
+            "回执与恢复"
+          ],
+          [
+            "agent-retrieval",
+            "证据与上下文"
+          ]
+        ],
+        "exercise": "模型说工具成功，但本地进度仍在执行中；检索找到了两份资料，预算只放入一份；恢复时又发现旧写权限已撤销。画出控制边界，说明哪些是未知，哪些可以继续，最终用什么验收。",
+        "answer": "执行器声明不替代接收方回执，先按原操作身份查询，不能换新身份再写。旧效果与新写权限分别判断，查询本身也要有当前读取权。检索命中不等于上下文证据齐备；预算缺关键来源时应报告不足或按规则调整输入。最终以真实产物、来源与拒绝行为验收。Agent使用模型服务即可，不以GPU训练课程为先修。"
+      }
+    },
+    "route_stages": {
+      "cloud": [
+        [
+          "先看全貌，再按需补系统前置",
+          [
+            "cloud-overview",
+            "linux-resource",
+            "virtual-memory-oom",
+            "cpu-cache-numa-cxl",
+            "sched-ext-hugepages",
+            "concurrency-pools",
+            "distributed-systems"
+          ]
+        ],
+        [
+          "云资源、网络与数据主干",
+          [
+            "cloud-compute",
+            "pcie-nvme-media",
+            "firecracker-microvm",
+            "vpc-network",
+            "network-diagnosis",
+            "tcp-event-loop",
+            "nvlink-rdma-fabric",
+            "io-uring-ebpf",
+            "cpo-ocs-liquid-power",
+            "training-storage",
+            "database-index-locks",
+            "cache-consistency",
+            "storage-recovery",
+            "mysql-recovery",
+            "mysql-replication",
+            "lsm-columnar-storage",
+            "vector-hybrid-search",
+            "serverless-wal-pageserver"
+          ]
+        ],
+        [
+          "从容器到 Kubernetes 运行路径",
+          [
+            "container-runtime",
+            "kubernetes-basics",
+            "k8s-workloads",
+            "scheduling-resources",
+            "k8s-networking",
+            "cilium-ebpf-cell-architecture",
+            "k8s-storage",
+            "config-secrets",
+            "k8s-autoscaling",
+            "control-plane-consensus"
+          ]
+        ],
+        [
+          "事件平台与可追溯交付",
+          [
+            "serverless-execution",
+            "message-delivery",
+            "delivery",
+            "terraform-state",
+            "gitops-reconciliation"
+          ]
+        ],
+        [
+          "身份隔离、容量与成本",
+          [
+            "iam-security",
+            "elasticity"
+          ]
+        ],
+        [
+          "可靠性与完整验收",
+          [
+            "slo",
+            "observability",
+            "incident",
+            "resilience",
+            "cloud-service-lab"
+          ]
+        ]
+      ],
+      "ai": [
+        [
+          "模型与计算原理",
+          [
+            "transformer-model",
+            "tokenization-embedding",
+            "attention-mechanics",
+            "transformer-block",
+            "position-encoding",
+            "autograd-training"
+          ]
+        ],
+        [
+          "GPU 执行、IO 与层内并行",
+          [
+            "gpu-execution",
+            "roofline-model",
+            "flash-attention-io",
+            "tensor-parallel-math",
+            "operator-profiling",
+            "tpu-npu-accelerators"
+          ]
+        ],
+        [
+          "训练系统与资源模型",
+          [
+            "gpu-cluster",
+            "distributed-training",
+            "gpu-memory"
+          ]
+        ],
+        [
+          "执行、恢复与作业平台",
+          [
+            "ddp-code",
+            "training-communication",
+            "data-pipeline",
+            "multinode-lab",
+            "checkpoint-recovery",
+            "training-performance",
+            "training-platform",
+            "gpu-scheduling",
+            "kubernetes-training",
+            "megascale-goodput",
+            "training-lab"
+          ]
+        ],
+        [
+          "推理、量化与模型发布",
+          [
+            "model-serving",
+            "quantization-serving",
+            "inference-performance",
+            "ai-lifecycle",
+            "moe-routing",
+            "speculative-decoding",
+            "rl-post-training",
+            "ppo-dpo-grpo",
+            "rl-rollout-engine",
+            "rl-verifier-sandbox",
+            "ai-data-curation-dedup",
+            "ai-data-mixing-packing",
+            "ai-synthetic-data",
+            "ai-multimodal-flywheel",
+            "llm-gateway-routing",
+            "mla-dualpipe-kv-pool"
+          ]
+        ]
+      ],
+      "agent": [
+        [
+          "任务与执行边界",
+          [
+            "agent-runtime",
+            "mcp-protocol",
+            "agent-security",
+            "agent-sandbox",
+            "tool-gateway-discovery"
+          ]
+        ],
+        [
+          "恢复、上下文与评估",
+          [
+            "agent-recovery",
+            "agent-memory",
+            "context-cache-compaction",
+            "agent-evaluation"
+          ]
+        ],
+        [
+          "持久工作流与知识检索",
+          [
+            "durable-workflows",
+            "agent-retrieval",
+            "subagent-browser-harness",
+            "multimodal-computer-use-cascades"
+          ]
+        ],
+        [
+          "观测、接入与综合验收",
+          [
+            "agent-observability",
+            "kairo-practice",
+            "production-readiness"
+          ]
+        ]
+      ]
+    }
+  },
+  "review_scope": {
+    "chapters": 105,
+    "reader_mastery_claims_added": 0
+  }
+}
